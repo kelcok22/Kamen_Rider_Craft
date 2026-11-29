@@ -17,7 +17,9 @@ import net.minecraft.sounds.SoundSource;
 import net.minecraft.tags.ItemTags;
 import net.minecraft.world.effect.MobEffectInstance;
 import net.minecraft.world.effect.MobEffects;
+import net.minecraft.world.entity.EntityType;
 import net.minecraft.world.entity.EquipmentSlot;
+import net.minecraft.world.entity.LightningBolt;
 import net.minecraft.world.entity.LivingEntity;
 import net.minecraft.world.item.*;
 import net.neoforged.bus.api.IEventBus;
@@ -166,7 +168,9 @@ public class MyThRiderItems {
                                 player.getZ(), 100, 0, 0, 0, 1);
                     }
                     if (tick == 10d) {
-                        ((ServerLevel) player.level()).sendParticles(ModParticles.YELLOW_SPARK_PARTICLES.get(), player.getX(), player.getY() + 1, player.getZ(), 100, 0, 0, 0, 1);
+                        ((ServerLevel) player.level()).sendParticles(ModParticles.YELLOW_SPARK_PARTICLES.get(),
+                                player.getX(), player.getY() + 1,
+                                player.getZ(), 100, 0, 0, 0, 1);
                     }
                 }
             }.isGlowing().IsBeltGlowing().addAlternative(RIDE_X_EGGS_3_TIGRE.get()).changeBeltModel("geo/belts/zeztz_riderbelt.geo.json").hasCape().useBasicModel().addToList(com.kelco.kamenridercraft.item.KRCCreativeTabs.MY_TH_TAB_ITEM));
@@ -205,10 +209,68 @@ public class MyThRiderItems {
                                 player.getZ(), 100, 0, 0, 0, 1);
                     }
                     if (tick == 10d) {
-                        ((ServerLevel) player.level()).sendParticles(ModParticles.ORANGE_SPARK_PARTICLES.get(), player.getX(), player.getY() + 1, player.getZ(), 100, 0, 0, 0, 1);
+                        ((ServerLevel) player.level()).sendParticles(ModParticles.ORANGE_SPARK_PARTICLES.get(),
+                                player.getX(), player.getY() + 1,
+                                player.getZ(), 100, 0, 0, 0, 1);
                     }
                 }
             }.isGlowing().IsBeltGlowing().addAlternative(RIDE_X_EGGS_4_DATT.get()).changeBeltModel("geo/belts/zeztz_riderbelt.geo.json").hasCape().addToList(com.kelco.kamenridercraft.item.KRCCreativeTabs.MY_TH_TAB_ITEM));
+
+
+    //replace as needed once ryuz actually debuts lmao
+    public static final DeferredItem<Item> RIDE_X_EGGS_5_RYUZ = ITEMS.register("ride_x_eggs_5_ryuz",
+            () -> new RiderFormChangeItem(new Item.Properties(),"","blank","my_th_driver_belt_ryuz",
+                    new MobEffectInstance(EffectCore.SLASH, 40, 1,true,false),
+                    new MobEffectInstance(EffectCore.LONG_ARM, 40, 1,true,false)){
+                public void transformationEffect(ItemStack itemstack, LivingEntity player) {
+                    super.transformationEffect(itemstack, player);
+                    ((ServerLevel) player.level()).sendParticles(ModParticles.BLUE_SPARK_PARTICLES.get(),
+                            player.getX(), player.getY()+1,
+                            player.getZ(), 100, 0, 0, 0, 1);
+                }
+            }.isGlowing().IsBeltGlowing().hasCape().setModelName("ride_x_eggs_5"));
+
+    public static final DeferredItem<Item> RIDE_X_EGGS_5_QUADRUPED = ITEMS.register("ride_x_eggs_5_quadruped",
+            () -> new RiderFormChangeItem(new Item.Properties(),"_qilin_frame_quadruped","my_th","my_th_driver_belt_qilin",
+                    new MobEffectInstance(MobEffects.JUMP, 40, 1,true,false),
+                    new MobEffectInstance(MobEffects.MOVEMENT_SPEED, 40, 4,true,false),
+                    new MobEffectInstance(EffectCore.THUNDER_PUNCH, 40, 0,true,false)){
+                public void transformationEffect(ItemStack itemstack, LivingEntity player) {
+                    super.transformationEffect(itemstack, player);
+                    LightningBolt thunder = new LightningBolt(EntityType.LIGHTNING_BOLT, player.level());
+                    thunder.setVisualOnly(true);
+                    thunder.setPos(player.getX(), -1 + player.getY(), player.getZ());
+                    player.level().addFreshEntity(thunder);
+                }
+            }.isGlowing().IsBeltGlowing().changeBeltModel("geo/belts/zeztz_riderbelt.geo.json").hasCape().setModelName("ride_x_eggs_5"));
+
+
+    public static final DeferredItem<Item> RIDE_X_EGGS_5 = ITEMS.register("ride_x_eggs_5",
+            () -> new RiderFormChangeItem(new Item.Properties(),"_qilin_frame","my_th","my_th_driver_belt_qilin",
+                    new MobEffectInstance(MobEffects.JUMP, 40, 0,true,false),
+                    new MobEffectInstance(MobEffects.DAMAGE_RESISTANCE, 40, 0,true,false),
+                    new MobEffectInstance(MobEffects.MOVEMENT_SPEED, 40, 1,true,false),
+                    new MobEffectInstance(EffectCore.THUNDER_PUNCH, 40, 1,true,false)){
+                public void transformationEffect(ItemStack itemstack, LivingEntity player, Double tick) {
+                    super.transformationEffect(itemstack, player, tick);
+                    if (tick == 30d) {
+                        player.level().playSound(null, player.getX(), player.getY(), player.getZ(), SoundEvents.OMINOUS_BOTTLE_DISPOSE, SoundSource.PLAYERS, 1.0F, 1F);
+                        ((ServerLevel) player.level()).sendParticles(ModParticles.MY_TH_GEM_EAGLE_PARTICLES.get(),
+                                player.getX(), player.getY() + 1,
+                                player.getZ(), 100, 0, 0, 0, 1);
+                    }
+                    if (tick == 10d) {
+                        LightningBolt thunder = new LightningBolt(EntityType.LIGHTNING_BOLT, player.level());
+                        thunder.setVisualOnly(true);
+                        thunder.setPos(player.getX(), -1 + player.getY(), player.getZ());
+                        player.level().addFreshEntity(thunder);
+                        ((ServerLevel) player.level()).sendParticles(ModParticles.GOLD_SPARK_PARTICLES.get(),
+                                player.getX(), player.getY() + 1,
+                                player.getZ(), 100, 0, 0, 0, 1);
+                    }
+                }
+            }.isGlowing().IsBeltGlowing().addAlternative(RIDE_X_EGGS_5_RYUZ.get()).addSwitchForm(RIDE_X_EGGS_5_QUADRUPED.get()).changeBeltModel("geo/belts/zeztz_riderbelt.geo.json").hasCape().addToList(com.kelco.kamenridercraft.item.KRCCreativeTabs.MY_TH_TAB_ITEM));
+
 
     public static final DeferredItem<Item> RIDE_X_EGGS_6_JYAO = ITEMS.register("ride_x_eggs_6_jyao",
             () -> new RiderFormChangeItem(new Item.Properties(),"","jyao","my_th_driver_belt_jyao",
@@ -282,7 +344,9 @@ public class MyThRiderItems {
                                 player.getZ(), 100, 0, 0, 0, 1);
                     }
                     if (tick == 10d) {
-                        ((ServerLevel) player.level()).sendParticles(ModParticles.PURPLE_SPARK_PARTICLES.get(), player.getX(), player.getY() + 1, player.getZ(), 100, 0, 0, 0, 1);
+                        ((ServerLevel) player.level()).sendParticles(ModParticles.PURPLE_SPARK_PARTICLES.get(),
+                                player.getX(), player.getY() + 1,
+                                player.getZ(), 100, 0, 0, 0, 1);
                     }
                 }
             }.isGlowing().IsBeltGlowing().addAlternative(RIDE_X_EGGS_8_MUTN.get()).changeBeltModel("geo/belts/zeztz_riderbelt.geo.json").hasCape().addToList(com.kelco.kamenridercraft.item.KRCCreativeTabs.MY_TH_TAB_ITEM));
@@ -351,7 +415,9 @@ public class MyThRiderItems {
                                 player.getZ(), 100, 0, 0, 0, 1);
                     }
                     if (tick == 10d) {
-                        ((ServerLevel) player.level()).sendParticles(ModParticles.RED_SPARK_PARTICLES.get(), player.getX(), player.getY() + 1, player.getZ(), 100, 0, 0, 0, 1);
+                        ((ServerLevel) player.level()).sendParticles(ModParticles.RED_SPARK_PARTICLES.get(),
+                                player.getX(), player.getY() + 1,
+                                player.getZ(), 100, 0, 0, 0, 1);
                     }
                 }
             }.setGlidingPosition("my-th.gliding").isGlowing().IsBeltGlowing().addAlternative(RIDE_X_EGGS_11_VANKEN.get()).changeBeltModel("geo/belts/zeztz_riderbelt.geo.json").hasCape().setSlotOneAbility("flight_boost", 1).addToList(com.kelco.kamenridercraft.item.KRCCreativeTabs.MY_TH_TAB_ITEM));
