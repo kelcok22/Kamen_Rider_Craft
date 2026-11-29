@@ -98,6 +98,14 @@
 				"projection": "rigid",
 				"element_type": "minecraft:single_pool_element"
 			}
+		}, {
+			"weight": 5,
+			"element": {
+				"location": "kamenridercraft:shockerbase/rooms/room_barracks_no_pink",
+				"processors": "minecraft:empty",
+				"projection": "rigid",
+				"element_type": "minecraft:single_pool_element"
+			}
 		}
 	]
 }
