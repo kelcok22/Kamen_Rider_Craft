@@ -753,6 +753,17 @@
 					"scale": 0
 				}
 			}
+		},
+		"big_shoes.modifier": {
+			"animation_length": 0.125,
+			"bones": {
+				"body": {
+					"position": {
+						"0.0": [0, 2.3, 0],
+						"0.125": [0, 2.3, 0]
+					}
+				}
+			}
 		}
 	}
 }
