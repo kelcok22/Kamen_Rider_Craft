@@ -201,7 +201,7 @@ public class RiderDriverItem extends RiderArmorItem {
 
 
     public void giveEffects(LivingEntity rider) {
-        if (isTransformed(rider) && !rider.level().isClientSide()&&(!isTransformingFromBlank(rider.getItemBySlot(EquipmentSlot.FEET),rider))) {
+        if (isTransformed(rider)) {
             for (int n = 0; n < numBaseFormItems; n++) {
                 RiderFormChangeItem form = getFormItem(rider.getItemBySlot(EquipmentSlot.FEET), n + 1, rider.getAttribute(IS_TRANSFORMING).getBaseValue());
                 RiderFormChangeItem formOld = getFormItem(rider.getItemBySlot(EquipmentSlot.FEET), n + 1);
@@ -230,7 +230,7 @@ public class RiderDriverItem extends RiderArmorItem {
                         } else if (effect.getEffect() == MobEffects.NIGHT_VISION) {
                             duration = 305;
                         } else if (effect.getEffect() == EffectCore.SMALL || effect.getEffect() == EffectCore.BIG) {
-                            if(form==formOld)duration = 1;
+                           duration = 1;
                         }
                         if (effect.getEffect() == MobEffects.REGENERATION && rider.hasEffect(MobEffects.REGENERATION)
                                 && rider.getEffect(MobEffects.REGENERATION).getDuration() > 1) {
