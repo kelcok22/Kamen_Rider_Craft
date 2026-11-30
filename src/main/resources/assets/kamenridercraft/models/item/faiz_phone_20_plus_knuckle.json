@@ -7,13 +7,22 @@
 	},
 	"perspectives": {
 		"gui": {
-			"parent": "kamenridercraft:item/faiz_phone_20_plus_knuckle_in_gui"
+			"parent": "minecraft:item/generated",
+			"textures": {
+				"layer0": "kamenridercraft:item/faiz_phone_20_plus_knuckle"
+			}
 		},
 		"ground": {
-			"parent": "kamenridercraft:item/faiz_phone_20_plus_knuckle_in_gui"
+			"parent": "minecraft:item/generated",
+			"textures": {
+				"layer0": "kamenridercraft:item/faiz_phone_20_plus_knuckle"
+			}
 		},
 		"fixed": {
-			"parent": "kamenridercraft:item/faiz_phone_20_plus_knuckle_in_gui"
+			"parent": "minecraft:item/generated",
+			"textures": {
+				"layer0": "kamenridercraft:item/faiz_phone_20_plus_knuckle"
+			}
 		}
 	}
 }

@@ -1,6 +1,31 @@
 {
-    "parent": "item/handheld",
-    "textures": {
-        "layer0": "kamenridercraft:item/ongekibo_rakurai"
+    "parent": "minecraft:builtin/entity",
+    "gui_light": "front",
+    "loader": "neoforge:separate_transforms",
+    "base": {
+        "parent": "kamenridercraft:item/ongekibo_in_hand",
+        "textures": {
+            "layer0": "kamenridercraft:item/ongekibo_rakurai_held"
+        }
+    },
+    "perspectives": {
+        "gui": {
+            "parent": "minecraft:item/generated",
+            "textures": {
+                "layer0": "kamenridercraft:item/ongekibo_rakurai"
+            }
+        },
+        "ground": {
+            "parent": "minecraft:item/generated",
+            "textures": {
+                "layer0": "kamenridercraft:item/ongekibo_rakurai"
+            }
+        },
+        "fixed": {
+            "parent": "minecraft:item/generated",
+            "textures": {
+                "layer0": "kamenridercraft:item/ongekibo_rakurai"
+            }
+        }
     }
 }

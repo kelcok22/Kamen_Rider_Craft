@@ -7,13 +7,22 @@
 	},
 	"perspectives": {
 		"gui": {
-			"parent": "kamenridercraft:item/muez_phone_knuckle_in_gui"
+			"parent": "minecraft:item/generated",
+			"textures": {
+				"layer0": "kamenridercraft:item/muez_phone_knuckle"
+			}
 		},
 		"ground": {
-			"parent": "kamenridercraft:item/muez_phone_knuckle_in_gui"
+			"parent": "minecraft:item/generated",
+			"textures": {
+				"layer0": "kamenridercraft:item/muez_phone_knuckle"
+			}
 		},
 		"fixed": {
-			"parent": "kamenridercraft:item/muez_phone_knuckle_in_gui"
+			"parent": "minecraft:item/generated",
+			"textures": {
+				"layer0": "kamenridercraft:item/muez_phone_knuckle"
+			}
 		}
 	}
 }
