@@ -1,0 +1,27 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"category": "equipment",
+	"group": "ex_aid",
+	"pattern": [
+		"BXB",
+		"XCX",
+		"XKX"
+	],
+	"key": {
+		"X": {
+			"item": "kamenridercraft:bugster_virus_dna"
+		},
+		"C": {
+			"item": "kamenridercraft:blank_gashat"
+		},
+		"B": {
+			"item": "minecraft:iron_ingot"
+		},
+		"K": {
+			"item": "minecraft:copper_ingot"
+		}
+	},
+	"result": {
+		"id": "kamenridercraft:game_scope"
+	}
+}

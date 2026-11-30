@@ -1,0 +1,18 @@
+{
+	"type": "kamenridercraft:game_creator",
+	"primary_input": {
+		"item": "kamenridercraft:humagear_progrisekey"
+	},
+	"optional_input": {
+		"item": "kamenridercraft:proto_mighty_action_x_gashat_origin"
+	},
+	"outputs": [
+		{
+			"result": {
+				"count": 1,
+				"id": "kamenridercraft:president_dan_kuroto_progrisekey"
+			},
+			"weight": 20
+		}
+	]
+}
