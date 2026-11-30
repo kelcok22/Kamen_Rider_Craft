@@ -134,6 +134,28 @@
 					}
 				}
 			]
+		},
+		{
+			"rolls": 1,
+			"entries": [
+				{
+					"type": "minecraft:item",
+					"name": "kamenridercraft:mighty_creator_vrx_gashat",
+					"conditions": [
+						{
+							"condition": "minecraft:entity_properties",
+							"entity": "attacking_player",
+							"predicate": {
+								"slots": {
+									"container.*": {
+										"items": "kamenridercraft:hurricane_ninja_gashat"
+									}
+								}
+							}
+						}
+					]
+				}
+			]
 		}
 	]
 }

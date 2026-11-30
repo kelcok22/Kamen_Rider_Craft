@@ -44,6 +44,31 @@
 					]
 				}
 			]
+		},
+		{
+			"rolls": 1,
+			"entries": [
+				{
+					"type": "minecraft:item",
+					"name": "kamenridercraft:hurricane_ninja_gashat",
+					"conditions": [
+						{
+							"condition": "minecraft:inverted",
+							"term": {
+								"condition": "minecraft:entity_properties",
+								"entity": "attacking_player",
+								"predicate": {
+									"slots": {
+										"container.*": {
+											"items": "kamenridercraft:doctor_mighty_xx_gashat"
+										}
+									}
+								}
+							}
+						}
+					]
+				}
+			]
 		}
 	]
 }
