@@ -4,6 +4,7 @@ import com.kelco.kamenridercraft.KamenRiderCraftCore;
 import com.kelco.kamenridercraft.client.renderer.armor.render_layer.render_layer_info.RenderLayerInfo;
 import com.kelco.kamenridercraft.client.renderer.armor.render_layer.render_layer_info.custom.GaimArmsRenderLayerInfo;
 import com.kelco.kamenridercraft.client.renderer.armor.render_layer.render_layer_info.custom.RocketRenderLayerInfo;
+import com.kelco.kamenridercraft.client.renderer.armor.render_layer.render_layer_info.custom.miniRenderLayerInfo;
 import com.kelco.kamenridercraft.effects.EffectCore;
 import com.kelco.kamenridercraft.entity.mobs.MobsCore;
 import com.kelco.kamenridercraft.item.base_items.*;
@@ -11,6 +12,7 @@ import com.kelco.kamenridercraft.item.heisei_phase_1.DecadeRiderItems;
 import com.kelco.kamenridercraft.item.heisei_phase_2.gaim.*;
 import com.kelco.kamenridercraft.particle.ModParticles;
 import com.kelco.kamenridercraft.util.AnimationUtil;
+import com.kelco.kamenridercraft.world.attribute.KRCAttributes;
 import com.kelco.kamenridercraft.world.inventory.LockseedHolderGuiMenu;
 import io.netty.buffer.Unpooled;
 import net.minecraft.core.component.DataComponents;
@@ -58,7 +60,7 @@ public class GaimRiderItems {
                     .setShowUnder());
 
     public static String[] canUseBasicLockseed = new String[]{"gaim", "baron", "ryugen", "zangetsu", "gridon", "kurokage"
-            , "bravo", "knuckle", "bujin_gaim", "fifteen", "mars", "kamuro", "jam", "kurokage_troopers", "idunn", "duke_sengoku", "baron_black",
+            , "bravo", "knuckle", "bujin_gaim", "fifteen", "mars", "kamuro", "jam", "kurokage_troopers", "idunn", "duke_sengoku", "black_baron",
             "saver", "maja", "proto_gaim", "proto_ryugen", "proto_baron", "proto_gridon", "proto_bravo", "sylphi", "gaim_natsumikan"};
 
 
@@ -66,7 +68,7 @@ public class GaimRiderItems {
             , "tyrant"};
 
     public static String[] canUseLegendLockseed = new String[]{"gaim", "baron", "ryugen", "zangetsu", "gridon", "kurokage"
-            , "bravo", "knuckle", "bujin_gaim", "fifteen", "mars", "kamuro", "jam", "kurokage_troopers", "idunn", "sengoku_duke", "baron_black",
+            , "bravo", "knuckle", "bujin_gaim", "fifteen", "mars", "kamuro", "jam", "kurokage_troopers", "idunn", "sengoku_duke", "black_baron",
             "saver", "maja", "proto_gaim", "proto_ryugen", "proto_baron", "proto_gridon", "proto_bravo", "sylphi", "gaim_natsumikan"
             , "zangetsu_shin", "baron_shin", "ryugen_shin", "duke", "sigurd", "marika", "kurokage_shin", "tyrant"};
 
@@ -221,6 +223,25 @@ public class GaimRiderItems {
                 }
             }.changeSlot(2).setFormDelay(10).setModelName("gaim_logo").useBasicModel());
 
+    public static final DeferredItem<Item> SUIKA_CORE = ITEMS.register("suika_core",
+            () -> new RiderFormChangeItem(new Item.Properties(), "", "gaim", "blank",
+                    new MobEffectInstance(MobEffects.SATURATION, 40, 0, true, false),
+                    new MobEffectInstance(EffectCore.BIG, 40, 0, true, false)){
+                public void SetUnlimitedModels(List<RenderLayerInfo> layerInfo, ItemStack itemStack, LivingEntity rider, EquipmentSlot slot) {
+                    if (!RiderDriverItem.isTransformingFromBlank(itemStack, rider) || RiderDriverItem.isTransformingFromBlank(itemStack, rider) && rider.getAttribute(KRCAttributes.IS_TRANSFORMING).getBaseValue() < 10) {
+                        if (slot == EquipmentSlot.HEAD){
+                            layerInfo.add(new RenderLayerInfo("suika_arms_yoroi_mode", "suika_arms_yoroi_mode"));
+                            layerInfo.add(new miniRenderLayerInfo(((RiderDriverItem) itemStack.getItem()).riderName,((RiderDriverItem) itemStack.getItem()).riderName));
+                        } else if (slot == EquipmentSlot.FEET) {
+                            layerInfo.add(new miniRenderLayerInfo("belts/sengoku_driver_belt_"+((RiderDriverItem) itemStack.getItem()).riderName,null));
+                            layerInfo.add(new RenderLayerInfo("belts/parts/sengoku_driver_suika_arms",null));
+                        }
+                    }
+                }
+
+            }.changeSlot(2).addCompatibilityList(canUseBasicLockseed).setFormDelay(10).setModelName("gaim_logo").useBasicModel());
+
+
     public static final DeferredItem<Item> MATSUBOKKURI_LOCKSEED = ITEMS.register("matsubokkuri_lockseed",
             () -> new RiderFormChangeItem(new Item.Properties(), "matsubokkuri_arms", "gaim", "sengoku_driver_belt",
                     new MobEffectInstance(MobEffects.DIG_SPEED, 40, 0, true, false)) {
@@ -364,7 +385,6 @@ public class GaimRiderItems {
 
     public static final DeferredItem<Item> SUIKA_LOCKSEED = ITEMS.register("suika_lockseed",
             () -> new RiderFormChangeItem(new Item.Properties(), "suika_arms", "gaim", "sengoku_driver_belt",
-                    new MobEffectInstance(EffectCore.BIG, 40, 1, true, false),
                     new MobEffectInstance(MobEffects.JUMP, 40, 3, true, false),
                     new MobEffectInstance(MobEffects.DIG_SLOWDOWN, 40, 1, true, false),
                     new MobEffectInstance(MobEffects.DAMAGE_BOOST, 40, 1, true, false),
@@ -381,7 +401,7 @@ public class GaimRiderItems {
 
                     }
                 }
-            }.setFormDelay(1).addCompatibilityList(canUseBasicLockseed).resetFormToBase().addToList(GAIM_TAB_ITEM));
+            }.setFormDelay(1).addCompatibilityList(canUseBasicLockseed).alsoChange2ndSlot(SUIKA_CORE.get()).addToList(GAIM_TAB_ITEM));
 
     public static final DeferredItem<Item> MANGO_LOCKSEED = ITEMS.register("mango_lockseed",
             () -> new RiderFormChangeItem(new Item.Properties(), "mango_arms", "gaim", "sengoku_driver_belt",
@@ -1848,7 +1868,7 @@ public class GaimRiderItems {
                     .addExtraBaseFormItems(BASIC_IDUNN_CORE).addToList(GAIM_TAB_ITEM).changeRepairItem(HIMAWRI_LOCKSEED.get()));
 
     public static final DeferredItem<Item> BASIC_DUKE_CORE = ITEMS.register("basic_duke_core",
-            () -> new RiderFormChangeItem(new Item.Properties(), "", "duke_sengoku", "sengoku_driver_belt_duke",
+            () -> new RiderFormChangeItem(new Item.Properties(), "", "duke_sengoku", "sengoku_driver_belt_duke_sengoku",
                     new MobEffectInstance(MobEffects.SATURATION, 40, 0, true, false)).changeSlot(2)
                     .setFormDelay(10).setModelName("gaim_logo").useBasicModel());
 

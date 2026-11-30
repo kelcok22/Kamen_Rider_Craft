@@ -35,10 +35,14 @@ public class SengokuDriverItem extends RiderDriverItem {
         double henshin_tick = getHenshinTick(itemstack, rider);
         boolean fly = Objects.requireNonNull(rider.getAttribute(KRCAttributes.WINGS_OUT)).getBaseValue() == 1;
         if (equipmentSlot == EquipmentSlot.FEET) {
-            return "belts/" + getFormItem(itemstack, 2).getBeltTex();
+            if (getFormItem(itemstack, 1,henshin_tick )==ModdedItemCore.BLANK_FORM.asItem()&henshin_tick>10)return "belts/"+extraBaseFormItem.getFirst().getBeltTex();
+            return "belts/" + getFormItem(itemstack, 2,henshin_tick).getBeltTex();
         } else if (isTransformingFromBlank(itemstack, rider) &henshin_tick > 8) {
             return "blank";
         } else if (equipmentSlot == EquipmentSlot.HEAD) {
+            if (getFormItem(itemstack, 2,henshin_tick) == GaimRiderItems.SUIKA_CORE.get()) {
+                return "blank";
+            }
            return riderName + getFormItem(itemstack, 2,henshin_tick).getFormName(fly);
         } else if (equipmentSlot == EquipmentSlot.CHEST)
             if (isTransforming(rider) && !isTransformingFromBlank(itemstack, rider)& henshin_tick> 10) return "blank_arms";
@@ -73,7 +77,7 @@ public class SengokuDriverItem extends RiderDriverItem {
             RiderFormChangeItem formItem = getFormItem(itemStack, 1);
             if (getFormItem(itemStack, 2) == GaimRiderItems.JIMBER_GAIM_CORE.get() && itemStack.getItem() instanceof RiderDriverItem belt)
                 layerInfo.add(new RenderLayerInfo("belts/parts/sengoku_driver_" + belt.baseFormItem.getFormName(false), null));
-            layerInfo.add(new RenderLayerInfo("belts/parts/sengoku_driver_" + formItem.getFormName(false), null));
+           if (getFormItem(itemStack, 2,henshin_tick) != GaimRiderItems.SUIKA_CORE.get()) layerInfo.add(new RenderLayerInfo("belts/parts/sengoku_driver_" + formItem.getFormName(false), null));
         }
     }
 
