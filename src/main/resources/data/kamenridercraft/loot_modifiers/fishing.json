@@ -1,9 +1,10 @@
 {
 	"type": "neoforge:add_table",
+	"priority": 1000,
 	"conditions": [
 		{
 			"condition": "neoforge:loot_table_id",
-			"table": "minecraft:gameplay/fishing/fish"
+			"loot_table_id": "minecraft:gameplay/fishing/fish"
 		}
 	],
 	"table": "kamenridercraft:gameplay/fishing/fish"

@@ -1,5 +1,6 @@
 package com.kelco.kamenridercraft.client.gui.overlays;
 
+import com.kelco.kamenridercraft.item.base_items.NeoBaseBlasterItem;
 import com.kelco.kamenridercraft.item.base_items.RiderDriverItem;
 import com.kelco.kamenridercraft.item.extra_riders.ExtraRiderItems;
 import com.kelco.kamenridercraft.world.attribute.KRCAttributes;
@@ -8,11 +9,15 @@ import net.minecraft.client.DeltaTracker;
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.gui.GuiGraphics;
 import net.minecraft.client.gui.LayeredDraw;
+import net.minecraft.core.component.DataComponents;
 import net.minecraft.resources.ResourceLocation;
+import net.minecraft.world.InteractionHand;
 import net.minecraft.world.entity.EquipmentSlot;
 import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.item.Item;
 import org.jetbrains.annotations.NotNull;
+
+import java.awt.*;
 
 import static com.kelco.kamenridercraft.KamenRiderCraftCore.MOD_ID;
 import static com.kelco.kamenridercraft.abilities.ClientAbilityUtil.clientGetAbility;
@@ -89,12 +94,15 @@ public class AbilityHudOverlay implements LayeredDraw.Layer {
         }
 
         if (shouldShowIcons(player)) {
+//            if (player.getItemInHand(InteractionHand.MAIN_HAND).getItem() instanceof NeoBaseBlasterItem blasterItem) {
+//                guiGraphics.drawString(Minecraft.getInstance().font, String.valueOf(blasterItem.getAmmo()), screenXCenter, screenYCenter, 10);
+//            }
             if (ABILITY_ONE != null && ABILITY_TWO != null) {
-                guiGraphics.blit(ABILITY_HOLDER, ((int) (screenXCenter * 0.2)), (screenYCenter + (int) (screenYCenter * .65) + 10), 0, 0, 18, 18, 18, 18);
-                guiGraphics.blit(ABILITY_ONE, ((int) (screenXCenter * 0.2) + 2), (screenYCenter + (int) (screenYCenter * .65) + 12), 0, 0, 14, 14, 14, 14);
-
                 guiGraphics.blit(ABILITY_HOLDER, ((int) (screenXCenter * 0.2) + 30), (screenYCenter + (int) (screenYCenter * .65) + 10), 0, 0, 18, 18, 18, 18);
-                guiGraphics.blit(ABILITY_TWO, ((int) (screenXCenter * 0.2) + 32), (screenYCenter + (int) (screenYCenter * .65) + 12), 0, 0, 14, 14, 14, 14);
+                guiGraphics.blit(ABILITY_ONE, ((int) (screenXCenter * 0.2) + 32), (screenYCenter + (int) (screenYCenter * .65) + 12), 0, 0, 14, 14, 14, 14);
+
+                guiGraphics.blit(ABILITY_HOLDER, ((int) (screenXCenter * 0.2)), (screenYCenter + (int) (screenYCenter * .65) + 10), 0, 0, 18, 18, 18, 18);
+                guiGraphics.blit(ABILITY_TWO, ((int) (screenXCenter * 0.2) + 2), (screenYCenter + (int) (screenYCenter * .65) + 12), 0, 0, 14, 14, 14, 14);
             } else if (ABILITY_ONE != null || ABILITY_TWO != null) {
                 guiGraphics.blit(ABILITY_HOLDER, ((int) (screenXCenter * 0.2) + 15), (screenYCenter + (int) (screenYCenter * .65) + 10), 0, 0, 18, 18, 18, 18);
                 if (ABILITY_ONE != null) {

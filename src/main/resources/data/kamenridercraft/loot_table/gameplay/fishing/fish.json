@@ -16,22 +16,20 @@
               "unenchanted_chance": 0.2,
               "enchanted_chance": 0.3,
               "enchantment": "minecraft:luck_of_the_sea"
+            },
+            {
+              "condition": "minecraft:location_check",
+              "predicate": {
+                "biomes": [
+                  "minecraft:jungle",
+                  "minecraft:bamboo_jungle",
+                  "minecraft:sparse_jungle",
+                  "minecraft:swamp",
+                  "minecraft:mangrove_swamp"
+                ]
+              }
             }
           ]
-        }
-      ],
-      "conditions": [
-        {
-          "condition": "minecraft:location_check",
-          "predicate": {
-            "biomes": [
-              "minecraft:jungle",
-              "minecraft:bamboo_jungle",
-              "minecraft:sparse_jungle",
-              "minecraft:swamp",
-              "minecraft:mangrove_swamp"
-            ]
-          }
         }
       ]
     },
