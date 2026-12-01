@@ -841,7 +841,7 @@ public class GavvRiderItems {
 			}.isGlowing().addToList(com.kelco.kamenridercraft.item.KRCCreativeTabs.GAVV_TAB_ITEM).useBasicModel());
 
 	public static final DeferredItem<Item> BAKIBAKISTICK_GOCHIZO = ITEMS.register("bakibakistick_gochizo",
-			() -> new RiderFormChangeItem(new Item.Properties(),"bakibaki","bitter_gavv","henshin_belt_bitter_gavv_belt",
+			() -> new RiderFormChangeItem(new Item.Properties(),"_bakibaki_stick","bitter_gavv","henshin_belt_bitter_gavv_belt",
 					new MobEffectInstance(MobEffects.DAMAGE_RESISTANCE, 40, 0,true,false)
 					,new MobEffectInstance(MobEffects.DAMAGE_BOOST, 40, 2,true,false)
 					,new MobEffectInstance(MobEffects.JUMP, 40, 1,true,false)){
@@ -851,7 +851,7 @@ public class GavvRiderItems {
 							player.getX(), player.getY() + 1,
 							player.getZ(), 100, 0, 0, 0, 1);
 				}
-			}.isGlowing().addToList(com.kelco.kamenridercraft.item.KRCCreativeTabs.GAVV_TAB_ITEM).useBasicModel());
+			}.isGlowing().changeModel("bitter_gavv.geo.json").addToList(com.kelco.kamenridercraft.item.KRCCreativeTabs.GAVV_TAB_ITEM).useBasicModel());
 
 	public static final DeferredItem<Item> MARBLEBREACOOKIE_GOCHIZO = ITEMS.register("marble_breacookie_gochizo",
 			() -> new RiderFormChangeItem(new Item.Properties(),"_marblebreacookie","bitter_gavv","henshin_belt_bitter_gavv_belt",
