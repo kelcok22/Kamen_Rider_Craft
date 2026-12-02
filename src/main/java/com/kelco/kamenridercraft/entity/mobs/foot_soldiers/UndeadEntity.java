@@ -13,24 +13,27 @@ import net.minecraft.core.BlockPos;
 import net.minecraft.core.HolderLookup;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.server.level.ServerPlayer;
+import net.minecraft.world.DifficultyInstance;
 import net.minecraft.world.InteractionHand;
 import net.minecraft.world.damagesource.DamageSource;
 import net.minecraft.world.effect.MobEffectInstance;
 import net.minecraft.world.effect.MobEffects;
-import net.minecraft.world.entity.EntityType;
-import net.minecraft.world.entity.EquipmentSlot;
-import net.minecraft.world.entity.Mob;
-import net.minecraft.world.entity.SpawnPlacements;
+import net.minecraft.world.entity.*;
 import net.minecraft.world.entity.ai.attributes.AttributeSupplier;
 import net.minecraft.world.entity.monster.Monster;
 import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.item.ItemStack;
+import net.minecraft.world.item.Items;
 import net.minecraft.world.item.enchantment.Enchantment;
 import net.minecraft.world.item.enchantment.Enchantments;
 import net.minecraft.world.level.Level;
+import net.minecraft.world.level.ServerLevelAccessor;
 import net.neoforged.neoforge.common.damagesource.DamageContainer;
 import org.jetbrains.annotations.NotNull;
+import org.jetbrains.annotations.Nullable;
 
+import java.util.List;
+import java.util.Objects;
 import java.util.Random;
 
 import static com.kelco.kamenridercraft.attachments.AttachmentTypes.MOB_STATE;
@@ -46,77 +49,6 @@ public class UndeadEntity extends BaseHenchmenEntity {
     public UndeadEntity(EntityType<? extends BaseHenchmenEntity> type, Level level) {
         super(type, level);
         NAME = "undead_human";
-        if (getData(MOB_STATE).isEmpty() && !level().isClientSide() && getClass() == UndeadEntity.class) {
-            getAttribute(KRCAttributes.REINFORCEMENT_CHANCE).setBaseValue(12D);
-            setItemSlot(EquipmentSlot.HEAD, new ItemStack(BladeRiderItems.BLADEHELMET.get()));
-            getItemBySlot(EquipmentSlot.HEAD).enchant(enchantmentRegistryLookup.get(Enchantments.UNBREAKING).get(), 255);
-            setItemSlot(EquipmentSlot.CHEST, new ItemStack(BladeRiderItems.BLADECHESTPLATE.get()));
-            getItemBySlot(EquipmentSlot.CHEST).enchant(enchantmentRegistryLookup.get(Enchantments.UNBREAKING).get(), 255);
-            setItemSlot(EquipmentSlot.LEGS, new ItemStack(BladeRiderItems.BLADELEGGINGS.get()));
-            getItemBySlot(EquipmentSlot.LEGS).enchant(enchantmentRegistryLookup.get(Enchantments.UNBREAKING).get(), 255);
-            setItemSlot(EquipmentSlot.FEET, new ItemStack(BladeRiderItems.UNDEAD_BUCKLE.get()));
-            getItemBySlot(EquipmentSlot.FEET).enchant(enchantmentRegistryLookup.get(Enchantments.UNBREAKING).get(), 255);
-
-            setDropChance(EquipmentSlot.HEAD, 0.0f);
-            setDropChance(EquipmentSlot.CHEST, 0.0f);
-            setDropChance(EquipmentSlot.LEGS, 0.0f);
-            setDropChance(EquipmentSlot.FEET, 0.0f);
-
-            switch (getRandom().nextInt(12)) {
-                case 0:
-                    setData(MOB_STATE, "locust");
-                    RiderDriverItem.setFormItem(getItemBySlot(EquipmentSlot.FEET), BladeRiderItems.KICK_LOCUST.get(), 1);
-                    break;
-                case 1:
-                    setData(MOB_STATE, "deer");
-                    RiderDriverItem.setFormItem(getItemBySlot(EquipmentSlot.FEET), BladeRiderItems.THUNDER_DEER.get(), 1);
-                    break;
-                case 2:
-                    setData(MOB_STATE, "jaguar");
-                    RiderDriverItem.setFormItem(getItemBySlot(EquipmentSlot.FEET), BladeRiderItems.MACH_JAGUAR.get(), 1);
-                    setItemInHand(InteractionHand.MAIN_HAND, new ItemStack(BladeRiderItems.JAGUAR_CLAWS.get(), 1));
-                    break;
-                case 3:
-                    setData(MOB_STATE, "pecker");
-                    RiderDriverItem.setFormItem(getItemBySlot(EquipmentSlot.FEET), BladeRiderItems.RAPID_PECKER.get(), 1);
-                    break;
-                case 4:
-                    setData(MOB_STATE, "tortoise");
-                    RiderDriverItem.setFormItem(getItemBySlot(EquipmentSlot.FEET), BladeRiderItems.ROCK_TORTOISE.get(), 1);
-                    break;
-                case 5:
-                    setData(MOB_STATE, "bat");
-                    RiderDriverItem.setFormItem(getItemBySlot(EquipmentSlot.FEET), BladeRiderItems.SCOPE_BAT.get(), 1);
-                    break;
-                case 6:
-                    setData(MOB_STATE, "moth");
-                    RiderDriverItem.setFormItem(getItemBySlot(EquipmentSlot.FEET), BladeRiderItems.REFLECT_MOTH.get(), 1);
-                    break;
-                case 7:
-                    setData(MOB_STATE, "centipede");
-                    RiderDriverItem.setFormItem(getItemBySlot(EquipmentSlot.FEET), BladeRiderItems.SHUFFLE_CENTIPEDE.get(), 1);
-                    break;
-                case 8:
-                    setData(MOB_STATE, "dragonfly");
-                    RiderDriverItem.setFormItem(getItemBySlot(EquipmentSlot.FEET), BladeRiderItems.FLOAT_DRAGONFLY.get(), 1);
-                    setItemInHand(InteractionHand.MAIN_HAND, new ItemStack(BladeRiderItems.DRAGONFLY_SOMERSAULT.get(), 1));
-                    break;
-                case 9:
-                    setData(MOB_STATE, "mole");
-                    RiderDriverItem.setFormItem(getItemBySlot(EquipmentSlot.FEET), BladeRiderItems.SCREW_MOLE.get(), 1);
-                    setItemInHand(InteractionHand.OFF_HAND, new ItemStack(BladeRiderItems.MOLE_SHIELD.get(), 1));
-                    break;
-                case 10:
-                    setData(MOB_STATE, "jellyfish");
-                    RiderDriverItem.setFormItem(getItemBySlot(EquipmentSlot.FEET), BladeRiderItems.GEL_JELLYFISH.get(), 1);
-                    break;
-                case 11:
-                    setData(MOB_STATE, "squid");
-                    RiderDriverItem.setFormItem(getItemBySlot(EquipmentSlot.FEET), BladeRiderItems.SMOG_SQUID.get(), 1);
-                    break;
-            }
-            RiderDriverItem.setUpdateForm(getItemBySlot(EquipmentSlot.FEET));
-        }
     }
 
     public static AttributeSupplier.Builder setAttributes() {
@@ -373,5 +305,197 @@ public class UndeadEntity extends BaseHenchmenEntity {
             summonJoker();
         }
         super.remove(reason);
+    }
+
+    public void reroll() {
+        setItemInHand(InteractionHand.MAIN_HAND, new ItemStack(Items.AIR, 1));
+        setItemInHand(InteractionHand.OFF_HAND, new ItemStack(Items.AIR, 1));
+
+        switch (getRandom().nextInt(12)) {
+            case 0:
+                if (getData(MOB_STATE).equals("locust")) {
+                    reroll();
+                    break;
+                }
+                setData(MOB_STATE, "locust");
+                RiderDriverItem.setFormItem(getItemBySlot(EquipmentSlot.FEET), BladeRiderItems.KICK_LOCUST.get(), 1);
+                break;
+            case 1:
+                if (getData(MOB_STATE).equals("deer")) {
+                    reroll();
+                    break;
+                }
+                setData(MOB_STATE, "deer");
+                RiderDriverItem.setFormItem(getItemBySlot(EquipmentSlot.FEET), BladeRiderItems.THUNDER_DEER.get(), 1);
+                break;
+            case 2:
+                if (getData(MOB_STATE).equals("jaguar")) {
+                    reroll();
+                    break;
+                }
+                setData(MOB_STATE, "jaguar");
+                RiderDriverItem.setFormItem(getItemBySlot(EquipmentSlot.FEET), BladeRiderItems.MACH_JAGUAR.get(), 1);
+                setItemInHand(InteractionHand.MAIN_HAND, new ItemStack(BladeRiderItems.JAGUAR_CLAWS.get(), 1));
+                break;
+            case 3:
+                if (getData(MOB_STATE).equals("pecker")) {
+                    reroll();
+                    break;
+                }
+                setData(MOB_STATE, "pecker");
+                RiderDriverItem.setFormItem(getItemBySlot(EquipmentSlot.FEET), BladeRiderItems.RAPID_PECKER.get(), 1);
+                break;
+            case 4:
+                if (getData(MOB_STATE).equals("tortoise")) {
+                    reroll();
+                    break;
+                }
+                setData(MOB_STATE, "tortoise");
+                RiderDriverItem.setFormItem(getItemBySlot(EquipmentSlot.FEET), BladeRiderItems.ROCK_TORTOISE.get(), 1);
+                break;
+            case 5:
+                if (getData(MOB_STATE).equals("bat")) {
+                    reroll();
+                    break;
+                }
+                setData(MOB_STATE, "bat");
+                RiderDriverItem.setFormItem(getItemBySlot(EquipmentSlot.FEET), BladeRiderItems.SCOPE_BAT.get(), 1);
+                break;
+            case 6:
+                if (getData(MOB_STATE).equals("moth")) {
+                    reroll();
+                    break;
+                }
+                setData(MOB_STATE, "moth");
+                RiderDriverItem.setFormItem(getItemBySlot(EquipmentSlot.FEET), BladeRiderItems.REFLECT_MOTH.get(), 1);
+                break;
+            case 7:
+                if (getData(MOB_STATE).equals("centipede")) {
+                    reroll();
+                    break;
+                }
+                setData(MOB_STATE, "centipede");
+                RiderDriverItem.setFormItem(getItemBySlot(EquipmentSlot.FEET), BladeRiderItems.SHUFFLE_CENTIPEDE.get(), 1);
+                break;
+            case 8:
+                if (getData(MOB_STATE).equals("dragonfly")) {
+                    reroll();
+                    break;
+                }
+                setData(MOB_STATE, "dragonfly");
+                RiderDriverItem.setFormItem(getItemBySlot(EquipmentSlot.FEET), BladeRiderItems.FLOAT_DRAGONFLY.get(), 1);
+                setItemInHand(InteractionHand.MAIN_HAND, new ItemStack(BladeRiderItems.DRAGONFLY_SOMERSAULT.get(), 1));
+                break;
+            case 9:
+                if (getData(MOB_STATE).equals("mole")) {
+                    reroll();
+                    break;
+                }
+                setData(MOB_STATE, "mole");
+                RiderDriverItem.setFormItem(getItemBySlot(EquipmentSlot.FEET), BladeRiderItems.SCREW_MOLE.get(), 1);
+                setItemInHand(InteractionHand.OFF_HAND, new ItemStack(BladeRiderItems.MOLE_SHIELD.get(), 1));
+                break;
+            case 10:
+                if (getData(MOB_STATE).equals("jellyfish")) {
+                    reroll();
+                    break;
+                }
+                setData(MOB_STATE, "jellyfish");
+                RiderDriverItem.setFormItem(getItemBySlot(EquipmentSlot.FEET), BladeRiderItems.GEL_JELLYFISH.get(), 1);
+                break;
+            case 11:
+                if (getData(MOB_STATE).equals("squid")) {
+                    reroll();
+                    break;
+                }
+                setData(MOB_STATE, "squid");
+                RiderDriverItem.setFormItem(getItemBySlot(EquipmentSlot.FEET), BladeRiderItems.SMOG_SQUID.get(), 1);
+                break;
+        }
+    }
+
+    @Override
+    public SpawnGroupData finalizeSpawn(ServerLevelAccessor level, DifficultyInstance difficulty, MobSpawnType spawnType, @Nullable SpawnGroupData spawnGroupData) {
+        if (getData(MOB_STATE).isEmpty() && !level().isClientSide() && getClass() == UndeadEntity.class) {
+            getAttribute(KRCAttributes.REINFORCEMENT_CHANCE).setBaseValue(12D);
+            setItemSlot(EquipmentSlot.HEAD, new ItemStack(BladeRiderItems.BLADEHELMET.get()));
+            getItemBySlot(EquipmentSlot.HEAD).enchant(enchantmentRegistryLookup.get(Enchantments.UNBREAKING).get(), 255);
+            setItemSlot(EquipmentSlot.CHEST, new ItemStack(BladeRiderItems.BLADECHESTPLATE.get()));
+            getItemBySlot(EquipmentSlot.CHEST).enchant(enchantmentRegistryLookup.get(Enchantments.UNBREAKING).get(), 255);
+            setItemSlot(EquipmentSlot.LEGS, new ItemStack(BladeRiderItems.BLADELEGGINGS.get()));
+            getItemBySlot(EquipmentSlot.LEGS).enchant(enchantmentRegistryLookup.get(Enchantments.UNBREAKING).get(), 255);
+            setItemSlot(EquipmentSlot.FEET, new ItemStack(BladeRiderItems.UNDEAD_BUCKLE.get()));
+            getItemBySlot(EquipmentSlot.FEET).enchant(enchantmentRegistryLookup.get(Enchantments.UNBREAKING).get(), 255);
+
+            setDropChance(EquipmentSlot.HEAD, 0.0f);
+            setDropChance(EquipmentSlot.CHEST, 0.0f);
+            setDropChance(EquipmentSlot.LEGS, 0.0f);
+            setDropChance(EquipmentSlot.FEET, 0.0f);
+
+            switch (getRandom().nextInt(12)) {
+                case 0:
+                    setData(MOB_STATE, "locust");
+                    RiderDriverItem.setFormItem(getItemBySlot(EquipmentSlot.FEET), BladeRiderItems.KICK_LOCUST.get(), 1);
+                    break;
+                case 1:
+                    setData(MOB_STATE, "deer");
+                    RiderDriverItem.setFormItem(getItemBySlot(EquipmentSlot.FEET), BladeRiderItems.THUNDER_DEER.get(), 1);
+                    break;
+                case 2:
+                    setData(MOB_STATE, "jaguar");
+                    RiderDriverItem.setFormItem(getItemBySlot(EquipmentSlot.FEET), BladeRiderItems.MACH_JAGUAR.get(), 1);
+                    setItemInHand(InteractionHand.MAIN_HAND, new ItemStack(BladeRiderItems.JAGUAR_CLAWS.get(), 1));
+                    break;
+                case 3:
+                    setData(MOB_STATE, "pecker");
+                    RiderDriverItem.setFormItem(getItemBySlot(EquipmentSlot.FEET), BladeRiderItems.RAPID_PECKER.get(), 1);
+                    break;
+                case 4:
+                    setData(MOB_STATE, "tortoise");
+                    RiderDriverItem.setFormItem(getItemBySlot(EquipmentSlot.FEET), BladeRiderItems.ROCK_TORTOISE.get(), 1);
+                    break;
+                case 5:
+                    setData(MOB_STATE, "bat");
+                    RiderDriverItem.setFormItem(getItemBySlot(EquipmentSlot.FEET), BladeRiderItems.SCOPE_BAT.get(), 1);
+                    break;
+                case 6:
+                    setData(MOB_STATE, "moth");
+                    RiderDriverItem.setFormItem(getItemBySlot(EquipmentSlot.FEET), BladeRiderItems.REFLECT_MOTH.get(), 1);
+                    break;
+                case 7:
+                    setData(MOB_STATE, "centipede");
+                    RiderDriverItem.setFormItem(getItemBySlot(EquipmentSlot.FEET), BladeRiderItems.SHUFFLE_CENTIPEDE.get(), 1);
+                    break;
+                case 8:
+                    setData(MOB_STATE, "dragonfly");
+                    RiderDriverItem.setFormItem(getItemBySlot(EquipmentSlot.FEET), BladeRiderItems.FLOAT_DRAGONFLY.get(), 1);
+                    setItemInHand(InteractionHand.MAIN_HAND, new ItemStack(BladeRiderItems.DRAGONFLY_SOMERSAULT.get(), 1));
+                    break;
+                case 9:
+                    setData(MOB_STATE, "mole");
+                    RiderDriverItem.setFormItem(getItemBySlot(EquipmentSlot.FEET), BladeRiderItems.SCREW_MOLE.get(), 1);
+                    setItemInHand(InteractionHand.OFF_HAND, new ItemStack(BladeRiderItems.MOLE_SHIELD.get(), 1));
+                    break;
+                case 10:
+                    setData(MOB_STATE, "jellyfish");
+                    RiderDriverItem.setFormItem(getItemBySlot(EquipmentSlot.FEET), BladeRiderItems.GEL_JELLYFISH.get(), 1);
+                    break;
+                case 11:
+                    setData(MOB_STATE, "squid");
+                    RiderDriverItem.setFormItem(getItemBySlot(EquipmentSlot.FEET), BladeRiderItems.SMOG_SQUID.get(), 1);
+                    break;
+            }
+
+            List<UndeadEntity> nearbyUndeads = this.level().getEntitiesOfClass(UndeadEntity.class, getBoundingBox().inflate(8), Objects::nonNull);
+            for (UndeadEntity undead : nearbyUndeads) {
+                if (undead.getData(MOB_STATE).equals(getData(MOB_STATE))) {
+                    reroll();
+                    break;
+                }
+            }
+
+            RiderDriverItem.setUpdateForm(getItemBySlot(EquipmentSlot.FEET));
+        }
+        return super.finalizeSpawn(level, difficulty, spawnType, spawnGroupData);
     }
 }
