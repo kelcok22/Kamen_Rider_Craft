@@ -4,12 +4,14 @@ package com.kelco.kamenridercraft.item.heisei_phase_1.blade;
 import com.kelco.kamenridercraft.entity.mobs.bosses.AceUndeadEntity;
 import com.kelco.kamenridercraft.item.base_items.BaseItem;
 import net.minecraft.core.BlockPos;
+import net.minecraft.server.level.ServerLevel;
 import net.minecraft.server.level.ServerPlayer;
 import net.minecraft.stats.Stats;
 import net.minecraft.world.InteractionHand;
 import net.minecraft.world.InteractionResultHolder;
 import net.minecraft.world.effect.MobEffectInstance;
 import net.minecraft.world.entity.EntityType;
+import net.minecraft.world.entity.MobSpawnType;
 import net.minecraft.world.entity.SpawnPlacements;
 import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.item.ItemStack;
@@ -31,7 +33,7 @@ public class GoldenSpiderItem extends BaseItem {
 
     @Override
     public @NotNull InteractionResultHolder<ItemStack> use(Level level, Player player, InteractionHand usedHand) {
-        if (player instanceof ServerPlayer serverPlayer && usedHand == InteractionHand.MAIN_HAND) {
+        if (player instanceof ServerPlayer serverPlayer && serverPlayer.level() instanceof ServerLevel serverLevel && usedHand == InteractionHand.MAIN_HAND) {
             AceUndeadEntity undead = ACE_UNDEAD.get().create(level);
             Random rand = new Random();
 
@@ -64,6 +66,7 @@ public class GoldenSpiderItem extends BaseItem {
                     break;
                 }
             }
+            undead.finalizeSpawn(serverLevel, serverLevel.getCurrentDifficultyAt(serverPlayer.blockPosition()), MobSpawnType.MOB_SUMMONED, null);
             undead.setSpider();
 
             if (!serverPlayer.isSpectator() && !serverPlayer.isCreative()) {
