@@ -47,6 +47,7 @@ import net.minecraft.tags.BlockTags;
 import net.minecraft.tags.ItemTags;
 import net.minecraft.tags.TagKey;
 import net.minecraft.world.InteractionHand;
+import net.minecraft.world.damagesource.DamageSources;
 import net.minecraft.world.damagesource.DamageTypes;
 import net.minecraft.world.effect.MobEffectInstance;
 import net.minecraft.world.effect.MobEffects;
@@ -662,7 +663,7 @@ public class ModCommonEvents {
 
 
                     if (event.getEntity().hasEffect(EffectCore.REFLECT)) {
-                        event.getSource().getEntity().hurt(event.getSource(), (event.getOriginalDamage()) * (1 + event.getEntity().getEffect(EffectCore.REFLECT).getAmplifier() + 1));
+                        event.getSource().getEntity().hurt(event.getSource(), (float) (((event.getOriginalDamage() / 2) * (1 + (event.getEntity().getEffect(REFLECT).getAmplifier() + 1) / 0.33)) / 3));
                     }
 
                 } else if (event.getSource().is(DamageTypes.ARROW) || event.getSource().is(DamageTypes.MOB_PROJECTILE)) {
