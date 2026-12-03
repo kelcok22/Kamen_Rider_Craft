@@ -863,7 +863,7 @@ public class GavvRiderItems {
 							player.getX(), player.getY()+1,
 							player.getZ(), 300, 0, 0, 0, 0.2);
 				}
-			}.isGlowing().addToList(com.kelco.kamenridercraft.item.KRCCreativeTabs.GAVV_TAB_ITEM).useBasicModel());
+			}.isGlowing().changeModel("bitter_gavv.geo.json").addToList(com.kelco.kamenridercraft.item.KRCCreativeTabs.GAVV_TAB_ITEM).useBasicModel());
 
 
 	public static final DeferredItem<Item> VROCANSPICY_GOCHIZO = ITEMS.register("vrocanspicy_gochizo",
