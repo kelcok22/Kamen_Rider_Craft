@@ -277,7 +277,7 @@ public class GavvRiderItems {
 					.useBasicModel().addToList(MARSHMALLOW).addToList(com.kelco.kamenridercraft.item.KRCCreativeTabs.GAVV_TAB_ITEM));
 
 	public static final DeferredItem<Item> MARUMALLOW_GOCHIZO = ITEMS.register("marumallow_gochizo",
-			() -> new RiderFormChangeItem(new Item.Properties(),"_fuwamallow","gavv","henshin_belt_gavv_belt_marumallow",
+			() -> new RiderFormChangeItem(new Item.Properties(),"_marumallow","gavv","henshin_belt_gavv_belt_marumallow",
 					new MobEffectInstance(MobEffects.MOVEMENT_SPEED, 40, 0,true,false)
 					,new MobEffectInstance(EffectCore.BIG, 40, 0,true,false)){
 				public void transformationEffect(ItemStack itemstack, LivingEntity player) {
@@ -286,7 +286,7 @@ public class GavvRiderItems {
 							player.getX(), player.getY()+2,
 							player.getZ(), 100, 0, 0, 0, 1);
 				}
-			} .isGlowing().changeModel("gavv_marumallow.geo.json").addToList(MARSHMALLOW,2).addToList(com.kelco.kamenridercraft.item.KRCCreativeTabs.GAVV_TAB_ITEM));
+			} .isGlowing().changeModel("gavv_marumallow.geo.json").changeBeltModel("geo/belts/gavv_marumallow_belt.geo.json").addToList(MARSHMALLOW,2).addToList(com.kelco.kamenridercraft.item.KRCCreativeTabs.GAVV_TAB_ITEM));
 
 	public static final DeferredItem<Item> CHOCODAN_GOCHIZO = ITEMS.register("chocodan_gochizo",
 			() -> new RiderFormChangeItem(new Item.Properties(),"_chocodan","gavv","henshin_belt_gavv_belt_chocodan",
