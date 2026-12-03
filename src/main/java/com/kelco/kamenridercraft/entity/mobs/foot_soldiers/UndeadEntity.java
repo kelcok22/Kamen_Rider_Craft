@@ -240,6 +240,7 @@ public class UndeadEntity extends BaseHenchmenEntity {
                             break;
                         }
                     }
+                    boss.finalizeSpawn((ServerLevelAccessor) level(), level().getCurrentDifficultyAt(blockPosition()), MobSpawnType.MOB_SUMMONED, null);
                     level().addFreshEntity(boss);
                 }
             }
