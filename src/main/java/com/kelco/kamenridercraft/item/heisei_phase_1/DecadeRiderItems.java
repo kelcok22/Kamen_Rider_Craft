@@ -41,6 +41,8 @@ public class DecadeRiderItems {
     public static List<Item> COMPLETE_21_FORMS = new ArrayList<>();
     public static List<Item> COMPLETE_21_WEAPONS = new ArrayList<>();
     public static List<Item> ZEIN_CARDS = new ArrayList<>();
+    public static List<Item> NEED_ITEM_STRONGEST_COMPLETE = new ArrayList<>();
+    public static List<Item> NEED_ITEM_COMPLETE_SHOWA = new ArrayList<>();
 
     public static final DeferredItem<Item> DECADE_LOGO = ITEMS.register("decade_logo",
             () -> new BaseBannerPatternItem(TagKey.create(Registries.BANNER_PATTERN, ResourceLocation.fromNamespaceAndPath(KamenRiderCraftCore.MOD_ID, "pattern_item/decade")), new Item.Properties()).addToList(DECADE_TAB_ITEM));
@@ -90,7 +92,6 @@ public class DecadeRiderItems {
             }.isGlowing().addCompatibilityList(new String[]{"neo_decade"}).changeRiderName("decade").addAlternative(DIEND_GREEN_CARD.get())
                     .IsBeltGlowing().addToList(DECADE_TAB_ITEM));
 
-    public static List<Item> NEED_ITEM_STRONGEST_COMPLETE = new ArrayList<>();
 
     public static final DeferredItem<Item> K_TOUCH_STRONGEST = ITEMS.register("k_touch_strongest",
             () -> new RiderFormChangeItem(new Item.Properties(), "_strongest_complete", "decade", "decadriver_belt_k_touch",
@@ -1118,6 +1119,28 @@ public class DecadeRiderItems {
                 }
             }.isGlowing().addCompatibilityList(BaseDecadeUsers).IsBeltGlowing().changeRiderName("kiva").addToList(DECADE_TAB_ITEM));
 
+    public static final DeferredItem<Item> K_TOUCH_SHOWA = ITEMS.register("k_touch_showa",
+            () -> new RiderFormChangeItem(new Item.Properties(), "_complete_showa", "decade", "decadriver_belt_k_touch",
+                    new MobEffectInstance(MobEffects.NIGHT_VISION, 400, 0, true, false)
+                    , new MobEffectInstance(MobEffects.MOVEMENT_SPEED, 40, 2, true, false)
+                    , new MobEffectInstance(MobEffects.DAMAGE_BOOST, 40, 8, true, false)
+                    , new MobEffectInstance(MobEffects.DAMAGE_RESISTANCE, 40, 3, true, false)
+                    , new MobEffectInstance(MobEffects.REGENERATION, 40, 4, true, false)
+                    , new MobEffectInstance(MobEffects.FIRE_RESISTANCE, 40, 0, true, false)
+                    , new MobEffectInstance(MobEffects.SATURATION, 40, 4, true, false)
+                    , new MobEffectInstance(MobEffects.JUMP, 40, 1, true, false)) {
+                public void transformationEffect(ItemStack itemstack, LivingEntity player) {
+                    super.transformationEffect(itemstack, player);
+                    ((ServerLevel) player.level()).sendParticles(ModParticles.PINK_SPARK_PARTICLES.get(),
+                            player.getX(), player.getY() + 1,
+                            player.getZ(), 50, 0, 0, 0, 1);
+                    ((ServerLevel) player.level()).sendParticles(ModParticles.WHITE_SPARK_PARTICLES.get(),
+                            player.getX(), player.getY() + 1,
+                            player.getZ(), 50, 0, 0, 0, 1);
+                }
+            }.addNeedItemList(NEED_ITEM_COMPLETE_SHOWA).IsBeltGlowing().isGlowing());
+
+
 
     public static final DeferredItem<Item> ICHIGO_CARD = ITEMS.register("ichigo_card",
             () -> new RiderCardItem(new Item.Properties(), "", "decade", "decadriver_belt",
@@ -1130,7 +1153,8 @@ public class DecadeRiderItems {
                             player.getX(), player.getY() + 1,
                             player.getZ(), 100, 0, 0, 0, 1);
                 }
-            }.setSummonBelt((RiderDriverItem) IchigoRiderItems.TYPHOON_ICHIGO.get()).IsBeltGlowing().addCompatibilityList(BaseDecadeUsers).isGlowing().changeRiderName("ichigo").addToList(DECADE_TAB_ITEM));
+            }.setSummonBelt((RiderDriverItem) IchigoRiderItems.TYPHOON_ICHIGO.get()).IsBeltGlowing().addCompatibilityList(BaseDecadeUsers).isGlowing().changeRiderName("ichigo").addAlternative(K_TOUCH_SHOWA.get()).addIncompatibleForm(K_TOUCH.get()).addToList(DECADE_TAB_ITEM).addToList(NEED_ITEM_COMPLETE_SHOWA));
+
 
     public static final DeferredItem<Item> NIGO_CARD = ITEMS.register("nigo_card",
             () -> new RiderCardItem(new Item.Properties(), "", "decade", "decadriver_belt",
@@ -1143,7 +1167,8 @@ public class DecadeRiderItems {
                             player.getX(), player.getY() + 1,
                             player.getZ(), 100, 0, 0, 0, 1);
                 }
-            }.setSummonBelt((RiderDriverItem) IchigoRiderItems.TYPHOON_NIGO.get()).IsBeltGlowing().addCompatibilityList(BaseDecadeUsers).isGlowing().changeRiderName("nigo").addToList(DECADE_TAB_ITEM));
+            }.setSummonBelt((RiderDriverItem) IchigoRiderItems.TYPHOON_NIGO.get()).IsBeltGlowing().addCompatibilityList(BaseDecadeUsers).isGlowing().changeRiderName("nigo").addAlternative(K_TOUCH_SHOWA.get()).addIncompatibleForm(K_TOUCH.get()).addToList(DECADE_TAB_ITEM).addToList(NEED_ITEM_COMPLETE_SHOWA));
+
 
     public static final DeferredItem<Item> V3_CARD = ITEMS.register("v3_card",
             () -> new RiderCardItem(new Item.Properties(), "", "decade", "decadriver_belt",
@@ -1157,7 +1182,7 @@ public class DecadeRiderItems {
                             player.getX(), player.getY() + 1,
                             player.getZ(), 100, 0, 0, 0, 1);
                 }
-            }.setSummonBelt((RiderDriverItem) V3RiderItems.DOUBLE_TYPHOON.get()).IsBeltGlowing().addCompatibilityList(BaseDecadeUsers).isGlowing().changeRiderName("v3").addToList(DECADE_TAB_ITEM));
+            }.setSummonBelt((RiderDriverItem) V3RiderItems.DOUBLE_TYPHOON.get()).IsBeltGlowing().addCompatibilityList(BaseDecadeUsers).isGlowing().changeRiderName("v3").addAlternative(K_TOUCH_SHOWA.get()).addIncompatibleForm(K_TOUCH.get()).addToList(DECADE_TAB_ITEM).addToList(NEED_ITEM_COMPLETE_SHOWA));
 
     public static final DeferredItem<Item> RIDERMAN_CARD = ITEMS.register("riderman_card",
             () -> new RiderCardItem(new Item.Properties(), "", "decade", "decadriver_belt",
@@ -1174,7 +1199,7 @@ public class DecadeRiderItems {
                             player.getX(), player.getY() + 1,
                             player.getZ(), 50, 0, 0, 0, 1);
                 }
-            }.setSummonBelt((RiderDriverItem) V3RiderItems.RIDERMAN_BELT.get()).IsBeltGlowing().addCompatibilityList(BaseDecadeUsers).isGlowing().setShowFace().changeRiderName("riderman").addToList(DECADE_TAB_ITEM));
+            }.setSummonBelt((RiderDriverItem) V3RiderItems.RIDERMAN_BELT.get()).IsBeltGlowing().addCompatibilityList(BaseDecadeUsers).isGlowing().setShowFace().changeRiderName("riderman").addAlternative(K_TOUCH_SHOWA.get()).addIncompatibleForm(K_TOUCH.get()).addToList(DECADE_TAB_ITEM).addToList(NEED_ITEM_COMPLETE_SHOWA));
 
     public static final DeferredItem<Item> X_CARD = ITEMS.register("x_card",
             () -> new RiderCardItem(new Item.Properties(), "", "decade", "decadriver_belt",
@@ -1192,7 +1217,8 @@ public class DecadeRiderItems {
                             player.getZ(), 20, 0, 0, 0, 1);
                 }
             }.setSummonBelt((RiderDriverItem) XRiderItems.RIDOL.get()).addSummonWeapon(XRiderItems.RIDOL_STICK.get())
-                    .IsBeltGlowing().isGlowing().addCompatibilityList(BaseDecadeUsers).changeRiderName("x").addToList(DECADE_TAB_ITEM));
+                    .IsBeltGlowing().isGlowing().addCompatibilityList(BaseDecadeUsers).changeRiderName("x").addAlternative(K_TOUCH_SHOWA.get()).addIncompatibleForm(K_TOUCH.get()).addToList(DECADE_TAB_ITEM).addToList(NEED_ITEM_COMPLETE_SHOWA));
+
 
     public static final DeferredItem<Item> AMAZON_CARD = ITEMS.register("amazon_card",
             () -> new RiderCardItem(new Item.Properties(), "", "decade", "decadriver_belt",
@@ -1207,7 +1233,7 @@ public class DecadeRiderItems {
                             player.getZ(), 100, 0, 0, 0, 1);
                 }
             }.setSummonBelt((RiderDriverItem) AmazonRiderItems.CONDORER.get()).addCompatibilityList(BaseDecadeUsers)
-                    .IsBeltGlowing().isGlowing().changeRiderName("amazon").addToList(DECADE_TAB_ITEM));
+                    .IsBeltGlowing().isGlowing().changeRiderName("amazon").addAlternative(K_TOUCH_SHOWA.get()).addIncompatibleForm(K_TOUCH.get()).addToList(DECADE_TAB_ITEM).addToList(NEED_ITEM_COMPLETE_SHOWA));
 
     public static final DeferredItem<Item> STRONGER_CARD = ITEMS.register("stronger_card",
             () -> new RiderCardItem(new Item.Properties(), "", "decade", "decadriver_belt",
@@ -1225,7 +1251,7 @@ public class DecadeRiderItems {
                             player.getZ(), 100, 0, 0, 0, 1);
                 }
             }.setSummonBelt((RiderDriverItem) StrongerRiderItems.ELECTRER.get()).addCompatibilityList(BaseDecadeUsers)
-                    .IsBeltGlowing().hasCape().isGlowing().changeRiderName("stronger").addToList(DECADE_TAB_ITEM));
+                    .IsBeltGlowing().hasCape().isGlowing().changeRiderName("stronger").addAlternative(K_TOUCH_SHOWA.get()).addIncompatibleForm(K_TOUCH.get()).addToList(DECADE_TAB_ITEM).addToList(NEED_ITEM_COMPLETE_SHOWA));
 
     public static final DeferredItem<Item> SKYRIDER_CARD = ITEMS.register("skyrider_card",
             () -> new RiderCardItem(new Item.Properties(), "", "decade", "decadriver_belt",
@@ -1246,7 +1272,8 @@ public class DecadeRiderItems {
                             player.getZ(), 34, 0, 0, 0, 1);
                 }
             }.setSummonBelt((RiderDriverItem) SkyriderItems.TORNADO.get()).addCompatibilityList(BaseDecadeUsers)
-                    .IsBeltGlowing().hasCape().isGlowing().changeRiderName("skyrider").addToList(DECADE_TAB_ITEM));
+                    .IsBeltGlowing().hasCape().isGlowing().changeRiderName("skyrider").addAlternative(K_TOUCH_SHOWA.get()).addIncompatibleForm(K_TOUCH.get()).addToList(DECADE_TAB_ITEM).addToList(NEED_ITEM_COMPLETE_SHOWA));
+
 
     public static final DeferredItem<Item> SUPER_1_CARD = ITEMS.register("super_1_card",
             () -> new ZeinRiderCardItem(new Item.Properties(), "", "decade", "decadriver_belt",
@@ -1273,7 +1300,7 @@ public class DecadeRiderItems {
                             player.getZ(), 20, 0, 0, 0, 1);
                 }
             }.setSummonBelt((RiderDriverItem) Super1RiderItems.CYCLODE.get()).addCompatibilityList(BaseDecadeUsers)
-                    .IsBeltGlowing().hasCape().isGlowing().changeRiderName("super_1").addToList(ZEIN_CARDS).addToList(DECADE_TAB_ITEM));
+                    .IsBeltGlowing().hasCape().isGlowing().changeRiderName("super_1").addAlternative(K_TOUCH_SHOWA.get()).addIncompatibleForm(K_TOUCH.get()).addToList(ZEIN_CARDS).addToList(DECADE_TAB_ITEM).addToList(NEED_ITEM_COMPLETE_SHOWA));
 
     public static final DeferredItem<Item> ZX_CARD = ITEMS.register("zx_card",
             () -> new RiderCardItem(new Item.Properties(), "", "decade", "decadriver_belt",

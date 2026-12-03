@@ -33,7 +33,8 @@ public class DecadriverItem extends RiderDriverItem {
     public String getText(ItemStack itemstack, EquipmentSlot equipmentSlot, LivingEntity livingEntity, String riderName) {
         if (equipmentSlot == EquipmentSlot.FEET && itemstack.getItem() == DecadeRiderItems.DECADRIVER.get()) {
             if ((getFormItem(itemstack, 1) == DecadeRiderItems.K_TOUCH.get()
-                    || getFormItem(itemstack, 1) == DecadeRiderItems.K_TOUCH_STRONGEST.get())
+                    || getFormItem(itemstack, 1) == DecadeRiderItems.K_TOUCH_STRONGEST.get()
+                    || getFormItem(itemstack, 1) == DecadeRiderItems.K_TOUCH_SHOWA.get())
                     && ((livingEntity.isHolding(DecadeRiderItems.K_TOUCH.get()))))
                 return "belts/decadriver_belt_k_touch_empty";
         }
