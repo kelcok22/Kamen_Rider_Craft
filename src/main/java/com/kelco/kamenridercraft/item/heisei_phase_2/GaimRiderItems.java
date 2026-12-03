@@ -767,7 +767,7 @@ public class GaimRiderItems {
 
                     }
                 }
-            }.setFormDelay(1).resetFormToBase().alsoChange2ndSlot(GAIM_CORE_KIWAMI.asItem()).addNeedForm(KACHIDOKI_LOCKSEED.get(), 1).addToList(GAIM_TAB_ITEM).addToList(DecadeRiderItems.COMPLETE_21_FORMS));
+            }.setFormDelay(1).hasCape().resetFormToBase().alsoChange2ndSlot(GAIM_CORE_KIWAMI.asItem()).addNeedForm(KACHIDOKI_LOCKSEED.get(), 1).addToList(GAIM_TAB_ITEM).addToList(DecadeRiderItems.COMPLETE_21_FORMS));
 
     public static final DeferredItem<Item> LORD_BARON = ITEMS.register("lord_baron",
             () -> new RiderFormChangeItem(new Item.Properties().rarity(Rarity.RARE), "lord_baron_arms", "baron", "blank",
