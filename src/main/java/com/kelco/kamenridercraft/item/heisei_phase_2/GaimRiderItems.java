@@ -764,7 +764,6 @@ public class GaimRiderItems {
                         ((ServerLevel) player.level()).sendParticles(ModParticles.WHITE_SPARK_PARTICLES.get(),
                                 player.getX(), player.getY() + 1,
                                 player.getZ(), 100, 0, 0, 0, 1);
-
                     }
                 }
             }.setFormDelay(1).hasCape().resetFormToBase().alsoChange2ndSlot(GAIM_CORE_KIWAMI.asItem()).addNeedForm(KACHIDOKI_LOCKSEED.get(), 1).addToList(GAIM_TAB_ITEM).addToList(DecadeRiderItems.COMPLETE_21_FORMS));
@@ -1037,7 +1036,7 @@ public class GaimRiderItems {
 
                     }
                 }
-            }.setFormDelay(1).addCompatibilityList(canUseBasicLockseed).resetFormToBase().addToList(GAIM_TAB_ITEM));
+            }.setFormDelay(1).hasCape().addCompatibilityList(canUseBasicLockseed).resetFormToBase().addToList(GAIM_TAB_ITEM));
 
     public static final DeferredItem<Item> KABI_ORANGE_LOCKSEED = ITEMS.register("kabi_orange_lockseed",
             () -> new RiderFormChangeItem(new Item.Properties(), "kabi_orange_arms", "gaim", "sengoku_driver_belt",
