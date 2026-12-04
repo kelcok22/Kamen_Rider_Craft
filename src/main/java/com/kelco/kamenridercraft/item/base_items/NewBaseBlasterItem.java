@@ -27,7 +27,7 @@ import java.util.List;
 
 public class NewBaseBlasterItem extends BaseItem {
     CompoundTag tag = new CompoundTag();
-    boolean isReloading;
+    public boolean isReloading;
     private int reloadTimePerShot = 5;
     private UseAnim useAnimation = UseAnim.BOW;
     private Item repairItem = ModdedItemCore.RIDER_CIRCUIT.get();
@@ -149,7 +149,8 @@ public class NewBaseBlasterItem extends BaseItem {
     @Override
     public @NotNull InteractionResultHolder<ItemStack> use(Level level, Player player, InteractionHand usedHand) {
         ItemStack itemStack = player.getItemInHand(usedHand);
-        if (!isReloading && usedHand == InteractionHand.MAIN_HAND && tag.getInt("ammo") > 0 && !player.getCooldowns().isOnCooldown(this)) {
+        if (!isReloading && usedHand == InteractionHand.MAIN_HAND && tag.getInt("ammo") > 0
+                && !player.getCooldowns().isOnCooldown(this)) {
             player.startUsingItem(usedHand);
             return InteractionResultHolder.consume(itemStack);
         }
@@ -212,6 +213,9 @@ public class NewBaseBlasterItem extends BaseItem {
                 player.awardStat(Stats.ITEM_USED.get(this));
                 tickCount = 0;
                 tag.putInt("ammo", tag.getInt("ammo") - 1);
+                if (getAmmo(false) == 0) {
+                    isReloading = true;
+                }
                 tickCount = 0;
             }
         }
@@ -219,7 +223,8 @@ public class NewBaseBlasterItem extends BaseItem {
 
 
     public void releaseUsing(@NotNull ItemStack stack, @NotNull Level level, @NotNull LivingEntity livingEntity, int timeLeft) {
-        if (livingEntity instanceof Player player && level instanceof ServerLevel serverlevel) {
+        if (livingEntity instanceof ServerPlayer serverPlayer && level instanceof ServerLevel serverlevel
+                && !serverPlayer.getCooldowns().isOnCooldown(this)) {
             if (requireFullDraw && drawTick < drawTime) {
                 drawTick = 0;
                 return;
@@ -227,12 +232,12 @@ public class NewBaseBlasterItem extends BaseItem {
             if (!requireFullDraw && tag.getInt("ammo") > 0 || drawTick >= drawTime && tag.getInt("ammo") > 0) {
                 fire(livingEntity, livingEntity.getDeltaMovement());
                 if (tag.getInt("ammo") == 0) {
-                    player.getCooldowns().addCooldown(this, reloadTimePerShot);
+                    serverPlayer.getCooldowns().addCooldown(this, reloadTimePerShot);
                     if (!singleFire) {
                         serverlevel.playSound(null, livingEntity.getX(), livingEntity.getY(), livingEntity.getZ(), SoundEvents.CHAIN_BREAK, SoundSource.PLAYERS, 3.0F, 1.0F / (level.getRandom().nextFloat() * 0.4F + 1.2F) + 1 * 0.5F);
                     }
                 } else {
-                    player.getCooldowns().addCooldown(this, firingRate);
+                    serverPlayer.getCooldowns().addCooldown(this, firingRate);
                 }
                 drawTick = 0;
             }
@@ -289,21 +294,9 @@ public class NewBaseBlasterItem extends BaseItem {
 
     @Override
     public void inventoryTick(@NotNull ItemStack stack, @NotNull Level level, @NotNull Entity entity, int slotId, boolean isSelected) {
-        if (!level.isClientSide()) {
-            if (getAmmo(false) < getAmmo(true)) {
-                if (!isReloading && entity instanceof LivingEntity livingEntity && livingEntity.isCrouching()) {
-                    isReloading = true;
-                } else if (getAmmo(false) == 0 && !(entity instanceof ServerPlayer)){
-                    isReloading = true;
-                }
-            }
-            if (isReloading) {
-                if (entity instanceof ServerPlayer serverPlayer && !serverPlayer.getCooldowns().isOnCooldown(this)) {
-                    reload(entity);
-                } else if (!(entity instanceof ServerPlayer)) {
-                    tag.putInt("ammo", tag.getInt("max_ammo"));
-                    isReloading = false;
-                }
+        if (isReloading) {
+            if (entity instanceof ServerPlayer serverPlayer && !serverPlayer.getCooldowns().isOnCooldown(this)) {
+                reload(entity);
             }
         }
         super.inventoryTick(stack, level, entity, slotId, isSelected);

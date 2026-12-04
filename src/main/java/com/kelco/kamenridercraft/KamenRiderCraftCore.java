@@ -826,6 +826,7 @@ public class KamenRiderCraftCore {
             event.register(KeyBindings.INSTANCE.AbilityKeyTwo);
             event.register(KeyBindings.INSTANCE.AbilityModifierKey);
             event.register(KeyBindings.INSTANCE.PoseKey);
+            event.register(KeyBindings.INSTANCE.ReloadKey);
         }
 
 
@@ -923,6 +924,10 @@ public class KamenRiderCraftCore {
             registrar.playToServer(BikeMovePayload.TYPE,
                     BikeMovePayload.STREAM_CODEC,
                     ServerPayloadHandler::handleBikeMove);
+
+            registrar.playToServer(ReloadPayload.TYPE,
+                    ReloadPayload.STREAM_CODEC,
+                    ServerPayloadHandler::handleReload);
         }
     }
 }

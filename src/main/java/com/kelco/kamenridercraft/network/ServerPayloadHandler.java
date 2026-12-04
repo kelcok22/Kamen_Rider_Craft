@@ -4,6 +4,7 @@ import com.kelco.kamenridercraft.abilities.AbilityUtil;
 import com.kelco.kamenridercraft.entity.mobs.summons.CompleteSummonEntity;
 import com.kelco.kamenridercraft.entity.mobs.summons.LegendarySummonEntity;
 import com.kelco.kamenridercraft.entity.vehicles.baseBikeEntity;
+import com.kelco.kamenridercraft.item.base_items.NewBaseBlasterItem;
 import com.kelco.kamenridercraft.item.base_items.RiderDriverItem;
 import com.kelco.kamenridercraft.network.payload.*;
 import com.kelco.kamenridercraft.world.attribute.KRCAttributes;
@@ -43,6 +44,13 @@ public class ServerPayloadHandler {
                 }
                 PacketDistributor.sendToAllPlayers(new StartPosePayload("", rider.getStringUUID()));
             }
+        }
+    }
+
+    public static void handleReload(final ReloadPayload data, final IPayloadContext context) {
+        if (context.player().getItemInHand(InteractionHand.MAIN_HAND).getItem() instanceof NewBaseBlasterItem baseBlasterItem
+                && baseBlasterItem.getAmmo(false) < baseBlasterItem.getAmmo(true)) {
+            baseBlasterItem.isReloading = true;
         }
     }
 

@@ -46,6 +46,13 @@ public class KeyBindings {
             InputConstants.getKey(InputConstants.KEY_G, -1),
             CATEGORY
     );
+
+    public final KeyMapping ReloadKey = new KeyMapping(
+            "key." + KamenRiderCraftCore.MOD_ID + ".reload",
+            KeyConflictContext.IN_GAME,
+            InputConstants.getKey(InputConstants.KEY_R, -1),
+            CATEGORY
+    );
 }
 
 

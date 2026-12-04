@@ -1,15 +1,18 @@
 package com.kelco.kamenridercraft;
 
 import com.kelco.kamenridercraft.client.KeyBindings;
+import com.kelco.kamenridercraft.item.base_items.NewBaseBlasterItem;
 import com.kelco.kamenridercraft.network.payload.AbilityKeyPayload;
 import com.kelco.kamenridercraft.network.payload.BeltKeyPayload;
 import com.kelco.kamenridercraft.network.payload.PoseKeyPayload;
+import com.kelco.kamenridercraft.network.payload.ReloadPayload;
 import com.kelco.kamenridercraft.world.attribute.KRCAttributes;
 import com.zigythebird.playeranim.animation.PlayerAnimationController;
 import com.zigythebird.playeranim.api.PlayerAnimationFactory;
 import com.zigythebird.playeranimcore.enums.PlayState;
 import net.minecraft.client.Minecraft;
 import net.minecraft.resources.ResourceLocation;
+import net.minecraft.world.InteractionHand;
 import net.minecraft.world.entity.ai.attributes.AttributeInstance;
 import net.minecraft.world.entity.player.Player;
 import net.neoforged.api.distmarker.Dist;
@@ -100,8 +103,14 @@ public class KamenRiderCraftClientCore {
                     }
                 }
             }
-            if (KeyBindings.INSTANCE.PoseKey.consumeClick())
+            if (KeyBindings.INSTANCE.PoseKey.consumeClick()) {
                 PacketDistributor.sendToServer(new PoseKeyPayload(0));
+            }
+            if (KeyBindings.INSTANCE.ReloadKey.consumeClick()
+                    && player.getItemInHand(InteractionHand.MAIN_HAND).getItem() instanceof NewBaseBlasterItem baseBlasterItem
+                    && baseBlasterItem.getAmmo(false) < baseBlasterItem.getAmmo(true)) {
+                PacketDistributor.sendToServer(new ReloadPayload(0));
+            }
         }
     }
 
