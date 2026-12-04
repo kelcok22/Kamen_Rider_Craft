@@ -35,7 +35,6 @@ public class NewBaseBlasterItem extends BaseItem {
     private Item repairItem = ModdedItemCore.RIDER_CIRCUIT.get();
     private boolean singleFire = false;
     private int maxAmmo;
-    private boolean initialized;
 
     private float projDamage = 6;
     private int explosionPower = 0;
@@ -295,24 +294,13 @@ public class NewBaseBlasterItem extends BaseItem {
 
     @Override
     public void inventoryTick(@NotNull ItemStack stack, @NotNull Level level, @NotNull Entity entity, int slotId, boolean isSelected) {
-        if (!initialized) {
-            if (stack.has(DataComponents.CUSTOM_DATA)) {
-                if (stack.get(DataComponents.CUSTOM_DATA).getUnsafe().get("max_ammo") == null) {
-                    Consumer<CompoundTag> data = change -> {
-                        change.putInt("ammo", maxAmmo);
-                        change.putInt("max_ammo", maxAmmo);
-                    };
-                    CustomData.update(DataComponents.CUSTOM_DATA, stack, data);
-                }
-            } else {
-                stack.set(DataComponents.CUSTOM_DATA, CustomData.EMPTY);
-                Consumer<CompoundTag> data = change -> {
-                    change.putInt("ammo", maxAmmo);
-                    change.putInt("max_ammo", maxAmmo);
-                };
-                CustomData.update(DataComponents.CUSTOM_DATA, stack, data);
-            }
-            initialized = true;
+        if (!stack.has(DataComponents.CUSTOM_DATA)) {
+            stack.set(DataComponents.CUSTOM_DATA, CustomData.EMPTY);
+            Consumer<CompoundTag> data = change -> {
+                change.putInt("ammo", maxAmmo);
+                change.putInt("max_ammo", maxAmmo);
+            };
+            CustomData.update(DataComponents.CUSTOM_DATA, stack, data);
         }
         if (isReloading) {
             if (entity instanceof ServerPlayer serverPlayer && !serverPlayer.getCooldowns().isOnCooldown(this)) {
