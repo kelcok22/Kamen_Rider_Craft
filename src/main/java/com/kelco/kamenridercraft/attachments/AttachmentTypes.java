@@ -1,12 +1,13 @@
 package com.kelco.kamenridercraft.attachments;
 
 import com.mojang.serialization.Codec;
-import net.minecraft.network.FriendlyByteBuf;
 import net.minecraft.network.codec.ByteBufCodecs;
 import net.neoforged.neoforge.attachment.AttachmentType;
 import net.neoforged.neoforge.registries.DeferredRegister;
 import net.neoforged.neoforge.registries.NeoForgeRegistries;
 
+import java.util.ArrayList;
+import java.util.List;
 import java.util.function.Supplier;
 
 import static com.kelco.kamenridercraft.KamenRiderCraftCore.MOD_ID;
@@ -16,6 +17,11 @@ public class AttachmentTypes {
 
     public static final Supplier<AttachmentType<Boolean>> IS_POSING = REGISTRY.register(
             "is_posing", () -> AttachmentType.builder(() -> false).serialize(Codec.BOOL).sync(ByteBufCodecs.BOOL).build()
+    );
+
+    public static final Supplier<AttachmentType<List<String>>> RENDER_LAYERS = REGISTRY.register(
+            "render_layers", () -> AttachmentType.<List<String>>builder(() -> new ArrayList<>())
+                    .serialize(Codec.STRING.listOf()).sync(ByteBufCodecs.fromCodec(Codec.STRING.listOf())).build()
     );
 
     public static final Supplier<AttachmentType<Integer>> POSE_COOLDOWN = REGISTRY.register(
