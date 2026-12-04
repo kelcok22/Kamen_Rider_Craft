@@ -1,0 +1,106 @@
+{
+	"type": "kamenridercraft:hiden_3d_printer",
+	"primary_input": {
+		"item": "kamenridercraft:blank_progrisekey"
+	},
+	"outputs": [
+		{
+			"result": {
+				"count": 1,
+				"id": "kamenridercraft:rising_hopper_progrisekey"
+			},
+			"weight": 20
+		},
+		{
+			"result": {
+				"count": 1,
+				"id": "kamenridercraft:biting_shark_progrisekey"
+			},
+			"weight": 15
+		},
+		{
+			"result": {
+				"count": 1,
+				"id": "kamenridercraft:flaming_tiger_progrisekey"
+			},
+			"weight": 15
+		},
+		{
+			"result": {
+				"count": 1,
+				"id": "kamenridercraft:freezing_bear_progrisekey"
+			},
+			"weight": 15
+		},
+		{
+			"result": {
+				"count": 1,
+				"id": "kamenridercraft:sparking_giraffe_progrisekey"
+			},
+			"weight": 10
+		},
+		{
+			"result": {
+				"count": 1,
+				"id": "kamenridercraft:amazing_hercules_progrisekey"
+			},
+			"weight": 10
+		},
+		{
+			"result": {
+				"count": 1,
+				"id": "kamenridercraft:exciting_stag_progrisekey"
+			},
+			"weight": 10
+		},
+		{
+			"result": {
+				"count": 1,
+				"id": "kamenridercraft:trapping_spider_progrisekey"
+			},
+			"weight": 10
+		},
+		{
+			"result": {
+				"count": 1,
+				"id": "kamenridercraft:hopping_kangaroo_progrisekey"
+			},
+			"weight": 10
+		},
+		{
+			"result": {
+				"count": 1,
+				"id": "kamenridercraft:shooting_wolf_progrisekey"
+			},
+			"weight": 15
+		},
+		{
+			"result": {
+				"count": 1,
+				"id": "kamenridercraft:punching_kong_progrisekey"
+			},
+			"weight": 15
+		},
+		{
+			"result": {
+				"count": 1,
+				"id": "kamenridercraft:rushing_cheetah_progrisekey"
+			},
+			"weight": 15
+		},
+		{
+			"result": {
+				"count": 1,
+				"id": "kamenridercraft:lightning_hornet_progrisekey"
+			},
+			"weight": 15
+		},
+		{
+			"result": {
+				"count": 1,
+				"id": "kamenridercraft:red_rising_hopper_progrisekey"
+			},
+			"weight": 5
+		}
+	]
+}

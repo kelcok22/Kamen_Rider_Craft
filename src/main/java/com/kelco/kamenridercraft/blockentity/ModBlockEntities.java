@@ -47,6 +47,10 @@ public class ModBlockEntities {
             BLOCK_ENTITIES.register("astroswitch_programmer_be", () -> BlockEntityType.Builder.of(
                     AstroswitchProgrammerEntity::new, RiderBlocks.ASTROSWITCH_PROGRAMMER.get()).build(null));
 
+    public static final Supplier<BlockEntityType<Hiden3dPrinterEntity>> HIDEN_3D_PRINTER_BE =
+            BLOCK_ENTITIES.register("hiden_3d_printer_be", () -> BlockEntityType.Builder.of(
+                    Hiden3dPrinterEntity::new, RiderBlocks.HIDEN_3D_PRINTER.get()).build(null));
+
     public static final Supplier<BlockEntityType<PandoraPanelBlockEntity>> PANDORA_PANEL_BE =
             BLOCK_ENTITIES.register("pandora_panel_be", () -> BlockEntityType.Builder.of(
                     PandoraPanelBlockEntity::new, RiderBlocks.PANDORA_PANEL_BLOCK.get()).build(null));
