@@ -299,7 +299,6 @@ public class NewBaseBlasterItem extends BaseItem {
             }
             if (isReloading) {
                 if (entity instanceof ServerPlayer serverPlayer && !serverPlayer.getCooldowns().isOnCooldown(this)) {
-                    serverPlayer.getCooldowns().addCooldown(this, reloadTimePerShot);
                     reload(entity);
                 } else if (!(entity instanceof ServerPlayer)) {
                     tag.putInt("ammo", tag.getInt("max_ammo"));
@@ -322,6 +321,9 @@ public class NewBaseBlasterItem extends BaseItem {
         if (tag.getInt("ammo") < tag.getInt("max_ammo")) {
             tag.putInt("ammo", tag.getInt("ammo") + 1);
             entity.level().playSound(null, entity.getX(), entity.getY(), entity.getZ(), SoundEvents.TRIDENT_HIT, SoundSource.PLAYERS, 1.0F, 1F);
+            if (entity instanceof ServerPlayer serverPlayer) {
+                serverPlayer.getCooldowns().addCooldown(this, reloadTimePerShot);
+            }
         } else {
             entity.level().playSound(null, entity.getX(), entity.getY(), entity.getZ(), SoundEvents.TRIDENT_RETURN, SoundSource.PLAYERS, 1.0F, 1F);
             isReloading = false;
