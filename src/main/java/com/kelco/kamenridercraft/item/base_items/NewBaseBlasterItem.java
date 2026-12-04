@@ -432,7 +432,7 @@ public class NewBaseBlasterItem extends BaseItem {
 
     @Override
     public void appendHoverText(ItemStack itemStack, TooltipContext tooltipContext, List<Component> tooltipComponents, TooltipFlag tooltipFlag) {
-        tooltipComponents.add(Component.literal("Damage: " + projDamage));
+        tooltipComponents.add(Component.literal("Projectile Damage: " + projDamage));
         super.appendHoverText(itemStack, tooltipContext, tooltipComponents, tooltipFlag);
     }
 }
