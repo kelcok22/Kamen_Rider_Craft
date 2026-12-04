@@ -107,9 +107,9 @@ public class KamenRiderCraftClientCore {
                 PacketDistributor.sendToServer(new PoseKeyPayload(0));
             }
             if (KeyBindings.INSTANCE.ReloadKey.consumeClick()) {
-                boolean canPress = player.getItemInHand(InteractionHand.MAIN_HAND).getItem() instanceof NewBaseBlasterItem baseBlasterItem
+                boolean canPress = player.getItemInHand(InteractionHand.MAIN_HAND).getItem() instanceof NewBaseBlasterItem baseBlasterItem && !baseBlasterItem.getReloading(player.getItemInHand(InteractionHand.MAIN_HAND))
                         && baseBlasterItem.getAmmo(false, player.getItemInHand(InteractionHand.MAIN_HAND)) < baseBlasterItem.getAmmo(true, player.getItemInHand(InteractionHand.MAIN_HAND));
-                if (player.getItemInHand(InteractionHand.OFF_HAND).getItem() instanceof NewBaseBlasterItem baseBlasterItem
+                if (player.getItemInHand(InteractionHand.OFF_HAND).getItem() instanceof NewBaseBlasterItem baseBlasterItem && !baseBlasterItem.getReloading(player.getItemInHand(InteractionHand.OFF_HAND))
                         && baseBlasterItem.getAmmo(false, player.getItemInHand(InteractionHand.OFF_HAND)) < baseBlasterItem.getAmmo(true, player.getItemInHand(InteractionHand.OFF_HAND))) {
                     canPress = true;
                 }

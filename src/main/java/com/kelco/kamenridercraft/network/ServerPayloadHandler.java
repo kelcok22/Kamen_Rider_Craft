@@ -48,13 +48,13 @@ public class ServerPayloadHandler {
     }
 
     public static void handleReload(final ReloadPayload data, final IPayloadContext context) {
-        if (context.player().getItemInHand(InteractionHand.OFF_HAND).getItem() instanceof NewBaseBlasterItem baseBlasterItem
-                && baseBlasterItem.getAmmo(false, context.player().getItemInHand(InteractionHand.OFF_HAND)) < baseBlasterItem.getAmmo(true, context.player().getItemInHand(InteractionHand.OFF_HAND))) {
-            baseBlasterItem.isReloading = true;
-        }
-        if (context.player().getItemInHand(InteractionHand.MAIN_HAND).getItem() instanceof NewBaseBlasterItem baseBlasterItem
+        if (context.player().getItemInHand(InteractionHand.MAIN_HAND).getItem() instanceof NewBaseBlasterItem baseBlasterItem && !baseBlasterItem.getReloading(context.player().getItemInHand(InteractionHand.MAIN_HAND))
                 && baseBlasterItem.getAmmo(false, context.player().getItemInHand(InteractionHand.MAIN_HAND)) < baseBlasterItem.getAmmo(true, context.player().getItemInHand(InteractionHand.MAIN_HAND))) {
-            baseBlasterItem.isReloading = true;
+            baseBlasterItem.setReloading(true, context.player().getItemInHand(InteractionHand.MAIN_HAND));
+        }
+        if (context.player().getItemInHand(InteractionHand.OFF_HAND).getItem() instanceof NewBaseBlasterItem baseBlasterItem && !baseBlasterItem.getReloading(context.player().getItemInHand(InteractionHand.OFF_HAND))
+                && baseBlasterItem.getAmmo(false, context.player().getItemInHand(InteractionHand.OFF_HAND)) < baseBlasterItem.getAmmo(true, context.player().getItemInHand(InteractionHand.OFF_HAND))) {
+            baseBlasterItem.setReloading(true, context.player().getItemInHand(InteractionHand.OFF_HAND));
         }
     }
 

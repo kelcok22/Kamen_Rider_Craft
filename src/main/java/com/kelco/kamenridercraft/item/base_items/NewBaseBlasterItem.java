@@ -29,12 +29,11 @@ import java.util.List;
 import java.util.function.Consumer;
 
 public class NewBaseBlasterItem extends BaseItem {
-    public boolean isReloading;
     private int reloadTimePerShot = 5;
     private final UseAnim useAnimation = UseAnim.BOW;
     private Item repairItem = ModdedItemCore.RIDER_CIRCUIT.get();
     private boolean singleFire = false;
-    private int maxAmmo;
+    private int maxAmmo = 6;
 
     private float projDamage = 6;
     private int explosionPower = 0;
@@ -149,7 +148,7 @@ public class NewBaseBlasterItem extends BaseItem {
     @Override
     public @NotNull InteractionResultHolder<ItemStack> use(Level level, Player player, InteractionHand usedHand) {
         ItemStack itemStack = player.getItemInHand(usedHand);
-        if (!isReloading && getAmmo(false, itemStack) > 0
+        if (!getReloading(player.getItemInHand(usedHand)) && getAmmo(false, itemStack) > 0
                 && !player.getCooldowns().isOnCooldown(this)) {
             player.startUsingItem(usedHand);
             return InteractionResultHolder.consume(itemStack);
@@ -214,7 +213,7 @@ public class NewBaseBlasterItem extends BaseItem {
                 setAmmo(getAmmo(false, serverPlayer.getUseItem()) - 1, serverPlayer.getUseItem());
                 serverPlayer.getCooldowns().addCooldown(this, firingRate);
                 if (getAmmo(false, serverPlayer.getUseItem()) == 0) {
-                    isReloading = true;
+                    setReloading(true, serverPlayer.getUseItem());
                 }
                 tickCount = 0;
             }
@@ -293,21 +292,29 @@ public class NewBaseBlasterItem extends BaseItem {
     }
 
     @Override
-    public void inventoryTick(@NotNull ItemStack stack, @NotNull Level level, @NotNull Entity entity, int slotId, boolean isSelected) {
-        if (!stack.has(DataComponents.CUSTOM_DATA)) {
-            stack.set(DataComponents.CUSTOM_DATA, CustomData.EMPTY);
+    public void inventoryTick(@NotNull ItemStack itemStack, @NotNull Level level, @NotNull Entity entity, int slotId, boolean isSelected) {
+        if (!itemStack.has(DataComponents.CUSTOM_DATA)) {
+            itemStack.set(DataComponents.CUSTOM_DATA, CustomData.EMPTY);
             Consumer<CompoundTag> data = change -> {
                 change.putInt("ammo", maxAmmo);
                 change.putInt("max_ammo", maxAmmo);
             };
-            CustomData.update(DataComponents.CUSTOM_DATA, stack, data);
-        }
-        if (isReloading) {
-            if (entity instanceof ServerPlayer serverPlayer && !serverPlayer.getCooldowns().isOnCooldown(this)) {
-                reload(entity, stack);
+            CustomData.update(DataComponents.CUSTOM_DATA, itemStack, data);
+        } else {
+            if (itemStack.get(DataComponents.CUSTOM_DATA).getUnsafe().get("ammo") == null) {
+                Consumer<CompoundTag> data = change -> {
+                    change.putInt("ammo", maxAmmo);
+                    change.putInt("max_ammo", maxAmmo);
+                };
+                CustomData.update(DataComponents.CUSTOM_DATA, itemStack, data);
             }
         }
-        super.inventoryTick(stack, level, entity, slotId, isSelected);
+        if (getReloading(itemStack)) {
+            if (entity instanceof ServerPlayer serverPlayer && !serverPlayer.getCooldowns().isOnCooldown(this)) {
+                reload(entity, itemStack);
+            }
+        }
+        super.inventoryTick(itemStack, level, entity, slotId, isSelected);
     }
 
     public int getAmmo(boolean maxAmmo, ItemStack itemStack) {
@@ -337,6 +344,22 @@ public class NewBaseBlasterItem extends BaseItem {
         }
     }
 
+    public boolean getReloading(ItemStack itemStack) {
+        if (itemStack.has(DataComponents.CUSTOM_DATA)) {
+            return itemStack.get(DataComponents.CUSTOM_DATA).getUnsafe().getBoolean("reloading");
+        }
+        return true;
+    }
+
+    public void setReloading(boolean reloading, ItemStack itemStack) {
+        if (itemStack.has(DataComponents.CUSTOM_DATA)) {
+            Consumer<CompoundTag> data = change -> {
+                change.putBoolean("reloading", reloading);
+            };
+            CustomData.update(DataComponents.CUSTOM_DATA, itemStack, data);
+        }
+    }
+
     public void reload(Entity entity, ItemStack itemStack) {
         if (getAmmo(false, itemStack) < getAmmo(true, itemStack)) {
             setAmmo(getAmmo(false, itemStack) + 1, itemStack);
@@ -346,7 +369,7 @@ public class NewBaseBlasterItem extends BaseItem {
             }
         } else {
             entity.level().playSound(null, entity.getX(), entity.getY(), entity.getZ(), SoundEvents.TRIDENT_RETURN, SoundSource.PLAYERS, 1.0F, 1F);
-            isReloading = false;
+            setReloading(false, itemStack);
         }
     }
 
