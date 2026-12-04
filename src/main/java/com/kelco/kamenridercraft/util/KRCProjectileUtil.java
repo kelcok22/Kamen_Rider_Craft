@@ -2,7 +2,6 @@ package com.kelco.kamenridercraft.util;
 
 import com.kelco.kamenridercraft.effects.EffectCore;
 import com.kelco.kamenridercraft.entity.base_entities.BaseProjectileEntity;
-import com.kelco.kamenridercraft.item.base_items.SuperNeoBaseBlasterItem;
 import net.minecraft.world.entity.LivingEntity;
 import net.minecraft.world.entity.projectile.*;
 import net.minecraft.world.entity.projectile.windcharge.WindCharge;
