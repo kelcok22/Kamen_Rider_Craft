@@ -2,6 +2,7 @@ package com.kelco.kamenridercraft.item.base_items;
 
 import com.kelco.kamenridercraft.item.ModdedItemCore;
 import com.kelco.kamenridercraft.util.KRCProjectileUtil;
+import net.minecraft.core.component.DataComponents;
 import net.minecraft.core.particles.ParticleTypes;
 import net.minecraft.nbt.CompoundTag;
 import net.minecraft.network.chat.Component;
@@ -19,19 +20,22 @@ import net.minecraft.world.item.Item;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.TooltipFlag;
 import net.minecraft.world.item.UseAnim;
+import net.minecraft.world.item.component.CustomData;
 import net.minecraft.world.level.Level;
 import net.minecraft.world.phys.Vec3;
 import org.jetbrains.annotations.NotNull;
 
 import java.util.List;
+import java.util.function.Consumer;
 
 public class NewBaseBlasterItem extends BaseItem {
-    CompoundTag tag = new CompoundTag();
     public boolean isReloading;
     private int reloadTimePerShot = 5;
     private final UseAnim useAnimation = UseAnim.BOW;
     private Item repairItem = ModdedItemCore.RIDER_CIRCUIT.get();
     private boolean singleFire = false;
+    private int maxAmmo;
+    private boolean initialized;
 
     private float projDamage = 6;
     private int explosionPower = 0;
@@ -54,8 +58,6 @@ public class NewBaseBlasterItem extends BaseItem {
 
     public NewBaseBlasterItem(Properties prop) {
         super(prop.durability(1024));
-        tag.putInt("max_ammo", 6);
-        tag.putInt("ammo", 6);
     }
 
     public enum BlasterPreset {
@@ -79,14 +81,14 @@ public class NewBaseBlasterItem extends BaseItem {
                     projDamage = 4;
                     firingRate = 3;
                     reloadTimePerShot = 80;
-                    tag.putInt("max_ammo", 30);
+                    maxAmmo = 30;
                     model = "short_laser";
                     accuracyMod = 2;
                 } else if (preset.equals(BlasterPreset.BURST_BLASTER)) {
                     projDamage = 4;
                     firingRate = 3;
                     reloadTimePerShot = 20;
-                    tag.putInt("max_ammo", 3);
+                    maxAmmo = 3;
                     model = "laser";
                     accuracyMod = 2;
                 } else {
@@ -101,7 +103,7 @@ public class NewBaseBlasterItem extends BaseItem {
                 texture = "rocket";
                 model = "rocket";
                 explosionPower = 5;
-                tag.putInt("max_ammo", 1);
+                maxAmmo = 1;
                 reloadTimePerShot = 100;
                 firingRate = 1;
                 singleFire = true;
@@ -112,7 +114,7 @@ public class NewBaseBlasterItem extends BaseItem {
                 texture = "lightning_ball";
                 model = "effect_ball";
                 projDamage = 6;
-                tag.putInt("max_ammo", 1);
+                maxAmmo = 1;
                 reloadTimePerShot = 100;
                 firingRate = 1;
                 singleFire = true;
@@ -122,7 +124,7 @@ public class NewBaseBlasterItem extends BaseItem {
                 texture = "fire_ball";
                 model = "effect_ball";
                 projDamage = 6;
-                tag.putInt("max_ammo", 1);
+                maxAmmo = 1;
                 reloadTimePerShot = 100;
                 firingRate = 1;
                 singleFire = true;
@@ -142,14 +144,13 @@ public class NewBaseBlasterItem extends BaseItem {
                 projectile = "spectral_arrow";
                 break;
         }
-        tag.putInt("ammo", tag.getInt("max_ammo"));
         return this;
     }
 
     @Override
     public @NotNull InteractionResultHolder<ItemStack> use(Level level, Player player, InteractionHand usedHand) {
         ItemStack itemStack = player.getItemInHand(usedHand);
-        if (!isReloading && tag.getInt("ammo") > 0
+        if (!isReloading && getAmmo(false, itemStack) > 0
                 && !player.getCooldowns().isOnCooldown(this)) {
             player.startUsingItem(usedHand);
             return InteractionResultHolder.consume(itemStack);
@@ -211,9 +212,9 @@ public class NewBaseBlasterItem extends BaseItem {
                 serverPlayer.getUseItem().hurtAndBreak(1, serverPlayer, LivingEntity.getSlotForHand(serverPlayer.getUsedItemHand()));
                 serverPlayer.awardStat(Stats.ITEM_USED.get(this));
                 tickCount = 0;
-                tag.putInt("ammo", tag.getInt("ammo") - 1);
+                setAmmo(getAmmo(false, serverPlayer.getUseItem()) - 1, serverPlayer.getUseItem());
                 serverPlayer.getCooldowns().addCooldown(this, firingRate);
-                if (getAmmo(false) == 0) {
+                if (getAmmo(false, serverPlayer.getUseItem()) == 0) {
                     isReloading = true;
                 }
                 tickCount = 0;
@@ -229,9 +230,9 @@ public class NewBaseBlasterItem extends BaseItem {
                 drawTick = 0;
                 return;
             }
-            if (!requireFullDraw && tag.getInt("ammo") > 0 || drawTick >= drawTime && tag.getInt("ammo") > 0) {
+            if (!requireFullDraw && getAmmo(false, stack) > 0 || drawTick >= drawTime && getAmmo(false, stack) > 0) {
                 fire(livingEntity, livingEntity.getDeltaMovement());
-                if (tag.getInt("ammo") == 0) {
+                if (getAmmo(false, stack) == 0) {
                     serverPlayer.getCooldowns().addCooldown(this, reloadTimePerShot);
                     if (!singleFire) {
                         serverlevel.playSound(null, livingEntity.getX(), livingEntity.getY(), livingEntity.getZ(), SoundEvents.CHAIN_BREAK, SoundSource.PLAYERS, 3.0F, 1.0F / (level.getRandom().nextFloat() * 0.4F + 1.2F) + 1 * 0.5F);
@@ -266,8 +267,8 @@ public class NewBaseBlasterItem extends BaseItem {
             }
             if (!requireFullDraw || drawTick >= drawTime) {
                 if (!singleFire) {
-                    if (tag.getInt("ammo") > 0) {
-                        if (tickCount >= firingRate && tag.getInt("ammo") > 1) {
+                    if (getAmmo(false, stack) > 0) {
+                        if (tickCount >= firingRate && getAmmo(false, stack) > 1) {
                             fire(livingEntity, livingEntity.getDeltaMovement());
                         } else if (tickCount >= firingRate) {
                             livingEntity.releaseUsingItem();
@@ -294,25 +295,63 @@ public class NewBaseBlasterItem extends BaseItem {
 
     @Override
     public void inventoryTick(@NotNull ItemStack stack, @NotNull Level level, @NotNull Entity entity, int slotId, boolean isSelected) {
+        if (!initialized) {
+            if (stack.has(DataComponents.CUSTOM_DATA)) {
+                if (stack.get(DataComponents.CUSTOM_DATA).getUnsafe().get("max_ammo") == null) {
+                    Consumer<CompoundTag> data = change -> {
+                        change.putInt("ammo", maxAmmo);
+                        change.putInt("max_ammo", maxAmmo);
+                    };
+                    CustomData.update(DataComponents.CUSTOM_DATA, stack, data);
+                }
+            } else {
+                stack.set(DataComponents.CUSTOM_DATA, CustomData.EMPTY);
+                Consumer<CompoundTag> data = change -> {
+                    change.putInt("ammo", maxAmmo);
+                    change.putInt("max_ammo", maxAmmo);
+                };
+                CustomData.update(DataComponents.CUSTOM_DATA, stack, data);
+            }
+            initialized = true;
+        }
         if (isReloading) {
             if (entity instanceof ServerPlayer serverPlayer && !serverPlayer.getCooldowns().isOnCooldown(this)) {
-                reload(entity);
+                reload(entity, stack);
             }
         }
         super.inventoryTick(stack, level, entity, slotId, isSelected);
     }
 
-    public int getAmmo(boolean maxAmmo) {
+    public int getAmmo(boolean maxAmmo, ItemStack itemStack) {
         if (maxAmmo) {
-            return tag.getInt("max_ammo");
+            if (itemStack.has(DataComponents.CUSTOM_DATA)) {
+                return itemStack.get(DataComponents.CUSTOM_DATA).getUnsafe().getInt("max_ammo");
+            }
         } else {
-            return tag.getInt("ammo");
+            if (itemStack.has(DataComponents.CUSTOM_DATA)) {
+                return itemStack.get(DataComponents.CUSTOM_DATA).getUnsafe().getInt("ammo");
+            }
+        }
+        return 0;
+    }
+
+    public void setAmmo(int amount, ItemStack itemStack) {
+        if (amount > getAmmo(true, itemStack)) {
+            Consumer<CompoundTag> data = change -> {
+                change.putInt("ammo", getAmmo(true, itemStack));
+            };
+            CustomData.update(DataComponents.CUSTOM_DATA, itemStack, data);
+        } else {
+            Consumer<CompoundTag> data = change -> {
+                change.putInt("ammo", Math.max(amount, 0));
+            };
+            CustomData.update(DataComponents.CUSTOM_DATA, itemStack, data);
         }
     }
 
-    public void reload(Entity entity) {
-        if (tag.getInt("ammo") < tag.getInt("max_ammo")) {
-            tag.putInt("ammo", tag.getInt("ammo") + 1);
+    public void reload(Entity entity, ItemStack itemStack) {
+        if (getAmmo(false, itemStack) < getAmmo(true, itemStack)) {
+            setAmmo(getAmmo(false, itemStack) + 1, itemStack);
             entity.level().playSound(null, entity.getX(), entity.getY(), entity.getZ(), SoundEvents.TRIDENT_HIT, SoundSource.PLAYERS, 1.0F, 1F);
             if (entity instanceof ServerPlayer serverPlayer) {
                 serverPlayer.getCooldowns().addCooldown(this, reloadTimePerShot);
@@ -324,12 +363,7 @@ public class NewBaseBlasterItem extends BaseItem {
     }
 
     public NewBaseBlasterItem setMaxAmmo(int maxAmmo) {
-        tag.putInt("max_ammo", maxAmmo);
-        return this;
-    }
-
-    public NewBaseBlasterItem configureBlaster(int maxAmmo) {
-        tag.putInt("max_ammo", maxAmmo);
+        this.maxAmmo = maxAmmo;
         return this;
     }
 
@@ -356,21 +390,6 @@ public class NewBaseBlasterItem extends BaseItem {
 
     public NewBaseBlasterItem setMeterCost(int cost) {
         meterCost = cost;
-        return this;
-    }
-
-    public NewBaseBlasterItem setAbility(String abilityName) {
-        tag.putString("ability_name", abilityName.toLowerCase());
-        return this;
-    }
-
-    public NewBaseBlasterItem setRequiredRider(String requiredRider) {
-        tag.putString("required_form", requiredRider.toLowerCase());
-        return this;
-    }
-
-    public NewBaseBlasterItem setRequiredForm(String requiredForm) {
-        tag.putString("required_rider", requiredForm.toLowerCase());
         return this;
     }
 
@@ -432,7 +451,7 @@ public class NewBaseBlasterItem extends BaseItem {
 
     @Override
     public void appendHoverText(ItemStack itemStack, TooltipContext tooltipContext, List<Component> tooltipComponents, TooltipFlag tooltipFlag) {
-        tooltipComponents.add(Component.literal("Projectile Damage: " + projDamage));
+        tooltipComponents.add(Component.literal("Base Projectile Damage: " + projDamage));
         super.appendHoverText(itemStack, tooltipContext, tooltipComponents, tooltipFlag);
     }
 }

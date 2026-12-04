@@ -49,11 +49,11 @@ public class ServerPayloadHandler {
 
     public static void handleReload(final ReloadPayload data, final IPayloadContext context) {
         if (context.player().getItemInHand(InteractionHand.OFF_HAND).getItem() instanceof NewBaseBlasterItem baseBlasterItem
-                && baseBlasterItem.getAmmo(false) < baseBlasterItem.getAmmo(true)) {
+                && baseBlasterItem.getAmmo(false, context.player().getItemInHand(InteractionHand.OFF_HAND)) < baseBlasterItem.getAmmo(true, context.player().getItemInHand(InteractionHand.OFF_HAND))) {
             baseBlasterItem.isReloading = true;
         }
         if (context.player().getItemInHand(InteractionHand.MAIN_HAND).getItem() instanceof NewBaseBlasterItem baseBlasterItem
-                && baseBlasterItem.getAmmo(false) < baseBlasterItem.getAmmo(true)) {
+                && baseBlasterItem.getAmmo(false, context.player().getItemInHand(InteractionHand.MAIN_HAND)) < baseBlasterItem.getAmmo(true, context.player().getItemInHand(InteractionHand.MAIN_HAND))) {
             baseBlasterItem.isReloading = true;
         }
     }
