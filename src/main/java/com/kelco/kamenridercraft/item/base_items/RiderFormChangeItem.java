@@ -186,6 +186,7 @@ public class RiderFormChangeItem extends BaseItem {
     public Boolean getShowHead() {
         return setShowHead;
     }
+
     public Boolean getShowFace() {
         return setShowFace;
     }
@@ -325,6 +326,7 @@ public class RiderFormChangeItem extends BaseItem {
         setShowHead = true;
         return this;
     }
+
     public RiderFormChangeItem setShowFace() {
         setShowFace = true;
         return this;
@@ -639,7 +641,6 @@ public class RiderFormChangeItem extends BaseItem {
     }
 
     public Boolean canChange(Player player, RiderDriverItem belt, ItemStack stack) {
-
         if (this == ModdedItemCore.BLANK_FORM.get()) {
             return true;
         }
@@ -649,7 +650,6 @@ public class RiderFormChangeItem extends BaseItem {
         if (this.GetIsAttackForm() && !belt.isTransformed(player)) {
             return false;
         }
-
 
         if (hasIncompatibleForms) {
             for (RiderFormChangeItem incompatibleForm : incompatibleForms) {
@@ -712,7 +712,7 @@ public class RiderFormChangeItem extends BaseItem {
     }
 
     @Override
-    public InteractionResult interactLivingEntity(ItemStack stack, Player player, LivingEntity interactionTarget, InteractionHand usedHand) {
+    public @NotNull InteractionResult interactLivingEntity(ItemStack stack, Player player, LivingEntity interactionTarget, InteractionHand usedHand) {
         if (interactionTarget instanceof RiderSummonEntity summon && summon.canChangeForms() && !summon.hasEffect(EffectCore.FORM_LOCK)) {
             ItemStack BELT = interactionTarget.getItemBySlot(EquipmentSlot.FEET);
 
@@ -774,9 +774,7 @@ public class RiderFormChangeItem extends BaseItem {
 
     @Override
     public @NotNull InteractionResultHolder<ItemStack> use(Level level, Player player, InteractionHand usedHand) {
-
         ItemStack itemStack = player.getItemInHand(usedHand);
-
         ItemStack BELT = player.getItemBySlot(EquipmentSlot.FEET);
 
         if (!level.isClientSide() && !player.hasEffect(EffectCore.FORM_LOCK)) {
@@ -836,7 +834,6 @@ public class RiderFormChangeItem extends BaseItem {
             }
         }
         return InteractionResultHolder.sidedSuccess(itemStack, level.isClientSide());
-
     }
 
     public void OnTransformation(ItemStack itemStack, LivingEntity entity) {

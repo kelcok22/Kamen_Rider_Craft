@@ -7,7 +7,6 @@ import com.kelco.kamenridercraft.effects.EffectCore;
 import com.kelco.kamenridercraft.entity.mobs.foot_soldiers.EnemySummonEntity;
 import com.kelco.kamenridercraft.entity.mobs.summons.BaseSummonEntity;
 import com.kelco.kamenridercraft.item.ModdedItemCore;
-import com.kelco.kamenridercraft.network.payload.EndAnimationPayload;
 import com.kelco.kamenridercraft.world.attribute.KRCAttributes;
 import net.minecraft.ChatFormatting;
 import net.minecraft.core.Holder;
@@ -32,7 +31,6 @@ import net.minecraft.world.item.component.CustomData;
 import net.minecraft.world.item.component.ItemContainerContents;
 import net.minecraft.world.level.Level;
 import net.neoforged.fml.ModList;
-import net.neoforged.neoforge.network.PacketDistributor;
 import net.neoforged.neoforge.registries.DeferredItem;
 import org.jetbrains.annotations.NotNull;
 import org.jetbrains.annotations.Nullable;
@@ -114,7 +112,6 @@ public class RiderDriverItem extends RiderArmorItem {
         GeoItem.registerSyncedAnimatable(this);
     }
 
-
     /**
      * Checks if a {@link LivingEntity} has transformed by equipping this item and its associated armor set.
      *
@@ -143,12 +140,12 @@ public class RiderDriverItem extends RiderArmorItem {
     }
 
     public static Boolean isTransformingFromBlank(ItemStack itemStack, LivingEntity rider) {
-        Double form_time = 30D;
-        if (itemStack.getItem() instanceof RiderDriverItem belt) form_time = belt.getBaseHenshinTick(itemStack,rider);
-        return getFormItem(itemStack, 1, form_time + 1) == ModdedItemCore.BLANK_FORM.asItem()&isTransforming(rider) ;
+        double form_time = 30D;
+        if (itemStack.getItem() instanceof RiderDriverItem belt) form_time = belt.getBaseHenshinTick(itemStack, rider);
+        return getFormItem(itemStack, 1, form_time + 1) == ModdedItemCore.BLANK_FORM.asItem() && isTransforming(rider);
     }
 
-    public double getRenderType(ItemStack stack, double num , LivingEntity rider) {
+    public double getRenderType(ItemStack stack, double num, LivingEntity rider) {
         double form_double = 1;
         RiderFormChangeItem form = getFormItem(stack, 1, num);
         if (form.getShowHead()) {
@@ -166,7 +163,6 @@ public class RiderDriverItem extends RiderArmorItem {
         return form_double;
     }
 
-
     public void beltTick(ItemStack stack, Level level, LivingEntity rider, int slotId) {
         if (stack.has(DataComponents.CUSTOM_DATA)) {
             CompoundTag tag = Objects.requireNonNull(stack.get(DataComponents.CUSTOM_DATA)).getUnsafe();
@@ -180,13 +176,15 @@ public class RiderDriverItem extends RiderArmorItem {
                 tag.putBoolean("Update_form", true);
             }
             if (isTransformed(rider)) {
-                tag.putDouble("render_type", getRenderType(stack, rider.getAttribute(IS_TRANSFORMING).getBaseValue(),rider));
+                tag.putDouble("render_type", getRenderType(stack, rider.getAttribute(IS_TRANSFORMING).getBaseValue(), rider));
             }
             if (!isTransformed(rider)) {
                 tag.putDouble("render_type", 0);
             }
             for (int n = 0; n < numBaseFormItems; n++) {
-                if (getFormItem(stack, n + 1, getFormItem(stack, n + 1).getHenshinTick() + 1) != getFormItem(stack, n + 1) & !isTransforming(rider)) RiderDriverItem.updateOldFormItemSlot(stack, n + 1);
+                if (getFormItem(stack, n + 1, getFormItem(stack, n + 1).getHenshinTick() + 1) != getFormItem(stack, n + 1) &&
+                        !isTransforming(rider))
+                    RiderDriverItem.updateOldFormItemSlot(stack, n + 1);
             }
             if (!rider.level().isClientSide()) {
                 for (int n = 0; n < numBaseFormItems; n++) {
@@ -198,7 +196,6 @@ public class RiderDriverItem extends RiderArmorItem {
             setUpdateForm(stack);
         }
     }
-
 
     public void giveEffects(LivingEntity rider) {
         if (isTransformed(rider)) {
@@ -230,7 +227,7 @@ public class RiderDriverItem extends RiderArmorItem {
                         } else if (effect.getEffect() == MobEffects.NIGHT_VISION) {
                             duration = 305;
                         } else if (effect.getEffect() == EffectCore.SMALL || effect.getEffect() == EffectCore.BIG) {
-                           duration = 1;
+                            duration = 1;
                         }
                         if (effect.getEffect() == MobEffects.REGENERATION && rider.hasEffect(MobEffects.REGENERATION)
                                 && rider.getEffect(MobEffects.REGENERATION).getDuration() > 1) {
@@ -329,7 +326,7 @@ public class RiderDriverItem extends RiderArmorItem {
                 form.putBoolean("Update_form", false);
             };
             CustomData.update(DataComponents.CUSTOM_DATA, itemStack, data);
-            Objects.requireNonNull(rider.getAttribute(IS_TRANSFORMING)).setBaseValue(getBaseHenshinTick(itemStack,rider));
+            Objects.requireNonNull(rider.getAttribute(IS_TRANSFORMING)).setBaseValue(getBaseHenshinTick(itemStack, rider));
             Objects.requireNonNull(rider.getAttribute(KRCAttributes.CAPE_ROT)).setBaseValue(0);
             Objects.requireNonNull(rider.getAttribute(KRCAttributes.WHEEL_ROT)).setBaseValue(0);
             Objects.requireNonNull(rider.getAttribute(KRCAttributes.BALL_ROT)).setBaseValue(0);
@@ -432,7 +429,7 @@ public class RiderDriverItem extends RiderArmorItem {
         return modifiedPositionData;
     }
 
-    public RiderDriverItem setPoseData(LivingEntity rider) {
+    public void setPoseData(LivingEntity rider) {
         if (rider.getItemBySlot(EquipmentSlot.FEET).getItem() instanceof RiderDriverItem driverItem) {
             ItemStack driver = rider.getItemBySlot(EquipmentSlot.FEET);
             if (numBaseFormItems != 0) {
@@ -471,20 +468,18 @@ public class RiderDriverItem extends RiderArmorItem {
                 }
             }
         }
-        return this;
     }
 
-    public RiderDriverItem clearPoseData() {
+    public void clearPoseData() {
         glidingPosition = "";
         flyingPosition = "";
         modifiedPositionData.clear();
-        return this;
     }
 
     public String getText(ItemStack itemStack, EquipmentSlot equipmentSlot, LivingEntity rider, String riderName) {
         double henshin_tick = getHenshinTick(itemStack, rider);
         boolean fly = rider.getAttribute(KRCAttributes.WINGS_OUT).getBaseValue() == 1;
-        boolean sd = rider.getAttribute(KRCAttributes.HEAD_SIZE).getValue() != 1 && getFormItem(itemStack, 1, henshin_tick).getSD() & SD;
+        boolean sd = rider.getAttribute(KRCAttributes.HEAD_SIZE).getValue() != 1 && getFormItem(itemStack, 1, henshin_tick).getSD() && SD;
 
 
         if (equipmentSlot == EquipmentSlot.FEET) {
@@ -516,10 +511,10 @@ public class RiderDriverItem extends RiderArmorItem {
             RiderFormChangeItem form = getFormItem(rider.getItemBySlot(EquipmentSlot.FEET), n + 1, henshin_tick);
             form.SetUnlimitedModels(layerInfo, itemStack, rider, slot);
         }
-        if (henshin_tick>0){
+        if (henshin_tick > 0) {
             for (int n = 0; n < numBaseFormItems; n++) {
                 RiderFormChangeItem form = getFormItem(rider.getItemBySlot(EquipmentSlot.FEET), n + 1);
-                form.SetTransformationUnlimitedModels(layerInfo, itemStack, rider, slot,henshin_tick);
+                form.SetTransformationUnlimitedModels(layerInfo, itemStack, rider, slot, henshin_tick);
             }
         }
         if (slot == EquipmentSlot.FEET) {
@@ -543,8 +538,6 @@ public class RiderDriverItem extends RiderArmorItem {
                 layerInfo.add(new RenderLayerInfo(getUnlimitedTextures(itemStack, rider, this.riderName, n + 1), null));
             }
         }
-
-
     }
 
     public ResourceLocation getBeltModelResource(ItemStack itemStack, RiderArmorItem animatable, EquipmentSlot slot, LivingEntity rider) {
@@ -675,7 +668,7 @@ public class RiderDriverItem extends RiderArmorItem {
         if (!itemStack.has(DataComponents.CUSTOM_DATA)) {
             setUpdateForm(itemStack);
         }
-        if (itemStack.getItem() instanceof RiderDriverItem driver) {
+        if (itemStack.getItem() instanceof RiderDriverItem) {
             Consumer<CompoundTag> data = form -> {
                 form.putString("slot_tex_old" + slot, form.getString("slot_tex" + slot));
             };
@@ -704,13 +697,13 @@ public class RiderDriverItem extends RiderArmorItem {
         if (itemStack.has(DataComponents.CUSTOM_DATA)) {
             CompoundTag tag = Objects.requireNonNull(itemStack.get(DataComponents.CUSTOM_DATA)).getUnsafe();
             if (tag.getBoolean("Update_form")) {
-                transformingTick = getBaseHenshinTick(itemStack,rider);
+                transformingTick = getBaseHenshinTick(itemStack, rider);
             }
         }
         return transformingTick;
     }
 
-    public double getBaseHenshinTick(ItemStack stack, LivingEntity ride){
+    public double getBaseHenshinTick(ItemStack stack, LivingEntity ride) {
         return getFormItem(stack, 1).getHenshinTick();
     }
 
@@ -826,9 +819,10 @@ public class RiderDriverItem extends RiderArmorItem {
         }
         return false;
     }
-    public boolean hasBikeForm(ItemStack itemStack){
+
+    public boolean hasBikeForm(ItemStack itemStack) {
         for (int n = 0; n < numBaseFormItems; n++) {
-            if (getFormItem(itemStack, n+1).getIsBike())
+            if (getFormItem(itemStack, n + 1).getIsBike())
                 return true;
         }
         return false;
@@ -842,5 +836,4 @@ public class RiderDriverItem extends RiderArmorItem {
         }
         return false;
     }
-
 }

@@ -121,6 +121,4 @@ public class AlbinoJokerUndeadEntity extends UndeadEntity {
                 .add(Attributes.ATTACK_DAMAGE, 5.0D)
                 .add(Attributes.MAX_HEALTH, 150.0D);
     }
-
-
 }
