@@ -48,6 +48,10 @@ public class ServerPayloadHandler {
     }
 
     public static void handleReload(final ReloadPayload data, final IPayloadContext context) {
+        if (context.player().getItemInHand(InteractionHand.OFF_HAND).getItem() instanceof NewBaseBlasterItem baseBlasterItem
+                && baseBlasterItem.getAmmo(false) < baseBlasterItem.getAmmo(true)) {
+            baseBlasterItem.isReloading = true;
+        }
         if (context.player().getItemInHand(InteractionHand.MAIN_HAND).getItem() instanceof NewBaseBlasterItem baseBlasterItem
                 && baseBlasterItem.getAmmo(false) < baseBlasterItem.getAmmo(true)) {
             baseBlasterItem.isReloading = true;
@@ -61,20 +65,20 @@ public class ServerPayloadHandler {
                 bike.xRotO = bike.getXRot();
                 bike.yBodyRot = data.yBody();
                 bike.yHeadRot = data.yHead();
-                if (data.speed() != 0){
+                if (data.speed() != 0) {
                     context.player().level().playSound(bike, bike.blockPosition(), SoundEvents.BOAT_PADDLE_LAND, SoundSource.PLAYERS, 0.25F, (bike.getRandom().nextFloat() - bike.getRandom().nextFloat()) * 0.1F + 1.0F);
-                if (context.player().level() instanceof ServerLevel sl) {
-                    if (data.speed() < 0.2) {
-                        sl.sendParticles(ParticleTypes.CAMPFIRE_COSY_SMOKE,
-                                bike.getX(), bike.getY(),
-                                bike.getZ(), 10, 0, 0, 0, 0);
+                    if (context.player().level() instanceof ServerLevel sl) {
+                        if (data.speed() < 0.2) {
+                            sl.sendParticles(ParticleTypes.CAMPFIRE_COSY_SMOKE,
+                                    bike.getX(), bike.getY(),
+                                    bike.getZ(), 10, 0, 0, 0, 0);
+                        }
+                        //this.playSound(SoundEvents.ALLAY_THROW, this.getSoundVolume(), (this.random.nextFloat() - this.random.nextFloat()) * 0.2F + 1.0F);
+                        else if (data.speed() > 0.6) {
+                            context.player().level().playSound(bike, bike.blockPosition(), SoundEvents.BOAT_PADDLE_LAND, SoundSource.PLAYERS, 0.25F, (bike.getRandom().nextFloat() - bike.getRandom().nextFloat()) * 0.2F + 1.0F);
+                            sl.sendParticles(ParticleTypes.CAMPFIRE_COSY_SMOKE, bike.getX(), bike.getY(), bike.getZ(), 10, 0, 0, 0, 0);
+                        }
                     }
-                    //this.playSound(SoundEvents.ALLAY_THROW, this.getSoundVolume(), (this.random.nextFloat() - this.random.nextFloat()) * 0.2F + 1.0F);
-                 else if (data.speed() > 0.6) {
-                        context.player().level().playSound(bike, bike.blockPosition(), SoundEvents.BOAT_PADDLE_LAND, SoundSource.PLAYERS, 0.25F, (bike.getRandom().nextFloat() - bike.getRandom().nextFloat()) * 0.2F + 1.0F);
-                        sl.sendParticles(ParticleTypes.CAMPFIRE_COSY_SMOKE, bike.getX(), bike.getY(), bike.getZ(), 10, 0, 0, 0, 0);
-                    }
-                }
                 }
             }
         }
@@ -85,7 +89,7 @@ public class ServerPayloadHandler {
             if (context.player().getStringUUID().equals(data.id())) {
                 Objects.requireNonNull(Objects.requireNonNull(context.player().level().getPlayerByUUID(UUID.fromString(data.id()))).getAttribute(KRCAttributes.WINGS_OUT)).setBaseValue(data.valueChange());
 
-                Player rider =context.player().level().getPlayerByUUID(UUID.fromString(data.id()));
+                Player rider = context.player().level().getPlayerByUUID(UUID.fromString(data.id()));
                 float Z = data.z();
                 float X = data.x();
 

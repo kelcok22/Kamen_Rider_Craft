@@ -62,7 +62,7 @@ public class AbilityHudOverlay implements LayeredDraw.Layer {
             guiGraphics.drawString(Minecraft.getInstance().font, blasterItem.getAmmo(false) + "/" + blasterItem.getAmmo(true),
                     (int) (screenXCenter * 1.75), (int) (screenYCenter * 1.75), Color.WHITE.getColor());
             guiGraphics.drawString(Minecraft.getInstance().font, offHandBlasterItem.getAmmo(false) + "/" + offHandBlasterItem.getAmmo(true),
-                    (int) (screenXCenter * 1.75), (int) (screenYCenter * 1.8), Color.WHITE.getColor());
+                    (int) (screenXCenter * 1.75), (int) (screenYCenter * 1.85), Color.WHITE.getColor());
         } else if (player.getItemInHand(InteractionHand.MAIN_HAND).getItem() instanceof NewBaseBlasterItem blasterItem) {
             guiGraphics.drawString(Minecraft.getInstance().font, blasterItem.getAmmo(false) + "/" + blasterItem.getAmmo(true),
                     (int) (screenXCenter * 1.75), (int) (screenYCenter * 1.75), Color.WHITE.getColor());
