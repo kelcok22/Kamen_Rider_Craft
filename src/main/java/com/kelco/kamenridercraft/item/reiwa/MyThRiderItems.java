@@ -523,7 +523,7 @@ public class MyThRiderItems {
             () -> new BaseSwordItem(Tiers.DIAMOND, 5, -2F, new Item.Properties()).addToList(MY_TH_TAB_ITEM));
 
     public static final DeferredItem<Item> DOG_GUN = ITEMS.register("dog_gun",
-            () -> new NewBaseBlasterItem(new Item.Properties()).setPreset(BURST_BLASTER).addToList(MY_TH_TAB_ITEM));
+            () -> new NewBaseBlasterItem(new Item.Properties()).setPreset(BURST_BLASTER).setProjDamage(8).addToList(MY_TH_TAB_ITEM));
 
     public static final DeferredItem<Item> SHEEP_HAMMER = ITEMS.register("sheep_hammer",
             () -> new BaseSwordItem(Tiers.DIAMOND, 5, -2F, new Item.Properties()).addToList(MY_TH_TAB_ITEM));

@@ -228,7 +228,6 @@ public class NewBaseBlasterItem extends BaseItem {
                 fire(livingEntity, livingEntity.getDeltaMovement());
                 if (tag.getInt("ammo") == 0) {
                     player.getCooldowns().addCooldown(this, reloadTimePerShot);
-                    isReloading = true;
                     if (!singleFire) {
                         serverlevel.playSound(null, livingEntity.getX(), livingEntity.getY(), livingEntity.getZ(), SoundEvents.CHAIN_BREAK, SoundSource.PLAYERS, 3.0F, 1.0F / (level.getRandom().nextFloat() * 0.4F + 1.2F) + 1 * 0.5F);
                     }
@@ -291,8 +290,12 @@ public class NewBaseBlasterItem extends BaseItem {
     @Override
     public void inventoryTick(@NotNull ItemStack stack, @NotNull Level level, @NotNull Entity entity, int slotId, boolean isSelected) {
         if (!level.isClientSide()) {
-            if (getAmmo(false) == 0) {
-                isReloading = true;
+            if (getAmmo(false) < getAmmo(true)) {
+                if (!isReloading && entity instanceof LivingEntity livingEntity && livingEntity.isCrouching()) {
+                    isReloading = true;
+                } else if (getAmmo(false) == 0 && !(entity instanceof ServerPlayer)){
+                    isReloading = true;
+                }
             }
             if (isReloading) {
                 if (entity instanceof ServerPlayer serverPlayer && !serverPlayer.getCooldowns().isOnCooldown(this)) {
