@@ -29,7 +29,8 @@ import net.neoforged.neoforge.registries.DeferredRegister;
 import java.util.List;
 
 import static com.kelco.kamenridercraft.item.KRCCreativeTabs.*;
-import static com.kelco.kamenridercraft.item.base_items.SuperNeoBaseBlasterItem.BlasterPreset.BLASTER;
+import static com.kelco.kamenridercraft.item.base_items.NewBaseBlasterItem.BlasterPreset.BLASTER;
+import static com.kelco.kamenridercraft.item.base_items.NewBaseBlasterItem.BlasterPreset.BURST_BLASTER;
 
 public class MyThRiderItems {
     public static final DeferredRegister.Items ITEMS = DeferredRegister.createItems(KamenRiderCraftCore.MOD_ID);
@@ -510,7 +511,7 @@ public class MyThRiderItems {
             () -> new BaseShieldItem(new Item.Properties()).addToList(MY_TH_TAB_ITEM));
 
     public static final DeferredItem<Item> RID_MAGNUM = ITEMS.register("rid_magnum",
-            () -> new SuperNeoBaseBlasterItem(new Item.Properties()).setPreset(BLASTER).setModelAndTexture("cyan_laser", "short_laser").addToList(MY_TH_TAB_ITEM));
+            () -> new NewBaseBlasterItem(new Item.Properties()).setPreset(BLASTER).setModelAndTexture("cyan_laser", "short_laser").addToList(MY_TH_TAB_ITEM));
 
     public static final DeferredItem<Item> MAOU_BLADE = ITEMS.register("maou_blade",
             () -> new BaseBlasterItem(Tiers.DIAMOND, 9, -2.4F, new Item.Properties()).addToList(MY_TH_TAB_ITEM));
@@ -522,7 +523,7 @@ public class MyThRiderItems {
             () -> new BaseSwordItem(Tiers.DIAMOND, 5, -2F, new Item.Properties()).addToList(MY_TH_TAB_ITEM));
 
     public static final DeferredItem<Item> DOG_GUN = ITEMS.register("dog_gun",
-            () -> new BaseBlasterItem(Tiers.DIAMOND, 5, -2F, new Item.Properties()).addToList(MY_TH_TAB_ITEM));
+            () -> new NewBaseBlasterItem(new Item.Properties()).setPreset(BURST_BLASTER).setProjDamage(8).addToList(MY_TH_TAB_ITEM));
 
     public static final DeferredItem<Item> SHEEP_HAMMER = ITEMS.register("sheep_hammer",
             () -> new BaseSwordItem(Tiers.DIAMOND, 5, -2F, new Item.Properties()).addToList(MY_TH_TAB_ITEM));

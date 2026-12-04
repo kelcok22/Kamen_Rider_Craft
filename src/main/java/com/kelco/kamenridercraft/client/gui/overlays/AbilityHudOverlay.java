@@ -1,7 +1,7 @@
 package com.kelco.kamenridercraft.client.gui.overlays;
 
 import com.kelco.kamenridercraft.item.base_items.RiderDriverItem;
-import com.kelco.kamenridercraft.item.base_items.SuperNeoBaseBlasterItem;
+import com.kelco.kamenridercraft.item.base_items.NewBaseBlasterItem;
 import com.kelco.kamenridercraft.item.extra_riders.ExtraRiderItems;
 import com.kelco.kamenridercraft.world.attribute.KRCAttributes;
 import com.mojang.blaze3d.systems.RenderSystem;
@@ -58,7 +58,7 @@ public class AbilityHudOverlay implements LayeredDraw.Layer {
         }
         RenderSystem.enableBlend();
 
-        if (player.getItemInHand(InteractionHand.MAIN_HAND).getItem() instanceof SuperNeoBaseBlasterItem blasterItem) {
+        if (player.getItemInHand(InteractionHand.MAIN_HAND).getItem() instanceof NewBaseBlasterItem blasterItem) {
             guiGraphics.drawString(Minecraft.getInstance().font, blasterItem.getAmmo(false) + "/" + blasterItem.getAmmo(true),
                     (int) (screenXCenter * 1.75), (int) (screenYCenter * 1.75), Color.WHITE.getColor());
         }

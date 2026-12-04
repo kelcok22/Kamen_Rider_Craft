@@ -25,7 +25,7 @@ import org.jetbrains.annotations.NotNull;
 
 import java.util.List;
 
-public class SuperNeoBaseBlasterItem extends BaseItem {
+public class NewBaseBlasterItem extends BaseItem {
     CompoundTag tag = new CompoundTag();
     boolean isReloading;
     private int reloadTimePerShot = 5;
@@ -33,7 +33,7 @@ public class SuperNeoBaseBlasterItem extends BaseItem {
     private Item repairItem = ModdedItemCore.RIDER_CIRCUIT.get();
     private boolean singleFire = false;
 
-    private float projDamage = 8;
+    private float projDamage = 6;
     private int explosionPower = 0;
     private int accuracyMod = 0;
     private int firingRate = 12;
@@ -52,7 +52,7 @@ public class SuperNeoBaseBlasterItem extends BaseItem {
     private String firingParticle = "";
     private String holdAnimation = "";
 
-    public SuperNeoBaseBlasterItem(Properties prop) {
+    public NewBaseBlasterItem(Properties prop) {
         super(prop.durability(1024));
         tag.putInt("max_ammo", 6);
         tag.putInt("ammo", 6);
@@ -71,7 +71,7 @@ public class SuperNeoBaseBlasterItem extends BaseItem {
         SPECTRAL_BOW_PRESET
     }
 
-    public SuperNeoBaseBlasterItem setPreset(BlasterPreset preset) {
+    public NewBaseBlasterItem setPreset(BlasterPreset preset) {
         switch (preset) {
             case BLASTER, AUTO_BLASTER, BURST_BLASTER:
                 projectile = "laser";
@@ -228,7 +228,6 @@ public class SuperNeoBaseBlasterItem extends BaseItem {
                 fire(livingEntity, livingEntity.getDeltaMovement());
                 if (tag.getInt("ammo") == 0) {
                     player.getCooldowns().addCooldown(this, reloadTimePerShot);
-                    isReloading = true;
                     if (!singleFire) {
                         serverlevel.playSound(null, livingEntity.getX(), livingEntity.getY(), livingEntity.getZ(), SoundEvents.CHAIN_BREAK, SoundSource.PLAYERS, 3.0F, 1.0F / (level.getRandom().nextFloat() * 0.4F + 1.2F) + 1 * 0.5F);
                     }
@@ -291,8 +290,12 @@ public class SuperNeoBaseBlasterItem extends BaseItem {
     @Override
     public void inventoryTick(@NotNull ItemStack stack, @NotNull Level level, @NotNull Entity entity, int slotId, boolean isSelected) {
         if (!level.isClientSide()) {
-            if (getAmmo(false) == 0) {
-                isReloading = true;
+            if (getAmmo(false) < getAmmo(true)) {
+                if (!isReloading && entity instanceof LivingEntity livingEntity && livingEntity.isCrouching()) {
+                    isReloading = true;
+                } else if (getAmmo(false) == 0 && !(entity instanceof ServerPlayer)){
+                    isReloading = true;
+                }
             }
             if (isReloading) {
                 if (entity instanceof ServerPlayer serverPlayer && !serverPlayer.getCooldowns().isOnCooldown(this)) {
@@ -333,95 +336,95 @@ public class SuperNeoBaseBlasterItem extends BaseItem {
         tag.putInt("max_ammo", maxAmmo);
     }
 
-    public SuperNeoBaseBlasterItem setProjectile(String projectileName) {
+    public NewBaseBlasterItem setProjectile(String projectileName) {
         projectile = projectileName.toLowerCase();
         return this;
     }
 
-    public SuperNeoBaseBlasterItem setModelAndTexture(String textureName, String modelName) {
+    public NewBaseBlasterItem setModelAndTexture(String textureName, String modelName) {
         texture = textureName.toLowerCase();
         model = modelName.toLowerCase();
         return this;
     }
 
-    public SuperNeoBaseBlasterItem setExplosivePower(int power) {
+    public NewBaseBlasterItem setExplosivePower(int power) {
         explosionPower = power;
         return this;
     }
 
-    public SuperNeoBaseBlasterItem setEffects(String[] effects) {
+    public NewBaseBlasterItem setEffects(String[] effects) {
         this.effects = effects;
         return this;
     }
 
-    public SuperNeoBaseBlasterItem setMeterCost(int cost) {
+    public NewBaseBlasterItem setMeterCost(int cost) {
         meterCost = cost;
         return this;
     }
 
-    public SuperNeoBaseBlasterItem setAbility(String abilityName) {
+    public NewBaseBlasterItem setAbility(String abilityName) {
         tag.putString("ability_name", abilityName.toLowerCase());
         return this;
     }
 
-    public SuperNeoBaseBlasterItem setRequiredRider(String requiredRider) {
+    public NewBaseBlasterItem setRequiredRider(String requiredRider) {
         tag.putString("required_form", requiredRider.toLowerCase());
         return this;
     }
 
-    public SuperNeoBaseBlasterItem setRequiredForm(String requiredForm) {
+    public NewBaseBlasterItem setRequiredForm(String requiredForm) {
         tag.putString("required_rider", requiredForm.toLowerCase());
         return this;
     }
 
-    public SuperNeoBaseBlasterItem setRequiresDraw(int drawingTime, boolean needFullDraw) {
+    public NewBaseBlasterItem setRequiresDraw(int drawingTime, boolean needFullDraw) {
         requireFullDraw = needFullDraw;
         drawTime = drawingTime;
         return this;
     }
 
-    public SuperNeoBaseBlasterItem setFireRate(int firingRate) {
+    public NewBaseBlasterItem setFireRate(int firingRate) {
         this.firingRate = firingRate;
         return this;
     }
 
-    public SuperNeoBaseBlasterItem setReloadTimePerShot(int reloadTime) {
+    public NewBaseBlasterItem setReloadTimePerShot(int reloadTime) {
         this.reloadTimePerShot = reloadTime;
         return this;
     }
 
-    public SuperNeoBaseBlasterItem setProjDamage(int projDamage) {
+    public NewBaseBlasterItem setProjDamage(int projDamage) {
         this.projDamage = projDamage;
         return this;
     }
 
-    public SuperNeoBaseBlasterItem singleFire(boolean singleFire) {
+    public NewBaseBlasterItem singleFire(boolean singleFire) {
         this.singleFire = singleFire;
         return this;
     }
 
-    public SuperNeoBaseBlasterItem setHoldAnimation(String anim) {
+    public NewBaseBlasterItem setHoldAnimation(String anim) {
         holdAnimation = anim.toLowerCase();
         return this;
     }
 
-    public SuperNeoBaseBlasterItem setParticles(String chargeEffect, String firingParticle) {
+    public NewBaseBlasterItem setParticles(String chargeEffect, String firingParticle) {
         chargingEffect = chargeEffect.toLowerCase();
         this.firingParticle = firingParticle.toLowerCase();
         return this;
     }
 
-    public SuperNeoBaseBlasterItem setRequiresActionMeter(int actionCost) {
+    public NewBaseBlasterItem setRequiresActionMeter(int actionCost) {
         meterCost = actionCost;
         return this;
     }
 
-    public SuperNeoBaseBlasterItem setRepairItem(Item item) {
+    public NewBaseBlasterItem setRepairItem(Item item) {
         repairItem = item;
         return this;
     }
 
-    public SuperNeoBaseBlasterItem changeRepairItem(Item item) {
+    public NewBaseBlasterItem changeRepairItem(Item item) {
         repairItem = item;
         return this;
     }
