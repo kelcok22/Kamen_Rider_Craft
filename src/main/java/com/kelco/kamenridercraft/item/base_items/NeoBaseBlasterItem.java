@@ -4,6 +4,7 @@ import com.kelco.kamenridercraft.KamenRiderCraftCore;
 import com.kelco.kamenridercraft.effects.EffectCore;
 import com.kelco.kamenridercraft.entity.base_entities.BaseProjectileEntity;
 import com.kelco.kamenridercraft.item.ModdedItemCore;
+import com.kelco.kamenridercraft.util.KRCProjectileUtil;
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.particles.ParticleTypes;
 import net.minecraft.nbt.CompoundTag;
@@ -18,8 +19,6 @@ import net.minecraft.world.entity.Entity;
 import net.minecraft.world.entity.EquipmentSlot;
 import net.minecraft.world.entity.LivingEntity;
 import net.minecraft.world.entity.player.Player;
-import net.minecraft.world.entity.projectile.*;
-import net.minecraft.world.entity.projectile.windcharge.WindCharge;
 import net.minecraft.world.item.*;
 import net.minecraft.world.level.Level;
 import net.minecraft.world.level.block.state.BlockState;
@@ -59,7 +58,7 @@ public class NeoBaseBlasterItem extends BaseItem {
     private Item HenshinBeltItem = null;
 
     public NeoBaseBlasterItem(Properties prop, float Atk, float Spd) {
-        super(prop.durability(1000).attributes(SwordItem.createAttributes(Tiers.DIAMOND, Atk, Spd)));
+        super(prop.durability(1024));
     }
 
     public enum BlasterPreset {
@@ -81,170 +80,126 @@ public class NeoBaseBlasterItem extends BaseItem {
     public NeoBaseBlasterItem setPreset(BlasterPreset preset) {
         switch (preset) {
             case BLASTER, AUTO_BLASTER, BURST_BLASTER, SWORD_GUN, AUTO_SWORD_GUN, BURST_SWORD_GUN:
-                this.projectile = "laser";
+                projectile = "laser";
                 if (preset.equals(BlasterPreset.AUTO_BLASTER) || preset.equals(BlasterPreset.AUTO_SWORD_GUN)) {
-                    this.projDamage = 4;
-                    this.firingRate = 3;
-                    this.reloadTime = 80;
-                    this.maxAmmo = 30;
-                    this.model = "short_laser";
-                    this.accuracyMod = 2;
-                } else if(preset.equals(BlasterPreset.BURST_BLASTER) || preset.equals(BlasterPreset.BURST_SWORD_GUN)) {
-                    this.projDamage = 4;
-                    this.firingRate = 3;
-                    this.reloadTime = 20;
-                    this.maxAmmo = 3;
-                    this.model = "laser";
-                    this.accuracyMod = 2;
+                    projDamage = 4;
+                    firingRate = 3;
+                    reloadTime = 80;
+                    maxAmmo = 30;
+                    model = "short_laser";
+                    accuracyMod = 2;
+                } else if (preset.equals(BlasterPreset.BURST_BLASTER) || preset.equals(BlasterPreset.BURST_SWORD_GUN)) {
+                    projDamage = 4;
+                    firingRate = 3;
+                    reloadTime = 20;
+                    maxAmmo = 3;
+                    model = "laser";
+                    accuracyMod = 2;
                 } else {
-                    this.model = "laser";
+                    model = "laser";
                 }
                 if (preset.equals(BlasterPreset.SWORD_GUN) || preset.equals(BlasterPreset.AUTO_SWORD_GUN) || preset.equals(BlasterPreset.BURST_SWORD_GUN)) {
-                    this.isSwordGun();
+                    isSwordGun();
                 }
-                this.singleFire = false;
-                this.firingParticle = "yellow_sparks";
-                this.texture = "yellow_laser";
+                singleFire = false;
+                firingParticle = "yellow_sparks";
+                texture = "yellow_laser";
                 break;
             case ROCKET:
-                this.projectile = "rocket";
-                this.texture = "rocket";
-                this.model = "rocket";
-                this.explosionPower = 5;
-                this.maxAmmo = 1;
-                this.reloadTime = 100;
-                this.firingRate = 1;
-                this.singleFire = true;
-                this.firingParticle = "smoke";
+                projectile = "rocket";
+                texture = "rocket";
+                model = "rocket";
+                explosionPower = 5;
+                maxAmmo = 1;
+                reloadTime = 100;
+                firingRate = 1;
+                singleFire = true;
+                firingParticle = "smoke";
                 break;
             case LIGHTNING_BALL:
-                this.projectile = "effect_ball";
-                this.texture = "lightning_ball";
-                this.model = "effect_ball";
-                this.projDamage = 6;
-                this.maxAmmo = 1;
-                this.reloadTime = 100;
-                this.firingRate = 1;
-                this.singleFire = true;
+                projectile = "effect_ball";
+                texture = "lightning_ball";
+                model = "effect_ball";
+                projDamage = 6;
+                maxAmmo = 1;
+                reloadTime = 100;
+                firingRate = 1;
+                singleFire = true;
                 break;
             case FIREBALL:
-                this.projectile = "effect_ball";
-                this.texture = "fire_ball";
-                this.model = "effect_ball";
-                this.projDamage = 6;
-                this.maxAmmo = 1;
-                this.reloadTime = 100;
-                this.firingRate = 1;
-                this.singleFire = true;
+                projectile = "effect_ball";
+                texture = "fire_ball";
+                model = "effect_ball";
+                projDamage = 6;
+                maxAmmo = 1;
+                reloadTime = 100;
+                firingRate = 1;
+                singleFire = true;
                 break;
             case VANILLA_FIREBALL:
-                this.projectile = "small_fireball";
-                this.explosionPower = 0;
+                projectile = "small_fireball";
+                explosionPower = 0;
                 break;
             case LARGE_VANILLA_FIREBALL:
-                this.projectile = "small_fireball";
-                this.explosionPower = 3;
+                projectile = "small_fireball";
+                explosionPower = 3;
                 break;
             case BOW_PRESET:
-                this.projectile = "arrow";
+                projectile = "arrow";
                 break;
             case SPECTRAL_BOW_PRESET:
-                this.projectile = "spectral_arrow";
+                projectile = "spectral_arrow";
                 break;
         }
         tag.putInt("ammo", maxAmmo);
         return this;
     }
 
+    public int getAmmo() {
+        return tag.getInt("ammo");
+    }
+
     public void fire(LivingEntity user, Vec3 vec3) {
         if (user.level() instanceof ServerLevel serverLevel) {
             switch (firingParticle) {
                 case "smoke":
-                    serverLevel.sendParticles(ParticleTypes.WHITE_SMOKE, user.getX() + user.getLookAngle().x * 0.5, user.getEyeY(), user.getZ() + user.getLookAngle().z * 0.5, 10, 0, 0, 0, 0.05);
+                    serverLevel.sendParticles(ParticleTypes.WHITE_SMOKE, user.getX() + user.getLookAngle().x * 0.5,
+                            user.getEyeY(), user.getZ() + user.getLookAngle().z * 0.5, 10, 0, 0, 0, 0.05);
                     break;
                 case "yellow_sparks":
-                    serverLevel.sendParticles(ParticleTypes.WHITE_ASH, user.getX() + user.getLookAngle().x * 0.5, user.getEyeY(), user.getZ() + user.getLookAngle().z * 0.5, 10, 0, 0, 0, 0.05);
+                    serverLevel.sendParticles(ParticleTypes.WHITE_ASH, user.getX() + user.getLookAngle().x * 0.5,
+                            user.getEyeY(), user.getZ() + user.getLookAngle().z * 0.5, 10, 0, 0, 0, 0.05);
                     break;
             }
             switch (projectile) {
-                case "arrow", "spectral_arrow":
-                    ItemStack arrow;
-                    if (projectile.contains("spectral_arrow")) {
-                        arrow = new ItemStack(Items.SPECTRAL_ARROW, 1);
-                        SpectralArrow arrowEntity = new SpectralArrow(user.level(), user, arrow, getDefaultInstance());
-                        arrowEntity.pickup = AbstractArrow.Pickup.DISALLOWED;
-                        arrowEntity.setPos(arrowEntity.getX(), user.getY(0.6) + 0.5, arrowEntity.getZ());
-                        arrowEntity.setBaseDamage(projDamage / 2);
-
-                        if (drawTime != 0) {
-                            arrowEntity.addDeltaMovement(user.getLookAngle().scale(((double) 3 / drawTime) * drawTick));
-                        } else {
-                            arrowEntity.addDeltaMovement(user.getLookAngle().scale(3));
-                        }
-                        if (user.hasEffect(EffectCore.SHOT_BOOST)) {
-                            arrowEntity.addDeltaMovement(user.getLookAngle().scale(1));
-                        }
-                        user.level().addFreshEntity(arrowEntity);
-                    } else {
-                        arrow = new ItemStack(Items.ARROW, 1);
-                        Arrow arrowEntity = new Arrow(user.level(), user, arrow, getDefaultInstance());
-                        arrowEntity.pickup = AbstractArrow.Pickup.DISALLOWED;
-                        arrowEntity.setPos(arrowEntity.getX(), user.getY(0.6) + 0.5, arrowEntity.getZ());
-                        arrowEntity.setBaseDamage(projDamage / 2);
-
-                        if (drawTime != 0) {
-                            arrowEntity.addDeltaMovement(user.getLookAngle().scale(((double) 3 / drawTime) * drawTick));
-                        } else {
-                            arrowEntity.addDeltaMovement(user.getLookAngle().scale(3));
-                        }
-                        if (user.hasEffect(EffectCore.SHOT_BOOST)) {
-                            arrowEntity.addDeltaMovement(user.getLookAngle().scale(1));
-                        }
-                        user.level().addFreshEntity(arrowEntity);
-                    }
+                case "arrow":
+                    KRCProjectileUtil.fireArrow(user, vec3, this, projDamage, drawTime, drawTick);
                     break;
-
+                case "spectral_arrow":
+                    KRCProjectileUtil.fireSpectralArrow(user, vec3, this, projDamage, drawTime, drawTick);
+                    break;
                 case "small_fireball":
-                    SmallFireball smallfireball = new SmallFireball(user.level(), user, vec3.normalize());
-                    smallfireball.setPos(smallfireball.getX(), user.getY(0.5) + 0.5, smallfireball.getZ());
-                    smallfireball.shootFromRotation(user, user.getXRot(), user.getYRot(), 0, 3, 2);
-                    user.level().addFreshEntity(smallfireball);
+                    KRCProjectileUtil.fireSmallFireball(user, vec3);
                     break;
-
                 case "large_fireball":
-                    LargeFireball largefireball = new LargeFireball(user.level(), user, vec3.normalize(), explosionPower);
-                    largefireball.setPos(largefireball.getX(), user.getY(0.5) + 0.5, largefireball.getZ());
-                    largefireball.shootFromRotation(user, user.getXRot(), user.getYRot(), 0, 3, 2);
-                    user.level().addFreshEntity(largefireball);
+                    KRCProjectileUtil.fireLargeFireball(user, vec3, explosionPower);
                     break;
-
                 case "dragon_fireball":
-                    DragonFireball dragonfireball = new DragonFireball(user.level(), user, vec3.normalize());
-                    dragonfireball.setPos(dragonfireball.getX(), user.getY(0.5D) + 0.5D, dragonfireball.getZ());
-                    user.level().addFreshEntity(dragonfireball);
+                    KRCProjectileUtil.fireDragonFireball(user, vec3);
                     break;
-
                 case "egg":
-                    ThrownEgg egg = new ThrownEgg(user.level(), user);
-                    egg.setPos(egg.getX(), user.getY(0.5D) + 0.5D, egg.getZ());
-                    egg.addDeltaMovement(vec3.scale(3));
-                    user.level().addFreshEntity(egg);
+                    KRCProjectileUtil.fireEgg(user, vec3);
                     break;
-
                 case "ender_pearl":
-                    ThrownEnderpearl pearl = new ThrownEnderpearl(user.level(), user);
-                    pearl.setPos(pearl.getX(), user.getY(0.5D) + 0.5D, pearl.getZ());
-                    pearl.addDeltaMovement(vec3.scale(3));
-                    user.level().addFreshEntity(pearl);
+                    KRCProjectileUtil.fireEnderpearl(user, vec3);
                     break;
-
                 case "rocket", "cell_medal", "laser", "effect_ball", "laser_beam":
-                    float modifiedDamage = this.projDamage;
+                    float modifiedDamage = projDamage;
                     if (user.hasEffect(EffectCore.SHOT_BOOST)) {
                         modifiedDamage = modifiedDamage + user.getEffect(EffectCore.SHOT_BOOST).getAmplifier() + 1;
                     }
                     BaseProjectileEntity baseProjectile = new BaseProjectileEntity(user.level(), user, projectile, modifiedDamage, explosionPower, effects);
-                    if(projectile.equalsIgnoreCase("cell_medal")) {
+                    if (projectile.equalsIgnoreCase("cell_medal")) {
                         baseProjectile.setModel("cell_medal");
                         baseProjectile.setTexture("cell_medal");
                     } else {
@@ -258,24 +213,17 @@ public class NeoBaseBlasterItem extends BaseItem {
                     break;
 
                 case "wind_charge":
-                    WindCharge windcharge = new WindCharge(user.level(), user.getX(), user.getY(0.5D) + 0.5D, user.getZ(), user.getLookAngle());
-                    user.level().addFreshEntity(windcharge);
+                    KRCProjectileUtil.fireWindCharge(user, vec3);
                     break;
-
                 case "wither_skull":
-                    WitherSkull witherSkull = new WitherSkull(user.level(), user, vec3.normalize());
-                    witherSkull.setPos(witherSkull.getX(), user.getY(0.5D) + 0.5D, witherSkull.getZ());
-                    user.level().addFreshEntity(witherSkull);
+                    KRCProjectileUtil.fireWitherSkull(user, vec3);
                     break;
-
                 case "firework":
-                    ItemStack rocket = new ItemStack(Items.FIREWORK_ROCKET);
-                    FireworkRocketEntity firework = new FireworkRocketEntity(user.level(), rocket, user);
-                    firework.setPos(firework.getX(), user.getY(0.5D) + 0.5D, firework.getZ());
-                    user.level().addFreshEntity(firework);
+                    KRCProjectileUtil.fireFireworkCharge(user, vec3);
                     break;
             }
-            serverLevel.playSound(null, user.getX(), user.getY(), user.getZ(), SoundEvents.BLAZE_SHOOT, SoundSource.PLAYERS, 1.0F, 1.0F / (user.level().getRandom().nextFloat() * 0.4F + 1.2F) + 1 * 0.5F);
+            serverLevel.playSound(null, user.getX(), user.getY(), user.getZ(), SoundEvents.BLAZE_SHOOT, SoundSource.PLAYERS,
+                    1.0F, 1.0F / (user.level().getRandom().nextFloat() * 0.4F + 1.2F) + 1 * 0.5F);
 
             if (user instanceof Player player) {
                 ItemStack stack = player.getItemInHand(InteractionHand.MAIN_HAND);
@@ -289,7 +237,7 @@ public class NeoBaseBlasterItem extends BaseItem {
     }
 
 
-    public void releaseUsing(ItemStack stack, Level level, LivingEntity livingEntity, int timeLeft) {
+    public void releaseUsing(@NotNull ItemStack stack, @NotNull Level level, @NotNull LivingEntity livingEntity, int timeLeft) {
         if (livingEntity instanceof Player player && level instanceof ServerLevel serverlevel) {
             if (requireFullDraw && drawTick < drawTime) {
                 drawTick = 0;
@@ -325,7 +273,7 @@ public class NeoBaseBlasterItem extends BaseItem {
     }
 
     @Override
-    public InteractionResultHolder<ItemStack> use(Level level, Player player, InteractionHand hand) {
+    public @NotNull InteractionResultHolder<ItemStack> use(Level level, Player player, InteractionHand hand) {
         ItemStack itemStack = player.getItemInHand(hand);
         if (hand == InteractionHand.MAIN_HAND && tag.getInt("ammo") > 0 && !player.getCooldowns().isOnCooldown(this)) {
             player.startUsingItem(hand);
@@ -347,7 +295,11 @@ public class NeoBaseBlasterItem extends BaseItem {
             }
             switch (chargingEffect) {
                 case "warped":
-                    serverLevel.sendParticles(ParticleTypes.WARPED_SPORE, livingEntity.getX() + livingEntity.getLookAngle().x * 0.5, livingEntity.getEyeY() + livingEntity.getLookAngle().y * 0.5, livingEntity.getZ() + livingEntity.getLookAngle().z * 0.5, 1, 0, 0, 0, 0.05);
+                    serverLevel.sendParticles(ParticleTypes.WARPED_SPORE,
+                            livingEntity.getX() + livingEntity.getLookAngle().x * 0.5,
+                            livingEntity.getEyeY() + livingEntity.getLookAngle().y * 0.5,
+                            livingEntity.getZ() + livingEntity.getLookAngle().z * 0.5,
+                            1, 0, 0, 0, 0.05);
             }
             if (!requireFullDraw || drawTick >= drawTime) {
                 if (!singleFire) {
@@ -364,7 +316,7 @@ public class NeoBaseBlasterItem extends BaseItem {
         }
     }
 
-    public void inventoryTick(ItemStack stack, Level level, Entity entity, int slotId, boolean isSelected) {
+    public void inventoryTick(@NotNull ItemStack stack, @NotNull Level level, @NotNull Entity entity, int slotId, boolean isSelected) {
         if (entity instanceof Player player && !level.isClientSide) {
             if (tag.getInt("ammo") == 0) {
                 tag.putInt("ammo", maxAmmo);
@@ -388,7 +340,7 @@ public class NeoBaseBlasterItem extends BaseItem {
     }
 
     @Override
-    public UseAnim getUseAnimation(ItemStack stack) {
+    public @NotNull UseAnim getUseAnimation(ItemStack stack) {
         if (useAnimation.equals("vanilla") || useAnimation.isEmpty()) {
             return UseAnim.BOW;
         } else {
@@ -433,7 +385,7 @@ public class NeoBaseBlasterItem extends BaseItem {
     }
 
     public NeoBaseBlasterItem setEffects(String[] effects) {
-        effects = effects;
+        this.effects = effects;
         return this;
     }
 
@@ -506,7 +458,7 @@ public class NeoBaseBlasterItem extends BaseItem {
 
     public NeoBaseBlasterItem setParticles(String chargeEffect, String firingParticle) {
         chargingEffect = chargeEffect.toLowerCase();
-        firingParticle = firingParticle.toLowerCase();
+        this.firingParticle = firingParticle.toLowerCase();
         return this;
     }
 
