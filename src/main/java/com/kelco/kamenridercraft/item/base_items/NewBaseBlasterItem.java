@@ -29,7 +29,7 @@ public class NewBaseBlasterItem extends BaseItem {
     CompoundTag tag = new CompoundTag();
     public boolean isReloading;
     private int reloadTimePerShot = 5;
-    private UseAnim useAnimation = UseAnim.BOW;
+    private final UseAnim useAnimation = UseAnim.BOW;
     private Item repairItem = ModdedItemCore.RIDER_CIRCUIT.get();
     private boolean singleFire = false;
 
@@ -149,7 +149,7 @@ public class NewBaseBlasterItem extends BaseItem {
     @Override
     public @NotNull InteractionResultHolder<ItemStack> use(Level level, Player player, InteractionHand usedHand) {
         ItemStack itemStack = player.getItemInHand(usedHand);
-        if (!isReloading && usedHand == InteractionHand.MAIN_HAND && tag.getInt("ammo") > 0
+        if (!isReloading && tag.getInt("ammo") > 0
                 && !player.getCooldowns().isOnCooldown(this)) {
             player.startUsingItem(usedHand);
             return InteractionResultHolder.consume(itemStack);
@@ -208,8 +208,7 @@ public class NewBaseBlasterItem extends BaseItem {
                     1.0F, 1.0F / (user.level().getRandom().nextFloat() * 0.4F + 1.2F) + 1 * 0.5F);
 
             if (user instanceof ServerPlayer serverPlayer) {
-                ItemStack stack = serverPlayer.getItemInHand(InteractionHand.MAIN_HAND);
-                stack.hurtAndBreak(1, serverPlayer, LivingEntity.getSlotForHand(serverPlayer.getUsedItemHand()));
+                serverPlayer.getUseItem().hurtAndBreak(1, serverPlayer, LivingEntity.getSlotForHand(serverPlayer.getUsedItemHand()));
                 serverPlayer.awardStat(Stats.ITEM_USED.get(this));
                 tickCount = 0;
                 tag.putInt("ammo", tag.getInt("ammo") - 1);
@@ -324,12 +323,14 @@ public class NewBaseBlasterItem extends BaseItem {
         }
     }
 
-    public void setMaxAmmo(int maxAmmo) {
+    public NewBaseBlasterItem setMaxAmmo(int maxAmmo) {
         tag.putInt("max_ammo", maxAmmo);
+        return this;
     }
 
-    public void configureBlaster(int maxAmmo) {
+    public NewBaseBlasterItem configureBlaster(int maxAmmo) {
         tag.putInt("max_ammo", maxAmmo);
+        return this;
     }
 
     public NewBaseBlasterItem setProjectile(String projectileName) {

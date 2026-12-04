@@ -2008,7 +2008,9 @@ public class GaimRiderItems {
 
 
     public static final DeferredItem<Item> MUSOU_SABER = ITEMS.register("musou_saber",
-            () -> new BaseBlasterItem(Tiers.DIAMOND, 5, -2.4F, new Item.Properties()).addToList(GAIM_TAB_ITEM).addToList(DecadeRiderItems.NEO_DIEND_SUMMON_WEAPONS).addToList(DecadeRiderItems.COMPLETE_21_WEAPONS).changeRepairItem(HIMAWRI_LOCKSEED.get()));
+            () -> new BaseSwordGunItem(Tiers.DIAMOND, 5, -2.4F, new Item.Properties())
+                    .setPreset(NewBaseBlasterItem.BlasterPreset.BLASTER).setMaxAmmo(12).changeRepairItem(HIMAWRI_LOCKSEED.get())
+                    .addToList(GAIM_TAB_ITEM).addToList(DecadeRiderItems.NEO_DIEND_SUMMON_WEAPONS).addToList(DecadeRiderItems.COMPLETE_21_WEAPONS));
 
     public static final DeferredItem<Item> MUSOU_SABER_NAGINATA = ITEMS.register("musou_saber_naginata",
             () -> new BaseSwordItem(Tiers.DIAMOND, 8, -2.4F, new Item.Properties()).addToList(GAIM_TAB_ITEM).changeRepairItem(HIMAWRI_LOCKSEED.get()));

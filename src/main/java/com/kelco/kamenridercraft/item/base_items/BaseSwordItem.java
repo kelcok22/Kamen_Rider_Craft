@@ -32,7 +32,6 @@ public class BaseSwordItem extends SwordItem {
 
     public BaseSwordItem(Tier toolTier, int Atk, float Spd, Properties prop) {
         super(toolTier, prop.attributes(SwordItem.createAttributes(Tiers.DIAMOND, Atk, Spd)));
-
     }
 
     public BaseSwordItem changeRepairItem(Item item) {

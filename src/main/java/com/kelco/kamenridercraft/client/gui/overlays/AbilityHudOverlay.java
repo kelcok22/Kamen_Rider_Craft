@@ -1,7 +1,7 @@
 package com.kelco.kamenridercraft.client.gui.overlays;
 
-import com.kelco.kamenridercraft.item.base_items.RiderDriverItem;
 import com.kelco.kamenridercraft.item.base_items.NewBaseBlasterItem;
+import com.kelco.kamenridercraft.item.base_items.RiderDriverItem;
 import com.kelco.kamenridercraft.item.extra_riders.ExtraRiderItems;
 import com.kelco.kamenridercraft.world.attribute.KRCAttributes;
 import com.mojang.blaze3d.systems.RenderSystem;
@@ -57,8 +57,16 @@ public class AbilityHudOverlay implements LayeredDraw.Layer {
             return;
         }
         RenderSystem.enableBlend();
-
-        if (player.getItemInHand(InteractionHand.MAIN_HAND).getItem() instanceof NewBaseBlasterItem blasterItem) {
+        if (player.getItemInHand(InteractionHand.MAIN_HAND).getItem() instanceof NewBaseBlasterItem blasterItem &&
+                player.getItemInHand(InteractionHand.OFF_HAND).getItem() instanceof NewBaseBlasterItem offHandBlasterItem) {
+            guiGraphics.drawString(Minecraft.getInstance().font, blasterItem.getAmmo(false) + "/" + blasterItem.getAmmo(true),
+                    (int) (screenXCenter * 1.75), (int) (screenYCenter * 1.75), Color.WHITE.getColor());
+            guiGraphics.drawString(Minecraft.getInstance().font, offHandBlasterItem.getAmmo(false) + "/" + offHandBlasterItem.getAmmo(true),
+                    (int) (screenXCenter * 1.75), (int) (screenYCenter * 1.8), Color.WHITE.getColor());
+        } else if (player.getItemInHand(InteractionHand.MAIN_HAND).getItem() instanceof NewBaseBlasterItem blasterItem) {
+            guiGraphics.drawString(Minecraft.getInstance().font, blasterItem.getAmmo(false) + "/" + blasterItem.getAmmo(true),
+                    (int) (screenXCenter * 1.75), (int) (screenYCenter * 1.75), Color.WHITE.getColor());
+        } else if (player.getItemInHand(InteractionHand.OFF_HAND).getItem() instanceof NewBaseBlasterItem blasterItem) {
             guiGraphics.drawString(Minecraft.getInstance().font, blasterItem.getAmmo(false) + "/" + blasterItem.getAmmo(true),
                     (int) (screenXCenter * 1.75), (int) (screenYCenter * 1.75), Color.WHITE.getColor());
         }
