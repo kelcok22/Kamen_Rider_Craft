@@ -151,6 +151,29 @@ public class ModRecipes {
                 }
             });
 
+
+    public static final DeferredHolder<RecipeSerializer<?>, RecipeSerializer<Hiden3dPrinterRecipe>> HIDEN_3D_PRINTER_SERIALIZER =
+            SERIALIZERS.register("hiden_3d_printer", () -> new RecipeSerializer<Hiden3dPrinterRecipe>() {
+                @Override
+                public com.mojang.serialization.@NotNull MapCodec<Hiden3dPrinterRecipe> codec() {
+                    return Hiden3dPrinterRecipe.CODEC;
+                }
+
+                @Override
+                public net.minecraft.network.codec.@NotNull StreamCodec<net.minecraft.network.RegistryFriendlyByteBuf,
+                        Hiden3dPrinterRecipe> streamCodec() {
+                    return Hiden3dPrinterRecipe.STREAM_CODEC;
+                }
+            });
+
+    public static final DeferredHolder<RecipeType<?>, RecipeType<Hiden3dPrinterRecipe>> HIDEN_3D_PRINTER_TYPE =
+            TYPES.register("hiden_3d_printer", () -> new RecipeType<>() {
+                @Override
+                public String toString() {
+                    return "hiden_3d_printer";
+                }
+            });
+
     public static void register(IEventBus eventBus) {
         SERIALIZERS.register(eventBus);
         TYPES.register(eventBus);

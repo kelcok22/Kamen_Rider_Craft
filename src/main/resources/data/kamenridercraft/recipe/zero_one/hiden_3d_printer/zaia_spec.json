@@ -1,0 +1,53 @@
+{
+	"type": "kamenridercraft:hiden_3d_printer",
+	"primary_input": {
+		"item": "kamenridercraft:blank_progrisekey"
+	},
+	"optional_input": {
+		"item": "kamenridercraft:zaia_spec"
+	},
+	"outputs": [
+		{
+			"result": {
+				"count": 1,
+				"id": "kamenridercraft:crushing_buffalo_progrisekey"
+			},
+			"weight": 15
+		},
+		{
+			"result": {
+				"count": 1,
+				"id": "kamenridercraft:storming_penguin_progrisekey"
+			},
+			"weight": 15
+		},
+		{
+			"result": {
+				"count": 1,
+				"id": "kamenridercraft:splashing_whale_progrisekey"
+			},
+			"weight": 15
+		},
+		{
+			"result": {
+				"count": 1,
+				"id": "kamenridercraft:dynamaiting_lion_progrisekey"
+			},
+			"weight": 15
+		},
+		{
+			"result": {
+				"count": 1,
+				"id": "kamenridercraft:scouting_panda_progrisekey"
+			},
+			"weight": 15
+		},
+		{
+			"result": {
+				"count": 1,
+				"id": "kamenridercraft:fighting_jackal_progrisekey"
+			},
+			"weight": 10
+		}
+	]
+}
