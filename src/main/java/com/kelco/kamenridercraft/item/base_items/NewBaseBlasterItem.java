@@ -207,12 +207,13 @@ public class NewBaseBlasterItem extends BaseItem {
             serverLevel.playSound(null, user.getX(), user.getY(), user.getZ(), SoundEvents.BLAZE_SHOOT, SoundSource.PLAYERS,
                     1.0F, 1.0F / (user.level().getRandom().nextFloat() * 0.4F + 1.2F) + 1 * 0.5F);
 
-            if (user instanceof Player player) {
-                ItemStack stack = player.getItemInHand(InteractionHand.MAIN_HAND);
-                stack.hurtAndBreak(1, player, LivingEntity.getSlotForHand(player.getUsedItemHand()));
-                player.awardStat(Stats.ITEM_USED.get(this));
+            if (user instanceof ServerPlayer serverPlayer) {
+                ItemStack stack = serverPlayer.getItemInHand(InteractionHand.MAIN_HAND);
+                stack.hurtAndBreak(1, serverPlayer, LivingEntity.getSlotForHand(serverPlayer.getUsedItemHand()));
+                serverPlayer.awardStat(Stats.ITEM_USED.get(this));
                 tickCount = 0;
                 tag.putInt("ammo", tag.getInt("ammo") - 1);
+                serverPlayer.getCooldowns().addCooldown(this, firingRate);
                 if (getAmmo(false) == 0) {
                     isReloading = true;
                 }
