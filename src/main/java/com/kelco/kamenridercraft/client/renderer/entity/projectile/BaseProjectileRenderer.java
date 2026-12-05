@@ -32,6 +32,10 @@ public class BaseProjectileRenderer extends GeoEntityRenderer<BaseProjectileEnti
     public @Nullable RenderType getRenderType(BaseProjectileEntity animatable, ResourceLocation texture,
                                               @Nullable MultiBufferSource bufferSource, float partialTick) {
         if (animatable.isGlowing()) {
+            if (animatable.getTexture().contains("orange") || animatable.getTexture().contains("purple") ||
+                    animatable.getTexture().contains("fire_ball")) {
+                return RenderType.breezeEyes(texture);
+            }
             return RenderType.energySwirl(texture, 0 ,0);
         }
         return RenderType.entityTranslucent(texture);
