@@ -16,6 +16,7 @@ import net.minecraft.stats.Stats;
 import net.minecraft.world.InteractionHand;
 import net.minecraft.world.InteractionResultHolder;
 import net.minecraft.world.entity.Entity;
+import net.minecraft.world.entity.EquipmentSlot;
 import net.minecraft.world.entity.LivingEntity;
 import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.item.Item;
@@ -150,8 +151,11 @@ public class NewBaseBlasterItem extends BaseItem {
     @Override
     public @NotNull InteractionResultHolder<ItemStack> use(Level level, Player player, InteractionHand usedHand) {
         ItemStack itemStack = player.getItemInHand(usedHand);
+        boolean costMeter = (!player.isCreative()) &&
+                (!(player.getItemBySlot(EquipmentSlot.FEET).getItem() instanceof RiderDriverItem driverItem)
+                        || !driverItem.isTransformed(player) || !driverItem.riderName.toLowerCase().contains("ohma"));
         if (!getReloading(player.getItemInHand(usedHand)) && getAmmo(false, itemStack) > 0
-                && !player.getCooldowns().isOnCooldown(this) && (meterCost == 0 || meterCost <= player.getAttribute(KRCAttributes.ABILITY_METER).getValue())) {
+                && !player.getCooldowns().isOnCooldown(this) && (meterCost == 0 || !costMeter || meterCost <= player.getAttribute(KRCAttributes.ABILITY_METER).getValue())) {
             player.startUsingItem(usedHand);
             return InteractionResultHolder.consume(itemStack);
         }
@@ -215,7 +219,12 @@ public class NewBaseBlasterItem extends BaseItem {
                 serverPlayer.getUseItem().hurtAndBreak(1, serverPlayer, LivingEntity.getSlotForHand(serverPlayer.getUsedItemHand()));
                 serverPlayer.awardStat(Stats.ITEM_USED.get(this));
                 tickCount = 0;
-                setAmmo(getAmmo(false, serverPlayer.getUseItem()) - 1, serverPlayer.getUseItem());
+                boolean costMeter = (!serverPlayer.isCreative()) &&
+                        (!(serverPlayer.getItemBySlot(EquipmentSlot.FEET).getItem() instanceof RiderDriverItem driverItem)
+                                || !driverItem.isTransformed(serverPlayer) || !driverItem.riderName.toLowerCase().contains("ohma"));
+                if (costMeter) {
+                    setAmmo(getAmmo(false, serverPlayer.getUseItem()) - 1, serverPlayer.getUseItem());
+                }
                 serverPlayer.getCooldowns().addCooldown(this, firingRate);
                 if (getAmmo(false, serverPlayer.getUseItem()) == 0) {
                     setReloading(true, serverPlayer.getUseItem());
@@ -234,7 +243,10 @@ public class NewBaseBlasterItem extends BaseItem {
                 return;
             }
             if (!requireFullDraw && getAmmo(false, stack) > 0 || drawTick >= drawTime && getAmmo(false, stack) > 0) {
-                if (meterCost == 0 || meterCost <= serverPlayer.getAttribute(KRCAttributes.ABILITY_METER).getValue()) {
+                boolean costMeter = (!serverPlayer.isCreative()) &&
+                        (!(livingEntity.getItemBySlot(EquipmentSlot.FEET).getItem() instanceof RiderDriverItem driverItem)
+                                || !driverItem.isTransformed(livingEntity) || !driverItem.riderName.toLowerCase().contains("ohma"));
+                if (meterCost == 0 || !costMeter || meterCost <= serverPlayer.getAttribute(KRCAttributes.ABILITY_METER).getValue()) {
                     fire(livingEntity, livingEntity.getDeltaMovement());
                 } else {
                     serverPlayer.displayClientMessage(Component.translatable("message.kamenridercraft.weapon_meter"), true);
@@ -276,7 +288,10 @@ public class NewBaseBlasterItem extends BaseItem {
                 if (!singleFire) {
                     if (getAmmo(false, stack) > 0) {
                         if (tickCount >= firingRate && getAmmo(false, stack) > 1) {
-                            if (meterCost == 0 || meterCost <= livingEntity.getAttribute(KRCAttributes.ABILITY_METER).getValue()) {
+                            boolean costMeter = (!(livingEntity instanceof Player player) || !player.isCreative()) &&
+                                    (!(livingEntity.getItemBySlot(EquipmentSlot.FEET).getItem() instanceof RiderDriverItem driverItem)
+                                            || !driverItem.isTransformed(livingEntity) || !driverItem.riderName.toLowerCase().contains("ohma"));
+                            if (meterCost == 0 || !costMeter || meterCost <= livingEntity.getAttribute(KRCAttributes.ABILITY_METER).getValue()) {
                                 fire(livingEntity, livingEntity.getDeltaMovement());
                             } else if (livingEntity instanceof Player player) {
                                 player.displayClientMessage(Component.translatable("message.kamenridercraft.weapon_meter"), true);
