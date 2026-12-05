@@ -78,7 +78,11 @@ public class SengokuDriverItem extends RiderDriverItem {
             RiderFormChangeItem formItem = getFormItem(itemStack, 1);
             if (getFormItem(itemStack, 2) == GaimRiderItems.JIMBER_GAIM_CORE.get() && itemStack.getItem() instanceof RiderDriverItem belt)
                 layerInfo.add(new RenderLayerInfo("belts/parts/sengoku_driver_" + belt.baseFormItem.getFormName(false), null));
-           if (getFormItem(itemStack, 2,henshin_tick) != GaimRiderItems.SUIKA_CORE.get()||getFormItem(itemStack, 2,henshin_tick) == CrossSeriesRiderItems.SIC_KUROKAGE_TOOPERS_SUIKA_CORE.get()) layerInfo.add(new RenderLayerInfo("belts/parts/sengoku_driver_" + formItem.getFormName(false), null));
+           if (getFormItem(itemStack, 2,henshin_tick) != GaimRiderItems.SUIKA_CORE.get()||getFormItem(itemStack, 2,henshin_tick) == CrossSeriesRiderItems.SIC_KUROKAGE_TOOPERS_SUIKA_CORE.get()){
+               if (formItem==GaimRiderItems.SHOWA_RIDER_LOCKSEED.asItem())layerInfo.add(new RenderLayerInfo("belts/parts/sengoku_driver_showa", null));
+               else if (formItem.toString().contains("heisei_"))layerInfo.add(new RenderLayerInfo("belts/parts/sengoku_driver_heisei", null));
+                else layerInfo.add(new RenderLayerInfo("belts/parts/sengoku_driver_" + formItem.getFormName(false), null));
+           }
         }
     }
 

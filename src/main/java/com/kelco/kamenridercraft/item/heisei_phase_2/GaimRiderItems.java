@@ -1622,11 +1622,11 @@ public class GaimRiderItems {
                 }
             }.setFormDelay(1).addCompatibilityList(canUseLegendLockseed).resetFormToBase().addToList(GAIM_TAB_ITEM));
 
-    public static final DeferredItem<Item> HEISEI_RIDER_LOCKSEED = ITEMS.register("heisei_rider_lockseed",
+
+    public static final DeferredItem<Item> HEISEI_GAIM_LOCKSEED = ITEMS.register("heisei_gaim_lockseed",
             () -> new RiderFormChangeItem(new Item.Properties(), "gaim_arms", "gaim", "sengoku_driver_belt",
-                    new MobEffectInstance(MobEffects.DAMAGE_BOOST, 40, 1, true, false)
-                    , new MobEffectInstance(MobEffects.MOVEMENT_SPEED, 40, 1, true, false)
-                    , new MobEffectInstance(MobEffects.JUMP, 40, 2, true, false)) {
+                    new MobEffectInstance(MobEffects.MOVEMENT_SPEED, 40, 0, true, false),
+                    new MobEffectInstance(MobEffects.DIG_SPEED, 40, 0, true, false)) {
                 public void transformationEffect(ItemStack itemstack, LivingEntity player, Double tick) {
                     super.transformationEffect(itemstack, player, tick);
                     if (tick == 1d) {
@@ -1636,7 +1636,252 @@ public class GaimRiderItems {
 
                     }
                 }
-            }.setFormDelay(1).addCompatibilityList(canUseLegendLockseed).resetFormToBase().addToList(GAIM_TAB_ITEM));
+            }.setFormDelay(1).addCompatibilityList(canUseLegendLockseed).resetFormToBase().useBasicModel().setModelName("heisei_rider_lockseed").addToList(Heisei15RiderLockseedItem.LOCKSEED));
+
+    public static final DeferredItem<Item> HEISEI_WIZARD_LOCKSEED = ITEMS.register("heisei_wizard_lockseed",
+            () -> new RiderFormChangeItem(new Item.Properties(), "wizard_arms", "gaim", "sengoku_driver_belt",
+                    new MobEffectInstance(MobEffects.MOVEMENT_SPEED, 40, 0, true, false)
+                    , new MobEffectInstance(MobEffects.FIRE_RESISTANCE, 40, 0, true, false)) {
+                public void transformationEffect(ItemStack itemstack, LivingEntity player, Double tick) {
+                    super.transformationEffect(itemstack, player, tick);
+                    if (tick == 1d) {
+                        ((ServerLevel) player.level()).sendParticles(ModParticles.RED_SPARK_PARTICLES.get(),
+                                player.getX(), player.getY() + 1,
+                                player.getZ(), 100, 0, 0, 0, 1);
+                        ((ServerLevel) player.level()).sendParticles(ModParticles.BLACK_SPARK_PARTICLES.get(),
+                                player.getX(), player.getY() + 1,
+                                player.getZ(), 20, 0, 0, 0, 1);
+
+                    }
+                }
+            }.setFormDelay(1).addCompatibilityList(canUseLegendLockseed).resetFormToBase().useBasicModel().setModelName("heisei_rider_lockseed").addToList(Heisei15RiderLockseedItem.LOCKSEED));
+
+    public static final DeferredItem<Item> HEISEI_FOURZE_LOCKSEED = ITEMS.register("heisei_fourze_lockseed",
+            () -> new RiderFormChangeItem(new Item.Properties(), "fourze_arms", "gaim", "sengoku_driver_belt",
+                    new MobEffectInstance(MobEffects.MOVEMENT_SPEED, 40, 0, true, false)
+                    , new MobEffectInstance(MobEffects.JUMP, 40, 1, true, false)) {
+
+                public void transformationEffect(ItemStack itemstack, LivingEntity player, Double tick) {
+                    super.transformationEffect(itemstack, player, tick);
+                    if (tick == 1d) {
+                        ((ServerLevel) player.level()).sendParticles(ModParticles.WHITE_SPARK_PARTICLES.get(),
+                                player.getX(), player.getY() + 1,
+                                player.getZ(), 100, 0, 0, 0, 1);
+                        ((ServerLevel) player.level()).sendParticles(ModParticles.ORANGE_SPARK_PARTICLES.get(),
+                                player.getX(), player.getY() + 1,
+                                player.getZ(), 20, 0, 0, 0, 1);
+
+                    }
+                }
+            }.setFormDelay(1).addCompatibilityList(canUseLegendLockseed).resetFormToBase().useBasicModel().setModelName("heisei_rider_lockseed").addToList(Heisei15RiderLockseedItem.LOCKSEED));
+
+    public static final DeferredItem<Item> HEISEI_OOO_LOCKSEED = ITEMS.register("heisei_ooo_lockseed",
+            () -> new RiderFormChangeItem(new Item.Properties(), "ooo_arms", "gaim", "sengoku_driver_belt",
+                    new MobEffectInstance(MobEffects.NIGHT_VISION, 400, 1, true, false),
+                    new MobEffectInstance(MobEffects.DIG_SPEED, 40, 1, true, false),
+                    new MobEffectInstance(MobEffects.JUMP, 40, 2, true, false)) {
+                public void transformationEffect(ItemStack itemstack, LivingEntity player, Double tick) {
+                    super.transformationEffect(itemstack, player, tick);
+                    if (tick == 1d) {
+                        ((ServerLevel) player.level()).sendParticles(ModParticles.RED_SPARK_PARTICLES.get(),
+                                player.getX(), player.getY() + 1,
+                                player.getZ(), 100, 0, 0, 0, 1);
+                        ((ServerLevel) player.level()).sendParticles(ModParticles.YELLOW_SPARK_PARTICLES.get(),
+                                player.getX(), player.getY() + 1,
+                                player.getZ(), 100, 0, 0, 0, 1);
+                        ((ServerLevel) player.level()).sendParticles(ModParticles.GREEN_SPARK_PARTICLES.get(),
+                                player.getX(), player.getY() + 1,
+                                player.getZ(), 100, 0, 0, 0, 1);
+
+                    }
+                }
+            }.setFormDelay(1).addCompatibilityList(canUseLegendLockseed).resetFormToBase().useBasicModel().setModelName("heisei_rider_lockseed").addToList(Heisei15RiderLockseedItem.LOCKSEED));
+
+    public static final DeferredItem<Item> HEISEI_W_LOCKSEED = ITEMS.register("heisei_w_lockseed",
+            () -> new RiderFormChangeItem(new Item.Properties(), "w_arms", "gaim", "sengoku_driver_belt",
+                    new MobEffectInstance(MobEffects.MOVEMENT_SPEED, 40, 1, true, false),
+                    new MobEffectInstance(MobEffects.JUMP, 40, 0, true, false),
+                    new MobEffectInstance(MobEffects.DAMAGE_BOOST, 40, 1, true, false),
+                    new MobEffectInstance(EffectCore.PUNCH, 40, 0, true, false)) {
+                public void transformationEffect(ItemStack itemstack, LivingEntity player, Double tick) {
+                    super.transformationEffect(itemstack, player, tick);
+                    if (tick == 1d) {
+                        ((ServerLevel) player.level()).sendParticles(ModParticles.GREEN_SPARK_PARTICLES.get(),
+                                player.getX(), player.getY() + 1,
+                                player.getZ(), 100, 0, 0, 0, 1);
+                        ((ServerLevel) player.level()).sendParticles(ModParticles.PURPLE_SPARK_PARTICLES.get(),
+                                player.getX(), player.getY() + 1,
+                                player.getZ(), 100, 0, 0, 0, 1);
+
+                    }
+                }
+            }.setFormDelay(1).addCompatibilityList(canUseLegendLockseed).resetFormToBase().useBasicModel().setModelName("heisei_rider_lockseed").addToList(Heisei15RiderLockseedItem.LOCKSEED));
+
+    public static final DeferredItem<Item> HEISEI_DECADE_LOCKSEED = ITEMS.register("heisei_decade_lockseed",
+            () -> new RiderFormChangeItem(new Item.Properties(), "decade_arms", "gaim", "sengoku_driver_belt",
+                    new MobEffectInstance(MobEffects.DAMAGE_BOOST, 40, 0, true, false),
+                    new MobEffectInstance(MobEffects.DIG_SPEED, 40, 2, true, false)) {
+                public void transformationEffect(ItemStack itemstack, LivingEntity player, Double tick) {
+                    super.transformationEffect(itemstack, player, tick);
+                    if (tick == 1d) {
+                        ((ServerLevel) player.level()).sendParticles(ModParticles.GREEN_SPARK_PARTICLES.get(),
+                                player.getX(), player.getY() + 1,
+                                player.getZ(), 20, 0, 0, 0, 1);
+                        ((ServerLevel) player.level()).sendParticles(ModParticles.PINK_SPARK_PARTICLES.get(),
+                                player.getX(), player.getY() + 1,
+                                player.getZ(), 100, 0, 0, 0, 1);
+
+                    }
+                }
+            }.setFormDelay(1).addCompatibilityList(canUseLegendLockseed).resetFormToBase().useBasicModel().setModelName("heisei_rider_lockseed").addToList(Heisei15RiderLockseedItem.LOCKSEED));
+
+    public static final DeferredItem<Item> HEISEI_KIVA_LOCKSEED = ITEMS.register("heisei_kiva_lockseed",
+            () -> new RiderFormChangeItem(new Item.Properties(), "kiva_arms", "gaim", "sengoku_driver_belt",
+                    new MobEffectInstance(MobEffects.MOVEMENT_SPEED, 40, 0, true, false),
+                    new MobEffectInstance(MobEffects.DAMAGE_BOOST, 40, 0, true, false),
+                    new MobEffectInstance(MobEffects.DAMAGE_RESISTANCE, 40, 0, true, false)) {
+                public void transformationEffect(ItemStack itemstack, LivingEntity player, Double tick) {
+                    super.transformationEffect(itemstack, player, tick);
+                    if (tick == 1d) {
+                        ((ServerLevel) player.level()).sendParticles(ModParticles.YELLOW_SPARK_PARTICLES.get(),
+                                player.getX(), player.getY() + 1,
+                                player.getZ(), 100, 0, 0, 0, 1);
+                        ((ServerLevel) player.level()).sendParticles(ModParticles.RED_SPARK_PARTICLES.get(),
+                                player.getX(), player.getY() + 1,
+                                player.getZ(), 20, 0, 0, 0, 1);
+
+                    }
+                }
+            }.setFormDelay(1).addCompatibilityList(canUseLegendLockseed).resetFormToBase().useBasicModel().setModelName("heisei_rider_lockseed").addToList(Heisei15RiderLockseedItem.LOCKSEED));
+
+    public static final DeferredItem<Item> HEISEI_DEN_O_LOCKSEED = ITEMS.register("heisei_den_o_lockseed",
+            () -> new RiderFormChangeItem(new Item.Properties(), "den_o_arms", "gaim", "sengoku_driver_belt",
+                    new MobEffectInstance(MobEffects.DAMAGE_BOOST, 40, 1, true, false),
+                    new MobEffectInstance(MobEffects.DIG_SPEED, 40, 0, true, false)) {
+                public void transformationEffect(ItemStack itemstack, LivingEntity player, Double tick) {
+                    super.transformationEffect(itemstack, player, tick);
+                    if (tick == 1d) {
+                        ((ServerLevel) player.level()).sendParticles(ModParticles.RED_SPARK_PARTICLES.get(),
+                                player.getX(), player.getY() + 1,
+                                player.getZ(), 100, 0, 0, 0, 1);
+
+                    }
+                }
+            }.setFormDelay(1).addCompatibilityList(canUseLegendLockseed).resetFormToBase().useBasicModel().setModelName("heisei_rider_lockseed").addToList(Heisei15RiderLockseedItem.LOCKSEED));
+
+    public static final DeferredItem<Item> HEISEI_KABUTO_LOCKSEED = ITEMS.register("heisei_kabuto_lockseed",
+            () -> new RiderFormChangeItem(new Item.Properties(), "kabuto_arms", "gaim", "sengoku_driver_belt",
+                    new MobEffectInstance(MobEffects.MOVEMENT_SPEED, 40, 3, true, false),
+                    new MobEffectInstance(MobEffects.DIG_SPEED, 40, 3, true, false)) {
+                public void transformationEffect(ItemStack itemstack, LivingEntity player, Double tick) {
+                    super.transformationEffect(itemstack, player, tick);
+                    if (tick == 1d) {
+                        ((ServerLevel) player.level()).sendParticles(ModParticles.RED_SPARK_PARTICLES.get(),
+                                player.getX(), player.getY() + 1,
+                                player.getZ(), 100, 0, 0, 0, 1);
+
+                    }
+                }
+            }.setFormDelay(1).addCompatibilityList(canUseLegendLockseed).resetFormToBase().useBasicModel().setModelName("heisei_rider_lockseed").addToList(Heisei15RiderLockseedItem.LOCKSEED));
+
+    public static final DeferredItem<Item> HEISEI_HIBIKI_LOCKSEED = ITEMS.register("heisei_hibiki_lockseed",
+            () -> new RiderFormChangeItem(new Item.Properties(), "hibiki_arms", "gaim", "sengoku_driver_belt",
+                    new MobEffectInstance(MobEffects.DAMAGE_BOOST, 40, 0, true, false),
+                    new MobEffectInstance(MobEffects.DIG_SPEED, 40, 1, true, false),
+                    new MobEffectInstance(MobEffects.MOVEMENT_SPEED, 40, 0, true, false)) {
+                public void transformationEffect(ItemStack itemstack, LivingEntity player, Double tick) {
+                    super.transformationEffect(itemstack, player, tick);
+                    if (tick == 1d) {
+                        ((ServerLevel) player.level()).sendParticles(ModParticles.PURPLE_SPARK_PARTICLES.get(),
+                                player.getX(), player.getY() + 1,
+                                player.getZ(), 100, 0, 0, 0, 1);
+
+                    }
+                }
+            }.setFormDelay(1).addCompatibilityList(canUseLegendLockseed).resetFormToBase().useBasicModel().setModelName("heisei_rider_lockseed").addToList(Heisei15RiderLockseedItem.LOCKSEED));
+
+    public static final DeferredItem<Item> HEISEI_BLADE_LOCKSEED = ITEMS.register("heisei_blade_lockseed",
+            () -> new RiderFormChangeItem(new Item.Properties(), "blade_arms", "gaim", "sengoku_driver_belt",
+                    new MobEffectInstance(MobEffects.DIG_SPEED, 40, 1, true, false),
+                    new MobEffectInstance(MobEffects.DAMAGE_BOOST, 40, 1, true, false)) {
+                public void transformationEffect(ItemStack itemstack, LivingEntity player, Double tick) {
+                    super.transformationEffect(itemstack, player, tick);
+                    if (tick == 1d) {
+                        ((ServerLevel) player.level()).sendParticles(ModParticles.BLUE_SPARK_PARTICLES.get(),
+                                player.getX(), player.getY() + 1,
+                                player.getZ(), 100, 0, 0, 0, 1);
+
+                    }
+                }
+            }.setFormDelay(1).addCompatibilityList(canUseLegendLockseed).resetFormToBase().useBasicModel().setModelName("heisei_rider_lockseed").addToList(Heisei15RiderLockseedItem.LOCKSEED));
+
+    public static final DeferredItem<Item> HEISEI_FAIZ_LOCKSEED = ITEMS.register("heisei_faiz_lockseed",
+            () -> new RiderFormChangeItem(new Item.Properties(), "faiz_arms", "gaim", "sengoku_driver_belt",
+                    new MobEffectInstance(MobEffects.DAMAGE_BOOST, 40, 2, true, false),
+                    new MobEffectInstance(MobEffects.DAMAGE_RESISTANCE, 40, 0, true, false),
+                    new MobEffectInstance(MobEffects.NIGHT_VISION, 400, 0, true, false)) {
+                public void transformationEffect(ItemStack itemstack, LivingEntity player, Double tick) {
+                    super.transformationEffect(itemstack, player, tick);
+                    if (tick == 1d) {
+                        ((ServerLevel) player.level()).sendParticles(ModParticles.RED_SPARK_PARTICLES.get(),
+                                player.getX(), player.getY() + 1,
+                                player.getZ(), 100, 0, 0, 0, 1);
+
+                    }
+                }
+            }.setFormDelay(1).addCompatibilityList(canUseLegendLockseed).resetFormToBase().useBasicModel().setModelName("heisei_rider_lockseed").addToList(Heisei15RiderLockseedItem.LOCKSEED));
+
+    public static final DeferredItem<Item> HEISEI_RYUKI_LOCKSEED = ITEMS.register("heisei_ryuki_lockseed",
+            () -> new RiderFormChangeItem(new Item.Properties(), "ryuki_arms", "gaim", "sengoku_driver_belt",
+                    new MobEffectInstance(MobEffects.FIRE_RESISTANCE, 40, 0, true, false),
+                    new MobEffectInstance(MobEffects.MOVEMENT_SPEED, 40, 0, true, false),
+                    new MobEffectInstance(MobEffects.DIG_SPEED, 40, 0, true, false)) {
+                public void transformationEffect(ItemStack itemstack, LivingEntity player, Double tick) {
+                    super.transformationEffect(itemstack, player, tick);
+                    if (tick == 1d) {
+                        ((ServerLevel) player.level()).sendParticles(ModParticles.RED_SPARK_PARTICLES.get(),
+                                player.getX(), player.getY() + 1,
+                                player.getZ(), 100, 0, 0, 0, 1);
+                        ((ServerLevel) player.level()).sendParticles(ModParticles.GREY_SPARK_PARTICLES.get(),
+                                player.getX(), player.getY() + 1,
+                                player.getZ(), 20, 0, 0, 0, 1);
+
+                    }
+                }
+            }.setFormDelay(1).addCompatibilityList(canUseLegendLockseed).resetFormToBase().useBasicModel().setModelName("heisei_rider_lockseed").addToList(Heisei15RiderLockseedItem.LOCKSEED));
+
+    public static final DeferredItem<Item> HEISEI_AGITO_LOCKSEED = ITEMS.register("heisei_agito_lockseed",
+            () -> new RiderFormChangeItem(new Item.Properties(), "agito_arms", "gaim", "sengoku_driver_belt",
+                    new MobEffectInstance(MobEffects.MOVEMENT_SPEED, 40, 0, true, false),
+                    new MobEffectInstance(MobEffects.DAMAGE_BOOST, 40, 0, true, false)) {
+                public void transformationEffect(ItemStack itemstack, LivingEntity player, Double tick) {
+                    super.transformationEffect(itemstack, player, tick);
+                    if (tick == 1d) {
+                        ((ServerLevel) player.level()).sendParticles(ModParticles.YELLOW_SPARK_PARTICLES.get(),
+                                player.getX(), player.getY() + 1,
+                                player.getZ(), 100, 0, 0, 0, 1);
+
+                    }
+                }
+            }.setFormDelay(1).addCompatibilityList(canUseLegendLockseed).resetFormToBase().useBasicModel().setModelName("heisei_rider_lockseed").addToList(Heisei15RiderLockseedItem.LOCKSEED));
+
+    public static final DeferredItem<Item> HEISEI_KUUGA_LOCKSEED = ITEMS.register("heisei_kuuga_lockseed",
+            () -> new RiderFormChangeItem(new Item.Properties(), "kuuga_arms", "gaim", "sengoku_driver_belt",
+                    new MobEffectInstance(EffectCore.PUNCH, 40, 2, true, false)) {
+                public void transformationEffect(ItemStack itemstack, LivingEntity player, Double tick) {
+                    super.transformationEffect(itemstack, player, tick);
+                    if (tick == 1d) {
+                        ((ServerLevel) player.level()).sendParticles(ModParticles.RED_SPARK_PARTICLES.get(),
+                                player.getX(), player.getY() + 1,
+                                player.getZ(), 100, 0, 0, 0, 1);
+
+                    }
+                }
+            }.setFormDelay(1).addCompatibilityList(canUseLegendLockseed).resetFormToBase().useBasicModel().setModelName("heisei_rider_lockseed").addToList(Heisei15RiderLockseedItem.LOCKSEED));
+
+
+    public static final DeferredItem<Item> HEISEI_RIDER_LOCKSEED = ITEMS.register("heisei_rider_lockseed",
+            () -> new Heisei15RiderLockseedItem(new Item.Properties()).addToList(GAIM_TAB_ITEM));
 
     public static final DeferredItem<Item> SAKURA_HURRICANE = ITEMS.register("sakura_hurricane",
             () -> new SummonBikeItem(new Item.Properties(), MobsCore.SAKURA_HURRICANE)
