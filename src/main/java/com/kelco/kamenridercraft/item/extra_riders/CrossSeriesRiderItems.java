@@ -1,16 +1,23 @@
 package com.kelco.kamenridercraft.item.extra_riders;
 
 import com.kelco.kamenridercraft.KamenRiderCraftCore;
+import com.kelco.kamenridercraft.client.renderer.armor.render_layer.render_layer_info.RenderLayerInfo;
+import com.kelco.kamenridercraft.client.renderer.armor.render_layer.render_layer_info.custom.SicSuikaArmsRenderLayerInfo;
+import com.kelco.kamenridercraft.client.renderer.armor.render_layer.render_layer_info.custom.miniRenderLayerInfo;
 import com.kelco.kamenridercraft.effects.EffectCore;
+import com.kelco.kamenridercraft.item.base_items.RiderDriverItem;
 import com.kelco.kamenridercraft.item.base_items.RiderFormChangeItem;
 import com.kelco.kamenridercraft.item.heisei_phase_1.KuugaRiderItems;
 import com.kelco.kamenridercraft.item.heisei_phase_1.hibiki.OniFormChangeItem;
+import com.kelco.kamenridercraft.item.heisei_phase_2.GaimRiderItems;
 import com.kelco.kamenridercraft.particle.ModParticles;
+import com.kelco.kamenridercraft.world.attribute.KRCAttributes;
 import net.minecraft.core.particles.ParticleTypes;
 import net.minecraft.server.level.ServerLevel;
 import net.minecraft.world.effect.MobEffectInstance;
 import net.minecraft.world.effect.MobEffects;
 import net.minecraft.world.entity.EntityType;
+import net.minecraft.world.entity.EquipmentSlot;
 import net.minecraft.world.entity.LightningBolt;
 import net.minecraft.world.entity.LivingEntity;
 import net.minecraft.world.item.Item;
@@ -20,10 +27,44 @@ import net.neoforged.bus.api.IEventBus;
 import net.neoforged.neoforge.registries.DeferredItem;
 import net.neoforged.neoforge.registries.DeferredRegister;
 
+import java.util.List;
+
+import static com.kelco.kamenridercraft.item.KRCCreativeTabs.GAIM_TAB_ITEM;
 import static com.kelco.kamenridercraft.item.heisei_phase_1.BladeRiderItems.*;
 
 public class CrossSeriesRiderItems {
     public static final DeferredRegister.Items ITEMS = DeferredRegister.createItems(KamenRiderCraftCore.MOD_ID);
+
+
+
+    public static final DeferredItem<Item>SIC_KUROKAGE_TOOPERS_SUIKA_CORE = ITEMS.register("sic_suika_core",
+            () -> new RiderFormChangeItem(new Item.Properties(), "", "kurokage_troopers", "blank",
+                    new MobEffectInstance(MobEffects.SATURATION, 40, 0, true, false),
+                    new MobEffectInstance(EffectCore.BIG, 40, 0, true, false)){
+                public void SetUnlimitedModels(List<RenderLayerInfo> layerInfo, ItemStack itemStack, LivingEntity rider, EquipmentSlot slot) {
+                    if (!RiderDriverItem.isTransformingFromBlank(itemStack, rider) || RiderDriverItem.isTransformingFromBlank(itemStack, rider) && rider.getAttribute(KRCAttributes.IS_TRANSFORMING).getBaseValue() < 10) {
+                        if (slot == EquipmentSlot.HEAD){
+                            layerInfo.add(new SicSuikaArmsRenderLayerInfo("sic_suika_arms_yoroi_mode", "sic_suika_arms_yoroi_mode"));
+                            layerInfo.add(new miniRenderLayerInfo(((RiderDriverItem) itemStack.getItem()).riderName,((RiderDriverItem) itemStack.getItem()).riderName));
+                        } else if (slot == EquipmentSlot.FEET) {
+                            layerInfo.add(new miniRenderLayerInfo("belts/sengoku_driver_belt_"+((RiderDriverItem) itemStack.getItem()).riderName,null));
+                            layerInfo.add(new RenderLayerInfo("belts/parts/sengoku_driver_suika_arms",null));
+                        }
+                    }
+                }
+            }.changeSlot(2).addNeedForm(GaimRiderItems.SUIKA_LOCKSEED.asItem()).setFormDelay(10).setModelName("gaim_logo").useBasicModel());
+
+
+    public static final DeferredItem<Item> SIC_KUROKAGE_TOOPERS_CORE = ITEMS.register("sic_kurokage_troopers_core",
+            () -> new RiderFormChangeItem(new Item.Properties(), "", "kurokage_troopers", "sengoku_driver_belt_kurokage_troopers",
+                    new MobEffectInstance(MobEffects.SATURATION, 40, 0, true, false)){
+                public void SetUnlimitedModels(List<RenderLayerInfo> layerInfo, ItemStack itemStack, LivingEntity rider, EquipmentSlot slot) {
+                    if (slot == EquipmentSlot.HEAD && !RiderDriverItem.isTransforming(rider)) {
+                        layerInfo.add(new RenderLayerInfo("part/kurokage_bata", "part/kachidoki_bata_r"));
+                        layerInfo.add(new RenderLayerInfo("part/sic_kurokage_hat", "part/sic_kurokage_hat"));
+                    }
+                }
+            }.changeSlot(2).addAlternative(SIC_KUROKAGE_TOOPERS_SUIKA_CORE.get()).addIncompatibleForm(GaimRiderItems.SUIKA_LOCKSEED.asItem()).setFormDelay(10).setModelName("gaim_logo").useBasicModel());
 
 
     public static final DeferredItem<Item>  GREEN_KING_STONE_ARTIST = ITEMS.register("green_king_stone_artist",
@@ -41,7 +82,7 @@ public class CrossSeriesRiderItems {
                             player.getX(), player.getY()+1,
                             player.getZ(), 50, 0, 0, 0, 1);
                 }
-            }.hasSD().isGlowing().hasCape().useBasicModel().setModelName("green_king_stone"));
+            }.hasSD().addAlternative(SIC_KUROKAGE_TOOPERS_CORE.get()).isGlowing().hasCape().useBasicModel().setModelName("green_king_stone"));
 
 
     public static final DeferredItem<Item> TYPHOON_CORE_ARTIST = ITEMS.register("typhoon_core_artist",

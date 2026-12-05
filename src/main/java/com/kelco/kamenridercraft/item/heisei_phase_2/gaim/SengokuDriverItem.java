@@ -6,6 +6,7 @@ import com.kelco.kamenridercraft.item.ModdedItemCore;
 import com.kelco.kamenridercraft.item.base_items.RiderArmorItem;
 import com.kelco.kamenridercraft.item.base_items.RiderDriverItem;
 import com.kelco.kamenridercraft.item.base_items.RiderFormChangeItem;
+import com.kelco.kamenridercraft.item.extra_riders.CrossSeriesRiderItems;
 import com.kelco.kamenridercraft.item.heisei_phase_2.GaimRiderItems;
 import com.kelco.kamenridercraft.world.attribute.KRCAttributes;
 import net.minecraft.core.Holder;
@@ -40,7 +41,7 @@ public class SengokuDriverItem extends RiderDriverItem {
         } else if (isTransformingFromBlank(itemstack, rider) &henshin_tick > 8) {
             return "blank";
         } else if (equipmentSlot == EquipmentSlot.HEAD) {
-            if (getFormItem(itemstack, 2,henshin_tick) == GaimRiderItems.SUIKA_CORE.get()) {
+            if (getFormItem(itemstack, 2,henshin_tick) == GaimRiderItems.SUIKA_CORE.get()||getFormItem(itemstack, 2,henshin_tick) == CrossSeriesRiderItems.SIC_KUROKAGE_TOOPERS_SUIKA_CORE.get()) {
                 return "blank";
             }
            return riderName + getFormItem(itemstack, 2,henshin_tick).getFormName(fly);
@@ -77,7 +78,7 @@ public class SengokuDriverItem extends RiderDriverItem {
             RiderFormChangeItem formItem = getFormItem(itemStack, 1);
             if (getFormItem(itemStack, 2) == GaimRiderItems.JIMBER_GAIM_CORE.get() && itemStack.getItem() instanceof RiderDriverItem belt)
                 layerInfo.add(new RenderLayerInfo("belts/parts/sengoku_driver_" + belt.baseFormItem.getFormName(false), null));
-           if (getFormItem(itemStack, 2,henshin_tick) != GaimRiderItems.SUIKA_CORE.get()) layerInfo.add(new RenderLayerInfo("belts/parts/sengoku_driver_" + formItem.getFormName(false), null));
+           if (getFormItem(itemStack, 2,henshin_tick) != GaimRiderItems.SUIKA_CORE.get()||getFormItem(itemStack, 2,henshin_tick) == CrossSeriesRiderItems.SIC_KUROKAGE_TOOPERS_SUIKA_CORE.get()) layerInfo.add(new RenderLayerInfo("belts/parts/sengoku_driver_" + formItem.getFormName(false), null));
         }
     }
 
@@ -134,6 +135,12 @@ public class SengokuDriverItem extends RiderDriverItem {
                 }
             }
             case HEAD-> {
+                if (getFormItem(itemstack, 2, getFormItem(itemstack, 2).getHenshinTick() + 1) == getFormItem(itemstack, 2)) {
+                    if (itemstack.has(DataComponents.CUSTOM_DATA)) {
+                        CompoundTag tag = Objects.requireNonNull(itemstack.get(DataComponents.CUSTOM_DATA)).getUnsafe();
+                        if ((!tag.getBoolean("Update_form"))&&getFormItem(itemstack, 2)==GaimRiderItems.RENGEZA_BUJIN_GAIM_CORE.asItem()) return !Objects.equals(part, "rightLeg")&&!Objects.equals(part, "leftLeg");
+                    }
+                }
                     return true;
             }
             case CHEST -> {

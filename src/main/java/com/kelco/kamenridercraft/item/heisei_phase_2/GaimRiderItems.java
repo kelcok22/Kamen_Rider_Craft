@@ -2,6 +2,7 @@ package com.kelco.kamenridercraft.item.heisei_phase_2;
 
 import com.kelco.kamenridercraft.KamenRiderCraftCore;
 import com.kelco.kamenridercraft.client.renderer.armor.render_layer.render_layer_info.RenderLayerInfo;
+import com.kelco.kamenridercraft.client.renderer.armor.render_layer.render_layer_info.custom.RengezaRenderLayerInfo;
 import com.kelco.kamenridercraft.client.renderer.armor.render_layer.render_layer_info.custom.GaimArmsRenderLayerInfo;
 import com.kelco.kamenridercraft.client.renderer.armor.render_layer.render_layer_info.custom.RocketRenderLayerInfo;
 import com.kelco.kamenridercraft.client.renderer.armor.render_layer.render_layer_info.custom.miniRenderLayerInfo;
@@ -1805,8 +1806,21 @@ public class GaimRiderItems {
 
     public static final DeferredItem<Item> BASIC_BUJIN_GAIM_CORE = ITEMS.register("basic_bujin_gaim_core",
             () -> new RiderFormChangeItem(new Item.Properties(), "", "bujin_gaim", "sengoku_driver_belt_bujin_gaim",
-                    new MobEffectInstance(MobEffects.SATURATION, 40, 0, true, false)).changeSlot(2)
-                    .setFormDelay(10).setModelName("gaim_logo").useBasicModel());
+                    new MobEffectInstance(MobEffects.SATURATION, 40, 0, true, false))
+                    .changeSlot(2).setFormDelay(10).setModelName("gaim_logo").useBasicModel());
+
+    public static final DeferredItem<Item> RENGEZA_BUJIN_GAIM_CORE = ITEMS.register("rengeza_bujin_gaim_core",
+            () -> new RiderFormChangeItem(new Item.Properties(), "", "bujin_gaim", "sengoku_driver_belt_bujin_gaim",
+                    new MobEffectInstance(MobEffects.SATURATION, 40, 0, true, false)){
+                public void SetUnlimitedModels(List<RenderLayerInfo> layerInfo, ItemStack itemStack, LivingEntity rider, EquipmentSlot slot) {
+                    if (!RiderDriverItem.isTransformingFromBlank(itemStack, rider) || RiderDriverItem.isTransformingFromBlank(itemStack, rider) && rider.getAttribute(KRCAttributes.IS_TRANSFORMING).getBaseValue() < 10) {
+                        if (slot == EquipmentSlot.HEAD) {
+                            layerInfo.add(new RengezaRenderLayerInfo());
+                        }
+                    }
+                }
+            }.setModifiedPosition("big_shoes.modifier").setModifiedPositionLayer("position_1").changeSlot(2).setFormDelay(10).setModelName("gaim_logo").useBasicModel());
+
 
     public static final DeferredItem<Item> SENGOKU_DRIVER_BUJIN_GAIM = ITEMS.register("sengoku_driver_bujin_gaim",
             () -> new SengokuDriverItem(ArmorMaterials.DIAMOND, "bujin_gaim", BLOOD_ORANGE_LOCKSEED, GAIM_HELMET, GAIM_CHESTPLATE, GAIM_LEGGINGS, new Item.Properties())
@@ -1849,7 +1863,7 @@ public class GaimRiderItems {
                     .addExtraBaseFormItems(BASIC_JAM_CORE).addToList(GAIM_TAB_ITEM).changeRepairItem(HIMAWRI_LOCKSEED.get()));
 
     public static final DeferredItem<Item> BASIC_KUROKAGE_TOOPERS_CORE = ITEMS.register("basic_kurokage_troopers_core",
-            () -> new RiderFormChangeItem(new Item.Properties(), "", "kurokage_troopers", "sengoku_driver_belt_kurokage_trooper",
+            () -> new RiderFormChangeItem(new Item.Properties(), "", "kurokage_troopers", "sengoku_driver_belt_kurokage_troopers",
                     new MobEffectInstance(MobEffects.SATURATION, 40, 0, true, false)).changeSlot(2)
                     .setFormDelay(10).setModelName("gaim_logo").useBasicModel());
 
