@@ -337,7 +337,7 @@ public class GavvRiderItems {
 							player.getX(), player.getY()+1,
 							player.getZ(), 40, 0, 0, 0, 1);
 				}
-			}.isGlowing().useBasicModel().addToList(com.kelco.kamenridercraft.item.KRCCreativeTabs.GAVV_TAB_ITEM));
+			}.isGlowing().changeModel("valen.geo.json").useBasicModel().addToList(com.kelco.kamenridercraft.item.KRCCreativeTabs.GAVV_TAB_ITEM));
 
 	public static final DeferredItem<Item> GURUCAN_GOCHIZO_VALEN = ITEMS.register("gurucan_gochizo_valen",
 			() -> new RiderFormChangeItem(new Item.Properties(),"_gurucan","valen_frappe_custom","vrastumgear_belt_frappe",
