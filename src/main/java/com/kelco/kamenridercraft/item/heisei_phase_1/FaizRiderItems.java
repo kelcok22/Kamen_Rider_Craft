@@ -514,7 +514,7 @@ public class FaizRiderItems {
 	public static final DeferredItem<Item> MUEZ_EDGE = ITEMS.register("muez_edge",
 			() -> new BaseSwordItem(Tiers.DIAMOND, 5, -2.4F, new Item.Properties().rarity(Rarity.UNCOMMON)).addToList(FAIZ_TAB_ITEM).changeRepairItem(BLANK_MISSION_MEMORY.get()));
 	public static final DeferredItem<Item> MUEZ_PHONE_BURST_MODE = ITEMS.register("muez_phone_burst",
-			() -> new NewBaseBlasterItem(new Item.Properties()).setPreset(BLASTER)
+			() -> new NewBaseBlasterItem(new Item.Properties()).setPreset(BURST_BLASTER)
 					.setModelAndTexture("blue_laser", "laser")
 					.changeRepairItem(BLANK_MISSION_MEMORY.get()).addToList(FAIZ_TAB_ITEM));
 	public static final DeferredItem<Item> MUEZ_PHONE_KNUCKLE_MODE = ITEMS.register("muez_phone_knuckle",

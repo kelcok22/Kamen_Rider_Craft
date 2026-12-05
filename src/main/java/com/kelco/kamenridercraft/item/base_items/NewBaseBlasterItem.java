@@ -83,10 +83,9 @@ public class NewBaseBlasterItem extends BaseItem {
                     model = "short_laser";
                     accuracyMod = 2;
                 } else if (preset.equals(BlasterPreset.BURST_BLASTER)) {
-                    projDamage = 4;
                     firingRate = 3;
                     reloadTimePerShot = 20;
-                    maxAmmo = 3;
+                    maxAmmo = 4;
                     model = "laser";
                     accuracyMod = 2;
                 } else {
@@ -286,6 +285,8 @@ public class NewBaseBlasterItem extends BaseItem {
             return UseAnim.NONE;
         }
     }
+
+    //fix constructors by add additem
 
     public int getUseDuration(@NotNull ItemStack stack, @NotNull LivingEntity entity) {
         return 72000;
