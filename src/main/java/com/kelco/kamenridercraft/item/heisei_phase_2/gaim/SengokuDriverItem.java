@@ -46,12 +46,12 @@ public class SengokuDriverItem extends RiderDriverItem {
             }
            return riderName + getFormItem(itemstack, 2,henshin_tick).getFormName(fly);
         } else if (equipmentSlot == EquipmentSlot.CHEST)
-            if (isTransforming(rider) && !isTransformingFromBlank(itemstack, rider)& henshin_tick> 10) return "blank_arms";
+            if (isTransforming(rider) && !isTransformingFromBlank(itemstack, rider)& henshin_tick> 10&&wasSlotChanged(itemstack,1)) return "blank_arms";
             else if (getFormItem(itemstack, 2) == GaimRiderItems.JIMBER_GAIM_CORE.get()) {
                 return "jimbar_arms_" + riderName;
             } else return "blank";
 
-        if (isTransforming(rider)&henshin_tick> 10) return "blank_arms";
+        if (isTransforming(rider)&henshin_tick> 10&&wasSlotChanged(itemstack,1)) return "blank_arms";
         else return getFormItem(itemstack, 1).getFormName(fly);
     }
 

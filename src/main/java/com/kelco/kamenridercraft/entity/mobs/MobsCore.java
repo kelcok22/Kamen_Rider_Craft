@@ -724,6 +724,13 @@ public class MobsCore {
     public static final DeferredItem<BaseSpawnEggItem> SIGURD_SPAWN_EGG = ITEMS.register("sigurd_spawn_egg",
             () -> new BaseSpawnEggItem(SIGURD, 0xff0000, 0xd2f3e8, new Item.Properties()));
 
+    public static final DeferredHolder<EntityType<?>, EntityType<BujinGaimEntity>> BUJIN_GAIM = MOBLIST.register("bujin_gaim",
+            () -> EntityType.Builder.of(BujinGaimEntity::new, MobCategory.MONSTER).sized(0.6F, 1.95F).clientTrackingRange(8).build(KamenRiderCraftCore.MOD_ID + ":bujin_gaim"));
+
+    public static final DeferredItem<BaseSpawnEggItem> BUJIN_GAIM_SPAWN_EGG = ITEMS.register("bujin_gaim_spawn_egg",
+            () -> new BaseSpawnEggItem(BUJIN_GAIM, 0xff0f16, 0x1e1e1e, new Item.Properties()));
+
+
     public static final DeferredHolder<EntityType<?>, EntityType<RosyuoEntity>> ROSYUO = MOBLIST.register("rosyuo",
             () -> EntityType.Builder.of(RosyuoEntity::new, MobCategory.MONSTER).sized(0.6F, 1.95F).clientTrackingRange(8).build(KamenRiderCraftCore.MOD_ID + ":rosyuo"));
 
