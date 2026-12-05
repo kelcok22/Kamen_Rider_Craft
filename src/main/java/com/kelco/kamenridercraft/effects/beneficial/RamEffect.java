@@ -9,6 +9,7 @@ import net.minecraft.world.effect.InstantenousMobEffect;
 import net.minecraft.world.effect.MobEffectCategory;
 import net.minecraft.world.entity.LivingEntity;
 import net.minecraft.world.entity.Mob;
+import net.minecraft.world.entity.decoration.ArmorStand;
 import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.level.block.state.BlockState;
 
@@ -53,7 +54,7 @@ public class RamEffect extends InstantenousMobEffect {
                         }
                     }
                 }
-            } else {
+            } else if (!(livingEntity instanceof ArmorStand)) {
                 if (livingEntity.onGround()) {
                     double d0 = livingEntity.getX() + (double) Mth.randomBetween(serverLevel.random, -0.7F, 0.7F);
                     double d1 = livingEntity.getY();
