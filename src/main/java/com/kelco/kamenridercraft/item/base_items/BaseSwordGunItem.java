@@ -1,5 +1,6 @@
 package com.kelco.kamenridercraft.item.base_items;
 
+import com.kelco.kamenridercraft.KamenRiderCraftCore;
 import net.minecraft.core.BlockPos;
 import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.item.*;
@@ -10,6 +11,7 @@ import org.jetbrains.annotations.NotNull;
 public class BaseSwordGunItem extends NewBaseBlasterItem {
     public BaseSwordGunItem(Properties prop) {
         super(prop);
+        KamenRiderCraftCore.SWORD_GUN_ITEM.add(this);
     }
 
     public BaseSwordGunItem(Tier toolTier, int Atk, float Spd, Properties prop) {
