@@ -10,37 +10,28 @@
 		  }
 		]
 	  },
-	  {
-		"rolls": 1,
-		"entries": [
-		  {
-			"type": "minecraft:item",
-			"name": "kamenridercraft:yomotsu_heguri_lockseed"
-		  }
-		]
-	  },
+		{
+			"rolls": 1,
+			"entries": [
+				{
+					"type": "minecraft:item",
+					"name": "kamenridercraft:yomotsu_heguri_lockseed"
+				}
+			],
+			"functions": [],
+			"conditions": [
+				{
+					"condition": "minecraft:random_chance",
+					"chance": 0.5
+				}
+			]
+		},
 	  {
 		"rolls": 1,
 		"entries": [
 		  {
 			"type": "minecraft:item",
 			"name": "kamenridercraft:lord_baron_fragment_2"
-		  }
-		]
-	  },
-	  {
-		"rolls": 1,
-		"entries": [
-		  {
-			"type": "minecraft:item",
-			"name": "kamenridercraft:helheim_lockseed"
-		  }
-		],
-		"functions": [],
-		"conditions": [
-		  {
-			"condition": "minecraft:random_chance",
-			"chance": 0.5
 		  }
 		]
 	  },
@@ -59,6 +50,5 @@
 		  }
 		]
 	  }
-	],
-	"functions": []
+	]
   }

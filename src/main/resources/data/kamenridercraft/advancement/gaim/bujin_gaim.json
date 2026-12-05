@@ -17,31 +17,10 @@
 	"parent": "kamenridercraft:gaim/knuckle",
 	"criteria": {
 		"requirement": {
-			"trigger": "minecraft:inventory_changed",
+			"trigger": "minecraft:player_killed_entity",
 			"conditions": {
-				"player": {
-					"equipment": {
-						"head": {
-							"items": [
-								"kamenridercraft:gaimhead"
-							]
-						},
-						"chest": {
-							"items": [
-								"kamenridercraft:gaimtroso"
-							]
-						},
-						"legs": {
-							"items": [
-								"kamenridercraft:gaimlegs"
-							]
-						},
-						"feet": {
-							"items": [
-								"kamenridercraft:sengoku_driver_bujin_gaim"
-							]
-						}
-					}
+				"entity": {
+					"type": "kamenridercraft:bujin_gaim"
 				}
 			}
 		}

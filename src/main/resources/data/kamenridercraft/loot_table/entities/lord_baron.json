@@ -15,19 +15,25 @@
 		"entries": [
 		  {
 			"type": "minecraft:item",
-			"name": "kamenridercraft:fifteen_lockseed"
-		  }
-		]
-	  },
-	  {
-		"rolls": 1,
-		"entries": [
-		  {
-			"type": "minecraft:item",
 			"name": "kamenridercraft:guronbaryamu"
 		  }
 		]
 	  },
+		{
+			"rolls": 1,
+			"entries": [
+				{
+					"type": "minecraft:item",
+					"name": "kamenridercraft:numberless_banana_lockseed"
+				}
+			],
+			"conditions": [
+				{
+					"condition": "minecraft:random_chance",
+					"chance": 0.5
+				}
+			]
+		},
 	  {
 		"rolls": 1,
 		"entries": [
@@ -39,10 +45,9 @@
 		"conditions": [
 		  {
 			"condition": "minecraft:random_chance",
-			"chance": 0.2
+			"chance": 0.5
 		  }
 		]
 	  }
-	],
-	"functions": []
+	]
   }
