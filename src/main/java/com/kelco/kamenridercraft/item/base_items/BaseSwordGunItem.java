@@ -11,11 +11,11 @@ import org.jetbrains.annotations.NotNull;
 public class BaseSwordGunItem extends NewBaseBlasterItem {
     public BaseSwordGunItem(Properties prop) {
         super(prop);
-        KamenRiderCraftCore.SWORD_GUN_ITEM.add(this);
     }
 
     public BaseSwordGunItem(Tier toolTier, int Atk, float Spd, Properties prop) {
         super(prop.attributes(SwordItem.createAttributes(Tiers.DIAMOND, Atk, Spd)));
+        KamenRiderCraftCore.SWORD_GUN_ITEM.add(this);
     }
 
     @Override
