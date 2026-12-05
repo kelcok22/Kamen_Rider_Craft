@@ -569,7 +569,7 @@ public class GavvRiderItems {
 							player.getX(), player.getY()+1,
 							player.getZ(), 10, 0, 0, 0, 1);
 				}
-			}.isGlowing().addToList(CAKE,1).addToList(com.kelco.kamenridercraft.item.KRCCreativeTabs.GAVV_TAB_ITEM));
+			}.isGlowing().hasCape().addToList(CAKE,1).addToList(com.kelco.kamenridercraft.item.KRCCreativeTabs.GAVV_TAB_ITEM));
 
 	public static final DeferredItem<Item> BLIZZARDSORBEI_GOCHIZO = ITEMS.register("blizzardsorbei_gochizo",
 			() -> new BlizzardsorbeiItem(new Item.Properties().rarity(Rarity.UNCOMMON),"_blizzardsorbet","gavv","henshin_belt_gavv_belt_blizzardsorbet",
