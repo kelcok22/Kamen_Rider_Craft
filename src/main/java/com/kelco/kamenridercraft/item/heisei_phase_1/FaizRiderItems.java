@@ -22,7 +22,6 @@ import net.neoforged.neoforge.registries.DeferredItem;
 import net.neoforged.neoforge.registries.DeferredRegister;
 
 import static com.kelco.kamenridercraft.item.KRCCreativeTabs.FAIZ_TAB_ITEM;
-import static com.kelco.kamenridercraft.item.KRCCreativeTabs.MY_TH_TAB_ITEM;
 import static com.kelco.kamenridercraft.item.base_items.NewBaseBlasterItem.BlasterPreset.BLASTER;
 import static com.kelco.kamenridercraft.item.base_items.NewBaseBlasterItem.BlasterPreset.BURST_BLASTER;
 
@@ -453,7 +452,7 @@ public class FaizRiderItems {
 					.changeRepairItem(BLANK_MISSION_MEMORY.get()).addToList(FAIZ_TAB_ITEM));
 	public static final DeferredItem<Item> FAIZ_PHONE_POINTER = ITEMS.register("faiz_phone_pointer",
 			() -> new NewBaseBlasterItem(new Item.Properties()).setPreset(BLASTER).setProjDamage(15).setMaxAmmo(3)
-					.setRequiresDraw(20, true).setFireRate(30)
+					.setDrawConfig(20, true).setFireRate(30)
 					.setModelAndTexture("red_laser", "long_laser")
 					.changeRepairItem(BLANK_MISSION_MEMORY.get()).addToList(FAIZ_TAB_ITEM));
 	public static final DeferredItem<Item> FAIZ_SHOT = ITEMS.register("faiz_shot",
@@ -463,7 +462,8 @@ public class FaizRiderItems {
 			() -> new FaizAxelItem(new Item.Properties().rarity(Rarity.UNCOMMON)).addToList(FAIZ_TAB_ITEM));
 	public static final DeferredItem<Item> FAIZ_BLASTER = ITEMS.register("faiz_blaster",
 			() -> new BaseSwordGunItem(Tiers.DIAMOND, 12, -2.4F, new Item.Properties().rarity(Rarity.UNCOMMON))
-					.setPreset(BLASTER).setProjDamage(25).setMaxAmmo(3).setRequiresDraw(20, true)
+					.setPreset(BLASTER).setProjDamage(100).setMaxAmmo(1).setDrawConfig(20, true)
+					.requiresActionMeter(150)
 					.setFireRate(40).setModelAndTexture("red_laser", "long_laser")
 					.changeRepairItem(BLANK_MISSION_MEMORY.get()).addToList(FAIZ_TAB_ITEM));
 

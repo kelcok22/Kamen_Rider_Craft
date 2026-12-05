@@ -1,7 +1,9 @@
 package com.kelco.kamenridercraft.item.base_items;
 
+import com.kelco.kamenridercraft.attachments.AttachmentTypes;
 import com.kelco.kamenridercraft.item.ModdedItemCore;
 import com.kelco.kamenridercraft.util.KRCProjectileUtil;
+import com.kelco.kamenridercraft.world.attribute.KRCAttributes;
 import net.minecraft.core.component.DataComponents;
 import net.minecraft.core.particles.ParticleTypes;
 import net.minecraft.nbt.CompoundTag;
@@ -41,6 +43,7 @@ public class NewBaseBlasterItem extends BaseItem {
     private int firingRate = 12;
     private int drawTime = 0;
     private int meterCost = 0;
+    public String abilityName;
     private boolean requireFullDraw = false;
     private int tickCount = 0;
     private int drawTick = 0;
@@ -148,7 +151,7 @@ public class NewBaseBlasterItem extends BaseItem {
     public @NotNull InteractionResultHolder<ItemStack> use(Level level, Player player, InteractionHand usedHand) {
         ItemStack itemStack = player.getItemInHand(usedHand);
         if (!getReloading(player.getItemInHand(usedHand)) && getAmmo(false, itemStack) > 0
-                && !player.getCooldowns().isOnCooldown(this)) {
+                && !player.getCooldowns().isOnCooldown(this) && (meterCost == 0 || meterCost <= player.getAttribute(KRCAttributes.ABILITY_METER).getValue())) {
             player.startUsingItem(usedHand);
             return InteractionResultHolder.consume(itemStack);
         }
@@ -206,6 +209,9 @@ public class NewBaseBlasterItem extends BaseItem {
                     1.0F, 1.0F / (user.level().getRandom().nextFloat() * 0.4F + 1.2F) + 1 * 0.5F);
 
             if (user instanceof ServerPlayer serverPlayer) {
+                if (meterCost != 0) {
+                    serverPlayer.getAttribute(KRCAttributes.ABILITY_METER).setBaseValue(serverPlayer.getAttribute(KRCAttributes.ABILITY_METER).getValue() - meterCost);
+                }
                 serverPlayer.getUseItem().hurtAndBreak(1, serverPlayer, LivingEntity.getSlotForHand(serverPlayer.getUsedItemHand()));
                 serverPlayer.awardStat(Stats.ITEM_USED.get(this));
                 tickCount = 0;
@@ -228,7 +234,11 @@ public class NewBaseBlasterItem extends BaseItem {
                 return;
             }
             if (!requireFullDraw && getAmmo(false, stack) > 0 || drawTick >= drawTime && getAmmo(false, stack) > 0) {
-                fire(livingEntity, livingEntity.getDeltaMovement());
+                if (meterCost == 0 || meterCost <= serverPlayer.getAttribute(KRCAttributes.ABILITY_METER).getValue()) {
+                    fire(livingEntity, livingEntity.getDeltaMovement());
+                } else {
+                    serverPlayer.displayClientMessage(Component.translatable("message.kamenridercraft.weapon_meter"), true);
+                }
                 if (getAmmo(false, stack) == 0) {
                     serverPlayer.getCooldowns().addCooldown(this, reloadTimePerShot);
                     if (!singleFire) {
@@ -266,7 +276,11 @@ public class NewBaseBlasterItem extends BaseItem {
                 if (!singleFire) {
                     if (getAmmo(false, stack) > 0) {
                         if (tickCount >= firingRate && getAmmo(false, stack) > 1) {
-                            fire(livingEntity, livingEntity.getDeltaMovement());
+                            if (meterCost == 0 || meterCost <= livingEntity.getAttribute(KRCAttributes.ABILITY_METER).getValue()) {
+                                fire(livingEntity, livingEntity.getDeltaMovement());
+                            } else if (livingEntity instanceof Player player) {
+                                player.displayClientMessage(Component.translatable("message.kamenridercraft.weapon_meter"), true);
+                            }
                         } else if (tickCount >= firingRate) {
                             livingEntity.releaseUsingItem();
                         }
@@ -285,8 +299,6 @@ public class NewBaseBlasterItem extends BaseItem {
             return UseAnim.NONE;
         }
     }
-
-    //fix constructors by add additem
 
     public int getUseDuration(@NotNull ItemStack stack, @NotNull LivingEntity entity) {
         return 72000;
@@ -400,12 +412,7 @@ public class NewBaseBlasterItem extends BaseItem {
         return this;
     }
 
-    public NewBaseBlasterItem setMeterCost(int cost) {
-        meterCost = cost;
-        return this;
-    }
-
-    public NewBaseBlasterItem setRequiresDraw(int drawingTime, boolean needFullDraw) {
+    public NewBaseBlasterItem setDrawConfig(int drawingTime, boolean needFullDraw) {
         requireFullDraw = needFullDraw;
         drawTime = drawingTime;
         return this;
@@ -442,8 +449,13 @@ public class NewBaseBlasterItem extends BaseItem {
         return this;
     }
 
-    public NewBaseBlasterItem setRequiresActionMeter(int actionCost) {
+    public NewBaseBlasterItem requiresActionMeter(int actionCost) {
         meterCost = actionCost;
+        return this;
+    }
+
+    public NewBaseBlasterItem setAbilityName(String abilityName) {
+        this.abilityName = abilityName;
         return this;
     }
 
@@ -461,9 +473,28 @@ public class NewBaseBlasterItem extends BaseItem {
         return repair.getItem() == repairItem;
     }
 
+    public NewBaseBlasterItem addToList(List<Item> TabList, int num) {
+        for (int i = 0; i < num; ++i) {
+            TabList.add(this);
+        }
+        return this;
+    }
+
+    public NewBaseBlasterItem addToList(List<Item> TabList) {
+        TabList.add(this);
+        return this;
+    }
+
     @Override
     public void appendHoverText(ItemStack itemStack, TooltipContext tooltipContext, List<Component> tooltipComponents, TooltipFlag tooltipFlag) {
         tooltipComponents.add(Component.literal("Base Projectile Damage: " + projDamage));
+        if (abilityName != null) {
+            tooltipComponents.add(Component.literal("Ability: ").append(Component.translatable(abilityName)));
+            tooltipComponents.add(Component.literal("Action Meter Cost: " + meterCost));
+        }
+        if (abilityName == null && meterCost != 0) {
+            tooltipComponents.add(Component.literal("Firing Cost: " + meterCost));
+        }
         super.appendHoverText(itemStack, tooltipContext, tooltipComponents, tooltipFlag);
     }
 }
