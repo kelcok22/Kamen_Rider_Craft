@@ -1,0 +1,18 @@
+{
+	"type": "kamenridercraft:zaia_3d_printer",
+	"primary_input": {
+		"item": "kamenridercraft:blank_progrisekey"
+	},
+	"optional_input": {
+		"item": "kamenridercraft:amazing_hercules_progrisekey"
+	},
+	"outputs": [
+		{
+			"result": {
+				"count": 1,
+				"id": "kamenridercraft:amazing_caucasus_progrisekey"
+			},
+			"weight": 15
+		}
+	]
+}

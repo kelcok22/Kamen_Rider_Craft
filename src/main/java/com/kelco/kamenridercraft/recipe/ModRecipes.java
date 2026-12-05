@@ -174,6 +174,28 @@ public class ModRecipes {
                 }
             });
 
+    public static final DeferredHolder<RecipeSerializer<?>, RecipeSerializer<Zaia3dPrinterRecipe>> ZAIA_3D_PRINTER_SERIALIZER =
+            SERIALIZERS.register("zaia_3d_printer", () -> new RecipeSerializer<Zaia3dPrinterRecipe>() {
+                @Override
+                public com.mojang.serialization.@NotNull MapCodec<Zaia3dPrinterRecipe> codec() {
+                    return Zaia3dPrinterRecipe.CODEC;
+                }
+
+                @Override
+                public net.minecraft.network.codec.@NotNull StreamCodec<net.minecraft.network.RegistryFriendlyByteBuf,
+                        Zaia3dPrinterRecipe> streamCodec() {
+                    return Zaia3dPrinterRecipe.STREAM_CODEC;
+                }
+            });
+
+    public static final DeferredHolder<RecipeType<?>, RecipeType<Zaia3dPrinterRecipe>> ZAIA_3D_PRINTER_TYPE =
+            TYPES.register("zaia_3d_printer", () -> new RecipeType<>() {
+                @Override
+                public String toString() {
+                    return "zaia_3d_printer";
+                }
+            });
+
     public static void register(IEventBus eventBus) {
         SERIALIZERS.register(eventBus);
         TYPES.register(eventBus);

@@ -1,0 +1,18 @@
+{
+	"type": "kamenridercraft:zaia_3d_printer",
+	"primary_input": {
+		"item": "kamenridercraft:blank_progrisekey"
+	},
+	"optional_input": {
+		"item": "kamenridercraft:arsino_zetsumerisekey"
+	},
+	"outputs": [
+		{
+			"result": {
+				"count": 1,
+				"id": "kamenridercraft:awaking_arsino_zetsumerisekey"
+			},
+			"weight": 15
+		}
+	]
+}

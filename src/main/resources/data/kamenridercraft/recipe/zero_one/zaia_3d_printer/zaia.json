@@ -1,0 +1,71 @@
+{
+	"type": "kamenridercraft:zaia_3d_printer",
+	"primary_input": {
+		"item": "kamenridercraft:blank_progrisekey"
+	},
+	"outputs": [
+		{
+			"result": {
+				"count": 1,
+				"id": "kamenridercraft:berotha_zetsumerisekey"
+			},
+			"weight": 10
+		},
+		{
+			"result": {
+				"count": 1,
+				"id": "kamenridercraft:kuehne_zetsumerisekey"
+			},
+			"weight": 10
+		},
+		{
+			"result": {
+				"count": 1,
+				"id": "kamenridercraft:ekal_zetsumerisekey"
+			},
+			"weight": 10
+		},
+		{
+			"result": {
+				"count": 1,
+				"id": "kamenridercraft:neohi_zetsumerisekey"
+			},
+			"weight": 10
+		},
+		{
+			"result": {
+				"count": 1,
+				"id": "kamenridercraft:onycho_zetsumerisekey"
+			},
+			"weight": 10
+		},
+		{
+			"result": {
+				"count": 1,
+				"id": "kamenridercraft:vicarya_zetsumerisekey"
+			},
+			"weight": 10
+		},
+		{
+			"result": {
+				"count": 1,
+				"id": "kamenridercraft:gaeru_zetsumerisekey"
+			},
+			"weight": 10
+		},
+		{
+			"result": {
+				"count": 1,
+				"id": "kamenridercraft:mammoth_zetsumerisekey"
+			},
+			"weight": 10
+		},
+		{
+			"result": {
+				"count": 1,
+				"id": "kamenridercraft:arsino_zetsumerisekey"
+			},
+			"weight": 10
+		}
+	]
+}

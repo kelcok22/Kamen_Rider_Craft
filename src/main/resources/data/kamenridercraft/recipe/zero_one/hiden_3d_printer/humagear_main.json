@@ -1,0 +1,120 @@
+{
+	"type": "kamenridercraft:hiden_3d_printer",
+	"primary_input": {
+		"item": "kamenridercraft:humagear_progrisekey"
+	},
+	"outputs": [
+		{
+			"result": {
+				"count": 1,
+				"id": "kamenridercraft:is_progrisekey"
+			},
+			"weight": 1
+		},
+		{
+			"result": {
+				"count": 1,
+				"id": "kamenridercraft:uchuyaro_subaru_progrisekey"
+			},
+			"weight": 15
+		},
+		{
+			"result": {
+				"count": 1,
+				"id": "kamenridercraft:saikyo_takumi_oyakata_progrisekey"
+			},
+			"weight": 15
+		},
+		{
+			"result": {
+				"count": 1,
+				"id": "kamenridercraft:dr_omigoto_progrisekey"
+			},
+			"weight": 15
+		},
+		{
+			"result": {
+				"count": 1,
+				"id": "kamenridercraft:sumida_smile_progrisekey"
+			},
+			"weight": 15
+		},
+		{
+			"result": {
+				"count": 1,
+				"id": "kamenridercraft:mamoru_progrisekey"
+			},
+			"weight": 15
+		},
+		{
+			"result": {
+				"count": 1,
+				"id": "kamenridercraft:bengoshi_bingo_progrisekey"
+			},
+			"weight": 15
+		},
+		{
+			"result": {
+				"count": 1,
+				"id": "kamenridercraft:ikkan_nigiro_progrisekey"
+			},
+			"weight": 15
+		},
+		{
+			"result": {
+				"count": 1,
+				"id": "kamenridercraft:matsuda_enji_progrisekey"
+			},
+			"weight": 15
+		},
+		{
+			"result": {
+				"count": 1,
+				"id": "kamenridercraft:morifude_g_pen_progrisekey"
+			},
+			"weight": 15
+		},
+		{
+			"result": {
+				"count": 1,
+				"id": "kamenridercraft:fukkinhoukai_taro_progrisekey"
+			},
+			"weight": 15
+		},
+		{
+			"result": {
+				"count": 1,
+				"id": "kamenridercraft:shesta_progrisekey"
+			},
+			"weight": 15
+		},
+		{
+			"result": {
+				"count": 1,
+				"id": "kamenridercraft:love_chan_progrisekey"
+			},
+			"weight": 15
+		},
+		{
+			"result": {
+				"count": 1,
+				"id": "kamenridercraft:hakase_bot_progrisekey"
+			},
+			"weight": 15
+		},
+		{
+			"result": {
+				"count": 1,
+				"id": "kamenridercraft:okureru_progrisekey"
+			},
+			"weight": 15
+		},
+		{
+			"result": {
+				"count": 1,
+				"id": "kamenridercraft:delmo_progrisekey"
+			},
+			"weight": 15
+		}
+	]
+}

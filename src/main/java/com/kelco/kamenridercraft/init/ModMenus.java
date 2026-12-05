@@ -55,6 +55,7 @@ public class ModMenus {
     public static final DeferredHolder<MenuType<?>, MenuType<GameCreatorGuiMenu>> GAME_CREATOR_GUI = REGISTRY.register("game_creator_gui", () -> IMenuTypeExtension.create(GameCreatorGuiMenu::new));
     public static final DeferredHolder<MenuType<?>, MenuType<AstroswitchProgrammerGuiMenu>> ASTROSWITCH_PROGRAMMER_GUI = REGISTRY.register("astroswitch_programmer_gui", () -> IMenuTypeExtension.create(AstroswitchProgrammerGuiMenu::new));
     public static final DeferredHolder<MenuType<?>, MenuType<Hiden3dPrinterGuiMenu>> HIDEN_3D_PRINTER_GUI = REGISTRY.register("hiden_3d_printer_gui", () -> IMenuTypeExtension.create(Hiden3dPrinterGuiMenu::new));
+    public static final DeferredHolder<MenuType<?>, MenuType<Zaia3dPrinterGuiMenu>> ZAIA_3D_PRINTER_GUI = REGISTRY.register("zaia_3d_printer_gui", () -> IMenuTypeExtension.create(Zaia3dPrinterGuiMenu::new));
 
 //	public static final DeferredHolder<MenuType<?>, MenuType<AstroswitchRackGuiMenu>> ASTROSWITCH_RACK_GUI = REGISTRY.register("astroswitch_rack_gui", () -> IMenuTypeExtension.create(AstroswitchRackGuiMenu::new));
 

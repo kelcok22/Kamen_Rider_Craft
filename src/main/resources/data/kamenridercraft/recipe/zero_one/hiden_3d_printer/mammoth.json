@@ -1,0 +1,18 @@
+{
+	"type": "kamenridercraft:hiden_3d_printer",
+	"primary_input": {
+		"item": "kamenridercraft:blank_progrisekey"
+	},
+	"optional_input": {
+		"item": "kamenridercraft:mammoth_zetsumerisekey"
+	},
+	"outputs": [
+		{
+			"result": {
+				"count": 1,
+				"id": "kamenridercraft:breaking_mammoth_progrisekey"
+			},
+			"weight": 15
+		}
+	]
+}
