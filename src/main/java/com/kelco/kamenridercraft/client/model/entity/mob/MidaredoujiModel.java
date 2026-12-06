@@ -1,7 +1,6 @@
-package com.kelco.kamenridercraft.client.model.entity.allies;
+package com.kelco.kamenridercraft.client.model.entity.mob;
 
 import com.kelco.kamenridercraft.KamenRiderCraftCore;
-import com.kelco.kamenridercraft.client.model.entity.mob.BasicMobModel;
 import net.minecraft.client.model.geom.ModelLayerLocation;
 import net.minecraft.client.model.geom.ModelPart;
 import net.minecraft.client.model.geom.PartPose;

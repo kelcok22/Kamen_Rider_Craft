@@ -1,7 +1,7 @@
 package com.kelco.kamenridercraft.client.renderer.entity.mob;
 
 import com.kelco.kamenridercraft.KamenRiderCraftCore;
-import com.kelco.kamenridercraft.client.model.entity.allies.MidaredoujiModel;
+import com.kelco.kamenridercraft.client.model.entity.mob.MidaredoujiModel;
 import com.kelco.kamenridercraft.entity.mobs.bosses.MidaredoujiEntity;
 import net.minecraft.client.model.geom.ModelLayerLocation;
 import net.minecraft.client.model.geom.ModelLayers;

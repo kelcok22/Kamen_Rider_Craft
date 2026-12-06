@@ -3,9 +3,10 @@ package com.kelco.kamenridercraft.events;
 import com.kelco.kamenridercraft.attachments.AttachmentTypes;
 import com.kelco.kamenridercraft.block.RiderBlocks;
 import com.kelco.kamenridercraft.client.model.entity.allies.DoggaModel;
-import com.kelco.kamenridercraft.client.model.entity.allies.MidaredoujiModel;
+import com.kelco.kamenridercraft.client.model.entity.allies.WhippedSoldierModel;
 import com.kelco.kamenridercraft.client.model.entity.mob.ElementaryInvesModel;
 import com.kelco.kamenridercraft.client.model.entity.mob.HeartRoidmudeModel;
+import com.kelco.kamenridercraft.client.model.entity.mob.MidaredoujiModel;
 import com.kelco.kamenridercraft.effects.EffectCore;
 import com.kelco.kamenridercraft.entity.EntityAttributes;
 import com.kelco.kamenridercraft.entity.mobs.MobsCore;
@@ -47,7 +48,6 @@ import net.minecraft.tags.BlockTags;
 import net.minecraft.tags.ItemTags;
 import net.minecraft.tags.TagKey;
 import net.minecraft.world.InteractionHand;
-import net.minecraft.world.damagesource.DamageSources;
 import net.minecraft.world.damagesource.DamageTypes;
 import net.minecraft.world.effect.MobEffectInstance;
 import net.minecraft.world.effect.MobEffects;
@@ -965,6 +965,7 @@ public class ModCommonEvents {
         event.registerLayerDefinition(ElementaryInvesModel.LAYER_LOCATION, ElementaryInvesModel::createBodyLayer);
         event.registerLayerDefinition(HeartRoidmudeModel.LAYER_LOCATION, HeartRoidmudeModel::createBodyLayer);
         event.registerLayerDefinition(DoggaModel.LAYER_LOCATION, DoggaModel::createBodyLayer);
+        event.registerLayerDefinition(WhippedSoldierModel.LAYER_LOCATION, WhippedSoldierModel::createBodyLayer);
     }
 
     public static void entityAttributeEvent(EntityAttributeCreationEvent event) {
