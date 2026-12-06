@@ -305,7 +305,7 @@ public class MyThRiderItems {
                                 player.getZ(), 100, 0, 0, 0, 1);
                     }
                 }
-            }.isGlowing().IsBeltGlowing().addAlternative(RIDE_X_EGGS_5_RISING.get()).addSwitchForm(RIDE_X_EGGS_5_QUADRUPED.get()).changeBeltModel("geo/belts/zeztz_riderbelt.geo.json").hasCape().addToList(MY_TH_TAB_ITEM));
+            }.isGlowing().IsBeltGlowing().addAlternative(RIDE_X_EGGS_5_RISING.get()).addSwitchForm(RIDE_X_EGGS_5_QUADRUPED.get()).changeBeltModel("geo/belts/zeztz_riderbelt.geo.json").hasCape());
 
 
     public static final DeferredItem<Item> RIDE_X_EGGS_6_JYAO = ITEMS.register("ride_x_eggs_6_jyao",
