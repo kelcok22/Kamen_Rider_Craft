@@ -116,6 +116,7 @@ public class KamenRiderCraftCore {
     public static List<Item> CHANGE_SWORD_ITEM = new ArrayList<>();
     public static List<Item> SWORD_GUN_ITEM = new ArrayList<>();
     public static List<Item> KUUGA_CHANGING_ITEM = new ArrayList<>();
+    public static List<Item> MY_TH_CHANGING_ITEM = new ArrayList<>();
     public static List<Item> SHIELD_ITEM = new ArrayList<>();
 
     public KamenRiderCraftCore(ModContainer modContainer, IEventBus modEventBus, Dist dist) {

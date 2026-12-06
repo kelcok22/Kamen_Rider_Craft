@@ -8,10 +8,7 @@ import com.kelco.kamenridercraft.item.base_items.BaseSwordItem;
 import com.kelco.kamenridercraft.item.base_items.RiderDriverItem;
 import com.kelco.kamenridercraft.item.heisei_phase_1.*;
 import com.kelco.kamenridercraft.item.heisei_phase_2.GaimRiderItems;
-import com.kelco.kamenridercraft.item.reiwa.GeatsRiderItems;
-import com.kelco.kamenridercraft.item.reiwa.GotchardRiderItems;
-import com.kelco.kamenridercraft.item.reiwa.ZeroOneRiderItems;
-import com.kelco.kamenridercraft.item.reiwa.ZeztzRiderItems;
+import com.kelco.kamenridercraft.item.reiwa.*;
 import net.minecraft.client.renderer.item.ItemProperties;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.resources.ResourceKey;
@@ -45,6 +42,7 @@ public class RegisterItemProperties {
         registerGeatsItems();
         registerGotchardItems();
         registerZeztzItems();
+        registerMyThItems();
         registerOutsidersItems();
 
         if (ModList.get().isLoaded("bettercombat")) {
@@ -336,6 +334,24 @@ public class RegisterItemProperties {
         );
     }
 
+    public static void registerMyThItems() {
+        for (Item item : MY_TH_CHANGING_ITEM) {
+            ItemProperties.register(item, ResourceLocation.parse("pull"), (itemStack, clientLevel, livingEntity, num) -> {
+                        if (livingEntity == null) {
+                            return 0.0F;
+                        } else {
+                            livingEntity.getItemBySlot(EquipmentSlot.FEET);
+                            if (livingEntity.getItemBySlot(EquipmentSlot.FEET).getItem() == MyThRiderItems.MY_TH_DRIVER.get()) {
+                                ItemStack belt = livingEntity.getItemBySlot(EquipmentSlot.FEET);
+                                if (Objects.equals(RiderDriverItem.getFormItem(belt, 1).getBeltTex(), "my_th_driver_belt_dragon_rising"))
+                                    return 1;
+                            }
+                            return 0;
+                        }
+                    }
+            );
+        }
+    }
 
     public static void registerOutsidersItems() {
         for (Item item : DecadeRiderItems.ZEIN_CARDS) {

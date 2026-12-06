@@ -231,6 +231,41 @@ public class MyThRiderItems {
                 }
             }.isGlowing().IsBeltGlowing().hasCape().setModelName("ride_x_eggs_5"));
 
+    public static final DeferredItem<Item> RIDE_X_EGGS_5_RISING_PURGED = ITEMS.register("ride_x_eggs_5_rising_purged",
+            () -> new RiderFormChangeItem(new Item.Properties(),"_dragon_rising_purged","my_th","my_th_driver_belt_dragon_rising",
+                    new MobEffectInstance(MobEffects.DAMAGE_RESISTANCE, 40, 0,true,false),
+                    new MobEffectInstance(MobEffects.MOVEMENT_SPEED, 40, 2,true,false),
+                    new MobEffectInstance(EffectCore.SLASH, 40, 2,true,false),
+                    new MobEffectInstance(MobEffects.DAMAGE_BOOST, 40, 1,true,false)){
+                public void transformationEffect(ItemStack itemstack, LivingEntity player) {
+                    super.transformationEffect(itemstack, player);
+                    ((ServerLevel) player.level()).sendParticles(ModParticles.BLUE_SPARK_PARTICLES.get(),
+                            player.getX(), player.getY()+1,
+                            player.getZ(), 100, 0, 0, 0, 1);
+                    ((ServerLevel) player.level()).sendParticles(ModParticles.YELLOW_SPARK_PARTICLES.get(),
+                            player.getX(), player.getY()+1,
+                            player.getZ(), 100, 0, 0, 0, 1);
+                }
+            }.isGlowing().IsBeltGlowing().hasCape().changeBeltModel("geo/belts/zeztz_riderbelt.geo.json").setModelName("ride_x_eggs_5"));
+
+
+    public static final DeferredItem<Item> RIDE_X_EGGS_5_RISING = ITEMS.register("ride_x_eggs_5_rising",
+            () -> new RiderFormChangeItem(new Item.Properties(),"_dragon_rising","my_th","my_th_driver_belt_dragon_rising",
+                    new MobEffectInstance(MobEffects.DAMAGE_RESISTANCE, 40, 2,true,false),
+                    new MobEffectInstance(MobEffects.MOVEMENT_SLOWDOWN, 40, 0,true,false),
+                    new MobEffectInstance(EffectCore.SLASH, 40, 2,true,false),
+                    new MobEffectInstance(MobEffects.DAMAGE_BOOST, 40, 1,true,false)){
+                public void transformationEffect(ItemStack itemstack, LivingEntity player) {
+                    super.transformationEffect(itemstack, player);
+                    ((ServerLevel) player.level()).sendParticles(ModParticles.BLUE_SPARK_PARTICLES.get(),
+                            player.getX(), player.getY()+1,
+                            player.getZ(), 100, 0, 0, 0, 1);
+                    ((ServerLevel) player.level()).sendParticles(ModParticles.YELLOW_SPARK_PARTICLES.get(),
+                            player.getX(), player.getY()+1,
+                            player.getZ(), 100, 0, 0, 0, 1);
+                }
+            }.setSlotOneAbility("cannon", 1).isGlowing().IsBeltGlowing().hasCape().addAlternative(RIDE_X_EGGS_5_RYUZ.get()).addSwitchForm(RIDE_X_EGGS_5_RISING_PURGED.get()).changeBeltModel("geo/belts/zeztz_riderbelt.geo.json").setModelName("ride_x_eggs_5").addToList(MY_TH_TAB_ITEM));
+
     public static final DeferredItem<Item> RIDE_X_EGGS_5_QUADRUPED = ITEMS.register("ride_x_eggs_5_quadruped",
             () -> new RiderFormChangeItem(new Item.Properties(),"_qilin_frame_quadruped","my_th","my_th_driver_belt_qilin",
                     new MobEffectInstance(MobEffects.JUMP, 40, 1,true,false),
@@ -270,7 +305,7 @@ public class MyThRiderItems {
                                 player.getZ(), 100, 0, 0, 0, 1);
                     }
                 }
-            }.isGlowing().IsBeltGlowing().addAlternative(RIDE_X_EGGS_5_RYUZ.get()).addSwitchForm(RIDE_X_EGGS_5_QUADRUPED.get()).changeBeltModel("geo/belts/zeztz_riderbelt.geo.json").hasCape().addToList(MY_TH_TAB_ITEM));
+            }.isGlowing().IsBeltGlowing().addAlternative(RIDE_X_EGGS_5_RISING.get()).addSwitchForm(RIDE_X_EGGS_5_QUADRUPED.get()).changeBeltModel("geo/belts/zeztz_riderbelt.geo.json").hasCape().addToList(MY_TH_TAB_ITEM));
 
 
     public static final DeferredItem<Item> RIDE_X_EGGS_6_JYAO = ITEMS.register("ride_x_eggs_6_jyao",
@@ -389,7 +424,7 @@ public class MyThRiderItems {
     public static final DeferredItem<Item> RIDE_X_EGGS_11_VANKEN = ITEMS.register("ride_x_eggs_11_vanken",
             () -> new RiderFormChangeItem(new Item.Properties(),"","vanken","my_th_driver_belt_vanken",
                     new MobEffectInstance(EffectCore.SHOT_BOOST, 40, 1,true,false),
-                    new MobEffectInstance(EffectCore.RADAR, 40, 0,true,false),
+                    new MobEffectInstance(MobEffects.NIGHT_VISION, 40, 0,true,false),
                     new MobEffectInstance(MobEffects.MOVEMENT_SPEED, 40, 1,true,false)){
                 public void transformationEffect(ItemStack itemstack, LivingEntity player) {
                     super.transformationEffect(itemstack, player);
@@ -509,6 +544,9 @@ public class MyThRiderItems {
 
     public static final DeferredItem<Item> FRAME_MY_TH_BACK = ITEMS.register("frame_my_th_back",
             () -> new BaseShieldItem(new Item.Properties()).addToList(MY_TH_TAB_ITEM));
+
+    public static final DeferredItem<Item> X_RISE_THRASHER = ITEMS.register("x_rise_thrasher",
+            () -> new BaseSwordItem(Tiers.DIAMOND, 10, -2F, new Item.Properties()).addToList(KamenRiderCraftCore.MY_TH_CHANGING_ITEM).addToList(MY_TH_TAB_ITEM).isFormItem(RIDE_X_EGGS_5_RISING.get()));
 
     public static final DeferredItem<Item> RID_MAGNUM = ITEMS.register("rid_magnum",
             () -> new NewBaseBlasterItem(new Item.Properties()).setPreset(BLASTER).setModelAndTexture("cyan_laser", "short_laser").addToList(MY_TH_TAB_ITEM));
