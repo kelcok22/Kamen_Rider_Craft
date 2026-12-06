@@ -151,6 +151,7 @@ public class EntityAttributes {
         event.put(MobsCore.DUKE.get(), DukeEntity.setAttributes().build());
         event.put(MobsCore.SIGURD.get(), SigurdEntity.setAttributes().build());
         event.put(MobsCore.BUJIN_GAIM.get(), BujinGaimEntity.setAttributes().build());
+        event.put(MobsCore.FIFTEEN.get(), FifteenEntity.setAttributes().build());
         event.put(MobsCore.ROSYUO.get(), RosyuoEntity.setAttributes().build());
         event.put(MobsCore.REDYUE.get(), RedyueEntity.setAttributes().build());
         event.put(MobsCore.DEMUSHU.get(), DemushuEntity.setAttributes().build());

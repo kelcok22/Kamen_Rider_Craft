@@ -739,6 +739,7 @@ public class KRCCreativeTabs {
             event.accept(MobsCore.DUKE_SPAWN_EGG);
             event.accept(MobsCore.SIGURD_SPAWN_EGG);
             event.accept(MobsCore.BUJIN_GAIM_SPAWN_EGG);
+            event.accept(MobsCore.FIFTEEN_SPAWN_EGG);
             event.accept(MobsCore.ROSYUO_SPAWN_EGG);
             event.accept(MobsCore.REDYUE_SPAWN_EGG);
             event.accept(MobsCore.DEMUSHU_SPAWN_EGG);
@@ -1299,6 +1300,7 @@ public class KRCCreativeTabs {
             event.accept(MobsCore.DUKE_SPAWN_EGG);
             event.accept(MobsCore.SIGURD_SPAWN_EGG);
             event.accept(MobsCore.BUJIN_GAIM_SPAWN_EGG);
+            event.accept(MobsCore.FIFTEEN_SPAWN_EGG);
             event.accept(MobsCore.ROSYUO_SPAWN_EGG);
             event.accept(MobsCore.REDYUE_SPAWN_EGG);
             event.accept(MobsCore.DEMUSHU_SPAWN_EGG);

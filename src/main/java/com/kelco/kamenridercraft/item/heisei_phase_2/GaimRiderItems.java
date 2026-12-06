@@ -15,7 +15,9 @@ import com.kelco.kamenridercraft.particle.ModParticles;
 import com.kelco.kamenridercraft.util.AnimationUtil;
 import com.kelco.kamenridercraft.world.attribute.KRCAttributes;
 import com.kelco.kamenridercraft.world.inventory.LockseedHolderGuiMenu;
+import com.mojang.blaze3d.vertex.PoseStack;
 import io.netty.buffer.Unpooled;
+import net.minecraft.client.renderer.MultiBufferSource;
 import net.minecraft.core.component.DataComponents;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.network.FriendlyByteBuf;
@@ -24,6 +26,7 @@ import net.minecraft.resources.ResourceLocation;
 import net.minecraft.server.level.ServerLevel;
 import net.minecraft.server.level.ServerPlayer;
 import net.minecraft.tags.TagKey;
+import net.minecraft.util.Mth;
 import net.minecraft.world.InteractionHand;
 import net.minecraft.world.MenuProvider;
 import net.minecraft.world.effect.MobEffectInstance;
@@ -39,6 +42,8 @@ import net.minecraft.world.item.component.ItemContainerContents;
 import net.neoforged.bus.api.IEventBus;
 import net.neoforged.neoforge.registries.DeferredItem;
 import net.neoforged.neoforge.registries.DeferredRegister;
+import software.bernie.geckolib.cache.object.BakedGeoModel;
+import software.bernie.geckolib.cache.object.GeoBone;
 
 import java.util.List;
 import java.util.Objects;
@@ -224,6 +229,76 @@ public class GaimRiderItems {
                 }
             }.changeSlot(2).setFormDelay(10).setModelName("gaim_logo").useBasicModel());
 
+    public static final DeferredItem<Item> SUIKA_CORE_OODAMA_MODE = ITEMS.register("suika_arms_oodama_mode",
+            () -> new RiderFormChangeItem(new Item.Properties(), "", "gaim", "blank",
+                    new MobEffectInstance(EffectCore.RAM, 40, 1, true, false)){
+                public void SetUnlimitedModels(List<RenderLayerInfo> layerInfo, ItemStack itemStack, LivingEntity rider, EquipmentSlot slot) {
+                    if (slot == EquipmentSlot.FEET) {
+                        layerInfo.add(new RenderLayerInfo("belts/sengoku_driver_belt_"+((RiderDriverItem) itemStack.getItem()).riderName,null));
+                    }
+                    if (!RiderDriverItem.isTransformingFromBlank(itemStack, rider) || RiderDriverItem.isTransformingFromBlank(itemStack, rider) && rider.getAttribute(KRCAttributes.IS_TRANSFORMING).getBaseValue() < 10) {
+                        if (slot == EquipmentSlot.HEAD){
+                            layerInfo.add(new RenderLayerInfo("suika_arms_gyro_mode","suika_arms_oodama_mode"){
+                                public void ApplyRenderLayer(BakedGeoModel model, ItemStack stack, LivingEntity entity, float partialTick,
+                                                             MultiBufferSource bufferSource, PoseStack poseStack, int packedLight) {
+                                    double GetBallOld = entity.getAttribute(KRCAttributes.BALL_ROT_OLD).getBaseValue();
+                                    double GetBall = entity.getAttribute(KRCAttributes.BALL_ROT).getBaseValue();
+                                    double GetWheelOld = entity.getAttribute(KRCAttributes.WHEEL_ROT_OLD).getBaseValue();
+                                    double GetWheel = entity.getAttribute(KRCAttributes.WHEEL_ROT).getBaseValue();
+                                    float wheel = (float) Mth.lerp(partialTick, GetWheelOld, GetWheel);
+                                    float ball = (float) Mth.lerp(partialTick, GetBallOld, GetBall);
+                                    GeoBone body= model.getBone("body").orElse(null);
+                                    if (body != null) {
+                                        body.setRotY(wheel);
+                                        body.setRotZ(ball-1.5f);
+                                    }
+                                }
+                                public float getY() {return -0.1f;}
+                                public float getZ() {return -0.1f;}
+                                public float getScaleX() {
+                                    return 2f;
+                                }
+                                public float getScaleY() {return 2f;}
+                                public float getScaleZ() {
+                                    return 2f;
+                                }
+
+                            });
+                        }
+                    }
+                }
+
+            }.changeSlot(2).isBike().addCompatibilityList(canUseBasicLockseed).setFormDelay(10).setModelName("gaim_logo").useBasicModel());
+
+    public static final DeferredItem<Item> SUIKA_CORE_GYRO_MODE = ITEMS.register("suika_core_gyro_mode",
+            () -> new RiderFormChangeItem(new Item.Properties(), "", "gaim", "blank",
+                    new MobEffectInstance(EffectCore.BOOST, 40, 1, true, false),
+                    new MobEffectInstance(EffectCore.LOW_GRAVITY, 40, 5, true, false)){
+                public void SetUnlimitedModels(List<RenderLayerInfo> layerInfo, ItemStack itemStack, LivingEntity rider, EquipmentSlot slot) {
+                  if (slot == EquipmentSlot.FEET) {
+                        layerInfo.add(new RenderLayerInfo("belts/sengoku_driver_belt_"+((RiderDriverItem) itemStack.getItem()).riderName,null));
+                    }
+                    if (!RiderDriverItem.isTransformingFromBlank(itemStack, rider) || RiderDriverItem.isTransformingFromBlank(itemStack, rider) && rider.getAttribute(KRCAttributes.IS_TRANSFORMING).getBaseValue() < 10) {
+                        if (slot == EquipmentSlot.HEAD){
+                            layerInfo.add(new RenderLayerInfo("suika_arms_gyro_mode", "suika_arms_gyro_mode"){
+                                public float getY() {return -0.175f;}
+                                public float getZ() {return -0.1f;}
+                                public float getScaleX() {
+                                    return 2f;
+                                }
+                                public float getScaleY() {return 2f;}
+                                public float getScaleZ() {
+                                    return 2f;
+                                }
+
+                            });
+                        }
+                    }
+                }
+
+            }.changeSlot(2).setModifiedPosition("big_shoes.modifier").setModifiedPositionLayer("position_1").addCompatibilityList(canUseBasicLockseed).setFormDelay(10).setModelName("gaim_logo").useBasicModel());
+
+
     public static final DeferredItem<Item> SUIKA_CORE = ITEMS.register("suika_core",
             () -> new RiderFormChangeItem(new Item.Properties(), "", "gaim", "blank",
                     new MobEffectInstance(MobEffects.SATURATION, 40, 0, true, false),
@@ -390,6 +465,20 @@ public class GaimRiderItems {
                     new MobEffectInstance(MobEffects.DIG_SLOWDOWN, 40, 1, true, false),
                     new MobEffectInstance(MobEffects.DAMAGE_BOOST, 40, 1, true, false),
                     new MobEffectInstance(MobEffects.DAMAGE_RESISTANCE, 40, 2, true, false)) {
+                public void SetTransformationUnlimitedModels(List<RenderLayerInfo> layerInfo, ItemStack itemStack, LivingEntity rider, EquipmentSlot slot, double henshin_tick) {
+                    if (slot == EquipmentSlot.HEAD && RiderDriverItem.isTransforming(rider) && henshin_tick < 23 && RiderDriverItem.isTransforming(rider)&&RiderDriverItem.wasSlotChanged(itemStack,1))
+                        layerInfo.add(new GaimArmsRenderLayerInfo("suika_arms_fruit", "suika_arms_fruit"){
+                            public float getY() {return -0.1f;}
+                            public float getZ() {return -0.1f;}
+                            public float getScaleX() {
+                                return 2f;
+                            }
+                            public float getScaleY() {return 2f;}
+                            public float getScaleZ() {
+                                return 2f;
+                            }
+                        });
+                }
                 public void transformationEffect(ItemStack itemstack, LivingEntity player, Double tick) {
                     super.transformationEffect(itemstack, player, tick);
                     if (tick == 1d) {
@@ -2054,20 +2143,6 @@ public class GaimRiderItems {
                     new MobEffectInstance(MobEffects.SATURATION, 40, 0, true, false))
                     .changeSlot(2).setFormDelay(10).setModelName("gaim_logo").useBasicModel());
 
-    public static final DeferredItem<Item> RENGEZA_BUJIN_GAIM_CORE = ITEMS.register("rengeza_bujin_gaim_core",
-            () -> new RiderFormChangeItem(new Item.Properties(), "", "bujin_gaim", "sengoku_driver_belt_bujin_gaim",
-                    new MobEffectInstance(EffectCore.LONG_ARM, 40, 1, true, false),
-                    new MobEffectInstance(EffectCore.RAM, 40, 0, true, false)){
-                public void SetUnlimitedModels(List<RenderLayerInfo> layerInfo, ItemStack itemStack, LivingEntity rider, EquipmentSlot slot) {
-                    if (!RiderDriverItem.isTransformingFromBlank(itemStack, rider) || RiderDriverItem.isTransformingFromBlank(itemStack, rider) && rider.getAttribute(KRCAttributes.IS_TRANSFORMING).getBaseValue() < 10) {
-                        if (slot == EquipmentSlot.HEAD) {
-                            layerInfo.add(new RengezaRenderLayerInfo());
-                        }
-                    }
-                }
-            }.setModifiedPosition("big_shoes.modifier").setModifiedPositionLayer("position_1").changeSlot(2).setFormDelay(10).setModelName("gaim_logo").useBasicModel());
-
-
     public static final DeferredItem<Item> SENGOKU_DRIVER_BUJIN_GAIM = ITEMS.register("sengoku_driver_bujin_gaim",
             () -> new SengokuDriverItem(ArmorMaterials.DIAMOND, "bujin_gaim", BLOOD_ORANGE_LOCKSEED, GAIM_HELMET, GAIM_CHESTPLATE, GAIM_LEGGINGS, new Item.Properties())
                     .addExtraBaseFormItems(BASIC_BUJIN_GAIM_CORE).addToList(GAIM_TAB_ITEM).changeRepairItem(HIMAWRI_LOCKSEED.get()));
@@ -2427,6 +2502,19 @@ public class GaimRiderItems {
     public static final DeferredItem<Item> HELHEIM_FRUIT = ITEMS.register("helheim_fruit",
             () -> new BaseItem(new Item.Properties().food((new FoodProperties.Builder()).nutrition(4).fast().saturationModifier(0.8f).alwaysEdible().effect(() -> new MobEffectInstance(MobEffects.POISON, 500, 2), 1.0F).build()))
                     .useHoverTex().addToList(GAIM_TAB_ITEM));
+
+    public static final DeferredItem<Item> RENGEZA_BUJIN_GAIM_CORE = ITEMS.register("rengeza_petal",
+            () -> new RiderFormChangeItem(new Item.Properties(), "", "bujin_gaim", "sengoku_driver_belt_bujin_gaim",
+                    new MobEffectInstance(EffectCore.LONG_ARM, 40, 1, true, false),
+                    new MobEffectInstance(EffectCore.RAM, 40, 0, true, false)){
+                public void SetUnlimitedModels(List<RenderLayerInfo> layerInfo, ItemStack itemStack, LivingEntity rider, EquipmentSlot slot) {
+                    if (!RiderDriverItem.isTransformingFromBlank(itemStack, rider) || RiderDriverItem.isTransformingFromBlank(itemStack, rider) && rider.getAttribute(KRCAttributes.IS_TRANSFORMING).getBaseValue() < 10) {
+                        if (slot == EquipmentSlot.HEAD) {
+                            layerInfo.add(new RengezaRenderLayerInfo());
+                        }
+                    }
+                }
+            }.setModifiedPosition("big_shoes.modifier").setModifiedPositionLayer("position_1").changeSlot(2).setFormDelay(10).useBasicModel().useBasicModel().useHoverTex().addToList(GAIM_TAB_ITEM));
 
 
     public static void register(IEventBus eventBus) {

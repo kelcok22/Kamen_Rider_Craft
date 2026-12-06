@@ -755,8 +755,16 @@ public class MobsCore {
     public static final DeferredItem<BaseSpawnEggItem> LORD_BARON_SPAWN_EGG = ITEMS.register("lord_baron_spawn_egg",
             () -> new BaseSpawnEggItem(LORD_BARON, 0x970000, 0xb3a500, new Item.Properties()));
 
+    public static final DeferredHolder<EntityType<?>, EntityType<FifteenEntity>> FIFTEEN = MOBLIST.register("fifteen",
+            () -> EntityType.Builder.of(FifteenEntity::new, MobCategory.MONSTER).sized(0.6F, 1.95F).clientTrackingRange(8).build(KamenRiderCraftCore.MOD_ID + ":fifteen"));
+
+    public static final DeferredItem<BaseSpawnEggItem> FIFTEEN_SPAWN_EGG = ITEMS.register("fifteen_spawn_egg",
+            () -> new BaseSpawnEggItem(FIFTEEN, 0x000000, 0xFFFFFF, new Item.Properties()));
+
+
+
     public static final DeferredHolder<EntityType<?>, EntityType<MegahexEntity>> MEGAHEX = MOBLIST.register("megahex",
-            () -> EntityType.Builder.of(MegahexEntity::new, MobCategory.MONSTER).sized(0.6F, 1.95F).clientTrackingRange(8).build(KamenRiderCraftCore.MOD_ID + ":marika"));
+            () -> EntityType.Builder.of(MegahexEntity::new, MobCategory.MONSTER).sized(0.6F, 1.95F).clientTrackingRange(8).build(KamenRiderCraftCore.MOD_ID + ":megahex"));
 
     public static final DeferredItem<BaseSpawnEggItem> MEGAHEX_SPAWN_EGG = ITEMS.register("megahex_spawn_egg",
             () -> new BaseSpawnEggItem(MEGAHEX, 0xe2e2e2, 0x37deff, new Item.Properties()));

@@ -1,4 +1,4 @@
-// 1.21.1	2026-12-05T18:48:09.3168315	Item Models: kamenridercraft
+// 1.21.1	2026-12-05T21:27:09.8863403	Item Models: kamenridercraft
 1568c82cfc9ae3d6f035455e62c5e7a91960999b assets/kamenridercraft/models/item/accel_memory_bike.json
 9a45b56d01503e3df8042d31b1b262e7ea0027fc assets/kamenridercraft/models/item/advance_capsem.json
 ee7958c4e7c26d0f6dfbe8b5cce32000810ea502 assets/kamenridercraft/models/item/agent_capsem.json
@@ -666,7 +666,7 @@ f9bbb117aac8002ac40679e3b07c438817c506e9 assets/kamenridercraft/models/item/ques
 2c0f26c13203650b687041a87c120b4b39921017 assets/kamenridercraft/models/item/raidenji_daybreak_chemy_card.json
 da9d2ade2a47312b354bcbbdc787e5f067027d6d assets/kamenridercraft/models/item/recovery_capsem.json
 50a3ce2df95f7253e6771ffccef003d3123d5afc assets/kamenridercraft/models/item/red_wallplate_wall.json
-9eb17b03a174f237f9800d20fe58137d0da83edc assets/kamenridercraft/models/item/rengeza_bujin_gaim_core.json
+a04b1d426ac9922933004531286d22790995e060 assets/kamenridercraft/models/item/rengeza_petal.json
 76350df9b93d1d3631b1013ef65733d2361efc8b assets/kamenridercraft/models/item/renkingrobo_ride_chemy_card.json
 5d335ca3b6b3d4b8d2a8c79d1c34c369d9a83a6f assets/kamenridercraft/models/item/revice_capsem.json
 acb1e14cc7c8d27cac1bdfa9ad998a9ce55fe5cf assets/kamenridercraft/models/item/revi_gochizo.json

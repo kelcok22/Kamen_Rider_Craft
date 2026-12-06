@@ -13,6 +13,8 @@ import net.minecraft.core.Holder;
 import net.minecraft.core.component.DataComponents;
 import net.minecraft.nbt.CompoundTag;
 import net.minecraft.resources.ResourceLocation;
+import net.minecraft.util.Mth;
+import net.minecraft.world.entity.Entity;
 import net.minecraft.world.entity.EquipmentSlot;
 import net.minecraft.world.entity.LivingEntity;
 import net.minecraft.world.item.ArmorMaterial;
@@ -22,6 +24,7 @@ import net.neoforged.neoforge.registries.DeferredItem;
 import software.bernie.geckolib.animation.AnimationProcessor;
 import software.bernie.geckolib.animation.AnimationState;
 import software.bernie.geckolib.cache.object.GeoBone;
+import software.bernie.geckolib.constant.DataTickets;
 
 import java.util.List;
 import java.util.Objects;
@@ -121,6 +124,26 @@ public class SengokuDriverItem extends RiderDriverItem {
     public void setCustomAnimations(RiderArmorItem an, long instanceId, AnimationState<RiderArmorItem> state, AnimationProcessor<RiderArmorItem> animationProcessor) {
         GeoBone head = animationProcessor.getBone("fifteen");
         if (head!=null)head.setHidden(Objects.equals(riderName, "fifteen"));
+        Entity entity = state.getData(DataTickets.ENTITY);
+        if (entity instanceof LivingEntity RIDER) {
+            GeoBone body = animationProcessor.getBone("body");
+            if (body != null) {
+
+                if (getFormItem(RIDER.getItemBySlot(EquipmentSlot.FEET),2,getBaseHenshinTick(RIDER.getItemBySlot(EquipmentSlot.FEET),RIDER))==GaimRiderItems.SUIKA_CORE_OODAMA_MODE.asItem()) {
+                    double GetBallOld = RIDER.getAttribute(KRCAttributes.BALL_ROT_OLD).getBaseValue();
+                    double GetBall = RIDER.getAttribute(KRCAttributes.BALL_ROT).getBaseValue();
+                    double GetWheelOld = RIDER.getAttribute(KRCAttributes.WHEEL_ROT_OLD).getBaseValue();
+                    double GetWheel = RIDER.getAttribute(KRCAttributes.WHEEL_ROT).getBaseValue();
+                    float wheel = (float) Mth.lerp(state.getPartialTick(), GetWheelOld, GetWheel);
+                    float ball = (float) Mth.lerp(state.getPartialTick(), GetBallOld, GetBall);
+                        body.setRotY(wheel);
+                        body.setRotZ(ball-1.5f);
+                } else{
+                    body.setRotZ(0);
+                    body.setRotY(0);
+                }
+            }
+        }
     }
 
     @Override

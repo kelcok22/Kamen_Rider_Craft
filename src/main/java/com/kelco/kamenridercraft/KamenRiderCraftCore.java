@@ -528,6 +528,7 @@ public class KamenRiderCraftCore {
             event.registerEntityRenderer(MobsCore.DUKE.get(), BasicEntityRenderer::new);
             event.registerEntityRenderer(MobsCore.SIGURD.get(), BasicEntityRenderer::new);
             event.registerEntityRenderer(MobsCore.BUJIN_GAIM.get(), BasicEntityRenderer::new);
+            event.registerEntityRenderer(MobsCore.FIFTEEN.get(), BasicEntityRenderer::new);
             event.registerEntityRenderer(MobsCore.ROSYUO.get(), BasicEntityRenderer::new);
             event.registerEntityRenderer(MobsCore.REDYUE.get(), BasicEntityRenderer::new);
             event.registerEntityRenderer(MobsCore.DEMUSHU.get(), BasicEntityRenderer::new);
