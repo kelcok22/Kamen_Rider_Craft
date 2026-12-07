@@ -129,6 +129,11 @@ public class BujinGaimEntity extends BaseHenchmenEntity {
                             new ItemStack(GaimRiderItems.OCHIMUSHA_LOCKSEED.get(), 1), 0, 0, 0);
                     Lockseed.setPickUpDelay(0);
                     level().addFreshEntity(Lockseed);
+                }else if (getIsRengeza()) {
+                    ItemEntity Lockseed = new ItemEntity(level(), getX(), getY(), getZ(),
+                            new ItemStack(GaimRiderItems.RENGEZA_BUJIN_GAIM_CORE.get(), 1), 0, 0, 0);
+                    Lockseed.setPickUpDelay(0);
+                    level().addFreshEntity(Lockseed);
                 }
             }
         }

@@ -1252,6 +1252,10 @@ public class RiderBlocks {
             () -> new BossBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_WOOD).strength(2f)
                     , MobsCore.LORD_BARON).addToList(RIDER_BLOCK));
 
+    public static final DeferredBlock<Block> BUJIN_GAIM_BOSS_BLOCK = registerBlock("bujin_gaim_boss_block",
+            () -> new BossBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_WOOD).strength(2f)
+                    , MobsCore.BUJIN_GAIM).addLine(Component.translatable("henshin.kamenridercraft.bujin_gaim")).addToList(RIDER_BLOCK));
+
     public static final DeferredBlock<Block> MEGAHEX_BOSS_BLOCK = registerBlock("megahex_boss_block",
             () -> new BossBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_WOOD).strength(2f)
                     , MobsCore.MEGAHEX).addLine(Component.translatable("henshin.kamenridercraft.megahex")).addToList(RIDER_BLOCK));

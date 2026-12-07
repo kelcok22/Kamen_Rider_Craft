@@ -1,4 +1,4 @@
-// 1.21.1	2026-12-05T21:27:09.8863403	Item Models: kamenridercraft
+// 1.21.1	2026-12-06T23:59:04.3748322	Item Models: kamenridercraft
 1568c82cfc9ae3d6f035455e62c5e7a91960999b assets/kamenridercraft/models/item/accel_memory_bike.json
 9a45b56d01503e3df8042d31b1b262e7ea0027fc assets/kamenridercraft/models/item/advance_capsem.json
 ee7958c4e7c26d0f6dfbe8b5cce32000810ea502 assets/kamenridercraft/models/item/agent_capsem.json
@@ -814,7 +814,9 @@ ac6fa777dd48ab88a74eba52b76dfc7832820d44 assets/kamenridercraft/models/item/stag
 ad96f2530fa729165596a9449f306ab0f94307af assets/kamenridercraft/models/item/strawberryjellytirol_gochizo.json
 0c9e7e31906e2567c23438fa9425b7934c521318 assets/kamenridercraft/models/item/stream_capsem.json
 b82bc8fba746cf7c633221051774ac611662ff4b assets/kamenridercraft/models/item/stronger_gochizo.json
+9eb17b03a174f237f9800d20fe58137d0da83edc assets/kamenridercraft/models/item/suika_arms_oodama_mode.json
 9eb17b03a174f237f9800d20fe58137d0da83edc assets/kamenridercraft/models/item/suika_core.json
+9eb17b03a174f237f9800d20fe58137d0da83edc assets/kamenridercraft/models/item/suika_core_gyro_mode.json
 6e4182cc62dc44acae03a00f1b740c70fecc88c5 assets/kamenridercraft/models/item/super_1_gochizo.json
 197544477f86874d1495dd28d8938a7147e22fc4 assets/kamenridercraft/models/item/super_sentai_full_bottle.json
 eeed08d650365f7733b140e2d2b5db5aea86d09d assets/kamenridercraft/models/item/sweets_capsem.json
