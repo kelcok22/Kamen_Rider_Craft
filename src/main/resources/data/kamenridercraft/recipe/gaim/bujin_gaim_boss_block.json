@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+	"group": "bujin_gaim_boss_block",
+  "pattern": [
+    "XBX",
+    "XOX",
+    "XXX"
+  ],
+  "key": {
+    "O": {
+      "item": "kamenridercraft:orange_lockseed"
+    }, "B": {
+      "item": "minecraft:ominous_bottle"
+    }, "X": {
+      "tag": "kamenridercraft:helheim_logs"
+    }
+  },
+	"result": {
+		"id": "kamenridercraft:bujin_gaim_boss_block"
+	}
+}
