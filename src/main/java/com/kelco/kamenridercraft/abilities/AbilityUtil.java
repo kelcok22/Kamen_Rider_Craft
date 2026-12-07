@@ -62,7 +62,7 @@ public class AbilityUtil {
                         }
                     }
                     break;
-                case "clock_up", "grow", "shrink", "gatling", "cannon":
+                case "clock_up", "grow", "shrink", "gatling", "cannon","suika_arms_yoroi_mode","suika_arms_gyro_mode","suika_arms_oodama_mode":
                     if (costMeter && abilityMeter.getValue() >= 100) {
                         abilityMeter.setBaseValue(abilityMeter.getValue() - 100);
                         user.setData(USED_ABILITY, ability);
@@ -142,6 +142,15 @@ public class AbilityUtil {
                     break;
                 case "warp":
                     MiscAbilities.warp(user);
+                    break;
+                case "suika_arms_yoroi_mode":
+                    MiscAbilities.suikaArmsYoroiMode(user);
+                    break;
+                case "suika_arms_oodama_mode":
+                    MiscAbilities.suikaArmsOodamaMode(user);
+                    break;
+                case "suika_arms_gyro_mode":
+                    MiscAbilities.suikaArmsGyroMode(user);
                     break;
             }
         }

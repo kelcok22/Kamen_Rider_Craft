@@ -4,10 +4,13 @@ import com.kelco.kamenridercraft.abilities.AbilityUtil;
 import com.kelco.kamenridercraft.effects.EffectCore;
 import com.kelco.kamenridercraft.entity.base_entities.BaseProjectileEntity;
 import com.kelco.kamenridercraft.item.base_items.RiderDriverItem;
+import com.kelco.kamenridercraft.item.heisei_phase_2.GaimRiderItems;
+import com.kelco.kamenridercraft.item.heisei_phase_2.gaim.SengokuDriverItem;
 import com.kelco.kamenridercraft.world.attribute.KRCAttributes;
 import net.minecraft.core.particles.ParticleTypes;
 import net.minecraft.network.chat.Component;
 import net.minecraft.server.level.ServerLevel;
+import net.minecraft.world.InteractionHand;
 import net.minecraft.world.effect.MobEffectInstance;
 import net.minecraft.world.effect.MobEffects;
 import net.minecraft.world.entity.EquipmentSlot;
@@ -215,6 +218,61 @@ public class MiscAbilities {
             ((ServerLevel) user.level()).sendParticles(ParticleTypes.FLAME, user.getX(), user.getY() + 1, user.getZ(), 10, 0, 0, 0, 0.05);
             ((ServerLevel) user.level()).sendParticles(ParticleTypes.WHITE_SMOKE, user.getX(), user.getY() + 1, user.getZ(), 2, 0, 0, 0, 0.05);
 
+
+            if (user.getData(ABILITY_TICK) >= 200) {
+                AbilityUtil.cancelAbility(user, "", 0);
+            }
+            user.setData(ABILITY_TICK, user.getData(ABILITY_TICK) + 1);
+        }
+    }
+
+
+    public static void suikaArmsOodamaMode(LivingEntity user) {
+        if (!user.level().isClientSide()) {
+            user.setData(ABILITY_COOLDOWN, 10);
+            if (user.getData(ABILITY_TICK) == 0) {
+                if (user instanceof Player player) {
+                    if (player.getItemBySlot(EquipmentSlot.FEET).getItem()instanceof SengokuDriverItem){
+                        GaimRiderItems.SUIKA_CORE_OODAMA_MODE.asItem().use(player.level(),player, InteractionHand.MAIN_HAND);
+                    }
+                }
+            }
+
+            if (user.getData(ABILITY_TICK) >= 200) {
+                AbilityUtil.cancelAbility(user, "", 0);
+            }
+            user.setData(ABILITY_TICK, user.getData(ABILITY_TICK) + 1);
+        }
+    }
+    public static void suikaArmsGyroMode(LivingEntity user) {
+        if (!user.level().isClientSide()) {
+            user.setData(ABILITY_COOLDOWN, 10);
+            if (user.getData(ABILITY_TICK) == 0) {
+                if (user instanceof Player player) {
+                    if (player.getItemBySlot(EquipmentSlot.FEET).getItem()instanceof SengokuDriverItem){
+                        GaimRiderItems.SUIKA_CORE_GYRO_MODE.asItem().use(player.level(),player, InteractionHand.MAIN_HAND);
+                        player.removeEffect(EffectCore.BIG);
+                    }
+                }
+            }
+
+            if (user.getData(ABILITY_TICK) >= 200) {
+                AbilityUtil.cancelAbility(user, "", 0);
+            }
+            user.setData(ABILITY_TICK, user.getData(ABILITY_TICK) + 1);
+        }
+    }
+    public static void suikaArmsYoroiMode(LivingEntity user) {
+        if (!user.level().isClientSide()) {
+            user.setData(ABILITY_COOLDOWN, 10);
+            if (user.getData(ABILITY_TICK) == 0) {
+                if (user instanceof Player player) {
+                    if (player.getItemBySlot(EquipmentSlot.FEET).getItem()instanceof SengokuDriverItem){
+                        GaimRiderItems.SUIKA_CORE.asItem().use(player.level(),player, InteractionHand.MAIN_HAND);
+                        player.removeEffect(EffectCore.BIG);
+                    }
+                }
+            }
 
             if (user.getData(ABILITY_TICK) >= 200) {
                 AbilityUtil.cancelAbility(user, "", 0);
