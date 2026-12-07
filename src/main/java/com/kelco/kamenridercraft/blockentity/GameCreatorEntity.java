@@ -214,6 +214,9 @@ public class GameCreatorEntity extends BaseContainerBlockEntity implements MenuP
         if (modifierStack.is(ZeroOneRiderItems.PRESIDENT_DAN_KUROTO_PROGRISEKEY.get())) {
             return;
         }
+        if (modifierStack.is(ExAidRiderItems.PROTO_MIGHTY_ACTION_X_GASHAT.get())) {
+            return;
+        }
 
         if (modifierStack.getItem().hasCraftingRemainingItem()) {
             ItemStack remainder = new ItemStack(modifierStack.getItem().getCraftingRemainingItem());

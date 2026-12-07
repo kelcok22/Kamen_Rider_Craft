@@ -264,7 +264,7 @@ public class MyThRiderItems {
                             player.getX(), player.getY()+1,
                             player.getZ(), 100, 0, 0, 0, 1);
                 }
-            }.setSlotOneAbility("cannon", 1).isGlowing().IsBeltGlowing().hasCape().addAlternative(RIDE_X_EGGS_5_RYUZ.get()).addSwitchForm(RIDE_X_EGGS_5_RISING_PURGED.get()).changeBeltModel("geo/belts/zeztz_riderbelt.geo.json").setModelName("ride_x_eggs_5").addToList(MY_TH_TAB_ITEM));
+            }.setSlotOneAbility("cannon", 1).isGlowing().IsBeltGlowing().hasCape().addAlternative(RIDE_X_EGGS_5_RYUZ.get()).addSwitchForm(RIDE_X_EGGS_5_RISING_PURGED.get()).changeBeltModel("geo/belts/zeztz_riderbelt.geo.json").setModelName("ride_x_eggs_5"));
 
     public static final DeferredItem<Item> RIDE_X_EGGS_5_QUADRUPED = ITEMS.register("ride_x_eggs_5_quadruped",
             () -> new RiderFormChangeItem(new Item.Properties(),"_qilin_frame_quadruped","my_th","my_th_driver_belt_qilin",
@@ -305,7 +305,7 @@ public class MyThRiderItems {
                                 player.getZ(), 100, 0, 0, 0, 1);
                     }
                 }
-            }.isGlowing().IsBeltGlowing().addAlternative(RIDE_X_EGGS_5_RISING.get()).addSwitchForm(RIDE_X_EGGS_5_QUADRUPED.get()).changeBeltModel("geo/belts/zeztz_riderbelt.geo.json").hasCape());
+            }.isGlowing().IsBeltGlowing().addAlternative(RIDE_X_EGGS_5_RISING.get()).addSwitchForm(RIDE_X_EGGS_5_QUADRUPED.get()).changeBeltModel("geo/belts/zeztz_riderbelt.geo.json").hasCape().addToList(MY_TH_TAB_ITEM));
 
 
     public static final DeferredItem<Item> RIDE_X_EGGS_6_JYAO = ITEMS.register("ride_x_eggs_6_jyao",

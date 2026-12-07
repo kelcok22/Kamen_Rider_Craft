@@ -1,0 +1,7 @@
+{
+  "parent": "kamenridercraft:block/mighty_plush",
+  "textures": {
+    "1": "kamenridercraft:block/proto_mighty_plush",
+    "particle": "kamenridercraft:block/proto_mighty_plush"
+  }
+}

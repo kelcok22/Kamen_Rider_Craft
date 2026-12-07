@@ -1,0 +1,18 @@
+{
+	"type": "kamenridercraft:game_creator",
+	"primary_input": {
+		"item": "kamenridercraft:mighty_plush"
+	},
+	"optional_input": {
+		"item": "kamenridercraft:proto_mighty_action_x_gashat"
+	},
+	"outputs": [
+		{
+			"result": {
+				"count": 1,
+				"id": "kamenridercraft:proto_mighty_plush"
+			},
+			"weight": 14
+		}
+	]
+}
