@@ -5394,6 +5394,8 @@
 "item.kamenridercraft.dandeliner": "Dandeliner Lockseed",
 "item.kamenridercraft.tulip_hopper": "Tulip Hopper Lockseed",
 
+"item.kamenridercraft.rengeza_petal": "Rengeza Petal",
+
 "item.kamenridercraft.lord_baron_fragment": "Lord Baron Fragment",
 "item.kamenridercraft.lord_baron_fragment_2": "Lord Baron Fragment",
 "item.kamenridercraft.lord_baron_fragment_3": "Lord Baron Fragment",
@@ -10552,6 +10554,7 @@
 "block.kamenridercraft.redyue_boss_block": "Redyue Boss Block",
 "block.kamenridercraft.demushu_boss_block": "Demushu Boss Block",
 "block.kamenridercraft.lord_baron_boss_block": "Lord Baron Boss Block",
+"block.kamenridercraft.bujin_gaim_boss_block": "Bujin Gaim Boss Block",
 "block.kamenridercraft.megahex_boss_block": "Megahex Boss Block",
 "block.kamenridercraft.gord_drive_boss_block": "Gold Drive Boss Block",
 "block.kamenridercraft.cronus_boss_block": "Cronus Boss Block",
