@@ -325,6 +325,10 @@ public class GaimRiderItems {
     public static final DeferredItem<Item> MATSUBOKKURI_LOCKSEED = ITEMS.register("matsubokkuri_lockseed",
             () -> new RiderFormChangeItem(new Item.Properties(), "matsubokkuri_arms", "gaim", "sengoku_driver_belt",
                     new MobEffectInstance(MobEffects.DIG_SPEED, 40, 0, true, false)) {
+                public void SetTransformationUnlimitedModels(List<RenderLayerInfo> layerInfo, ItemStack itemStack, LivingEntity rider, EquipmentSlot slot, double henshin_tick) {
+                    if (slot == EquipmentSlot.HEAD && RiderDriverItem.isTransforming(rider) && henshin_tick < 23 &&RiderDriverItem.wasSlotChanged(itemStack,1))
+                        layerInfo.add(new GaimArmsRenderLayerInfo("matsubokkuri_arms_fruit", "matsubokkuri_arms_fruit"));
+                }
                 public void transformationEffect(ItemStack itemstack, LivingEntity player, Double tick) {
                     super.transformationEffect(itemstack, player, tick);
                     if (tick == 1d) {
@@ -383,7 +387,7 @@ public class GaimRiderItems {
                     new MobEffectInstance(MobEffects.DAMAGE_BOOST, 40, 0, true, false),
                     new MobEffectInstance(MobEffects.DAMAGE_RESISTANCE, 40, 0, true, false)) {
                 public void SetTransformationUnlimitedModels(List<RenderLayerInfo> layerInfo, ItemStack itemStack, LivingEntity rider, EquipmentSlot slot, double henshin_tick) {
-                    if (slot == EquipmentSlot.HEAD && RiderDriverItem.isTransforming(rider) && henshin_tick < 23 && RiderDriverItem.isTransforming(rider)&&RiderDriverItem.wasSlotChanged(itemStack,1))
+                    if (slot == EquipmentSlot.HEAD && RiderDriverItem.isTransforming(rider) && henshin_tick < 23 &&RiderDriverItem.wasSlotChanged(itemStack,1))
                         layerInfo.add(new GaimArmsRenderLayerInfo("pine_arms_fruit", "pine_arms_fruit"));
                 }
 
@@ -418,7 +422,7 @@ public class GaimRiderItems {
                     new MobEffectInstance(MobEffects.MOVEMENT_SPEED, 40, 0, true, false),
                     new MobEffectInstance(MobEffects.DIG_SPEED, 40, 0, true, false)) {
                 public void SetTransformationUnlimitedModels(List<RenderLayerInfo> layerInfo, ItemStack itemStack, LivingEntity rider, EquipmentSlot slot, double henshin_tick) {
-                    if (slot == EquipmentSlot.HEAD && RiderDriverItem.isTransforming(rider) && henshin_tick < 23 && RiderDriverItem.isTransforming(rider)&&RiderDriverItem.wasSlotChanged(itemStack,1))
+                    if (slot == EquipmentSlot.HEAD && RiderDriverItem.isTransforming(rider) && henshin_tick < 23 &&RiderDriverItem.wasSlotChanged(itemStack,1))
                         layerInfo.add(new GaimArmsRenderLayerInfo("orange_arms_fruit", "orange_arms_fruit"));
                 }
 
@@ -470,7 +474,7 @@ public class GaimRiderItems {
                     new MobEffectInstance(MobEffects.DAMAGE_BOOST, 40, 1, true, false),
                     new MobEffectInstance(MobEffects.DAMAGE_RESISTANCE, 40, 2, true, false)) {
                 public void SetTransformationUnlimitedModels(List<RenderLayerInfo> layerInfo, ItemStack itemStack, LivingEntity rider, EquipmentSlot slot, double henshin_tick) {
-                    if (slot == EquipmentSlot.HEAD && RiderDriverItem.isTransforming(rider) && henshin_tick < 23&& RiderDriverItem.isTransforming(rider) && henshin_tick > 10 && RiderDriverItem.isTransforming(rider)&&RiderDriverItem.wasSlotChanged(itemStack,1))
+                    if (slot == EquipmentSlot.HEAD && RiderDriverItem.isTransforming(rider) && henshin_tick < 23 && henshin_tick > 10 &&RiderDriverItem.wasSlotChanged(itemStack,1))
                         layerInfo.add(new GaimArmsRenderLayerInfo("suika_arms_fruit", "suika_arms_fruit"){
                             public float getY() {return -0.1f;}
                             public float getZ() {return -0.1f;}
@@ -785,7 +789,7 @@ public class GaimRiderItems {
                     new MobEffectInstance(MobEffects.DAMAGE_RESISTANCE, 40, 2, true, false)) {
                 public void SetTransformationUnlimitedModels(List<RenderLayerInfo> layerInfo, ItemStack itemStack, LivingEntity rider, EquipmentSlot slot, double henshin_tick) {
                     super.SetUnlimitedModels(layerInfo, itemStack, rider, slot);
-                    if (slot == EquipmentSlot.HEAD && RiderDriverItem.isTransforming(rider) && henshin_tick < 23 && RiderDriverItem.isTransforming(rider)&&RiderDriverItem.wasSlotChanged(itemStack,1)) {
+                    if (slot == EquipmentSlot.HEAD && RiderDriverItem.isTransforming(rider) && henshin_tick < 23 &&RiderDriverItem.wasSlotChanged(itemStack,1)) {
                         layerInfo.add(new GaimArmsRenderLayerInfo("kachidoki_arms_fruit", "kachidoki_arms_fruit"));
                     }
                 }
@@ -821,7 +825,7 @@ public class GaimRiderItems {
                     new MobEffectInstance(MobEffects.DAMAGE_RESISTANCE, 40, 2, true, false)) {
                 public void SetTransformationUnlimitedModels(List<RenderLayerInfo> layerInfo, ItemStack itemStack, LivingEntity rider, EquipmentSlot slot, double henshin_tick) {
                     super.SetUnlimitedModels(layerInfo, itemStack, rider, slot);
-                    if (slot == EquipmentSlot.HEAD && RiderDriverItem.isTransforming(rider) && henshin_tick < 23 && RiderDriverItem.isTransforming(rider)&&RiderDriverItem.wasSlotChanged(itemStack,1)) {
+                    if (slot == EquipmentSlot.HEAD && RiderDriverItem.isTransforming(rider) && henshin_tick < 23 &&RiderDriverItem.wasSlotChanged(itemStack,1)) {
                         layerInfo.add(new GaimArmsRenderLayerInfo("zangetsu_kachidoki_arms_fruit", "kachidoki_arms_fruit"));
                     }
                 }
@@ -916,7 +920,7 @@ public class GaimRiderItems {
                     new MobEffectInstance(MobEffects.MOVEMENT_SPEED, 40, 0, true, false),
                     new MobEffectInstance(MobEffects.DIG_SPEED, 40, 0, true, false)) {
                 public void SetTransformationUnlimitedModels(List<RenderLayerInfo> layerInfo, ItemStack itemStack, LivingEntity rider, EquipmentSlot slot, double henshin_tick) {
-                    if (slot == EquipmentSlot.HEAD && RiderDriverItem.isTransforming(rider) && henshin_tick < 23 && RiderDriverItem.isTransforming(rider)&&RiderDriverItem.wasSlotChanged(itemStack,1))
+                    if (slot == EquipmentSlot.HEAD && RiderDriverItem.isTransforming(rider) && henshin_tick < 23 &&RiderDriverItem.wasSlotChanged(itemStack,1))
                         layerInfo.add(new GaimArmsRenderLayerInfo("blood_orange_arms_fruit", "orange_arms_fruit"));
                 }
 
@@ -1137,7 +1141,7 @@ public class GaimRiderItems {
                     new MobEffectInstance(MobEffects.WEAKNESS, 40, 0, true, false),
                     new MobEffectInstance(MobEffects.DIG_SLOWDOWN, 40, 0, true, false)) {
                 public void SetTransformationUnlimitedModels(List<RenderLayerInfo> layerInfo, ItemStack itemStack, LivingEntity rider, EquipmentSlot slot, double henshin_tick) {
-                    if (slot == EquipmentSlot.HEAD && RiderDriverItem.isTransforming(rider) && henshin_tick < 23 && RiderDriverItem.isTransforming(rider)&&RiderDriverItem.wasSlotChanged(itemStack,1))
+                    if (slot == EquipmentSlot.HEAD && RiderDriverItem.isTransforming(rider) && henshin_tick < 23 &&RiderDriverItem.wasSlotChanged(itemStack,1))
                         layerInfo.add(new GaimArmsRenderLayerInfo("kabi_orange_arms_fruit", "orange_arms_fruit"));
                 }
 
@@ -1157,7 +1161,7 @@ public class GaimRiderItems {
                     new MobEffectInstance(MobEffects.MOVEMENT_SPEED, 40, 1, true, false),
                     new MobEffectInstance(MobEffects.DIG_SPEED, 40, 1, true, false)) {
                 public void SetTransformationUnlimitedModels(List<RenderLayerInfo> layerInfo, ItemStack itemStack, LivingEntity rider, EquipmentSlot slot, double henshin_tick) {
-                    if (slot == EquipmentSlot.HEAD && RiderDriverItem.isTransforming(rider) && henshin_tick < 23 && RiderDriverItem.isTransforming(rider)&&RiderDriverItem.wasSlotChanged(itemStack,1))
+                    if (slot == EquipmentSlot.HEAD && RiderDriverItem.isTransforming(rider) && henshin_tick < 23 &&RiderDriverItem.wasSlotChanged(itemStack,1))
                         layerInfo.add(new GaimArmsRenderLayerInfo("fresh_orange_arms_fruit", "orange_arms_fruit"));
                 }
 
@@ -1240,7 +1244,7 @@ public class GaimRiderItems {
                     new MobEffectInstance(MobEffects.MOVEMENT_SPEED, 40, 0, true, false),
                     new MobEffectInstance(MobEffects.DIG_SPEED, 40, 0, true, false)) {
                 public void SetTransformationUnlimitedModels(List<RenderLayerInfo> layerInfo, ItemStack itemStack, LivingEntity rider, EquipmentSlot slot, double henshin_tick) {
-                    if (slot == EquipmentSlot.HEAD && RiderDriverItem.isTransforming(rider) && henshin_tick < 23 && RiderDriverItem.isTransforming(rider)&&RiderDriverItem.wasSlotChanged(itemStack,1))
+                    if (slot == EquipmentSlot.HEAD && RiderDriverItem.isTransforming(rider) && henshin_tick < 23 &&RiderDriverItem.wasSlotChanged(itemStack,1))
                         layerInfo.add(new GaimArmsRenderLayerInfo("natsumikan_arms_fruit", "orange_arms_fruit"));
                 }
 
@@ -1277,7 +1281,7 @@ public class GaimRiderItems {
                     new MobEffectInstance(MobEffects.MOVEMENT_SPEED, 40, 0, true, false),
                     new MobEffectInstance(MobEffects.DIG_SPEED, 40, 0, true, false)) {
                 public void SetTransformationUnlimitedModels(List<RenderLayerInfo> layerInfo, ItemStack itemStack, LivingEntity rider, EquipmentSlot slot, double henshin_tick) {
-                    if (slot == EquipmentSlot.HEAD && RiderDriverItem.isTransforming(rider) && henshin_tick < 23 && RiderDriverItem.isTransforming(rider)&&RiderDriverItem.wasSlotChanged(itemStack,1))
+                    if (slot == EquipmentSlot.HEAD && RiderDriverItem.isTransforming(rider) && henshin_tick < 23 &&RiderDriverItem.wasSlotChanged(itemStack,1))
                         layerInfo.add(new GaimArmsRenderLayerInfo("proto_orange_arms_fruit", "orange_arms_fruit"));
                 }
 
