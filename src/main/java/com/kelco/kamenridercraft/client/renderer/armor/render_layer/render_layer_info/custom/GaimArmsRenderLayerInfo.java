@@ -103,30 +103,33 @@ public class GaimArmsRenderLayerInfo extends RenderLayerInfo {
             GeoBone orange_4 = model.getBone("orange_4").orElse(null);
             GeoBone orange_4_upper = model.getBone("orange_4_upper").orElse(null);
 
-            if (pine_1 != null && henshin_tick < 8) {
-                pine_1.setRotZ(Mth.clamp(pine_1.getRotZ() + 10f * Mth.DEG_TO_RAD, 0, 90 * Mth.DEG_TO_RAD));
-                if (pine_1_upper != null && henshin_tick < 4) {
-                    pine_1_upper.setRotZ(Mth.clamp(pine_1_upper.getRotZ() - 20f * Mth.DEG_TO_RAD, -90 * Mth.DEG_TO_RAD, 0));
-                }
-            } else if (pine_1 != null && henshin_tick >= 8) {
-                pine_1.setRotZ(0);
-                if (pine_1_upper != null) {
-                    pine_1_upper.setRotZ(0);
-                }
-            }
-
-            if (pine_2 != null && henshin_tick < 8) {
-                pine_2.setRotZ(Mth.clamp(pine_2.getRotZ() - 10f * Mth.DEG_TO_RAD, -90 * Mth.DEG_TO_RAD, 0));
-                if (pine_2_upper != null && henshin_tick < 4) {
-                    pine_2_upper.setRotZ(Mth.clamp(pine_2_upper.getRotZ() + 20f * Mth.DEG_TO_RAD, 0, 90 * Mth.DEG_TO_RAD));
-                }
-            } else if (pine_2 != null && henshin_tick >= 8) {
-                pine_2.setRotZ(0);
-                if (pine_2_upper != null) {
-                    pine_2_upper.setRotZ(0);
+            if (pine_1 != null){
+                if (henshin_tick < 8) {
+                    pine_1.setRotZ(Mth.clamp(pine_1.getRotZ() + 10f * Mth.DEG_TO_RAD, 0, 90 * Mth.DEG_TO_RAD));
+                    if (pine_1_upper != null ) {
+                        pine_1_upper.setRotZ(Mth.clamp(pine_1_upper.getRotZ() - 20f * Mth.DEG_TO_RAD, -90 * Mth.DEG_TO_RAD, 0));
+                    }
+                } else{
+                    pine_1.setRotZ(0);
+                    if (pine_1_upper != null) {
+                        pine_1_upper.setRotZ(0);
+                    }
                 }
             }
 
+            if (pine_2 != null) {
+                if (henshin_tick < 8) {
+                    pine_2.setRotZ(Mth.clamp(pine_2.getRotZ() - 10f * Mth.DEG_TO_RAD, -90 * Mth.DEG_TO_RAD, 0));
+                    if (pine_2_upper != null) {
+                        pine_2_upper.setRotZ(Mth.clamp(pine_2_upper.getRotZ() + 20f * Mth.DEG_TO_RAD, 0, 90 * Mth.DEG_TO_RAD));
+                    }
+                } else {
+                    pine_2.setRotZ(0);
+                    if (pine_2_upper != null) {
+                        pine_2_upper.setRotZ(0);
+                    }
+                }
+            }
             if (orange_3 != null && henshin_tick < 8) {
                 orange_3.setRotX(Mth.clamp(orange_3.getRotX() + 10f * Mth.DEG_TO_RAD, 0, 180 * Mth.DEG_TO_RAD));
                 if (orange_3_upper != null) {
