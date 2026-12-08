@@ -28,7 +28,7 @@ import net.neoforged.neoforge.registries.DeferredRegister;
 
 import java.util.List;
 
-import static com.kelco.kamenridercraft.item.KRCCreativeTabs.*;
+import static com.kelco.kamenridercraft.item.KRCCreativeTabs.MY_TH_TAB_ITEM;
 import static com.kelco.kamenridercraft.item.base_items.NewBaseBlasterItem.BlasterPreset.BLASTER;
 import static com.kelco.kamenridercraft.item.base_items.NewBaseBlasterItem.BlasterPreset.BURST_BLASTER;
 
@@ -386,6 +386,26 @@ public class MyThRiderItems {
                     }
                 }
             }.isGlowing().IsBeltGlowing().addAlternative(RIDE_X_EGGS_8_MUTN.get()).changeBeltModel("geo/belts/zeztz_riderbelt.geo.json").hasCape().addToList(MY_TH_TAB_ITEM));
+
+    public static final DeferredItem<Item> RIDE_X_EGGS_9 = ITEMS.register("ride_x_eggs_9",
+            () -> new RiderFormChangeItem(new Item.Properties(),"_crab_frame","my_th","my_th_driver_belt_crab",
+                    new MobEffectInstance(MobEffects.DAMAGE_RESISTANCE, 40, 0,true,false),
+                    new MobEffectInstance(EffectCore.SLASH, 40, 1, true, false)) {
+                public void transformationEffect(ItemStack itemstack, LivingEntity player, Double tick) {
+                    super.transformationEffect(itemstack, player, tick);
+                    if (tick == 30d) {
+                        player.level().playSound(null, player.getX(), player.getY(), player.getZ(), SoundEvents.OMINOUS_BOTTLE_DISPOSE, SoundSource.PLAYERS, 1.0F, 1F);
+                        ((ServerLevel) player.level()).sendParticles(ModParticles.MY_TH_GEM_PARTICLES.get(),
+                                player.getX(), player.getY() + 1,
+                                player.getZ(), 100, 0, 0, 0, 1);
+                    }
+                    if (tick == 10d) {
+                        ((ServerLevel) player.level()).sendParticles(ModParticles.PINK_SPARK_PARTICLES.get(),
+                                player.getX(), player.getY()+1,
+                                player.getZ(), 100, 0, 0, 0, 1);
+                    }
+                }
+            }.isGlowing().IsBeltGlowing().changeBeltModel("geo/belts/zeztz_riderbelt.geo.json").hasCape().addToList(MY_TH_TAB_ITEM));
 
     public static final DeferredItem<Item> RIDE_X_EGGS_10_KEI = ITEMS.register("ride_x_eggs_10_kei",
             () -> new RiderFormChangeItem(new Item.Properties(),"","kei","my_th_driver_belt_kei",
