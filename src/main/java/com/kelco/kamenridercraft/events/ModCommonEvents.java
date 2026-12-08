@@ -674,7 +674,7 @@ public class ModCommonEvents {
                     }
 
                     if (_livEnt.hasEffect(EffectCore.ELECTRIC_SHOT)) {
-                        event.getEntity().addEffect(new MobEffectInstance(EffectCore.ELECTRIC_SHOCK, 500, _livEnt.getEffect(EffectCore.ELECTRIC_SHOCK).getAmplifier(), false, false));
+                        event.getEntity().addEffect(new MobEffectInstance(EffectCore.ELECTRIC_SHOCK, 500, _livEnt.getEffect(ELECTRIC_SHOT).getAmplifier(), false, false));
                     }
 
                     if (_livEnt.hasEffect(EffectCore.POISON_SHOT)) {
