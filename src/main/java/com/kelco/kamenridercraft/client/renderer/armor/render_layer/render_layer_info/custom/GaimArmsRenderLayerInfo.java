@@ -36,7 +36,8 @@ public class GaimArmsRenderLayerInfo extends RenderLayerInfo {
             bone.setPosY((float) (drop - 10) * 3);
         }
 
-        if (this.model.contains("orange") || this.model.contains("ichigo") || this.model.contains("ringo") || this.model.contains("melon")
+        if (this.model.contains("orange") || this.model.contains("ichigo") || this.model.contains("kiwi") ||
+                this.model.contains("ringo") || this.model.contains("melon")
                 || this.model.contains("zakuro")) {
             GeoBone orange_1 = model.getBone("orange_1").orElse(null);
             GeoBone orange_1_upper = model.getBone("orange_1_upper").orElse(null);
@@ -48,11 +49,16 @@ public class GaimArmsRenderLayerInfo extends RenderLayerInfo {
             GeoBone orange_4_upper = model.getBone("orange_4_upper").orElse(null);
             GeoBone apple_1_upper = model.getBone("apple_1_upper").orElse(null);
             GeoBone apple_2_upper = model.getBone("apple_2_upper").orElse(null);
+            GeoBone strawberry_upper = model.getBone("strawberry_upper").orElse(null);
 
+            if (strawberry_upper != null && henshin_tick < 8) {
+                strawberry_upper.setRotZ(Mth.clamp(strawberry_upper.getRotZ() - 10f * Mth.DEG_TO_RAD, -70 * Mth.DEG_TO_RAD, 0));
+            } else if (strawberry_upper != null && henshin_tick >= 8) {
+                strawberry_upper.setRotZ(0);
+            }
 
             if (this.model.contains("ichigo")) {
                 GeoBone strawberry_under = model.getBone("strawberry_under").orElse(null);
-                GeoBone strawberry_upper = model.getBone("strawberry_upper").orElse(null);
                 GeoBone strawberry_side = model.getBone("strawberry_side").orElse(null);
                 if (strawberry_under != null && henshin_tick < 16) {
                     strawberry_under.setRotZ(Mth.clamp(strawberry_under.getRotZ() + 10f * Mth.DEG_TO_RAD, 0, 140 * Mth.DEG_TO_RAD));
@@ -64,12 +70,6 @@ public class GaimArmsRenderLayerInfo extends RenderLayerInfo {
                     strawberry_side.setRotY(Mth.clamp(strawberry_side.getRotY() + 10f * Mth.DEG_TO_RAD, 0, 90 * Mth.DEG_TO_RAD));
                 } else if (strawberry_side != null && henshin_tick >= 4) {
                     strawberry_side.setRotY(0);
-                }
-
-                if (strawberry_upper != null && henshin_tick < 8) {
-                    strawberry_upper.setRotZ(Mth.clamp(strawberry_upper.getRotZ() - 10f * Mth.DEG_TO_RAD, -70 * Mth.DEG_TO_RAD, 0));
-                } else if (strawberry_upper != null && henshin_tick >= 8) {
-                    strawberry_upper.setRotZ(0);
                 }
             }
 
