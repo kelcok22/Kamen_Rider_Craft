@@ -132,7 +132,68 @@ public class GaimArmsRenderLayerInfo extends RenderLayerInfo {
                     orange_4_upper.setRotX(0);
                 }
             }
-        } else if (this.model.contains("pine") || this.model.contains("matsubokkuri")) {
+        } else if (this.model.contains("jimbar")) {
+            GeoBone orange_1 = model.getBone("jimbar_1").orElse(null);
+            GeoBone orange_1_upper = model.getBone("jimbar_1_upper").orElse(null);
+            if (orange_1 != null && henshin_tick < 8) {
+                orange_1.setRotZ(Mth.clamp(orange_1.getRotZ() + 10f * Mth.DEG_TO_RAD, 0, 140 * Mth.DEG_TO_RAD));
+                if (orange_1_upper != null) {
+                    orange_1_upper.setRotZ(Mth.clamp(orange_1_upper.getRotZ() - 20f * Mth.DEG_TO_RAD, -180 * Mth.DEG_TO_RAD, 0));
+                }
+            } else if (orange_1 != null && henshin_tick >= 8) {
+                orange_1.setRotZ(0);
+                if (orange_1_upper != null) {
+                    orange_1_upper.setRotZ(0);
+                }
+            }
+            GeoBone orange_2 = model.getBone("jimbar_2").orElse(null);
+            GeoBone orange_2_upper = model.getBone("jimbar_2_upper").orElse(null);
+            if (orange_2 != null && henshin_tick < 8) {
+                orange_2.setRotZ(Mth.clamp(orange_2.getRotZ() - 10f * Mth.DEG_TO_RAD, -140 * Mth.DEG_TO_RAD, 0));
+                if (orange_2_upper != null) {
+                    orange_2_upper.setRotZ(Mth.clamp(orange_2_upper.getRotZ() + 20f * Mth.DEG_TO_RAD, 0, 180 * Mth.DEG_TO_RAD));
+                }
+            } else if (orange_2 != null && henshin_tick >= 8) {
+                orange_2.setRotZ(0);
+                if (orange_2_upper != null) {
+                    orange_2_upper.setRotZ(0);
+                }
+            }
+            GeoBone orange_3 = model.getBone("jimbar_3").orElse(null);
+            GeoBone orange_3_upper = model.getBone("jimbar_3_upper").orElse(null);
+
+            if (orange_3 != null && henshin_tick < 8) {
+                orange_3.setRotX(Mth.clamp(orange_3.getRotX() + 10f * Mth.DEG_TO_RAD, 0, 180 * Mth.DEG_TO_RAD));
+                if (orange_3_upper != null && henshin_tick < 6) {
+                    orange_3_upper.setRotX(Mth.clamp(orange_3_upper.getRotX() - 40f * Mth.DEG_TO_RAD, -180 * Mth.DEG_TO_RAD, 0));
+                }
+            } else if (orange_3 != null && henshin_tick >= 8) {
+                orange_3.setRotX(0);
+                if (orange_3_upper != null) {
+                    orange_3_upper.setRotX(0);
+                }
+            }
+            GeoBone orange_4 = model.getBone("jimbar_4").orElse(null);
+            GeoBone orange_4_upper = model.getBone("jimbar_4_upper").orElse(null);
+            GeoBone orange_4_upper2 = model.getBone("jimbar_4_upper2").orElse(null);
+            if (orange_4 != null && henshin_tick < 8) {
+                orange_4.setRotX(Mth.clamp(orange_4.getRotX() - 10f * Mth.DEG_TO_RAD, -180 * Mth.DEG_TO_RAD, 0));
+                if (orange_4_upper != null) {
+                    orange_4_upper.setRotX(Mth.clamp(orange_4_upper.getRotX() + 20f * Mth.DEG_TO_RAD, 2.5f, 180 * Mth.DEG_TO_RAD));
+                }
+                if (orange_4_upper2 != null) {
+                    orange_4_upper2.setRotX(Mth.clamp(orange_4_upper2.getRotX() - 20f * Mth.DEG_TO_RAD, -180 * Mth.DEG_TO_RAD,0));
+                }
+            } else if (orange_4 != null && henshin_tick >= 8) {
+                orange_4.setRotX(0);
+                if (orange_4_upper != null) {
+                    orange_4_upper.setRotX(0);
+                }
+                if (orange_4_upper2 != null) {
+                    orange_4_upper2.setRotX(0);
+                }
+            }
+        }else if (this.model.contains("pine") || this.model.contains("matsubokkuri")) {
             GeoBone pine_1 = model.getBone("pine_1").orElse(null);
             GeoBone pine_1_upper = model.getBone("pine_1_upper").orElse(null);
             GeoBone pine_2 = model.getBone("pine_2").orElse(null);
