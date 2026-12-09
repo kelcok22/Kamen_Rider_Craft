@@ -7,8 +7,8 @@
 				"texture_width": 64,
 				"texture_height": 64,
 				"visible_bounds_width": 3,
-				"visible_bounds_height": 3.5,
-				"visible_bounds_offset": [0, 1.25, 0]
+				"visible_bounds_height": 5.5,
+				"visible_bounds_offset": [0, 2.25, 0]
 			},
 			"bones": [
 				{
@@ -30,6 +30,8 @@
 						{
 							"origin": [-4.5, 30.275, -4.475],
 							"size": [9, 4, 1],
+							"pivot": [0, 30.275, -4.475],
+							"rotation": [-10, 0, 0],
 							"uv": {
 								"north": {"uv": [56, 32], "uv_size": [4, 9], "uv_rotation": 270}
 							}

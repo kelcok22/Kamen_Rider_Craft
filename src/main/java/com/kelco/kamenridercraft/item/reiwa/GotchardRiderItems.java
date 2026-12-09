@@ -85,6 +85,7 @@ public class GotchardRiderItems {
     public static List<Item> NEED_ITEM_BakuonTelevi = new ArrayList<>();
     public static List<Item> NEED_ITEM_OniCopter = new ArrayList<>();
     public static List<Item> NEED_ITEM_TriCatcher = new ArrayList<>();
+    public static List<Item> NEED_ITEM_ZukyunLiger = new ArrayList<>();
 
     public static List<Item> NEED_ITEM_SushiHopper = new ArrayList<>();
 
@@ -643,7 +644,7 @@ public class GotchardRiderItems {
                     .addToList(GOTCHARD_TAB_ITEM).addToList(ChemyRiserItem.allChemy).addToList(ChemyRiserItem.animalChemy).useBasicModel());
 
     public static final DeferredItem<Item> CATCHULA_RIDE_CHEMY_CARD = ITEMS.register("catchula_ride_chemy_card",
-            () -> new RiderFormChangeItem(new Item.Properties(), "_tri_catcher", "gotchard", "gotchardriver_belt",
+            () -> new RiderFormChangeItem(new Item.Properties(), "_tri_catcher", "gotchard", "gotchardriver_belt_big",
                     new MobEffectInstance(EffectCore.CLIMBING, 40, 0, true, false),
                     new MobEffectInstance(MobEffects.NIGHT_VISION, 400, 0, true, false)){
                 public void transformationEffect(ItemStack itemstack, LivingEntity player) {
@@ -851,8 +852,23 @@ public class GotchardRiderItems {
                     .addToList(ChemyRiserItem.allChemy).addToList(ChemyRiserItem.occultChemy).addToList(GOTCHARD_TAB_ITEM).useBasicModel());
 
     public static final DeferredItem<Item> ZUKYUMPIRE_RIDE_CHEMY_CARD = ITEMS.register("zukyumpire_ride_chemy_card",
-            () -> new RiderFormChangeItem(new Item.Properties(), "", "", "").isGlowing().addToList(GOTCHARD_TAB_ITEM)
-                    .addToList(ChemyRiserItem.allChemy).addToList(ChemyRiserItem.occultChemy).useBasicModel());
+            () -> new RideChemyCardItem(new Item.Properties(), "_zukyun_liger", "gotchard", "gotchardriver_belt",
+                    new MobEffectInstance(MobEffects.NIGHT_VISION, 400, 1, true, false)) {
+                public void transformationEffect(ItemStack itemstack, LivingEntity player) {
+                    super.transformationEffect(itemstack, player);
+                    ((ServerLevel) player.level()).sendParticles(ModParticles.PINK_SPARK_PARTICLES.get(),
+                            player.getX(), player.getY() + 1,
+                            player.getZ(), 50, 0, 0, 0, 1);
+                    ((ServerLevel) player.level()).sendParticles(ModParticles.YELLOW_SPARK_PARTICLES.get(),
+                            player.getX(), player.getY() + 1,
+                            player.getZ(), 50, 0, 0, 0, 1);
+                    ((ServerLevel) player.level()).sendParticles(ModParticles.DARK_BLUE_SPARK_PARTICLES.get(),
+                            player.getX(), player.getY() + 1,
+                            player.getZ(), 100, 0, 0, 0, 1);
+                }
+            }.isGlowing()
+                    .addCompatibilityList(Gotchards).addNeedItemList(NEED_ITEM_ZukyunLiger).addToList(NEED_ITEM_ZukyunLiger)
+                    .addToList(ChemyRiserItem.allChemy).addToList(ChemyRiserItem.occultChemy).addToList(GOTCHARD_TAB_ITEM));
 
     public static final DeferredItem<Item> DAIOHNI_RIDE_CHEMY_CARD = ITEMS.register("daiohni_ride_chemy_card",
             () -> new CopyChemyCardItem(new Item.Properties(), MACHWHEEL_RIDE_CHEMY_CARD.get()).addToList(NEED_ITEM_Valvarad).addToList(NEED_ITEM_OniCopter)
@@ -908,8 +924,8 @@ public class GotchardRiderItems {
                     .addToList(ChemyRiserItem.allChemy).addToList(ChemyRiserItem.ancientChemy).useBasicModel());
 
     public static final DeferredItem<Item> SABELIGER_RIDE_CHEMY_CARD = ITEMS.register("sabeliger_ride_chemy_card",
-            () -> new RiderFormChangeItem(new Item.Properties(), "", "", "").isGlowing().addToList(GOTCHARD_TAB_ITEM)
-                    .addToList(ChemyRiserItem.allChemy).addToList(ChemyRiserItem.ancientChemy).useBasicModel());
+            () -> new CopyChemyCardItem(new Item.Properties(), ZUKYUMPIRE_RIDE_CHEMY_CARD.get()).addToList(NEED_ITEM_ZukyunLiger)
+                    .addToList(ChemyRiserItem.allChemy).addToList(ChemyRiserItem.ancientChemy).addToList(GOTCHARD_TAB_ITEM).useBasicModel());
 
     public static final DeferredItem<Item> WARPTERA_RIDE_CHEMY_CARD = ITEMS.register("warptera_ride_chemy_card",
             () -> new RiderFormChangeItem(new Item.Properties(), "", "", "").isGlowing().addToList(GOTCHARD_TAB_ITEM)
@@ -920,7 +936,7 @@ public class GotchardRiderItems {
                     .addToList(ChemyRiserItem.allChemy).addToList(ChemyRiserItem.ancientChemy).useBasicModel());
 
     public static final DeferredItem<Item> TRICERA_RIDE_CHEMY_CARD = ITEMS.register("tricera_ride_chemy_card",
-            () -> new CopyChemyCardItem(new Item.Properties(), CATCHULA_RIDE_CHEMY_CARD.get()).addToList(NEED_ITEM_TriCatcher).addToList(NEED_ITEM_TriCatcher)
+            () -> new CopyChemyCardItem(new Item.Properties(), CATCHULA_RIDE_CHEMY_CARD.get()).addToList(NEED_ITEM_TriCatcher)
                     .addToList(ChemyRiserItem.allChemy).addToList(ChemyRiserItem.ancientChemy).addToList(GOTCHARD_TAB_ITEM).useBasicModel());
 
     public static final DeferredItem<Item> BLIZZAMMOTH_RIDE_CHEMY_CARD = ITEMS.register("blizzammoth_ride_chemy_card",
