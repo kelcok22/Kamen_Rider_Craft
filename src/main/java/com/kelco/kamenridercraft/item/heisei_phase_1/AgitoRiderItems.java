@@ -1,7 +1,6 @@
 package com.kelco.kamenridercraft.item.heisei_phase_1;
 
 import com.kelco.kamenridercraft.KamenRiderCraftCore;
-import com.kelco.kamenridercraft.block.machine.GSystemChipProgrammer;
 import com.kelco.kamenridercraft.client.renderer.armor.render_layer.render_layer_info.RenderLayerInfo;
 import com.kelco.kamenridercraft.client.renderer.armor.render_layer.render_layer_info.custom.GlowHenshinRenderLayerInfo;
 import com.kelco.kamenridercraft.effects.EffectCore;
@@ -28,7 +27,6 @@ import net.neoforged.neoforge.registries.DeferredRegister;
 
 import java.util.List;
 
-import static com.kelco.kamenridercraft.abilities.AbilityUtil.cancelAbility;
 import static com.kelco.kamenridercraft.item.KRCCreativeTabs.AGITO_TAB_ITEM;
 import static com.kelco.kamenridercraft.item.base_items.NeoBaseBlasterItem.BlasterPreset.AUTO_BLASTER;
 
@@ -631,7 +629,8 @@ public class AgitoRiderItems {
     public static final DeferredItem<Item> GA_04_ANTARES = ITEMS.register("ga_04_antares",
             () -> new BaseSwordItem(Tiers.DIAMOND, 5, -2.4F, new Item.Properties()).addToList(AGITO_TAB_ITEM).changeRepairItem(SEED_OF_AGITO.get()));
     public static final DeferredItem<Item> GX_05_KERBEROS = ITEMS.register("gx_05_kerberos",
-            () -> new NeoBaseBlasterItem(new Item.Properties().rarity(Rarity.UNCOMMON), -4, -2.4F).setPreset(AUTO_BLASTER).changeRepairItem(SEED_OF_AGITO.get()).addToList(AGITO_TAB_ITEM));
+            () -> new NewBaseBlasterItem(new Item.Properties().rarity(Rarity.UNCOMMON)).setPreset(NewBaseBlasterItem.BlasterPreset.AUTO_BLASTER).addToList(AGITO_TAB_ITEM)
+                    .changeRepairItem(SEED_OF_AGITO.get()));
     public static final DeferredItem<Item> GX_LAUNCHER = ITEMS.register("gx_launcher",
             () -> new NeoBaseBlasterItem(new Item.Properties(), -4F, -2.4F).setPreset(NeoBaseBlasterItem.BlasterPreset.ROCKET).setModelAndTexture("gx_rocket", "rocket").setRepairItem(SEED_OF_AGITO.get()).addToList(AGITO_TAB_ITEM));
     public static final DeferredItem<Item> GK_06_UNICORN = ITEMS.register("gk_06_unicorn",

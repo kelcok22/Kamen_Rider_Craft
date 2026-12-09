@@ -82,7 +82,7 @@ public class NewBaseBlasterItem extends BaseItem {
                 if (preset.equals(BlasterPreset.AUTO_BLASTER)) {
                     projDamage = 4;
                     firingRate = 3;
-                    reloadTimePerShot = 80;
+                    reloadTimePerShot = 3;
                     maxAmmo = 30;
                     model = "short_laser";
                     accuracyMod = 2;

@@ -5373,6 +5373,8 @@
 "item.kamenridercraft.dandeliner": "ダンデライナーロックシード",
 "item.kamenridercraft.tulip_hopper": "チューリップホッパーロックシード",
 
+"item.kamenridercraft.rengeza_petal": "蓮華の花びら",
+
 "item.kamenridercraft.lord_baron_fragment": "ロード・バロン断片",
 "item.kamenridercraft.lord_baron_fragment_2": "ロード・バロン断片",
 "item.kamenridercraft.lord_baron_fragment_3": "ロード・バロン断片",
@@ -10498,6 +10500,7 @@
 "block.kamenridercraft.ancient_ooo_boss_block": "古代王 仮面ライダーオーズボスブロック",
 "block.kamenridercraft.super_gingaoh_boss_block": "超銀河王ボスブロック",
 "block.kamenridercraft.wiseman_boss_block": "仮面ライダーワイズマンボスブロック",
+"block.kamenridercraft.bujin_gaim_boss_block": "アーマードライダー武神鎧武ボスブロック",
 "block.kamenridercraft.rosyuo_boss_block": "ロシュオボスブロック",
 "block.kamenridercraft.redyue_boss_block": "レデュエボスブロック",
 "block.kamenridercraft.demushu_boss_block": "デェムシュボスブロック",
