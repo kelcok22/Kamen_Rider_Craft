@@ -36,7 +36,8 @@ public class GaimArmsRenderLayerInfo extends RenderLayerInfo {
             bone.setPosY((float) (drop - 10) * 3);
         }
 
-        if (this.model.contains("orange") || this.model.contains("ringo") || this.model.contains("melon")) {
+        if (this.model.contains("orange") || this.model.contains("ichigo") || this.model.contains("ringo") || this.model.contains("melon")
+                || this.model.contains("zakuro")) {
             GeoBone orange_1 = model.getBone("orange_1").orElse(null);
             GeoBone orange_1_upper = model.getBone("orange_1_upper").orElse(null);
             GeoBone orange_2 = model.getBone("orange_2").orElse(null);
@@ -45,6 +46,44 @@ public class GaimArmsRenderLayerInfo extends RenderLayerInfo {
             GeoBone orange_3_upper = model.getBone("orange_3_upper").orElse(null);
             GeoBone orange_4 = model.getBone("orange_4").orElse(null);
             GeoBone orange_4_upper = model.getBone("orange_4_upper").orElse(null);
+            GeoBone apple_1_upper = model.getBone("apple_1_upper").orElse(null);
+            GeoBone apple_2_upper = model.getBone("apple_2_upper").orElse(null);
+
+
+            if (this.model.contains("ichigo")) {
+                GeoBone strawberry_under = model.getBone("strawberry_under").orElse(null);
+                GeoBone strawberry_upper = model.getBone("strawberry_upper").orElse(null);
+                GeoBone strawberry_side = model.getBone("strawberry_side").orElse(null);
+                if (strawberry_under != null && henshin_tick < 16) {
+                    strawberry_under.setRotZ(Mth.clamp(strawberry_under.getRotZ() + 10f * Mth.DEG_TO_RAD, 0, 140 * Mth.DEG_TO_RAD));
+                } else if (strawberry_under != null && henshin_tick >= 16) {
+                    strawberry_under.setRotZ(0);
+                }
+
+                if (strawberry_side != null && henshin_tick < 4) {
+                    strawberry_side.setRotY(Mth.clamp(strawberry_side.getRotY() + 10f * Mth.DEG_TO_RAD, 0, 90 * Mth.DEG_TO_RAD));
+                } else if (strawberry_side != null && henshin_tick >= 4) {
+                    strawberry_side.setRotY(0);
+                }
+
+                if (strawberry_upper != null && henshin_tick < 8) {
+                    strawberry_upper.setRotZ(Mth.clamp(strawberry_upper.getRotZ() - 10f * Mth.DEG_TO_RAD, -70 * Mth.DEG_TO_RAD, 0));
+                } else if (strawberry_upper != null && henshin_tick >= 8) {
+                    strawberry_upper.setRotZ(0);
+                }
+            }
+
+            if (apple_1_upper != null && henshin_tick < 4) {
+                apple_1_upper.setRotZ(Mth.clamp(apple_1_upper.getRotZ() - 20f * Mth.DEG_TO_RAD, -70 * Mth.DEG_TO_RAD, 0));
+            } else if (apple_1_upper != null && henshin_tick >= 4) {
+                apple_1_upper.setRotZ(0);
+            }
+
+            if (apple_2_upper != null && henshin_tick < 4) {
+                apple_2_upper.setRotZ(Mth.clamp(apple_2_upper.getRotZ() - 20f * Mth.DEG_TO_RAD, 0, -70 * Mth.DEG_TO_RAD));
+            } else if (apple_2_upper != null && henshin_tick >= 4) {
+                apple_2_upper.setRotZ(0);
+            }
 
             if (orange_1 != null && henshin_tick < 8) {
                 orange_1.setRotZ(Mth.clamp(orange_1.getRotZ() + 10f * Mth.DEG_TO_RAD, 0, 140 * Mth.DEG_TO_RAD));
@@ -93,7 +132,7 @@ public class GaimArmsRenderLayerInfo extends RenderLayerInfo {
                     orange_4_upper.setRotX(0);
                 }
             }
-        } else if (this.model.contains("pine")||this.model.contains("matsubokkuri")) {
+        } else if (this.model.contains("pine") || this.model.contains("matsubokkuri")) {
             GeoBone pine_1 = model.getBone("pine_1").orElse(null);
             GeoBone pine_1_upper = model.getBone("pine_1_upper").orElse(null);
             GeoBone pine_2 = model.getBone("pine_2").orElse(null);
@@ -103,13 +142,13 @@ public class GaimArmsRenderLayerInfo extends RenderLayerInfo {
             GeoBone orange_4 = model.getBone("orange_4").orElse(null);
             GeoBone orange_4_upper = model.getBone("orange_4_upper").orElse(null);
 
-            if (pine_1 != null){
+            if (pine_1 != null) {
                 if (henshin_tick < 8) {
                     pine_1.setRotZ(Mth.clamp(pine_1.getRotZ() + 10f * Mth.DEG_TO_RAD, 0, 90 * Mth.DEG_TO_RAD));
-                    if (pine_1_upper != null ) {
+                    if (pine_1_upper != null) {
                         pine_1_upper.setRotZ(Mth.clamp(pine_1_upper.getRotZ() - 20f * Mth.DEG_TO_RAD, -90 * Mth.DEG_TO_RAD, 0));
                     }
-                } else{
+                } else {
                     pine_1.setRotZ(0);
                     if (pine_1_upper != null) {
                         pine_1_upper.setRotZ(0);

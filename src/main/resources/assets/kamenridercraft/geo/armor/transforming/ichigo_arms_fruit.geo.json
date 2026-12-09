@@ -1,0 +1,83 @@
+{
+	"format_version": "1.12.0",
+	"minecraft:geometry": [
+		{
+			"description": {
+				"identifier": "geometry.unknown",
+				"texture_width": 64,
+				"texture_height": 64,
+				"visible_bounds_width": 4,
+				"visible_bounds_height": 8,
+				"visible_bounds_offset": [0, 2, 0]
+			},
+			"bones": [
+				{
+					"name": "body",
+					"pivot": [-0.16667, 19.33333, 0]
+				},
+				{
+					"name": "arms",
+					"parent": "body",
+					"pivot": [0, 23, 0],
+					"cubes": [
+						{"origin": [-6, 23, -6], "size": [12, 2, 12], "uv": [16, 50]},
+						{"origin": [-7, 24.8, -2], "size": [2, 2, 4], "uv": [0, 16], "mirror": true},
+						{"origin": [-7, 21.8, -2.00013], "size": [2, 2, 4], "uv": [0, 16]}
+					]
+				},
+				{
+					"name": "strawberry_under",
+					"parent": "arms",
+					"pivot": [-5, 24.55, -0.00013],
+					"cubes": [
+						{"origin": [-5, 20.8, -4.00013], "size": [9, 3, 8], "uv": [18, 25]},
+						{"origin": [-3, 18.8, -2.00013], "size": [5, 2, 4], "uv": [46, 19]}
+					]
+				},
+				{
+					"name": "orange_1",
+					"parent": "arms",
+					"pivot": [6.45, 25.4, 0],
+					"cubes": [
+						{"origin": [5, 24.8, -2], "size": [2, 2, 4], "uv": [0, 16], "mirror": true},
+						{"origin": [4, 25.8, -3.00013], "size": [2, 11, 6], "uv": [46, 12], "mirror": true}
+					]
+				},
+				{
+					"name": "strawberry_upper",
+					"parent": "orange_1",
+					"pivot": [4.75, 35.65, 0],
+					"cubes": [
+						{"origin": [-5, 35.27673, -4.89813], "size": [10, 2, 9], "uv": [17, 25]},
+						{"origin": [-3, 37.27673, -2.89813], "size": [6, 2, 6], "uv": [21, 15]}
+					]
+				},
+				{
+					"name": "orange_3",
+					"parent": "arms",
+					"pivot": [0, 23.33, 3.8],
+					"cubes": [
+						{"origin": [-5, 24.27673, 2.10187], "size": [10, 11, 3], "uv": [30, 38]}
+					]
+				},
+				{
+					"name": "strawberry_side",
+					"parent": "orange_3",
+					"pivot": [-4, 30.33, 3.8],
+					"cubes": [
+						{"origin": [-6, 25.8, -3.00013], "size": [2, 11, 6], "uv": [46, 12]}
+					]
+				},
+				{
+					"name": "orange_4",
+					"parent": "arms",
+					"pivot": [0, 24, -3],
+					"cubes": [
+						{"origin": [-4, 24.27673, -4.89813], "size": [8, 9, 3], "inflate": 0.6, "uv": [42, 0]},
+						{"origin": [-4.05882, 32.90387, -9.07009], "size": [8, 7, 3], "inflate": 0.5, "pivot": [-0.05882, 33.03031, -6.42089], "rotation": [-137.5, 0, 0], "uv": [0, 0]}
+					]
+				}
+			]
+		}
+	]
+}
