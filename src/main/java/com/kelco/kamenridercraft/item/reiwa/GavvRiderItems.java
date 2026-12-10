@@ -368,7 +368,7 @@ public class GavvRiderItems {
 							player.getX(), player.getY()+1,
 							player.getZ(), 100, 0, 0, 0, 1);
 				}
-			}.isGlowing().changeModel("valen_frappe_custom.geo.json").setModelName("gurucan_gochizo").useBasicModel());
+			}.isGlowing().setModifiedPosition("big_shoes.modifier").setModifiedPositionLayer("position_1").setModelName("gurucan_gochizo").useBasicModel());
 
 
 	public static final DeferredItem<Item> GURUCAN_GOCHIZO = ITEMS.register("gurucan_gochizo",
