@@ -73,15 +73,15 @@ public class GaimArmsRenderLayerInfo extends RenderLayerInfo {
                 }
             }
 
-            if (apple_1_upper != null && henshin_tick < 4) {
-                apple_1_upper.setRotZ(Mth.clamp(apple_1_upper.getRotZ() - 20f * Mth.DEG_TO_RAD, -70 * Mth.DEG_TO_RAD, 0));
-            } else if (apple_1_upper != null && henshin_tick >= 4) {
+            if (apple_1_upper != null && henshin_tick < 6) {
+                apple_1_upper.setRotZ(Mth.clamp(apple_1_upper.getRotZ() - 10f * Mth.DEG_TO_RAD, -120 * Mth.DEG_TO_RAD, 0));
+            } else if (apple_1_upper != null && henshin_tick >= 6) {
                 apple_1_upper.setRotZ(0);
             }
 
-            if (apple_2_upper != null && henshin_tick < 4) {
-                apple_2_upper.setRotZ(Mth.clamp(apple_2_upper.getRotZ() - 20f * Mth.DEG_TO_RAD, 0, -70 * Mth.DEG_TO_RAD));
-            } else if (apple_2_upper != null && henshin_tick >= 4) {
+            if (apple_2_upper != null && henshin_tick < 6) {
+                apple_2_upper.setRotZ(Mth.clamp(apple_2_upper.getRotZ() - 10f * Mth.DEG_TO_RAD, 0, -120 * Mth.DEG_TO_RAD));
+            } else if (apple_2_upper != null && henshin_tick >= 6) {
                 apple_2_upper.setRotZ(0);
             }
 
