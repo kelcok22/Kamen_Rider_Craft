@@ -1,0 +1,18 @@
+{
+	"type": "kamenridercraft:zaia_3d_printer",
+	"primary_input": {
+		"item": "kamenridercraft:shooting_wolf_progrisekey"
+	},
+	"optional_input": {
+		"item": "kamenridercraft:assault_grip"
+	},
+	"outputs": [
+		{
+			"result": {
+				"count": 1,
+				"id": "kamenridercraft:assault_wolf_progrisekey"
+			},
+			"weight": 15
+		}
+	]
+}

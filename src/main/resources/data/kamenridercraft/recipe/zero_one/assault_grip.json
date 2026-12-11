@@ -1,0 +1,36 @@
+{
+	"type": "minecraft:crafting_shapeless",
+	"group": "zero_one_shining_assault_hopper",
+	"ingredients": [
+		{
+			"item": "kamenridercraft:biting_shark_progrisekey"
+		},
+		{
+			"item": "kamenridercraft:flaming_tiger_progrisekey"
+		},
+		{
+			"item": "kamenridercraft:freezing_bear_progrisekey"
+		},
+		{
+			"item": "kamenridercraft:breaking_mammoth_progrisekey"
+		},
+		{
+			"item": "kamenridercraft:punching_kong_progrisekey"
+		},
+		{
+			"item": "kamenridercraft:sting_scorpion_progrisekey"
+		},
+		{
+			"item": "kamenridercraft:flying_falcon_progrisekey"
+		},
+		{
+			"item": "kamenridercraft:shooting_wolf_progrisekey"
+		},
+		{
+			"item": "kamenridercraft:dodo_zetsumerisekey"
+		}
+	],
+	"result": {
+		"id": "kamenridercraft:assault_grip"
+	}
+}

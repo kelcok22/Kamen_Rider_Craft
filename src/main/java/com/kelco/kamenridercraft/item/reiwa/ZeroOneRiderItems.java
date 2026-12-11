@@ -5,6 +5,7 @@ import com.kelco.kamenridercraft.block.machine.ProgrisekeyPrinter;
 import com.kelco.kamenridercraft.effects.EffectCore;
 import com.kelco.kamenridercraft.entity.mobs.MobsCore;
 import com.kelco.kamenridercraft.entity.mobs.bosses.ArkZeroEntity;
+import com.kelco.kamenridercraft.item.KRCCreativeTabs;
 import com.kelco.kamenridercraft.item.base_items.*;
 import com.kelco.kamenridercraft.item.heisei_phase_1.DecadeRiderItems;
 import com.kelco.kamenridercraft.item.reiwa.zero_one.ProgriseHolderItem;
@@ -45,6 +46,8 @@ public class ZeroOneRiderItems {
 			() -> new BaseItem(new Item.Properties()).addToList(com.kelco.kamenridercraft.item.KRCCreativeTabs.ZERO_ONE_TAB_ITEM));
 	public static final DeferredItem<Item> HUMAGEAR_PROGRISEKEY = ITEMS.register("humagear_progrisekey",
 			() -> new BaseItem(new Item.Properties()).addToList(com.kelco.kamenridercraft.item.KRCCreativeTabs.ZERO_ONE_TAB_ITEM));
+	public static final DeferredItem<Item> ASSAULT_GRIP = ITEMS.register("assault_grip",
+			() -> new BaseItem(new Item.Properties()).useBasicModel().addToList(com.kelco.kamenridercraft.item.KRCCreativeTabs.ZERO_ONE_TAB_ITEM));
 
 	public static final DeferredItem<Item> RISING_HOPPER_PROGRISEKEY_VULCAN = ITEMS.register("rising_hopper_progrisekey_vulcan",
 			() -> new RiderFormChangeItem(new Item.Properties(),"_hopper","vulcan","aims_shot_riser_belt",
@@ -1494,6 +1497,9 @@ public class ZeroOneRiderItems {
 			() -> new BaseBlasterItem(Tiers.DIAMOND, 3, -2.4F, new Item.Properties()).addToList(com.kelco.kamenridercraft.item.KRCCreativeTabs.ZERO_ONE_TAB_ITEM).changeRepairItem(HIDEN_METAL.get()));
 	public static final DeferredItem<Item> SLASHABADDORISER_SWORD = ITEMS.register("slash_abaddo_sword",
 			() -> new BaseSwordItem(Tiers.DIAMOND, 5, -2.4F, new Item.Properties()).addToList(com.kelco.kamenridercraft.item.KRCCreativeTabs.ZERO_ONE_TAB_ITEM).changeRepairItem(HIDEN_METAL.get()));
+
+	public static final DeferredItem<Item> HUMAGEAR_MODULE = ITEMS.register("humagear_module",
+			() -> new BasicArmorItem(ArmorMaterials.DIAMOND, ArmorItem.Type.HELMET, new Item.Properties(),"humagear_module","humagear_module").addToList(KRCCreativeTabs.ZERO_ONE_TAB_ITEM));
 
 	public static final DeferredItem<Item> ZAIA_SPEC = ITEMS.register("zaia_spec",
 			() -> new MaskItem(new Item.Properties().stacksTo(1)){

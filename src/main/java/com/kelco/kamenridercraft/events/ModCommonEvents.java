@@ -843,6 +843,9 @@ public class ModCommonEvents {
                 trades.get(3).add((trader, rand) -> new MerchantOffer(
                         new ItemCost(Items.EMERALD, 4),
                         new ItemStack(ZeroOneRiderItems.AIMS_RISEPHONE.get(), 1), 10, 8, 0.02F));
+                trades.get(4).add((trader, rand) -> new MerchantOffer(
+                        new ItemCost(Items.EMERALD, 3),
+                        new ItemStack(ZeroOneRiderItems.HUMAGEAR_MODULE.get(), 1), 10, 8, 0.02F));
                 trades.get(5).add((trader, rand) -> new MerchantOffer(
                         new ItemCost(Items.EMERALD, 4),
                         new ItemStack(MusicDiscItems.REAL_X_EYEZ_MUSIC_DISC.get(), 1), 10, 8, 0.02F));
