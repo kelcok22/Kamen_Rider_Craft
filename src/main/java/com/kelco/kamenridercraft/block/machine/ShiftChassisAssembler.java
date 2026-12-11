@@ -82,7 +82,7 @@ public class ShiftChassisAssembler extends MachineBlock {
 
 
 
-	public ShiftChassisAssembler AddToTabList(List<Block> TabList) {
+	public ShiftChassisAssembler addToList(List<Block> TabList) {
 		TabList.add(this);
 		return this;
 	}

@@ -62,7 +62,7 @@ public class PandoraBox extends MachineBlock {
         return ItemInteractionResult.PASS_TO_DEFAULT_BLOCK_INTERACTION;
     }
 
-    public PandoraBox AddToTabList(List<Block> TabList) {
+    public PandoraBox addToList(List<Block> TabList) {
         TabList.add(this);
         return this;
     }

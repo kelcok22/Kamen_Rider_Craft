@@ -20,7 +20,7 @@ import java.util.List;
 
 
 public class MachineBlock extends HorizontalDirectionalBlock {
-	
+
     public static final DirectionProperty FACING = BlockStateProperties.HORIZONTAL_FACING;
 
     public MachineBlock(Properties properties) {
@@ -34,25 +34,25 @@ public class MachineBlock extends HorizontalDirectionalBlock {
 
     protected void createBlockStateDefinition(StateDefinition.Builder<Block, BlockState> p_53681_) {
         p_53681_.add(FACING);
-     }
+    }
 
-     public BlockState getStateForPlacement(BlockPlaceContext p_53679_) {
+    public BlockState getStateForPlacement(BlockPlaceContext p_53679_) {
         return this.defaultBlockState().setValue(FACING, p_53679_.getHorizontalDirection().getOpposite());
-     }
+    }
 
-     public PushReaction getPistonPushReaction(BlockState p_53683_) {
+    public PushReaction getPistonPushReaction(BlockState p_53683_) {
         return PushReaction.PUSH_ONLY;
-     }
+    }
 
-     public void process(Player player, Level world, BlockPos pos, InteractionHand hand, Item... items) {
+    public void process(Player player, Level world, BlockPos pos, InteractionHand hand, Item... items) {
         // world.playSound((double)pos.getX() + 0.5D, (double)pos.getY(), (double)pos.getZ() + 0.5D, SoundEvents.BLOCK_NOTE_BELL, SoundCategory.BLOCKS, 1.0F, 1.0F, false);
-         for(Item item : items) player.drop(new ItemStack(item), false);
-         player.getItemInHand(hand).shrink(1);
-     }
-     
-	public MachineBlock AddToTabList(List<Block> TabList) {
-		TabList.add(this);
-		return this;
-	}
+        for (Item item : items) player.drop(new ItemStack(item), false);
+        player.getItemInHand(hand).shrink(1);
+    }
+
+    public MachineBlock addToList(List<Block> TabList) {
+        TabList.add(this);
+        return this;
+    }
 
 }

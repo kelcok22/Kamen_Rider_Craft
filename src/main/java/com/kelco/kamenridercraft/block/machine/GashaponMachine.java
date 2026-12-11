@@ -81,7 +81,7 @@ public class GashaponMachine extends MachineBlock {
     }
 
 
-	public GashaponMachine AddToTabList(List<Block> TabList) {
+	public GashaponMachine addToList(List<Block> TabList) {
 		TabList.add(this);
 		return this;
 	}

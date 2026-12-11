@@ -81,7 +81,7 @@ public class Monolith extends MachineBlock {
 
 
 
-	public Monolith AddToTabList(List<Block> TabList) {
+	public Monolith addToList(List<Block> TabList) {
 		TabList.add(this);
 		return this;
 	}

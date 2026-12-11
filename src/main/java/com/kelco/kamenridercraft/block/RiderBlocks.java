@@ -60,7 +60,7 @@ public class RiderBlocks {
 
     public static final DeferredBlock<Block> GASHAPON_MACHINE = registerBlock("gashapon_machine",
             () -> new GashaponMachine(BlockBehaviour.Properties.of().mapColor(MapColor.METAL).instrument(NoteBlockInstrument.IRON_XYLOPHONE)
-                    .requiresCorrectToolForDrops().strength(5.0F, 6.0F).sound(SoundType.METAL)).AddToTabList(RIDER_BLOCK));
+                    .requiresCorrectToolForDrops().strength(5.0F, 6.0F).sound(SoundType.METAL)).addToList(RIDER_BLOCK));
 
 
     public static final DeferredBlock<Block> SHOCKER_MONITOR = registerBlock("shocker_monitor",
@@ -77,11 +77,11 @@ public class RiderBlocks {
 
     public static final DeferredBlock<Block> AMAZON_CELL_MUTATOR = registerBlock("amazon_cell_mutator",
             () -> new AmazonCellMutator(BlockBehaviour.Properties.of().mapColor(MapColor.METAL).instrument(NoteBlockInstrument.IRON_XYLOPHONE)
-                    .requiresCorrectToolForDrops().strength(5.0F, 6.0F).sound(SoundType.METAL)).AddToTabList(RIDER_BLOCK));
+                    .requiresCorrectToolForDrops().strength(5.0F, 6.0F).sound(SoundType.METAL)).addToList(RIDER_BLOCK));
 
     public static final DeferredBlock<Block> KAIJIN_STONE_GENERATOR = registerBlock("kaijin_stone_generator",
             () -> new KaijinStoneGenerator(BlockBehaviour.Properties.ofFullCopy(Blocks.IRON_BLOCK)
-                    .requiresCorrectToolForDrops().strength(2f)).AddToTabList(RIDER_BLOCK));
+                    .requiresCorrectToolForDrops().strength(2f)).addToList(RIDER_BLOCK));
 
     public static final DeferredBlock<Block> BLUE_ROSE = registerBlock("blue_rose",
             () -> new FlowerBlock(MobEffects.MOVEMENT_SPEED, 5,
@@ -179,7 +179,7 @@ public class RiderBlocks {
 
     public static final DeferredBlock<Block> GAIA_MEMORY_REFINER = registerBlock("gaia_memory_refiner",
             () -> new GaiaMemoryRefinerBlock(BlockBehaviour.Properties.of().mapColor(MapColor.METAL).instrument(NoteBlockInstrument.IRON_XYLOPHONE)
-                    .requiresCorrectToolForDrops().strength(5.0F, 6.0F).sound(SoundType.METAL)).AddToTabList(RIDER_BLOCK));
+                    .requiresCorrectToolForDrops().strength(5.0F, 6.0F).sound(SoundType.METAL)).addToList(RIDER_BLOCK));
 
     public static final DeferredBlock<Block> CELL_MEDAL_PROGRAMMER = registerBlock("cell_medal_programer",
             () -> new CellMedalProgramer(BlockBehaviour.Properties.of().mapColor(MapColor.METAL).instrument(NoteBlockInstrument.IRON_XYLOPHONE)
@@ -202,11 +202,11 @@ public class RiderBlocks {
 
     public static final DeferredBlock<Block> MONOLITH = registerBlock("monolith",
             () -> new Monolith(BlockBehaviour.Properties.of().mapColor(MapColor.STONE)
-                    .requiresCorrectToolForDrops().strength(5.0F, 6.0F).sound(SoundType.STONE)).AddToTabList(RIDER_BLOCK));
+                    .requiresCorrectToolForDrops().strength(5.0F, 6.0F).sound(SoundType.STONE)).addToList(RIDER_BLOCK));
 
     public static final DeferredBlock<Block> SHIFT_CHASSIS_ASSEMBLER = registerBlock("shift_chassis_assembler",
             () -> new ShiftChassisAssembler(BlockBehaviour.Properties.of().mapColor(MapColor.METAL).instrument(NoteBlockInstrument.IRON_XYLOPHONE)
-                    .requiresCorrectToolForDrops().strength(5.0F, 6.0F).sound(SoundType.METAL).noOcclusion()).AddToTabList(RIDER_BLOCK));
+                    .requiresCorrectToolForDrops().strength(5.0F, 6.0F).sound(SoundType.METAL).noOcclusion()).addToList(RIDER_BLOCK));
 
 
     public static final DeferredBlock<Block> MIGHTY_BLOCK = registerBlock("mighty_block",
@@ -232,19 +232,19 @@ public class RiderBlocks {
 
     public static final DeferredBlock<Block> GANBERIZING_MACHINE = registerBlock("ganbarizing_machine",
             () -> new GanbarizingMachine(BlockBehaviour.Properties.of().mapColor(MapColor.METAL).instrument(NoteBlockInstrument.IRON_XYLOPHONE)
-                    .requiresCorrectToolForDrops().strength(5.0F, 6.0F).sound(SoundType.METAL).dynamicShape().lightLevel((p_152632_) -> 10), Block.box(1, 0, 1, 14, 32, 14)).AddToTabList(RIDER_BLOCK));
+                    .requiresCorrectToolForDrops().strength(5.0F, 6.0F).sound(SoundType.METAL).dynamicShape().lightLevel((p_152632_) -> 10), Block.box(1, 0, 1, 14, 32, 14)).addToList(RIDER_BLOCK));
 
     public static final DeferredBlock<Block> PANDORA_BOX = registerBlock("pandora_box",
             () -> new PandoraBox(BlockBehaviour.Properties.of().mapColor(MapColor.STONE).instrument(NoteBlockInstrument.IRON_XYLOPHONE)
-                    .requiresCorrectToolForDrops().strength(5.0F, 6.0F).sound(SoundType.STONE)).AddToTabList(RIDER_BLOCK));
+                    .requiresCorrectToolForDrops().strength(5.0F, 6.0F).sound(SoundType.STONE)).addToList(RIDER_BLOCK));
 
     public static final DeferredBlock<Block> FULLBOTTLE_PURIFIER = registerBlock("fullbottle_purifier",
             () -> new FullbottlePurifier(BlockBehaviour.Properties.of().mapColor(MapColor.METAL).instrument(NoteBlockInstrument.IRON_XYLOPHONE)
-                    .requiresCorrectToolForDrops().strength(5.0F, 6.0F).sound(SoundType.METAL)).AddToTabList(RIDER_BLOCK));
+                    .requiresCorrectToolForDrops().strength(5.0F, 6.0F).sound(SoundType.METAL)).addToList(RIDER_BLOCK));
 
     public static final DeferredBlock<Block> FULLBOTTLE_SOLIDIFIER = registerBlock("fullbottle_solidifier",
             () -> new FullbottleSolidifier(BlockBehaviour.Properties.of().mapColor(MapColor.METAL).instrument(NoteBlockInstrument.IRON_XYLOPHONE)
-                    .requiresCorrectToolForDrops().strength(5.0F, 6.0F).sound(SoundType.METAL)).AddToTabList(RIDER_BLOCK));
+                    .requiresCorrectToolForDrops().strength(5.0F, 6.0F).sound(SoundType.METAL)).addToList(RIDER_BLOCK));
 
     public static final DeferredBlock<WhiteboardBlock> WHITEBOARD = registerBlock("whiteboard",
             () -> new WhiteboardBlock(BlockBehaviour.Properties.of().noOcclusion().lightLevel((p_152632_) -> 2)));
@@ -267,11 +267,11 @@ public class RiderBlocks {
 
     public static final DeferredBlock<Block> SWORD_OF_LOGOS_BOOK_ANALYZER = registerBlock("sword_of_logos_book_analyzer",
             () -> new SwordOfLogosBookAnalyzer(BlockBehaviour.Properties.of().mapColor(MapColor.METAL).instrument(NoteBlockInstrument.IRON_XYLOPHONE)
-                    .requiresCorrectToolForDrops().strength(5.0F, 6.0F).sound(SoundType.METAL)).AddToTabList(RIDER_BLOCK));
+                    .requiresCorrectToolForDrops().strength(5.0F, 6.0F).sound(SoundType.METAL)).addToList(RIDER_BLOCK));
 
     public static final DeferredBlock<Block> VISTAMP_BAR = registerBlock("vistamp_bar",
             () -> new VistampBar(BlockBehaviour.Properties.of().mapColor(MapColor.METAL).instrument(NoteBlockInstrument.IRON_XYLOPHONE)
-                    .requiresCorrectToolForDrops().strength(5.0F, 6.0F).sound(SoundType.METAL)).AddToTabList(RIDER_BLOCK));
+                    .requiresCorrectToolForDrops().strength(5.0F, 6.0F).sound(SoundType.METAL)).addToList(RIDER_BLOCK));
 
     public static final DeferredBlock<Block> HEATPRESS_EXTRACTOR = registerBlock("heatpress_extractor",
             () -> new BaseFacingBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.IRON_BLOCK)
@@ -292,7 +292,7 @@ public class RiderBlocks {
 
     public static final DeferredBlock<Block> CAPSEM_DROPPER = registerBlock("capsem_dropper",
             () -> new CapsemDropper(BlockBehaviour.Properties.of().mapColor(MapColor.METAL).instrument(NoteBlockInstrument.IRON_XYLOPHONE)
-                    .requiresCorrectToolForDrops().strength(5.0F, 6.0F).sound(SoundType.METAL)).AddToTabList(RIDER_BLOCK));
+                    .requiresCorrectToolForDrops().strength(5.0F, 6.0F).sound(SoundType.METAL)).addToList(RIDER_BLOCK));
 
 
     public static final DeferredBlock<Block> KURUMA_BRICK = registerBlock("kuruma_brick",

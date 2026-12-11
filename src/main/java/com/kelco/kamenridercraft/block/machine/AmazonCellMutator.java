@@ -42,7 +42,7 @@ public class AmazonCellMutator extends MachineBlock {
         return this.defaultBlockState().setValue(FACING, p_53679_.getHorizontalDirection().getOpposite());
      }
 
-    private Item getcellDrop () {
+    private Item getCellDrop() {
  		Random generator = new Random();
  			int rand = generator.nextInt(AMAZON_CELL.size());
  			return AMAZON_CELL.get(rand);
@@ -53,17 +53,17 @@ public class AmazonCellMutator extends MachineBlock {
 
         if (!level.isClientSide()) {
             if (player.getItemInHand(hand).getItem() == AmazonsRiderItems.AMAZON_CELL_VIAL.get()) {
-                process(player, level, pos, hand,  getcellDrop());
+                process(player, level, pos, hand,  getCellDrop());
                 return ItemInteractionResult.SUCCESS;
             }
         }
         return ItemInteractionResult.PASS_TO_DEFAULT_BLOCK_INTERACTION;
     }
-   
 
 
 
-	public AmazonCellMutator AddToTabList(List<Block> TabList) {
+
+	public AmazonCellMutator addToList(List<Block> TabList) {
 		TabList.add(this);
 		return this;
 	}
