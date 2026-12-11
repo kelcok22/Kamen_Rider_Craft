@@ -62,11 +62,7 @@
 				{
 					"name": "bipedRightArm",
 					"parent": "body",
-					"pivot": [-5, 22, 0],
-					"cubes": [
-						{"origin": [-10, 21, -3], "size": [5, 4, 6], "inflate": 0.1, "uv": [74, 0], "mirror": true},
-						{"origin": [-9, 25, -0.5], "size": [2, 1, 1], "inflate": 0.1, "pivot": [-8, 25.5, 0], "rotation": [0, 0, 45], "uv": [90, 4], "mirror": true}
-					]
+					"pivot": [-5, 22, 0]
 				},
 				{
 					"name": "armorRightArm",
@@ -74,7 +70,9 @@
 					"pivot": [-5, 22, 0],
 					"cubes": [
 						{"origin": [-8, 12, -2], "size": [4, 12, 4], "inflate": 0.5, "uv": [40, 32]},
-						{"origin": [-8, 12, -2], "size": [4, 12, 4], "inflate": 0.1, "uv": [40, 16]}
+						{"origin": [-8, 12, -2], "size": [4, 12, 4], "inflate": 0.1, "uv": [40, 16]},
+						{"origin": [-10, 21, -3], "size": [5, 4, 6], "inflate": 0.1, "uv": [74, 0], "mirror": true},
+						{"origin": [-9, 25, -0.5], "size": [2, 1, 1], "inflate": 0.1, "pivot": [-8, 25.5, 0], "rotation": [0, 0, 45], "uv": [90, 4], "mirror": true}
 					]
 				},
 				{
