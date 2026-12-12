@@ -85,7 +85,7 @@ public class GanbarizingMachine extends MachineBlock {
 
 
 
-	public GanbarizingMachine AddToTabList(List<Block> TabList) {
+	public GanbarizingMachine addToList(List<Block> TabList) {
 		TabList.add(this);
 		return this;
 	}

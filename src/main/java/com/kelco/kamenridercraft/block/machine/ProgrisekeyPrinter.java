@@ -84,7 +84,7 @@ public class ProgrisekeyPrinter extends MachineBlock {
 
 
 
-	public ProgrisekeyPrinter AddToTabList(List<Block> TabList) {
+	public ProgrisekeyPrinter addToList(List<Block> TabList) {
 		TabList.add(this);
 		return this;
 	}

@@ -5,10 +5,10 @@
 			"description": {
 				"identifier": "geometry.unknown",
 				"texture_width": 64,
-				"texture_height": 80,
+				"texture_height": 96,
 				"visible_bounds_width": 3,
-				"visible_bounds_height": 3.5,
-				"visible_bounds_offset": [0, 1.25, 0]
+				"visible_bounds_height": 4.5,
+				"visible_bounds_offset": [0, 1.75, 0]
 			},
 			"bones": [
 				{
@@ -26,6 +26,16 @@
 					"pivot": [0, 24, 0],
 					"cubes": [
 						{"origin": [-4, 24, -4], "size": [8, 8, 8], "inflate": 0.1, "uv": [0, 0]},
+						{
+							"origin": [-4, 33, -4],
+							"size": [8, 8, 8],
+							"inflate": 0.5,
+							"uv": {
+								"north": {"uv": [0, 0], "uv_size": [8, 8]},
+								"east": {"uv": [24, 0], "uv_size": [8, 8]},
+								"west": {"uv": [32, 0], "uv_size": [8, 8]}
+							}
+						},
 						{"origin": [-4, 24, -4], "size": [8, 8, 8], "inflate": 0.5, "uv": [32, 0]}
 					]
 				},
@@ -55,11 +65,11 @@
 					"cubes": [
 						{"origin": [-8, 12, -2], "size": [4, 12, 4], "inflate": 0.5, "uv": [40, 32]},
 						{"origin": [-8, 12, -2], "size": [4, 12, 4], "inflate": 0.1, "uv": [40, 16]},
-						{"origin": [-8, 11.5, -2], "size": [4, 6, 4], "inflate": 0.5, "uv": [0, 64], "mirror": true},
-						{"origin": [-7.5, 7.5, -1.5], "size": [3, 3, 3], "inflate": 0.5, "uv": [0, 74], "mirror": true},
-						{"origin": [-7, 3.5, -1], "size": [2, 3, 2], "inflate": 0.5, "uv": [12, 75], "mirror": true},
-						{"origin": [-6.5, 2, -0.5], "size": [1, 0.5, 1], "inflate": 0.5, "uv": [4, 75], "mirror": true},
-						{"origin": [-6, 0.5, -0.5], "size": [1, 0.5, 1], "inflate": 0.5, "uv": [4, 75], "mirror": true}
+						{"origin": [-8, 6, -2.1], "size": [3, 2, 3], "uv": [0, 80], "mirror": true},
+						{"origin": [-8.5, 8, -2.5], "size": [4, 3, 4], "uv": [0, 73], "mirror": true},
+						{"origin": [-8.5, 11, -2.5], "size": [5, 4, 5], "uv": [0, 64], "mirror": true},
+						{"origin": [-7, 3, -1.6], "size": [2, 3, 2], "uv": [0, 85], "mirror": true},
+						{"origin": [-8.5, 15, -2.5], "size": [2, 1, 5], "uv": [15, 68], "mirror": true}
 					]
 				},
 				{
@@ -74,11 +84,11 @@
 					"cubes": [
 						{"origin": [4, 12, -2], "size": [4, 12, 4], "inflate": 0.1, "uv": [32, 48]},
 						{"origin": [4, 12, -2], "size": [4, 12, 4], "inflate": 0.5, "uv": [48, 48]},
-						{"origin": [4, 11.5, -2], "size": [4, 6, 4], "inflate": 0.5, "uv": [0, 64]},
-						{"origin": [4.5, 7.5, -1.5], "size": [3, 3, 3], "inflate": 0.5, "uv": [0, 74]},
-						{"origin": [5, 3.5, -1], "size": [2, 3, 2], "inflate": 0.5, "uv": [12, 75]},
-						{"origin": [5.5, 2, -0.5], "size": [1, 0.5, 1], "inflate": 0.5, "uv": [4, 75]},
-						{"origin": [5, 0.5, -0.5], "size": [1, 0.5, 1], "inflate": 0.5, "uv": [4, 75]}
+						{"origin": [3.5, 11, -2.5], "size": [5, 4, 5], "uv": [0, 64]},
+						{"origin": [4.5, 8, -2.5], "size": [4, 3, 4], "uv": [0, 73]},
+						{"origin": [5, 6, -2.1], "size": [3, 2, 3], "uv": [0, 80]},
+						{"origin": [5, 3, -1.6], "size": [2, 3, 2], "uv": [0, 85]},
+						{"origin": [6.5, 15, -2.5], "size": [2, 1, 5], "uv": [15, 68]}
 					]
 				},
 				{

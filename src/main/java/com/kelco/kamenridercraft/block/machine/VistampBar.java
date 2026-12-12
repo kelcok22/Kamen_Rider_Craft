@@ -103,7 +103,7 @@ public class VistampBar extends MachineBlock {
 
 
 
-	public VistampBar AddToTabList(List<Block> TabList) {
+	public VistampBar addToList(List<Block> TabList) {
 		TabList.add(this);
 		return this;
 	}

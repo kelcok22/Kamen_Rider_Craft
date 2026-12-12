@@ -79,7 +79,7 @@ public class SwordOfLogosBookAnalyzer extends MachineBlock {
     }
 
 
-	public SwordOfLogosBookAnalyzer AddToTabList(List<Block> TabList) {
+	public SwordOfLogosBookAnalyzer addToList(List<Block> TabList) {
 		TabList.add(this);
 		return this;
 	}

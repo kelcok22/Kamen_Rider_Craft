@@ -81,7 +81,7 @@ public class GaiaMemoryRefinerBlock extends MachineBlock {
 
 
 
-	public GaiaMemoryRefinerBlock AddToTabList(List<Block> TabList) {
+	public GaiaMemoryRefinerBlock addToList(List<Block> TabList) {
 		TabList.add(this);
 		return this;
 	}

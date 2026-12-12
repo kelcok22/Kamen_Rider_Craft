@@ -207,6 +207,9 @@ public class Hiden3dPrinterEntity extends BaseContainerBlockEntity implements Me
         if (modifierStack.is(ZeroOneRiderItems.ZAIA_SPEC.get())) {
             return;
         }
+        if (modifierStack.is(ZeroOneRiderItems.HUMAGEAR_MODULE.get())) {
+            return;
+        }
 
         if (modifierStack.getItem().hasCraftingRemainingItem()) {
             ItemStack remainder = new ItemStack(modifierStack.getItem().getCraftingRemainingItem());

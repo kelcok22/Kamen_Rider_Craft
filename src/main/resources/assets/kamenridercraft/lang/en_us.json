@@ -7084,6 +7084,8 @@
 "item.kamenridercraft.shot_abaddo_gun": "ShotAbaddoriser",
 "item.kamenridercraft.slash_abaddo_sword": "SlashAbaddoriser",
 
+  "item.kamenridercraft.assault_grip": "Assault Grip",
+  "item.kamenridercraft.humagear_module": "Humagear Module",
 "item.kamenridercraft.zaia_spec": "ZAIA Spec",
 "item.kamenridercraft.hiden_metal": "Hiden Metal",
 "item.kamenridercraft.blank_progrisekey": "Blank Progrisekey",
@@ -8809,7 +8811,7 @@
 "kamenridercraft:gochipod_master.form": "Form: Master Mode",
 "kamenridercraft.name.gochipod.stored": "Gochizo Inserted",
 "kamenridercraft:amazingummy_gochizo.form": "Form: Amazingummy Form",
-"kamenridercraft:hexenheim_gochizo.form": "Form: Hexenheim Form",
+"kamenridercraft:hexenheim_gochizo.form": "Form: Hexenheim",
 "kamenridercraft:chocold_gochizo.form": "Form: Chocold Form",
 "kamenridercraft:frappeis_gochizo.form": "Form: Frappe Custom",
 "kamenridercraft:punchingummy_gochizo_valen.form": "Form: Punchingummy Assist",
@@ -8979,6 +8981,8 @@
 
 "item.kamenridercraft.shield_snack_shield": "Shield Snack Shield",
 "item.kamenridercraft.shield_snack_shield_choco": "Shield Snack Shield (Choco T Assist)",
+"item.kamenridercraft.chocohone_shield": "Chocohone Shield",
+"item.kamenridercraft.chocohone_shield_special": "Chocohone Shield (Special Ver.)",
 
 "item.kamenridercraft.gochizo_holder": "Gochizo Holder",
 

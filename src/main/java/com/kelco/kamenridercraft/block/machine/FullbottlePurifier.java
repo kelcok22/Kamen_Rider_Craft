@@ -75,7 +75,7 @@ public class FullbottlePurifier extends MachineBlock {
 
 
 
-	public FullbottlePurifier AddToTabList(List<Block> TabList) {
+	public FullbottlePurifier addToList(List<Block> TabList) {
 		TabList.add(this);
 		return this;
 	}

@@ -66,7 +66,7 @@ public class FullbottleSolidifier extends MachineBlock {
 
 
 
-	public FullbottleSolidifier AddToTabList(List<Block> TabList) {
+	public FullbottleSolidifier addToList(List<Block> TabList) {
 		TabList.add(this);
 		return this;
 	}

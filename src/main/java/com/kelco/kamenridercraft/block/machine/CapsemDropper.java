@@ -95,7 +95,7 @@ public class CapsemDropper extends MachineBlock {
     }
 
 
-	public CapsemDropper AddToTabList(List<Block> TabList) {
+	public CapsemDropper addToList(List<Block> TabList) {
 		TabList.add(this);
 		return this;
 	}
