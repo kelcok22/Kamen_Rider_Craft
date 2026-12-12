@@ -1171,7 +1171,7 @@ public class GavvRiderItems {
 			}.isGlowing().addToList(CHOCO,3).addToList(GAVV_TAB_ITEM));
 
 	public static final DeferredItem<Item> CHARAPAKI_GOCHIZO_SPECIAL = ITEMS.register("charapaki_gochizo_special",
-			() -> new RiderFormChangeItem(new Item.Properties(),"_charapaki_special","gavv","henshin_belt_gavv_belt_charapaki_special",
+			() -> new RiderFormChangeItem(new Item.Properties(),"_charapaki","gavv","henshin_belt_gavv_belt_charapaki_special",
 					new MobEffectInstance(MobEffects.MOVEMENT_SPEED, 40, 0,true,false)
 					,new MobEffectInstance(EffectCore.SHOT_BOOST, 40, 0,true,false)){
 				public void transformationEffect(ItemStack itemstack, LivingEntity player) {
@@ -1569,6 +1569,12 @@ public class GavvRiderItems {
 	public static final DeferredItem<Item> HEXEN_BLADE = ITEMS.register("hexen_blade",
 			() -> new BaseSwordItem(Tiers.DIAMOND, 8, -2F, new Item.Properties().rarity(Rarity.RARE)).addToList(GAVV_TAB_ITEM)
 					.changeRepairItem(BLANK_GOCHIZO.get()));
+
+	public static final DeferredItem<Item> CHOCOHONE_SHIELD = ITEMS.register("chocohone_shield",
+			() -> new BaseShieldItem(new Item.Properties()).addToList(GAVV_TAB_ITEM).changeRepairItem(BLANK_GOCHIZO.get()));
+
+	public static final DeferredItem<Item> CHOCOHONE_SPECIAL_SHIELD = ITEMS.register("chocohone_shield_special",
+			() -> new BaseShieldItem(new Item.Properties()).addToList(GAVV_TAB_ITEM).changeRepairItem(BLANK_GOCHIZO.get()));
 
 	public static final DeferredItem<Item> VALENBUSTER = ITEMS.register("valenbuster",
 			() -> new BaseBlasterItem(Tiers.DIAMOND, 3, -2.4F, new Item.Properties()).isHenshinItem(VALENBUCKLE.get()).addToList(GAVV_TAB_ITEM)
