@@ -2289,6 +2289,7 @@ public class GotchardRiderItems {
                     .setBaseSummon((RiderDriverItem) GaimRiderItems.SENGOKU_DRIVER_GAIM.get())
                     .setSuperSummon((RiderDriverItem) GaimRiderItems.SENGOKU_DRIVER_GAIM.get(), (RiderFormChangeItem) GaimRiderItems.KACHIDOKI_LOCKSEED.get())
                     .alsoChange2ndSlot(LEGENDARY_LEGEND.get()).isGlowing().addNeedForm(LEGENDARY_LEGEND.get(), 2)
+                    .hasCape()
                     .addToList(GOTCHARD_TAB_ITEM).useBasicModel());
 
     public static final DeferredItem<Item> DRIVE_TRIDORON_RIDE_CHEMY_CARD = ITEMS.register("drive_tridoron_ride_chemy_card",

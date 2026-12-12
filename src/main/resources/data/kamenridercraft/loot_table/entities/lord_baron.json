@@ -1,32 +1,24 @@
 {
 	"type": "minecraft:entity",
 	"pools": [
-	  {
-		"rolls": 1,
-		"entries": [
-		  {
-			"type": "minecraft:item",
-			"name": "kamenridercraft:forbidden_ringo_lockseed"
-		  }
-		]
-	  },
-	  {
-		"rolls": 1,
-		"entries": [
-		  {
-			"type": "minecraft:item",
-			"name": "kamenridercraft:guronbaryamu"
-		  }
-		]
-	  },
 		{
 			"rolls": 1,
 			"entries": [
 				{
 					"type": "minecraft:item",
-					"name": "kamenridercraft:numberless_banana_lockseed"
+					"name": "kamenridercraft:forbidden_ringo_lockseed"
+				}
+			]
+		},
+		{
+			"rolls": 1,
+			"entries": [
+				{
+					"type": "minecraft:item",
+					"name": "kamenridercraft:black_banana_lockseed"
 				}
 			],
+			"functions": [],
 			"conditions": [
 				{
 					"condition": "minecraft:random_chance",
@@ -34,20 +26,20 @@
 				}
 			]
 		},
-	  {
-		"rolls": 1,
-		"entries": [
-		  {
-			"type": "minecraft:item",
-			"name": "kamenridercraft:lychee_lockseed"
-		  }
-		],
-		"conditions": [
-		  {
-			"condition": "minecraft:random_chance",
-			"chance": 0.5
-		  }
-		]
-	  }
+		{
+			"rolls": 1,
+			"entries": [
+				{
+					"type": "minecraft:item",
+					"name": "kamenridercraft:guronbaryamu"
+				}
+			],
+			"conditions": [
+				{
+					"condition": "minecraft:random_chance",
+					"chance": 0.33
+				}
+			]
+		}
 	]
-  }
+}

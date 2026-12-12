@@ -14,6 +14,44 @@
 		}
 	  ]
 	},
+	  {
+		  "rolls": 1,
+		  "entries": [
+			  {
+				  "type": "minecraft:item",
+				  "weight": 1,
+				  "name": "kamenridercraft:tsukuyomi_belt_core"
+			  },
+			  {
+				  "type": "minecraft:item",
+				  "weight": 1,
+				  "name": "kamenridercraft:amaterasu_belt_core"
+			  },
+			  {
+				  "type": "minecraft:item",
+				  "weight": 1,
+				  "name": "kamenridercraft:susanoo_belt_core"
+			  },
+			  {
+				  "type": "minecraft:item",
+				  "weight": 3,
+				  "name": "kamenridercraft:commandoroid_belt_core"
+			  }
+		  ],
+		  "conditions": [
+			  {
+				  "condition": "minecraft:entity_properties",
+				  "entity": "this",
+				  "predicate": {
+					  "equipment": {
+						  "feet": {
+							  "items": "kamenridercraft:commandoroid_belt"
+						  }
+					  }
+				  }
+			  }
+		  ]
+	  },
 	{
 	  "rolls": 1,
 	  "entries": [

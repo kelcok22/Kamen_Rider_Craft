@@ -45,7 +45,13 @@ public class FifteenEntity extends BaseHenchmenEntity {
         this.setItemSlot(EquipmentSlot.LEGS, new ItemStack(GaimRiderItems.GAIM_LEGGINGS.get()));
         this.setItemSlot(EquipmentSlot.FEET, new ItemStack(GaimRiderItems.SENGOKU_DRIVER_FIFTEEN.get()));
         this.setItemSlot(EquipmentSlot.MAINHAND, new ItemStack(GaimRiderItems.YOMIMARU.get()));
+
+
+        setDropChance(EquipmentSlot.MAINHAND, 0.0f);
+        setDropChance(EquipmentSlot.OFFHAND, 0.0f);
+
     }
+
 
 
     @Override

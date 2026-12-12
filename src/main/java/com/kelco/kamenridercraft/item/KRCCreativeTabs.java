@@ -749,6 +749,7 @@ public class KRCCreativeTabs {
             event.accept(RiderBlocks.REDYUE_BOSS_BLOCK);
             event.accept(RiderBlocks.DEMUSHU_BOSS_BLOCK);
             event.accept(RiderBlocks.LORD_BARON_BOSS_BLOCK);
+            event.accept(RiderBlocks.BUJIN_GAIM_BOSS_BLOCK);
             event.accept(RiderBlocks.MEGAHEX_BOSS_BLOCK);
             event.accept(RiderBlocks.HELHEIM_CRACK);
 

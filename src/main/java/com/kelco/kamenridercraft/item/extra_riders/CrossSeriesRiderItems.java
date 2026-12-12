@@ -5,6 +5,7 @@ import com.kelco.kamenridercraft.client.renderer.armor.render_layer.render_layer
 import com.kelco.kamenridercraft.client.renderer.armor.render_layer.render_layer_info.custom.SicSuikaArmsRenderLayerInfo;
 import com.kelco.kamenridercraft.client.renderer.armor.render_layer.render_layer_info.custom.miniRenderLayerInfo;
 import com.kelco.kamenridercraft.effects.EffectCore;
+import com.kelco.kamenridercraft.item.base_items.BaseItem;
 import com.kelco.kamenridercraft.item.base_items.RiderDriverItem;
 import com.kelco.kamenridercraft.item.base_items.RiderFormChangeItem;
 import com.kelco.kamenridercraft.item.heisei_phase_1.KuugaRiderItems;
@@ -29,13 +30,14 @@ import net.neoforged.neoforge.registries.DeferredRegister;
 
 import java.util.List;
 
-import static com.kelco.kamenridercraft.item.KRCCreativeTabs.GAIM_TAB_ITEM;
+import static com.kelco.kamenridercraft.item.KRCCreativeTabs.*;
 import static com.kelco.kamenridercraft.item.heisei_phase_1.BladeRiderItems.*;
 
 public class CrossSeriesRiderItems {
     public static final DeferredRegister.Items ITEMS = DeferredRegister.createItems(KamenRiderCraftCore.MOD_ID);
 
-
+    public static final DeferredItem<Item> KAMEN_RIDER_SPIRITS_MANGA = ITEMS.register("kamen_rider_spirits_manga",
+            () -> new BaseItem(new Item.Properties()).addToList(ZX_TAB_ITEM));
 
     public static final DeferredItem<Item>SIC_KUROKAGE_TOOPERS_SUIKA_CORE = ITEMS.register("sic_suika_core",
             () -> new RiderFormChangeItem(new Item.Properties(), "", "kurokage_troopers", "blank",

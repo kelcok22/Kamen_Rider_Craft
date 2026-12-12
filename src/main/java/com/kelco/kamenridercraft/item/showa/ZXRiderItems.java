@@ -78,6 +78,18 @@ public class ZXRiderItems {
                 }
             }.isGlowing().addToList(com.kelco.kamenridercraft.item.KRCCreativeTabs.ZX_TAB_ITEM));
 
+    public static final DeferredItem<Item> COMMANDOROID_BELT_CORE = ITEMS.register("commandoroid_belt_core",
+            () -> new RiderFormChangeItem(new Item.Properties(), "", "commandoroid", "commandoroid_belt_belt",
+                    new MobEffectInstance(MobEffects.DAMAGE_BOOST, 40, 0, true, false),
+                    new MobEffectInstance(MobEffects.JUMP, 40, 0, true, false)) {
+                public void transformationEffect(ItemStack itemstack, LivingEntity player) {
+                    super.transformationEffect(itemstack, player);
+                    ((ServerLevel) player.level()).sendParticles(ModParticles.RED_SPARK_PARTICLES.get(),
+                            player.getX(), player.getY() + 1,
+                            player.getZ(), 100, 0, 0, 0, 1);
+                }
+            }.setSlotOneAbility("rider_punch", 1).setSlotTwoAbility("flipped_rider_kick", 1).isGlowing().useBasicModel());
+
     public static final DeferredItem<Item>  ZXHELMET = ITEMS.register("zxhead",
             () -> new RiderArmorItem(ArmorMaterials.DIAMOND, ArmorItem.Type.HELMET, new Item.Properties()).addToList(com.kelco.kamenridercraft.item.KRCCreativeTabs.ZX_TAB_ITEM));
     public static final DeferredItem<Item>  ZXCHESTPLATE = ITEMS.register("zxtroso",
@@ -96,6 +108,8 @@ public class ZXRiderItems {
             () -> new RiderDriverItem(ArmorMaterials.DIAMOND,"tsukuyomi_zx",TSUKUYOMI_BELT_CORE ,ZXHELMET,ZXCHESTPLATE,ZXLEGGINGS , new Item.Properties()).hideBeltFormInfo().addToList(com.kelco.kamenridercraft.item.KRCCreativeTabs.ZX_TAB_ITEM));
     public static final DeferredItem<Item>  AMATERASU_BELT = ITEMS.register("amaterasu_belt",
             () -> new RiderDriverItem(ArmorMaterials.DIAMOND,"amaterasu_zx",AMATERASU_BELT_CORE ,ZXHELMET,ZXCHESTPLATE,ZXLEGGINGS , new Item.Properties()).hideBeltFormInfo().addToList(com.kelco.kamenridercraft.item.KRCCreativeTabs.ZX_TAB_ITEM));
+    public static final DeferredItem<Item>  COMMANDOROID_BELT = ITEMS.register("commandoroid_belt",
+            () -> new RiderDriverItem(ArmorMaterials.DIAMOND,"commandoroid",COMMANDOROID_BELT_CORE ,ZXHELMET,ZXCHESTPLATE,ZXLEGGINGS , new Item.Properties()).hideBeltFormInfo().addToList(com.kelco.kamenridercraft.item.KRCCreativeTabs.ZX_TAB_ITEM));
 
     public static final DeferredItem<Item> MICRO_CHAIN = ITEMS.register("micro_chain",
             () -> new BaseSwordItem(Tiers.DIAMOND, 5, -2F, new Item.Properties()).addToList(com.kelco.kamenridercraft.item.KRCCreativeTabs.ZX_TAB_ITEM).changeRepairItem(RIDER_CIRCUIT.get()));

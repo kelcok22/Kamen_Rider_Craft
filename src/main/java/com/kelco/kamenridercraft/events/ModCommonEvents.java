@@ -818,6 +818,9 @@ public class ModCommonEvents {
                 trades.get(4).add((trader, rand) -> new MerchantOffer(
                         new ItemCost(Items.EMERALD, 2),
                         new ItemStack(IchigoRiderItems.NOPHOON_CORE.get(), 1), 10, 8, 0.02F));
+                trades.get(4).add((trader, rand) -> new MerchantOffer(
+                        new ItemCost(Items.EMERALD, 2),
+                        new ItemStack(CrossSeriesRiderItems.KAMEN_RIDER_SPIRITS_MANGA.get(), 1), 10, 8, 0.02F));
                 trades.get(5).add((trader, rand) -> new MerchantOffer(
                         new ItemCost(Items.EMERALD, 2),
                         new ItemStack(IchigoRiderItems.ICHIGO_MANGA.get(), 1), 10, 8, 0.02F));
