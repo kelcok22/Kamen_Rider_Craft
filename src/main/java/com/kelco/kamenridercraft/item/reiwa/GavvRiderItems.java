@@ -465,7 +465,7 @@ public class GavvRiderItems {
 							player.getX(), player.getY()+1,
 							player.getZ(), 100, 0, 0, 0, 1);
 				}
-			}.isGlowing().useBasicModel().addToList(GAVV_TAB_ITEM));
+			}.isGlowing().changeModel("gavv.geo.json").useBasicModel().addToList(GAVV_TAB_ITEM));
 
 	public static final DeferredItem<Item> MENSEN_GOCHIZO = ITEMS.register("mensen_gochizo",
 			() -> new RiderFormChangeItem(new Item.Properties(),"_mensen","gavv","henshin_belt_gavv_belt_mensen",
@@ -477,7 +477,7 @@ public class GavvRiderItems {
 							player.getX(), player.getY()+1,
 							player.getZ(), 100, 0, 0, 0, 1);
 				}
-			}.isGlowing().useBasicModel().addToList(GAVV_TAB_ITEM));
+			}.isGlowing().changeModel("gavv.geo.json").useBasicModel().addToList(GAVV_TAB_ITEM));
 
 	public static final DeferredItem<Item> TAKOSEN_GOCHIZO = ITEMS.register("takosen_gochizo",
 			() -> new RiderFormChangeItem(new Item.Properties(),"_takosen","gavv","henshin_belt_gavv_belt_takosen",
@@ -501,7 +501,7 @@ public class GavvRiderItems {
 							player.getX(), player.getY()+1,
 							player.getZ(), 100, 0, 0, 0, 1);
 				}
-			}.isGlowing().useBasicModel().addToList(GAVV_TAB_ITEM));
+			}.isGlowing().changeModel("gavv.geo.json").useBasicModel().addToList(GAVV_TAB_ITEM));
 
 	public static final DeferredItem<Item> BUSHEL_GOCHIZO = ITEMS.register("bushel_gochizo",
 			() -> new RiderFormChangeItem(new Item.Properties(),"_bushel","valen","henshin_belt_gavv_belt_bushel",
