@@ -848,8 +848,7 @@ public class ZiORiderItems {
                             player.getX(), player.getY() + 1,
                             player.getZ(), 100, 0, 0, 0, 1);
                 }
-            }
-                    .setSummonBelt((RiderDriverItem) GaimRiderItems.SENGOKU_DRIVER_GAIM.get())
+            }.setSummonBelt((RiderDriverItem) GaimRiderItems.SENGOKU_DRIVER_GAIM.get())
                     .addSummonWeapon(GaimRiderItems.DAIDAIMARU.get())
                     .addSummonWeapon(GaimRiderItems.MUSOU_SABER.get())
                     .addAltWeapon(GaimRiderItems.MATSUBOKKURI_LOCKSEED.get(), GaimRiderItems.KAGEMATSU.get())
@@ -872,7 +871,7 @@ public class ZiORiderItems {
                     .addAltWeapon(GaimRiderItems.DRAGON_FRUITS_ENERGY_LOCKSEED.get(), GaimRiderItems.SONIC_ARROW.get())
                     .addAltWeapon(GaimRiderItems.MARRON_ENERGY_LOCKSEED.get(), Items.AIR)
                     .addAltWeapon(GaimRiderItems.KACHIDOKI_LOCKSEED.get(), GaimRiderItems.DJ_GUN.get())
-                    .addAltForm(GaimRiderItems.KIWAMI_LOCKSEED.get(), (RiderFormChangeItem) GaimRiderItems.KIWAMI_LOCKSEED.get())
+                    .addAltForm(GaimRiderItems.KIWAMI_LOCKSEED.get(),(RiderFormChangeItem) GaimRiderItems.KIWAMI_LOCKSEED.get(),(RiderFormChangeItem) GaimRiderItems.GAIM_CORE_KIWAMI.get())
                     .addAltWeapon(GaimRiderItems.KIWAMI_LOCKSEED.get(), GaimRiderItems.DJ_GUN_TAIKEN_MODE.get())
                     .addAltWeapon(GaimRiderItems.BLOOD_ORANGE_LOCKSEED.get(), GaimRiderItems.BLOOD_DAIDAIMARU.get())
                     .addAltWeapon(GaimRiderItems.FIFTEEN_LOCKSEED.get(), GaimRiderItems.YOMIMARU.get())
