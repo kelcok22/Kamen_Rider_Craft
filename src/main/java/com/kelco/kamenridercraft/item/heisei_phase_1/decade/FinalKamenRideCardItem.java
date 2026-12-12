@@ -7,6 +7,7 @@ import com.kelco.kamenridercraft.item.base_items.RiderDriverItem;
 import com.kelco.kamenridercraft.item.base_items.RiderFormChangeItem;
 import com.kelco.kamenridercraft.item.heisei_phase_1.DecadeRiderItems;
 import com.kelco.kamenridercraft.item.heisei_phase_2.FourzeRiderItems;
+import com.kelco.kamenridercraft.item.heisei_phase_2.GaimRiderItems;
 import com.kelco.kamenridercraft.item.heisei_phase_2.GhostRiderItems;
 import com.kelco.kamenridercraft.item.heisei_phase_2.OOORiderItems;
 import com.kelco.kamenridercraft.item.reiwa.GotchardRiderItems;
@@ -112,6 +113,11 @@ public class FinalKamenRideCardItem extends BaseItem {
                                 break;
                             case 6:
                                 RiderDriverItem.setFormItem(summon.getItemBySlot(EquipmentSlot.FEET), GhostRiderItems.MUGEN_GHOST_EYECON.get(), 1);
+                                break;
+                            case 7:
+                                summon.setItemSlot(EquipmentSlot.MAINHAND, new ItemStack(DecadeRiderItems.COMPLETE_21_WEAPONS.get(summon.getRandom().nextInt(5, 15))));
+                                RiderDriverItem.setFormItem(summon.getItemBySlot(EquipmentSlot.FEET), GaimRiderItems.KIWAMI_LOCKSEED.get(), 1);
+                                RiderDriverItem.setFormItem(summon.getItemBySlot(EquipmentSlot.FEET), GaimRiderItems.GAIM_CORE_KIWAMI.get(), 2);
                                 break;
                         }
                     }
