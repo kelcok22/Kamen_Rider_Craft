@@ -1,0 +1,53 @@
+{
+	"type": "kamenridercraft:shift_chassis_assembler",
+	"primary_input": {
+		"item": "kamenridercraft:drive_system_car"
+	},
+	"optional_input": {
+		"item": "kamenridercraft:technicshift"
+	},
+	"outputs": [
+		{
+			"result": {
+				"count": 1,
+				"id": "kamenridercraft:spin_mixer"
+			},
+			"weight": 10
+		},
+		{
+			"result": {
+				"count": 1,
+				"id": "kamenridercraft:fire_braver"
+			},
+			"weight": 10
+		},
+		{
+			"result": {
+				"count": 1,
+				"id": "kamenridercraft:rolling_gravity"
+			},
+			"weight": 10
+		},
+		{
+			"result": {
+				"count": 1,
+				"id": "kamenridercraft:deco_traveller"
+			},
+			"weight": 10
+		},
+		{
+			"result": {
+				"count": 1,
+				"id": "kamenridercraft:road_winter"
+			},
+			"weight": 10
+		},
+		{
+			"result": {
+				"count": 1,
+				"id": "kamenridercraft:amazing_circus"
+			},
+			"weight": 10
+		}
+	]
+}

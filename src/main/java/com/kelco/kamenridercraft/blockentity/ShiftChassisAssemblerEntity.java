@@ -1,5 +1,6 @@
 package com.kelco.kamenridercraft.blockentity;
 
+import com.kelco.kamenridercraft.item.heisei_phase_2.DriveRiderItems;
 import com.kelco.kamenridercraft.item.heisei_phase_2.FourzeRiderItems;
 import com.kelco.kamenridercraft.recipe.*;
 import com.kelco.kamenridercraft.world.inventory.AstroswitchProgrammerGuiMenu;
@@ -203,7 +204,13 @@ public class ShiftChassisAssemblerEntity extends BaseContainerBlockEntity implem
         ItemStack modifierStack = items.get(OPTIONAL_INPUT_SLOT);
 
         // This acts as a reusable modifier.
-        if (modifierStack.is(FourzeRiderItems.ELEK_ASTROSWITCH.get())) {
+        if (modifierStack.is(DriveRiderItems.SHIFT_SPEED.get())) {
+            return;
+        }if (modifierStack.is(DriveRiderItems.SHIFT_WILD.get())) {
+            return;
+        }if (modifierStack.is(DriveRiderItems.SHIFT_TECHNIC.get())) {
+            return;
+        }if (modifierStack.is(DriveRiderItems.SHIFT_FORMULA.get())) {
             return;
         }
 

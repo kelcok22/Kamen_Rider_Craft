@@ -1,0 +1,53 @@
+{
+	"type": "kamenridercraft:shift_chassis_assembler",
+	"primary_input": {
+		"item": "kamenridercraft:drive_system_car"
+	},
+	"optional_input": {
+		"item": "kamenridercraft:speedshift"
+	},
+	"outputs": [
+		{
+			"result": {
+				"count": 1,
+				"id": "kamenridercraft:maxflare"
+			},
+			"weight": 10
+		},
+		{
+			"result": {
+				"count": 1,
+				"id": "kamenridercraft:funkyspike"
+			},
+			"weight": 10
+		},
+		{
+			"result": {
+				"count": 1,
+				"id": "kamenridercraft:midnightshadow"
+			},
+			"weight": 10
+		},
+		{
+			"result": {
+				"count": 1,
+				"id": "kamenridercraft:justice_hunter"
+			},
+			"weight": 10
+		},
+		{
+			"result": {
+				"count": 1,
+				"id": "kamenridercraft:dream_vegas"
+			},
+			"weight": 10
+		},
+		{
+			"result": {
+				"count": 1,
+				"id": "kamenridercraft:dimension_cab"
+			},
+			"weight": 10
+		}
+	]
+}

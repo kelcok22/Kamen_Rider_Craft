@@ -1,0 +1,32 @@
+{
+	"type": "kamenridercraft:shift_chassis_assembler",
+	"primary_input": {
+		"item": "kamenridercraft:drive_system_car"
+	},
+	"optional_input": {
+		"item": "kamenridercraft:formulashift"
+	},
+	"outputs": [
+		{
+			"result": {
+				"count": 1,
+				"id": "kamenridercraft:mantarn_f01"
+			},
+			"weight": 10
+		},
+		{
+			"result": {
+				"count": 1,
+				"id": "kamenridercraft:jacky_f02"
+			},
+			"weight": 10
+		},
+		{
+			"result": {
+				"count": 1,
+				"id": "kamenridercraft:sparner_f03"
+			},
+			"weight": 10
+		}
+	]
+}

@@ -1,0 +1,53 @@
+{
+	"type": "kamenridercraft:shift_chassis_assembler",
+	"primary_input": {
+		"item": "kamenridercraft:drive_system_car"
+	},
+	"optional_input": {
+		"item": "kamenridercraft:wildshift"
+	},
+	"outputs": [
+		{
+			"result": {
+				"count": 1,
+				"id": "kamenridercraft:massive_monster"
+			},
+			"weight": 10
+		},
+		{
+			"result": {
+				"count": 1,
+				"id": "kamenridercraft:rumble_dump"
+			},
+			"weight": 10
+		},
+		{
+			"result": {
+				"count": 1,
+				"id": "kamenridercraft:mad_doctor"
+			},
+			"weight": 10
+		},
+		{
+			"result": {
+				"count": 1,
+				"id": "kamenridercraft:hooking_wrecker"
+			},
+			"weight": 10
+		},
+		{
+			"result": {
+				"count": 1,
+				"id": "kamenridercraft:burning_solar"
+			},
+			"weight": 10
+		},
+		{
+			"result": {
+				"count": 1,
+				"id": "kamenridercraft:colorful_commercial"
+			},
+			"weight": 10
+		}
+	]
+}

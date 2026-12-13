@@ -185,34 +185,6 @@
 				"id": "kamenridercraft:sparner_f03"
 			},
 			"weight": 10
-		},
-		{
-			"result": {
-				"count": 1,
-				"id": "kamenridercraft:dimension_cab"
-			},
-			"weight": 10
-		},
-		{
-			"result": {
-				"count": 1,
-				"id": "kamenridercraft:dimension_cab"
-			},
-			"weight": 10
-		},
-		{
-			"result": {
-				"count": 1,
-				"id": "kamenridercraft:dimension_cab"
-			},
-			"weight": 10
-		},
-		{
-			"result": {
-				"count": 1,
-				"id": "kamenridercraft:dimension_cab"
-			},
-			"weight": 10
 		}
 	]
 }

@@ -1,0 +1,18 @@
+{
+	"type": "kamenridercraft:shift_chassis_assembler",
+	"primary_input": {
+		"item": "kamenridercraft:next_system_bike"
+	},
+	"optional_input": {
+		"item": "kamenridercraft:proto_speedshift"
+	},
+	"outputs": [
+		{
+			"result": {
+				"count": 1,
+				"id": "kamenridercraft:signal_chaser"
+			},
+			"weight": 15
+		}
+	]
+}
