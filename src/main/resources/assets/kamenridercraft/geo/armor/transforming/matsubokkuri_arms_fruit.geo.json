@@ -74,7 +74,7 @@
 					"rotation": [2.5, -90, 0]
 				},
 				{
-					"name": "orange_3",
+					"name": "pine_3",
 					"parent": "arms",
 					"pivot": [0, 23.33, 3.8],
 					"cubes": [
@@ -82,12 +82,12 @@
 					]
 				},
 				{
-					"name": "orange_3_upper",
-					"parent": "orange_3",
+					"name": "pine_3_upper",
+					"parent": "pine_3",
 					"pivot": [0, 35, 2.8]
 				},
 				{
-					"name": "orange_4",
+					"name": "pine_4",
 					"parent": "arms",
 					"pivot": [0, 24, -4],
 					"rotation": [-22.5, 0, 0],
@@ -96,8 +96,8 @@
 					]
 				},
 				{
-					"name": "orange_4_upper",
-					"parent": "orange_4",
+					"name": "pine_4_upper",
+					"parent": "pine_4",
 					"pivot": [0, 31, -5.9],
 					"rotation": [55, 0, 0]
 				}

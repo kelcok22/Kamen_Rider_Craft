@@ -52,7 +52,7 @@ public class GaimArmsRenderLayerInfo extends RenderLayerInfo {
             GeoBone strawberry_upper = model.getBone("strawberry_upper").orElse(null);
 
             if (strawberry_upper != null && henshin_tick < 8) {
-                strawberry_upper.setRotZ(Mth.clamp(strawberry_upper.getRotZ() - 10f * Mth.DEG_TO_RAD, -70 * Mth.DEG_TO_RAD, 0));
+                strawberry_upper.setRotZ(getMovement(0f, -70F,8f, (float) (henshin_tick)));
             } else if (strawberry_upper != null && henshin_tick >= 8) {
                 strawberry_upper.setRotZ(0);
             }
@@ -60,35 +60,37 @@ public class GaimArmsRenderLayerInfo extends RenderLayerInfo {
             if (this.model.contains("ichigo")) {
                 GeoBone strawberry_under = model.getBone("strawberry_under").orElse(null);
                 GeoBone strawberry_side = model.getBone("strawberry_side").orElse(null);
-                if (strawberry_under != null && henshin_tick < 16) {
-                    strawberry_under.setRotZ(Mth.clamp(strawberry_under.getRotZ() + 10f * Mth.DEG_TO_RAD, 0, 140 * Mth.DEG_TO_RAD));
+                if (strawberry_under != null && henshin_tick < 8) {
+                    strawberry_under.setRotZ(140F* Mth.DEG_TO_RAD);
+                } else if (strawberry_under != null && henshin_tick < 16) {
+                    strawberry_under.setRotZ(getMovement(0f, 140F,8f, (float) (henshin_tick-8)));
                 } else if (strawberry_under != null && henshin_tick >= 16) {
                     strawberry_under.setRotZ(0);
                 }
 
                 if (strawberry_side != null && henshin_tick < 4) {
-                    strawberry_side.setRotY(Mth.clamp(strawberry_side.getRotY() + 10f * Mth.DEG_TO_RAD, 0, 90 * Mth.DEG_TO_RAD));
+                    strawberry_side.setRotY(getMovement(0f, 90F,1f, (float) (henshin_tick)));
                 } else if (strawberry_side != null && henshin_tick >= 4) {
                     strawberry_side.setRotY(0);
                 }
             }
 
             if (apple_1_upper != null && henshin_tick < 6) {
-                apple_1_upper.setRotZ(Mth.clamp(apple_1_upper.getRotZ() - 10f * Mth.DEG_TO_RAD, -120 * Mth.DEG_TO_RAD, 0));
+                apple_1_upper.setRotZ(getMovement(0f, -120F,6f, (float) (henshin_tick)));
             } else if (apple_1_upper != null && henshin_tick >= 6) {
                 apple_1_upper.setRotZ(0);
             }
 
             if (apple_2_upper != null && henshin_tick < 6) {
-                apple_2_upper.setRotZ(Mth.clamp(apple_2_upper.getRotZ() - 10f * Mth.DEG_TO_RAD, 0, -120 * Mth.DEG_TO_RAD));
+                apple_2_upper.setRotZ(getMovement(0f, 120F,6f, (float) (henshin_tick)));
             } else if (apple_2_upper != null && henshin_tick >= 6) {
                 apple_2_upper.setRotZ(0);
             }
 
             if (orange_1 != null && henshin_tick < 8) {
-                orange_1.setRotZ(Mth.clamp(orange_1.getRotZ() + 10f * Mth.DEG_TO_RAD, 0, 140 * Mth.DEG_TO_RAD));
+                orange_1.setRotZ(getMovement(0f, 140F,8f, (float) (henshin_tick)));
                 if (orange_1_upper != null && henshin_tick < 4) {
-                    orange_1_upper.setRotZ(Mth.clamp(orange_1_upper.getRotZ() - 20f * Mth.DEG_TO_RAD, -150 * Mth.DEG_TO_RAD, 0));
+                    orange_1_upper.setRotZ(getMovement(0f, -150F,4f, (float) (henshin_tick)));
                 }
             } else if (orange_1 != null && henshin_tick >= 8) {
                 orange_1.setRotZ(0);
@@ -98,9 +100,9 @@ public class GaimArmsRenderLayerInfo extends RenderLayerInfo {
             }
 
             if (orange_2 != null && henshin_tick < 8) {
-                orange_2.setRotZ(Mth.clamp(orange_2.getRotZ() - 10f * Mth.DEG_TO_RAD, -140 * Mth.DEG_TO_RAD, 0));
+                orange_2.setRotZ(getMovement(0f, -140F,8f, (float) (henshin_tick)));
                 if (orange_2_upper != null && henshin_tick < 4) {
-                    orange_2_upper.setRotZ(Mth.clamp(orange_2_upper.getRotZ() + 20f * Mth.DEG_TO_RAD, 0, 150 * Mth.DEG_TO_RAD));
+                    orange_2_upper.setRotZ(getMovement(0f, 150F,4f, (float) (henshin_tick)));
                 }
             } else if (orange_2 != null && henshin_tick >= 8) {
                 orange_2.setRotZ(0);
@@ -110,9 +112,9 @@ public class GaimArmsRenderLayerInfo extends RenderLayerInfo {
             }
 
             if (orange_3 != null && henshin_tick < 8) {
-                orange_3.setRotX(Mth.clamp(orange_3.getRotX() + 10f * Mth.DEG_TO_RAD, 0, 180 * Mth.DEG_TO_RAD));
+                orange_3.setRotX(getMovement(0f, 180F,8f, (float) (henshin_tick)));
                 if (orange_3_upper != null && henshin_tick < 6) {
-                    orange_3_upper.setRotX(Mth.clamp(orange_3_upper.getRotX() - 40f * Mth.DEG_TO_RAD, -145 * Mth.DEG_TO_RAD, 0));
+                    orange_3_upper.setRotX(getMovement(0f, 140F,6f, (float) (henshin_tick)));
                 }
             } else if (orange_3 != null && henshin_tick >= 8) {
                 orange_3.setRotX(0);
@@ -122,9 +124,9 @@ public class GaimArmsRenderLayerInfo extends RenderLayerInfo {
             }
 
             if (orange_4 != null && henshin_tick < 8) {
-                orange_4.setRotX(Mth.clamp(orange_4.getRotX() - 10f * Mth.DEG_TO_RAD, -155 * Mth.DEG_TO_RAD, 0));
+                orange_4.setRotX(getMovement(0f, -155F,8f, (float) (henshin_tick)));
                 if (orange_4_upper != null && henshin_tick < 6) {
-                    orange_4_upper.setRotX(Mth.clamp(orange_4_upper.getRotX() + 20f * Mth.DEG_TO_RAD, 0, 125 * Mth.DEG_TO_RAD));
+                    orange_4_upper.setRotX(getMovement(0f, 120F,6f, (float) (henshin_tick)));
                 }
             } else if (orange_4 != null && henshin_tick >= 8) {
                 orange_4.setRotX(0);
@@ -136,9 +138,10 @@ public class GaimArmsRenderLayerInfo extends RenderLayerInfo {
             GeoBone orange_1 = model.getBone("jimbar_1").orElse(null);
             GeoBone orange_1_upper = model.getBone("jimbar_1_upper").orElse(null);
             if (orange_1 != null && henshin_tick < 8) {
-                orange_1.setRotZ(Mth.clamp(orange_1.getRotZ() + 10f * Mth.DEG_TO_RAD, 0, 140 * Mth.DEG_TO_RAD));
+                orange_1.setRotZ(getMovement(0f, 160F,8f, (float) (henshin_tick)));
                 if (orange_1_upper != null) {
-                    orange_1_upper.setRotZ(Mth.clamp(orange_1_upper.getRotZ() - 20f * Mth.DEG_TO_RAD, -180 * Mth.DEG_TO_RAD, 0));
+                    orange_1_upper.setRotZ(getMovement(0f, -200f,8f, (float) henshin_tick));
+
                 }
             } else if (orange_1 != null && henshin_tick >= 8) {
                 orange_1.setRotZ(0);
@@ -149,9 +152,9 @@ public class GaimArmsRenderLayerInfo extends RenderLayerInfo {
             GeoBone orange_2 = model.getBone("jimbar_2").orElse(null);
             GeoBone orange_2_upper = model.getBone("jimbar_2_upper").orElse(null);
             if (orange_2 != null && henshin_tick < 8) {
-                orange_2.setRotZ(Mth.clamp(orange_2.getRotZ() - 10f * Mth.DEG_TO_RAD, -140 * Mth.DEG_TO_RAD, 0));
+                orange_2.setRotZ(getMovement(0f, -160F,8f, (float) (henshin_tick)));
                 if (orange_2_upper != null) {
-                    orange_2_upper.setRotZ(Mth.clamp(orange_2_upper.getRotZ() + 20f * Mth.DEG_TO_RAD, 0, 180 * Mth.DEG_TO_RAD));
+                    orange_2_upper.setRotZ(getMovement(0f, 200f,8f, (float) henshin_tick));
                 }
             } else if (orange_2 != null && henshin_tick >= 8) {
                 orange_2.setRotZ(0);
@@ -163,9 +166,9 @@ public class GaimArmsRenderLayerInfo extends RenderLayerInfo {
             GeoBone orange_3_upper = model.getBone("jimbar_3_upper").orElse(null);
 
             if (orange_3 != null && henshin_tick < 8) {
-                orange_3.setRotX(Mth.clamp(orange_3.getRotX() + 10f * Mth.DEG_TO_RAD, 0, 180 * Mth.DEG_TO_RAD));
+                orange_3.setRotX(getMovement(0f, 180F,8f, (float) (henshin_tick)));
                 if (orange_3_upper != null && henshin_tick < 6) {
-                    orange_3_upper.setRotX(Mth.clamp(orange_3_upper.getRotX() - 40f * Mth.DEG_TO_RAD, -180 * Mth.DEG_TO_RAD, 0));
+                    orange_3_upper.setRotX(getMovement(0f, -180F,8f, (float) (henshin_tick)));
                 }
             } else if (orange_3 != null && henshin_tick >= 8) {
                 orange_3.setRotX(0);
@@ -177,12 +180,12 @@ public class GaimArmsRenderLayerInfo extends RenderLayerInfo {
             GeoBone orange_4_upper = model.getBone("jimbar_4_upper").orElse(null);
             GeoBone orange_4_upper2 = model.getBone("jimbar_4_upper2").orElse(null);
             if (orange_4 != null && henshin_tick < 8) {
-                orange_4.setRotX(Mth.clamp(orange_4.getRotX() - 10f * Mth.DEG_TO_RAD, -180 * Mth.DEG_TO_RAD, 0));
+                orange_4.setRotX(getMovement(0f, -180F,8f, (float) (henshin_tick)));
                 if (orange_4_upper != null) {
-                    orange_4_upper.setRotX(Mth.clamp(orange_4_upper.getRotX() + 20f * Mth.DEG_TO_RAD, 2.5f, 180 * Mth.DEG_TO_RAD));
+                    orange_4_upper.setRotX(getMovement(0f, 180F,8f, (float) (henshin_tick)));
                 }
                 if (orange_4_upper2 != null) {
-                    orange_4_upper2.setRotX(Mth.clamp(orange_4_upper2.getRotX() - 20f * Mth.DEG_TO_RAD, -180 * Mth.DEG_TO_RAD,0));
+                    orange_4_upper2.setRotX(getMovement(0f, -180F,8f, (float) (henshin_tick)));
                 }
             } else if (orange_4 != null && henshin_tick >= 8) {
                 orange_4.setRotX(0);
@@ -198,16 +201,16 @@ public class GaimArmsRenderLayerInfo extends RenderLayerInfo {
             GeoBone pine_1_upper = model.getBone("pine_1_upper").orElse(null);
             GeoBone pine_2 = model.getBone("pine_2").orElse(null);
             GeoBone pine_2_upper = model.getBone("pine_2_upper").orElse(null);
-            GeoBone orange_3 = model.getBone("orange_3").orElse(null);
-            GeoBone orange_3_upper = model.getBone("orange_3_upper").orElse(null);
-            GeoBone orange_4 = model.getBone("orange_4").orElse(null);
-            GeoBone orange_4_upper = model.getBone("orange_4_upper").orElse(null);
+            GeoBone pine_3 = model.getBone("pine_3").orElse(null);
+            GeoBone pine_3_upper = model.getBone("pine_3_upper").orElse(null);
+            GeoBone pine_4 = model.getBone("pine_4").orElse(null);
+            GeoBone pine_4_upper = model.getBone("pine_4_upper").orElse(null);
 
             if (pine_1 != null) {
                 if (henshin_tick < 8) {
-                    pine_1.setRotZ(Mth.clamp(pine_1.getRotZ() + 10f * Mth.DEG_TO_RAD, 0, 90 * Mth.DEG_TO_RAD));
+                    pine_1.setRotZ(getMovement(0f, 90F,8f, (float) (henshin_tick)));
                     if (pine_1_upper != null) {
-                        pine_1_upper.setRotZ(Mth.clamp(pine_1_upper.getRotZ() - 20f * Mth.DEG_TO_RAD, -90 * Mth.DEG_TO_RAD, 0));
+                        pine_1_upper.setRotZ(getMovement(0f, -90F,8f, (float) (henshin_tick)));
                     }
                 } else {
                     pine_1.setRotZ(0);
@@ -219,9 +222,9 @@ public class GaimArmsRenderLayerInfo extends RenderLayerInfo {
 
             if (pine_2 != null) {
                 if (henshin_tick < 8) {
-                    pine_2.setRotZ(Mth.clamp(pine_2.getRotZ() - 10f * Mth.DEG_TO_RAD, -90 * Mth.DEG_TO_RAD, 0));
+                    pine_2.setRotZ(getMovement(0f, -90F,8f, (float) (henshin_tick)));
                     if (pine_2_upper != null) {
-                        pine_2_upper.setRotZ(Mth.clamp(pine_2_upper.getRotZ() + 20f * Mth.DEG_TO_RAD, 0, 90 * Mth.DEG_TO_RAD));
+                        pine_2_upper.setRotZ(getMovement(0f, 90F,8f, (float) (henshin_tick)));
                     }
                 } else {
                     pine_2.setRotZ(0);
@@ -230,27 +233,27 @@ public class GaimArmsRenderLayerInfo extends RenderLayerInfo {
                     }
                 }
             }
-            if (orange_3 != null && henshin_tick < 8) {
-                orange_3.setRotX(Mth.clamp(orange_3.getRotX() + 10f * Mth.DEG_TO_RAD, 0, 180 * Mth.DEG_TO_RAD));
-                if (orange_3_upper != null) {
-                    orange_3_upper.setRotX(Mth.clamp(orange_3_upper.getRotX() - 40f * Mth.DEG_TO_RAD, -145 * Mth.DEG_TO_RAD, 0));
+            if (pine_3 != null && henshin_tick < 8) {
+                pine_3.setRotX(getMovement(0f, 180F,8f, (float) (henshin_tick)));
+                if (pine_3_upper != null) {
+                    pine_3_upper.setRotX(getMovement(0f, -145F,8f, (float) (henshin_tick)));
                 }
-            } else if (orange_3 != null && henshin_tick >= 8) {
-                orange_3.setRotX(0);
-                if (orange_3_upper != null) {
-                    orange_3_upper.setRotX(0);
+            } else if (pine_3 != null && henshin_tick >= 8) {
+                pine_3.setRotX(0);
+                if (pine_3_upper != null) {
+                    pine_3_upper.setRotX(0);
                 }
             }
 
-            if (orange_4 != null && henshin_tick < 8) {
-                orange_4.setRotX(Mth.clamp(orange_4.getRotX() - 10f * Mth.DEG_TO_RAD, -155 * Mth.DEG_TO_RAD, 0));
-                if (orange_4_upper != null) {
-                    orange_4_upper.setRotX(Mth.clamp(orange_4_upper.getRotX() + 20f * Mth.DEG_TO_RAD, 0, 125 * Mth.DEG_TO_RAD));
+            if (pine_4 != null && henshin_tick < 8) {
+                pine_4.setRotX(getMovement(0f, -155F,8f, (float) (henshin_tick)));
+                if (pine_4_upper != null) {
+                    pine_4_upper.setRotX(getMovement(0f, 125F,8f, (float) (henshin_tick)));
                 }
-            } else if (orange_4 != null && henshin_tick >= 8) {
-                orange_4.setRotX(0);
-                if (orange_4_upper != null) {
-                    orange_4_upper.setRotX(0);
+            } else if (pine_4 != null && henshin_tick >= 8) {
+                pine_4.setRotX(22.5f* Mth.DEG_TO_RAD);
+                if (pine_4_upper != null) {
+                    pine_4_upper.setRotX(-55* Mth.DEG_TO_RAD);
                 }
             }
         } else if (this.model.contains("kachidoki")) {
@@ -264,9 +267,9 @@ public class GaimArmsRenderLayerInfo extends RenderLayerInfo {
             GeoBone kachidoki_chest = model.getBone("kachidoki_chest").orElse(null);
 
             if (kachidoki_back_1 != null && kachidoki_back_2 != null && henshin_tick < 20) {
-                kachidoki_back_2.setRotX(Mth.clamp(kachidoki_back_2.getRotX() + 5f * Mth.DEG_TO_RAD, 0, 240 * Mth.DEG_TO_RAD));
+                kachidoki_back_2.setRotX(getMovement(0f, 240F,20f, (float) (henshin_tick)));
                 if (kachidoki_back_3 != null && henshin_tick < 18) {
-                    kachidoki_back_3.setRotX(Mth.clamp(kachidoki_back_3.getRotX() + 5f * Mth.DEG_TO_RAD, 0, 240 * Mth.DEG_TO_RAD));
+                    kachidoki_back_3.setRotX(getMovement(0f, 240F,20f, (float) (henshin_tick)));
                 }
             } else if (kachidoki_back_1 != null && kachidoki_back_2 != null && henshin_tick >= 20) {
                 kachidoki_back_2.setRotX(0);
@@ -276,12 +279,12 @@ public class GaimArmsRenderLayerInfo extends RenderLayerInfo {
             }
 
             if (kachidoki_arms_1 != null && kachidoki_arms_2 != null && henshin_tick < 15) {
-                kachidoki_arms_1.setRotX(Mth.clamp(kachidoki_arms_1.getRotX() - 10f * Mth.DEG_TO_RAD, -90 * Mth.DEG_TO_RAD, 0));
-                kachidoki_arms_2.setRotX(Mth.clamp(kachidoki_arms_2.getRotX() - 10f * Mth.DEG_TO_RAD, -90 * Mth.DEG_TO_RAD, 0));
-                kachidoki_arms_1.setPosX(Mth.clamp(kachidoki_arms_1.getPosX() - 0.3f, -5, 0));
-                kachidoki_arms_2.setPosX(Mth.clamp(kachidoki_arms_2.getPosX() + 0.3f, 0, 5));
-                kachidoki_arms_1.setPosY(Mth.clamp(kachidoki_arms_1.getPosY() - 0.3f, -6f, 0));
-                kachidoki_arms_2.setPosY(Mth.clamp(kachidoki_arms_2.getPosY() - 0.3f, -6f, 0));
+                kachidoki_arms_1.setRotX(getMovement(0f, -90F,6f, (float) (henshin_tick-9)));
+                kachidoki_arms_2.setRotX(getMovement(0f, -90F,6f, (float) (henshin_tick-9)));
+                kachidoki_arms_1.setPosX(getPosMovement(0f, -5F,6f, (float) (henshin_tick-9)));
+                kachidoki_arms_2.setPosX(getPosMovement(0f, 5F,6f, (float) (henshin_tick-9)));
+                kachidoki_arms_1.setPosY(getPosMovement(0f, -6F,6f, (float) (henshin_tick-9)));
+                kachidoki_arms_2.setPosY(getPosMovement(0f, -6F,6f, (float) (henshin_tick-9)));
             } else if (kachidoki_arms_1 != null && kachidoki_arms_2 != null && henshin_tick >= 15) {
                 kachidoki_arms_1.setRotX(0);
                 kachidoki_arms_2.setRotX(0);
@@ -292,16 +295,16 @@ public class GaimArmsRenderLayerInfo extends RenderLayerInfo {
             }
 
             if (kachidoki_legs_1 != null && kachidoki_legs_2 != null && henshin_tick < 20) {
-                kachidoki_legs_1.setRotX(Mth.clamp(kachidoki_legs_1.getRotX() + 10f * Mth.DEG_TO_RAD, 0, 90 * Mth.DEG_TO_RAD));
-                kachidoki_legs_2.setRotX(Mth.clamp(kachidoki_legs_2.getRotX() + 10f * Mth.DEG_TO_RAD, 0, 90 * Mth.DEG_TO_RAD));
+                kachidoki_legs_1.setRotX(getMovement(0f, 90F,10f, (float) (henshin_tick-10)));
+                kachidoki_legs_2.setRotX(getMovement(0f, 90F,10f, (float) (henshin_tick-10)));
             } else if (kachidoki_legs_1 != null && kachidoki_legs_2 != null && henshin_tick >= 20) {
                 kachidoki_legs_1.setRotX(0);
                 kachidoki_legs_2.setRotX(0);
             }
 
             if (kachidoki_chest != null && henshin_tick < 20) {
-                kachidoki_chest.setPosY(Mth.clamp(kachidoki_chest.getPosY() - 0.3f, -6f, 0));
-                kachidoki_chest.setPosZ(Mth.clamp(kachidoki_chest.getPosZ() - 0.3f, -1f, 0));
+                kachidoki_chest.setPosY(getPosMovement(0f, -6F,11, (float) (henshin_tick-9)));
+                kachidoki_chest.setPosZ(getPosMovement(0f, -1F,11f, (float) (henshin_tick-9)));
             } else if (kachidoki_chest != null && henshin_tick >= 20) {
                 kachidoki_chest.setPosY(0);
                 kachidoki_chest.setPosZ(0);
@@ -309,6 +312,14 @@ public class GaimArmsRenderLayerInfo extends RenderLayerInfo {
         }
     }
 
+    private float getMovement(float start, float end ,float tickTotal, float currentTick){
+        if(currentTick<0)return end;
+       return  Mth.lerp((tickTotal-currentTick)/tickTotal, start, end)* Mth.DEG_TO_RAD;
+    }
+    private float getPosMovement(float start, float end ,float tickTotal, float currentTick){
+        if(currentTick<0)return end;
+        return  Mth.lerp((tickTotal-currentTick)/tickTotal, start, end);
+    }
 
     public float getScaleX() {
         return 1f;
