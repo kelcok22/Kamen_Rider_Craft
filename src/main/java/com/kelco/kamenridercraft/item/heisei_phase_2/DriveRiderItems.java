@@ -97,7 +97,7 @@ public class DriveRiderItems {
                             player.getX(), player.getY() + 1,
                             player.getZ(), 100, 0, 0, 0, 1);
                 }
-            }.isGlowing().alsoChange2ndSlot(BASIC_TIRE.get()).changeModel("drive.geo.json").isGlowing().addToList(ShiftChassisAssembler.DRIVE_CAR, 15).addToList(DRIVE_TAB_ITEM));
+            }.isGlowing().alsoChange2ndSlot(BASIC_TIRE.get()).changeModel("drive.geo.json").isGlowing().addToList(DRIVE_TAB_ITEM));
 
     public static final DeferredItem<Item> SHIFT_WILD = ITEMS.register("wildshift",
             () -> new RiderFormChangeItem(new Item.Properties(), "_wild", "drive", "drivedriver_belt",
@@ -110,7 +110,7 @@ public class DriveRiderItems {
                             player.getX(), player.getY() + 1,
                             player.getZ(), 100, 0, 0, 0, 1);
                 }
-            }.alsoChange2ndSlot(BASIC_TIRE.get()).isGlowing().addToList(ShiftChassisAssembler.DRIVE_CAR, 6).addToList(DRIVE_TAB_ITEM));
+            }.alsoChange2ndSlot(BASIC_TIRE.get()).isGlowing().addToList(DRIVE_TAB_ITEM));
 
     public static final DeferredItem<Item> SHIFT_TECHNIC = ITEMS.register("technicshift",
             () -> new RiderFormChangeItem(new Item.Properties(), "_technic", "drive", "drivedriver_belt",
@@ -123,13 +123,13 @@ public class DriveRiderItems {
                             player.getX(), player.getY() + 1,
                             player.getZ(), 100, 0, 0, 0, 1);
                 }
-            }.alsoChange2ndSlot(BASIC_TIRE.get()).isGlowing().addToList(ShiftChassisAssembler.DRIVE_CAR, 5).addToList(DRIVE_TAB_ITEM));
+            }.alsoChange2ndSlot(BASIC_TIRE.get()).isGlowing().addToList(DRIVE_TAB_ITEM));
 
     public static final DeferredItem<Item> SHIFT_DEAD_HEAT_CAR = ITEMS.register("deadheat_car",
-            () -> new BaseItem(new Item.Properties()).useBasicModel().addToList(ShiftChassisAssembler.DRIVE_CAR, 3).addToList(DRIVE_TAB_ITEM));
+            () -> new BaseItem(new Item.Properties()).useBasicModel().addToList(DRIVE_TAB_ITEM));
 
     public static final DeferredItem<Item> SHIFT_DEAD_HEAT_BIKE = ITEMS.register("deadheat_bike",
-            () -> new BaseItem(new Item.Properties()).useBasicModel().addToList(ShiftChassisAssembler.NEXT_BIKE, 2).addToList(DRIVE_TAB_ITEM));
+            () -> new BaseItem(new Item.Properties()).useBasicModel().addToList(DRIVE_TAB_ITEM));
 
     public static final DeferredItem<Item> SHIFT_DEAD_HEAT_DRIVE_MACH = ITEMS.register("deadheatshift_drive_mach",
             () -> new RiderFormChangeItem(new Item.Properties(), "", "drive_dead_heat", "mach_driver_honoh_belt",
@@ -202,7 +202,7 @@ public class DriveRiderItems {
             }.alsoChange2ndSlot(BASIC_TIRE.get()).isGlowing().addToList(DRIVE_TAB_ITEM));
 
     public static final DeferredItem<Item> SHIFT_TRIDORON_CORE = ITEMS.register("tridoronshift_core",
-            () -> new BaseItem(new Item.Properties().rarity(Rarity.UNCOMMON)).addToList(ShiftChassisAssembler.DRIVE_CAR, 5).useBasicModel()
+            () -> new BaseItem(new Item.Properties().rarity(Rarity.UNCOMMON)).useBasicModel()
                     .addToList(DRIVE_TAB_ITEM));
 
 
@@ -307,7 +307,7 @@ public class DriveRiderItems {
                             player.getX(), player.getY() + 1,
                             player.getZ(), 3, 0, 0, 0, 1);
                 }
-            }.changeModel("drive.geo.json").alsoChange2ndSlot(BASIC_TIRE.get()).isGlowing().addToList(ShiftChassisAssembler.NEXT_CAR).addToList(DRIVE_TAB_ITEM).useBasicModel());
+            }.changeModel("drive.geo.json").alsoChange2ndSlot(BASIC_TIRE.get()).isGlowing().addToList(DRIVE_TAB_ITEM).useBasicModel());
 
     public static final DeferredItem<Item> SHIFT_SPECIAL = ITEMS.register("specialshift",
             () -> new RiderFormChangeItem(new Item.Properties().rarity(Rarity.UNCOMMON), "_special", "drive", "drivedriver_belt",
@@ -324,7 +324,7 @@ public class DriveRiderItems {
                             player.getX(), player.getY() + 1,
                             player.getZ(), 3, 0, 0, 0, 1);
                 }
-            }.changeModel("drive.geo.json").alsoChange2ndSlot(BASIC_TIRE.get()).isGlowing().addToList(ShiftChassisAssembler.NEXT_CAR)
+            }.changeModel("drive.geo.json").alsoChange2ndSlot(BASIC_TIRE.get()).isGlowing()
                     .addToList(DRIVE_TAB_ITEM).useBasicModel());
 
 
@@ -443,7 +443,7 @@ public class DriveRiderItems {
                 }
             }.addIncompatibleForm(SHIFT_FORMULA.asItem()).addIncompatibleForm(SHIFT_TRIDORON.asItem()).addIncompatibleForm(SHIFT_TRIDORON_NOT_ALL.asItem())
                     .addAlternative(ATTACK_123.get()).changeSlot(2).addToList(NEED_ITEM_ATTACK_123).addToList(NEED_ITEM_TRIDORON_ALL_TIRE)
-                    .addToList(ShiftChassisAssembler.DRIVE_CAR, 7).addToList(DRIVE_TAB_ITEM));
+                    .addToList(DRIVE_TAB_ITEM));
 
     public static final DeferredItem<Item> SHIFT_FUNKY_SPIKE = ITEMS.register("funkyspike",
             () -> new RiderFormChangeItem(new Item.Properties(), "funky_spike_tire", "drive", "drivedriver_belt",
@@ -457,7 +457,7 @@ public class DriveRiderItems {
                 }
             }.addIncompatibleForm(SHIFT_FORMULA.asItem()).addIncompatibleForm(SHIFT_TRIDORON.asItem()).addIncompatibleForm(SHIFT_TRIDORON_NOT_ALL.asItem())
                     .addAlternative(ATTACK_123.get()).changeSlot(2).addToList(NEED_ITEM_ATTACK_123).addToList(NEED_ITEM_TRIDORON_ALL_TIRE)
-                    .addToList(ShiftChassisAssembler.DRIVE_CAR, 7).addToList(DRIVE_TAB_ITEM));
+                    .addToList(DRIVE_TAB_ITEM));
 
     public static final DeferredItem<Item> SHIFT_MIDNIGHT_SHADOW = ITEMS.register("midnightshadow",
             () -> new RiderFormChangeItem(new Item.Properties(), "midnight_shadow_tire", "drive", "drivedriver_belt") {
@@ -470,7 +470,7 @@ public class DriveRiderItems {
                 }
             }.setSlotOneAbility("cannon", 1).addIncompatibleForm(SHIFT_FORMULA.asItem()).addIncompatibleForm(SHIFT_TRIDORON.asItem()).addIncompatibleForm(SHIFT_TRIDORON_NOT_ALL.asItem())
                     .addAlternative(ATTACK_123.get()).changeSlot(2).addToList(NEED_ITEM_ATTACK_123).addToList(NEED_ITEM_TRIDORON_ALL_TIRE)
-                    .addToList(ShiftChassisAssembler.DRIVE_CAR, 7).addToList(DRIVE_TAB_ITEM));
+                    .addToList(DRIVE_TAB_ITEM));
 
     public static final DeferredItem<Item> SHIFT_JUSTICE_HUNTER = ITEMS.register("justice_hunter",
             () -> new RiderFormChangeItem(new Item.Properties(), "justice_hunter_tire", "drive", "drivedriver_belt",
@@ -484,7 +484,7 @@ public class DriveRiderItems {
                 }
             }.addIncompatibleForm(SHIFT_FORMULA.asItem()).addIncompatibleForm(SHIFT_TRIDORON.asItem()).addIncompatibleForm(SHIFT_TRIDORON_NOT_ALL.asItem())
                     .addAlternative(PEOPLE_SAVER.get()).changeSlot(2).addToList(NEED_ITEM_PEOPLE_SAVER).addToList(NEED_ITEM_TRIDORON_ALL_TIRE)
-                    .addToList(ShiftChassisAssembler.DRIVE_CAR, 6).addToList(DRIVE_TAB_ITEM));
+                    .addToList(DRIVE_TAB_ITEM));
 
     public static final DeferredItem<Item> SHIFT_DREAM_VAGAS = ITEMS.register("dream_vegas",
             () -> new RiderFormChangeItem(new Item.Properties(), "dream_vegas_tire", "drive", "drivedriver_belt",
@@ -498,7 +498,7 @@ public class DriveRiderItems {
                 }
             }.addIncompatibleForm(SHIFT_TRIDORON_NOT_ALL.asItem()).isGold()
                     .addIncompatibleForm(SHIFT_FORMULA.asItem()).addIncompatibleForm(SHIFT_TRIDORON.asItem()).changeSlot(2).addToList(NEED_ITEM_TRIDORON_ALL_TIRE)
-                    .addToList(ShiftChassisAssembler.DRIVE_CAR, 6).addToList(DRIVE_TAB_ITEM));
+                    .addToList(DRIVE_TAB_ITEM));
 
     public static final DeferredItem<Item> SHIFT_DIMENSION_CAB = ITEMS.register("dimension_cab",
             () -> new RiderFormChangeItem(new Item.Properties(), "dimension_cab_tire", "drive", "drivedriver_belt") {
@@ -511,7 +511,7 @@ public class DriveRiderItems {
                 }
             }.setSlotOneAbility("warp",1).addIncompatibleForm(SHIFT_TRIDORON_NOT_ALL.asItem())
                     .addIncompatibleForm(SHIFT_FORMULA.asItem()).addIncompatibleForm(SHIFT_TRIDORON.asItem()).changeSlot(2).addToList(NEED_ITEM_TRIDORON_ALL_TIRE)
-                    .addToList(ShiftChassisAssembler.DRIVE_CAR, 6).addToList(DRIVE_TAB_ITEM));
+                    .addToList(DRIVE_TAB_ITEM));
 
     public static final DeferredItem<Item> SHIFT_MASSIVE_MONSTER = ITEMS.register("massive_monster",
             () -> new RiderFormChangeItem(new Item.Properties(), "massive_monster_tire", "drive", "drivedriver_belt",
@@ -525,7 +525,7 @@ public class DriveRiderItems {
                 }
             }.addIncompatibleForm(SHIFT_TRIDORON_NOT_ALL.asItem())
                     .addIncompatibleForm(SHIFT_FORMULA.asItem()).addIncompatibleForm(SHIFT_TRIDORON.asItem()).changeSlot(2).addToList(NEED_ITEM_TRIDORON_ALL_TIRE)
-                    .addToList(ShiftChassisAssembler.DRIVE_CAR, 6).addToList(DRIVE_TAB_ITEM));
+                    .addToList(DRIVE_TAB_ITEM));
 
     public static final DeferredItem<Item> SHIFT_SPIN_MIXER = ITEMS.register("spin_mixer",
             () -> new RiderFormChangeItem(new Item.Properties(), "spin_mixer_tire", "drive", "drivedriver_belt",
@@ -541,7 +541,7 @@ public class DriveRiderItems {
             }.addIncompatibleForm(SHIFT_FORMULA.asItem()).addIncompatibleForm(SHIFT_TRIDORON.asItem())
                     .addIncompatibleForm(SHIFT_TRIDORON_NOT_ALL.asItem()).addAlternative(KOUJI_GENBAR.get()).changeSlot(2)
                     .addToList(NEED_ITEM_KOUJI_GENBAR).addToList(NEED_ITEM_TRIDORON_ALL_TIRE)
-                    .addToList(ShiftChassisAssembler.DRIVE_CAR, 6).addToList(DRIVE_TAB_ITEM));
+                    .addToList(DRIVE_TAB_ITEM));
 
     public static final DeferredItem<Item> SHIFT_RUMBLE_DUMP = ITEMS.register("rumble_dump",
             () -> new RiderFormChangeItem(new Item.Properties(), "rumble_dump_tire", "drive", "drivedriver_belt",
@@ -556,7 +556,7 @@ public class DriveRiderItems {
                 }
             }.addIncompatibleForm(SHIFT_FORMULA.asItem()).addIncompatibleForm(SHIFT_TRIDORON.asItem())
                     .addIncompatibleForm(SHIFT_TRIDORON_NOT_ALL.asItem()).addAlternative(KOUJI_GENBAR.get()).changeSlot(2).addToList(NEED_ITEM_KOUJI_GENBAR)
-                    .addToList(NEED_ITEM_TRIDORON_ALL_TIRE).addToList(ShiftChassisAssembler.DRIVE_CAR, 5).addToList(DRIVE_TAB_ITEM));
+                    .addToList(NEED_ITEM_TRIDORON_ALL_TIRE).addToList(DRIVE_TAB_ITEM));
 
     public static final DeferredItem<Item> SHIFT_MAD_DOCTOR_MACH = ITEMS.register("mad_doctor_mach",
             () -> new RiderFormChangeItem(new Item.Properties(), "mad_doctor_tire", "mach", "drivedriver_belt",
@@ -582,7 +582,7 @@ public class DriveRiderItems {
                 }
             }.addIncompatibleForm(SHIFT_FORMULA.asItem()).addIncompatibleForm(SHIFT_TRIDORON.asItem())
                     .addIncompatibleForm(SHIFT_TRIDORON_NOT_ALL.asItem()).addAlternative(SHIFT_MAD_DOCTOR_MACH.get()).changeSlot(2).addToList(NEED_ITEM_PEOPLE_SAVER).addToList(NEED_ITEM_TRIDORON_ALL_TIRE)
-                    .addToList(ShiftChassisAssembler.DRIVE_CAR, 5).addToList(DRIVE_TAB_ITEM));
+                    .addToList(DRIVE_TAB_ITEM));
 
     public static final DeferredItem<Item> SHIFT_HOOKING_WRECKER = ITEMS.register("hooking_wrecker",
             () -> new RiderFormChangeItem(new Item.Properties(), "hooking_wrecker_tire", "drive", "drivedriver_belt",
@@ -596,15 +596,15 @@ public class DriveRiderItems {
                 }
             }.addIncompatibleForm(SHIFT_TRIDORON_NOT_ALL.asItem())
                     .addIncompatibleForm(SHIFT_FORMULA.asItem()).addIncompatibleForm(SHIFT_TRIDORON.asItem()).changeSlot(2).addToList(NEED_ITEM_TRIDORON_ALL_TIRE)
-                    .addToList(ShiftChassisAssembler.DRIVE_CAR, 5).addToList(DRIVE_TAB_ITEM));
+                    .addToList(DRIVE_TAB_ITEM));
 
     public static final DeferredItem<Item> SHIFT_BURNING_SOLAR = ITEMS.register("burning_solar",
             () -> new BaseItem(new Item.Properties()).addToList(NEED_ITEM_TRIDORON_ALL_TIRE).addToList(DRIVE_TAB_ITEM)
-                    .addToList(ShiftChassisAssembler.DRIVE_CAR, 4).useBasicModel());
+                    .useBasicModel());
 
     public static final DeferredItem<Item> SHIFT_COLOR_COMMERCIAL = ITEMS.register("colorful_commercial",
             () -> new BaseItem(new Item.Properties()).addToList(NEED_ITEM_TRIDORON_ALL_TIRE).addToList(DRIVE_TAB_ITEM)
-                    .addToList(ShiftChassisAssembler.DRIVE_CAR, 4).useBasicModel());
+                    .useBasicModel());
 
 
     public static final DeferredItem<Item> SHIFT_FIRE_BRAVER = ITEMS.register("fire_braver",
@@ -620,7 +620,7 @@ public class DriveRiderItems {
                 }
             }.addIncompatibleForm(SHIFT_FORMULA.asItem()).addIncompatibleForm(SHIFT_TRIDORON.asItem()).addIncompatibleForm(SHIFT_TRIDORON_NOT_ALL.asItem())
                     .addAlternative(PEOPLE_SAVER.get()).changeSlot(2).addIncompatibleForm(SHIFT_TRIDORON.asItem()).addToList(NEED_ITEM_PEOPLE_SAVER)
-                    .addToList(ShiftChassisAssembler.DRIVE_CAR, 4).addToList(NEED_ITEM_TRIDORON_ALL_TIRE).addToList(DRIVE_TAB_ITEM));
+                    .addToList(NEED_ITEM_TRIDORON_ALL_TIRE).addToList(DRIVE_TAB_ITEM));
 
     public static final DeferredItem<Item> SHIFT_ROLLING_GRAVITY = ITEMS.register("rolling_gravity",
             () -> new RiderFormChangeItem(new Item.Properties(), "rolling_gravity_tire", "drive", "drivedriver_belt",
@@ -636,11 +636,11 @@ public class DriveRiderItems {
                 }
             }.addIncompatibleForm(SHIFT_FORMULA.asItem()).addIncompatibleForm(SHIFT_TRIDORON.asItem()).addIncompatibleForm(SHIFT_TRIDORON_NOT_ALL.asItem())
                     .addAlternative(KOUJI_GENBAR.get()).changeSlot(2).addToList(NEED_ITEM_KOUJI_GENBAR).addToList(NEED_ITEM_TRIDORON_ALL_TIRE)
-                    .addToList(ShiftChassisAssembler.DRIVE_CAR, 4).addToList(DRIVE_TAB_ITEM));
+                    .addToList(DRIVE_TAB_ITEM));
 
     public static final DeferredItem<Item> SHIFT_DECO_TRAVELLER = ITEMS.register("deco_traveller",
             () -> new BaseItem(new Item.Properties()).addToList(NEED_ITEM_TRIDORON_ALL_TIRE).addToList(DRIVE_TAB_ITEM)
-                    .addToList(ShiftChassisAssembler.DRIVE_CAR, 4).useBasicModel());
+                    .useBasicModel());
 
 
     public static final DeferredItem<Item> SHIFT_ROAD_WINTER = ITEMS.register("road_winter",
@@ -654,11 +654,11 @@ public class DriveRiderItems {
                             player.getZ(), 20, 0, 0, 0, 1);
                 }
             }.addIncompatibleForm(SHIFT_FORMULA.asItem()).addIncompatibleForm(SHIFT_TRIDORON.asItem()).changeSlot(2).addToList(NEED_ITEM_TRIDORON_ALL_TIRE)
-                    .addToList(ShiftChassisAssembler.DRIVE_CAR, 3).addToList(DRIVE_TAB_ITEM));
+                    .addToList(DRIVE_TAB_ITEM));
 
     public static final DeferredItem<Item> SHIFT_AMAZING_CIRCUS = ITEMS.register("amazing_circus",
             () -> new BaseItem(new Item.Properties()).addToList(NEED_ITEM_TRIDORON_ALL_TIRE).addToList(DRIVE_TAB_ITEM)
-                    .addToList(ShiftChassisAssembler.DRIVE_CAR, 3).useBasicModel());
+                    .useBasicModel());
 
     public static final DeferredItem<Item> SHIFT_MANTARN_F01 = ITEMS.register("mantarn_f01",
             () -> new RiderFormChangeItem(new Item.Properties().rarity(Rarity.UNCOMMON), "f01_tire", "drive", "drivedriver_belt",
@@ -671,7 +671,7 @@ public class DriveRiderItems {
                             player.getZ(), 20, 0, 0, 0, 1);
                 }
             }.addNeedForm(SHIFT_FORMULA.get(), 1).addIncompatibleForm(SHIFT_TRIDORON.asItem()).addIncompatibleForm(SHIFT_TRIDORON_NOT_ALL.asItem())
-                    .changeSlot(2).addToList(NEED_ITEM_TRIDORON_ALL_TIRE).addToList(ShiftChassisAssembler.DRIVE_CAR, 1).addToList(DRIVE_TAB_ITEM));
+                    .changeSlot(2).addToList(NEED_ITEM_TRIDORON_ALL_TIRE).addToList(DRIVE_TAB_ITEM));
 
     public static final DeferredItem<Item> SHIFT_JACKY_F02 = ITEMS.register("jacky_f02",
             () -> new RiderFormChangeItem(new Item.Properties().rarity(Rarity.UNCOMMON), "f02_tire", "drive", "drivedriver_belt",
@@ -684,7 +684,7 @@ public class DriveRiderItems {
                             player.getZ(), 20, 0, 0, 0, 1);
                 }
             }.addNeedForm(SHIFT_FORMULA.get(), 1).addIncompatibleForm(SHIFT_TRIDORON.asItem()).addIncompatibleForm(SHIFT_TRIDORON_NOT_ALL.asItem())
-                    .changeSlot(2).addToList(NEED_ITEM_TRIDORON_ALL_TIRE).addToList(ShiftChassisAssembler.DRIVE_CAR, 1).addToList(DRIVE_TAB_ITEM));
+                    .changeSlot(2).addToList(NEED_ITEM_TRIDORON_ALL_TIRE).addToList(DRIVE_TAB_ITEM));
 
     public static final DeferredItem<Item> SHIFT_SPARNER_F03 = ITEMS.register("sparner_f03",
             () -> new RiderFormChangeItem(new Item.Properties().rarity(Rarity.UNCOMMON), "f03_tire", "drive", "drivedriver_belt",
@@ -697,7 +697,7 @@ public class DriveRiderItems {
                             player.getZ(), 20, 0, 0, 0, 1);
                 }
             }.addNeedForm(SHIFT_FORMULA.get(), 1).addIncompatibleForm(SHIFT_TRIDORON.asItem()).addIncompatibleForm(SHIFT_TRIDORON_NOT_ALL.asItem())
-                    .changeSlot(2).addToList(NEED_ITEM_TRIDORON_ALL_TIRE).addToList(ShiftChassisAssembler.DRIVE_CAR, 1).addToList(DRIVE_TAB_ITEM));
+                    .changeSlot(2).addToList(NEED_ITEM_TRIDORON_ALL_TIRE).addToList(DRIVE_TAB_ITEM));
 
 
     public static final DeferredItem<Item> SHIFT_MEGA_MAX_FLARE = ITEMS.register("mega_maxflare",
@@ -721,13 +721,13 @@ public class DriveRiderItems {
             () -> new BaseItem(new Item.Properties()).useBasicModel().addToList(DRIVE_TAB_ITEM));
 
     public static final DeferredItem<Item> SHIFT_NEXT_HUNTER = ITEMS.register("next_hunter",
-            () -> new BaseItem(new Item.Properties()).useBasicModel().addToList(ShiftChassisAssembler.NEXT_CAR).addToList(DRIVE_TAB_ITEM));
+            () -> new BaseItem(new Item.Properties()).useBasicModel().addToList(DRIVE_TAB_ITEM));
 
     public static final DeferredItem<Item> SHIFT_NEXT_TRAVELLER = ITEMS.register("next_traveller",
-            () -> new BaseItem(new Item.Properties()).useBasicModel().addToList(ShiftChassisAssembler.NEXT_CAR).addToList(DRIVE_TAB_ITEM));
+            () -> new BaseItem(new Item.Properties()).useBasicModel().addToList(DRIVE_TAB_ITEM));
 
     public static final DeferredItem<Item> SHIFT_NEXT_BUILDER = ITEMS.register("next_builder",
-            () -> new BaseItem(new Item.Properties()).useBasicModel().addToList(ShiftChassisAssembler.NEXT_CAR).addToList(DRIVE_TAB_ITEM));
+            () -> new BaseItem(new Item.Properties()).useBasicModel().addToList(DRIVE_TAB_ITEM));
 
 
     public static final DeferredItem<Item> SHIFT_HOLY_CHRISTMAS = ITEMS.register("holy_christmas",
@@ -745,7 +745,7 @@ public class DriveRiderItems {
                             player.getX(), player.getY() + 1,
                             player.getZ(), 100, 0, 0, 0, 1);
                 }
-            }.alsoChange2ndSlot(BASIC_TIRE.get()).isGlowing().addToList(DRIVE_TAB_ITEM).addToList(ShiftChassisAssembler.NEXT_BIKE, 10).useBasicModel());
+            }.alsoChange2ndSlot(BASIC_TIRE.get()).isGlowing().addToList(DRIVE_TAB_ITEM).useBasicModel());
 
     public static final DeferredItem<Item> SIGNAL_MAGARL = ITEMS.register("signal_magarl",
             () -> new RiderFormChangeItem(new Item.Properties(), "kourin_magarl_tire", "mach", "mach_driver_honoh_belt",
@@ -756,7 +756,7 @@ public class DriveRiderItems {
                             player.getX(), player.getY() + 1,
                             player.getZ(), 20, 0, 0, 0, 1);
                 }
-            }.changeSlot(2).addToList(ShiftChassisAssembler.NEXT_BIKE, 5).addToList(DRIVE_TAB_ITEM).useBasicModel());
+            }.changeSlot(2).addToList(DRIVE_TAB_ITEM).useBasicModel());
 
     public static final DeferredItem<Item> SIGNAL_KAKSARN = ITEMS.register("signal_kaksarn",
             () -> new RiderFormChangeItem(new Item.Properties(), "kourin_kaksarn_tire", "mach", "mach_driver_honoh_belt",
@@ -767,7 +767,7 @@ public class DriveRiderItems {
                             player.getX(), player.getY() + 1,
                             player.getZ(), 20, 0, 0, 0, 1);
                 }
-            }.changeSlot(2).addToList(DRIVE_TAB_ITEM).addToList(ShiftChassisAssembler.NEXT_BIKE, 5).useBasicModel());
+            }.changeSlot(2).addToList(DRIVE_TAB_ITEM).useBasicModel());
 
     public static final DeferredItem<Item> SIGNAL_TOMARLE = ITEMS.register("signal_tomarle",
             () -> new RiderFormChangeItem(new Item.Properties(), "kourin_tomarle_tire", "mach", "mach_driver_honoh_belt",
@@ -778,7 +778,7 @@ public class DriveRiderItems {
                             player.getX(), player.getY() + 1,
                             player.getZ(), 20, 0, 0, 0, 1);
                 }
-            }.changeSlot(2).addToList(DRIVE_TAB_ITEM).addToList(ShiftChassisAssembler.NEXT_BIKE, 5).useBasicModel());
+            }.changeSlot(2).addToList(DRIVE_TAB_ITEM).useBasicModel());
 
     public static final DeferredItem<Item> SIGNAL_KIKERN = ITEMS.register("signal_kikern",
             () -> new RiderFormChangeItem(new Item.Properties(), "kourin_kikern_tire", "mach", "mach_driver_honoh_belt",
@@ -789,7 +789,7 @@ public class DriveRiderItems {
                             player.getX(), player.getY() + 1,
                             player.getZ(), 20, 0, 0, 0, 1);
                 }
-            }.changeSlot(2).addToList(DRIVE_TAB_ITEM).addToList(ShiftChassisAssembler.NEXT_BIKE, 5).useBasicModel());
+            }.changeSlot(2).addToList(DRIVE_TAB_ITEM).useBasicModel());
 
     public static final DeferredItem<Item> SIGNAL_CHASER_MACH = ITEMS.register("signal_chaser_mach",
             () -> new RiderFormChangeItem(new Item.Properties(), "_chaser", "mach", "mach_driver_honoh_belt_chaser",
@@ -825,7 +825,7 @@ public class DriveRiderItems {
                             player.getZ(), 50, 0, 0, 0, 1);
                 }
             }.addAlternative(SIGNAL_CHASER_MACH.get()).isGlowing().alsoChange2ndSlot(BASIC_TIRE.get()).addToList(DRIVE_TAB_ITEM)
-                    .addToList(ShiftChassisAssembler.NEXT_BIKE, 3).useBasicModel());
+                    .useBasicModel());
 
     public static final DeferredItem<Item> SIGNAL_LEGEND_1 = ITEMS.register("signal_legend_1",
             () -> new BaseItem(new Item.Properties()).useBasicModel().addToList(DRIVE_TAB_ITEM));

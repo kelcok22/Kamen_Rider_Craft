@@ -1,0 +1,57 @@
+{
+	"type": "kamenridercraft:shift_chassis_assembler",
+	"primary_input": {
+		"item": "kamenridercraft:next_system_bike"
+	},
+	"outputs": [
+		{
+			"result": {
+				"count": 1,
+				"id": "kamenridercraft:deadheat_bike"
+			},
+			"weight": 5
+		},
+		{
+			"result": {
+				"count": 1,
+				"id": "kamenridercraft:signal_mach"
+			},
+			"weight": 15
+		},
+		{
+			"result": {
+				"count": 1,
+				"id": "kamenridercraft:signal_magarl"
+			},
+			"weight": 10
+		},
+		{
+			"result": {
+				"count": 1,
+				"id": "kamenridercraft:signal_kaksarn"
+			},
+			"weight": 10
+		},
+		{
+			"result": {
+				"count": 1,
+				"id": "kamenridercraft:signal_tomarle"
+			},
+			"weight": 10
+		},
+		{
+			"result": {
+				"count": 1,
+				"id": "kamenridercraft:signal_kikern"
+			},
+			"weight": 10
+		},
+		{
+			"result": {
+				"count": 1,
+				"id": "kamenridercraft:signal_chaser"
+			},
+			"weight": 2
+		}
+	]
+}

@@ -871,6 +871,7 @@ public class KamenRiderCraftCore {
             event.register(ModMenus.CELL_MEDAL_PROGRAMMER_GUI.get(), CellMedalProgrammerGuiScreen::new);
             event.register(ModMenus.GAME_CREATOR_GUI.get(), GameCreatorGuiScreen::new);
             event.register(ModMenus.ASTROSWITCH_PROGRAMMER_GUI.get(), AstroswitchProgrammerGuiScreen::new);
+            event.register(ModMenus.SHIFT_CHASSIS_ASSEMBLER_GUI.get(), ShiftChassisAssemblerGuiScreen::new);
             event.register(ModMenus.HIDEN_3D_PRINTER_GUI.get(), Hiden3dPrinterGuiScreen::new);
             event.register(ModMenus.ZAIA_3D_PRINTER_GUI.get(), Zaia3dPrinterGuiScreen::new);
             // event.register(ModMenus.ASTROSWITCH_RACK_GUI.get(), AstroswitchRackGuiScreen::new);

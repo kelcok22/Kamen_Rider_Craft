@@ -2,6 +2,7 @@ package com.kelco.kamenridercraft.blockentity;
 
 import com.kelco.kamenridercraft.KamenRiderCraftCore;
 import com.kelco.kamenridercraft.block.RiderBlocks;
+import com.kelco.kamenridercraft.block.machine.ShiftChassisAssembler;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.world.level.block.entity.BlockEntityType;
 import net.neoforged.bus.api.IEventBus;
@@ -46,6 +47,10 @@ public class ModBlockEntities {
     public static final Supplier<BlockEntityType<AstroswitchProgrammerEntity>> ASTROSWITCH_PROGRAMMER_BE =
             BLOCK_ENTITIES.register("astroswitch_programmer_be", () -> BlockEntityType.Builder.of(
                     AstroswitchProgrammerEntity::new, RiderBlocks.ASTROSWITCH_PROGRAMMER.get()).build(null));
+
+    public static final Supplier<BlockEntityType<ShiftChassisAssemblerEntity>> SHIFT_CHASSIS_ASSEMBLER_BE =
+            BLOCK_ENTITIES.register("shift_chassis_assembler_be", () -> BlockEntityType.Builder.of(
+                    ShiftChassisAssemblerEntity::new, RiderBlocks.SHIFT_CHASSIS_ASSEMBLER.get()).build(null));
 
     public static final Supplier<BlockEntityType<Hiden3dPrinterEntity>> HIDEN_3D_PRINTER_BE =
             BLOCK_ENTITIES.register("hiden_3d_printer_be", () -> BlockEntityType.Builder.of(

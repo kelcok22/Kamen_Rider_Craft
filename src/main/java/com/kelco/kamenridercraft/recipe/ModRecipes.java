@@ -151,6 +151,29 @@ public class ModRecipes {
                 }
             });
 
+    public static final DeferredHolder<RecipeSerializer<?>, RecipeSerializer<ShiftChassisAssemblerRecipe>> SHIFT_CHASSIS_ASSEMBLER_SERIALIZER =
+            SERIALIZERS.register("shift_chassis_assembler", () -> new RecipeSerializer<ShiftChassisAssemblerRecipe>() {
+                @Override
+                public com.mojang.serialization.@NotNull MapCodec<ShiftChassisAssemblerRecipe> codec() {
+                    return ShiftChassisAssemblerRecipe.CODEC;
+                }
+
+                @Override
+                public net.minecraft.network.codec.@NotNull StreamCodec<net.minecraft.network.RegistryFriendlyByteBuf,
+                        ShiftChassisAssemblerRecipe> streamCodec() {
+                    return ShiftChassisAssemblerRecipe.STREAM_CODEC;
+                }
+            });
+
+    public static final DeferredHolder<RecipeType<?>, RecipeType<ShiftChassisAssemblerRecipe>> SHIFT_CHASSIS_ASSEMBLER_TYPE =
+            TYPES.register("shift_chassis_assembler", () -> new RecipeType<>() {
+                @Override
+                public String toString() {
+                    return "shift_chassis_assembler";
+                }
+            });
+
+
 
     public static final DeferredHolder<RecipeSerializer<?>, RecipeSerializer<Hiden3dPrinterRecipe>> HIDEN_3D_PRINTER_SERIALIZER =
             SERIALIZERS.register("hiden_3d_printer", () -> new RecipeSerializer<Hiden3dPrinterRecipe>() {
