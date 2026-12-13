@@ -1579,7 +1579,7 @@ public class DecadeRiderItems {
                     ).setZeinItems("kamenridercraft:axcalibur").addToList(ZEIN_CARDS).addToList(DECADE_TAB_ITEM));
 
     public static final DeferredItem<Item> GAIM_KIWAMI_CARD = ITEMS.register("gaim_kiwami_card",
-            () -> ((ZeinCardItem) new ZeinCardItem(new Item.Properties().rarity(Rarity.RARE)).setSummonBelt(9).setSummonForm(4, 1))
+            () -> ((ZeinCardItem) new ZeinCardItem(new Item.Properties().rarity(Rarity.RARE)).setSummonBelt(9).setSummonForm(7, 1))
                     .setZeinEffects(
                             new MobEffectInstance(MobEffects.NIGHT_VISION, 9600, 0, true, true),
                             new MobEffectInstance(MobEffects.WATER_BREATHING, 9600, 0, true, true),
