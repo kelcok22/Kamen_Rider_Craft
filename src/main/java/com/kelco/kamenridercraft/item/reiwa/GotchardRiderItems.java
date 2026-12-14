@@ -86,6 +86,7 @@ public class GotchardRiderItems {
     public static List<Item> NEED_ITEM_OniCopter = new ArrayList<>();
     public static List<Item> NEED_ITEM_TriCatcher = new ArrayList<>();
     public static List<Item> NEED_ITEM_ZukyunLiger = new ArrayList<>();
+    public static List<Item> NEED_ITEM_KesuOrochi = new ArrayList<>();
 
     public static List<Item> NEED_ITEM_SushiHopper = new ArrayList<>();
 
@@ -762,8 +763,23 @@ public class GotchardRiderItems {
                     .addToList(ChemyRiserItem.allChemy).addToList(ChemyRiserItem.artifactChemy).addToList(GOTCHARD_TAB_ITEM));
 
     public static final DeferredItem<Item> KESUZO_RIDE_CHEMY_CARD = ITEMS.register("kesuzo_ride_chemy_card",
-            () -> new RiderFormChangeItem(new Item.Properties(), "", "", "").isGlowing().addToList(GOTCHARD_TAB_ITEM)
-                    .addToList(ChemyRiserItem.allChemy).addToList(ChemyRiserItem.artifactChemy).useBasicModel());
+            () -> new RideChemyCardItem(new Item.Properties(), "_kesu_orochi", "gotchard", "gotchardriver_belt",
+                    new MobEffectInstance(MobEffects.NIGHT_VISION, 400, 1, true, false)) {
+                public void transformationEffect(ItemStack itemstack, LivingEntity player) {
+                    super.transformationEffect(itemstack, player);
+                    ((ServerLevel) player.level()).sendParticles(ModParticles.WHITE_SPARK_PARTICLES.get(),
+                            player.getX(), player.getY() + 1,
+                            player.getZ(), 50, 0, 0, 0, 1);
+                    ((ServerLevel) player.level()).sendParticles(ModParticles.PINK_SPARK_PARTICLES.get(),
+                            player.getX(), player.getY() + 1,
+                            player.getZ(), 50, 0, 0, 0, 1);
+                    ((ServerLevel) player.level()).sendParticles(ModParticles.BLUE_SPARK_PARTICLES.get(),
+                            player.getX(), player.getY() + 1,
+                            player.getZ(), 100, 0, 0, 0, 1);
+                }
+            }.isGlowing()
+                    .addCompatibilityList(Gotchards).addNeedItemList(NEED_ITEM_KesuOrochi).addToList(NEED_ITEM_KesuOrochi)
+                    .addToList(ChemyRiserItem.allChemy).addToList(ChemyRiserItem.artifactChemy).addToList(GOTCHARD_TAB_ITEM));
 
     public static final DeferredItem<Item> MITEMIRROR_RIDE_CHEMY_CARD = ITEMS.register("mitemirror_ride_chemy_card",
             () -> new CopyChemyCardItem(new Item.Properties(), STAGVINE_RIDE_CHEMY_CARD.get()).addToList(NEED_ITEM_StagMirror).addToList(GOTCHARD_TAB_ITEM)
@@ -879,7 +895,7 @@ public class GotchardRiderItems {
                     .addToList(ChemyRiserItem.allChemy).addToList(ChemyRiserItem.occultChemy).useBasicModel());
 
     public static final DeferredItem<Item> JYAMATANOOROCHI_RIDE_CHEMY_CARD = ITEMS.register("jyamatanoorochi_ride_chemy_card",
-            () -> new CopyChemyCardItem(new Item.Properties(), GUTSSHOVEL_RIDE_CHEMY_CARD_V.get()).addToList(NEED_ITEM_OrochiShovel)
+            () -> new CopyChemyCardItem(new Item.Properties(), GUTSSHOVEL_RIDE_CHEMY_CARD_V.get()).addToList(NEED_ITEM_OrochiShovel).addToList(NEED_ITEM_KesuOrochi)
                     .addToList(ChemyRiserItem.allChemy).addToList(ChemyRiserItem.occultChemy).addToList(GOTCHARD_TAB_ITEM).useBasicModel());
 
     public static final DeferredItem<Item> NINETAIL_RIDE_CHEMY_CARD = ITEMS.register("ninetail_ride_chemy_card",
