@@ -31,6 +31,22 @@
 			"entries": [
 				{
 					"type": "minecraft:item",
+					"name": "kamenridercraft:lychee_lockseed"
+				}
+			],
+			"functions": [],
+			"conditions": [
+				{
+					"condition": "minecraft:random_chance",
+					"chance": 0.5
+				}
+			]
+		},
+		{
+			"rolls": 1,
+			"entries": [
+				{
+					"type": "minecraft:item",
 					"name": "kamenridercraft:guronbaryamu"
 				}
 			],
