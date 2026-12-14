@@ -1,4 +1,4 @@
-// 1.21.1	2026-12-11T23:53:46.7668393	Item Models: kamenridercraft
+// 1.21.1	2026-12-14T13:15:14.8797957	Item Models: kamenridercraft
 1568c82cfc9ae3d6f035455e62c5e7a91960999b assets/kamenridercraft/models/item/accel_memory_bike.json
 9a45b56d01503e3df8042d31b1b262e7ea0027fc assets/kamenridercraft/models/item/advance_capsem.json
 ee7958c4e7c26d0f6dfbe8b5cce32000810ea502 assets/kamenridercraft/models/item/agent_capsem.json
@@ -164,6 +164,7 @@ a378d0bb30b37b4ad33c3c9ae236d872d89873a2 assets/kamenridercraft/models/item/cobr
 318fee82f5ae678fe641aafd53d86f2301dbd827 assets/kamenridercraft/models/item/code_somnia_capsem.json
 4d1baac3e16004959a3c5fe100c44e268ffb4ba7 assets/kamenridercraft/models/item/coffee.json
 78198f20d9d7b7aab8c7d82954077ba2f82427d7 assets/kamenridercraft/models/item/colorful_commercial.json
+3f3aea3c058a8edd13eee755d275bf3d0dcec6cf assets/kamenridercraft/models/item/commandoroid_belt_core.json
 951df5ff79070cbce8122dda8ef9684754994874 assets/kamenridercraft/models/item/corn_snack.json
 052f1e707b239445030cc60b84f42895b0d20143 assets/kamenridercraft/models/item/crepuna_gochizo.json
 b8fab8cffd119ecbba0ba9aaa8e8333deb7a3f0e assets/kamenridercraft/models/item/crosshopper_ride_chemy_card.json
@@ -586,6 +587,8 @@ ce2cddb9b3101be65f33625f54e5f31c141f3c4c assets/kamenridercraft/models/item/my_t
 c11ca5c26ff495b0d6e74a9eb7f4a575c965f576 assets/kamenridercraft/models/item/my_th_driver_slash_on.json
 cca1453fb32a74f4644c9a51ddd42633a087d025 assets/kamenridercraft/models/item/my_th_head.json
 f82f8bba43ec4de0cc4fbc6c15ede5e4030fe335 assets/kamenridercraft/models/item/my_th_legs.json
+3753c8573f1c63f5a031458af14afa9f59fc3750 assets/kamenridercraft/models/item/my_th_seed_x_eggs_charadeco.json
+646b9f4bfb6a6eaa5887920c5e2d55c63ef244ba assets/kamenridercraft/models/item/my_th_seed_x_eggs_christmas.json
 66e0b59086a8a8ad5b780749e2d7304581db6695 assets/kamenridercraft/models/item/my_th_troso.json
 2c7f94027fb541a477a3ef54b9d84ee53dac64a0 assets/kamenridercraft/models/item/nammonite_ride_chemy_card.json
 744fc6ff3cbf4a3dbe17f0ee58d069410fccd57f assets/kamenridercraft/models/item/nasty_vent.json

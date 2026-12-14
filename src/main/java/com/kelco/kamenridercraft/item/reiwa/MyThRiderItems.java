@@ -509,6 +509,11 @@ public class MyThRiderItems {
                 }
             }.isGlowing().IsBeltGlowing().changeBeltModel("geo/belts/zeztz_riderbelt.geo.json").hasCape().setModifiedPosition("big_shoes.modifier").setModifiedPositionLayer("position_1").useBasicModel().addToList(MY_TH_TAB_ITEM));
 
+    public static final DeferredItem<Item> MY_TH_SEED_X_EGGS_CHRISTMAS = ITEMS.register("my_th_seed_x_eggs_christmas",
+            () -> new BaseItem(new Item.Properties()).useBasicModel().addToList(MY_TH_TAB_ITEM));
+
+    public static final DeferredItem<Item> MY_TH_SEED_X_EGGS_CHARADECO = ITEMS.register("my_th_seed_x_eggs_charadeco",
+            () -> new BaseItem(new Item.Properties()).useBasicModel().addToList(MY_TH_TAB_ITEM));
 
     public static final DeferredItem<Item> ZEZTZ_RIDE_X_EGGS = ITEMS.register("zeztz_ride_x_eggs",
             () -> new BaseItem(new Item.Properties()).useBasicModel().addToList(MY_TH_TAB_ITEM));
