@@ -83,7 +83,7 @@ public class GavvRiderItems {
 							player.getX(), player.getY()+1,
 							player.getZ(), 34, 0, 0, 0, 1);
 				}
-			}.isGlowing().addToList(GUMMY,3).addToList(GAVV_TAB_ITEM));
+			}.isGlowing().changeBeltModel("geo/belts/gavv_belt.geo.json").addToList(GUMMY,3).addToList(GAVV_TAB_ITEM));
 
 	public static final DeferredItem<Item> POPPINGUMMY_GOCHIZO_PEACH = ITEMS.register("poppingummy_gochizo_peach",
 			() -> new RiderFormChangeItem(new Item.Properties(),"_peach","do_not_work","valenbuckle_belt")
@@ -135,7 +135,7 @@ public class GavvRiderItems {
 							player.getX(), player.getY()+1,
 							player.getZ(), 34, 0, 0, 0, 1);
 				}
-			}.isGlowing().addAlternative(KICKINGUMMY_PUNCHINGUMMY_GOCHIZO_VALEN.get()).addNeedItemList(NEED_ITEM_KICKIN_PUNCHIN).setModelName("poppingummy_gochizo").useBasicModel());
+			}.isGlowing().changeBeltModel("geo/belts/gavv_belt.geo.json").addAlternative(KICKINGUMMY_PUNCHINGUMMY_GOCHIZO_VALEN.get()).addNeedItemList(NEED_ITEM_KICKIN_PUNCHIN).setModelName("poppingummy_gochizo").useBasicModel());
 
 
 	public static final DeferredItem<Item> PUNCHINGUMMY_GOCHIZO_VALEN = ITEMS.register("punchingummy_gochizo_valen",
@@ -170,7 +170,7 @@ public class GavvRiderItems {
 							player.getX(), player.getY()+1,
 							player.getZ(), 34, 0, 0, 0, 1);
 				}
-			}.isGlowing().addAlternative(PUNCHINGUMMY_GOCHIZO_VALEN.get()).addShiftForm(KICKINGUMMY_PUNCHINGUMMY_GOCHIZO.get())
+			}.isGlowing().changeBeltModel("geo/belts/gavv_belt.geo.json").addAlternative(PUNCHINGUMMY_GOCHIZO_VALEN.get()).addShiftForm(KICKINGUMMY_PUNCHINGUMMY_GOCHIZO.get())
 					.addToList(NEED_ITEM_KICKIN_PUNCHIN).addToList(GUMMY,1).addToList(GAVV_TAB_ITEM));
 
 	public static final DeferredItem<Item> KICKINGUMMY_GOCHIZO_VALEN = ITEMS.register("kickingummy_gochizo_valen",
@@ -205,11 +205,11 @@ public class GavvRiderItems {
 							player.getX(), player.getY()+1,
 							player.getZ(), 34, 0, 0, 0, 1);
 				}
-			}.isGlowing().addAlternative(KICKINGUMMY_GOCHIZO_VALEN.get()).addShiftForm(KICKINGUMMY_PUNCHINGUMMY_GOCHIZO.get()).addToList(NEED_ITEM_KICKIN_PUNCHIN)
+			}.isGlowing().changeBeltModel("geo/belts/gavv_belt.geo.json").addAlternative(KICKINGUMMY_GOCHIZO_VALEN.get()).addShiftForm(KICKINGUMMY_PUNCHINGUMMY_GOCHIZO.get()).addToList(NEED_ITEM_KICKIN_PUNCHIN)
 					.addToList(GUMMY,1).addToList(GAVV_TAB_ITEM));
 
 	public static final DeferredItem<Item> FISHINGGUMMY_GOCHIZO = ITEMS.register("tsurigummy_gochizo",
-			() -> new RiderFormChangeItem(new Item.Properties(),"_fishingummy","gavv","henshin_belt_gavv_belt",
+			() -> new RiderFormChangeItem(new Item.Properties(),"_fishingummy","gavv","henshin_belt_gavv_belt_fishingummy",
 					new MobEffectInstance(MobEffects.MOVEMENT_SPEED, 40, 0,true,false)
 					,new MobEffectInstance(MobEffects.JUMP, 40, 1,true,false)){
 				public void transformationEffect(ItemStack itemstack, LivingEntity player) {
@@ -224,7 +224,7 @@ public class GavvRiderItems {
 							player.getX(), player.getY()+1,
 							player.getZ(), 34, 0, 0, 0, 1);
 				}
-			}.setSlotOneAbility("fish", 1).isGlowing().addToList(GUMMY,1).useBasicModel().addToList(GAVV_TAB_ITEM));
+			}.setSlotOneAbility("fish", 1).isGlowing().changeBeltModel("geo/belts/gavv_belt.geo.json").addToList(GUMMY,1).useBasicModel().addToList(GAVV_TAB_ITEM));
 
 	public static final DeferredItem<Item> ZAKUZAKUCHIPS_GOCHIZO = ITEMS.register("zakuzakuchips_gochizo",
 			() -> new RiderFormChangeItem(new Item.Properties(),"_zakuzaku_chips","gavv","henshin_belt_gavv_belt_zakuzaku",
@@ -236,7 +236,7 @@ public class GavvRiderItems {
 							player.getX(), player.getY()+1,
 							player.getZ(), 40, 0, 0, 0, 1);
 				}
-			}.isGlowing().addToList(SNACK,5).addToList(GAVV_TAB_ITEM));
+			}.isGlowing().changeBeltModel("geo/belts/gavv_belt.geo.json").addToList(SNACK,5).addToList(GAVV_TAB_ITEM));
 
 	public static final DeferredItem<Item> ZAKUZAKUCHIPS_GOCHIZO_GARLIC = ITEMS.register("zakuzakuchips_gochizo_garlic",
 			() -> new RiderFormChangeItem(new Item.Properties(),"_garlic","do_not_work","valenbuckle_belt")
@@ -260,7 +260,7 @@ public class GavvRiderItems {
 							player.getX(), player.getY()+1,
 							player.getZ(), 30, 0, 0, 0, 0.2);
 				}
-			}.isGlowing().addToList(SNACK,3).addToList(GAVV_TAB_ITEM));
+			}.isGlowing().changeBeltModel("geo/belts/gavv_belt.geo.json").addToList(SNACK,3).addToList(GAVV_TAB_ITEM));
 
 	public static final DeferredItem<Item> FUWAMALLOW_GOCHIZO = ITEMS.register("fuwamallow_gochizo",
 			() -> new RiderFormChangeItem(new Item.Properties(),"_fuwamallow","gavv","henshin_belt_gavv_belt_fuwamallow",
@@ -272,7 +272,7 @@ public class GavvRiderItems {
 							player.getX(), player.getY()+1,
 							player.getZ(), 40, 0, 0, 0, 1);
 				}
-			}.isGlowing().addToList(MARSHMALLOW,5).addToList(GAVV_TAB_ITEM));
+			}.isGlowing().changeBeltModel("geo/belts/gavv_belt.geo.json").addToList(MARSHMALLOW,5).addToList(GAVV_TAB_ITEM));
 
 	public static final DeferredItem<Item> FUWAMALLOW_GOCHIZO_LEMON = ITEMS.register("fuwamallow_gochizo_lemon",
 			() -> new RiderFormChangeItem(new Item.Properties(),"_lemon","do_not_work","valenbuckle_belt")
@@ -300,7 +300,7 @@ public class GavvRiderItems {
 							player.getX(), player.getY()+1,
 							player.getZ(), 40, 0, 0, 0, 1);
 				}
-			}.isGlowing().addToList(CHOCO,9).addToList(GAVV_TAB_ITEM));
+			}.isGlowing().changeBeltModel("geo/belts/gavv_belt.geo.json").addToList(CHOCO,9).addToList(GAVV_TAB_ITEM));
 
 	public static final DeferredItem<Item> CHOCODAN_GOCHIZO_STRAWBERRY  = ITEMS.register("chocodan_gochizo_strawberry",
 			() -> new RiderFormChangeItem(new Item.Properties(),"_strawberry","do_not_work","valenbuckle_belt")
@@ -309,6 +309,21 @@ public class GavvRiderItems {
 	public static final DeferredItem<Item> CHOCODAN_GOCHIZO_MATCHA  = ITEMS.register("chocodan_gochizo_matcha",
 			() -> new RiderFormChangeItem(new Item.Properties(),"_matcha","do_not_work","valenbuckle_belt")
 					.useBasicModel().addToList(CHOCO).addToList(GAVV_TAB_ITEM));
+
+	public static final DeferredItem<Item> CHOCODON_GOCHIZO_GAVV = ITEMS.register("chocodon_gochizo_gavv",
+			() -> new RiderFormChangeItem(new Item.Properties(),"_chocodan","gavv","henshin_belt_gavv_belt_chocodon",
+					new MobEffectInstance(MobEffects.MOVEMENT_SPEED, 40, 0,true,false)
+					,new MobEffectInstance(EffectCore.SHOT_BOOST, 40, 0,true,false)){
+				public void transformationEffect(ItemStack itemstack, LivingEntity player) {
+					super.transformationEffect(itemstack, player);
+					((ServerLevel) player.level()).sendParticles(ModParticles.CHOCO_PARTICLES.get(),
+							player.getX(), player.getY()+1,
+							player.getZ(), 40, 0, 0, 0, 1);
+					((ServerLevel) player.level()).sendParticles(ModParticles.GREY_SPARK_PARTICLES.get(),
+							player.getX(), player.getY()+1,
+							player.getZ(), 40, 0, 0, 0, 1);
+				}
+			}.isGlowing().changeBeltModel("geo/belts/gavv_belt.geo.json"));
 
 	public static final DeferredItem<Item> CHOCODON_GOCHIZO = ITEMS.register("chocodon_gochizo",
 			() -> new RiderFormChangeItem(new Item.Properties(),"","valen","valenbuckle_belt",
@@ -323,7 +338,7 @@ public class GavvRiderItems {
 							player.getX(), player.getY()+1,
 							player.getZ(), 40, 0, 0, 0, 1);
 				}
-			}.isGlowing().addToList(CHOCO,9).addToList(GAVV_TAB_ITEM));
+			}.isGlowing().addAlternative(CHOCODON_GOCHIZO_GAVV.get()).addToList(CHOCO,9).addToList(GAVV_TAB_ITEM));
 
 	public static final DeferredItem<Item> CHOCOLD_GOCHIZO = ITEMS.register("chocold_gochizo",
 			() -> new RiderFormChangeItem(new Item.Properties().rarity(Rarity.UNCOMMON),"_chocold","valen","valenbuckle_belt",
@@ -394,7 +409,7 @@ public class GavvRiderItems {
 							player.getX(), player.getY() + 2,
 							player.getZ(), 20, 0, 0, 0, 1);
 				}
-			}.isGlowing().addAlternative(GURUCAN_GOCHIZO_VALEN.get()).addToList(CANDY,5).addToList(GAVV_TAB_ITEM));
+			}.isGlowing().changeBeltModel("geo/belts/gavv_belt.geo.json").addAlternative(GURUCAN_GOCHIZO_VALEN.get()).addToList(CANDY,5).addToList(GAVV_TAB_ITEM));
 
 	public static final DeferredItem<Item> GURUCAN_GOCHIZO_MILK  = ITEMS.register("gurucan_gochizo_matcha_milk",
 			() -> new RiderFormChangeItem(new Item.Properties(),"_matcha milk","do_not_work","valenbuckle_belt")
@@ -429,7 +444,7 @@ public class GavvRiderItems {
 							player.getX(), player.getY() + 2,
 							player.getZ(), 20, 0, 0, 0, 1);
 				}
-			}.setSlotOneAbility("cannon", 1).isGlowing().addToList(CANDY,3).addToList(GAVV_TAB_ITEM));
+			}.setSlotOneAbility("cannon", 1).isGlowing().changeBeltModel("geo/belts/gavv_belt.geo.json").addToList(CANDY,3).addToList(GAVV_TAB_ITEM));
 
 	public static final DeferredItem<Item> PARTEA_GOCHIZO = ITEMS.register("partea_gochizo",
 			() -> new RiderFormChangeItem(new Item.Properties(),"_partea","gavv","henshin_belt_gavv_belt_partea",
@@ -441,7 +456,7 @@ public class GavvRiderItems {
 							player.getX(), player.getY()+1,
 							player.getZ(), 100, 0, 0, 0, 1);
 				}
-			}.isGlowing().useBasicModel().addToList(GAVV_TAB_ITEM));
+			}.isGlowing().changeBeltModel("geo/belts/gavv_belt.geo.json").useBasicModel().addToList(GAVV_TAB_ITEM));
 
 	public static final DeferredItem<Item> KINCHOCO_GOCHIZO = ITEMS.register("kinchoco_gochizo",
 			() -> new RiderFormChangeItem(new Item.Properties(),"_kinchoco","gavv","henshin_belt_gavv_belt_kinchoco",
@@ -453,7 +468,7 @@ public class GavvRiderItems {
 							player.getX(), player.getY()+1,
 							player.getZ(), 100, 0, 0, 0, 1);
 				}
-			}.isGlowing().useBasicModel().addToList(GAVV_TAB_ITEM));
+			}.isGlowing().changeBeltModel("geo/belts/gavv_belt.geo.json").useBasicModel().addToList(GAVV_TAB_ITEM));
 
 	public static final DeferredItem<Item> UIROU_GOCHIZO = ITEMS.register("uirou_gochizo",
 			() -> new RiderFormChangeItem(new Item.Properties(),"_uirou","gavv","henshin_belt_gavv_belt_uirou",
@@ -465,7 +480,7 @@ public class GavvRiderItems {
 							player.getX(), player.getY()+1,
 							player.getZ(), 100, 0, 0, 0, 1);
 				}
-			}.isGlowing().changeModel("gavv.geo.json").useBasicModel().addToList(GAVV_TAB_ITEM));
+			}.isGlowing().changeBeltModel("geo/belts/gavv_belt.geo.json").changeModel("gavv.geo.json").useBasicModel().addToList(GAVV_TAB_ITEM));
 
 	public static final DeferredItem<Item> MENSEN_GOCHIZO = ITEMS.register("mensen_gochizo",
 			() -> new RiderFormChangeItem(new Item.Properties(),"_mensen","gavv","henshin_belt_gavv_belt_mensen",
@@ -477,7 +492,7 @@ public class GavvRiderItems {
 							player.getX(), player.getY()+1,
 							player.getZ(), 100, 0, 0, 0, 1);
 				}
-			}.isGlowing().changeModel("gavv.geo.json").useBasicModel().addToList(GAVV_TAB_ITEM));
+			}.isGlowing().changeBeltModel("geo/belts/gavv_belt.geo.json").changeModel("gavv.geo.json").useBasicModel().addToList(GAVV_TAB_ITEM));
 
 	public static final DeferredItem<Item> TAKOSEN_GOCHIZO = ITEMS.register("takosen_gochizo",
 			() -> new RiderFormChangeItem(new Item.Properties(),"_takosen","gavv","henshin_belt_gavv_belt_takosen",
@@ -489,7 +504,7 @@ public class GavvRiderItems {
 							player.getX(), player.getY()+1,
 							player.getZ(), 100, 0, 0, 0, 1);
 				}
-			}.isGlowing().useBasicModel().addToList(GAVV_TAB_ITEM));
+			}.isGlowing().changeBeltModel("geo/belts/gavv_belt.geo.json").useBasicModel().addToList(GAVV_TAB_ITEM));
 
 	public static final DeferredItem<Item> NINGYO_GOCHIZO = ITEMS.register("ningyo_gochizo",
 			() -> new RiderFormChangeItem(new Item.Properties(),"_ningyo","gavv","henshin_belt_gavv_belt_ningyo",
@@ -501,7 +516,7 @@ public class GavvRiderItems {
 							player.getX(), player.getY()+1,
 							player.getZ(), 100, 0, 0, 0, 1);
 				}
-			}.isGlowing().changeModel("gavv.geo.json").useBasicModel().addToList(GAVV_TAB_ITEM));
+			}.isGlowing().changeBeltModel("geo/belts/gavv_belt.geo.json").changeModel("gavv.geo.json").useBasicModel().addToList(GAVV_TAB_ITEM));
 
 	public static final DeferredItem<Item> BUSHEL_GOCHIZO = ITEMS.register("bushel_gochizo",
 			() -> new RiderFormChangeItem(new Item.Properties(),"_bushel","valen","henshin_belt_gavv_belt_bushel",
@@ -514,7 +529,7 @@ public class GavvRiderItems {
 							player.getX(), player.getY()+1,
 							player.getZ(), 100, 0, 0, 0, 1);
 				}
-			}.isGlowing().addToList(CAKE,5).addToList(GAVV_TAB_ITEM));
+			}.isGlowing().changeBeltModel("geo/belts/gavv_belt.geo.json").addToList(CAKE,5).addToList(GAVV_TAB_ITEM));
 
 	public static final DeferredItem<Item> KUNGFU_RAMEN_GOCHIZO = ITEMS.register("kungfu_ramen_gochizo",
 			() -> new RiderFormChangeItem(new Item.Properties(),"_shieldsnack","gavv","henshin_belt_gavv_belt_shieldsnack",
@@ -526,7 +541,7 @@ public class GavvRiderItems {
 							player.getX(), player.getY()+1,
 							player.getZ(), 40, 0, 0, 0, 1);
 				}
-			}.isGlowing().useBasicModel().addToList(SNACK,2).addToList(GAVV_TAB_ITEM));
+			}.isGlowing().changeBeltModel("geo/belts/gavv_belt.geo.json").useBasicModel().addToList(SNACK,2).addToList(GAVV_TAB_ITEM));
 
 	public static final DeferredItem<Item> CHOCO_TREASURE_GOCHIZO = ITEMS.register("choco_treasure_gochizo",
 			() -> new RiderFormChangeItem(new Item.Properties(),"_shieldsnack","gavv","henshin_belt_gavv_belt_choco_treasure",
@@ -542,7 +557,7 @@ public class GavvRiderItems {
 							player.getX(), player.getY()+1,
 							player.getZ(), 40, 0, 0, 0, 1);
 				}
-			}.isGlowing().addNeedForm(KUNGFU_RAMEN_GOCHIZO.get()).useBasicModel().addToList(CHOCO,3).addToList(GAVV_TAB_ITEM));
+			}.isGlowing().changeBeltModel("geo/belts/gavv_belt.geo.json").addNeedForm(KUNGFU_RAMEN_GOCHIZO.get()).useBasicModel().addToList(CHOCO,3).addToList(GAVV_TAB_ITEM));
 
 	public static final DeferredItem<Item> UMAIBO_GOCHIZO = ITEMS.register("umaibo_gochizo",
 			() -> new RiderFormChangeItem(new Item.Properties(),"_shot_snack","gavv","henshin_belt_gavv_belt_shot_snack",
@@ -554,7 +569,7 @@ public class GavvRiderItems {
 							player.getX(), player.getY()+1,
 							player.getZ(), 40, 0, 0, 0, 1);
 				}
-			}.isGlowing().hasCape().useBasicModel().addToList(CORN,3).addToList(GAVV_TAB_ITEM));
+			}.isGlowing().changeBeltModel("geo/belts/gavv_belt.geo.json").hasCape().useBasicModel().addToList(CORN,3).addToList(GAVV_TAB_ITEM));
 
 	public static final DeferredItem<Item> CAKING_GOCHIZO = ITEMS.register("caking_gochizo",
 			() -> new RiderFormChangeItem(new Item.Properties().rarity(Rarity.UNCOMMON),"_caking","gavv","henshin_belt_gavv_belt_caking",
@@ -571,7 +586,7 @@ public class GavvRiderItems {
 							player.getX(), player.getY()+1,
 							player.getZ(), 10, 0, 0, 0, 1);
 				}
-			}.isGlowing().hasCape().addToList(CAKE,1).addToList(GAVV_TAB_ITEM));
+			}.isGlowing().changeBeltModel("geo/belts/gavv_belt.geo.json").hasCape().addToList(CAKE,1).addToList(GAVV_TAB_ITEM));
 
 	public static final DeferredItem<Item> BLIZZARDSORBEI_GOCHIZO = ITEMS.register("blizzardsorbei_gochizo",
 			() -> new BlizzardsorbeiItem(new Item.Properties().rarity(Rarity.UNCOMMON),"_blizzardsorbet","gavv","henshin_belt_gavv_belt_blizzardsorbet",
@@ -588,7 +603,7 @@ public class GavvRiderItems {
 							player.getX(), player.getY()+1,
 							player.getZ(), 40, 0, 0, 0, 1);
 				}
-			}.isGlowing().addToList(ICE_CREAM,1).addToList(GAVV_TAB_ITEM));
+			}.isGlowing().changeBeltModel("geo/belts/gavv_belt.geo.json").addToList(ICE_CREAM,1).addToList(GAVV_TAB_ITEM));
 
 	public static final DeferredItem<Item> GOCHIPOD_MASTER = ITEMS.register("gochipod_master",
 			() -> new RiderFormChangeItem(new Item.Properties(),"_master","gavv","henshin_belt_gavv_belt_master",
@@ -602,8 +617,7 @@ public class GavvRiderItems {
 							player.getX(), player.getY()+1,
 							player.getZ(), 300, 0, 0, 0, 1);
 				}
-			}.isGlowing().useBasicModel().setModelName("gochipod"));
-
+			}.isGlowing().changeBeltModel("geo/belts/gavv_belt.geo.json").useBasicModel().setModelName("gochipod"));
 
 	public static final DeferredItem<Item> GOCHIPOD = ITEMS.register("gochipod",
 			() -> new RiderFormChangeItem(new Item.Properties().rarity(Rarity.RARE),"_over","gavv","henshin_belt_gavv_belt_over",
@@ -621,7 +635,7 @@ public class GavvRiderItems {
 							player.getZ(), 300, 0, 0, 0, 1);
 
 				}
-			}.isGlowing().addSwitchForm(GOCHIPOD_MASTER.get()).addToList(GAVV_TAB_ITEM));
+			}.isGlowing().changeBeltModel("geo/belts/gavv_belt.geo.json").addSwitchForm(GOCHIPOD_MASTER.get()).addToList(GAVV_TAB_ITEM));
 
 	public static final DeferredItem<Item> GOCHIPOD_EMPTY = ITEMS.register("gochipod_empty",
 			() -> new GochipodItem(new Item.Properties())
@@ -629,7 +643,7 @@ public class GavvRiderItems {
 
 
 
-	public static final DeferredItem<Item> AMAZINGGUMMY = ITEMS.register("amazingummy_gochizo",
+	public static final DeferredItem<Item> AMAZINGUMMY_GOCHIZO = ITEMS.register("amazingummy_gochizo",
 			() -> new RiderFormChangeItem(new Item.Properties().rarity(Rarity.RARE),"_amazingummy","gavv","henshin_belt_gavv_belt_amazingummy",
 					new MobEffectInstance(EffectCore.PUNCH, 40, 5,true,false),
 					new MobEffectInstance(EffectCore.FIRE_PUNCH, 40, 0,true,false),
@@ -643,7 +657,7 @@ public class GavvRiderItems {
 							player.getX(), player.getY()+1,
 							player.getZ(), 300, 0, 0, 0, 0.2);
 				}
-			}.isGlowing().useBasicModel().addToList(GAVV_TAB_ITEM));
+			}.isGlowing().changeBeltModel("geo/belts/gavv_belt.geo.json").useBasicModel().addToList(GAVV_TAB_ITEM));
 
 	public static final DeferredItem<Item> HEXENHEIM_GOCHIZO = ITEMS.register("hexenheim_gochizo",
 			() -> new RiderFormChangeItem(new Item.Properties().rarity(Rarity.RARE),"_hexenheim","gavv","henshin_belt_gavv_belt_hexenheim",
@@ -684,7 +698,7 @@ public class GavvRiderItems {
 							player.getX(), player.getY()+1,
 							player.getZ(), 34, 0, 0, 0, 1);
 				}
-			}.isGlowing().addToList(GAVV_TAB_ITEM).useBasicModel());
+			}.isGlowing().changeBeltModel("geo/belts/gavv_belt.geo.json").addToList(GAVV_TAB_ITEM).useBasicModel());
 
 	public static final DeferredItem<Item> UEHOUSE_GOCHIZO = ITEMS.register("uehouse_gochizo",
 			() -> new RiderFormChangeItem(new Item.Properties(),"","do_not_work","vrastumgear_belt")
@@ -1082,8 +1096,8 @@ public class GavvRiderItems {
 			() -> new RiderFormChangeItem(new Item.Properties(),"_tirolchocolate","do_not_work","valenbuckle_belt")
 					.addToList(CHOCO,1).addToList(GAVV_TAB_ITEM).useBasicModel());
 
-	public static final DeferredItem<Item> TIROLCHOCOLATE_GOCHIZO_VARIETY = ITEMS.register("tirolchocolate_gochizo_variety",
-			() -> new RiderFormChangeItem(new Item.Properties(),"_tirolchocolate","valen","henshin_belt_gavv_belt_chocodan",
+	public static final DeferredItem<Item> TIROLCHOCOLATE_GOCHIZO_VARIETY_VALEN = ITEMS.register("tirolchocolate_gochizo_variety_valen",
+			() -> new RiderFormChangeItem(new Item.Properties(),"_tirolchocolate","valen","valenbuckle_belt",
 					new MobEffectInstance(MobEffects.MOVEMENT_SPEED, 40, 0,true,false)
 					,new MobEffectInstance(EffectCore.SHOT_BOOST, 40, 0,true,false)){
 				public void transformationEffect(ItemStack itemstack, LivingEntity player) {
@@ -1092,7 +1106,19 @@ public class GavvRiderItems {
 							player.getX(), player.getY()+1,
 							player.getZ(), 40, 0, 0, 0, 1);
 				}
-			}.isGlowing().addToList(CHOCO,2).addToList(GAVV_TAB_ITEM).useBasicModel());
+			}.isGlowing());
+
+	public static final DeferredItem<Item> TIROLCHOCOLATE_GOCHIZO_VARIETY = ITEMS.register("tirolchocolate_gochizo_variety",
+			() -> new RiderFormChangeItem(new Item.Properties(),"_tirolchocolate","gavv","henshin_belt_gavv_belt_tirolchocolate",
+					new MobEffectInstance(MobEffects.MOVEMENT_SPEED, 40, 0,true,false)
+					,new MobEffectInstance(EffectCore.SHOT_BOOST, 40, 0,true,false)){
+				public void transformationEffect(ItemStack itemstack, LivingEntity player) {
+					super.transformationEffect(itemstack, player);
+					((ServerLevel) player.level()).sendParticles(ModParticles.CHOCO_PARTICLES.get(),
+							player.getX(), player.getY()+1,
+							player.getZ(), 40, 0, 0, 0, 1);
+				}
+			}.isGlowing().addAlternative(TIROLCHOCOLATE_GOCHIZO_VARIETY_VALEN.get()).changeBeltModel("geo/belts/gavv_belt.geo.json").addToList(CHOCO,2).addToList(GAVV_TAB_ITEM).useBasicModel());
 
 	public static final DeferredItem<Item> STRAWBERRYJELLYTIROL_GOCHIZO = ITEMS.register("strawberryjellytirol_gochizo",
 			() -> new RiderFormChangeItem(new Item.Properties(),"_strawberryjellytirol","do_not_work","valenbuckle_belt")
@@ -1168,7 +1194,7 @@ public class GavvRiderItems {
 							player.getX(), player.getY()+1,
 							player.getZ(), 40, 0, 0, 0, 1);
 				}
-			}.isGlowing().addToList(CHOCO,3).addToList(GAVV_TAB_ITEM));
+			}.isGlowing().changeBeltModel("geo/belts/gavv_belt.geo.json").addToList(CHOCO,3).addToList(GAVV_TAB_ITEM));
 
 	public static final DeferredItem<Item> CHARAPAKI_GOCHIZO_SPECIAL = ITEMS.register("charapaki_gochizo_special",
 			() -> new RiderFormChangeItem(new Item.Properties(),"_charapaki","gavv","henshin_belt_gavv_belt_charapaki_special",
@@ -1180,7 +1206,7 @@ public class GavvRiderItems {
 							player.getX(), player.getY()+1,
 							player.getZ(), 40, 0, 0, 0, 1);
 				}
-			}.isGlowing().addToList(CHOCO,3).addToList(GAVV_TAB_ITEM));
+			}.isGlowing().changeBeltModel("geo/belts/gavv_belt.geo.json").addToList(CHOCO,3).addToList(GAVV_TAB_ITEM));
 
 	public static final DeferredItem<Item> OPE_DUMMY_GOCHIZO = ITEMS.register("ope_dummy_gochizo",
 			() -> new RiderFormChangeItem(new Item.Properties(),"","do_not_work","henshin_belt_gavv_belt")
@@ -1424,7 +1450,7 @@ public class GavvRiderItems {
 							player.getX(), player.getY()+1,
 							player.getZ(), 10, 0, 0, 0, 1);
 				}
-			}.isGlowing().addToList(SENTAI).addToList(GAVV_TAB_ITEM));
+			}.isGlowing().changeBeltModel("geo/belts/gavv_belt.geo.json").addToList(SENTAI).addToList(GAVV_TAB_ITEM));
 
 	public static final DeferredItem<Item> JEEB_MIMIC_KEY = ITEMS.register("jeeb_mimic_key",
 			() -> new RiderFormChangeItem(new Item.Properties(),"","jeeb","blank",
