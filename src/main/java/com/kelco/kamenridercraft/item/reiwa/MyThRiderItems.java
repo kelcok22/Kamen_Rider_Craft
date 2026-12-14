@@ -26,14 +26,19 @@ import net.neoforged.bus.api.IEventBus;
 import net.neoforged.neoforge.registries.DeferredItem;
 import net.neoforged.neoforge.registries.DeferredRegister;
 
+import java.util.ArrayList;
 import java.util.List;
 
 import static com.kelco.kamenridercraft.item.KRCCreativeTabs.MY_TH_TAB_ITEM;
 import static com.kelco.kamenridercraft.item.base_items.NewBaseBlasterItem.BlasterPreset.BLASTER;
 import static com.kelco.kamenridercraft.item.base_items.NewBaseBlasterItem.BlasterPreset.BURST_BLASTER;
 
+
+
 public class MyThRiderItems {
     public static final DeferredRegister.Items ITEMS = DeferredRegister.createItems(KamenRiderCraftCore.MOD_ID);
+
+    public static List<Item> NEED_ITEM_DRAGON_RISING= new ArrayList<>();
 
     public static final DeferredItem<Item> HAMMER_BORN_BUCKLE = ITEMS.register("hammer_born_buckle",
             () -> new BaseItem(new Item.Properties()).useBasicModel().addToList(MY_TH_TAB_ITEM));
@@ -264,7 +269,7 @@ public class MyThRiderItems {
                             player.getX(), player.getY()+1,
                             player.getZ(), 100, 0, 0, 0, 1);
                 }
-            }.setSlotOneAbility("cannon", 1).isGlowing().IsBeltGlowing().hasCape().addAlternative(RIDE_X_EGGS_5_RYUZ.get()).addSwitchForm(RIDE_X_EGGS_5_RISING_PURGED.get()).changeBeltModel("geo/belts/zeztz_riderbelt.geo.json").setModelName("ride_x_eggs_5"));
+            }.setSlotOneAbility("cannon", 1).isGlowing().IsBeltGlowing().hasCape().addNeedItemList(NEED_ITEM_DRAGON_RISING).addAlternative(RIDE_X_EGGS_5_RYUZ.get()).addSwitchForm(RIDE_X_EGGS_5_RISING_PURGED.get()).changeBeltModel("geo/belts/zeztz_riderbelt.geo.json").setModelName("ride_x_eggs_5"));
 
     public static final DeferredItem<Item> RIDE_X_EGGS_5_QUADRUPED = ITEMS.register("ride_x_eggs_5_quadruped",
             () -> new RiderFormChangeItem(new Item.Properties(),"_qilin_frame_quadruped","my_th","my_th_driver_belt_qilin",
@@ -305,7 +310,7 @@ public class MyThRiderItems {
                                 player.getZ(), 100, 0, 0, 0, 1);
                     }
                 }
-            }.isGlowing().IsBeltGlowing().addAlternative(RIDE_X_EGGS_5_RISING.get()).addSwitchForm(RIDE_X_EGGS_5_QUADRUPED.get()).changeBeltModel("geo/belts/zeztz_riderbelt.geo.json").hasCape().addToList(MY_TH_TAB_ITEM));
+            }.isGlowing().IsBeltGlowing().addAlternative(RIDE_X_EGGS_5_RISING.get()).addSwitchForm(RIDE_X_EGGS_5_QUADRUPED.get()).changeBeltModel("geo/belts/zeztz_riderbelt.geo.json").hasCape().addToList(NEED_ITEM_DRAGON_RISING).addToList(MY_TH_TAB_ITEM));
 
 
     public static final DeferredItem<Item> RIDE_X_EGGS_6_JYAO = ITEMS.register("ride_x_eggs_6_jyao",
