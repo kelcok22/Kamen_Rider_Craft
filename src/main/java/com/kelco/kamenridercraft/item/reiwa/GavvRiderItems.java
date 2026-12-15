@@ -903,7 +903,7 @@ public class GavvRiderItems {
 							player.getX(), player.getY() + 1,
 							player.getZ(), 50, 0, 0, 0, 0.1);
 				}
-			}.isGlowing().changeModel("default_cape.geo.json").hasCape().useBasicModel().setModelName("terror_gochizo"));
+			}.isGlowing().hasCape().useBasicModel().setModelName("terror_gochizo"));
 
 	public static final DeferredItem<Item> TERROR_GOCHIZO = ITEMS.register("terror_gochizo",
 			() -> new RiderFormChangeItem(new Item.Properties(),"","caries","henshin_belt_caries_gavv_belt",
