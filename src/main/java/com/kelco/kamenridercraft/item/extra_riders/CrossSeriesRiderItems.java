@@ -50,7 +50,7 @@ public class CrossSeriesRiderItems {
                             layerInfo.add(new miniRenderLayerInfo(((RiderDriverItem) itemStack.getItem()).riderName,((RiderDriverItem) itemStack.getItem()).riderName));
                         } else if (slot == EquipmentSlot.FEET) {
                             layerInfo.add(new miniRenderLayerInfo("belts/sengoku_driver_belt_"+((RiderDriverItem) itemStack.getItem()).riderName,null));
-                            layerInfo.add(new RenderLayerInfo("belts/parts/sengoku_driver_suika_arms",null));
+                            layerInfo.add(new miniRenderLayerInfo("belts/parts/sengoku_driver_suika_arms",null));
                         }
                     }
                 }
