@@ -2147,7 +2147,7 @@ public class ZiORiderItems {
                     .addToList(ZI_O_TAB_ITEM));
 
     public static final DeferredItem<Item> ANOTHER_ZI_O_WATCH = ITEMS.register("another_zi_o_watch",
-            () -> new Zi_ORidewatchItem(new Item.Properties(), "", "another_zi_o", "another_ziku_driver_zi_o_belt",
+            () -> new RiderFormChangeItem(new Item.Properties(), "", "another_zi_o", "another_ziku_driver_zi_o_belt",
                     new MobEffectInstance(MobEffects.MOVEMENT_SPEED, 40, 1, true, false),
                     new MobEffectInstance(MobEffects.DIG_SPEED, 40, 0, true, false),
                     new MobEffectInstance(MobEffects.DAMAGE_BOOST, 40, 0, true, false)){
@@ -2161,7 +2161,7 @@ public class ZiORiderItems {
                     .addToList(ZI_O_TAB_ITEM));
 
     public static final DeferredItem<Item> ANOTHER_ZI_O_II_WATCH = ITEMS.register("another_zi_o_ii_watch",
-            () -> new Zi_ORidewatchItem(new Item.Properties(), "_ii", "another_zi_o", "another_ziku_driver_zi_o_belt",
+            () -> new RiderFormChangeItem(new Item.Properties(), "_ii", "another_zi_o", "another_ziku_driver_zi_o_belt",
                     new MobEffectInstance(MobEffects.MOVEMENT_SPEED, 40, 2, true, false),
                     new MobEffectInstance(MobEffects.DIG_SPEED, 40, 1, true, false),
                     new MobEffectInstance(MobEffects.DAMAGE_BOOST, 40, 1, true, false)){
