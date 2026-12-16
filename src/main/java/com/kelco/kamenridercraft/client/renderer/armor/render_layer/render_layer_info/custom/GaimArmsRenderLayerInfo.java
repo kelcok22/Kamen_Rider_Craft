@@ -196,7 +196,7 @@ public class GaimArmsRenderLayerInfo extends RenderLayerInfo {
                     orange_4_upper2.setRotX(0);
                 }
             }
-        }else if (this.model.contains("kuuga")||this.model.contains("wizard")||this.model.contains("budou")||this.model.contains("pine") || this.model.contains("matsubokkuri")) {
+        }else if (this.model.contains("kuuga")||this.model.contains("decade")||this.model.contains("wizard")||this.model.contains("budou")||this.model.contains("pine") || this.model.contains("matsubokkuri")) {
             GeoBone pine_1 = model.getBone("pine_1").orElse(null);
             GeoBone pine_1_upper = model.getBone("pine_1_upper").orElse(null);
             GeoBone pine_2 = model.getBone("pine_2").orElse(null);
