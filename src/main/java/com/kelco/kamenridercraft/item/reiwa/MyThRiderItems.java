@@ -38,7 +38,7 @@ import static com.kelco.kamenridercraft.item.base_items.NewBaseBlasterItem.Blast
 public class MyThRiderItems {
     public static final DeferredRegister.Items ITEMS = DeferredRegister.createItems(KamenRiderCraftCore.MOD_ID);
 
-    public static List<Item> NEED_ITEM_DRAGON_RISING= new ArrayList<>();
+    public static List<Item> NEED_ITEM_RISING= new ArrayList<>();
 
     public static final DeferredItem<Item> HAMMER_BORN_BUCKLE = ITEMS.register("hammer_born_buckle",
             () -> new BaseItem(new Item.Properties()).useBasicModel().addToList(MY_TH_TAB_ITEM));
@@ -181,6 +181,28 @@ public class MyThRiderItems {
                 }
             }.isGlowing().IsBeltGlowing().addAlternative(RIDE_X_EGGS_3_TIGRE.get()).changeBeltModel("geo/belts/zeztz_riderbelt.geo.json").hasCape().useBasicModel().addToList(MY_TH_TAB_ITEM));
 
+    public static final DeferredItem<Item> RIDE_X_EGGS_4_RISING = ITEMS.register("ride_x_eggs_4_rising",
+            () -> new RiderFormChangeItem(new Item.Properties(),"_rabbit_rising","my_th","my_th_driver_belt_rabbit_rising",
+                    new MobEffectInstance(MobEffects.JUMP, 40, 2,true,false),
+                    new MobEffectInstance(EffectCore.SLASH, 40, 2,true,false),
+                    new MobEffectInstance(MobEffects.DAMAGE_BOOST, 40, 1,true,false),
+                    new MobEffectInstance(MobEffects.MOVEMENT_SPEED, 40, 1,true,false)){
+                public void transformationEffect(ItemStack itemstack, LivingEntity player, Double tick) {
+                    super.transformationEffect(itemstack, player, tick);
+                    if (tick == 30d) {
+                        player.level().playSound(null, player.getX(), player.getY(), player.getZ(), SoundEvents.OMINOUS_BOTTLE_DISPOSE, SoundSource.PLAYERS, 1.0F, 1F);
+                        ((ServerLevel) player.level()).sendParticles(ModParticles.MY_TH_GEM_TURTLE_PARTICLES.get(),
+                                player.getX(), player.getY() + 1,
+                                player.getZ(), 100, 0, 0, 0, 1);
+                    }
+                    if (tick == 10d) {
+                        ((ServerLevel) player.level()).sendParticles(ModParticles.PINK_SPARK_PARTICLES.get(),
+                                player.getX(), player.getY() + 1,
+                                player.getZ(), 100, 0, 0, 0, 1);
+                    }
+                }
+            }.isGlowing().IsBeltGlowing().addNeedItemList(NEED_ITEM_RISING).changeBeltModel("geo/belts/zeztz_riderbelt.geo.json"));
+
 
     public static final DeferredItem<Item> RIDE_X_EGGS_4_DATT = ITEMS.register("ride_x_eggs_4_datt",
             () -> new RiderFormChangeItem(new Item.Properties(),"","datt","my_th_driver_belt_datt",
@@ -220,7 +242,7 @@ public class MyThRiderItems {
                                 player.getZ(), 100, 0, 0, 0, 1);
                     }
                 }
-            }.isGlowing().IsBeltGlowing().addAlternative(RIDE_X_EGGS_4_DATT.get()).changeBeltModel("geo/belts/zeztz_riderbelt.geo.json").hasCape().addToList(MY_TH_TAB_ITEM));
+            }.isGlowing().IsBeltGlowing().addAlternative(RIDE_X_EGGS_4_DATT.get()).addShiftForm(RIDE_X_EGGS_4_RISING.get()).changeBeltModel("geo/belts/zeztz_riderbelt.geo.json").hasCape().addToList(MY_TH_TAB_ITEM));
 
 
     //replace as needed once ryuz actually debuts lmao
@@ -251,7 +273,7 @@ public class MyThRiderItems {
                             player.getX(), player.getY()+1,
                             player.getZ(), 100, 0, 0, 0, 1);
                 }
-            }.isGlowing().IsBeltGlowing().hasCape().changeBeltModel("geo/belts/zeztz_riderbelt.geo.json").setModelName("ride_x_eggs_5"));
+            }.isGlowing().IsBeltGlowing().hasCape().addNeedItemList(NEED_ITEM_RISING).changeBeltModel("geo/belts/zeztz_riderbelt.geo.json").setModelName("ride_x_eggs_5"));
 
 
     public static final DeferredItem<Item> RIDE_X_EGGS_5_RISING = ITEMS.register("ride_x_eggs_5_rising",
@@ -269,7 +291,7 @@ public class MyThRiderItems {
                             player.getX(), player.getY()+1,
                             player.getZ(), 100, 0, 0, 0, 1);
                 }
-            }.setSlotOneAbility("cannon", 1).isGlowing().IsBeltGlowing().hasCape().addNeedItemList(NEED_ITEM_DRAGON_RISING).addAlternative(RIDE_X_EGGS_5_RYUZ.get()).addSwitchForm(RIDE_X_EGGS_5_RISING_PURGED.get()).changeBeltModel("geo/belts/zeztz_riderbelt.geo.json").setModelName("ride_x_eggs_5"));
+            }.setSlotOneAbility("cannon", 1).isGlowing().IsBeltGlowing().hasCape().addNeedItemList(NEED_ITEM_RISING).addAlternative(RIDE_X_EGGS_5_RYUZ.get()).addSwitchForm(RIDE_X_EGGS_5_RISING_PURGED.get()).changeBeltModel("geo/belts/zeztz_riderbelt.geo.json").setModelName("ride_x_eggs_5"));
 
     public static final DeferredItem<Item> RIDE_X_EGGS_5_QUADRUPED = ITEMS.register("ride_x_eggs_5_quadruped",
             () -> new RiderFormChangeItem(new Item.Properties(),"_qilin_frame_quadruped","my_th","my_th_driver_belt_qilin",
@@ -310,7 +332,7 @@ public class MyThRiderItems {
                                 player.getZ(), 100, 0, 0, 0, 1);
                     }
                 }
-            }.isGlowing().IsBeltGlowing().addAlternative(RIDE_X_EGGS_5_RISING.get()).addSwitchForm(RIDE_X_EGGS_5_QUADRUPED.get()).changeBeltModel("geo/belts/zeztz_riderbelt.geo.json").hasCape().addToList(NEED_ITEM_DRAGON_RISING).addToList(MY_TH_TAB_ITEM));
+            }.isGlowing().IsBeltGlowing().addShiftForm(RIDE_X_EGGS_5_RISING.get()).addSwitchForm(RIDE_X_EGGS_5_QUADRUPED.get()).changeBeltModel("geo/belts/zeztz_riderbelt.geo.json").hasCape().addToList(MY_TH_TAB_ITEM));
 
 
     public static final DeferredItem<Item> RIDE_X_EGGS_6_JYAO = ITEMS.register("ride_x_eggs_6_jyao",
@@ -576,7 +598,7 @@ public class MyThRiderItems {
             () -> new BaseShieldItem(new Item.Properties()).addToList(MY_TH_TAB_ITEM));
 
     public static final DeferredItem<Item> X_RISE_THRASHER = ITEMS.register("x_rise_thrasher",
-            () -> new BaseSwordItem(Tiers.DIAMOND, 10, -2F, new Item.Properties()).addToList(KamenRiderCraftCore.MY_TH_CHANGING_ITEM).addToList(MY_TH_TAB_ITEM).isFormItem(RIDE_X_EGGS_5_RISING.get()));
+            () -> new BaseSwordItem(Tiers.DIAMOND, 10, -2F, new Item.Properties()).addToList(KamenRiderCraftCore.MY_TH_CHANGING_ITEM).addToList(MY_TH_TAB_ITEM).addToList(NEED_ITEM_RISING));
 
     public static final DeferredItem<Item> RID_MAGNUM = ITEMS.register("rid_magnum",
             () -> new NewBaseBlasterItem(new Item.Properties()).setPreset(BLASTER).setModelAndTexture("cyan_laser", "short_laser").addToList(MY_TH_TAB_ITEM));

@@ -343,7 +343,7 @@ public class RegisterItemProperties {
                             livingEntity.getItemBySlot(EquipmentSlot.FEET);
                             if (livingEntity.getItemBySlot(EquipmentSlot.FEET).getItem() == MyThRiderItems.MY_TH_DRIVER.get()) {
                                 ItemStack belt = livingEntity.getItemBySlot(EquipmentSlot.FEET);
-                                if (Objects.equals(RiderDriverItem.getFormItem(belt, 1).getBeltTex(), "my_th_driver_belt_dragon_rising"))
+                                if (Objects.equals(RiderDriverItem.getFormItem(belt, 1).getBeltTex(), "my_th_driver_belt_dragon_rising") || (Objects.equals(RiderDriverItem.getFormItem(belt, 1).getBeltTex(), "my_th_driver_belt_rabbit_rising")))
                                     return 1;
                             }
                             return 0;
