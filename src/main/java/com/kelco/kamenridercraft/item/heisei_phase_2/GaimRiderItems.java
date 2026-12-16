@@ -75,7 +75,7 @@ public class GaimRiderItems {
             , "tyrant"};
 
     public static String[] canUseLegendLockseed = new String[]{"gaim", "baron", "ryugen", "zangetsu", "gridon", "kurokage"
-            , "bravo", "knuckle", "bujin_gaim", "fifteen", "mars", "kamuro", "jam", "kurokage_troopers", "idunn", "sengoku_duke", "black_baron",
+            , "bravo", "knuckle", "bujin_gaim", "fifteen", "mars", "kamuro", "jam", "kurokage_troopers", "idunn", "duke_sengoku", "black_baron",
             "saver", "maja", "proto_gaim", "proto_ryugen", "proto_baron", "proto_gridon", "proto_bravo", "sylphi", "gaim_natsumikan"
             , "zangetsu_shin", "baron_shin", "ryugen_shin", "duke", "sigurd", "marika", "kurokage_shin", "tyrant"};
 
