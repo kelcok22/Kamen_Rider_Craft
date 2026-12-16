@@ -1817,6 +1817,10 @@ public class GaimRiderItems {
     public static final DeferredItem<Item> KUUGA_LOCKSEED = ITEMS.register("kuuga_lockseed",
             () -> new RiderFormChangeItem(new Item.Properties(), "kuuga_arms", "gaim", "sengoku_driver_belt",
                     new MobEffectInstance(EffectCore.PUNCH, 40, 2, true, false)) {
+                public void SetTransformationUnlimitedModels(List<RenderLayerInfo> layerInfo, ItemStack itemStack, LivingEntity rider, EquipmentSlot slot, double henshin_tick) {
+                    if (slot == EquipmentSlot.HEAD && RiderDriverItem.isTransforming(rider) && henshin_tick < 23 && RiderDriverItem.wasSlotChanged(itemStack, 1))
+                        layerInfo.add(new GaimArmsRenderLayerInfo("kuuga_arms_fruit", "kuuga_arms_fruit"));
+                }
                 public void transformationEffect(ItemStack itemstack, LivingEntity player, Double tick) {
                     super.transformationEffect(itemstack, player, tick);
                     if (tick == 1d) {
@@ -1885,6 +1889,10 @@ public class GaimRiderItems {
             () -> new RiderFormChangeItem(new Item.Properties(), "wizard_arms", "gaim", "sengoku_driver_belt",
                     new MobEffectInstance(MobEffects.MOVEMENT_SPEED, 40, 0, true, false)
                     , new MobEffectInstance(MobEffects.FIRE_RESISTANCE, 40, 0, true, false)) {
+                public void SetTransformationUnlimitedModels(List<RenderLayerInfo> layerInfo, ItemStack itemStack, LivingEntity rider, EquipmentSlot slot, double henshin_tick) {
+                    if (slot == EquipmentSlot.HEAD && RiderDriverItem.isTransforming(rider) && henshin_tick < 23 && RiderDriverItem.wasSlotChanged(itemStack, 1))
+                        layerInfo.add(new GaimArmsRenderLayerInfo("wizard_arms_fruit", "wizard_arms_fruit"));
+                }
                 public void transformationEffect(ItemStack itemstack, LivingEntity player, Double tick) {
                     super.transformationEffect(itemstack, player, tick);
                     if (tick == 1d) {
@@ -2111,6 +2119,10 @@ public class GaimRiderItems {
     public static final DeferredItem<Item> HEISEI_KUUGA_LOCKSEED = ITEMS.register("heisei_kuuga_lockseed",
             () -> new RiderFormChangeItem(new Item.Properties(), "kuuga_arms", "gaim", "sengoku_driver_belt",
                     new MobEffectInstance(EffectCore.PUNCH, 40, 2, true, false)) {
+                public void SetTransformationUnlimitedModels(List<RenderLayerInfo> layerInfo, ItemStack itemStack, LivingEntity rider, EquipmentSlot slot, double henshin_tick) {
+                    if (slot == EquipmentSlot.HEAD && RiderDriverItem.isTransforming(rider) && henshin_tick < 23 && RiderDriverItem.wasSlotChanged(itemStack, 1))
+                        layerInfo.add(new GaimArmsRenderLayerInfo("kuuga_arms_fruit", "kuuga_arms_fruit"));
+                }
                 public void transformationEffect(ItemStack itemstack, LivingEntity player, Double tick) {
                     super.transformationEffect(itemstack, player, tick);
                     if (tick == 1d) {
