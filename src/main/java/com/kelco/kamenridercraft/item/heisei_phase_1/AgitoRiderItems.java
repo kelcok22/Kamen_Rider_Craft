@@ -394,6 +394,7 @@ public class AgitoRiderItems {
                 }
             }.isGlowing().IsBeltGlowing().addToList(AGITO_TAB_ITEM));
 
+
     public static final DeferredItem<Item> G3_X_CHIP = ITEMS.register("g3x",
             () -> new RiderFormChangeItem(new Item.Properties().rarity(Rarity.UNCOMMON), "", "g3_x", "g_buckle_belt",
                     new MobEffectInstance(MobEffects.MOVEMENT_SPEED, 40, 0, true, false),

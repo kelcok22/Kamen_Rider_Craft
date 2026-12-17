@@ -23,7 +23,7 @@ import net.neoforged.bus.api.IEventBus;
 import net.neoforged.neoforge.registries.DeferredItem;
 import net.neoforged.neoforge.registries.DeferredRegister;
 
-import static com.kelco.kamenridercraft.item.KRCCreativeTabs.RYUKI_TAB_ITEM;
+import static com.kelco.kamenridercraft.item.KRCCreativeTabs.*;
 
 public class RyukiRiderItems {
 
@@ -518,8 +518,59 @@ public class RyukiRiderItems {
 				}
 			}}.setFormDelay(1).isGlowing().addToList(RYUKI_TAB_ITEM));
 
+    public static final DeferredItem<Item> AGITO_LEGEND_VENT = ITEMS.register("agito_legend_vent",
+            () -> new RiderFormChangeItem(new Item.Properties(), "", "ryuki", "alter_ring_belt",
+                    new MobEffectInstance(MobEffects.MOVEMENT_SPEED, 40, 0, true, false),
+                    new MobEffectInstance(MobEffects.DAMAGE_BOOST, 40, 0, true, false)) {
+                public void transformationEffect(ItemStack itemstack, LivingEntity player, Double tick) {
+                    super.transformationEffect(itemstack, player, tick);
+                    if (tick == 33d) {
+                        AnimationUtil.playPose(player, "agito.henshin");
+                    } else if (tick == 2d) {
+                        ((ServerLevel) player.level()).sendParticles(ModParticles.GOLD_SPARK_PARTICLES.get(),
+                                player.getX(), player.getY() + 1,
+                                player.getZ(), 100, 0, 0, 0, 1);
+                    }
+                }
+            }.setHenshinTick(37).setFormDelay(1).changeRiderName("agito").isGlowing().IsBeltGlowing().useBasicModel().addToList(RYUKI_TAB_ITEM));
 
-	public static final DeferredItem<Item> RYUKIHELMET = ITEMS.register("ryukihead",
+    public static final DeferredItem<Item> KUUGA_LEGEND_VENT= ITEMS.register("kuuga_legend_vent",
+            () -> new RiderFormChangeItem(new Item.Properties(), "", "knight", "arcle_belt",
+                    new MobEffectInstance(EffectCore.PUNCH, 40, 1, true, false)
+                    , new MobEffectInstance(MobEffects.JUMP, 40, 0, true, false)) {
+                public void transformationEffect(ItemStack itemstack, LivingEntity player, Double tick) {
+                    super.transformationEffect(itemstack, player, tick);
+                    if (tick == 30d) {
+                        AnimationUtil.playPose(player, "kuuga.henshin");
+                        player.level().playSound(null, player.getX(), player.getY(), player.getZ(), SoundEvents.STONE_STEP, SoundSource.PLAYERS, 1.0F, 8F);
+
+                    } else if (tick == 2d) {
+                        ((ServerLevel) player.level()).sendParticles(ModParticles.RED_SPARK_PARTICLES.get(),
+                                player.getX(), player.getY() + 1,
+                                player.getZ(), 100, 0, 0, 0, 1);
+                    }
+                }
+            }.setHenshinTick(35).setFormDelay(1).setSlotOneAbility("rider_punch", 1)
+                    .setSlotTwoAbility("rider_kick", 1).IsBeltGlowing().isGlowing()
+                    .IsBeltGlowing().changeRiderName("kuuga").useBasicModel().addToList(RYUKI_TAB_ITEM));
+
+    public static final DeferredItem<Item> G3_X_LEGEND_VENT = ITEMS.register("g3_x_legend_vent",
+            () -> new RiderFormChangeItem(new Item.Properties().rarity(Rarity.UNCOMMON), "", "zolda", "g_buckle_belt",
+                    new MobEffectInstance(MobEffects.MOVEMENT_SPEED, 40, 0, true, false),
+                    new MobEffectInstance(MobEffects.DAMAGE_RESISTANCE, 40, 2, true, false),
+                    new MobEffectInstance(MobEffects.DAMAGE_BOOST, 40, 1, true, false)) {
+                public void transformationEffect(ItemStack itemstack, LivingEntity player) {
+                    super.transformationEffect(itemstack, player);
+                    ((ServerLevel) player.level()).sendParticles(ModParticles.RED_SPARK_PARTICLES.get(),
+                            player.getX(), player.getY() + 1,
+                            player.getZ(), 100, 0, 0, 0, 1);
+                    ((ServerLevel) player.level()).sendParticles(ModParticles.BLUE_SPARK_PARTICLES.get(),
+                            player.getX(), player.getY() + 1,
+                            player.getZ(), 100, 0, 0, 0, 1);
+                }
+            }.isGlowing().setFormDelay(1).IsBeltGlowing().changeRiderName("g3_x").useBasicModel().addToList(RYUKI_TAB_ITEM));
+
+    public static final DeferredItem<Item> RYUKIHELMET = ITEMS.register("ryukihead",
 			() -> new RiderArmorItem(ArmorMaterials.DIAMOND, ArmorItem.Type.HELMET, new Item.Properties()).addToList(RYUKI_TAB_ITEM).changeRepairItem(ADVENT_CARD.get()));
 	public static final DeferredItem<Item> RYUKICHESTPLATE = ITEMS.register("ryukitroso",
 			() -> new RiderArmorItem(ArmorMaterials.DIAMOND, ArmorItem.Type.CHESTPLATE, new Item.Properties()).addToList(RYUKI_TAB_ITEM).changeRepairItem(ADVENT_CARD.get()));

@@ -1,9 +1,10 @@
-// 1.21.1	2026-12-14T13:15:14.8797957	Item Models: kamenridercraft
+// 1.21.1	2026-12-17T03:02:22.9970569	Item Models: kamenridercraft
 1568c82cfc9ae3d6f035455e62c5e7a91960999b assets/kamenridercraft/models/item/accel_memory_bike.json
 9a45b56d01503e3df8042d31b1b262e7ea0027fc assets/kamenridercraft/models/item/advance_capsem.json
 ee7958c4e7c26d0f6dfbe8b5cce32000810ea502 assets/kamenridercraft/models/item/agent_capsem.json
 5ab15435c56c553cedb64ed08ebf4fb551449dca assets/kamenridercraft/models/item/agito_capsem.json
 7d4b1a29fa5dd6041434bcfeaf3cd36fa83516d8 assets/kamenridercraft/models/item/agito_gochizo.json
+00a69af3c36d250f258982d60f76275353d9b1d2 assets/kamenridercraft/models/item/agito_legend_vent.json
 23007cf96d9d5dec5e8249e7ec940f120505dd39 assets/kamenridercraft/models/item/agito_miracle_world.json
 a9a12013ccbc0d6683a57e21a10424ced50291c9 assets/kamenridercraft/models/item/agito_ride_chemy_card.json
 530e5ba778dd4e7d9f6fa47d8a7a0d2de245dbb1 assets/kamenridercraft/models/item/agito_ring.json
@@ -295,6 +296,7 @@ c858b91bab8d0b038deff4f3f136c9a7f8998c37 assets/kamenridercraft/models/item/fusi
 e33c8e730e575e0bffc587414cd2b904de330af3 assets/kamenridercraft/models/item/fusion_switch_og.json
 eb07e4da38d6c0789753321282fb2aa4a0b8eede assets/kamenridercraft/models/item/fusion_wolf_undead.json
 0926fe847c52312fb2c87e5642e9f55b2c691bee assets/kamenridercraft/models/item/fuwamallow_gochizo_lemon.json
+833efacdbf88e8a593843afdb9453decefe4733c assets/kamenridercraft/models/item/g3_x_legend_vent.json
 cfcd3eba4c644b0f7e91ab6fb068eaf5cc200b27 assets/kamenridercraft/models/item/g6.json
 ef8b0a0ccbf245089a523d8d8045b0ab42df744b assets/kamenridercraft/models/item/g7.json
 ffaeffba10ddce8c22fd314e613f61ab53459079 assets/kamenridercraft/models/item/g7_belt.json
@@ -520,6 +522,7 @@ ee2f4e767a79523b232fb53e835a260fdedec0a3 assets/kamenridercraft/models/item/kuug
 415a7b45b743e2319d642ddb2668884013a9b920 assets/kamenridercraft/models/item/kuuga_gochizo.json
 df7a68d16ec2f9a6882625ed7d7277c2b5bdda06 assets/kamenridercraft/models/item/kuuga_growing_ar.json
 d9c4f608b081f6431f5a7d3dfb23fad73c35f3ba assets/kamenridercraft/models/item/kuuga_kiva_legend.json
+7272d7b9186e73ddd408d27ddb2c2a960266819f assets/kamenridercraft/models/item/kuuga_legend_vent.json
 66e81f5c9f96f2d811bf223176838a0cc5357f89 assets/kamenridercraft/models/item/kuuga_ride_chemy_card_gotchard.json
 f71ffcee0d18e6b107f5b4f1a941fa46d0cd8a35 assets/kamenridercraft/models/item/kuuga_ring.json
 43417046b68fa6383de2c1c8304e6f693c36e488 assets/kamenridercraft/models/item/kuuga_rising_ultimate_black_eyes.json

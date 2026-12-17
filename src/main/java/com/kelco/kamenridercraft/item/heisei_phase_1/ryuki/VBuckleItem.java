@@ -38,6 +38,13 @@ public class VBuckleItem extends RiderDriverItem {
         else return super.getBaseHenshinTick(stack, rider);
     }
 
+    public boolean getGlowForSlot(ItemStack itemStack, EquipmentSlot currentSlot, LivingEntity rider) {
+        if (currentSlot == EquipmentSlot.FEET) {
+            return getFormItem(itemStack, 1).getIsBeltGlowing()&&isTransformed(rider)&&!isTransforming(rider);
+        }
+        return super.getGlowForSlot(itemStack,currentSlot,rider);
+    }
+
 
     @Override
     public String getText(ItemStack itemstack, EquipmentSlot equipmentSlot, LivingEntity rider, String riderName) {
