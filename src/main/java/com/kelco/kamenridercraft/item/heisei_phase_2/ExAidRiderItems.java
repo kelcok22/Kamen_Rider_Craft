@@ -13,6 +13,7 @@ import com.kelco.kamenridercraft.item.heisei_phase_1.DecadeRiderItems;
 import com.kelco.kamenridercraft.item.heisei_phase_2.ex_aid.*;
 import com.kelco.kamenridercraft.particle.ModParticles;
 import com.kelco.kamenridercraft.world.attribute.KRCAttributes;
+import net.minecraft.core.particles.ParticleTypes;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.resources.ResourceLocation;
 import net.minecraft.server.level.ServerLevel;
@@ -1335,7 +1336,16 @@ public class ExAidRiderItems {
             () -> new BaseItem(new Item.Properties()).addToList(EX_AID_TAB_ITEM));
 
     public static final DeferredItem<Item> POPPY_DOREMIFA_BEAT_GASHAT_GASHAT = ITEMS.register("poppy_doremifa_beat_gashat",
-            () -> new BaseItem(new Item.Properties()).addToList(EX_AID_TAB_ITEM));
+            () -> new RiderFormChangeItem(new Item.Properties(), "_human", "poppy", "blank") {
+                public void transformationEffect(ItemStack itemstack, LivingEntity player) {
+                    super.transformationEffect(itemstack, player);
+                    ((ServerLevel) player.level()).sendParticles(ParticleTypes.NOTE,
+                            player.getX(), player.getY() + 1,
+                            player.getZ(), 30, 0, 0, 0, 1);
+                }
+            }
+                    .changeModel("poppy_human.geo.json").addToList(EX_AID_TAB_ITEM));
+
 
     public static final DeferredItem<Item> MIGHTY_BROTHERS_XX_UNFINISHED_GASHAT = ITEMS.register("mighty_brothers_xx_unfinished_gashat",
             () -> new BaseItem(new Item.Properties()).addToList(EX_AID_TAB_ITEM));

@@ -33,7 +33,7 @@ public class BaseProjectileRenderer extends GeoEntityRenderer<BaseProjectileEnti
                                               @Nullable MultiBufferSource bufferSource, float partialTick) {
         if (animatable.isGlowing()) {
             if (animatable.getTexture().contains("orange") || animatable.getTexture().contains("purple") ||
-                    animatable.getTexture().contains("fire_ball")) {
+                    animatable.getTexture().contains("fire_ball") || animatable.getTexture().contains("rocket") ) {
                 return RenderType.breezeEyes(texture);
             }
             return RenderType.energySwirl(texture, 0 ,0);

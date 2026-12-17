@@ -384,6 +384,7 @@ public class GaimRiderItems {
                     if (slot == EquipmentSlot.HEAD && RiderDriverItem.isTransforming(rider) && henshin_tick < 23 && RiderDriverItem.wasSlotChanged(itemStack, 1))
                         layerInfo.add(new GaimArmsRenderLayerInfo("donguri_arms_fruit", "matsubokkuri_arms_fruit"));
                 }
+
                 public void transformationEffect(ItemStack itemstack, LivingEntity player, Double tick) {
                     super.transformationEffect(itemstack, player, tick);
                     if (tick == 1d) {
@@ -403,6 +404,7 @@ public class GaimRiderItems {
                     if (slot == EquipmentSlot.HEAD && RiderDriverItem.isTransforming(rider) && henshin_tick < 23 && RiderDriverItem.wasSlotChanged(itemStack, 1))
                         layerInfo.add(new GaimArmsRenderLayerInfo("melon_arms_fruit", "ringo_arms_fruit"));
                 }
+
                 public void transformationEffect(ItemStack itemstack, LivingEntity player, Double tick) {
                     super.transformationEffect(itemstack, player, tick);
                     if (tick == 1d) {
@@ -478,6 +480,11 @@ public class GaimRiderItems {
             () -> new RiderFormChangeItem(new Item.Properties(), "banana_arms", "gaim", "sengoku_driver_belt",
                     new MobEffectInstance(MobEffects.MOVEMENT_SPEED, 40, 0, true, false),
                     new MobEffectInstance(MobEffects.DIG_SPEED, 40, 0, true, false)) {
+                public void SetTransformationUnlimitedModels(List<RenderLayerInfo> layerInfo, ItemStack itemStack, LivingEntity rider, EquipmentSlot slot, double henshin_tick) {
+                    if (slot == EquipmentSlot.HEAD && RiderDriverItem.isTransforming(rider) && henshin_tick < 23 && RiderDriverItem.wasSlotChanged(itemStack, 1))
+                        layerInfo.add(new GaimArmsRenderLayerInfo("banana_arms_fruit", "banana_arms_fruit"));
+                }
+
                 public void transformationEffect(ItemStack itemstack, LivingEntity player, Double tick) {
                     super.transformationEffect(itemstack, player, tick);
                     if (tick == 1d) {
@@ -497,6 +504,7 @@ public class GaimRiderItems {
                     if (slot == EquipmentSlot.HEAD && RiderDriverItem.isTransforming(rider) && henshin_tick < 23 && RiderDriverItem.wasSlotChanged(itemStack, 1))
                         layerInfo.add(new GaimArmsRenderLayerInfo("budou_arms_fruit", "budou_arms_fruit"));
                 }
+
                 public void transformationEffect(ItemStack itemstack, LivingEntity player, Double tick) {
                     super.transformationEffect(itemstack, player, tick);
                     if (tick == 1d) {
@@ -632,6 +640,7 @@ public class GaimRiderItems {
                     if (slot == EquipmentSlot.HEAD && RiderDriverItem.isTransforming(rider) && henshin_tick < 23 && RiderDriverItem.wasSlotChanged(itemStack, 1))
                         layerInfo.add(new GaimArmsRenderLayerInfo("jimbar_lemon_arms_fruit", "jimbar_arms_fruit"));
                 }
+
                 public void transformationEffect(ItemStack itemstack, LivingEntity player, Double tick) {
                     super.transformationEffect(itemstack, player, tick);
                     if (tick == 1d) {
@@ -668,6 +677,7 @@ public class GaimRiderItems {
                     if (slot == EquipmentSlot.HEAD && RiderDriverItem.isTransforming(rider) && henshin_tick < 23 && RiderDriverItem.wasSlotChanged(itemStack, 1))
                         layerInfo.add(new GaimArmsRenderLayerInfo("jimbar_cherry_arms_fruit", "jimbar_arms_fruit"));
                 }
+
                 public void transformationEffect(ItemStack itemstack, LivingEntity player, Double tick) {
                     super.transformationEffect(itemstack, player, tick);
                     if (tick == 1d) {
@@ -705,6 +715,7 @@ public class GaimRiderItems {
                     if (slot == EquipmentSlot.HEAD && RiderDriverItem.isTransforming(rider) && henshin_tick < 23 && RiderDriverItem.wasSlotChanged(itemStack, 1))
                         layerInfo.add(new GaimArmsRenderLayerInfo("jimbar_peach_arms_fruit", "jimbar_arms_fruit"));
                 }
+
                 public void transformationEffect(ItemStack itemstack, LivingEntity player, Double tick) {
                     super.transformationEffect(itemstack, player, tick);
                     if (tick == 1d) {
@@ -744,6 +755,7 @@ public class GaimRiderItems {
                     if (slot == EquipmentSlot.HEAD && RiderDriverItem.isTransforming(rider) && henshin_tick < 23 && RiderDriverItem.wasSlotChanged(itemStack, 1))
                         layerInfo.add(new GaimArmsRenderLayerInfo("jimbar_melon_arms_fruit", "jimbar_arms_fruit"));
                 }
+
                 public void transformationEffect(ItemStack itemstack, LivingEntity player, Double tick) {
                     super.transformationEffect(itemstack, player, tick);
                     if (tick == 1d) {
@@ -804,6 +816,7 @@ public class GaimRiderItems {
                     if (slot == EquipmentSlot.HEAD && RiderDriverItem.isTransforming(rider) && henshin_tick < 23 && RiderDriverItem.wasSlotChanged(itemStack, 1))
                         layerInfo.add(new GaimArmsRenderLayerInfo("jimbar_dragon_arms_fruit", "jimbar_arms_fruit"));
                 }
+
                 public void transformationEffect(ItemStack itemstack, LivingEntity player, Double tick) {
                     super.transformationEffect(itemstack, player, tick);
                     if (tick == 1d) {
@@ -857,6 +870,7 @@ public class GaimRiderItems {
                     if (slot == EquipmentSlot.HEAD && RiderDriverItem.isTransforming(rider) && henshin_tick < 23 && RiderDriverItem.wasSlotChanged(itemStack, 1))
                         layerInfo.add(new GaimArmsRenderLayerInfo("jimbar_marron_arms_fruit", "jimbar_arms_fruit"));
                 }
+
                 public void transformationEffect(ItemStack itemstack, LivingEntity player, Double tick) {
                     super.transformationEffect(itemstack, player, tick);
                     if (tick == 1d) {
@@ -994,6 +1008,7 @@ public class GaimRiderItems {
                     if (slot == EquipmentSlot.HEAD && RiderDriverItem.isTransforming(rider) && henshin_tick < 23 && RiderDriverItem.wasSlotChanged(itemStack, 1))
                         layerInfo.add(new GaimArmsRenderLayerInfo("yomotsu_heguri_arms_fruit", "budou_arms_fruit"));
                 }
+
                 public void transformationEffect(ItemStack itemstack, LivingEntity player, Double tick) {
                     super.transformationEffect(itemstack, player, tick);
                     if (tick == 1d) {
@@ -1037,12 +1052,13 @@ public class GaimRiderItems {
                     new MobEffectInstance(MobEffects.DAMAGE_BOOST, 40, 1, true, false),
                     new MobEffectInstance(MobEffects.DIG_SPEED, 40, 1, true, false)) {
                 public void SetTransformationUnlimitedModels(List<RenderLayerInfo> layerInfo, ItemStack itemStack, LivingEntity rider, EquipmentSlot slot, double henshin_tick) {
-                    if (slot == EquipmentSlot.HEAD && RiderDriverItem.isTransforming(rider) && henshin_tick < 23 && RiderDriverItem.wasSlotChanged(itemStack, 1)){
+                    if (slot == EquipmentSlot.HEAD && RiderDriverItem.isTransforming(rider) && henshin_tick < 23 && RiderDriverItem.wasSlotChanged(itemStack, 1)) {
                         layerInfo.add(new GaimArmsRenderLayerInfo("ochimusha_arms_jimbar_fruit", "jimbar_arms_fruit"));
                         layerInfo.add(new GaimArmsRenderLayerInfo("blood_orange_arms_fruit", "orange_arms_fruit"));
                     }
 
                 }
+
                 public void transformationEffect(ItemStack itemstack, LivingEntity player, Double tick) {
                     super.transformationEffect(itemstack, player, tick);
                     if (tick == 1d) {
@@ -1206,6 +1222,7 @@ public class GaimRiderItems {
                     if (slot == EquipmentSlot.HEAD && RiderDriverItem.isTransforming(rider) && henshin_tick < 23 && RiderDriverItem.wasSlotChanged(itemStack, 1))
                         layerInfo.add(new GaimArmsRenderLayerInfo("watermelon_arms_fruit", "ringo_arms_fruit"));
                 }
+
                 public void transformationEffect(ItemStack itemstack, LivingEntity player, Double tick) {
                     super.transformationEffect(itemstack, player, tick);
                     if (tick == 1d) {
@@ -1320,6 +1337,7 @@ public class GaimRiderItems {
                     if (slot == EquipmentSlot.HEAD && RiderDriverItem.isTransforming(rider) && henshin_tick < 23 && RiderDriverItem.wasSlotChanged(itemStack, 1))
                         layerInfo.add(new GaimArmsRenderLayerInfo("lychee_arms_fruit", "matsubokkuri_arms_fruit"));
                 }
+
                 public void transformationEffect(ItemStack itemstack, LivingEntity player, Double tick) {
                     super.transformationEffect(itemstack, player, tick);
                     if (tick == 1d) {
@@ -1453,6 +1471,7 @@ public class GaimRiderItems {
                     if (slot == EquipmentSlot.HEAD && RiderDriverItem.isTransforming(rider) && henshin_tick < 23 && RiderDriverItem.wasSlotChanged(itemStack, 1))
                         layerInfo.add(new GaimArmsRenderLayerInfo("proto_budou_arms_fruit", "budou_arms_fruit"));
                 }
+
                 public void transformationEffect(ItemStack itemstack, LivingEntity player, Double tick) {
                     super.transformationEffect(itemstack, player, tick);
                     if (tick == 1d) {
@@ -1506,6 +1525,7 @@ public class GaimRiderItems {
                     if (slot == EquipmentSlot.HEAD && RiderDriverItem.isTransforming(rider) && henshin_tick < 23 && RiderDriverItem.wasSlotChanged(itemStack, 1))
                         layerInfo.add(new GaimArmsRenderLayerInfo("jimbar_black_arms_fruit", "jimbar_arms_fruit"));
                 }
+
                 public void transformationEffect(ItemStack itemstack, LivingEntity player, Double tick) {
                     super.transformationEffect(itemstack, player, tick);
                     if (tick == 1d) {
@@ -1586,6 +1606,7 @@ public class GaimRiderItems {
                     if (slot == EquipmentSlot.HEAD && RiderDriverItem.isTransforming(rider) && henshin_tick < 23 && RiderDriverItem.wasSlotChanged(itemStack, 1))
                         layerInfo.add(new GaimArmsRenderLayerInfo("wizard_arms_fruit", "wizard_arms_fruit"));
                 }
+
                 public void transformationEffect(ItemStack itemstack, LivingEntity player, Double tick) {
                     super.transformationEffect(itemstack, player, tick);
                     if (tick == 1d) {
@@ -1674,6 +1695,7 @@ public class GaimRiderItems {
                     if (slot == EquipmentSlot.HEAD && RiderDriverItem.isTransforming(rider) && henshin_tick < 23 && RiderDriverItem.wasSlotChanged(itemStack, 1))
                         layerInfo.add(new GaimArmsRenderLayerInfo("decade_arms_fruit", "decade_arms_fruit"));
                 }
+
                 public void transformationEffect(ItemStack itemstack, LivingEntity player, Double tick) {
                     super.transformationEffect(itemstack, player, tick);
                     if (tick == 1d) {
@@ -1825,6 +1847,7 @@ public class GaimRiderItems {
                     if (slot == EquipmentSlot.HEAD && RiderDriverItem.isTransforming(rider) && henshin_tick < 23 && RiderDriverItem.wasSlotChanged(itemStack, 1))
                         layerInfo.add(new GaimArmsRenderLayerInfo("kuuga_arms_fruit", "kuuga_arms_fruit"));
                 }
+
                 public void transformationEffect(ItemStack itemstack, LivingEntity player, Double tick) {
                     super.transformationEffect(itemstack, player, tick);
                     if (tick == 1d) {
@@ -1897,6 +1920,7 @@ public class GaimRiderItems {
                     if (slot == EquipmentSlot.HEAD && RiderDriverItem.isTransforming(rider) && henshin_tick < 23 && RiderDriverItem.wasSlotChanged(itemStack, 1))
                         layerInfo.add(new GaimArmsRenderLayerInfo("wizard_arms_fruit", "wizard_arms_fruit"));
                 }
+
                 public void transformationEffect(ItemStack itemstack, LivingEntity player, Double tick) {
                     super.transformationEffect(itemstack, player, tick);
                     if (tick == 1d) {
@@ -1980,6 +2004,7 @@ public class GaimRiderItems {
                     if (slot == EquipmentSlot.HEAD && RiderDriverItem.isTransforming(rider) && henshin_tick < 23 && RiderDriverItem.wasSlotChanged(itemStack, 1))
                         layerInfo.add(new GaimArmsRenderLayerInfo("decade_arms_fruit", "decade_arms_fruit"));
                 }
+
                 public void transformationEffect(ItemStack itemstack, LivingEntity player, Double tick) {
                     super.transformationEffect(itemstack, player, tick);
                     if (tick == 1d) {
@@ -2131,6 +2156,7 @@ public class GaimRiderItems {
                     if (slot == EquipmentSlot.HEAD && RiderDriverItem.isTransforming(rider) && henshin_tick < 23 && RiderDriverItem.wasSlotChanged(itemStack, 1))
                         layerInfo.add(new GaimArmsRenderLayerInfo("kuuga_arms_fruit", "kuuga_arms_fruit"));
                 }
+
                 public void transformationEffect(ItemStack itemstack, LivingEntity player, Double tick) {
                     super.transformationEffect(itemstack, player, tick);
                     if (tick == 1d) {
@@ -2251,8 +2277,12 @@ public class GaimRiderItems {
 
     public static final DeferredItem<Item> BASIC_BARON_CORE = ITEMS.register("basic_baron_core",
             () -> new RiderFormChangeItem(new Item.Properties(), "", "baron", "sengoku_driver_belt_baron",
-                    new MobEffectInstance(MobEffects.SATURATION, 40, 0, true, false)).changeSlot(2)
-                    .setFormDelay(10).setModelName("gaim_logo").useBasicModel());
+                    new MobEffectInstance(MobEffects.SATURATION, 40, 0, true, false)) {
+                public void transformationEffect(ItemStack itemstack, LivingEntity player, Double tick) {
+                    super.transformationEffect(itemstack, player, tick);
+                    if (tick == 60d) AnimationUtil.playPose(player, "baron.henshin");
+                }
+            }.changeSlot(2).setFormDelay(10).setModelName("gaim_logo").useBasicModel());
 
     public static final DeferredItem<Item> SENGOKU_DRIVER_BARON = ITEMS.register("sengoku_driver_baron",
             () -> new SengokuDriverItem(ArmorMaterials.DIAMOND, "baron", BANANA_LOCKSEED, GAIM_HELMET, GAIM_CHESTPLATE, GAIM_LEGGINGS, new Item.Properties())

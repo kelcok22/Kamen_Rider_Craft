@@ -208,8 +208,9 @@ public abstract class BaseHenchmenEntity extends Monster implements RangedAttack
 
                 reinforcement.getAttribute(REINFORCEMENT_CHANCE).setBaseValue(0);
                 getAttribute(REINFORCEMENT_CHANCE).setBaseValue(reinforcementChance - 3);
-                if (reinforcement instanceof Monster monster && !getLastAttacker().isInvulnerable()) {
-                    monster.setTarget(getLastAttacker());
+                if (reinforcement instanceof Mob mob && !getLastAttacker().isInvulnerable()) {
+                    mob.setTarget(getLastAttacker());
+                    mob.finalizeSpawn(serverLevel, serverLevel.getCurrentDifficultyAt(this.blockPosition()), MobSpawnType.MOB_SUMMONED, null);
                 }
                 level().addFreshEntity(reinforcement);
             }
