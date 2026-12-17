@@ -35,7 +35,7 @@ public class BugEffect extends MobEffect {
     @Override
     public boolean applyEffectTick(LivingEntity livingEntity, int amplifier) {
         if (livingEntity.level() instanceof ServerLevel serverLevel && !(livingEntity instanceof ArmorStand)
-                && livingEntity.getAttribute(KRCAttributes.IS_TRANSFORMING).getValue() == 0) {
+                && livingEntity.getAttribute(KRCAttributes.IS_TRANSFORMING).getValue() != 0) {
             serverLevel.sendParticles(ModParticles.BUGSTER_INFECTION_PARTICLES.get(),
                     livingEntity.getX(), livingEntity.getY() + 1.5,
                     livingEntity.getZ(), 1, 0, 0, 0, 0.3F);
