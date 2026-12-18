@@ -582,6 +582,8 @@ public class HibikiRiderItems {
 
     public static final DeferredItem<Item> ONGEKIKAN_REPPUU = ITEMS.register("ongekikan_reppuu",
             () -> new BaseBlasterItem(Tiers.DIAMOND, 3, -2.4F, new Item.Properties()).addToList(com.kelco.kamenridercraft.item.KRCCreativeTabs.HIBIKI_TAB_ITEM).changeRepairItem(ONI_ORE.get()));
+    public static final DeferredItem<Item> ONGEKIKAN_ARASHI = ITEMS.register("ongekikan_arashi",
+            () -> new BaseBlasterItem(Tiers.DIAMOND, 3, -2.4F, new Item.Properties()).addToList(com.kelco.kamenridercraft.item.KRCCreativeTabs.HIBIKI_TAB_ITEM).changeRepairItem(ONI_ORE.get()));
 
     public static final DeferredItem<Item> ONGEKIGEN_RETSURAI = ITEMS.register("ongekigen_retsurai",
             () -> new BaseSwordItem(Tiers.DIAMOND, 6, -2.4F, new Item.Properties()).addToList(com.kelco.kamenridercraft.item.KRCCreativeTabs.HIBIKI_TAB_ITEM).changeRepairItem(ONI_ORE.get()));

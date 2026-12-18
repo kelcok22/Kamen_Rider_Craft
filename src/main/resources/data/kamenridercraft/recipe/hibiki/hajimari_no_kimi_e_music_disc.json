@@ -1,0 +1,24 @@
+{
+	"type": "minecraft:crafting_shapeless",
+	"group": "music_disc",
+	"ingredients": [
+		{
+			"item": "kamenridercraft:ongekibo_gouriki"
+		},
+		{
+			"item": "kamenridercraft:ongekibo_gouriki"
+		},
+		{
+			"item": "kamenridercraft:ongekikan_arashi"
+		},
+		{
+			"item": "kamenridercraft:ongekigen_togenkyo"
+		},
+		{
+			"tag": "c:music_discs"
+		}
+	],
+	"result": {
+		"id": "kamenridercraft:hajimari_no_kimi_e_music_disc"
+	}
+}

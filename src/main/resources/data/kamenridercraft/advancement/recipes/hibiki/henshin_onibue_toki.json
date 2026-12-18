@@ -21,7 +21,8 @@
 	],
 	"rewards": {
 		"recipes": [
-			"kamenridercraft:hibiki/tokidriver"
+			"kamenridercraft:hibiki/tokidriver",
+			"kamenridercraft:hibiki/ongekikan_arashi"
 		]
 	},
 	"sends_telemetry_event": false
