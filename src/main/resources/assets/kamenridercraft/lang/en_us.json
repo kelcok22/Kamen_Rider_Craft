@@ -2264,7 +2264,7 @@
 "item.kamenridercraft.apollogeist_core": "Apollogeist Core",
 "kamenridercraft:apollogeist_core.form": "Form: Base Form",
 "item.kamenridercraft.apollogeist_reborn_core": "Apollogeist Reborn Core",
-"kamenridercraft:apollogeist_core_reborn.form": "Form: Apollogeist Reborn",
+"kamenridercraft:apollogeist_reborn_core.form": "Form: Apollogeist Reborn",
 "item.kamenridercraft.apollo_shot": "Apollo Shot",
 "item.kamenridercraft.geist_cutter": "Geist Cutter",
 "item.kamenridercraft.geist_double_cutter": "Geist Double Cutter",
@@ -2862,6 +2862,9 @@
 "item.kamenridercraft.clear_vent": "Clear Vent Card",
 "item.kamenridercraft.time_vent": "Time Vent Card",
 "item.kamenridercraft.accele_vent": "Accele Vent Card",
+"item.kamenridercraft.kuuga_legend_vent": "Legend Vent Card (Kuuga)",
+"item.kamenridercraft.agito_legend_vent": "Legend Vent Card (Agito)",
+"item.kamenridercraft.g3_x_legend_vent": "Legend Vent Card (G3-X)",
 
 "kamenridercraft:dragreder_advent.form": "Form: Base Form",
 "kamenridercraft:darkwing_advent.form": "Form: Base Form",
@@ -2893,7 +2896,9 @@
 "kamenridercraft:drag_shield_vent_form_ryuga.form": "Form: Guard Vent",
 "kamenridercraft:giga_cannon_vent.form": "Form: Shoot Vent",
 "kamenridercraft:giga_tector_vent.form": "Form: Guard Vent",
-
+"kamenridercraft:kuuga_legend_vent.form": "Form: Legend Vent (Kuuga)",
+"kamenridercraft:agito_legend_vent.form": "Form: Legend Vent (Agito)",
+"kamenridercraft:g3_x_legend_vent.form": "Form: Legend Vent (G3-X)",
 
 "item.kamenridercraft.faiz_logo": "Faiz Logo",
 "item.kamenridercraft.faizhead": "Faiz Helmet",

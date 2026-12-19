@@ -2264,7 +2264,7 @@
 "item.kamenridercraft.apollogeist_core": "アポロガイストコア",
 "kamenridercraft:apollogeist_core.form": "フォーム: 基本フォーム",
 "item.kamenridercraft.apollogeist_reborn_core": "再生アポロガイストコア",
-"kamenridercraft:apollogeist_core_reborn.form": "フォーム: 再生アポロガイスト",
+"kamenridercraft:apollogeist_reborn_core.form": "フォーム: 再生アポロガイスト",
 "item.kamenridercraft.apollo_shot": "アポロショット",
 "item.kamenridercraft.geist_cutter": "ガイストカッター",
 "item.kamenridercraft.geist_double_cutter": "ガイストダブルカッター",
@@ -2859,6 +2859,9 @@
 "item.kamenridercraft.clear_vent": "クリアベント（ベルデ）",
 "item.kamenridercraft.time_vent": "タイムベント（オーディン）",
 "item.kamenridercraft.accele_vent": "アクセルベント（オルタナティブ）",
+"item.kamenridercraft.kuuga_legend_vent": "レジェンドベント（クウガ）",
+"item.kamenridercraft.agito_legend_vent": "レジェンドベント（アギト）",
+"item.kamenridercraft.g3_x_legend_vent": "レジェンドベント（G3-X）",
 
 "kamenridercraft:dragreder_advent.form": "フォーム: 基本フォーム",
 "kamenridercraft:darkwing_advent.form": "フォーム: 基本フォーム",
@@ -2890,7 +2893,9 @@
 "kamenridercraft:drag_shield_vent_form_ryuga.form": "フォーム: ガードベント",
 "kamenridercraft:giga_cannon_vent.form": "フォーム: シュートベント",
 "kamenridercraft:giga_tector_vent.form": "フォーム: ガードベント",
-
+"kamenridercraft:kuuga_legend_vent.form": "フォーム: レジェンドベント（クウガ）",
+"kamenridercraft:agito_legend_vent.form": "フォーム: レジェンドベント（アギト）",
+"kamenridercraft:g3_x_legend_vent.form": "フォーム: レジェンドベント（G3-X）",
 
 "item.kamenridercraft.faiz_logo": "ファイズクレスト",
 "item.kamenridercraft.faizhead": "ファイズのヘルメット",
@@ -9296,8 +9301,8 @@
 "kamenridercraft:harinezumi_seed_x_egg.form": "フォーム: ヘッジホッグプラス",
 "item.kamenridercraft.zou_seed_x_eggs": "ゾウシードエグズ",
 "kamenridercraft:zou_seed_x_eggs.form": "フォーム: エレファントプラス",
-
-
+"item.kamenridercraft.my_th_seed_x_eggs_christmas": "マイスシードエグズ（クリスマスver.）",
+"item.kamenridercraft.my_th_seed_x_eggs_charadeco": "マイスシードエグズ(キャラデコver.)",
 
 "item.kamenridercraft.zeztz_ride_x_eggs": "ゼッツライドエグズ",
 
