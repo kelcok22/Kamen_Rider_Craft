@@ -87,6 +87,7 @@ public class GotchardRiderItems {
     public static List<Item> NEED_ITEM_TriCatcher = new ArrayList<>();
     public static List<Item> NEED_ITEM_ZukyunLiger = new ArrayList<>();
     public static List<Item> NEED_ITEM_KesuOrochi = new ArrayList<>();
+    public static List<Item> NEED_ITEM_AngelPtera = new ArrayList<>();
 
     public static List<Item> NEED_ITEM_SushiHopper = new ArrayList<>();
 
