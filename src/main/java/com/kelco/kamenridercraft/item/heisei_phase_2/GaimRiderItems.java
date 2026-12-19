@@ -2,10 +2,7 @@ package com.kelco.kamenridercraft.item.heisei_phase_2;
 
 import com.kelco.kamenridercraft.KamenRiderCraftCore;
 import com.kelco.kamenridercraft.client.renderer.armor.render_layer.render_layer_info.RenderLayerInfo;
-import com.kelco.kamenridercraft.client.renderer.armor.render_layer.render_layer_info.custom.GaimArmsRenderLayerInfo;
-import com.kelco.kamenridercraft.client.renderer.armor.render_layer.render_layer_info.custom.RengezaRenderLayerInfo;
-import com.kelco.kamenridercraft.client.renderer.armor.render_layer.render_layer_info.custom.RocketRenderLayerInfo;
-import com.kelco.kamenridercraft.client.renderer.armor.render_layer.render_layer_info.custom.miniRenderLayerInfo;
+import com.kelco.kamenridercraft.client.renderer.armor.render_layer.render_layer_info.custom.*;
 import com.kelco.kamenridercraft.effects.EffectCore;
 import com.kelco.kamenridercraft.entity.mobs.MobsCore;
 import com.kelco.kamenridercraft.item.base_items.*;
@@ -18,6 +15,7 @@ import com.kelco.kamenridercraft.world.inventory.LockseedHolderGuiMenu;
 import com.mojang.blaze3d.vertex.PoseStack;
 import io.netty.buffer.Unpooled;
 import net.minecraft.client.renderer.MultiBufferSource;
+import net.minecraft.client.renderer.RenderType;
 import net.minecraft.core.component.DataComponents;
 import net.minecraft.core.particles.ParticleTypes;
 import net.minecraft.core.registries.Registries;
@@ -82,8 +80,34 @@ public class GaimRiderItems {
     public static String[] canUseJimberArms = new String[]{"gaim", "ryugen", "zangetsu", "bravo", "knuckle"};
 
     public static final DeferredItem<Item> LORD_BARON_CORE = ITEMS.register("lord_baron_core",
-            () -> new RiderFormChangeItem(new Item.Properties(), "_lord_baron", "baron", "blank").changeSlot(2)
-                    .setFormDelay(10).setModelName("gaim_logo").useBasicModel());
+            () -> new RiderFormChangeItem(new Item.Properties(), "_lord_baron", "baron", "blank")
+                {
+                    public void SetTransformationUnlimitedModels(List<RenderLayerInfo> layerInfo, ItemStack itemStack, LivingEntity rider, EquipmentSlot slot, double henshin_tick) {
+                        if (slot == EquipmentSlot.HEAD && RiderDriverItem.isTransforming(rider) && henshin_tick < 23 && RiderDriverItem.wasSlotChanged(itemStack, 1)) {
+                            layerInfo.add(new GrowHenshinRenderLayerInfo("transforming/helheim_vine", null,1){
+                                public RenderType getRenderType(float partialTick, LivingEntity livingEntity) {
+                                    float f = (float) livingEntity.tickCount + partialTick;
+                                    return RenderType.breezeWind(ResourceLocation.fromNamespaceAndPath(KamenRiderCraftCore.MOD_ID, "textures/armor/transforming/helheim_vines.png"), f / 160, f / 160);
+                                }
+                            });
+                        }
+                    }
+                    public void transformationEffect(ItemStack itemstack, LivingEntity player, Double tick) {
+                    super.transformationEffect(itemstack, player, tick);
+                    if (tick == 60D) {
+                        AnimationUtil.playPose(player, "baron.henshin_standard_or_switch");
+                    }
+                    if (tick == 10d) {
+                        ((ServerLevel) player.level()).sendParticles(ModParticles.RED_SPARK_PARTICLES.get(),
+                                player.getX(), player.getY() + 1,
+                                player.getZ(), 100, 0, 0, 0, 1);
+                        ((ServerLevel) player.level()).sendParticles(ModParticles.GREEN_SPARK_PARTICLES.get(),
+                                player.getX(), player.getY() + 1,
+                                player.getZ(), 100, 0, 0, 0, 1);
+                    }
+
+                }
+            }.changeSlot(2).setFormDelay(10).setModelName("gaim_logo").useBasicModel());
 
     public static final DeferredItem<Item> BRAVO_CORE_KING = ITEMS.register("bravo_core_king",
             () -> new RiderFormChangeItem(new Item.Properties(), "_king", "bravo", "blank").changeSlot(2)
@@ -1539,6 +1563,18 @@ public class GaimRiderItems {
                     new MobEffectInstance(MobEffects.MOVEMENT_SPEED, 40, 1, true, false),
                     new MobEffectInstance(MobEffects.DAMAGE_BOOST, 40, 2, true, false),
                     new MobEffectInstance(MobEffects.DAMAGE_RESISTANCE, 40, 1, true, false)) {
+
+                public void SetTransformationUnlimitedModels(List<RenderLayerInfo> layerInfo, ItemStack itemStack, LivingEntity rider, EquipmentSlot slot, double henshin_tick) {
+                    if (slot == EquipmentSlot.HEAD && RiderDriverItem.isTransforming(rider) && henshin_tick < 23 && RiderDriverItem.wasSlotChanged(itemStack, 1)) {
+                        layerInfo.add(new GrowHenshinRenderLayerInfo("transforming/helheim_vine", null,1){
+                            public RenderType getRenderType(float partialTick, LivingEntity livingEntity) {
+                                float f = (float) livingEntity.tickCount + partialTick;
+                                return RenderType.breezeWind(ResourceLocation.fromNamespaceAndPath(KamenRiderCraftCore.MOD_ID, "textures/armor/transforming/helheim_vines.png"), f / 160, f / 160);
+                            }
+                        });
+                    }
+                }
+
                 public void transformationEffect(ItemStack itemstack, LivingEntity player, Double tick) {
                     super.transformationEffect(itemstack, player, tick);
                     if (tick == 30D && !RiderDriverItem.isTransformingFromBlank(itemstack, player)) {
