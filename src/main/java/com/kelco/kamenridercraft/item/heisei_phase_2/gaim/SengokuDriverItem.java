@@ -81,7 +81,7 @@ public class SengokuDriverItem extends RiderDriverItem {
             RiderFormChangeItem formItem = getFormItem(itemStack, 1);
             if (getFormItem(itemStack, 2) == GaimRiderItems.JIMBER_GAIM_CORE.get() && itemStack.getItem() instanceof RiderDriverItem belt)
                 layerInfo.add(new RenderLayerInfo("belts/parts/sengoku_driver_" + belt.baseFormItem.getFormName(false), null));
-           if (getFormItem(itemStack, 2,henshin_tick) != GaimRiderItems.SUIKA_CORE.get()||getFormItem(itemStack, 2,henshin_tick) == CrossSeriesRiderItems.SIC_KUROKAGE_TOOPERS_SUIKA_CORE.get()){
+           if (getFormItem(itemStack, 2,henshin_tick) != GaimRiderItems.SUIKA_CORE.get()&&getFormItem(itemStack, 2,henshin_tick) != GaimRiderItems.LORD_BARON_CORE.get()||getFormItem(itemStack, 2,henshin_tick) == CrossSeriesRiderItems.SIC_KUROKAGE_TOOPERS_SUIKA_CORE.get()){
                if (formItem==GaimRiderItems.SHOWA_RIDER_LOCKSEED.asItem())layerInfo.add(new RenderLayerInfo("belts/parts/sengoku_driver_showa", null));
                else if (formItem.toString().contains("heisei_"))layerInfo.add(new RenderLayerInfo("belts/parts/sengoku_driver_heisei", null));
                 else layerInfo.add(new RenderLayerInfo("belts/parts/sengoku_driver_" + formItem.getFormName(false), null));
@@ -124,26 +124,6 @@ public class SengokuDriverItem extends RiderDriverItem {
     public void setCustomAnimations(RiderArmorItem an, long instanceId, AnimationState<RiderArmorItem> state, AnimationProcessor<RiderArmorItem> animationProcessor) {
         GeoBone head = animationProcessor.getBone("fifteen");
         if (head!=null)head.setHidden(Objects.equals(riderName, "fifteen"));
-        Entity entity = state.getData(DataTickets.ENTITY);
-        if (entity instanceof LivingEntity RIDER) {
-            GeoBone body = animationProcessor.getBone("body");
-            if (body != null) {
-
-                if (getFormItem(RIDER.getItemBySlot(EquipmentSlot.FEET),2,getBaseHenshinTick(RIDER.getItemBySlot(EquipmentSlot.FEET),RIDER))==GaimRiderItems.SUIKA_CORE_OODAMA_MODE.asItem()) {
-                    double GetBallOld = RIDER.getAttribute(KRCAttributes.BALL_ROT_OLD).getBaseValue();
-                    double GetBall = RIDER.getAttribute(KRCAttributes.BALL_ROT).getBaseValue();
-                    double GetWheelOld = RIDER.getAttribute(KRCAttributes.WHEEL_ROT_OLD).getBaseValue();
-                    double GetWheel = RIDER.getAttribute(KRCAttributes.WHEEL_ROT).getBaseValue();
-                    float wheel = (float) Mth.lerp(state.getPartialTick(), GetWheelOld, GetWheel);
-                    float ball = (float) Mth.lerp(state.getPartialTick(), GetBallOld, GetBall);
-                        body.setRotY(wheel);
-                        body.setRotZ(ball-1.5f);
-                } else{
-                    body.setRotZ(0);
-                    body.setRotY(0);
-                }
-            }
-        }
     }
 
     @Override

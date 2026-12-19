@@ -6,6 +6,8 @@ import com.kelco.kamenridercraft.client.renderer.armor.RiderArmorRenderer;
 import com.kelco.kamenridercraft.item.base_items.RiderArmorItem;
 import com.kelco.kamenridercraft.item.base_items.RiderDriverItem;
 import com.kelco.kamenridercraft.item.heisei_phase_2.DriveRiderItems;
+import com.kelco.kamenridercraft.item.heisei_phase_2.GaimRiderItems;
+import com.kelco.kamenridercraft.item.heisei_phase_2.gaim.SengokuDriverItem;
 import com.kelco.kamenridercraft.world.attribute.KRCAttributes;
 import net.minecraft.resources.ResourceLocation;
 import net.minecraft.util.Mth;
@@ -80,7 +82,6 @@ public class RiderArmorModel<T extends RiderArmorItem> extends GeoModel<T> {
     @Override
     public void setCustomAnimations(T an, long instanceId, AnimationState<T> state) {
         Entity entity = state.getData(DataTickets.ENTITY);
-
         if (entity instanceof LivingEntity RIDER) {
             double GetTransforming = RIDER.getAttribute(KRCAttributes.IS_TRANSFORMING).getBaseValue();
             double GetBallOld = RIDER.getAttribute(KRCAttributes.BALL_ROT_OLD).getBaseValue();
@@ -95,6 +96,17 @@ public class RiderArmorModel<T extends RiderArmorItem> extends GeoModel<T> {
             float ball = (float) Mth.lerp(state.getPartialTick(), GetBallOld, GetBall);
             float Cape = (float) Mth.lerp(state.getPartialTick(), GetCapeOld, GetCape);
 
+
+            GeoBone body = getAnimationProcessor().getBone("body");
+            if (body != null) {
+                if (RIDER.getItemBySlot(EquipmentSlot.FEET).getItem()instanceof SengokuDriverItem belt&&RiderDriverItem.getFormItem(RIDER.getItemBySlot(EquipmentSlot.FEET),2,belt.getBaseHenshinTick(RIDER.getItemBySlot(EquipmentSlot.FEET),RIDER))== GaimRiderItems.SUIKA_CORE_OODAMA_MODE.asItem()) {
+                    body.setRotY(wheel);
+                    body.setRotZ(ball-1.5f);
+                } else{
+                    body.setRotZ(0);
+                    body.setRotY(0);
+                }
+            }
 
 
             GeoBone head = getAnimationProcessor().getBone("armorHead");

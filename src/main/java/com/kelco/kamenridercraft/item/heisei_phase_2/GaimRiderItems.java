@@ -3125,7 +3125,7 @@ public class GaimRiderItems {
                         }
                     }
                 }
-            }.alsoChange1stSlot(BLOOD_ORANGE_LOCKSEED.asItem()).setModifiedPosition("big_shoes.modifier").setModifiedPositionLayer("position_1").changeSlot(2).setFormDelay(10).useBasicModel().useBasicModel().useHoverTex().addToList(GAIM_TAB_ITEM));
+            }.alsoChange1stSlot(BLOOD_ORANGE_LOCKSEED.asItem()).setModifiedPosition("big_shoes.modifier").setModifiedPositionLayer("position_1").changeSlot(2).setFormDelay(10).useBasicModel().useBasicModel().addToList(GAIM_TAB_ITEM));
 
 
     public static void register(IEventBus eventBus) {
