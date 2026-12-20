@@ -1159,6 +1159,9 @@ public class RiderBlocks {
     public static final DeferredBlock<Block> PROTO_MIGHTY_PLUSH = registerBlock("proto_mighty_plush",
             () -> new HatBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.BLACK_WOOL), Block.box(4, 0, 4, 12, 10, 12)).AddToTabList(RIDER_DECOR));
 
+    public static final DeferredBlock<Block> MUTEKI_MIGHTY_PLUSH = registerBlock("muteki_mighty_plush",
+            () -> new HatBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.BLACK_WOOL), Block.box(4, 0, 4, 12, 10, 12)).AddToTabList(RIDER_DECOR));
+
     public static final DeferredBlock<Block> HOPPER1_PLUSH = registerBlock("hopper1_plush",
             () -> new HatBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.GREEN_WOOL), Block.box(4, 0, 4, 12, 10, 12)).AddToTabList(RIDER_DECOR));
 
