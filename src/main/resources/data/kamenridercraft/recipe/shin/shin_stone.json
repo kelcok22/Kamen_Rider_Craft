@@ -1,0 +1,18 @@
+{
+	"type": "kamenridercraft:dna_extractor",
+	"primary_input": {
+		"item": "kamenridercraft:grasshopper"
+	},
+	"optional_input": {
+		"item": "kamenridercraft:empty_vial"
+	},
+	"outputs": [
+		{
+			"result": {
+				"count": 1,
+				"id": "kamenridercraft:shin_stone"
+			},
+			"weight": 15
+		}
+	]
+}
