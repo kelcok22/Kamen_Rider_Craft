@@ -8591,6 +8591,7 @@
 "kamenridercraft:catchula_ride_chemy_card.form": "フォーム: トライキャッチャー",
 "kamenridercraft:zukyumpire_ride_chemy_card.form": "フォーム: ズッキュンライガー",
 "kamenridercraft:kesuzo_ride_chemy_card.form": "フォーム: ケスオロチ",
+"kamenridercraft:jyamatanoorochi_ride_chemy_card_g.form": "フォーム: ケスオロチ",
 
 "kamenridercraft:hopper_ride_chemy_card.form": "フォーム: スシホッパー",
 
@@ -10244,7 +10245,8 @@
 "block.kamenridercraft.ferbus": "ファーバス",
 "block.kamenridercraft.yurusen_plush": "ユルセンぬいぐるみ",
 "block.kamenridercraft.mighty_plush": "マイティぬいぐるみ",
-"block.kamenridercraft.proto_mighty_plush": "プロトマイティぬいぐるみ",
+"block.kamenridercraft.proto_mighty_plush": "マイティぬいぐるみ（プロト）",
+"block.kamenridercraft.muteki_mighty_plush": "マイティぬいぐるみ（ムテキ）",
 "block.kamenridercraft.hopper1_plush": "ホッパー1ぬいぐるみ",
 "block.kamenridercraft.hopper1_plush_daybreak": "デイブレイクホッパー1ぬいぐるみ",
 "block.kamenridercraft.hopper1_plush_wither": "ホッパー1 ぬいぐるみ",
