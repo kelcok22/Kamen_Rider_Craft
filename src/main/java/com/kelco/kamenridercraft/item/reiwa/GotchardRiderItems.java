@@ -87,7 +87,6 @@ public class GotchardRiderItems {
     public static List<Item> NEED_ITEM_TriCatcher = new ArrayList<>();
     public static List<Item> NEED_ITEM_ZukyunLiger = new ArrayList<>();
     public static List<Item> NEED_ITEM_KesuOrochi = new ArrayList<>();
-    public static List<Item> NEED_ITEM_AngelPtera = new ArrayList<>();
 
     public static List<Item> NEED_ITEM_SushiHopper = new ArrayList<>();
 
@@ -895,9 +894,42 @@ public class GotchardRiderItems {
             () -> new RiderFormChangeItem(new Item.Properties(), "", "", "").isGlowing().addToList(GOTCHARD_TAB_ITEM)
                     .addToList(ChemyRiserItem.allChemy).addToList(ChemyRiserItem.occultChemy).useBasicModel());
 
+    public static final DeferredItem <Item> JYAMATANOOROCHI_RIDE_CHEMY_CARD_G = ITEMS.register("jyamatanoorochi_ride_chemy_card_g",
+            () -> new RideChemyCardItem(new Item.Properties(), "_kesu_orochi", "gotchard", "gotchardriver_belt",
+            new MobEffectInstance(MobEffects.NIGHT_VISION, 400, 1, true, false)) {
+                public void transformationEffect(ItemStack itemstack, LivingEntity player) {
+                    super.transformationEffect(itemstack, player);
+                    ((ServerLevel) player.level()).sendParticles(ModParticles.WHITE_SPARK_PARTICLES.get(),
+                            player.getX(), player.getY() + 1,
+                            player.getZ(), 50, 0, 0, 0, 1);
+                    ((ServerLevel) player.level()).sendParticles(ModParticles.PINK_SPARK_PARTICLES.get(),
+                            player.getX(), player.getY() + 1,
+                            player.getZ(), 50, 0, 0, 0, 1);
+                    ((ServerLevel) player.level()).sendParticles(ModParticles.BLUE_SPARK_PARTICLES.get(),
+                            player.getX(), player.getY() + 1,
+                            player.getZ(), 100, 0, 0, 0, 1);
+                }
+            }.addCompatibilityList(Gotchards).addAlternative(KESUZO_RIDE_CHEMY_CARD.get()).addNeedItemList(NEED_ITEM_KesuOrochi)
+                    .isGlowing().useBasicModel().setModelName("jyamatanoorochi_ride_chemy_card"));
+
     public static final DeferredItem<Item> JYAMATANOOROCHI_RIDE_CHEMY_CARD = ITEMS.register("jyamatanoorochi_ride_chemy_card",
-            () -> new CopyChemyCardItem(new Item.Properties(), GUTSSHOVEL_RIDE_CHEMY_CARD_V.get()).addToList(NEED_ITEM_OrochiShovel).addToList(NEED_ITEM_KesuOrochi)
-                    .addToList(ChemyRiserItem.allChemy).addToList(ChemyRiserItem.occultChemy).addToList(GOTCHARD_TAB_ITEM).useBasicModel());
+            () -> new RiderFormChangeItem(new Item.Properties(), "_orochi_shovel", "valvarad_rider", "valvaradriver_belt",
+                    new MobEffectInstance(MobEffects.DAMAGE_BOOST, 40, 0, true, false),
+                    new MobEffectInstance(EffectCore.PUNCH, 40, 0, true, false)) {
+                public void transformationEffect(ItemStack itemstack, LivingEntity player) {
+                    super.transformationEffect(itemstack, player);
+                    ((ServerLevel) player.level()).sendParticles(ModParticles.PURPLE_SPARK_PARTICLES.get(),
+                            player.getX(), player.getY() + 1,
+                            player.getZ(), 50, 0, 0, 0, 1);
+                    ((ServerLevel) player.level()).sendParticles(ModParticles.PINK_SPARK_PARTICLES.get(),
+                            player.getX(), player.getY() + 1,
+                            player.getZ(), 50, 0, 0, 0, 1);
+                    ((ServerLevel) player.level()).sendParticles(ModParticles.ORANGE_SPARK_PARTICLES.get(),
+                            player.getX(), player.getY() + 1,
+                            player.getZ(), 100, 0, 0, 0, 1);
+                }
+            }.isGlowing().addAlternative(JYAMATANOOROCHI_RIDE_CHEMY_CARD_G.get()).addToList(NEED_ITEM_OrochiShovel).addToList(NEED_ITEM_KesuOrochi)
+                    .addToList(ChemyRiserItem.allChemy).addToList(ChemyRiserItem.occultChemy).addToList(GOTCHARD_TAB_ITEM));
 
     public static final DeferredItem<Item> NINETAIL_RIDE_CHEMY_CARD = ITEMS.register("ninetail_ride_chemy_card",
             () -> new RiderFormChangeItem(new Item.Properties(), "", "", "").isGlowing().addToList(GOTCHARD_TAB_ITEM)
