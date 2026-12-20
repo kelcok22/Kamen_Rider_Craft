@@ -109,6 +109,21 @@
           "type": "minecraft:item",
           "name": "kamenridercraft:merrychristmas_gochizo",
           "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "kamenridercraft:my_th_seed_x_eggs_christmas",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "kamenridercraft:my_th_seed_x_eggs_charadeco",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "kamenridercraft:muteki_mighty_plush",
+          "weight": 1
         }
       ]
     }

@@ -815,6 +815,7 @@ public class KRCCreativeTabs {
             event.accept(RiderBlocks.GANBERIZING_MACHINE);
             event.accept(RiderBlocks.MIGHTY_PLUSH);
             event.accept(RiderBlocks.PROTO_MIGHTY_PLUSH);
+            event.accept(RiderBlocks.MUTEKI_MIGHTY_PLUSH);
             event.accept(RiderBlocks.SALTY_HAT);
 
         } else if (event.getTab() == BUILDTab.get()) {
