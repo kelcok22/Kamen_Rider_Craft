@@ -80,7 +80,7 @@ public class GaimArmsRenderLayerInfo extends RenderLayerInfo {
             }
         }
 
-        if (this.model.contains("orange") || this.model.contains("ichigo") || this.model.contains("kiwi") ||
+        if (this.model.contains("orange") || this.model.contains("ichigo") &&!this.model.contains("rider")|| this.model.contains("kiwi") ||
                 this.model.contains("ringo") || this.model.contains("melon")
                 || this.model.contains("zakuro")) {
             GeoBone orange_1 = model.getBone("orange_1").orElse(null);
@@ -240,7 +240,7 @@ public class GaimArmsRenderLayerInfo extends RenderLayerInfo {
                     orange_4_upper2.setRotX(0);
                 }
             }
-        } else if (this.model.contains("drive") ||this.model.contains("kuuga") || this.model.contains("agito") || this.model.contains("ryuki") ||this.model.contains("faiz") || this.model.contains("blade") || this.model.contains("hibiki") || this.model.contains("kabuto") || this.model.contains("den_o") || this.model.contains("kiva") || this.model.contains("decade") || this.model.contains("wizard") || this.model.contains("gaim") || this.model.contains("budou") || this.model.contains("pine") || this.model.contains("matsubokkuri")) {
+        } else if (this.model.contains("drive") || this.model.contains("rider_ichigo")||this.model.contains("kuuga") || this.model.contains("agito") || this.model.contains("ryuki") ||this.model.contains("faiz") || this.model.contains("blade") || this.model.contains("hibiki") || this.model.contains("kabuto") || this.model.contains("den_o") || this.model.contains("kiva") || this.model.contains("decade") || this.model.contains("wizard") || this.model.contains("gaim") || this.model.contains("budou") || this.model.contains("pine") || this.model.contains("matsubokkuri")) {
             GeoBone pine_1 = model.getBone("pine_1").orElse(null);
             GeoBone pine_1_upper = model.getBone("pine_1_upper").orElse(null);
             GeoBone pine_2 = model.getBone("pine_2").orElse(null);
