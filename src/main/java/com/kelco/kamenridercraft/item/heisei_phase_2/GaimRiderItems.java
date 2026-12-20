@@ -8,6 +8,7 @@ import com.kelco.kamenridercraft.entity.mobs.MobsCore;
 import com.kelco.kamenridercraft.item.base_items.*;
 import com.kelco.kamenridercraft.item.heisei_phase_1.DecadeRiderItems;
 import com.kelco.kamenridercraft.item.heisei_phase_2.gaim.*;
+import com.kelco.kamenridercraft.network.payload.AnimPayload;
 import com.kelco.kamenridercraft.particle.ModParticles;
 import com.kelco.kamenridercraft.util.AnimationUtil;
 import com.kelco.kamenridercraft.world.attribute.KRCAttributes;
@@ -38,7 +39,9 @@ import net.minecraft.world.food.FoodProperties;
 import net.minecraft.world.inventory.AbstractContainerMenu;
 import net.minecraft.world.item.*;
 import net.minecraft.world.item.component.ItemContainerContents;
+import net.minecraft.world.phys.Vec3;
 import net.neoforged.bus.api.IEventBus;
+import net.neoforged.neoforge.network.PacketDistributor;
 import net.neoforged.neoforge.registries.DeferredItem;
 import net.neoforged.neoforge.registries.DeferredRegister;
 import software.bernie.geckolib.cache.object.BakedGeoModel;
@@ -1437,15 +1440,25 @@ public class GaimRiderItems {
                     new MobEffectInstance(MobEffects.DAMAGE_BOOST, 40, 2, true, false),
                     new MobEffectInstance(MobEffects.DAMAGE_RESISTANCE, 40, 1, true, false),
                     new MobEffectInstance(MobEffects.DIG_SPEED, 40, 1, true, false)) {
+                public void SetTransformationUnlimitedModels(List<RenderLayerInfo> layerInfo, ItemStack itemStack, LivingEntity rider, EquipmentSlot slot, double henshin_tick) {
+                    if (slot == EquipmentSlot.HEAD && RiderDriverItem.isTransforming(rider) && henshin_tick < 23 && RiderDriverItem.wasSlotChanged(itemStack, 1)) {
+                        layerInfo.add(new GrowHenshinRenderLayerInfo("transforming/helheim_vine", null,1){
+                            public RenderType getRenderType(float partialTick, LivingEntity livingEntity) {
+                                float f = (float) livingEntity.tickCount + partialTick;
+                                return RenderType.breezeWind(ResourceLocation.fromNamespaceAndPath(KamenRiderCraftCore.MOD_ID, "textures/armor/transforming/helheim_vines.png"), f / 160, f / 160);
+                            }
+                        });
+                    }
+                }
                 public void transformationEffect(ItemStack itemstack, LivingEntity player, Double tick) {
                     super.transformationEffect(itemstack, player, tick);
                     if (tick == 30D && !RiderDriverItem.isTransformingFromBlank(itemstack, player)) {
                         AnimationUtil.playPose(player, "gaim.henshin_standard_or_switch");
                     }
                     if (tick == 1D) {
-                        ((ServerLevel) player.level()).sendParticles(ModParticles.PURPLE_SPARK_PARTICLES.get(),
+                        ((ServerLevel) player.level()).sendParticles(ParticleTypes.CAMPFIRE_SIGNAL_SMOKE,
                                 player.getX(), player.getY() + 1,
-                                player.getZ(), 100, 0, 0, 0, 1);
+                                player.getZ(), 100, 1, 0, 1, 1);
                         ((ServerLevel) player.level()).sendParticles(ModParticles.GOLD_SPARK_PARTICLES.get(),
                                 player.getX(), player.getY() + 1,
                                 player.getZ(), 100, 0, 0, 0, 1);
@@ -2152,6 +2165,11 @@ public class GaimRiderItems {
     public static final DeferredItem<Item> RIDER_ICHIGO_LOCKSEED = ITEMS.register("rider_ichigo_lockseed",
             () -> new RiderFormChangeItem(new Item.Properties(), "rider_ichigo_arms", "gaim", "sengoku_driver_belt"
                     , new MobEffectInstance(MobEffects.JUMP, 40, 2, true, false)) {
+                public void SetTransformationUnlimitedModels(List<RenderLayerInfo> layerInfo, ItemStack itemStack, LivingEntity rider, EquipmentSlot slot, double henshin_tick) {
+                    if (slot == EquipmentSlot.HEAD && RiderDriverItem.isTransforming(rider) && henshin_tick < 23 && RiderDriverItem.wasSlotChanged(itemStack, 1)) {
+                        layerInfo.add(new GaimArmsRenderLayerInfo("rider_ichigo_arms_fruit", "rider_ichigo_arms_fruit"));
+                    }
+                }
                 public void transformationEffect(ItemStack itemstack, LivingEntity player, Double tick) {
                     super.transformationEffect(itemstack, player, tick);
                     if (tick == 1D) {
@@ -2172,9 +2190,15 @@ public class GaimRiderItems {
                     new MobEffectInstance(MobEffects.DAMAGE_BOOST, 40, 1, true, false)
                     , new MobEffectInstance(MobEffects.MOVEMENT_SPEED, 40, 1, true, false)
                     , new MobEffectInstance(MobEffects.JUMP, 40, 2, true, false)) {
+                public void SetTransformationUnlimitedModels(List<RenderLayerInfo> layerInfo, ItemStack itemStack, LivingEntity rider, EquipmentSlot slot, double henshin_tick) {
+                    if (slot == EquipmentSlot.HEAD && RiderDriverItem.isTransforming(rider) && henshin_tick < 23 && RiderDriverItem.wasSlotChanged(itemStack, 1)) {
+                        layerInfo.add(new GaimArmsRenderLayerInfo("rider_ichigo_arms_fruit", "rider_ichigo_arms_fruit"));
+                    }
+                }
                 public void transformationEffect(ItemStack itemstack, LivingEntity player, Double tick) {
                     super.transformationEffect(itemstack, player, tick);
                     if (tick == 1D) {
+                        AnimationUtil.playPose(player, "ichigo.pose");
                         ((ServerLevel) player.level()).sendParticles(ModParticles.RED_SPARK_PARTICLES.get(),
                                 player.getX(), player.getY() + 1,
                                 player.getZ(), 100, 0, 0, 0, 1);
@@ -2387,7 +2411,7 @@ public class GaimRiderItems {
                     new MobEffectInstance(MobEffects.MOVEMENT_SPEED, 40, 0, true, false)) {
                 public void SetTransformationUnlimitedModels(List<RenderLayerInfo> layerInfo, ItemStack itemStack, LivingEntity rider, EquipmentSlot slot, double henshin_tick) {
                     if (slot == EquipmentSlot.HEAD && RiderDriverItem.isTransforming(rider) && henshin_tick < 23 && RiderDriverItem.wasSlotChanged(itemStack, 1)) {
-                        layerInfo.add(new GaimArmsRenderLayerInfo("hibiki_arms_fruit", "hibki_arms_fruit"));
+                        layerInfo.add(new GaimArmsRenderLayerInfo("hibiki_arms_fruit", "hibiki_arms_fruit"));
                     }
                 }
                 public void transformationEffect(ItemStack itemstack, LivingEntity player, Double tick) {
