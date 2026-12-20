@@ -1455,13 +1455,17 @@ public class GaimRiderItems {
                     if (tick == 30D && !RiderDriverItem.isTransformingFromBlank(itemstack, player)) {
                         AnimationUtil.playPose(player, "gaim.henshin_standard_or_switch");
                     }
-                    if (tick == 1D) {
+                    if (tick == 10D) {
                         ((ServerLevel) player.level()).sendParticles(ParticleTypes.CAMPFIRE_SIGNAL_SMOKE,
                                 player.getX(), player.getY() + 1,
-                                player.getZ(), 100, 1, 0, 1, 1);
+                                player.getZ(), 100, 0, 0, 0, 0.01);
                         ((ServerLevel) player.level()).sendParticles(ModParticles.GOLD_SPARK_PARTICLES.get(),
                                 player.getX(), player.getY() + 1,
                                 player.getZ(), 100, 0, 0, 0, 1);
+                        ((ServerLevel) player.level()).sendParticles(ModParticles.DARK_BLUE_SPARK_PARTICLES.get(),
+                                player.getX(), player.getY() + 1,
+                                player.getZ(), 100, 0, 0, 0, 1);
+
 
 
                     }
