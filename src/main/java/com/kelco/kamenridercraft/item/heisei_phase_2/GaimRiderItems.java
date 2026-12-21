@@ -209,7 +209,7 @@ public class GaimRiderItems {
                                 player.getZ(), 100, 0, 0, 0, 1);
                     }
                 }
-            }.changeSlot(2).setFormDelay(10).changeSlot(2).setModelName("gaim_logo").useBasicModel());
+            }.changeSlot(2).setFormDelay(1).changeSlot(2).setModelName("gaim_logo").useBasicModel());
 
     public static final DeferredItem<Item> GAIM_CORE_DRIVE = ITEMS.register("gaim_core_drive",
             () -> new RiderFormChangeItem(new Item.Properties(), "_drive", "gaim", "sengoku_driver_belt",
@@ -1064,7 +1064,6 @@ public class GaimRiderItems {
                         layerInfo.add(new GaimArmsRenderLayerInfo("zangetsu_kachidoki_arms_fruit", "kachidoki_arms_fruit"));
                     }
                 }
-
                 public void transformationEffect(ItemStack itemstack, LivingEntity player, Double tick) {
                     super.transformationEffect(itemstack, player, tick);
                     if (tick == 30D && !RiderDriverItem.isTransformingFromBlank(itemstack, player)) {
@@ -1082,6 +1081,20 @@ public class GaimRiderItems {
                 }
             }.setFormDelay(1).alsoChange2ndSlot(ZENGETSU_CORE_KACHIDOKI.get()).resetFormToBase().addToList(GAIM_TAB_ITEM));
 
+    /**
+    Orange
+     Banana
+    Budou
+     Matsubokkuri
+    Donguri
+     Durian
+    Melon Energy
+    Kurumi
+    Cherry Energy
+    Peach Energy
+    Lemon Energy
+     **/
+
     public static final DeferredItem<Item> KIWAMI_LOCKSEED = ITEMS.register("kiwami_lockseed",
             () -> new RiderFormChangeItem(new Item.Properties().rarity(Rarity.RARE), "kiwami_arms", "gaim", "sengoku_driver_belt",
                     new MobEffectInstance(MobEffects.NIGHT_VISION, 400, 0, true, false),
@@ -1092,6 +1105,29 @@ public class GaimRiderItems {
                     new MobEffectInstance(MobEffects.REGENERATION, 40, 2, true, false),
                     new MobEffectInstance(MobEffects.DIG_SPEED, 40, 3, true, false),
                     new MobEffectInstance(MobEffects.FIRE_RESISTANCE, 40, 0, true, false)) {
+
+                public void SetTransformationUnlimitedModels(List<RenderLayerInfo> layerInfo, ItemStack itemStack, LivingEntity rider, EquipmentSlot slot, double henshin_tick) {
+                    super.SetUnlimitedModels(layerInfo, itemStack, rider, slot);
+                    if (slot == EquipmentSlot.HEAD && RiderDriverItem.isTransforming(rider) && henshin_tick < 23&&RiderDriverItem.isTransformingFromBlank(itemStack, rider)) {
+                        layerInfo.add(new GaimArmsRenderLayerInfo("kachidoki_arms_fruit", "kachidoki_arms_fruit"));
+                    }
+                    if (slot == EquipmentSlot.HEAD && RiderDriverItem.isTransforming(rider) && henshin_tick < 23 && RiderDriverItem.wasSlotChanged(itemStack, 1)) {
+                        if (!RiderDriverItem.isTransformingFromBlank(itemStack, rider))layerInfo.add(new RenderLayerInfo("kachidoki_arms", "kachidoki_arms"));
+                        layerInfo.add(new GaimKiwamiArmsRenderLayerInfo("orange_arms_fruit", "orange_arms_fruit",0));
+                        layerInfo.add(new GaimKiwamiArmsRenderLayerInfo("banana_arms_fruit", "banana_arms_fruit",1));
+                        layerInfo.add(new GaimKiwamiArmsRenderLayerInfo("budou_arms_fruit", "budou_arms_fruit",2));
+                        layerInfo.add(new GaimKiwamiArmsRenderLayerInfo("matsubokkuri_arms_fruit", "matsubokkuri_arms_fruit",3));
+                        layerInfo.add(new GaimKiwamiArmsRenderLayerInfo("donguri_arms_fruit", "matsubokkuri_arms_fruit",4));
+                        layerInfo.add(new GaimKiwamiArmsRenderLayerInfo("durian_arms_fruit", "durian_arms_fruit",5));
+                        layerInfo.add(new GaimKiwamiArmsRenderLayerInfo("melon_energy_arms_fruit", "melon_energy_arms_fruit",6));
+                        layerInfo.add(new GaimKiwamiArmsRenderLayerInfo("kurumi_arms_fruit", "matsubokkuri_arms_fruit",7));
+                        layerInfo.add(new GaimKiwamiArmsRenderLayerInfo("cherry_energy_arms_fruit", "cherry_energy_arms_fruit",8));
+                        layerInfo.add(new GaimKiwamiArmsRenderLayerInfo("peach_energy_arms_fruit", "peach_energy_arms_fruit",9));
+                        layerInfo.add(new GaimKiwamiArmsRenderLayerInfo("lemon_energy_arms_fruit", "lemon_energy_arms_fruit",10));
+
+                    }
+                }
+
                 public void transformationEffect(ItemStack itemstack, LivingEntity player, Double tick) {
                     super.transformationEffect(itemstack, player, tick);
                     if (tick == 1D) {
