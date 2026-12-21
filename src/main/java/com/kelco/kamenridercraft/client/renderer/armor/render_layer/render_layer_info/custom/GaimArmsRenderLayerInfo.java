@@ -80,9 +80,78 @@ public class GaimArmsRenderLayerInfo extends RenderLayerInfo {
             }
         }
 
-        if (this.model.contains("orange") || this.model.contains("ichigo") &&!this.model.contains("rider")|| this.model.contains("kiwi") ||
+        if (this.model.contains("energy")) {
+            GeoBone body = model.getBone("body").orElse(null);
+            if (body != null) {
+                body.updateScale(1.1f, 1.1f, 1.1f);
+            }
+
+            GeoBone orange_1 = model.getBone("orange_1").orElse(null);
+            GeoBone orange_1_upper = model.getBone("orange_1_upper").orElse(null);
+            GeoBone orange_2 = model.getBone("orange_2").orElse(null);
+            GeoBone orange_2_upper = model.getBone("orange_2_upper").orElse(null);
+            GeoBone orange_3 = model.getBone("orange_3").orElse(null);
+            GeoBone orange_3_upper = model.getBone("orange_3_upper").orElse(null);
+            GeoBone orange_4 = model.getBone("orange_4").orElse(null);
+            GeoBone orange_4_upper = model.getBone("orange_4_upper").orElse(null);
+
+            if (orange_1 != null && henshin_tick < 8) {
+                orange_1.setRotZ(getMovement(0f, 140F, 8f, (float) (henshin_tick)));
+                if (orange_1_upper != null && henshin_tick < 4) {
+                    orange_1_upper.setRotZ(getMovement(0f, -150F, 4f, (float) (henshin_tick)));
+                }
+            } else if (orange_1 != null && henshin_tick >= 8) {
+                orange_1.setRotZ(0);
+                if (orange_1_upper != null) {
+                    orange_1_upper.setRotZ(0);
+                }
+            }
+
+            if (orange_2 != null && henshin_tick < 8) {
+                orange_2.setRotZ(getMovement(0f, -140F, 8f, (float) (henshin_tick)));
+                if (orange_2_upper != null && henshin_tick < 4) {
+                    orange_2_upper.setRotZ(getMovement(0f, 150F, 4f, (float) (henshin_tick)));
+                }
+            } else if (orange_2 != null && henshin_tick >= 8) {
+                orange_2.setRotZ(0);
+                if (orange_2_upper != null) {
+                    orange_2_upper.setRotZ(0);
+                }
+            }
+
+            if (orange_3 != null && henshin_tick < 8) {
+                orange_3.setRotX(getMovement(0f, 180F, 8f, (float) (henshin_tick)));
+                if (orange_3_upper != null && henshin_tick < 6) {
+                    orange_3_upper.setRotX(getMovement(0f, 140F, 6f, (float) (henshin_tick)));
+                }
+            } else if (orange_3 != null && henshin_tick >= 8) {
+                orange_3.setRotX(0);
+                if (orange_3_upper != null) {
+                    orange_3_upper.setRotX(0);
+                }
+            }
+
+            if (orange_4 != null && henshin_tick < 8) {
+                orange_4.setRotX(getMovement(0f, -155F, 8f, (float) (henshin_tick)));
+                if (orange_4_upper != null && henshin_tick < 6) {
+                    orange_4_upper.setRotX(getMovement(0f, 120F, 6f, (float) (henshin_tick)));
+                }
+            } else if (orange_4 != null && henshin_tick >= 8) {
+                orange_4.setRotX(0);
+                if (orange_4_upper != null) {
+                    orange_4_upper.setRotX(0);
+                }
+            }
+        } else {
+            GeoBone body = model.getBone("body").orElse(null);
+            if (body != null) {
+                body.updateScale(1, 1, 1);
+            }
+        }
+
+        if (this.model.contains("orange") || this.model.contains("ichigo") && !this.model.contains("rider") || this.model.contains("kiwi") ||
                 this.model.contains("ringo") || this.model.contains("melon")
-                || this.model.contains("zakuro")||this.model.contains("w_arms_fruit")|| this.model.contains("ooo") ) {
+                || this.model.contains("zakuro") || this.model.contains("w_arms_fruit") || this.model.contains("ooo")) {
             GeoBone orange_1 = model.getBone("orange_1").orElse(null);
             GeoBone orange_1_upper = model.getBone("orange_1_upper").orElse(null);
             GeoBone orange_2 = model.getBone("orange_2").orElse(null);
@@ -240,7 +309,13 @@ public class GaimArmsRenderLayerInfo extends RenderLayerInfo {
                     orange_4_upper2.setRotX(0);
                 }
             }
-        } else if (this.model.contains("drive") || this.model.contains("rider_ichigo")|| this.model.contains("fourze")||this.model.contains("kuuga") || this.model.contains("agito") || this.model.contains("ryuki") ||this.model.contains("faiz") || this.model.contains("blade") || this.model.contains("hibiki") || this.model.contains("kabuto") || this.model.contains("den_o") || this.model.contains("kiva") || this.model.contains("decade") || this.model.contains("wizard") || this.model.contains("gaim") || this.model.contains("budou") || this.model.contains("pine") || this.model.contains("matsubokkuri")) {
+        } else if (this.model.contains("drive") || this.model.contains("rider_ichigo") || this.model.contains("fourze")
+                || this.model.contains("kuuga") || this.model.contains("agito") || this.model.contains("ryuki")
+                || this.model.contains("faiz") || this.model.contains("blade") || this.model.contains("hibiki")
+                || this.model.contains("kabuto") || this.model.contains("den_o") || this.model.contains("kiva")
+                || this.model.contains("decade") || this.model.contains("wizard") || this.model.contains("gaim")
+                || this.model.contains("budou") || this.model.contains("pine") || this.model.contains("matsubokkuri")
+                || this.model.contains("durian")) {
             GeoBone pine_1 = model.getBone("pine_1").orElse(null);
             GeoBone pine_1_upper = model.getBone("pine_1_upper").orElse(null);
             GeoBone pine_2 = model.getBone("pine_2").orElse(null);
@@ -357,12 +432,16 @@ public class GaimArmsRenderLayerInfo extends RenderLayerInfo {
     }
 
     private float getMovement(float start, float end, float tickTotal, float currentTick) {
-        if (currentTick < 0) return end;
+        if (currentTick < 0) {
+            return end;
+        }
         return Mth.lerp((tickTotal - currentTick) / tickTotal, start, end) * Mth.DEG_TO_RAD;
     }
 
     private float getPosMovement(float start, float end, float tickTotal, float currentTick) {
-        if (currentTick < 0) return end;
+        if (currentTick < 0) {
+            return end;
+        }
         return Mth.lerp((tickTotal - currentTick) / tickTotal, start, end);
     }
 
