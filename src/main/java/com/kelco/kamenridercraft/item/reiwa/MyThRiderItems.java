@@ -282,14 +282,26 @@ public class MyThRiderItems {
                     new MobEffectInstance(MobEffects.MOVEMENT_SLOWDOWN, 40, 0,true,false),
                     new MobEffectInstance(EffectCore.SLASH, 40, 2,true,false),
                     new MobEffectInstance(MobEffects.DAMAGE_BOOST, 40, 1,true,false)){
-                public void transformationEffect(ItemStack itemstack, LivingEntity player) {
-                    super.transformationEffect(itemstack, player);
-                    ((ServerLevel) player.level()).sendParticles(ModParticles.BLUE_SPARK_PARTICLES.get(),
-                            player.getX(), player.getY()+1,
-                            player.getZ(), 100, 0, 0, 0, 1);
-                    ((ServerLevel) player.level()).sendParticles(ModParticles.YELLOW_SPARK_PARTICLES.get(),
-                            player.getX(), player.getY()+1,
-                            player.getZ(), 100, 0, 0, 0, 1);
+                public void transformationEffect(ItemStack itemstack, LivingEntity player, Double tick) {
+                    super.transformationEffect(itemstack, player, tick);
+                    if (tick == 30d) {
+                        player.level().playSound(null, player.getX(), player.getY(), player.getZ(), SoundEvents.OMINOUS_BOTTLE_DISPOSE, SoundSource.PLAYERS, 1.0F, 1F);
+                        ((ServerLevel) player.level()).sendParticles(ModParticles.MY_TH_GEM_EAGLE_PARTICLES.get(),
+                                player.getX(), player.getY() + 1,
+                                player.getZ(), 100, 0, 0, 0, 1);
+                        LightningBolt thunder = new LightningBolt(EntityType.LIGHTNING_BOLT, player.level());
+                        thunder.setVisualOnly(true);
+                        thunder.setPos(player.getX(), -1 + player.getY(), player.getZ());
+                        player.level().addFreshEntity(thunder);
+                    }
+                    if (tick == 10d) {
+                        ((ServerLevel) player.level()).sendParticles(ModParticles.BLUE_SPARK_PARTICLES.get(),
+                                player.getX(), player.getY()+1,
+                                player.getZ(), 100, 0, 0, 0, 1);
+                        ((ServerLevel) player.level()).sendParticles(ModParticles.YELLOW_SPARK_PARTICLES.get(),
+                                player.getX(), player.getY()+1,
+                                player.getZ(), 100, 0, 0, 0, 1);
+                    }
                 }
             }.setSlotOneAbility("cannon", 1).isGlowing().IsBeltGlowing().hasCape().addNeedItemList(NEED_ITEM_RISING).addAlternative(RIDE_X_EGGS_5_RYUZ.get()).addSwitchForm(RIDE_X_EGGS_5_RISING_PURGED.get()).changeBeltModel("geo/belts/zeztz_riderbelt.geo.json").setModelName("ride_x_eggs_5"));
 
