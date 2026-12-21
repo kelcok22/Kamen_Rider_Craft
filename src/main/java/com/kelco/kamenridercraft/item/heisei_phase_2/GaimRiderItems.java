@@ -787,6 +787,9 @@ public class GaimRiderItems {
 
                 public void transformationEffect(ItemStack itemstack, LivingEntity player, Double tick) {
                     super.transformationEffect(itemstack, player, tick);
+                    if (tick == 30D) {
+                        AnimationUtil.playPose(player, "gaim.henshin_energy");
+                    }
                     if (tick == 1D) {
                         ((ServerLevel) player.level()).sendParticles(ModParticles.YELLOW_SPARK_PARTICLES.get(),
                                 player.getX(), player.getY() + 1,
@@ -836,6 +839,10 @@ public class GaimRiderItems {
 
                 public void transformationEffect(ItemStack itemstack, LivingEntity player, Double tick) {
                     super.transformationEffect(itemstack, player, tick);
+                    if (tick == 30D) {
+                        AnimationUtil.playPose(player, "gaim.henshin_energy");
+                    }
+
                     if (tick == 1D) {
                         ((ServerLevel) player.level()).sendParticles(ModParticles.RED_SPARK_PARTICLES.get(),
                                 player.getX(), player.getY() + 1,
@@ -885,6 +892,9 @@ public class GaimRiderItems {
 
                 public void transformationEffect(ItemStack itemstack, LivingEntity player, Double tick) {
                     super.transformationEffect(itemstack, player, tick);
+                    if (tick == 30D) {
+                        AnimationUtil.playPose(player, "gaim.henshin_energy");
+                    }
                     if (tick == 1D) {
                         ((ServerLevel) player.level()).sendParticles(ModParticles.PINK_SPARK_PARTICLES.get(),
                                 player.getX(), player.getY() + 1,
@@ -938,6 +948,9 @@ public class GaimRiderItems {
 
                 public void transformationEffect(ItemStack itemstack, LivingEntity player, Double tick) {
                     super.transformationEffect(itemstack, player, tick);
+                    if (tick == 30D) {
+                        AnimationUtil.playPose(player, "gaim.henshin_energy");
+                    }
                     if (tick == 1D) {
                         ((ServerLevel) player.level()).sendParticles(ModParticles.GREEN_SPARK_PARTICLES.get(),
                                 player.getX(), player.getY() + 1,
@@ -960,6 +973,9 @@ public class GaimRiderItems {
 
                 public void transformationEffect(ItemStack itemstack, LivingEntity player, Double tick) {
                     super.transformationEffect(itemstack, player, tick);
+                    if (tick == 30D) {
+                        AnimationUtil.playPose(player, "gaim.henshin_energy");
+                    }
                     if (tick == 1D) {
                         ((ServerLevel) player.level()).sendParticles(ModParticles.BROWN_SPARK_PARTICLES.get(),
                                 player.getX(), player.getY() + 1,
@@ -1009,6 +1025,9 @@ public class GaimRiderItems {
 
                 public void transformationEffect(ItemStack itemstack, LivingEntity player, Double tick) {
                     super.transformationEffect(itemstack, player, tick);
+                    if (tick == 30D) {
+                        AnimationUtil.playPose(player, "gaim.henshin_energy");
+                    }
                     if (tick == 1D) {
                         ((ServerLevel) player.level()).sendParticles(ModParticles.RED_SPARK_PARTICLES.get(),
                                 player.getX(), player.getY() + 1,
@@ -1032,6 +1051,9 @@ public class GaimRiderItems {
 
                 public void transformationEffect(ItemStack itemstack, LivingEntity player, Double tick) {
                     super.transformationEffect(itemstack, player, tick);
+                    if (tick == 30D) {
+                        AnimationUtil.playPose(player, "gaim.henshin_energy");
+                    }
                     if (tick == 1D) {
                         ((ServerLevel) player.level()).sendParticles(ModParticles.RED_SPARK_PARTICLES.get(),
                                 player.getX(), player.getY() + 1,
@@ -1739,10 +1761,10 @@ public class GaimRiderItems {
                     new MobEffectInstance(MobEffects.DAMAGE_RESISTANCE, 40, 0, true, false)) {
                 public void transformationEffect(ItemStack itemstack, LivingEntity player, Double tick) {
                     super.transformationEffect(itemstack, player, tick);
+                    if (tick == 30D) {
+                        AnimationUtil.playPose(player, "gaim.henshin_standard_or_Switch");
+                    }
                     if (tick == 1D) {
-                        if (tick == 30D) {
-                            AnimationUtil.playPose(player, "gaim.henshin_standard_or_Switch");
-                        }
                         ((ServerLevel) player.level()).sendParticles(ModParticles.BROWN_SPARK_PARTICLES.get(),
                                 player.getX(), player.getY() + 1,
                                 player.getZ(), 100, 0, 0, 0, 1);
@@ -1934,6 +1956,13 @@ public class GaimRiderItems {
 
                 public void transformationEffect(ItemStack itemstack, LivingEntity player, Double tick) {
                     super.transformationEffect(itemstack, player, tick);
+                    if (tick == 30D) {
+                        if (player.getItemBySlot(EquipmentSlot.FEET).toString().contains("genesis")) {
+                            AnimationUtil.playPose(player, "gaim.henshin_energy");
+                        } else {
+                            AnimationUtil.playPose(player, "gaim.henshin_standard_or_switch");
+                        }
+                    }
                     if (tick == 1D) {
                         ((ServerLevel) player.level()).sendParticles(ModParticles.RED_SPARK_PARTICLES.get(),
                                 player.getX(), player.getY() + 1,
@@ -1958,6 +1987,13 @@ public class GaimRiderItems {
 
                 public void transformationEffect(ItemStack itemstack, LivingEntity player, Double tick) {
                     super.transformationEffect(itemstack, player, tick);
+                    if (tick == 30D) {
+                        if (player.getItemBySlot(EquipmentSlot.FEET).toString().contains("genesis")) {
+                            AnimationUtil.playPose(player, "gaim.henshin_energy");
+                        } else {
+                            AnimationUtil.playPose(player, "gaim.henshin_standard_or_switch");
+                        }
+                    }
                     if (tick == 1D) {
                         ((ServerLevel) player.level()).sendParticles(ModParticles.ORANGE_SPARK_PARTICLES.get(),
                                 player.getX(), player.getY() + 1,
@@ -1979,6 +2015,13 @@ public class GaimRiderItems {
 
                 public void transformationEffect(ItemStack itemstack, LivingEntity player, Double tick) {
                     super.transformationEffect(itemstack, player, tick);
+                    if (tick == 30D) {
+                        if (player.getItemBySlot(EquipmentSlot.FEET).toString().contains("genesis")) {
+                            AnimationUtil.playPose(player, "gaim.henshin_energy");
+                        } else {
+                            AnimationUtil.playPose(player, "gaim.henshin_standard_or_switch");
+                        }
+                    }
                     if (tick == 1D) {
                         ((ServerLevel) player.level()).sendParticles(ModParticles.RED_SPARK_PARTICLES.get(),
                                 player.getX(), player.getY() + 1,
@@ -2009,6 +2052,13 @@ public class GaimRiderItems {
 
                 public void transformationEffect(ItemStack itemstack, LivingEntity player, Double tick) {
                     super.transformationEffect(itemstack, player, tick);
+                    if (tick == 30D) {
+                        if (player.getItemBySlot(EquipmentSlot.FEET).toString().contains("genesis")) {
+                            AnimationUtil.playPose(player, "gaim.henshin_energy");
+                        } else {
+                            AnimationUtil.playPose(player, "gaim.henshin_standard_or_switch");
+                        }
+                    }
                     if (tick == 1D) {
                         ((ServerLevel) player.level()).sendParticles(ModParticles.WHITE_SPARK_PARTICLES.get(),
                                 player.getX(), player.getY() + 1,
@@ -2034,6 +2084,13 @@ public class GaimRiderItems {
 
                 public void transformationEffect(ItemStack itemstack, LivingEntity player, Double tick) {
                     super.transformationEffect(itemstack, player, tick);
+                    if (tick == 30D) {
+                        if (player.getItemBySlot(EquipmentSlot.FEET).toString().contains("genesis")) {
+                            AnimationUtil.playPose(player, "gaim.henshin_energy");
+                        } else {
+                            AnimationUtil.playPose(player, "gaim.henshin_standard_or_switch");
+                        }
+                    }
                     if (tick == 1D) {
                         ((ServerLevel) player.level()).sendParticles(ModParticles.RED_SPARK_PARTICLES.get(),
                                 player.getX(), player.getY() + 1,
@@ -2063,6 +2120,13 @@ public class GaimRiderItems {
 
                 public void transformationEffect(ItemStack itemstack, LivingEntity player, Double tick) {
                     super.transformationEffect(itemstack, player, tick);
+                    if (tick == 30D) {
+                        if (player.getItemBySlot(EquipmentSlot.FEET).toString().contains("genesis")) {
+                            AnimationUtil.playPose(player, "gaim.henshin_energy");
+                        } else {
+                            AnimationUtil.playPose(player, "gaim.henshin_standard_or_switch");
+                        }
+                    }
                     if (tick == 1D) {
                         ((ServerLevel) player.level()).sendParticles(ModParticles.GREEN_SPARK_PARTICLES.get(),
                                 player.getX(), player.getY() + 1,
@@ -2087,6 +2151,13 @@ public class GaimRiderItems {
 
                 public void transformationEffect(ItemStack itemstack, LivingEntity player, Double tick) {
                     super.transformationEffect(itemstack, player, tick);
+                    if (tick == 30D) {
+                        if (player.getItemBySlot(EquipmentSlot.FEET).toString().contains("genesis")) {
+                            AnimationUtil.playPose(player, "gaim.henshin_energy");
+                        } else {
+                            AnimationUtil.playPose(player, "gaim.henshin_standard_or_switch");
+                        }
+                    }
                     if (tick == 1D) {
                         ((ServerLevel) player.level()).sendParticles(ModParticles.GREEN_SPARK_PARTICLES.get(),
                                 player.getX(), player.getY() + 1,
@@ -2112,6 +2183,13 @@ public class GaimRiderItems {
 
                 public void transformationEffect(ItemStack itemstack, LivingEntity player, Double tick) {
                     super.transformationEffect(itemstack, player, tick);
+                    if (tick == 30D) {
+                        if (player.getItemBySlot(EquipmentSlot.FEET).toString().contains("genesis")) {
+                            AnimationUtil.playPose(player, "gaim.henshin_energy");
+                        } else {
+                            AnimationUtil.playPose(player, "gaim.henshin_standard_or_switch");
+                        }
+                    }
                     if (tick == 1D) {
                         ((ServerLevel) player.level()).sendParticles(ModParticles.YELLOW_SPARK_PARTICLES.get(),
                                 player.getX(), player.getY() + 1,
@@ -2136,6 +2214,13 @@ public class GaimRiderItems {
 
                 public void transformationEffect(ItemStack itemstack, LivingEntity player, Double tick) {
                     super.transformationEffect(itemstack, player, tick);
+                    if (tick == 30D) {
+                        if (player.getItemBySlot(EquipmentSlot.FEET).toString().contains("genesis")) {
+                            AnimationUtil.playPose(player, "gaim.henshin_energy");
+                        } else {
+                            AnimationUtil.playPose(player, "gaim.henshin_standard_or_switch");
+                        }
+                    }
                     if (tick == 1D) {
                         ((ServerLevel) player.level()).sendParticles(ModParticles.RED_SPARK_PARTICLES.get(),
                                 player.getX(), player.getY() + 1,
@@ -2157,6 +2242,13 @@ public class GaimRiderItems {
 
                 public void transformationEffect(ItemStack itemstack, LivingEntity player, Double tick) {
                     super.transformationEffect(itemstack, player, tick);
+                    if (tick == 30D) {
+                        if (player.getItemBySlot(EquipmentSlot.FEET).toString().contains("genesis")) {
+                            AnimationUtil.playPose(player, "gaim.henshin_energy");
+                        } else {
+                            AnimationUtil.playPose(player, "gaim.henshin_standard_or_switch");
+                        }
+                    }
                     if (tick == 1D) {
                         ((ServerLevel) player.level()).sendParticles(ModParticles.RED_SPARK_PARTICLES.get(),
                                 player.getX(), player.getY() + 1,
@@ -2179,6 +2271,13 @@ public class GaimRiderItems {
 
                 public void transformationEffect(ItemStack itemstack, LivingEntity player, Double tick) {
                     super.transformationEffect(itemstack, player, tick);
+                    if (tick == 30D) {
+                        if (player.getItemBySlot(EquipmentSlot.FEET).toString().contains("genesis")) {
+                            AnimationUtil.playPose(player, "gaim.henshin_energy");
+                        } else {
+                            AnimationUtil.playPose(player, "gaim.henshin_standard_or_switch");
+                        }
+                    }
                     if (tick == 1D) {
                         ((ServerLevel) player.level()).sendParticles(ModParticles.PURPLE_SPARK_PARTICLES.get(),
                                 player.getX(), player.getY() + 1,
@@ -2200,6 +2299,13 @@ public class GaimRiderItems {
 
                 public void transformationEffect(ItemStack itemstack, LivingEntity player, Double tick) {
                     super.transformationEffect(itemstack, player, tick);
+                    if (tick == 30D) {
+                        if (player.getItemBySlot(EquipmentSlot.FEET).toString().contains("genesis")) {
+                            AnimationUtil.playPose(player, "gaim.henshin_energy");
+                        } else {
+                            AnimationUtil.playPose(player, "gaim.henshin_standard_or_switch");
+                        }
+                    }
                     if (tick == 1D) {
                         ((ServerLevel) player.level()).sendParticles(ModParticles.BLUE_SPARK_PARTICLES.get(),
                                 player.getX(), player.getY() + 1,
@@ -2222,6 +2328,13 @@ public class GaimRiderItems {
 
                 public void transformationEffect(ItemStack itemstack, LivingEntity player, Double tick) {
                     super.transformationEffect(itemstack, player, tick);
+                    if (tick == 30D) {
+                        if (player.getItemBySlot(EquipmentSlot.FEET).toString().contains("genesis")) {
+                            AnimationUtil.playPose(player, "gaim.henshin_energy");
+                        } else {
+                            AnimationUtil.playPose(player, "gaim.henshin_standard_or_switch");
+                        }
+                    }
                     if (tick == 1D) {
                         ((ServerLevel) player.level()).sendParticles(ModParticles.RED_SPARK_PARTICLES.get(),
                                 player.getX(), player.getY() + 1,
@@ -2244,6 +2357,13 @@ public class GaimRiderItems {
 
                 public void transformationEffect(ItemStack itemstack, LivingEntity player, Double tick) {
                     super.transformationEffect(itemstack, player, tick);
+                    if (tick == 30D) {
+                        if (player.getItemBySlot(EquipmentSlot.FEET).toString().contains("genesis")) {
+                            AnimationUtil.playPose(player, "gaim.henshin_energy");
+                        } else {
+                            AnimationUtil.playPose(player, "gaim.henshin_standard_or_switch");
+                        }
+                    }
                     if (tick == 1D) {
                         ((ServerLevel) player.level()).sendParticles(ModParticles.RED_SPARK_PARTICLES.get(),
                                 player.getX(), player.getY() + 1,
@@ -2268,6 +2388,13 @@ public class GaimRiderItems {
 
                 public void transformationEffect(ItemStack itemstack, LivingEntity player, Double tick) {
                     super.transformationEffect(itemstack, player, tick);
+                    if (tick == 30D) {
+                        if (player.getItemBySlot(EquipmentSlot.FEET).toString().contains("genesis")) {
+                            AnimationUtil.playPose(player, "gaim.henshin_energy");
+                        } else {
+                            AnimationUtil.playPose(player, "gaim.henshin_standard_or_switch");
+                        }
+                    }
                     if (tick == 1D) {
                         ((ServerLevel) player.level()).sendParticles(ModParticles.YELLOW_SPARK_PARTICLES.get(),
                                 player.getX(), player.getY() + 1,
@@ -2288,6 +2415,13 @@ public class GaimRiderItems {
 
                 public void transformationEffect(ItemStack itemstack, LivingEntity player, Double tick) {
                     super.transformationEffect(itemstack, player, tick);
+                    if (tick == 30D) {
+                        if (player.getItemBySlot(EquipmentSlot.FEET).toString().contains("genesis")) {
+                            AnimationUtil.playPose(player, "gaim.henshin_energy");
+                        } else {
+                            AnimationUtil.playPose(player, "gaim.henshin_standard_or_switch");
+                        }
+                    }
                     if (tick == 1D) {
                         ((ServerLevel) player.level()).sendParticles(ModParticles.RED_SPARK_PARTICLES.get(),
                                 player.getX(), player.getY() + 1,
@@ -2308,6 +2442,13 @@ public class GaimRiderItems {
 
                 public void transformationEffect(ItemStack itemstack, LivingEntity player, Double tick) {
                     super.transformationEffect(itemstack, player, tick);
+                    if (tick == 30D) {
+                        if (player.getItemBySlot(EquipmentSlot.FEET).toString().contains("genesis")) {
+                            AnimationUtil.playPose(player, "gaim.henshin_energy");
+                        } else {
+                            AnimationUtil.playPose(player, "gaim.henshin_standard_or_switch");
+                        }
+                    }
                     if (tick == 1D) {
                         AnimationUtil.playPose(player, "ichigo.pose");
                         ((ServerLevel) player.level()).sendParticles(ModParticles.RED_SPARK_PARTICLES.get(),
@@ -2334,6 +2475,13 @@ public class GaimRiderItems {
 
                 public void transformationEffect(ItemStack itemstack, LivingEntity player, Double tick) {
                     super.transformationEffect(itemstack, player, tick);
+                    if (tick == 30D) {
+                        if (player.getItemBySlot(EquipmentSlot.FEET).toString().contains("genesis")) {
+                            AnimationUtil.playPose(player, "gaim.henshin_energy");
+                        } else {
+                            AnimationUtil.playPose(player, "gaim.henshin_standard_or_switch");
+                        }
+                    }
                     if (tick == 1D) {
                         AnimationUtil.playPose(player, "ichigo.pose");
                         ((ServerLevel) player.level()).sendParticles(ModParticles.RED_SPARK_PARTICLES.get(),
