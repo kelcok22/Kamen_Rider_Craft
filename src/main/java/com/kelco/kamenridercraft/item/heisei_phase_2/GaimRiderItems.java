@@ -1943,6 +1943,11 @@ public class GaimRiderItems {
                     new MobEffectInstance(MobEffects.JUMP, 40, 0, true, false),
                     new MobEffectInstance(MobEffects.DAMAGE_BOOST, 40, 1, true, false),
                     new MobEffectInstance(EffectCore.PUNCH, 40, 0, true, false)) {
+                public void SetTransformationUnlimitedModels(List<RenderLayerInfo> layerInfo, ItemStack itemStack, LivingEntity rider, EquipmentSlot slot, double henshin_tick) {
+                    if (slot == EquipmentSlot.HEAD && RiderDriverItem.isTransforming(rider) && henshin_tick < 23 && RiderDriverItem.wasSlotChanged(itemStack, 1)) {
+                        layerInfo.add(new GaimArmsRenderLayerInfo("w_arms_fruit", "w_arms_fruit"));
+                    }
+                }
                 public void transformationEffect(ItemStack itemstack, LivingEntity player, Double tick) {
                     super.transformationEffect(itemstack, player, tick);
                     if (tick == 1D) {
@@ -2311,6 +2316,11 @@ public class GaimRiderItems {
                     new MobEffectInstance(MobEffects.JUMP, 40, 0, true, false),
                     new MobEffectInstance(MobEffects.DAMAGE_BOOST, 40, 1, true, false),
                     new MobEffectInstance(EffectCore.PUNCH, 40, 0, true, false)) {
+                public void SetTransformationUnlimitedModels(List<RenderLayerInfo> layerInfo, ItemStack itemStack, LivingEntity rider, EquipmentSlot slot, double henshin_tick) {
+                    if (slot == EquipmentSlot.HEAD && RiderDriverItem.isTransforming(rider) && henshin_tick < 23 && RiderDriverItem.wasSlotChanged(itemStack, 1)) {
+                        layerInfo.add(new GaimArmsRenderLayerInfo("w_arms_fruit", "w_arms_fruit"));
+                    }
+                }
                 public void transformationEffect(ItemStack itemstack, LivingEntity player, Double tick) {
                     super.transformationEffect(itemstack, player, tick);
                     if (tick == 1D) {

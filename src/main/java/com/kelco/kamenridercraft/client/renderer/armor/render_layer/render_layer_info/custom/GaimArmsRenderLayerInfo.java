@@ -82,7 +82,7 @@ public class GaimArmsRenderLayerInfo extends RenderLayerInfo {
 
         if (this.model.contains("orange") || this.model.contains("ichigo") &&!this.model.contains("rider")|| this.model.contains("kiwi") ||
                 this.model.contains("ringo") || this.model.contains("melon")
-                || this.model.contains("zakuro")) {
+                || this.model.contains("zakuro")||this.model.contains("w_arms_fruit")) {
             GeoBone orange_1 = model.getBone("orange_1").orElse(null);
             GeoBone orange_1_upper = model.getBone("orange_1_upper").orElse(null);
             GeoBone orange_2 = model.getBone("orange_2").orElse(null);
