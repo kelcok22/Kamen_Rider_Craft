@@ -2,6 +2,8 @@
   "values": {
     "kamenridercraft:helheim_sapling": {
       "chance": 0.3},
+    "kamenridercraft:warped_helheim_sapling": {
+      "chance": 0.3},
     "kamenridercraft:buffa_rider_core_id_cracked": {
       "chance": 0.8},
     "kamenridercraft:togechi_rider_core_id_cracked": {
