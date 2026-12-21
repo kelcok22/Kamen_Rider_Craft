@@ -39,7 +39,7 @@
 				},
 				{
 					"name": "top",
-					"parent": "lemon_energy_side",
+					"parent": "shoulder",
 					"pivot": [-0.4, 27.3, 0],
 					"cubes": [
 						{"origin": [-0.75, 35.25, 0.1], "size": [1, 1, 1], "uv": [12, 2]}

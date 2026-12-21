@@ -52,20 +52,25 @@
 					]
 				},
 				{
+					"name": "dragon_right_shoulder2",
+					"parent": "arms",
+					"pivot": [-3.9, 29.3, 0],
+					"cubes": [
+						{"origin": [-3.4, 27.3, -2], "size": [5, 4, 4], "inflate": 0.6, "pivot": [-0.9, 29.3, 0], "rotation": [0, 0, 15], "uv": [14, 12], "mirror": true}
+					]
+				},
+				{
 					"name": "dragon_left_shoulder",
 					"parent": "arms",
 					"pivot": [3.9, 29.3, 0],
 					"cubes": [
-						{"origin": [-1.6, 27.3, -2], "size": [5, 4, 4], "inflate": 0.6, "pivot": [0.9, 29.3, 0], "rotation": [0, 0, 35], "uv": [14, 12]}
+						{"origin": [-1.6, 27.3, -2], "size": [5, 4, 4], "inflate": 0.6, "pivot": [0.9, 29.3, 0], "rotation": [0, 0, -15], "uv": [14, 12]}
 					]
 				},
 				{
 					"name": "dragon_right_shoulder",
 					"parent": "arms",
-					"pivot": [-3.4, 29.3, 0],
-					"cubes": [
-						{"origin": [-2.4, 25.8, -2], "size": [4, 7, 4], "inflate": 0.6, "pivot": [-0.4, 29.3, 0], "rotation": [0, 0, 55], "uv": [28, 19], "mirror": true}
-					]
+					"pivot": [-3.4, 29.3, 0]
 				},
 				{
 					"name": "lemon_energy_cape",

@@ -94,6 +94,87 @@ public class GaimArmsRenderLayerInfo extends RenderLayerInfo {
             GeoBone orange_3_upper = model.getBone("orange_3_upper").orElse(null);
             GeoBone orange_4 = model.getBone("orange_4").orElse(null);
             GeoBone orange_4_upper = model.getBone("orange_4_upper").orElse(null);
+            GeoBone lemon_energy_cape = model.getBone("lemon_energy_cape").orElse(null);
+            GeoBone lemon_energy_cape_front = model.getBone("lemon_energy_cape_front").orElse(null);
+            GeoBone lemon_energy_side = model.getBone("lemon_energy_side").orElse(null);
+            GeoBone peach_upper = model.getBone("peach_upper").orElse(null);
+            GeoBone peach_back = model.getBone("peach_back").orElse(null);
+            GeoBone cherry_1 = model.getBone("cherry_1").orElse(null);
+            GeoBone cherry_2 = model.getBone("cherry_2").orElse(null);
+            GeoBone melon_energy_1 = model.getBone("melon_energy_1").orElse(null);
+            GeoBone melon_energy_2 = model.getBone("melon_energy_2").orElse(null);
+            GeoBone dragon_left_shoulder = model.getBone("dragon_left_shoulder").orElse(null);
+            GeoBone dragon_right_shoulder = model.getBone("dragon_right_shoulder").orElse(null);
+
+            if (dragon_left_shoulder != null && dragon_right_shoulder != null && henshin_tick < 6) {
+                dragon_left_shoulder.setPosY(getPosMovement(0f, -6f, 6f, (float) (henshin_tick)));
+                dragon_right_shoulder.setPosY(getPosMovement(0f, -6f, 6f, (float) (henshin_tick)));
+                dragon_left_shoulder.setPosX(getPosMovement(0f, 8f, 6f, (float) (henshin_tick)));
+                dragon_right_shoulder.setPosX(getPosMovement(0f, -8f, 6f, (float) (henshin_tick)));
+            } else if (dragon_left_shoulder != null && dragon_right_shoulder != null && henshin_tick >= 6) {
+                dragon_left_shoulder.updatePosition(0, 0, 0);
+                dragon_right_shoulder.updatePosition(0, 0, 0);
+            }
+
+            if (melon_energy_1 != null && melon_energy_2 != null && henshin_tick < 6) {
+                melon_energy_1.setRotZ(getMovement(0f, -40, 6f, (float) (henshin_tick)));
+                melon_energy_2.setRotZ(getMovement(0f, -250, 6f, (float) (henshin_tick)));
+                melon_energy_2.setPosY(getPosMovement(0f, -4f, 6f, (float) (henshin_tick)));
+            } else if (melon_energy_1 != null && melon_energy_2 != null && henshin_tick >= 6) {
+                melon_energy_1.setRotZ(0);
+                melon_energy_2.setRotZ(0);
+                melon_energy_2.setRotY(0);
+            }
+
+            if (cherry_1 != null && cherry_2 != null && henshin_tick < 6) {
+                cherry_1.updateScale(0.75f, 0.75f, 0.75f);
+                cherry_2.updateScale(0.75f, 0.75f, 0.75f);
+                cherry_1.setPosY(getPosMovement(0f, -8f, 6f, (float) (henshin_tick)));
+                cherry_2.setPosY(getPosMovement(0f, -8f, 6f, (float) (henshin_tick)));
+                cherry_1.setPosX(getPosMovement(0f, 4f, 6f, (float) (henshin_tick)));
+                cherry_2.setPosX(getPosMovement(0f, 4f, 6f, (float) (henshin_tick)));
+                cherry_2.setRotY(getMovement(0f, -180, 6f, (float) (henshin_tick)));
+                cherry_2.setRotZ(getMovement(0f, 20, 6f, (float) (henshin_tick)));
+            } else if (cherry_1 != null && cherry_2 != null && henshin_tick >= 6) {
+                cherry_1.updateScale(1f, 1f, 1f);
+                cherry_2.updateScale(1f, 1f, 1f);
+                cherry_1.updatePosition(0, 0, 0);
+                cherry_2.updatePosition(0, 0, 0);
+                cherry_2.setRotY(0);
+                cherry_2.setRotZ(0);
+            }
+
+            if (peach_upper != null && peach_back != null && henshin_tick < 8) {
+                peach_upper.setRotZ(getMovement(0f, 165, 8f, (float) (henshin_tick)));
+                peach_upper.updateScale(0.6f, 0.6f, 0.6f);
+                peach_upper.setPosY(getPosMovement(0f, -3f, 8f, (float) (henshin_tick)));
+                peach_upper.setPosX(getPosMovement(0f, -6f, 8f, (float) (henshin_tick)));
+                peach_back.setRotY(getMovement(0f, -90, 8f, (float) (henshin_tick)));
+            } else if (peach_upper != null && peach_back != null && henshin_tick >= 8) {
+                peach_upper.updateScale(1f, 1f, 1f);
+                peach_upper.updatePosition(0f, 0f, 0f);
+                peach_upper.setRotZ(0);
+                peach_back.setRotY(0);
+            }
+
+            if (lemon_energy_cape != null && lemon_energy_cape_front != null && henshin_tick < 4) {
+                lemon_energy_cape.setPosY(getPosMovement(0f, -18f, 4f, (float) (henshin_tick)));
+                lemon_energy_cape.updateScale(1.2f, 1.2f, 1.2f);
+                lemon_energy_cape_front.setHidden(true);
+            } else if (lemon_energy_cape != null && lemon_energy_cape_front != null && henshin_tick >= 4) {
+                lemon_energy_cape.setPosY(0);
+                lemon_energy_cape_front.setHidden(false);
+                lemon_energy_cape.updateScale(1f, 1f, 1f);
+            }
+
+            if (lemon_energy_side != null && henshin_tick < 10) {
+                lemon_energy_side.setPosY(getPosMovement(0f, -8f, 10f, (float) (henshin_tick)));
+                lemon_energy_side.setPosX(getPosMovement(0f, -8f, 10f, (float) (henshin_tick)));
+                lemon_energy_side.updateScale(0.6f, 0.6f, 0.6f);
+            } else if (lemon_energy_side != null && henshin_tick >= 10) {
+                lemon_energy_side.updateScale(1f, 1f, 1f);
+                lemon_energy_side.updatePosition(0, 0, 0);
+            }
 
             if (orange_1 != null && henshin_tick < 8) {
                 orange_1.setRotZ(getMovement(0f, 140F, 8f, (float) (henshin_tick)));
@@ -150,7 +231,7 @@ public class GaimArmsRenderLayerInfo extends RenderLayerInfo {
         }
 
         if (this.model.contains("orange") || this.model.contains("ichigo") && !this.model.contains("rider") || this.model.contains("kiwi") ||
-                this.model.contains("ringo") || this.model.contains("melon")
+                this.model.contains("ringo") || this.model.contains("melon") || this.model.contains("mango")
                 || this.model.contains("zakuro") || this.model.contains("w_arms_fruit") || this.model.contains("ooo")) {
             GeoBone orange_1 = model.getBone("orange_1").orElse(null);
             GeoBone orange_1_upper = model.getBone("orange_1_upper").orElse(null);
@@ -163,6 +244,31 @@ public class GaimArmsRenderLayerInfo extends RenderLayerInfo {
             GeoBone apple_1_upper = model.getBone("apple_1_upper").orElse(null);
             GeoBone apple_2_upper = model.getBone("apple_2_upper").orElse(null);
             GeoBone strawberry_upper = model.getBone("strawberry_upper").orElse(null);
+            GeoBone dragon_left_shoulder = model.getBone("left_shoulder").orElse(null);
+            GeoBone dragon_right_shoulder = model.getBone("right_shoulder").orElse(null);
+            GeoBone lemon_energy_cape = model.getBone("lemon_energy_cape").orElse(null);
+            GeoBone lemon_energy_cape_front = model.getBone("lemon_energy_cape_front").orElse(null);
+
+            if (dragon_left_shoulder != null && dragon_right_shoulder != null && henshin_tick < 6) {
+                dragon_left_shoulder.setPosY(getPosMovement(0f, -10f, 6f, (float) (henshin_tick)));
+                dragon_right_shoulder.setPosY(getPosMovement(0f, -10f, 6f, (float) (henshin_tick)));
+                dragon_left_shoulder.setPosX(getPosMovement(0f, 6f, 6f, (float) (henshin_tick)));
+                dragon_right_shoulder.setPosX(getPosMovement(0f, -6f, 6f, (float) (henshin_tick)));
+            } else if (dragon_left_shoulder != null && dragon_right_shoulder != null && henshin_tick >= 6) {
+                dragon_left_shoulder.updatePosition(0, 0, 0);
+                dragon_right_shoulder.updatePosition(0, 0, 0);
+            }
+
+
+            if (lemon_energy_cape != null && lemon_energy_cape_front != null && henshin_tick < 4) {
+                lemon_energy_cape.setPosY(getPosMovement(0f, -18f, 4f, (float) (henshin_tick)));
+                lemon_energy_cape.updateScale(1.2f, 1.2f, 1.2f);
+                lemon_energy_cape_front.setHidden(true);
+            } else if (lemon_energy_cape != null && lemon_energy_cape_front != null && henshin_tick >= 4) {
+                lemon_energy_cape.setPosY(0);
+                lemon_energy_cape_front.setHidden(false);
+                lemon_energy_cape.updateScale(1f, 1f, 1f);
+            }
 
             if (strawberry_upper != null && henshin_tick < 8) {
                 strawberry_upper.setRotZ(getMovement(0f, -70F, 8f, (float) (henshin_tick)));

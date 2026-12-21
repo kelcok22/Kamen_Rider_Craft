@@ -26,9 +26,9 @@
 					]
 				},
 				{
-					"name": "orange_3",
+					"name": "orange_4",
 					"parent": "arms",
-					"pivot": [0, 23.33, 3.8],
+					"pivot": [0, 24.33, -3.2],
 					"cubes": [
 						{
 							"origin": [-6, 24.7819, -3.00476],
@@ -42,9 +42,9 @@
 					]
 				},
 				{
-					"name": "orange_4",
+					"name": "orange_3",
 					"parent": "arms",
-					"pivot": [0, 24, -4],
+					"pivot": [0, 24.5, 3],
 					"cubes": [
 						{
 							"origin": [-6, 24.7819, 2.99524],

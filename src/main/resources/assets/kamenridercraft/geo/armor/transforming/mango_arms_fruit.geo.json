@@ -135,17 +135,17 @@
 				{
 					"name": "left_shoulder",
 					"parent": "arms",
-					"pivot": [3.9, 29.3, 0],
+					"pivot": [0.9, 31.3, 0],
 					"cubes": [
-						{"origin": [0.4, 27.3, -2], "size": [4, 6, 4], "inflate": 0.6, "uv": [16, 8], "mirror": true}
+						{"origin": [0.4, 27.3, -2], "size": [4, 6, 4], "inflate": 0.6, "pivot": [2.4, 30.3, 0], "rotation": [0, 0, -12.5], "uv": [16, 8], "mirror": true}
 					]
 				},
 				{
 					"name": "right_shoulder",
 					"parent": "arms",
-					"pivot": [-3.4, 29.3, 0],
+					"pivot": [-0.9, 31.3, 0],
 					"cubes": [
-						{"origin": [-4.4, 27.3, -2], "size": [4, 6, 4], "inflate": 0.6, "uv": [16, 8]}
+						{"origin": [-4.4, 27.3, -2], "size": [4, 6, 4], "inflate": 0.6, "pivot": [-2.4, 30.3, 0], "rotation": [0, 0, 12.5], "uv": [16, 8]}
 					]
 				}
 			]
