@@ -49,13 +49,13 @@ public class SengokuDriverItem extends RiderDriverItem {
             }
            return riderName + getFormItem(itemstack, 2,henshin_tick).getFormName(fly);
         } else if (equipmentSlot == EquipmentSlot.CHEST)
-            if ( !isTransformingFromBlank(itemstack, rider)& henshin_tick> 11&&wasSlotChanged(itemstack,1)&&getFormItem(itemstack, 1)!=GaimRiderItems.KIWAMI_LOCKSEED.asItem()) return "blank_arms";
+            if ( !isTransformingFromBlank(itemstack, rider)& henshin_tick> 11&&wasSlotChanged(itemstack,1)&&getFormItem(itemstack, 1)!=GaimRiderItems.KIWAMI_LOCKSEED.asItem()&&getFormItem(itemstack, 1)!=GaimRiderItems.KING_DURIAN_LOCKSEED.asItem()) return "blank_arms";
             else if (getFormItem(itemstack, 2) == GaimRiderItems.JIMBER_GAIM_CORE.get()) {
                 return "jimbar_arms_" + riderName;
             } else return "blank";
 
-        if (henshin_tick>11&&wasSlotChanged(itemstack,1)&&getFormItem(itemstack, 1)!=GaimRiderItems.KIWAMI_LOCKSEED.asItem()) return "blank_arms";
-        else if (getFormItem(itemstack, 1)==GaimRiderItems.KIWAMI_LOCKSEED.asItem())return  getFormItem(itemstack, 1,henshin_tick).getFormName(fly);
+        if (henshin_tick>11&&wasSlotChanged(itemstack,1)&&getFormItem(itemstack, 1)!=GaimRiderItems.KIWAMI_LOCKSEED.asItem()&&getFormItem(itemstack, 1)!=GaimRiderItems.KING_DURIAN_LOCKSEED.asItem()) return "blank_arms";
+        else if (getFormItem(itemstack, 1)==GaimRiderItems.KIWAMI_LOCKSEED.asItem()||getFormItem(itemstack, 1)==GaimRiderItems.KING_DURIAN_LOCKSEED.asItem())return  getFormItem(itemstack, 1,henshin_tick).getFormName(fly);
         else return getFormItem(itemstack, 1).getFormName(fly);
     }
 
