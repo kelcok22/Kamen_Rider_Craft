@@ -1691,7 +1691,7 @@ public class GaimRiderItems {
                         if (!RiderDriverItem.isTransformingFromBlank(itemStack, rider)) {
                             layerInfo.add(new RenderLayerInfo("durian_arms", "durian_arms"));
                         }
-                        layerInfo.add(new GrowHenshinRenderLayerInfo("transforming/helheim_vine", "durian_arms", 1) {
+                        layerInfo.add(new GrowHenshinRenderLayerInfo("transforming/helheim_vine", "durian_arms.geo.json", 1) {
                             public RenderType getRenderType(float partialTick, LivingEntity livingEntity) {
                                 float f = (float) livingEntity.tickCount + partialTick;
                                 return RenderType.breezeWind(ResourceLocation.fromNamespaceAndPath(KamenRiderCraftCore.MOD_ID, "textures/armor/transforming/helheim_vines.png"), f / 160, f / 160);
@@ -1701,7 +1701,7 @@ public class GaimRiderItems {
                             }
 
                         });
-                        layerInfo.add(new GrowHenshinRenderLayerInfo("transforming/helheim_vine", "bravo", 1) {
+                        layerInfo.add(new GrowHenshinRenderLayerInfo("transforming/helheim_vine", "bravo.geo.json", 1) {
                             public RenderType getRenderType(float partialTick, LivingEntity livingEntity) {
                                 float f = (float) livingEntity.tickCount + partialTick;
                                 return RenderType.breezeWind(ResourceLocation.fromNamespaceAndPath(KamenRiderCraftCore.MOD_ID, "textures/armor/transforming/helheim_vines.png"), f / 160, f / 160);
