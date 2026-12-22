@@ -19,7 +19,7 @@ public class ChristmasEffect extends MobEffect {
     @Override
     public boolean shouldApplyEffectTickThisTick(int tickCount, int amplifier) {
         Random rand = new Random();
-        int chance = 500 - (amplifier * 10);
+        int chance = 1500 - (amplifier * 10);
         if (chance <= 25) {
             chance = 25;
         }
@@ -27,8 +27,8 @@ public class ChristmasEffect extends MobEffect {
     }
 
     @Override
-    public boolean applyEffectTick(LivingEntity pLivingEntity, int amplifier) {
-        if (!pLivingEntity.level().isClientSide() && pLivingEntity instanceof Player player) {
+    public boolean applyEffectTick(LivingEntity livingEntity, int amplifier) {
+        if (livingEntity.level().isClientSide() && livingEntity instanceof Player player) {
             player.addItem(new ItemStack(ExtraRiderItems.GIFT.get(), 1));
         }
         return true;
