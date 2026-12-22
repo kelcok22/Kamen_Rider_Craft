@@ -329,7 +329,9 @@ public class GaimRiderItems {
                         }
                     }
                 }
-
+                public void transformationEffect(ItemStack itemstack, LivingEntity player, Double tick) {
+                    if (RiderDriverItem.isTransformingFromBlank(itemstack, player))RiderDriverItem.setFormItemNoExtra(itemstack,SUIKA_CORE.get(),2);
+                }
             }.setSlotOneAbility("suika_arms_yoroi_mode", 0).setSlotTwoAbility("suika_arms_gyro_mode", 0).changeSlot(2).isBike().addCompatibilityList(canUseBasicLockseed).setFormDelay(10).setModelName("gaim_logo").useBasicModel());
 
     public static final DeferredItem<Item> SUIKA_CORE_GYRO_MODE = ITEMS.register("suika_core_gyro_mode",
@@ -340,7 +342,7 @@ public class GaimRiderItems {
                     if (slot == EquipmentSlot.FEET) {
                         layerInfo.add(new RenderLayerInfo("belts/sengoku_driver_belt_" + ((RiderDriverItem) itemStack.getItem()).riderName, null));
                     }
-                    if (!RiderDriverItem.isTransformingFromBlank(itemStack, rider) || RiderDriverItem.isTransformingFromBlank(itemStack, rider) && rider.getAttribute(KRCAttributes.IS_TRANSFORMING).getBaseValue() < 10) {
+                        if (!RiderDriverItem.isTransformingFromBlank(itemStack, rider) || RiderDriverItem.isTransformingFromBlank(itemStack, rider) && rider.getAttribute(KRCAttributes.IS_TRANSFORMING).getBaseValue() < 10) {
                         if (slot == EquipmentSlot.HEAD) {
                             layerInfo.add(new RenderLayerInfo("suika_arms_gyro_mode", "suika_arms_gyro_mode") {
                                 public float getY() {
@@ -367,7 +369,9 @@ public class GaimRiderItems {
                         }
                     }
                 }
-
+                public void transformationEffect(ItemStack itemstack, LivingEntity player, Double tick) {
+                    if (RiderDriverItem.isTransformingFromBlank(itemstack, player))RiderDriverItem.setFormItemNoExtra(itemstack,SUIKA_CORE.get(),2);
+                }
             }.setSlotOneAbility("suika_arms_yoroi_mode", 0).setSlotTwoAbility("suika_arms_oodama_mode", 0).changeSlot(2).setModifiedPosition("big_shoes.modifier").setModifiedPositionLayer("position_1").addCompatibilityList(canUseBasicLockseed).setFormDelay(10).setModelName("gaim_logo").useBasicModel());
 
 
