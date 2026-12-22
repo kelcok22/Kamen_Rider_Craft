@@ -89,7 +89,7 @@ public class ClientAbilityUtil {
             case "warp" -> ResourceLocation.fromNamespaceAndPath(MOD_ID, "textures/mob_effect/warp.png");
             case "suika_arms_yoroi_mode" ->
                     ResourceLocation.fromNamespaceAndPath(MOD_ID, "textures/gui/abilities/suika_normal.png");
-            case "suika_arms_odama_mode" ->
+            case "suika_arms_oodama_mode" ->
                     ResourceLocation.fromNamespaceAndPath(MOD_ID, "textures/gui/abilities/suika_round.png");
             case "suika_arms_gyro_mode" ->
                     ResourceLocation.fromNamespaceAndPath(MOD_ID, "textures/gui/abilities/suika_gun.png");
