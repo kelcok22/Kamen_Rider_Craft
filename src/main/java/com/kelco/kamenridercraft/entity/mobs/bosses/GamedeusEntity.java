@@ -25,120 +25,117 @@ import net.minecraft.world.entity.monster.Monster;
 import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.level.Level;
+import org.jetbrains.annotations.NotNull;
 
 import javax.annotation.Nullable;
 
 public class GamedeusEntity extends BaseHenchmenEntity {
+    private final ServerBossEvent bossEvent = new ServerBossEvent(getDisplayName(), BossEvent.BossBarColor.YELLOW, BossEvent.BossBarOverlay.PROGRESS);
+    private static final EntityDataAccessor<Byte> DATA_FLAGS_ID = SynchedEntityData.defineId(GamedeusEntity.class, EntityDataSerializers.BYTE);
 
-	private final ServerBossEvent bossEvent = new ServerBossEvent(getDisplayName(), BossEvent.BossBarColor.YELLOW, BossEvent.BossBarOverlay.PROGRESS);
-	private static final EntityDataAccessor<Byte> DATA_FLAGS_ID = SynchedEntityData.defineId(GamedeusEntity.class, EntityDataSerializers.BYTE);
-
-	public GamedeusEntity(EntityType<? extends BaseHenchmenEntity> type, Level level) {
-		super(type, level);
-		NAME="gamedeus";
-		this.setItemSlot(EquipmentSlot.HEAD, new ItemStack(ExAidRiderItems.EX_AIDHELMET.get()));
-		this.setItemSlot(EquipmentSlot.CHEST, new ItemStack(ExAidRiderItems.EX_AIDCHESTPLATE.get()));
-		this.setItemSlot(EquipmentSlot.LEGS, new ItemStack(ExAidRiderItems.EX_AIDLEGGINGS.get()));
-		this.setItemSlot(EquipmentSlot.FEET,new ItemStack(ExAidRiderItems.GASHACON_BUGVISOR_BUGSTER.get()));
-		RiderDriverItem.setFormItem(getItemBySlot(EquipmentSlot.FEET), ExAidRiderItems.KAMEN_RIDER_CHRONICLE_GASHAT_BUGSTER_GEMEDEUS.get(), 1);
-        RiderDriverItem.setUpdateForm(this.getItemBySlot(EquipmentSlot.FEET));
-		this.setItemSlot(EquipmentSlot.MAINHAND,new ItemStack(ExAidRiderItems.DEUS_RUSHER.get()));
-		this.setItemSlot(EquipmentSlot.OFFHAND,new ItemStack(ExAidRiderItems.DEUS_RAMPART.get()));
-	}
-
-
-	@Override
-	public void actuallyHurt(DamageSource source, float amount) {
-		super.actuallyHurt(source, amount);
-		if (!this.level().isClientSide() && source.getEntity() instanceof Player player) {
-			if ((this.getHealth() < 150) && player.getInventory().countItem(ExAidRiderItems.DOCTOR_MIGHTY_XX_GASHAT.get().asItem()) == 0) {
-				if (getItemBySlot(EquipmentSlot.FEET).getItem() == ExAidRiderItems.GASHACON_BUGVISOR_BUGSTER.get()) {
-					ItemStack belt = getItemBySlot(EquipmentSlot.FEET);
-
-					if (RiderDriverItem.getFormItem(belt, 1) != ExAidRiderItems.KAMEN_RIDER_CHRONICLE_GASHAT_BUGSTER_MACHINA.get()) {
-						RiderDriverItem.setFormItem(belt, ExAidRiderItems.KAMEN_RIDER_CHRONICLE_GASHAT_BUGSTER_MACHINA.get(), 1);
-						this.setItemSlot(EquipmentSlot.MAINHAND, new ItemStack(ExAidRiderItems.DEUS_RUSHER_RED.get()));
-						this.setItemSlot(EquipmentSlot.OFFHAND, new ItemStack(ExAidRiderItems.MACHINA_RAMPART.get()));
-					}
+    public GamedeusEntity(EntityType<? extends BaseHenchmenEntity> type, Level level) {
+        super(type, level);
+        NAME = "gamedeus";
+        setItemSlot(EquipmentSlot.HEAD, new ItemStack(ExAidRiderItems.EX_AIDHELMET.get()));
+        setItemSlot(EquipmentSlot.CHEST, new ItemStack(ExAidRiderItems.EX_AIDCHESTPLATE.get()));
+        setItemSlot(EquipmentSlot.LEGS, new ItemStack(ExAidRiderItems.EX_AIDLEGGINGS.get()));
+        setItemSlot(EquipmentSlot.FEET, new ItemStack(ExAidRiderItems.GASHACON_BUGVISOR_BUGSTER.get()));
+        RiderDriverItem.setFormItem(getItemBySlot(EquipmentSlot.FEET), ExAidRiderItems.KAMEN_RIDER_CHRONICLE_GASHAT_BUGSTER_GEMEDEUS.get(), 1);
+        RiderDriverItem.setUpdateForm(getItemBySlot(EquipmentSlot.FEET));
+        setItemSlot(EquipmentSlot.MAINHAND, new ItemStack(ExAidRiderItems.DEUS_RUSHER.get()));
+        setItemSlot(EquipmentSlot.OFFHAND, new ItemStack(ExAidRiderItems.DEUS_RAMPART.get()));
+    }
 
 
-				}
-			}
-			if (this.getHealth() < 250 && player.getInventory().countItem(ExAidRiderItems.DOCTOR_MIGHTY_XX_GASHAT.get().asItem()) != 0 && this.getHealth() > 151) {
-				if (this.level().getGameRules().getBoolean(ModGameRules.RULE_BOSS_HENSHIN_ANNOUNCEMENTS))
-					player.sendSystemMessage(Component.translatable("henshin.kamenridercraft.gamedeus_doctor_mighty_xx"));
-				this.setHealth(150);
-				this.getAttribute(Attributes.ATTACK_DAMAGE).setBaseValue(7.0D);
-				this.getAttribute(Attributes.MAX_HEALTH).setBaseValue(150.0D);
-				((ServerLevel) player.level()).sendParticles(ModParticles.CYAN_SPARK_PARTICLES.get(),
-						player.getX(), player.getY() + 1,
-						player.getZ(), 100, 0, 0, 0, 1);
-			}
-			super.tick();
-		}
-	}
-
-	public void remove(RemovalReason p_149847_) {
-		if (this.isDeadOrDying()) {
-			if (!this.level().isClientSide()  && RiderDriverItem.getFormItem(this.getItemBySlot(EquipmentSlot.FEET),1)== ExAidRiderItems.KAMEN_RIDER_CHRONICLE_GASHAT_BUGSTER_MACHINA.get()) {
-				ItemEntity gashat = new ItemEntity(level(), getX(), getY(), getZ(), new ItemStack(ExAidRiderItems.UNFINISHED_HYPER_MUTEKI_GASHAT.get(), 1), 0, 0, 0);
-				gashat.setPickUpDelay(0);
-				level().addFreshEntity(gashat);
-			}
-		}
-		super.remove(p_149847_);
-	}
-
-	protected void customServerAiStep() {
-		super.customServerAiStep();
-
-		if(getItemBySlot(EquipmentSlot.FEET).getItem()== ExAidRiderItems.GASHACON_BUGVISOR_BUGSTER.get()){
-			ItemStack belt = getItemBySlot(EquipmentSlot.FEET);
-			if (RiderDriverItem.getFormItem(belt,1)== ExAidRiderItems.KAMEN_RIDER_CHRONICLE_GASHAT_BUGSTER_MACHINA.get()&this.bossEvent.getColor()!=BossEvent.BossBarColor.RED) {
-				this.bossEvent.setColor(BossEvent.BossBarColor.RED);
-				this.bossEvent.setName(Component.translatable("entity.kamenridercraft.gamedeus_machina").withStyle(ChatFormatting.GOLD));
+    @Override
+    public void actuallyHurt(@NotNull DamageSource source, float amount) {
+        super.actuallyHurt(source, amount);
+        if (!level().isClientSide() && source.getEntity() instanceof Player player) {
+            if ((getHealth() < 150) && player.getInventory().countItem(ExAidRiderItems.DOCTOR_MIGHTY_XX_GASHAT.get().asItem()) == 0) {
+                if (getItemBySlot(EquipmentSlot.FEET).getItem() == ExAidRiderItems.GASHACON_BUGVISOR_BUGSTER.get()) {
+                    ItemStack belt = getItemBySlot(EquipmentSlot.FEET);
+                    if (RiderDriverItem.getFormItem(belt, 1) != ExAidRiderItems.KAMEN_RIDER_CHRONICLE_GASHAT_BUGSTER_MACHINA.get()) {
+                        RiderDriverItem.setFormItem(belt, ExAidRiderItems.KAMEN_RIDER_CHRONICLE_GASHAT_BUGSTER_MACHINA.get(), 1);
+                        setItemSlot(EquipmentSlot.MAINHAND, new ItemStack(ExAidRiderItems.DEUS_RUSHER_RED.get()));
+                        setItemSlot(EquipmentSlot.OFFHAND, new ItemStack(ExAidRiderItems.MACHINA_RAMPART.get()));
+                        RiderDriverItem.setUpdateForm(getItemBySlot(EquipmentSlot.FEET));
+                    }
+                }
             }
-		}
-		this.bossEvent.setProgress(this.getHealth() / this.getMaxHealth());
-	}
+            if (getHealth() < 250 && player.getInventory().countItem(ExAidRiderItems.DOCTOR_MIGHTY_XX_GASHAT.get().asItem()) != 0 && getHealth() > 151) {
+                if (level().getGameRules().getBoolean(ModGameRules.RULE_BOSS_HENSHIN_ANNOUNCEMENTS)) {
+                    player.sendSystemMessage(Component.translatable("henshin.kamenridercraft.gamedeus_doctor_mighty_xx"));
+                }
+                setHealth(150);
+                getAttribute(Attributes.ATTACK_DAMAGE).setBaseValue(7.0D);
+                getAttribute(Attributes.MAX_HEALTH).setBaseValue(150.0D);
+                ((ServerLevel) player.level()).sendParticles(ModParticles.CYAN_SPARK_PARTICLES.get(),
+                        player.getX(), player.getY() + 1,
+                        player.getZ(), 100, 0, 0, 0, 1);
+            }
+            super.tick();
+        }
+    }
 
-	protected void defineSynchedData(SynchedEntityData.Builder builder) {
-		super.defineSynchedData(builder);
-		builder.define(DATA_FLAGS_ID, (byte)0);
-	}
+    public void remove(@NotNull RemovalReason removalReason) {
+        if (isDeadOrDying()) {
+            if (!level().isClientSide() && getItemBySlot(EquipmentSlot.FEET).getItem() == ExAidRiderItems.GASHACON_BUGVISOR_BUGSTER.get()
+                    && RiderDriverItem.getFormItem(getItemBySlot(EquipmentSlot.FEET), 1) == ExAidRiderItems.KAMEN_RIDER_CHRONICLE_GASHAT_BUGSTER_MACHINA.get()) {
+                ItemEntity gashat = new ItemEntity(level(), getX(), getY(), getZ(), new ItemStack(ExAidRiderItems.UNFINISHED_HYPER_MUTEKI_GASHAT.get(), 1), 0, 0, 0);
+                gashat.setPickUpDelay(0);
+                level().addFreshEntity(gashat);
+            }
+        }
+        super.remove(removalReason);
+    }
 
-	public void readAdditionalSaveData(CompoundTag p_31474_) {
-		super.readAdditionalSaveData(p_31474_);
-		if (this.hasCustomName()) {
-			this.bossEvent.setName(this.getDisplayName());
-		}
-	}
+    protected void customServerAiStep() {
+        super.customServerAiStep();
+        if (getItemBySlot(EquipmentSlot.FEET).getItem() == ExAidRiderItems.GASHACON_BUGVISOR_BUGSTER.get()) {
+            ItemStack belt = getItemBySlot(EquipmentSlot.FEET);
+            if (RiderDriverItem.getFormItem(belt, 1) == ExAidRiderItems.KAMEN_RIDER_CHRONICLE_GASHAT_BUGSTER_MACHINA.get() & bossEvent.getColor() != BossEvent.BossBarColor.RED) {
+                bossEvent.setColor(BossEvent.BossBarColor.RED);
+                bossEvent.setName(Component.translatable("entity.kamenridercraft.gamedeus_machina").withStyle(ChatFormatting.GOLD));
+            }
+        }
+        bossEvent.setProgress(getHealth() / getMaxHealth());
+    }
 
-	public void setCustomName(@Nullable Component p_31476_) {
-		super.setCustomName(p_31476_);
-		this.bossEvent.setName(this.getDisplayName());
-	}
+    protected void defineSynchedData(SynchedEntityData.@NotNull Builder builder) {
+        super.defineSynchedData(builder);
+        builder.define(DATA_FLAGS_ID, (byte) 0);
+    }
 
-	public void startSeenByPlayer(ServerPlayer p_31483_) {
-		super.startSeenByPlayer(p_31483_);
-		this.bossEvent.addPlayer(p_31483_);
-	}
+    public void readAdditionalSaveData(CompoundTag compoundTag) {
+        super.readAdditionalSaveData(compoundTag);
+        if (hasCustomName()) {
+            bossEvent.setName(getDisplayName());
+        }
+    }
 
-	public void stopSeenByPlayer(ServerPlayer p_31488_) {
-		super.stopSeenByPlayer(p_31488_);
-		this.bossEvent.removePlayer(p_31488_);
-	}
+    public void setCustomName(@Nullable Component component) {
+        super.setCustomName(component);
+        bossEvent.setName(getDisplayName());
+    }
 
+    public void startSeenByPlayer(@NotNull ServerPlayer serverPlayer) {
+        super.startSeenByPlayer(serverPlayer);
+        bossEvent.addPlayer(serverPlayer);
+    }
 
-	public static AttributeSupplier.Builder setAttributes() {
+    public void stopSeenByPlayer(@NotNull ServerPlayer serverPlayer) {
+        super.stopSeenByPlayer(serverPlayer);
+        bossEvent.removePlayer(serverPlayer);
+    }
 
-		return Monster.createMonsterAttributes()
-				.add(Attributes.FOLLOW_RANGE, 135.0D)
-				.add(Attributes.MOVEMENT_SPEED, 0.3F)
-				.add(Attributes.ATTACK_DAMAGE, 12.0D)
-				.add(Attributes.ARMOR, 10.0D)
-				.add(Attributes.KNOCKBACK_RESISTANCE, 4.0D)
-				.add(Attributes.ATTACK_KNOCKBACK, 2.0D)
-				.add(Attributes.MAX_HEALTH, 300.0D);
-	}
+    public static AttributeSupplier.Builder setAttributes() {
+        return Monster.createMonsterAttributes()
+                .add(Attributes.FOLLOW_RANGE, 135.0D)
+                .add(Attributes.MOVEMENT_SPEED, 0.3F)
+                .add(Attributes.ATTACK_DAMAGE, 12.0D)
+                .add(Attributes.ARMOR, 10.0D)
+                .add(Attributes.KNOCKBACK_RESISTANCE, 4.0D)
+                .add(Attributes.ATTACK_KNOCKBACK, 2.0D)
+                .add(Attributes.MAX_HEALTH, 300.0D);
+    }
 }
