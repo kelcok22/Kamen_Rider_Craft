@@ -517,6 +517,45 @@ public class MyThRiderItems {
                 }
             }.setGlidingPosition("my-th.gliding").isGlowing().IsBeltGlowing().addAlternative(RIDE_X_EGGS_11_VANKEN.get()).changeBeltModel("geo/belts/zeztz_riderbelt.geo.json").hasCape().setSlotOneAbility("flight_boost", 1).addToList(MY_TH_TAB_ITEM));
 
+//put here as a placeholder until we add them
+    //public static final DeferredItem<Item> RIDE_X_EGGS_12_BOAR_RIDER = ITEMS.register("ride_x_eggs_12_boar_rider",
+            //() -> new RiderFormChangeItem(new Item.Properties(),"","boar_rider_idk_lmao","my_th_driver_belt_boar",
+                    //new MobEffectInstance(EffectCore.SLASH, 40, 1,true,false),
+                    //new MobEffectInstance(EffectCore.LONG_ARM, 40, 1,true,false)){
+                //public void transformationEffect(ItemStack itemstack, LivingEntity player) {
+                    //super.transformationEffect(itemstack, player);
+                    //((ServerLevel) player.level()).sendParticles(ModParticles.GREEN_SPARK_PARTICLES.get(),
+                            //player.getX(), player.getY()+1,
+                            //player.getZ(), 100, 0, 0, 0, 1);
+                    //((ServerLevel) player.level()).sendParticles(ModParticles.GOLD_SPARK_PARTICLES.get(),
+                            //player.getX(), player.getY()+1,
+                           // player.getZ(), 100, 0, 0, 0, 1);
+               // }
+            //}.isGlowing().IsBeltGlowing().hasCape().setModelName("ride_x_egg_12"));
+
+    public static final DeferredItem<Item> RIDE_X_EGGS_12 = ITEMS.register("ride_x_eggs_12",
+            () -> new RiderFormChangeItem(new Item.Properties(),"_butterfly_frame","my_th","my_th_driver_belt_butterfly",
+                    new MobEffectInstance(MobEffects.JUMP, 40, 1,true,false),
+                    new MobEffectInstance(MobEffects.SLOW_FALLING, 40, 0,true,false),
+                    new MobEffectInstance(MobEffects.NIGHT_VISION, 40, 0,true,false),
+                    new MobEffectInstance(EffectCore.GLIDE, 40, 0,true,false)){
+                public void transformationEffect(ItemStack itemstack, LivingEntity player, Double tick) {
+                    super.transformationEffect(itemstack, player, tick);
+                    if (tick == 30d) {
+                        player.level().playSound(null, player.getX(), player.getY(), player.getZ(), SoundEvents.OMINOUS_BOTTLE_DISPOSE, SoundSource.PLAYERS, 1.0F, 1F);
+                        ((ServerLevel) player.level()).sendParticles(ModParticles.MY_TH_GEM_PARTICLES.get(),
+                                player.getX(), player.getY() + 1,
+                                player.getZ(), 100, 0, 0, 0, 1);
+                    }
+                    if (tick == 10d) {
+                        ((ServerLevel) player.level()).sendParticles(ModParticles.CYAN_SPARK_PARTICLES.get(),
+                                player.getX(), player.getY()+1,
+                                player.getZ(), 100, 0, 0, 0, 1);
+                    }
+                }
+            }.setGlidingPosition("my-th.gliding").isGlowing().IsBeltGlowing().changeBeltModel("geo/belts/zeztz_riderbelt.geo.json").hasCape().setSlotOneAbility("flight_boost", 1).addToList(MY_TH_TAB_ITEM));
+
+
     public static final DeferredItem<Item> HARINEZUMI_SEED_X_EGGS = ITEMS.register("harinezumi_seed_x_egg",
             () -> new RiderFormChangeItem(new Item.Properties(),"_hedgehog","my_th","my_th_driver_belt_hedgehog",
                     new MobEffectInstance(MobEffects.DAMAGE_BOOST, 40, 0,true,false),
