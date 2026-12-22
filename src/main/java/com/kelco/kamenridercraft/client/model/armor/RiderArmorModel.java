@@ -99,7 +99,7 @@ public class RiderArmorModel<T extends RiderArmorItem> extends GeoModel<T> {
 
             GeoBone body = getAnimationProcessor().getBone("body");
             if (body != null) {
-                if (RIDER.getItemBySlot(EquipmentSlot.FEET).getItem()instanceof SengokuDriverItem belt&&RiderDriverItem.getFormItem(RIDER.getItemBySlot(EquipmentSlot.FEET),2,belt.getBaseHenshinTick(RIDER.getItemBySlot(EquipmentSlot.FEET),RIDER))== GaimRiderItems.SUIKA_CORE_OODAMA_MODE.asItem()) {
+                if (RIDER.getItemBySlot(EquipmentSlot.FEET).getItem()instanceof SengokuDriverItem belt&&belt.isTransformed(RIDER)&&RiderDriverItem.getFormItem(RIDER.getItemBySlot(EquipmentSlot.FEET),2,belt.getHenshinTick(RIDER.getItemBySlot(EquipmentSlot.FEET),RIDER))== GaimRiderItems.SUIKA_CORE_OODAMA_MODE.asItem()) {
                     body.setRotY(wheel);
                     body.setRotZ(ball-1.5f);
                 } else{

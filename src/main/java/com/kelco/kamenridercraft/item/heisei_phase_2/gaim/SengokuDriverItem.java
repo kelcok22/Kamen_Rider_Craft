@@ -49,12 +49,13 @@ public class SengokuDriverItem extends RiderDriverItem {
             }
            return riderName + getFormItem(itemstack, 2,henshin_tick).getFormName(fly);
         } else if (equipmentSlot == EquipmentSlot.CHEST)
-            if (isTransforming(rider) && !isTransformingFromBlank(itemstack, rider)& henshin_tick> 10&&wasSlotChanged(itemstack,1)) return "blank_arms";
+            if ( !isTransformingFromBlank(itemstack, rider)& henshin_tick> 11&&wasSlotChanged(itemstack,1)&&getFormItem(itemstack, 1)!=GaimRiderItems.KIWAMI_LOCKSEED.asItem()&&getFormItem(itemstack, 1)!=GaimRiderItems.KING_DURIAN_LOCKSEED.asItem()) return "blank_arms";
             else if (getFormItem(itemstack, 2) == GaimRiderItems.JIMBER_GAIM_CORE.get()) {
                 return "jimbar_arms_" + riderName;
             } else return "blank";
 
-        if (isTransforming(rider)&henshin_tick> 10&&wasSlotChanged(itemstack,1)) return "blank_arms";
+        if (henshin_tick>11&&wasSlotChanged(itemstack,1)&&getFormItem(itemstack, 1)!=GaimRiderItems.KIWAMI_LOCKSEED.asItem()&&getFormItem(itemstack, 1)!=GaimRiderItems.KING_DURIAN_LOCKSEED.asItem()) return "blank_arms";
+        else if (getFormItem(itemstack, 1)==GaimRiderItems.KIWAMI_LOCKSEED.asItem()||getFormItem(itemstack, 1)==GaimRiderItems.KING_DURIAN_LOCKSEED.asItem())return  getFormItem(itemstack, 1,henshin_tick).getFormName(fly);
         else return getFormItem(itemstack, 1).getFormName(fly);
     }
 
@@ -112,13 +113,14 @@ public class SengokuDriverItem extends RiderDriverItem {
 
 
     public ResourceLocation getModelResource(ItemStack itemstack, RiderArmorItem animatable, EquipmentSlot slot, LivingEntity rider) {
-        double transformingTick = getHenshinTick(itemstack, rider);
+        double henshin_tick = getHenshinTick(itemstack, rider);
         if (slot == EquipmentSlot.LEGS) {
-            return ResourceLocation.fromNamespaceAndPath(KamenRiderCraftCore.MOD_ID, "geo/armor/" + getFormItem(itemstack, 1).getModel(""));
+             if (getFormItem(itemstack, 1)==GaimRiderItems.KIWAMI_LOCKSEED.asItem())return ResourceLocation.fromNamespaceAndPath(KamenRiderCraftCore.MOD_ID, "geo/armor/" + getFormItem(itemstack, 1,henshin_tick).getModel(""));
+            else return ResourceLocation.fromNamespaceAndPath(KamenRiderCraftCore.MOD_ID, "geo/armor/" + getFormItem(itemstack, 1).getModel(""));
         } else if (slot == EquipmentSlot.CHEST && getFormItem(itemstack, 2) == GaimRiderItems.JIMBER_GAIM_CORE.get() && itemstack.getItem() instanceof RiderDriverItem belt) {
             return ResourceLocation.fromNamespaceAndPath(KamenRiderCraftCore.MOD_ID, "geo/armor/" + belt.baseFormItem.getModel(""));
         }
-        return ResourceLocation.fromNamespaceAndPath(KamenRiderCraftCore.MOD_ID, "geo/armor/" + getFormItem(itemstack, 2, transformingTick).getModel(this.riderName));
+        return ResourceLocation.fromNamespaceAndPath(KamenRiderCraftCore.MOD_ID, "geo/armor/" + getFormItem(itemstack, 2, henshin_tick).getModel(this.riderName));
     }
 
     public void setCustomAnimations(RiderArmorItem an, long instanceId, AnimationState<RiderArmorItem> state, AnimationProcessor<RiderArmorItem> animationProcessor) {
@@ -132,6 +134,7 @@ public class SengokuDriverItem extends RiderDriverItem {
         switch (currentSlot) {
             case LEGS-> {
                 if (itemstack.getItem() instanceof RiderDriverItem belt) {
+                    if (RiderDriverItem.getFormItem(itemstack,1)==GaimRiderItems.KIWAMI_LOCKSEED.asItem())return true;
                     if (getFormItem(itemstack, 1, getFormItem(itemstack, 1).getHenshinTick() + 1) != getFormItem(itemstack, 1)) {
                         if (itemstack.has(DataComponents.CUSTOM_DATA)) {
                             CompoundTag tag = Objects.requireNonNull(itemstack.get(DataComponents.CUSTOM_DATA)).getUnsafe();

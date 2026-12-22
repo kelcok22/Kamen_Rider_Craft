@@ -8,7 +8,6 @@ import com.kelco.kamenridercraft.entity.mobs.MobsCore;
 import com.kelco.kamenridercraft.item.base_items.*;
 import com.kelco.kamenridercraft.item.heisei_phase_1.DecadeRiderItems;
 import com.kelco.kamenridercraft.item.heisei_phase_2.gaim.*;
-import com.kelco.kamenridercraft.network.payload.AnimPayload;
 import com.kelco.kamenridercraft.particle.ModParticles;
 import com.kelco.kamenridercraft.util.AnimationUtil;
 import com.kelco.kamenridercraft.world.attribute.KRCAttributes;
@@ -39,13 +38,12 @@ import net.minecraft.world.food.FoodProperties;
 import net.minecraft.world.inventory.AbstractContainerMenu;
 import net.minecraft.world.item.*;
 import net.minecraft.world.item.component.ItemContainerContents;
-import net.minecraft.world.phys.Vec3;
 import net.neoforged.bus.api.IEventBus;
-import net.neoforged.neoforge.network.PacketDistributor;
 import net.neoforged.neoforge.registries.DeferredItem;
 import net.neoforged.neoforge.registries.DeferredRegister;
 import software.bernie.geckolib.cache.object.BakedGeoModel;
 import software.bernie.geckolib.cache.object.GeoBone;
+import software.bernie.geckolib.util.Color;
 
 import java.util.List;
 import java.util.Objects;
@@ -83,19 +81,19 @@ public class GaimRiderItems {
     public static String[] canUseJimberArms = new String[]{"gaim", "ryugen", "zangetsu", "bravo", "knuckle"};
 
     public static final DeferredItem<Item> LORD_BARON_CORE = ITEMS.register("lord_baron_core",
-            () -> new RiderFormChangeItem(new Item.Properties(), "_lord_baron", "baron", "blank")
-                {
-                    public void SetTransformationUnlimitedModels(List<RenderLayerInfo> layerInfo, ItemStack itemStack, LivingEntity rider, EquipmentSlot slot, double henshin_tick) {
-                        if (slot == EquipmentSlot.HEAD && RiderDriverItem.isTransforming(rider) && henshin_tick < 23 && RiderDriverItem.wasSlotChanged(itemStack, 1)) {
-                            layerInfo.add(new GrowHenshinRenderLayerInfo("transforming/helheim_vine", null,1){
-                                public RenderType getRenderType(float partialTick, LivingEntity livingEntity) {
-                                    float f = (float) livingEntity.tickCount + partialTick;
-                                    return RenderType.breezeWind(ResourceLocation.fromNamespaceAndPath(KamenRiderCraftCore.MOD_ID, "textures/armor/transforming/helheim_vines.png"), f / 160, f / 160);
-                                }
-                            });
-                        }
+            () -> new RiderFormChangeItem(new Item.Properties(), "_lord_baron", "baron", "blank") {
+                public void SetTransformationUnlimitedModels(List<RenderLayerInfo> layerInfo, ItemStack itemStack, LivingEntity rider, EquipmentSlot slot, double henshin_tick) {
+                    if (slot == EquipmentSlot.HEAD && RiderDriverItem.isTransforming(rider) && henshin_tick < 23 && RiderDriverItem.wasSlotChanged(itemStack, 1)) {
+                        layerInfo.add(new GrowHenshinRenderLayerInfo("transforming/helheim_vine", null, 1) {
+                            public RenderType getRenderType(float partialTick, LivingEntity livingEntity) {
+                                float f = (float) livingEntity.tickCount + partialTick;
+                                return RenderType.breezeWind(ResourceLocation.fromNamespaceAndPath(KamenRiderCraftCore.MOD_ID, "textures/armor/transforming/helheim_vines.png"), f / 160, f / 160);
+                            }
+                        });
                     }
-                    public void transformationEffect(ItemStack itemstack, LivingEntity player, Double tick) {
+                }
+
+                public void transformationEffect(ItemStack itemstack, LivingEntity player, Double tick) {
                     super.transformationEffect(itemstack, player, tick);
                     if (tick == 60D) {
                         AnimationUtil.playPose(player, "baron.henshin_standard_or_switch");
@@ -113,7 +111,7 @@ public class GaimRiderItems {
             }.changeSlot(2).setFormDelay(10).setModelName("gaim_logo").useBasicModel());
 
     public static final DeferredItem<Item> BRAVO_CORE_KING = ITEMS.register("bravo_core_king",
-            () -> new RiderFormChangeItem(new Item.Properties(), "_king", "bravo", "blank").changeSlot(2)
+            () -> new RiderFormChangeItem(new Item.Properties(), "_king", "bravo", "sengoku_driver_belt_bravo").changeSlot(2)
                     .setFormDelay(10).setModelName("gaim_logo").useBasicModel());
 
 
@@ -209,7 +207,7 @@ public class GaimRiderItems {
                                 player.getZ(), 100, 0, 0, 0, 1);
                     }
                 }
-            }.changeSlot(2).setFormDelay(10).changeSlot(2).setModelName("gaim_logo").useBasicModel());
+            }.changeSlot(2).setFormDelay(1).changeSlot(2).setModelName("gaim_logo").useBasicModel());
 
     public static final DeferredItem<Item> GAIM_CORE_DRIVE = ITEMS.register("gaim_core_drive",
             () -> new RiderFormChangeItem(new Item.Properties(), "_drive", "gaim", "sengoku_driver_belt",
@@ -332,8 +330,10 @@ public class GaimRiderItems {
                         }
                     }
                 }
-
-            }.setSlotOneAbility("suika_arms_yoroi_mode", 1).setSlotTwoAbility("suika_arms_gyro_mode", 1).changeSlot(2).isBike().addCompatibilityList(canUseBasicLockseed).setFormDelay(10).setModelName("gaim_logo").useBasicModel());
+                public void transformationEffect(ItemStack itemstack, LivingEntity player, Double tick) {
+                    if (RiderDriverItem.isTransformingFromBlank(itemstack, player))RiderDriverItem.setFormItemNoExtra(itemstack,SUIKA_CORE.get(),2);
+                }
+            }.setSlotOneAbility("suika_arms_yoroi_mode", 0).setSlotTwoAbility("suika_arms_gyro_mode", 0).changeSlot(2).isBike().addCompatibilityList(canUseBasicLockseed).setFormDelay(10).setModelName("gaim_logo").useBasicModel());
 
     public static final DeferredItem<Item> SUIKA_CORE_GYRO_MODE = ITEMS.register("suika_core_gyro_mode",
             () -> new RiderFormChangeItem(new Item.Properties(), "", "gaim", "blank",
@@ -343,7 +343,7 @@ public class GaimRiderItems {
                     if (slot == EquipmentSlot.FEET) {
                         layerInfo.add(new RenderLayerInfo("belts/sengoku_driver_belt_" + ((RiderDriverItem) itemStack.getItem()).riderName, null));
                     }
-                    if (!RiderDriverItem.isTransformingFromBlank(itemStack, rider) || RiderDriverItem.isTransformingFromBlank(itemStack, rider) && rider.getAttribute(KRCAttributes.IS_TRANSFORMING).getBaseValue() < 10) {
+                        if (!RiderDriverItem.isTransformingFromBlank(itemStack, rider) || RiderDriverItem.isTransformingFromBlank(itemStack, rider) && rider.getAttribute(KRCAttributes.IS_TRANSFORMING).getBaseValue() < 10) {
                         if (slot == EquipmentSlot.HEAD) {
                             layerInfo.add(new RenderLayerInfo("suika_arms_gyro_mode", "suika_arms_gyro_mode") {
                                 public float getY() {
@@ -370,8 +370,10 @@ public class GaimRiderItems {
                         }
                     }
                 }
-
-            }.setSlotOneAbility("suika_arms_oodama_mode", 1).setSlotTwoAbility("suika_arms_yoroi_mode", 1).changeSlot(2).setModifiedPosition("big_shoes.modifier").setModifiedPositionLayer("position_1").addCompatibilityList(canUseBasicLockseed).setFormDelay(10).setModelName("gaim_logo").useBasicModel());
+                public void transformationEffect(ItemStack itemstack, LivingEntity player, Double tick) {
+                    if (RiderDriverItem.isTransformingFromBlank(itemstack, player))RiderDriverItem.setFormItemNoExtra(itemstack,SUIKA_CORE.get(),2);
+                }
+            }.setSlotOneAbility("suika_arms_yoroi_mode", 0).setSlotTwoAbility("suika_arms_oodama_mode", 0).changeSlot(2).setModifiedPosition("big_shoes.modifier").setModifiedPositionLayer("position_1").addCompatibilityList(canUseBasicLockseed).setFormDelay(10).setModelName("gaim_logo").useBasicModel());
 
 
     public static final DeferredItem<Item> SUIKA_CORE = ITEMS.register("suika_core",
@@ -390,7 +392,7 @@ public class GaimRiderItems {
                     }
                 }
 
-            }.setSlotOneAbility("suika_arms_oodama_mode", 1).setSlotTwoAbility("suika_arms_gyro_mode", 1).changeSlot(2).addCompatibilityList(canUseBasicLockseed).setFormDelay(10).setModelName("gaim_logo").useBasicModel());
+            }.setSlotOneAbility("suika_arms_gyro_mode", 0).setSlotTwoAbility("suika_arms_oodama_mode", 0).changeSlot(2).addCompatibilityList(canUseBasicLockseed).setFormDelay(10).setModelName("gaim_logo").useBasicModel());
 
 
     public static final DeferredItem<Item> MATSUBOKKURI_LOCKSEED = ITEMS.register("matsubokkuri_lockseed",
@@ -658,6 +660,13 @@ public class GaimRiderItems {
             () -> new RiderFormChangeItem(new Item.Properties(), "mango_arms", "gaim", "sengoku_driver_belt",
                     new MobEffectInstance(MobEffects.DAMAGE_BOOST, 40, 1, true, false),
                     new MobEffectInstance(MobEffects.DAMAGE_RESISTANCE, 40, 0, true, false)) {
+                public void SetTransformationUnlimitedModels(List<RenderLayerInfo> layerInfo, ItemStack itemStack, LivingEntity rider, EquipmentSlot slot, double henshin_tick) {
+                    super.SetUnlimitedModels(layerInfo, itemStack, rider, slot);
+                    if (slot == EquipmentSlot.HEAD && RiderDriverItem.isTransforming(rider) && henshin_tick < 23 && RiderDriverItem.wasSlotChanged(itemStack, 1)) {
+                        layerInfo.add(new GaimArmsRenderLayerInfo("mango_arms_fruit", "mango_arms_fruit"));
+                    }
+                }
+
                 public void transformationEffect(ItemStack itemstack, LivingEntity player, Double tick) {
                     super.transformationEffect(itemstack, player, tick);
                     if (tick == 30D && !RiderDriverItem.isTransformingFromBlank(itemstack, player)) {
@@ -679,6 +688,13 @@ public class GaimRiderItems {
             () -> new RiderFormChangeItem(new Item.Properties(), "durian_arms", "gaim", "sengoku_driver_belt",
                     new MobEffectInstance(MobEffects.DAMAGE_BOOST, 40, 1, true, false),
                     new MobEffectInstance(MobEffects.DIG_SPEED, 40, 0, true, false)) {
+                public void SetTransformationUnlimitedModels(List<RenderLayerInfo> layerInfo, ItemStack itemStack, LivingEntity rider, EquipmentSlot slot, double henshin_tick) {
+                    super.SetUnlimitedModels(layerInfo, itemStack, rider, slot);
+                    if (slot == EquipmentSlot.HEAD && RiderDriverItem.isTransforming(rider) && henshin_tick < 23 && RiderDriverItem.wasSlotChanged(itemStack, 1)) {
+                        layerInfo.add(new GaimArmsRenderLayerInfo("durian_arms_fruit", "durian_arms_fruit"));
+                    }
+                }
+
                 public void transformationEffect(ItemStack itemstack, LivingEntity player, Double tick) {
                     super.transformationEffect(itemstack, player, tick);
                     if (tick == 30D && !RiderDriverItem.isTransformingFromBlank(itemstack, player)) {
@@ -767,8 +783,18 @@ public class GaimRiderItems {
             () -> new RiderFormChangeItem(new Item.Properties().rarity(Rarity.UNCOMMON), "energy_lemon_arms", "zangetsu_shin", "sengoku_driver_belt",
                     new MobEffectInstance(MobEffects.DAMAGE_BOOST, 40, 1, true, false),
                     new MobEffectInstance(MobEffects.DIG_SPEED, 40, 1, true, false)) {
+                public void SetTransformationUnlimitedModels(List<RenderLayerInfo> layerInfo, ItemStack itemStack, LivingEntity rider, EquipmentSlot slot, double henshin_tick) {
+                    super.SetUnlimitedModels(layerInfo, itemStack, rider, slot);
+                    if (slot == EquipmentSlot.HEAD && RiderDriverItem.isTransforming(rider) && henshin_tick < 23 && RiderDriverItem.wasSlotChanged(itemStack, 1)) {
+                        layerInfo.add(new GaimArmsRenderLayerInfo("lemon_energy_arms_fruit", "lemon_energy_arms_fruit"));
+                    }
+                }
+
                 public void transformationEffect(ItemStack itemstack, LivingEntity player, Double tick) {
                     super.transformationEffect(itemstack, player, tick);
+                    if (tick == 30D) {
+                        AnimationUtil.playPose(player, "gaim.henshin_energy");
+                    }
                     if (tick == 1D) {
                         ((ServerLevel) player.level()).sendParticles(ModParticles.YELLOW_SPARK_PARTICLES.get(),
                                 player.getX(), player.getY() + 1,
@@ -809,8 +835,19 @@ public class GaimRiderItems {
                     new MobEffectInstance(MobEffects.FIRE_RESISTANCE, 40, 0, true, false),
                     new MobEffectInstance(MobEffects.DAMAGE_BOOST, 40, 1, true, false),
                     new MobEffectInstance(MobEffects.DIG_SPEED, 40, 1, true, false)) {
+                public void SetTransformationUnlimitedModels(List<RenderLayerInfo> layerInfo, ItemStack itemStack, LivingEntity rider, EquipmentSlot slot, double henshin_tick) {
+                    super.SetUnlimitedModels(layerInfo, itemStack, rider, slot);
+                    if (slot == EquipmentSlot.HEAD && RiderDriverItem.isTransforming(rider) && henshin_tick < 23 && RiderDriverItem.wasSlotChanged(itemStack, 1)) {
+                        layerInfo.add(new GaimArmsRenderLayerInfo("cherry_energy_arms_fruit", "cherry_energy_arms_fruit"));
+                    }
+                }
+
                 public void transformationEffect(ItemStack itemstack, LivingEntity player, Double tick) {
                     super.transformationEffect(itemstack, player, tick);
+                    if (tick == 30D) {
+                        AnimationUtil.playPose(player, "gaim.henshin_energy");
+                    }
+
                     if (tick == 1D) {
                         ((ServerLevel) player.level()).sendParticles(ModParticles.RED_SPARK_PARTICLES.get(),
                                 player.getX(), player.getY() + 1,
@@ -851,8 +888,18 @@ public class GaimRiderItems {
                     new MobEffectInstance(MobEffects.NIGHT_VISION, 400, 0, true, false),
                     new MobEffectInstance(MobEffects.DAMAGE_BOOST, 40, 1, true, false),
                     new MobEffectInstance(MobEffects.DIG_SPEED, 40, 1, true, false)) {
+                public void SetTransformationUnlimitedModels(List<RenderLayerInfo> layerInfo, ItemStack itemStack, LivingEntity rider, EquipmentSlot slot, double henshin_tick) {
+                    super.SetUnlimitedModels(layerInfo, itemStack, rider, slot);
+                    if (slot == EquipmentSlot.HEAD && RiderDriverItem.isTransforming(rider) && henshin_tick < 23 && RiderDriverItem.wasSlotChanged(itemStack, 1)) {
+                        layerInfo.add(new GaimArmsRenderLayerInfo("peach_energy_arms_fruit", "peach_energy_arms_fruit"));
+                    }
+                }
+
                 public void transformationEffect(ItemStack itemstack, LivingEntity player, Double tick) {
                     super.transformationEffect(itemstack, player, tick);
+                    if (tick == 30D) {
+                        AnimationUtil.playPose(player, "gaim.henshin_energy");
+                    }
                     if (tick == 1D) {
                         ((ServerLevel) player.level()).sendParticles(ModParticles.PINK_SPARK_PARTICLES.get(),
                                 player.getX(), player.getY() + 1,
@@ -897,8 +944,18 @@ public class GaimRiderItems {
                     new MobEffectInstance(MobEffects.DAMAGE_BOOST, 40, 1, true, false),
                     new MobEffectInstance(MobEffects.DAMAGE_RESISTANCE, 40, 0, true, false),
                     new MobEffectInstance(MobEffects.DIG_SPEED, 40, 1, true, false)) {
+                public void SetTransformationUnlimitedModels(List<RenderLayerInfo> layerInfo, ItemStack itemStack, LivingEntity rider, EquipmentSlot slot, double henshin_tick) {
+                    super.SetUnlimitedModels(layerInfo, itemStack, rider, slot);
+                    if (slot == EquipmentSlot.HEAD && RiderDriverItem.isTransforming(rider) && henshin_tick < 23 && RiderDriverItem.wasSlotChanged(itemStack, 1)) {
+                        layerInfo.add(new GaimArmsRenderLayerInfo("melon_energy_arms_fruit", "melon_energy_arms_fruit"));
+                    }
+                }
+
                 public void transformationEffect(ItemStack itemstack, LivingEntity player, Double tick) {
                     super.transformationEffect(itemstack, player, tick);
+                    if (tick == 30D) {
+                        AnimationUtil.playPose(player, "gaim.henshin_energy");
+                    }
                     if (tick == 1D) {
                         ((ServerLevel) player.level()).sendParticles(ModParticles.GREEN_SPARK_PARTICLES.get(),
                                 player.getX(), player.getY() + 1,
@@ -921,6 +978,9 @@ public class GaimRiderItems {
 
                 public void transformationEffect(ItemStack itemstack, LivingEntity player, Double tick) {
                     super.transformationEffect(itemstack, player, tick);
+                    if (tick == 30D) {
+                        AnimationUtil.playPose(player, "gaim.henshin_energy");
+                    }
                     if (tick == 1D) {
                         ((ServerLevel) player.level()).sendParticles(ModParticles.BROWN_SPARK_PARTICLES.get(),
                                 player.getX(), player.getY() + 1,
@@ -961,8 +1021,18 @@ public class GaimRiderItems {
                     new MobEffectInstance(MobEffects.DAMAGE_BOOST, 40, 3, true, false),
                     new MobEffectInstance(MobEffects.DAMAGE_RESISTANCE, 40, 2, true, false),
                     new MobEffectInstance(MobEffects.DIG_SPEED, 40, 1, true, false)) {
+                public void SetTransformationUnlimitedModels(List<RenderLayerInfo> layerInfo, ItemStack itemStack, LivingEntity rider, EquipmentSlot slot, double henshin_tick) {
+                    super.SetUnlimitedModels(layerInfo, itemStack, rider, slot);
+                    if (slot == EquipmentSlot.HEAD && RiderDriverItem.isTransforming(rider) && henshin_tick < 23 && RiderDriverItem.wasSlotChanged(itemStack, 1)) {
+                        layerInfo.add(new GaimArmsRenderLayerInfo("dragon_energy_arms_fruit", "dragon_energy_arms_fruit"));
+                    }
+                }
+
                 public void transformationEffect(ItemStack itemstack, LivingEntity player, Double tick) {
                     super.transformationEffect(itemstack, player, tick);
+                    if (tick == 30D) {
+                        AnimationUtil.playPose(player, "gaim.henshin_energy");
+                    }
                     if (tick == 1D) {
                         ((ServerLevel) player.level()).sendParticles(ModParticles.RED_SPARK_PARTICLES.get(),
                                 player.getX(), player.getY() + 1,
@@ -977,8 +1047,18 @@ public class GaimRiderItems {
                     new MobEffectInstance(MobEffects.DAMAGE_BOOST, 40, 3, true, false),
                     new MobEffectInstance(MobEffects.DAMAGE_RESISTANCE, 40, 2, true, false),
                     new MobEffectInstance(MobEffects.DIG_SPEED, 40, 1, true, false)) {
+                public void SetTransformationUnlimitedModels(List<RenderLayerInfo> layerInfo, ItemStack itemStack, LivingEntity rider, EquipmentSlot slot, double henshin_tick) {
+                    super.SetUnlimitedModels(layerInfo, itemStack, rider, slot);
+                    if (slot == EquipmentSlot.HEAD && RiderDriverItem.isTransforming(rider) && henshin_tick < 23 && RiderDriverItem.wasSlotChanged(itemStack, 1)) {
+                        layerInfo.add(new GaimArmsRenderLayerInfo("dragon_energy_arms_fruit", "dragon_energy_arms_fruit"));
+                    }
+                }
+
                 public void transformationEffect(ItemStack itemstack, LivingEntity player, Double tick) {
                     super.transformationEffect(itemstack, player, tick);
+                    if (tick == 30D) {
+                        AnimationUtil.playPose(player, "gaim.henshin_energy");
+                    }
                     if (tick == 1D) {
                         ((ServerLevel) player.level()).sendParticles(ModParticles.RED_SPARK_PARTICLES.get(),
                                 player.getX(), player.getY() + 1,
@@ -1082,6 +1162,20 @@ public class GaimRiderItems {
                 }
             }.setFormDelay(1).alsoChange2ndSlot(ZENGETSU_CORE_KACHIDOKI.get()).resetFormToBase().addToList(GAIM_TAB_ITEM));
 
+    /**
+     * Orange
+     * Banana
+     * Budou
+     * Matsubokkuri
+     * Donguri
+     * Durian
+     * Melon Energy
+     * Kurumi
+     * Cherry Energy
+     * Peach Energy
+     * Lemon Energy
+     **/
+
     public static final DeferredItem<Item> KIWAMI_LOCKSEED = ITEMS.register("kiwami_lockseed",
             () -> new RiderFormChangeItem(new Item.Properties().rarity(Rarity.RARE), "kiwami_arms", "gaim", "sengoku_driver_belt",
                     new MobEffectInstance(MobEffects.NIGHT_VISION, 400, 0, true, false),
@@ -1092,6 +1186,30 @@ public class GaimRiderItems {
                     new MobEffectInstance(MobEffects.REGENERATION, 40, 2, true, false),
                     new MobEffectInstance(MobEffects.DIG_SPEED, 40, 3, true, false),
                     new MobEffectInstance(MobEffects.FIRE_RESISTANCE, 40, 0, true, false)) {
+
+                public void SetTransformationUnlimitedModels(List<RenderLayerInfo> layerInfo, ItemStack itemStack, LivingEntity rider, EquipmentSlot slot, double henshin_tick) {
+                    super.SetUnlimitedModels(layerInfo, itemStack, rider, slot);
+                    if (slot == EquipmentSlot.HEAD && RiderDriverItem.isTransforming(rider) && henshin_tick < 23 && RiderDriverItem.isTransformingFromBlank(itemStack, rider)) {
+                        layerInfo.add(new GaimArmsRenderLayerInfo("kachidoki_arms_fruit", "kachidoki_arms_fruit"));
+                    }
+                    if (slot == EquipmentSlot.HEAD && RiderDriverItem.isTransforming(rider) && henshin_tick < 23 && RiderDriverItem.wasSlotChanged(itemStack, 1)) {
+                        if (!RiderDriverItem.isTransformingFromBlank(itemStack, rider)) {
+                            layerInfo.add(new RenderLayerInfo("kachidoki_arms", "kachidoki_arms"));
+                        }
+                        layerInfo.add(new GaimKiwamiArmsRenderLayerInfo("orange_arms_fruit", "orange_arms_fruit", 0));
+                        layerInfo.add(new GaimKiwamiArmsRenderLayerInfo("banana_arms_fruit", "banana_arms_fruit", 1));
+                        layerInfo.add(new GaimKiwamiArmsRenderLayerInfo("budou_arms_fruit", "budou_arms_fruit", 2));
+                        layerInfo.add(new GaimKiwamiArmsRenderLayerInfo("matsubokkuri_arms_fruit", "matsubokkuri_arms_fruit", 3));
+                        layerInfo.add(new GaimKiwamiArmsRenderLayerInfo("donguri_arms_fruit", "matsubokkuri_arms_fruit", 4));
+                        layerInfo.add(new GaimKiwamiArmsRenderLayerInfo("durian_arms_fruit", "durian_arms_fruit", 5));
+                        layerInfo.add(new GaimKiwamiArmsRenderLayerInfo("melon_energy_arms_fruit", "melon_energy_arms_fruit", 6));
+                        layerInfo.add(new GaimKiwamiArmsRenderLayerInfo("kurumi_arms_fruit", "matsubokkuri_arms_fruit", 7));
+                        layerInfo.add(new GaimKiwamiArmsRenderLayerInfo("cherry_energy_arms_fruit", "cherry_energy_arms_fruit", 8));
+                        layerInfo.add(new GaimKiwamiArmsRenderLayerInfo("peach_energy_arms_fruit", "peach_energy_arms_fruit", 9));
+                        layerInfo.add(new GaimKiwamiArmsRenderLayerInfo("lemon_energy_arms_fruit", "lemon_energy_arms_fruit", 10));
+                    }
+                }
+
                 public void transformationEffect(ItemStack itemstack, LivingEntity player, Double tick) {
                     super.transformationEffect(itemstack, player, tick);
                     if (tick == 1D) {
@@ -1225,6 +1343,7 @@ public class GaimRiderItems {
                         layerInfo.add(new GaimArmsRenderLayerInfo("fifteen_arms_fruit", "fifteen_arms_fruit"));
                     }
                 }
+
                 public void transformationEffect(ItemStack itemstack, LivingEntity player, Double tick) {
                     super.transformationEffect(itemstack, player, tick);
                     if (tick == 30D && !RiderDriverItem.isTransformingFromBlank(itemstack, player)) {
@@ -1447,7 +1566,7 @@ public class GaimRiderItems {
                     new MobEffectInstance(MobEffects.DIG_SPEED, 40, 1, true, false)) {
                 public void SetTransformationUnlimitedModels(List<RenderLayerInfo> layerInfo, ItemStack itemStack, LivingEntity rider, EquipmentSlot slot, double henshin_tick) {
                     if (slot == EquipmentSlot.HEAD && RiderDriverItem.isTransforming(rider) && henshin_tick < 23 && RiderDriverItem.wasSlotChanged(itemStack, 1)) {
-                        layerInfo.add(new GrowHenshinRenderLayerInfo("transforming/helheim_vine", null,1){
+                        layerInfo.add(new GrowHenshinRenderLayerInfo("transforming/helheim_vine", null, 1) {
                             public RenderType getRenderType(float partialTick, LivingEntity livingEntity) {
                                 float f = (float) livingEntity.tickCount + partialTick;
                                 return RenderType.breezeWind(ResourceLocation.fromNamespaceAndPath(KamenRiderCraftCore.MOD_ID, "textures/armor/transforming/helheim_vines.png"), f / 160, f / 160);
@@ -1455,6 +1574,7 @@ public class GaimRiderItems {
                         });
                     }
                 }
+
                 public void transformationEffect(ItemStack itemstack, LivingEntity player, Double tick) {
                     super.transformationEffect(itemstack, player, tick);
                     if (tick == 30D && !RiderDriverItem.isTransformingFromBlank(itemstack, player)) {
@@ -1470,7 +1590,6 @@ public class GaimRiderItems {
                         ((ServerLevel) player.level()).sendParticles(ModParticles.DARK_BLUE_SPARK_PARTICLES.get(),
                                 player.getX(), player.getY() + 1,
                                 player.getZ(), 100, 0, 0, 0, 1);
-
 
 
                     }
@@ -1561,6 +1680,42 @@ public class GaimRiderItems {
             () -> new RiderFormChangeItem(new Item.Properties().rarity(Rarity.UNCOMMON), "king_durian_arms", "bravo", "sengoku_driver_belt",
                     new MobEffectInstance(MobEffects.DAMAGE_BOOST, 40, 2, true, false),
                     new MobEffectInstance(MobEffects.DIG_SPEED, 40, 1, true, false)) {
+
+                public void SetTransformationUnlimitedModels(List<RenderLayerInfo> layerInfo, ItemStack itemStack, LivingEntity rider, EquipmentSlot slot, double henshin_tick) {
+
+                    super.SetUnlimitedModels(layerInfo, itemStack, rider, slot);
+                    if (slot == EquipmentSlot.HEAD && RiderDriverItem.isTransforming(rider) && henshin_tick < 23 && RiderDriverItem.isTransformingFromBlank(itemStack, rider)) {
+                        layerInfo.add(new GaimArmsRenderLayerInfo("durian_arms_fruit", "durian_arms_fruit"));
+                    }
+                    if (slot == EquipmentSlot.HEAD && RiderDriverItem.isTransforming(rider) && henshin_tick < 23 && RiderDriverItem.wasSlotChanged(itemStack, 1)) {
+                        if (!RiderDriverItem.isTransformingFromBlank(itemStack, rider)) {
+                            layerInfo.add(new RenderLayerInfo("durian_arms", "durian_arms"));
+                        }
+                        layerInfo.add(new GrowHenshinRenderLayerInfo("transforming/helheim_vine", "durian_arms", 1) {
+                            public RenderType getRenderType(float partialTick, LivingEntity livingEntity) {
+                                float f = (float) livingEntity.tickCount + partialTick;
+                                return RenderType.breezeWind(ResourceLocation.fromNamespaceAndPath(KamenRiderCraftCore.MOD_ID, "textures/armor/transforming/helheim_vines.png"), f / 160, f / 160);
+                            }
+                            public int getColor(float partialTick, LivingEntity RIDER) {
+                                return Color.MAGENTA.getColor();
+                            }
+
+                        });
+                        layerInfo.add(new GrowHenshinRenderLayerInfo("transforming/helheim_vine", "bravo", 1) {
+                            public RenderType getRenderType(float partialTick, LivingEntity livingEntity) {
+                                float f = (float) livingEntity.tickCount + partialTick;
+                                return RenderType.breezeWind(ResourceLocation.fromNamespaceAndPath(KamenRiderCraftCore.MOD_ID, "textures/armor/transforming/helheim_vines.png"), f / 160, f / 160);
+                            }
+                            public int getColor(float partialTick, LivingEntity RIDER) {
+                                return Color.MAGENTA.getColor();
+                            }
+
+                        });
+
+
+                    }
+                }
+
                 public void transformationEffect(ItemStack itemstack, LivingEntity player, Double tick) {
                     super.transformationEffect(itemstack, player, tick);
                     if (tick == 30D && !RiderDriverItem.isTransformingFromBlank(itemstack, player)) {
@@ -1578,7 +1733,7 @@ public class GaimRiderItems {
                                 player.getZ(), 100, 0, 0, 0, 1);
                     }
                 }
-            }.hasCape().alsoChange2ndSlot(BRAVO_CORE_KING.asItem()).setFormDelay(1).resetFormToBase().addToList(GAIM_TAB_ITEM));
+            }.hasCape().alsoChange2ndSlot(BRAVO_CORE_KING.asItem()).needBaseForm().setFormDelay(1).resetFormToBase().addToList(GAIM_TAB_ITEM));
 
     public static final DeferredItem<Item> HELEIM_LOCKSEED = ITEMS.register("helheim_lockseed",
             () -> new RiderFormChangeItem(new Item.Properties(), "hells_arms", "gaim", "sengoku_driver_belt",
@@ -1588,7 +1743,7 @@ public class GaimRiderItems {
 
                 public void SetTransformationUnlimitedModels(List<RenderLayerInfo> layerInfo, ItemStack itemStack, LivingEntity rider, EquipmentSlot slot, double henshin_tick) {
                     if (slot == EquipmentSlot.HEAD && RiderDriverItem.isTransforming(rider) && henshin_tick < 23 && RiderDriverItem.wasSlotChanged(itemStack, 1)) {
-                        layerInfo.add(new GrowHenshinRenderLayerInfo("transforming/helheim_vine", null,1){
+                        layerInfo.add(new GrowHenshinRenderLayerInfo("transforming/helheim_vine", null, 1) {
                             public RenderType getRenderType(float partialTick, LivingEntity livingEntity) {
                                 float f = (float) livingEntity.tickCount + partialTick;
                                 return RenderType.breezeWind(ResourceLocation.fromNamespaceAndPath(KamenRiderCraftCore.MOD_ID, "textures/armor/transforming/helheim_vines.png"), f / 160, f / 160);
@@ -1645,12 +1800,18 @@ public class GaimRiderItems {
     public static final DeferredItem<Item> PROTO_DONGURI_LOCKSEED = ITEMS.register("proto_donguri_lockseed",
             () -> new RiderFormChangeItem(new Item.Properties(), "proto_donguri_arms", "gaim", "sengoku_driver_belt",
                     new MobEffectInstance(MobEffects.DAMAGE_RESISTANCE, 40, 0, true, false)) {
+                public void SetTransformationUnlimitedModels(List<RenderLayerInfo> layerInfo, ItemStack itemStack, LivingEntity rider, EquipmentSlot slot, double henshin_tick) {
+                    if (slot == EquipmentSlot.HEAD && RiderDriverItem.isTransforming(rider) && henshin_tick < 23 && RiderDriverItem.wasSlotChanged(itemStack, 1)) {
+                        layerInfo.add(new GaimArmsRenderLayerInfo("proto_donguri_arms_fruit", "matsubokkuri_arms_fruit"));
+                    }
+                }
+
                 public void transformationEffect(ItemStack itemstack, LivingEntity player, Double tick) {
                     super.transformationEffect(itemstack, player, tick);
+                    if (tick == 30D) {
+                        AnimationUtil.playPose(player, "gaim.henshin_standard_or_Switch");
+                    }
                     if (tick == 1D) {
-                        if (tick == 30D) {
-                            AnimationUtil.playPose(player, "gaim.henshin_standard_or_Switch");
-                        }
                         ((ServerLevel) player.level()).sendParticles(ModParticles.BROWN_SPARK_PARTICLES.get(),
                                 player.getX(), player.getY() + 1,
                                 player.getZ(), 100, 0, 0, 0, 1);
@@ -1735,6 +1896,13 @@ public class GaimRiderItems {
             () -> new RiderFormChangeItem(new Item.Properties(), "proto_durian_arms", "gaim", "sengoku_driver_belt",
                     new MobEffectInstance(MobEffects.DAMAGE_BOOST, 40, 1, true, false),
                     new MobEffectInstance(MobEffects.DIG_SPEED, 40, 0, true, false)) {
+                public void SetTransformationUnlimitedModels(List<RenderLayerInfo> layerInfo, ItemStack itemStack, LivingEntity rider, EquipmentSlot slot, double henshin_tick) {
+                    super.SetUnlimitedModels(layerInfo, itemStack, rider, slot);
+                    if (slot == EquipmentSlot.HEAD && RiderDriverItem.isTransforming(rider) && henshin_tick < 23 && RiderDriverItem.wasSlotChanged(itemStack, 1)) {
+                        layerInfo.add(new GaimArmsRenderLayerInfo("proto_durian_arms_fruit", "durian_arms_fruit"));
+                    }
+                }
+
                 public void transformationEffect(ItemStack itemstack, LivingEntity player, Double tick) {
                     super.transformationEffect(itemstack, player, tick);
                     if (tick == 30D && !RiderDriverItem.isTransformingFromBlank(itemstack, player)) {
@@ -1835,6 +2003,13 @@ public class GaimRiderItems {
 
                 public void transformationEffect(ItemStack itemstack, LivingEntity player, Double tick) {
                     super.transformationEffect(itemstack, player, tick);
+                    if (tick == 30D) {
+                        if (player.getItemBySlot(EquipmentSlot.FEET).toString().contains("genesis")) {
+                            AnimationUtil.playPose(player, "gaim.henshin_energy");
+                        } else {
+                            AnimationUtil.playPose(player, "gaim.henshin_standard_or_switch");
+                        }
+                    }
                     if (tick == 1D) {
                         ((ServerLevel) player.level()).sendParticles(ModParticles.RED_SPARK_PARTICLES.get(),
                                 player.getX(), player.getY() + 1,
@@ -1856,8 +2031,16 @@ public class GaimRiderItems {
                         layerInfo.add(new GaimArmsRenderLayerInfo("gaim_arms_fruit", "gaim_arms_fruit"));
                     }
                 }
+
                 public void transformationEffect(ItemStack itemstack, LivingEntity player, Double tick) {
                     super.transformationEffect(itemstack, player, tick);
+                    if (tick == 30D) {
+                        if (player.getItemBySlot(EquipmentSlot.FEET).toString().contains("genesis")) {
+                            AnimationUtil.playPose(player, "gaim.henshin_energy");
+                        } else {
+                            AnimationUtil.playPose(player, "gaim.henshin_standard_or_switch");
+                        }
+                    }
                     if (tick == 1D) {
                         ((ServerLevel) player.level()).sendParticles(ModParticles.ORANGE_SPARK_PARTICLES.get(),
                                 player.getX(), player.getY() + 1,
@@ -1879,6 +2062,13 @@ public class GaimRiderItems {
 
                 public void transformationEffect(ItemStack itemstack, LivingEntity player, Double tick) {
                     super.transformationEffect(itemstack, player, tick);
+                    if (tick == 30D) {
+                        if (player.getItemBySlot(EquipmentSlot.FEET).toString().contains("genesis")) {
+                            AnimationUtil.playPose(player, "gaim.henshin_energy");
+                        } else {
+                            AnimationUtil.playPose(player, "gaim.henshin_standard_or_switch");
+                        }
+                    }
                     if (tick == 1D) {
                         ((ServerLevel) player.level()).sendParticles(ModParticles.RED_SPARK_PARTICLES.get(),
                                 player.getX(), player.getY() + 1,
@@ -1900,14 +2090,22 @@ public class GaimRiderItems {
                         layerInfo.add(new GaimArmsRenderLayerInfo("fourze_arms_fruit", "fourze_arms_fruit"));
                     }
                 }
+
                 public void SetUnlimitedModels(List<RenderLayerInfo> layerInfo, ItemStack itemStack, LivingEntity rider, EquipmentSlot slot) {
-                    if (slot == EquipmentSlot.HEAD&&!RiderDriverItem.isTransforming(rider)) {
+                    if (slot == EquipmentSlot.HEAD && !RiderDriverItem.isTransforming(rider)) {
                         layerInfo.add(new RocketRenderLayerInfo("module/fourze_rocket_module", "module/fourze_rocket_module"));
                     }
                 }
 
                 public void transformationEffect(ItemStack itemstack, LivingEntity player, Double tick) {
                     super.transformationEffect(itemstack, player, tick);
+                    if (tick == 30D) {
+                        if (player.getItemBySlot(EquipmentSlot.FEET).toString().contains("genesis")) {
+                            AnimationUtil.playPose(player, "gaim.henshin_energy");
+                        } else {
+                            AnimationUtil.playPose(player, "gaim.henshin_standard_or_switch");
+                        }
+                    }
                     if (tick == 1D) {
                         ((ServerLevel) player.level()).sendParticles(ModParticles.WHITE_SPARK_PARTICLES.get(),
                                 player.getX(), player.getY() + 1,
@@ -1930,8 +2128,16 @@ public class GaimRiderItems {
                         layerInfo.add(new GaimArmsRenderLayerInfo("ooo_arms_fruit", "ooo_arms_fruit"));
                     }
                 }
+
                 public void transformationEffect(ItemStack itemstack, LivingEntity player, Double tick) {
                     super.transformationEffect(itemstack, player, tick);
+                    if (tick == 30D) {
+                        if (player.getItemBySlot(EquipmentSlot.FEET).toString().contains("genesis")) {
+                            AnimationUtil.playPose(player, "gaim.henshin_energy");
+                        } else {
+                            AnimationUtil.playPose(player, "gaim.henshin_standard_or_switch");
+                        }
+                    }
                     if (tick == 1D) {
                         ((ServerLevel) player.level()).sendParticles(ModParticles.RED_SPARK_PARTICLES.get(),
                                 player.getX(), player.getY() + 1,
@@ -1958,8 +2164,16 @@ public class GaimRiderItems {
                         layerInfo.add(new GaimArmsRenderLayerInfo("w_arms_fruit", "w_arms_fruit"));
                     }
                 }
+
                 public void transformationEffect(ItemStack itemstack, LivingEntity player, Double tick) {
                     super.transformationEffect(itemstack, player, tick);
+                    if (tick == 30D) {
+                        if (player.getItemBySlot(EquipmentSlot.FEET).toString().contains("genesis")) {
+                            AnimationUtil.playPose(player, "gaim.henshin_energy");
+                        } else {
+                            AnimationUtil.playPose(player, "gaim.henshin_standard_or_switch");
+                        }
+                    }
                     if (tick == 1D) {
                         ((ServerLevel) player.level()).sendParticles(ModParticles.GREEN_SPARK_PARTICLES.get(),
                                 player.getX(), player.getY() + 1,
@@ -1984,6 +2198,13 @@ public class GaimRiderItems {
 
                 public void transformationEffect(ItemStack itemstack, LivingEntity player, Double tick) {
                     super.transformationEffect(itemstack, player, tick);
+                    if (tick == 30D) {
+                        if (player.getItemBySlot(EquipmentSlot.FEET).toString().contains("genesis")) {
+                            AnimationUtil.playPose(player, "gaim.henshin_energy");
+                        } else {
+                            AnimationUtil.playPose(player, "gaim.henshin_standard_or_switch");
+                        }
+                    }
                     if (tick == 1D) {
                         ((ServerLevel) player.level()).sendParticles(ModParticles.GREEN_SPARK_PARTICLES.get(),
                                 player.getX(), player.getY() + 1,
@@ -2006,8 +2227,16 @@ public class GaimRiderItems {
                         layerInfo.add(new GaimArmsRenderLayerInfo("kiva_arms_fruit", "kiva_arms_fruit"));
                     }
                 }
+
                 public void transformationEffect(ItemStack itemstack, LivingEntity player, Double tick) {
                     super.transformationEffect(itemstack, player, tick);
+                    if (tick == 30D) {
+                        if (player.getItemBySlot(EquipmentSlot.FEET).toString().contains("genesis")) {
+                            AnimationUtil.playPose(player, "gaim.henshin_energy");
+                        } else {
+                            AnimationUtil.playPose(player, "gaim.henshin_standard_or_switch");
+                        }
+                    }
                     if (tick == 1D) {
                         ((ServerLevel) player.level()).sendParticles(ModParticles.YELLOW_SPARK_PARTICLES.get(),
                                 player.getX(), player.getY() + 1,
@@ -2029,8 +2258,16 @@ public class GaimRiderItems {
                         layerInfo.add(new GaimArmsRenderLayerInfo("den_o_arms_fruit", "den_o_arms_fruit"));
                     }
                 }
+
                 public void transformationEffect(ItemStack itemstack, LivingEntity player, Double tick) {
                     super.transformationEffect(itemstack, player, tick);
+                    if (tick == 30D) {
+                        if (player.getItemBySlot(EquipmentSlot.FEET).toString().contains("genesis")) {
+                            AnimationUtil.playPose(player, "gaim.henshin_energy");
+                        } else {
+                            AnimationUtil.playPose(player, "gaim.henshin_standard_or_switch");
+                        }
+                    }
                     if (tick == 1D) {
                         ((ServerLevel) player.level()).sendParticles(ModParticles.RED_SPARK_PARTICLES.get(),
                                 player.getX(), player.getY() + 1,
@@ -2049,8 +2286,16 @@ public class GaimRiderItems {
                         layerInfo.add(new GaimArmsRenderLayerInfo("kabuto_arms_fruit", "kabuto_arms_fruit"));
                     }
                 }
+
                 public void transformationEffect(ItemStack itemstack, LivingEntity player, Double tick) {
                     super.transformationEffect(itemstack, player, tick);
+                    if (tick == 30D) {
+                        if (player.getItemBySlot(EquipmentSlot.FEET).toString().contains("genesis")) {
+                            AnimationUtil.playPose(player, "gaim.henshin_energy");
+                        } else {
+                            AnimationUtil.playPose(player, "gaim.henshin_standard_or_switch");
+                        }
+                    }
                     if (tick == 1D) {
                         ((ServerLevel) player.level()).sendParticles(ModParticles.RED_SPARK_PARTICLES.get(),
                                 player.getX(), player.getY() + 1,
@@ -2070,8 +2315,16 @@ public class GaimRiderItems {
                         layerInfo.add(new GaimArmsRenderLayerInfo("hibiki_arms_fruit", "hibiki_arms_fruit"));
                     }
                 }
+
                 public void transformationEffect(ItemStack itemstack, LivingEntity player, Double tick) {
                     super.transformationEffect(itemstack, player, tick);
+                    if (tick == 30D) {
+                        if (player.getItemBySlot(EquipmentSlot.FEET).toString().contains("genesis")) {
+                            AnimationUtil.playPose(player, "gaim.henshin_energy");
+                        } else {
+                            AnimationUtil.playPose(player, "gaim.henshin_standard_or_switch");
+                        }
+                    }
                     if (tick == 1D) {
                         ((ServerLevel) player.level()).sendParticles(ModParticles.PURPLE_SPARK_PARTICLES.get(),
                                 player.getX(), player.getY() + 1,
@@ -2090,8 +2343,16 @@ public class GaimRiderItems {
                         layerInfo.add(new GaimArmsRenderLayerInfo("blade_arms_fruit", "blade_arms_fruit"));
                     }
                 }
+
                 public void transformationEffect(ItemStack itemstack, LivingEntity player, Double tick) {
                     super.transformationEffect(itemstack, player, tick);
+                    if (tick == 30D) {
+                        if (player.getItemBySlot(EquipmentSlot.FEET).toString().contains("genesis")) {
+                            AnimationUtil.playPose(player, "gaim.henshin_energy");
+                        } else {
+                            AnimationUtil.playPose(player, "gaim.henshin_standard_or_switch");
+                        }
+                    }
                     if (tick == 1D) {
                         ((ServerLevel) player.level()).sendParticles(ModParticles.BLUE_SPARK_PARTICLES.get(),
                                 player.getX(), player.getY() + 1,
@@ -2111,8 +2372,16 @@ public class GaimRiderItems {
                         layerInfo.add(new GaimArmsRenderLayerInfo("faiz_arms_fruit", "faiz_arms_fruit"));
                     }
                 }
+
                 public void transformationEffect(ItemStack itemstack, LivingEntity player, Double tick) {
                     super.transformationEffect(itemstack, player, tick);
+                    if (tick == 30D) {
+                        if (player.getItemBySlot(EquipmentSlot.FEET).toString().contains("genesis")) {
+                            AnimationUtil.playPose(player, "gaim.henshin_energy");
+                        } else {
+                            AnimationUtil.playPose(player, "gaim.henshin_standard_or_switch");
+                        }
+                    }
                     if (tick == 1D) {
                         ((ServerLevel) player.level()).sendParticles(ModParticles.RED_SPARK_PARTICLES.get(),
                                 player.getX(), player.getY() + 1,
@@ -2132,8 +2401,16 @@ public class GaimRiderItems {
                         layerInfo.add(new GaimArmsRenderLayerInfo("ryuki_arms_fruit", "ryuki_arms_fruit"));
                     }
                 }
+
                 public void transformationEffect(ItemStack itemstack, LivingEntity player, Double tick) {
                     super.transformationEffect(itemstack, player, tick);
+                    if (tick == 30D) {
+                        if (player.getItemBySlot(EquipmentSlot.FEET).toString().contains("genesis")) {
+                            AnimationUtil.playPose(player, "gaim.henshin_energy");
+                        } else {
+                            AnimationUtil.playPose(player, "gaim.henshin_standard_or_switch");
+                        }
+                    }
                     if (tick == 1D) {
                         ((ServerLevel) player.level()).sendParticles(ModParticles.RED_SPARK_PARTICLES.get(),
                                 player.getX(), player.getY() + 1,
@@ -2155,8 +2432,16 @@ public class GaimRiderItems {
                         layerInfo.add(new GaimArmsRenderLayerInfo("agito_arms_fruit", "agito_arms_fruit"));
                     }
                 }
+
                 public void transformationEffect(ItemStack itemstack, LivingEntity player, Double tick) {
                     super.transformationEffect(itemstack, player, tick);
+                    if (tick == 30D) {
+                        if (player.getItemBySlot(EquipmentSlot.FEET).toString().contains("genesis")) {
+                            AnimationUtil.playPose(player, "gaim.henshin_energy");
+                        } else {
+                            AnimationUtil.playPose(player, "gaim.henshin_standard_or_switch");
+                        }
+                    }
                     if (tick == 1D) {
                         ((ServerLevel) player.level()).sendParticles(ModParticles.YELLOW_SPARK_PARTICLES.get(),
                                 player.getX(), player.getY() + 1,
@@ -2177,6 +2462,13 @@ public class GaimRiderItems {
 
                 public void transformationEffect(ItemStack itemstack, LivingEntity player, Double tick) {
                     super.transformationEffect(itemstack, player, tick);
+                    if (tick == 30D) {
+                        if (player.getItemBySlot(EquipmentSlot.FEET).toString().contains("genesis")) {
+                            AnimationUtil.playPose(player, "gaim.henshin_energy");
+                        } else {
+                            AnimationUtil.playPose(player, "gaim.henshin_standard_or_switch");
+                        }
+                    }
                     if (tick == 1D) {
                         ((ServerLevel) player.level()).sendParticles(ModParticles.RED_SPARK_PARTICLES.get(),
                                 player.getX(), player.getY() + 1,
@@ -2194,8 +2486,16 @@ public class GaimRiderItems {
                         layerInfo.add(new GaimArmsRenderLayerInfo("rider_ichigo_arms_fruit", "rider_ichigo_arms_fruit"));
                     }
                 }
+
                 public void transformationEffect(ItemStack itemstack, LivingEntity player, Double tick) {
                     super.transformationEffect(itemstack, player, tick);
+                    if (tick == 30D) {
+                        if (player.getItemBySlot(EquipmentSlot.FEET).toString().contains("genesis")) {
+                            AnimationUtil.playPose(player, "gaim.henshin_energy");
+                        } else {
+                            AnimationUtil.playPose(player, "gaim.henshin_standard_or_switch");
+                        }
+                    }
                     if (tick == 1D) {
                         AnimationUtil.playPose(player, "ichigo.pose");
                         ((ServerLevel) player.level()).sendParticles(ModParticles.RED_SPARK_PARTICLES.get(),
@@ -2219,8 +2519,16 @@ public class GaimRiderItems {
                         layerInfo.add(new GaimArmsRenderLayerInfo("rider_ichigo_arms_fruit", "rider_ichigo_arms_fruit"));
                     }
                 }
+
                 public void transformationEffect(ItemStack itemstack, LivingEntity player, Double tick) {
                     super.transformationEffect(itemstack, player, tick);
+                    if (tick == 30D) {
+                        if (player.getItemBySlot(EquipmentSlot.FEET).toString().contains("genesis")) {
+                            AnimationUtil.playPose(player, "gaim.henshin_energy");
+                        } else {
+                            AnimationUtil.playPose(player, "gaim.henshin_standard_or_switch");
+                        }
+                    }
                     if (tick == 1D) {
                         AnimationUtil.playPose(player, "ichigo.pose");
                         ((ServerLevel) player.level()).sendParticles(ModParticles.RED_SPARK_PARTICLES.get(),
@@ -2244,6 +2552,7 @@ public class GaimRiderItems {
                         layerInfo.add(new GaimArmsRenderLayerInfo("gaim_arms_fruit", "gaim_arms_fruit"));
                     }
                 }
+
                 public void transformationEffect(ItemStack itemstack, LivingEntity player, Double tick) {
                     super.transformationEffect(itemstack, player, tick);
                     if (tick == 1D) {
@@ -2288,6 +2597,7 @@ public class GaimRiderItems {
                         layerInfo.add(new GaimArmsRenderLayerInfo("fourze_arms_fruit", "fourze_arms_fruit"));
                     }
                 }
+
                 public void transformationEffect(ItemStack itemstack, LivingEntity player, Double tick) {
                     super.transformationEffect(itemstack, player, tick);
                     if (tick == 1D) {
@@ -2312,6 +2622,7 @@ public class GaimRiderItems {
                         layerInfo.add(new GaimArmsRenderLayerInfo("ooo_arms_fruit", "ooo_arms_fruit"));
                     }
                 }
+
                 public void transformationEffect(ItemStack itemstack, LivingEntity player, Double tick) {
                     super.transformationEffect(itemstack, player, tick);
                     if (tick == 1D) {
@@ -2340,6 +2651,7 @@ public class GaimRiderItems {
                         layerInfo.add(new GaimArmsRenderLayerInfo("w_arms_fruit", "w_arms_fruit"));
                     }
                 }
+
                 public void transformationEffect(ItemStack itemstack, LivingEntity player, Double tick) {
                     super.transformationEffect(itemstack, player, tick);
                     if (tick == 1D) {
@@ -2388,6 +2700,7 @@ public class GaimRiderItems {
                         layerInfo.add(new GaimArmsRenderLayerInfo("kiva_arms_fruit", "kiva_arms_fruit"));
                     }
                 }
+
                 public void transformationEffect(ItemStack itemstack, LivingEntity player, Double tick) {
                     super.transformationEffect(itemstack, player, tick);
                     if (tick == 1D) {
@@ -2411,6 +2724,7 @@ public class GaimRiderItems {
                         layerInfo.add(new GaimArmsRenderLayerInfo("den_o_arms_fruit", "den_o_arms_fruit"));
                     }
                 }
+
                 public void transformationEffect(ItemStack itemstack, LivingEntity player, Double tick) {
                     super.transformationEffect(itemstack, player, tick);
                     if (tick == 1D) {
@@ -2431,6 +2745,7 @@ public class GaimRiderItems {
                         layerInfo.add(new GaimArmsRenderLayerInfo("kabuto_arms_fruit", "kabuto_arms_fruit"));
                     }
                 }
+
                 public void transformationEffect(ItemStack itemstack, LivingEntity player, Double tick) {
                     super.transformationEffect(itemstack, player, tick);
                     if (tick == 1D) {
@@ -2452,6 +2767,7 @@ public class GaimRiderItems {
                         layerInfo.add(new GaimArmsRenderLayerInfo("hibiki_arms_fruit", "hibiki_arms_fruit"));
                     }
                 }
+
                 public void transformationEffect(ItemStack itemstack, LivingEntity player, Double tick) {
                     super.transformationEffect(itemstack, player, tick);
                     if (tick == 1D) {
@@ -2472,6 +2788,7 @@ public class GaimRiderItems {
                         layerInfo.add(new GaimArmsRenderLayerInfo("blade_arms_fruit", "blade_arms_fruit"));
                     }
                 }
+
                 public void transformationEffect(ItemStack itemstack, LivingEntity player, Double tick) {
                     super.transformationEffect(itemstack, player, tick);
                     if (tick == 1D) {
@@ -2493,6 +2810,7 @@ public class GaimRiderItems {
                         layerInfo.add(new GaimArmsRenderLayerInfo("faiz_arms_fruit", "faiz_arms_fruit"));
                     }
                 }
+
                 public void transformationEffect(ItemStack itemstack, LivingEntity player, Double tick) {
                     super.transformationEffect(itemstack, player, tick);
                     if (tick == 1D) {
@@ -2514,6 +2832,7 @@ public class GaimRiderItems {
                         layerInfo.add(new GaimArmsRenderLayerInfo("ryuki_arms_fruit", "ryuki_arms_fruit"));
                     }
                 }
+
                 public void transformationEffect(ItemStack itemstack, LivingEntity player, Double tick) {
                     super.transformationEffect(itemstack, player, tick);
                     if (tick == 1D) {
@@ -2537,6 +2856,7 @@ public class GaimRiderItems {
                         layerInfo.add(new GaimArmsRenderLayerInfo("agito_arms_fruit", "agito_arms_fruit"));
                     }
                 }
+
                 public void transformationEffect(ItemStack itemstack, LivingEntity player, Double tick) {
                     super.transformationEffect(itemstack, player, tick);
                     if (tick == 1D) {

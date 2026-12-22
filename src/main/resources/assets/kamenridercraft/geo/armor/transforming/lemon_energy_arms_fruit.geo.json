@@ -1,0 +1,143 @@
+{
+	"format_version": "1.12.0",
+	"minecraft:geometry": [
+		{
+			"description": {
+				"identifier": "geometry.unknown",
+				"texture_width": 64,
+				"texture_height": 64,
+				"visible_bounds_width": 4,
+				"visible_bounds_height": 8,
+				"visible_bounds_offset": [0, 2, 0]
+			},
+			"bones": [
+				{
+					"name": "body",
+					"pivot": [-0.16667, 19.33333, 0]
+				},
+				{
+					"name": "arms",
+					"parent": "body",
+					"pivot": [0, 23, 0],
+					"cubes": [
+						{"origin": [-7, 24.8, -2.00013], "size": [2, 2, 4], "uv": [0, 16]},
+						{"origin": [-6, 23, -6], "size": [12, 2, 12], "uv": [16, 50]}
+					]
+				},
+				{
+					"name": "lemon_energy_side",
+					"parent": "arms",
+					"pivot": [-0.4, 27.3, 0]
+				},
+				{
+					"name": "shoulder",
+					"parent": "lemon_energy_side",
+					"pivot": [-0.4, 27.3, 0],
+					"cubes": [
+						{"origin": [-2.4, 27.3, -2], "size": [4, 6, 4], "inflate": 2.3, "uv": [1, 6], "mirror": true}
+					]
+				},
+				{
+					"name": "top",
+					"parent": "shoulder",
+					"pivot": [-0.4, 27.3, 0],
+					"cubes": [
+						{"origin": [-0.75, 35.25, 0.1], "size": [1, 1, 1], "uv": [12, 2]}
+					]
+				},
+				{
+					"name": "orange_4",
+					"parent": "arms",
+					"pivot": [0, 24, -4],
+					"cubes": [
+						{"origin": [-4, 25, -3], "size": [8, 7, 1], "inflate": 0.6, "pivot": [0, 28.5, -3.5], "rotation": [-180, 0, 180], "uv": [3, 24]}
+					]
+				},
+				{
+					"name": "lemon_energy_cape",
+					"parent": "arms",
+					"pivot": [0, 26, 5],
+					"cubes": [
+						{
+							"origin": [-5, 16, 7.25],
+							"size": [10, 11, 0],
+							"inflate": 0.5,
+							"pivot": [0, 25.5, 6.75],
+							"rotation": [0, 0, -180],
+							"uv": {
+								"north": {"uv": [33, 33], "uv_size": [10, -11]}
+							}
+						},
+						{
+							"origin": [-5, 27, 7.5],
+							"size": [10, 8, 0],
+							"inflate": 0.5,
+							"pivot": [0, 25.5, 7],
+							"rotation": [160, 0, 0],
+							"uv": {
+								"north": {"uv": [33, 41], "uv_size": [10, -8]}
+							}
+						},
+						{
+							"origin": [-9, 16.5027, 0.60096],
+							"size": [10, 8, 0],
+							"inflate": 0.5,
+							"pivot": [-4, 20.5027, 0.60096],
+							"rotation": [0, -90, 160],
+							"uv": {
+								"north": {"uv": [33, 41], "uv_size": [10, -8]}
+							}
+						},
+						{
+							"origin": [-1, 16.5027, 0.60096],
+							"size": [10, 8, 0],
+							"inflate": 0.5,
+							"pivot": [4, 20.5027, 0.60096],
+							"rotation": [0, 90, -160],
+							"uv": {
+								"north": {"uv": [33, 41], "uv_size": [10, -8]}
+							}
+						},
+						{
+							"origin": [-11, 16, 0.5],
+							"size": [10, 11, 0],
+							"inflate": 0.5,
+							"pivot": [-6, 25.5, 0.5],
+							"rotation": [0, 90, -180],
+							"uv": {
+								"north": {"uv": [33, 33], "uv_size": [10, -11]}
+							}
+						},
+						{
+							"origin": [1, 16, 0.5],
+							"size": [10, 12, 0],
+							"inflate": 0.5,
+							"pivot": [6, 25.5, 0.5],
+							"rotation": [0, -90, -180],
+							"uv": {
+								"north": {"uv": [33, 34], "uv_size": [10, -12]}
+							}
+						}
+					]
+				},
+				{
+					"name": "lemon_energy_cape_front",
+					"parent": "lemon_energy_cape",
+					"pivot": [0, 25.5, -5.75],
+					"cubes": [
+						{
+							"origin": [-5, 27, -5.25],
+							"size": [10, 8, 0],
+							"inflate": 0.5,
+							"pivot": [0, 25.5, -5.75],
+							"rotation": [-20, 0, -180],
+							"uv": {
+								"north": {"uv": [33, 41], "uv_size": [10, -8]}
+							}
+						}
+					]
+				}
+			]
+		}
+	]
+}

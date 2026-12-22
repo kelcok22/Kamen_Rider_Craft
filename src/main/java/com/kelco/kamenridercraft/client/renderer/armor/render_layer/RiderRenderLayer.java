@@ -43,12 +43,23 @@ public class RiderRenderLayer<T extends RiderArmorItem> extends GeoRenderLayer<T
             if (head != null & bakedHead != null) {
                 matchModelPartRot(bakedHead, head);
                 head.updatePosition(bakedHead.getPosX(), bakedHead.getPosY(), bakedHead.getPosZ());
-                head.setScaleX(bakedHead.getScaleX());
-                head.setScaleY(bakedHead.getScaleY());
-                head.setScaleZ(bakedHead.getScaleZ());
+                head.updateScale(bakedHead.getScaleX(),bakedHead.getScaleY(),bakedHead.getScaleZ());
             }
         }
     }
+    protected void resetBones(BakedGeoModel bakedModel) {
+        for (GeoBone bone : bakedModel.topLevelBones()) {
+            bone.updatePosition(0, 0, 0);
+            bone.updateRotation(0, 0, 0);
+            bone.updateScale(1,1,1);
+            for (GeoBone bone2 : bone.getChildBones()) {
+                bone2.updatePosition(0, 0, 0);
+                bone2.updateRotation(0, 0, 0);
+                bone2.updateScale(1,1,1);
+            }
+        }
+    }
+
 
     protected void applyCustomAnimations(RenderLayerInfo renderLayerInfo, BakedGeoModel bakedModel, ItemStack stack,
                                          LivingEntity entity, float partialTick, MultiBufferSource bufferSource,
@@ -101,13 +112,14 @@ public class RiderRenderLayer<T extends RiderArmorItem> extends GeoRenderLayer<T
                             poseStack.popPose();
                             poseStack.pushPose();
                             BakedGeoModel bakedGeoModel = model != null ? getBakedModel(animatable, getGeoModel(model, renderer2.getCurrentSlot())) : bakedModel;
-                            poseStack.scale(renderLayerInfo.getScaleX(), renderLayerInfo.getScaleY(), renderLayerInfo.getScaleZ());
-                            poseStack.translate(renderLayerInfo.getX(), renderLayerInfo.getY(), renderLayerInfo.getZ());
-
-                            if (model != null) applyBaseTransformations(bakedModel, bakedGeoModel);
-                            if (model != null)
+                            if (model != null) {
+                                applyBaseTransformations(bakedModel, bakedGeoModel);
+                                resetBones(bakedGeoModel);
                                 applyCustomAnimations(renderLayerInfo, bakedGeoModel, RIDER.getItemBySlot(EquipmentSlot.FEET),
                                         RIDER, partialTick, bufferSource, poseStack, packedLight);
+                            }
+                            poseStack.scale(renderLayerInfo.getScaleX(), renderLayerInfo.getScaleY(), renderLayerInfo.getScaleZ());
+                            poseStack.translate(renderLayerInfo.getX(), renderLayerInfo.getY(), renderLayerInfo.getZ());
 
                             if (renderType != null) {
                                 getRenderer().reRender(bakedGeoModel, poseStack, bufferSource, animatable, renderType,

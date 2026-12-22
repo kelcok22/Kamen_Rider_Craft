@@ -39,7 +39,5 @@ public class GrowHenshinRenderLayerInfo extends RenderLayerInfo {
         return RenderType.entityTranslucent(ResourceLocation.fromNamespaceAndPath(KamenRiderCraftCore.MOD_ID, "textures/armor/" + Text + ".png"));
     }
 
-    public String getModel(float partialTick, LivingEntity RIDER) {
-        return Model;
-    }
+
 }

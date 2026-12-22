@@ -30,12 +30,19 @@ public class PandoraPanelBlockEntityRenderer implements BlockEntityRenderer<Pand
         pPoseStack.pushPose();
 
         float Z = switch ((int) pBlockEntity.getRenderingRotation(pBlockEntity)) {
-            case 0, 270 -> 0.95f;
-            case 90, 180 -> 0.05f;
+            case 0 -> 0.95f;
+            case 180 -> 0.05f;
+            case 90, 270 -> 0.5f;
+            default -> 0.5f;
+        };
+        float X = switch ((int) pBlockEntity.getRenderingRotation(pBlockEntity)) {
+            case 0, 180 -> 0.5f;
+            case 90 -> 0.05f;
+            case 270 -> 0.95f;
             default -> 0.5f;
         };
 
-        pPoseStack.translate(0.5f, 0.5f, Z);
+        pPoseStack.translate(X, 0.5f, Z);
         pPoseStack.scale(1f, 1f, 1f);
         pPoseStack.mulPose(Axis.YP.rotationDegrees(pBlockEntity.getRenderingRotation(pBlockEntity)));
 

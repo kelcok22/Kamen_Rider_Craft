@@ -45,24 +45,22 @@ public class JokerUndeadEntity extends UndeadEntity {
     public JokerUndeadEntity(EntityType<? extends BaseHenchmenEntity> type, Level level) {
         super(type, level);
         NAME = "chalice_human";
-        if (getData(MOB_STATE).isEmpty()) {
-            setItemSlot(EquipmentSlot.HEAD, new ItemStack(BladeRiderItems.BLADEHELMET.get()));
-            getItemBySlot(EquipmentSlot.HEAD).enchant(enchantmentRegistryLookup.get(Enchantments.UNBREAKING).get(), 255);
-            setItemSlot(EquipmentSlot.CHEST, new ItemStack(BladeRiderItems.BLADECHESTPLATE.get()));
-            getItemBySlot(EquipmentSlot.CHEST).enchant(enchantmentRegistryLookup.get(Enchantments.UNBREAKING).get(), 255);
-            setItemSlot(EquipmentSlot.LEGS, new ItemStack(BladeRiderItems.BLADELEGGINGS.get()));
-            getItemBySlot(EquipmentSlot.LEGS).enchant(enchantmentRegistryLookup.get(Enchantments.UNBREAKING).get(), 255);
-            setItemSlot(EquipmentSlot.FEET, new ItemStack(BladeRiderItems.BLACK_JOKERROUZER.get()));
-            getItemBySlot(EquipmentSlot.FEET).enchant(enchantmentRegistryLookup.get(Enchantments.UNBREAKING).get(), 255);
+        setItemSlot(EquipmentSlot.HEAD, new ItemStack(BladeRiderItems.BLADEHELMET.get()));
+        getItemBySlot(EquipmentSlot.HEAD).enchant(enchantmentRegistryLookup.get(Enchantments.UNBREAKING).get(), 255);
+        setItemSlot(EquipmentSlot.CHEST, new ItemStack(BladeRiderItems.BLADECHESTPLATE.get()));
+        getItemBySlot(EquipmentSlot.CHEST).enchant(enchantmentRegistryLookup.get(Enchantments.UNBREAKING).get(), 255);
+        setItemSlot(EquipmentSlot.LEGS, new ItemStack(BladeRiderItems.BLADELEGGINGS.get()));
+        getItemBySlot(EquipmentSlot.LEGS).enchant(enchantmentRegistryLookup.get(Enchantments.UNBREAKING).get(), 255);
+        setItemSlot(EquipmentSlot.FEET, new ItemStack(BladeRiderItems.BLACK_JOKERROUZER.get()));
+        getItemBySlot(EquipmentSlot.FEET).enchant(enchantmentRegistryLookup.get(Enchantments.UNBREAKING).get(), 255);
 
-            setDropChance(EquipmentSlot.HEAD, 0.0f);
-            setDropChance(EquipmentSlot.CHEST, 0.0f);
-            setDropChance(EquipmentSlot.LEGS, 0.0f);
-            setDropChance(EquipmentSlot.FEET, 0.0f);
+        setDropChance(EquipmentSlot.HEAD, 0.0f);
+        setDropChance(EquipmentSlot.CHEST, 0.0f);
+        setDropChance(EquipmentSlot.LEGS, 0.0f);
+        setDropChance(EquipmentSlot.FEET, 0.0f);
 
-            setData(MOB_STATE, "joker");
-            RiderDriverItem.setUpdateForm(getItemBySlot(EquipmentSlot.FEET));
-        }
+        setData(MOB_STATE, "joker");
+        RiderDriverItem.setUpdateForm(getItemBySlot(EquipmentSlot.FEET));
     }
 
     @Override

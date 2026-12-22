@@ -1610,7 +1610,7 @@ public class GavvRiderItems {
 			() -> new BaseAxeItem(Tiers.DIAMOND, 7, -2.4F, new Item.Properties()).addToList(GAVV_TAB_ITEM).changeRepairItem(BLANK_GOCHIZO.get()));
 
 	public static final DeferredItem<Item> VRAMBREAKER = ITEMS.register("vrambreaker",
-			() -> new BaseBlasterItem(Tiers.DIAMOND, 4, -2F, new Item.Properties()).IsSwordGun().addToList(GAVV_TAB_ITEM)
+			() -> new BaseSwordGunItem(Tiers.DIAMOND, 4, -2F, new Item.Properties()).setProjectile("spectral_arrow").addToList(GAVV_TAB_ITEM)
 					.changeRepairItem(BLANK_GOCHIZO.get()));
 
 	public static final DeferredItem<Item> SILVER_DEFENSER = ITEMS.register("silver_defenser",

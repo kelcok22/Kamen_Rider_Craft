@@ -10,6 +10,7 @@ import com.kelco.kamenridercraft.world.attribute.KRCAttributes;
 import net.minecraft.core.particles.ParticleTypes;
 import net.minecraft.network.chat.Component;
 import net.minecraft.server.level.ServerLevel;
+import net.minecraft.server.level.ServerPlayer;
 import net.minecraft.world.InteractionHand;
 import net.minecraft.world.effect.MobEffectInstance;
 import net.minecraft.world.effect.MobEffects;
@@ -232,25 +233,29 @@ public class MiscAbilities {
             user.setData(ABILITY_COOLDOWN, 10);
             if (user.getData(ABILITY_TICK) == 0) {
                 if (user instanceof Player player) {
-                    if (player.getItemBySlot(EquipmentSlot.FEET).getItem()instanceof SengokuDriverItem){
-                        GaimRiderItems.SUIKA_CORE_OODAMA_MODE.asItem().use(player.level(),player, InteractionHand.MAIN_HAND);
+                    if (player.getItemBySlot(EquipmentSlot.FEET).getItem() instanceof SengokuDriverItem) {
+                        GaimRiderItems.SUIKA_CORE_OODAMA_MODE.asItem().use(player.level(), player, InteractionHand.MAIN_HAND);
                     }
                 }
             }
 
             if (user.getData(ABILITY_TICK) >= 200) {
                 AbilityUtil.cancelAbility(user, "", 0);
+                if (user instanceof ServerPlayer serverPlayer) {
+                    GaimRiderItems.SUIKA_CORE.asItem().use(user.level(), serverPlayer, InteractionHand.MAIN_HAND);
+                }
             }
             user.setData(ABILITY_TICK, user.getData(ABILITY_TICK) + 1);
         }
     }
+
     public static void suikaArmsGyroMode(LivingEntity user) {
         if (!user.level().isClientSide()) {
             user.setData(ABILITY_COOLDOWN, 10);
             if (user.getData(ABILITY_TICK) == 0) {
                 if (user instanceof Player player) {
-                    if (player.getItemBySlot(EquipmentSlot.FEET).getItem()instanceof SengokuDriverItem){
-                        GaimRiderItems.SUIKA_CORE_GYRO_MODE.asItem().use(player.level(),player, InteractionHand.MAIN_HAND);
+                    if (player.getItemBySlot(EquipmentSlot.FEET).getItem() instanceof SengokuDriverItem) {
+                        GaimRiderItems.SUIKA_CORE_GYRO_MODE.asItem().use(player.level(), player, InteractionHand.MAIN_HAND);
                         player.removeEffect(EffectCore.BIG);
                     }
                 }
@@ -258,17 +263,21 @@ public class MiscAbilities {
 
             if (user.getData(ABILITY_TICK) >= 200) {
                 AbilityUtil.cancelAbility(user, "", 0);
+                if (user instanceof ServerPlayer serverPlayer) {
+                    GaimRiderItems.SUIKA_CORE.asItem().use(user.level(), serverPlayer, InteractionHand.MAIN_HAND);
+                }
             }
             user.setData(ABILITY_TICK, user.getData(ABILITY_TICK) + 1);
         }
     }
+
     public static void suikaArmsYoroiMode(LivingEntity user) {
         if (!user.level().isClientSide()) {
             user.setData(ABILITY_COOLDOWN, 10);
             if (user.getData(ABILITY_TICK) == 0) {
                 if (user instanceof Player player) {
-                    if (player.getItemBySlot(EquipmentSlot.FEET).getItem()instanceof SengokuDriverItem){
-                        GaimRiderItems.SUIKA_CORE.asItem().use(player.level(),player, InteractionHand.MAIN_HAND);
+                    if (player.getItemBySlot(EquipmentSlot.FEET).getItem() instanceof SengokuDriverItem) {
+                        GaimRiderItems.SUIKA_CORE.asItem().use(player.level(), player, InteractionHand.MAIN_HAND);
                         player.removeEffect(EffectCore.BIG);
                     }
                 }
