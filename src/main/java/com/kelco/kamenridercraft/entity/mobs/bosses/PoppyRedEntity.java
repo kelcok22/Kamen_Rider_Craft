@@ -1,11 +1,13 @@
 package com.kelco.kamenridercraft.entity.mobs.bosses;
 
+import com.kelco.kamenridercraft.effects.EffectCore;
 import com.kelco.kamenridercraft.entity.mobs.foot_soldiers.BaseHenchmenEntity;
 import com.kelco.kamenridercraft.item.base_items.RiderDriverItem;
 import com.kelco.kamenridercraft.item.heisei_phase_2.ExAidRiderItems;
 import net.minecraft.server.level.ServerPlayer;
 import net.minecraft.world.InteractionHand;
 import net.minecraft.world.damagesource.DamageSource;
+import net.minecraft.world.effect.MobEffectInstance;
 import net.minecraft.world.entity.EntityType;
 import net.minecraft.world.entity.EquipmentSlot;
 import net.minecraft.world.entity.ai.attributes.AttributeSupplier;
@@ -32,6 +34,7 @@ public class PoppyRedEntity extends BaseHenchmenEntity {
 
         if (localdate.getMonthValue() == 12 && day >= 22 && day <= 28) {
             RiderDriverItem.setFormItem(belt, ExAidRiderItems.POPPY_DOREMIFA_BEAT_GASHAT_GASHAT.get(), 1);
+            addEffect(new MobEffectInstance(EffectCore.CHRISTMAS, MobEffectInstance.INFINITE_DURATION, 0, false, false));
             getAttribute(Attributes.ATTACK_DAMAGE).setBaseValue(0F);
         } else {
             RiderDriverItem.setFormItem(belt, ExAidRiderItems.TOKI_MEKI_CRISIS_GASHAT_RED_EYES.get(), 1);

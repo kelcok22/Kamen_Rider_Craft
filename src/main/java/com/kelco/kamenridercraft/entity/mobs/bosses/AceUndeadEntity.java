@@ -113,7 +113,7 @@ public class AceUndeadEntity extends UndeadEntity {
                 setData(MOB_STATE, "mantis");
                 RiderDriverItem.setFormItem(getItemBySlot(EquipmentSlot.FEET), BladeRiderItems.CHANGE_MANTIS_UNDEAD.get(), 1);
                 break;
-            case 3:
+            default:
                 if (getData(MOB_STATE).equals("spider")) {
                     reroll();
                     break;
@@ -125,7 +125,7 @@ public class AceUndeadEntity extends UndeadEntity {
 
     @Override
     public SpawnGroupData finalizeSpawn(ServerLevelAccessor level, DifficultyInstance difficulty, MobSpawnType spawnType, @Nullable SpawnGroupData spawnGroupData) {
-        if (getData(MOB_STATE).isEmpty() && !level().isClientSide()) {
+        if (!level().isClientSide()) {
             setItemSlot(EquipmentSlot.HEAD, new ItemStack(BladeRiderItems.BLADEHELMET.get()));
             getItemBySlot(EquipmentSlot.HEAD).enchant(enchantmentRegistryLookup.get(Enchantments.UNBREAKING).get(), 255);
             setItemSlot(EquipmentSlot.CHEST, new ItemStack(BladeRiderItems.BLADECHESTPLATE.get()));
@@ -154,7 +154,7 @@ public class AceUndeadEntity extends UndeadEntity {
                     setData(MOB_STATE, "mantis");
                     RiderDriverItem.setFormItem(getItemBySlot(EquipmentSlot.FEET), BladeRiderItems.CHANGE_MANTIS_UNDEAD.get(), 1);
                     break;
-                case 7:
+                default:
                     setSpider();
                     break;
             }

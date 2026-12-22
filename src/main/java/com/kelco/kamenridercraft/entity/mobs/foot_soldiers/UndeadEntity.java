@@ -1,5 +1,6 @@
 package com.kelco.kamenridercraft.entity.mobs.foot_soldiers;
 
+import com.kelco.kamenridercraft.effects.EffectCore;
 import com.kelco.kamenridercraft.entity.effect.SealingEntity;
 import com.kelco.kamenridercraft.entity.mobs.MobsCore;
 import com.kelco.kamenridercraft.entity.mobs.bosses.AlbinoJokerUndeadEntity;
@@ -20,6 +21,14 @@ import net.minecraft.world.effect.MobEffectInstance;
 import net.minecraft.world.effect.MobEffects;
 import net.minecraft.world.entity.*;
 import net.minecraft.world.entity.ai.attributes.AttributeSupplier;
+import net.minecraft.world.entity.ai.behavior.warden.SonicBoom;
+import net.minecraft.world.entity.ai.goal.DoorInteractGoal;
+import net.minecraft.world.entity.ai.goal.LeapAtTargetGoal;
+import net.minecraft.world.entity.ai.goal.OpenDoorGoal;
+import net.minecraft.world.entity.ai.goal.RandomStrollGoal;
+import net.minecraft.world.entity.ai.navigation.GroundPathNavigation;
+import net.minecraft.world.entity.ai.navigation.PathNavigation;
+import net.minecraft.world.entity.ai.navigation.WallClimberNavigation;
 import net.minecraft.world.entity.monster.Monster;
 import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.item.ItemStack;
@@ -45,7 +54,6 @@ import static net.minecraft.world.entity.ai.attributes.Attributes.MAX_HEALTH;
 
 public class UndeadEntity extends BaseHenchmenEntity {
     HolderLookup.RegistryLookup<Enchantment> enchantmentRegistryLookup = level().registryAccess().lookupOrThrow(Registries.ENCHANTMENT);
-
     public UndeadEntity(EntityType<? extends BaseHenchmenEntity> type, Level level) {
         super(type, level);
         NAME = "undead_human";
@@ -240,8 +248,8 @@ public class UndeadEntity extends BaseHenchmenEntity {
                             break;
                         }
                     }
-                    boss.finalizeSpawn((ServerLevelAccessor) level(), level().getCurrentDifficultyAt(blockPosition()), MobSpawnType.MOB_SUMMONED, null);
                     level().addFreshEntity(boss);
+                    boss.finalizeSpawn((ServerLevelAccessor) level(), level().getCurrentDifficultyAt(blockPosition()), MobSpawnType.MOB_SUMMONED, null);
                 }
             }
         }
@@ -293,6 +301,7 @@ public class UndeadEntity extends BaseHenchmenEntity {
                         }
                     }
                     level().addFreshEntity(boss);
+                    boss.finalizeSpawn((ServerLevelAccessor) level(), level().getCurrentDifficultyAt(blockPosition()), MobSpawnType.MOB_SUMMONED, null);
                 }
             }
         }
@@ -415,9 +424,18 @@ public class UndeadEntity extends BaseHenchmenEntity {
         }
     }
 
+    protected PathNavigation createNavigation(Level level) {
+        if (getRandom().nextInt(2) == 1) {
+            setData(MOB_STATE, "climber");
+            return new WallClimberNavigation(this, level);
+        } else {
+            return new GroundPathNavigation(this, level);
+        }
+    }
+
     @Override
     public SpawnGroupData finalizeSpawn(ServerLevelAccessor level, DifficultyInstance difficulty, MobSpawnType spawnType, @Nullable SpawnGroupData spawnGroupData) {
-        if (getData(MOB_STATE).isEmpty() && !level().isClientSide() && getClass() == UndeadEntity.class) {
+        if (!level().isClientSide() && getClass() == UndeadEntity.class) {
             getAttribute(KRCAttributes.REINFORCEMENT_CHANCE).setBaseValue(12D);
             setItemSlot(EquipmentSlot.HEAD, new ItemStack(BladeRiderItems.BLADEHELMET.get()));
             getItemBySlot(EquipmentSlot.HEAD).enchant(enchantmentRegistryLookup.get(Enchantments.UNBREAKING).get(), 255);
@@ -432,6 +450,27 @@ public class UndeadEntity extends BaseHenchmenEntity {
             setDropChance(EquipmentSlot.CHEST, 0.0f);
             setDropChance(EquipmentSlot.LEGS, 0.0f);
             setDropChance(EquipmentSlot.FEET, 0.0f);
+
+            goalSelector.addGoal(8, new RandomStrollGoal(this, 1));
+            if (getData(MOB_STATE).equals("climber")) {
+                addEffect(new MobEffectInstance(EffectCore.CLIMBING, MobEffectInstance.INFINITE_DURATION, 1, true, false));
+                goalSelector.addGoal(3, new LeapAtTargetGoal(this, 0.4F));
+                createNavigation(level());
+                System.out.println("confirming climber");
+                setData(MOB_STATE, "");
+            } else {
+                goalSelector.addGoal(2, new DoorInteractGoal(this) {
+                    @Override
+                    protected boolean isOpen() {
+                        return super.isOpen();
+                    }
+                });
+                System.out.println("confirming walker");
+                goalSelector.addGoal(2, new OpenDoorGoal(this, true));
+                ((GroundPathNavigation) getNavigation()).setCanOpenDoors(true);
+            }
+            //this.goalSelector.addGoal(6, new Drowned.DrownedSwimUpGoal(this, (double)1.0F, this.level().getSeaLevel()));
+            //getNavigation()
 
             switch (getRandom().nextInt(12)) {
                 case 0:
