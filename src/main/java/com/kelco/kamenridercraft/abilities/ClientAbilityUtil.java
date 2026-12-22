@@ -87,6 +87,12 @@ public class ClientAbilityUtil {
             case "cannon" -> ResourceLocation.fromNamespaceAndPath(MOD_ID, "textures/mob_effect/cannon.png");
             case "fish" -> ResourceLocation.fromNamespaceAndPath(MOD_ID, "textures/mob_effect/fish.png");
             case "warp" -> ResourceLocation.fromNamespaceAndPath(MOD_ID, "textures/mob_effect/warp.png");
+            case "suika_arms_yoroi_mode" ->
+                    ResourceLocation.fromNamespaceAndPath(MOD_ID, "textures/gui/abilities/suika_normal.png");
+            case "suika_arms_odama_mode" ->
+                    ResourceLocation.fromNamespaceAndPath(MOD_ID, "textures/gui/abilities/suika_round.png");
+            case "suika_arms_gyro_mode" ->
+                    ResourceLocation.fromNamespaceAndPath(MOD_ID, "textures/gui/abilities/suika_gun.png");
             default -> null;
         };
     }

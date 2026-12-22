@@ -330,7 +330,7 @@ public class GaimRiderItems {
                     }
                 }
 
-            }.setSlotOneAbility("suika_arms_yoroi_mode", 1).setSlotTwoAbility("suika_arms_gyro_mode", 1).changeSlot(2).isBike().addCompatibilityList(canUseBasicLockseed).setFormDelay(10).setModelName("gaim_logo").useBasicModel());
+            }.setSlotOneAbility("suika_arms_yoroi_mode", 0).setSlotTwoAbility("suika_arms_gyro_mode", 0).changeSlot(2).isBike().addCompatibilityList(canUseBasicLockseed).setFormDelay(10).setModelName("gaim_logo").useBasicModel());
 
     public static final DeferredItem<Item> SUIKA_CORE_GYRO_MODE = ITEMS.register("suika_core_gyro_mode",
             () -> new RiderFormChangeItem(new Item.Properties(), "", "gaim", "blank",
@@ -368,7 +368,7 @@ public class GaimRiderItems {
                     }
                 }
 
-            }.setSlotOneAbility("suika_arms_oodama_mode", 1).setSlotTwoAbility("suika_arms_yoroi_mode", 1).changeSlot(2).setModifiedPosition("big_shoes.modifier").setModifiedPositionLayer("position_1").addCompatibilityList(canUseBasicLockseed).setFormDelay(10).setModelName("gaim_logo").useBasicModel());
+            }.setSlotOneAbility("suika_arms_yoroi_mode", 0).setSlotTwoAbility("suika_arms_odama_mode", 0).changeSlot(2).setModifiedPosition("big_shoes.modifier").setModifiedPositionLayer("position_1").addCompatibilityList(canUseBasicLockseed).setFormDelay(10).setModelName("gaim_logo").useBasicModel());
 
 
     public static final DeferredItem<Item> SUIKA_CORE = ITEMS.register("suika_core",
@@ -387,7 +387,7 @@ public class GaimRiderItems {
                     }
                 }
 
-            }.setSlotOneAbility("suika_arms_oodama_mode", 1).setSlotTwoAbility("suika_arms_gyro_mode", 1).changeSlot(2).addCompatibilityList(canUseBasicLockseed).setFormDelay(10).setModelName("gaim_logo").useBasicModel());
+            }.changeSlot(2).addCompatibilityList(canUseBasicLockseed).setFormDelay(10).setModelName("gaim_logo").useBasicModel());
 
 
     public static final DeferredItem<Item> MATSUBOKKURI_LOCKSEED = ITEMS.register("matsubokkuri_lockseed",

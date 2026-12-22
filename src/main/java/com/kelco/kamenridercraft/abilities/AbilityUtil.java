@@ -62,9 +62,17 @@ public class AbilityUtil {
                         }
                     }
                     break;
-                case "clock_up", "grow", "shrink", "gatling", "cannon","suika_arms_yoroi_mode","suika_arms_gyro_mode","suika_arms_oodama_mode":
+                case "clock_up", "grow", "shrink", "gatling", "cannon":
                     if (costMeter && abilityMeter.getValue() >= 100) {
                         abilityMeter.setBaseValue(abilityMeter.getValue() - 100);
+                        user.setData(USED_ABILITY, ability);
+                    } else if (!costMeter) {
+                        user.setData(USED_ABILITY, ability);
+                    }
+                    break;
+                case "suika_arms_yoroi_mode","suika_arms_gyro_mode","suika_arms_oodama_mode":
+                    if (costMeter && abilityMeter.getValue() >= 20) {
+                        abilityMeter.setBaseValue(abilityMeter.getValue() - 20);
                         user.setData(USED_ABILITY, ability);
                     } else if (!costMeter) {
                         user.setData(USED_ABILITY, ability);
