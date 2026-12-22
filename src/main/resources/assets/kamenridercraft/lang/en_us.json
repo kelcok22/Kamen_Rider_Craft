@@ -3042,8 +3042,9 @@
 
 "item.kamenridercraft.rouze_absorber": "Rouze Absorber",
 "item.kamenridercraft.golden_spider": "Golden Spider",
+"item_info.kamenridercraft.golden_spider_warning": "§2You have an ominous feeling about using this…",
 
-"item.kamenridercraft.card_deck_chalice": "Chalice Card Deck",
+  "item.kamenridercraft.card_deck_chalice": "Chalice Card Deck",
 "item.kamenridercraft.card_deck_leangle": "Leangle Card Deck",
 "item.kamenridercraft.rouse_bank": "Rouze Bank",
 
