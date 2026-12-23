@@ -1,0 +1,21 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"category": "equipment",
+	"group": "my_th",
+	"pattern": [
+		"XXX",
+		"XMX",
+		"XXX"
+	],
+	"key": {
+		"X": {
+          "tag": "kamenridercraft:gear/seed_x-eggs"
+		},
+		"M": {
+			"item": "kamenridercraft:ride_x_eggs_1"
+		}
+	},
+	"result": {
+		"id": "kamenridercraft:my_th_driver"
+	}
+}

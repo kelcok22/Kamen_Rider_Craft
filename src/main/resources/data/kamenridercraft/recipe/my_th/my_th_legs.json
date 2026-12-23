@@ -1,0 +1,18 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"category": "equipment",
+	"group": "kr_gavv",
+	"pattern": [
+		"XXX",
+		"X X",
+		"X X"
+	],
+	"key": {
+		"X": {
+          "tag": "kamenridercraft:gear/seed_x-eggs"
+		}
+	},
+	"result": {
+		"id": "kamenridercraft:my_th_legs"
+	}
+}

@@ -26,10 +26,7 @@ import com.kelco.kamenridercraft.item.heisei_phase_1.*;
 import com.kelco.kamenridercraft.item.heisei_phase_1.decade.ZeinCard;
 import com.kelco.kamenridercraft.item.heisei_phase_2.*;
 import com.kelco.kamenridercraft.item.misc_items.MusicDiscItems;
-import com.kelco.kamenridercraft.item.reiwa.GavvRiderItems;
-import com.kelco.kamenridercraft.item.reiwa.GotchardRiderItems;
-import com.kelco.kamenridercraft.item.reiwa.ReviceRiderItems;
-import com.kelco.kamenridercraft.item.reiwa.ZeroOneRiderItems;
+import com.kelco.kamenridercraft.item.reiwa.*;
 import com.kelco.kamenridercraft.item.reiwa.gavv.GochipodItem;
 import com.kelco.kamenridercraft.item.showa.*;
 import com.kelco.kamenridercraft.level.ModGameRules;
@@ -761,6 +758,9 @@ public class ModCommonEvents {
             trades.add((trader, rand) -> new MerchantOffer(
                     new ItemCost(Items.EMERALD, 3),
                     new ItemStack(RyukiRiderItems.BLANK_DECK.get(), 1), 10, 8, 0.02F));
+            trades.add((trader, rand) -> new MerchantOffer(
+                    new ItemCost(Items.EMERALD, 2),
+                    new ItemStack(MyThRiderItems.RIDE_X_EGGS_1.get(), 1), 10, 8, 0.02F));
         }
 
 

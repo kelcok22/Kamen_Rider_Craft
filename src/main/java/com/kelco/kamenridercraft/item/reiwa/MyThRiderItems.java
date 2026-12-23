@@ -592,11 +592,11 @@ public class MyThRiderItems {
             () -> new BaseItem(new Item.Properties()).useBasicModel().addToList(MY_TH_TAB_ITEM));
 
     public static final DeferredItem<Item> MY_TH_HELMET = ITEMS.register("my_th_head",
-            () -> new RiderArmorItem(ArmorMaterials.DIAMOND, ArmorItem.Type.HELMET, new Item.Properties()).useBasicModel().addToList(MY_TH_TAB_ITEM));
+            () -> new RiderArmorItem(ArmorMaterials.DIAMOND, ArmorItem.Type.HELMET, new Item.Properties()).changeRepairItem("gear/seed_x-eggs").useBasicModel().addToList(MY_TH_TAB_ITEM));
     public static final DeferredItem<Item> MY_TH_CHESTPLATE = ITEMS.register("my_th_troso",
-            () -> new RiderArmorItem(ArmorMaterials.DIAMOND, ArmorItem.Type.CHESTPLATE, new Item.Properties()).useBasicModel().addToList(MY_TH_TAB_ITEM));
+            () -> new RiderArmorItem(ArmorMaterials.DIAMOND, ArmorItem.Type.CHESTPLATE, new Item.Properties()).changeRepairItem("gear/seed_x-eggs").useBasicModel().addToList(MY_TH_TAB_ITEM));
     public static final DeferredItem<Item> MY_TH_LEGGINGS = ITEMS.register("my_th_legs",
-            () -> new RiderArmorItem(ArmorMaterials.DIAMOND, ArmorItem.Type.LEGGINGS, new Item.Properties()).useBasicModel().addToList(MY_TH_TAB_ITEM));
+            () -> new RiderArmorItem(ArmorMaterials.DIAMOND, ArmorItem.Type.LEGGINGS, new Item.Properties()).changeRepairItem("gear/seed_x-eggs").useBasicModel().addToList(MY_TH_TAB_ITEM));
 
     public static final DeferredItem<Item> MY_TH_DRIVER = ITEMS.register("my_th_driver",
             () -> new RiderDriverItem(ArmorMaterials.DIAMOND,"my_th",RIDE_X_EGGS_1 ,MY_TH_HELMET,MY_TH_CHESTPLATE,MY_TH_LEGGINGS , new Item.Properties()) {
@@ -613,7 +613,7 @@ public class MyThRiderItems {
                     }
                     return ResourceLocation.fromNamespaceAndPath(KamenRiderCraftCore.MOD_ID, "geo/armor/" + getFormItem(itemStack, 1, transformingTick).getModel(this.riderName));
                 }
-            }.useBasicModel().addToList(MY_TH_TAB_ITEM));
+            }.changeRepairItem("gear/seed_x-eggs").useBasicModel().addToList(MY_TH_TAB_ITEM));
 
     public static final DeferredItem<Item> MY_TH_DRIVER_HAMMER_ON_BLACK = ITEMS.register("my_th_driver_hammer_on_black",
             () -> new RiderDriverItem(ArmorMaterials.DIAMOND,"black_my_th",RIDE_X_EGGS_1_ORIGIN ,MY_TH_HELMET,MY_TH_CHESTPLATE,MY_TH_LEGGINGS , new Item.Properties()).hideBeltFormInfo().addToList(MY_TH_TAB_ITEM));

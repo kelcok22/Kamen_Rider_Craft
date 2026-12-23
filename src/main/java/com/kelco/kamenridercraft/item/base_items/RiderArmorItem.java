@@ -8,6 +8,9 @@ import com.kelco.kamenridercraft.item.ModdedItemCore;
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.model.HumanoidModel;
 import net.minecraft.core.Holder;
+import net.minecraft.resources.ResourceLocation;
+import net.minecraft.tags.ItemTags;
+import net.minecraft.tags.TagKey;
 import net.minecraft.world.entity.EquipmentSlot;
 import net.minecraft.world.entity.LivingEntity;
 import net.minecraft.world.item.ArmorItem;
@@ -28,10 +31,12 @@ import javax.annotation.Nullable;
 import java.util.List;
 import java.util.function.Consumer;
 
+import static com.kelco.kamenridercraft.KamenRiderCraftCore.MOD_ID;
+
 public class RiderArmorItem extends ArmorItem  implements GeoItem {
     private final AnimatableInstanceCache cache = GeckoLibUtil.createInstanceCache(this);
     private Item changedRepairItem = ModdedItemCore.RIDER_CIRCUIT.get();
-
+    TagKey<Item> changedRepairItemTag;
     public RiderArmorItem(Holder<ArmorMaterial> armorMaterial, Type type, Properties properties) {
         super(armorMaterial, type, properties.stacksTo(1).durability(type ==Type.BOOTS?600:500));
     }
@@ -97,8 +102,13 @@ public class RiderArmorItem extends ArmorItem  implements GeoItem {
         changedRepairItem = item;
         return this;
     }
+    public RiderArmorItem changeRepairItem(String item) {
+        changedRepairItemTag = ItemTags.create(ResourceLocation.fromNamespaceAndPath(MOD_ID, item));
+        return this;
+    }
 
     public boolean isValidRepairItem(@NotNull ItemStack itemStackOne, ItemStack repairItem) {
+        if (changedRepairItemTag !=null) return repairItem.is(changedRepairItemTag);
         return repairItem.getItem() == changedRepairItem;
     }
 

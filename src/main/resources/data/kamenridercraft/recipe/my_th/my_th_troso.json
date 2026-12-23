@@ -1,0 +1,18 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"category": "equipment",
+	"group": "kr_my_th",
+	"pattern": [
+		"X X",
+		"XXX",
+		"XXX"
+	],
+	"key": {
+		"X": {
+          "tag": "kamenridercraft:gear/seed_x-eggs"
+		}
+	},
+	"result": {
+		"id": "kamenridercraft:my_th_troso"
+	}
+}
