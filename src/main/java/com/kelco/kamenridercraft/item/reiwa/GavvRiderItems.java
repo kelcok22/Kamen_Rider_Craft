@@ -1,6 +1,8 @@
 package com.kelco.kamenridercraft.item.reiwa;
 
 import com.kelco.kamenridercraft.KamenRiderCraftCore;
+import com.kelco.kamenridercraft.client.renderer.armor.render_layer.render_layer_info.RenderLayerInfo;
+import com.kelco.kamenridercraft.client.renderer.armor.render_layer.render_layer_info.custom.MofupachiRenderLayerInfo;
 import com.kelco.kamenridercraft.effects.EffectCore;
 import com.kelco.kamenridercraft.item.base_items.*;
 import com.kelco.kamenridercraft.item.reiwa.gavv.BlizzardsorbeiItem;
@@ -8,6 +10,7 @@ import com.kelco.kamenridercraft.item.reiwa.gavv.GavvwhipirItem;
 import com.kelco.kamenridercraft.item.reiwa.gavv.GochipodItem;
 import com.kelco.kamenridercraft.item.reiwa.gavv.HitpressItem;
 import com.kelco.kamenridercraft.particle.ModParticles;
+import net.minecraft.core.particles.DustParticleOptions;
 import net.minecraft.core.particles.ItemParticleOption;
 import net.minecraft.core.particles.ParticleTypes;
 import net.minecraft.core.registries.Registries;
@@ -16,11 +19,13 @@ import net.minecraft.server.level.ServerLevel;
 import net.minecraft.tags.TagKey;
 import net.minecraft.world.effect.MobEffectInstance;
 import net.minecraft.world.effect.MobEffects;
+import net.minecraft.world.entity.EquipmentSlot;
 import net.minecraft.world.entity.LivingEntity;
 import net.minecraft.world.item.*;
 import net.neoforged.bus.api.IEventBus;
 import net.neoforged.neoforge.registries.DeferredItem;
 import net.neoforged.neoforge.registries.DeferredRegister;
+import org.joml.Vector3f;
 
 import java.util.ArrayList;
 import java.util.List;
@@ -1004,8 +1009,36 @@ public class GavvRiderItems {
 					.addToList(PANCAKE,2).addToList(GAVV_TAB_ITEM).useBasicModel());
 
 	public static final DeferredItem<Item> MOFUPACHI_GOCHIZO = ITEMS.register("mofupachi_gochizo",
-			() -> new RiderFormChangeItem(new Item.Properties(),"_mofupachi","do_not_work","valenbuckle_belt")
-					.addToList(CANDY,2).addToList(GAVV_TAB_ITEM).useBasicModel());
+			() -> new RiderFormChangeItem(new Item.Properties(),"_fuwamallow","gavv","henshin_belt_gavv_belt_mofupachi",
+					new MobEffectInstance(MobEffects.MOVEMENT_SPEED, 40, 0,true,false)
+					,new MobEffectInstance(MobEffects.JUMP, 40, 2,true,false)
+					,new MobEffectInstance(MobEffects.SLOW_FALLING, 40, 0,true,false)){
+				public void transformationEffect(ItemStack itemstack, LivingEntity player, Double tick) {
+					super.transformationEffect(itemstack, player, tick);
+					if (tick == 200d) {
+						((ServerLevel) player.level()).sendParticles(ModParticles.MARSHMALLOW_PARTICLES.get(),
+								player.getX(), player.getY()+1,
+								player.getZ(), 40, 0, 0, 0, 1);
+					}
+
+					if (tick > 2 && !(player.onGround() || player.isInWater())) {
+						((ServerLevel) player.level()).sendParticles(new DustParticleOptions(new Vector3f(0.8f, 1f, 1f), 4f),
+								player.getX(), player.getY()-1,
+								player.getZ(), 20, 0.75, 0.25, 0.75, 1);
+						((ServerLevel) player.level()).sendParticles(ParticleTypes.FALLING_WATER,
+								player.getX(), player.getY()-1,
+								player.getZ(), 10, 0.65, 0.1, 0.65, 1);
+					} else if (tick == 2) RiderDriverItem.revertFormItem(itemstack, 1);
+				}
+
+				public void SetTransformationUnlimitedModels(List<RenderLayerInfo> layerInfo, ItemStack itemStack, LivingEntity rider, EquipmentSlot slot, double henshin_tick) {
+					super.SetUnlimitedModels(layerInfo, itemStack, rider, slot);
+					if (slot == EquipmentSlot.HEAD && RiderDriverItem.isTransforming(rider))
+						layerInfo.add(new MofupachiRenderLayerInfo("part/gavv_mofupachi", "part/gavv_mofupachi"));
+				}
+			}.setModifiedPosition("arm_up.left.modifier")
+					.setModifiedPositionLayer("position_2")
+					.setModifiedPositionConditions("in_air").setHenshinTick(200).isAttackForm().addNeedForm(FUWAMALLOW_GOCHIZO.get()).isGlowing().changeBeltModel("geo/belts/gavv_belt.geo.json").addToList(CANDY,2).addToList(GAVV_TAB_ITEM).useBasicModel());
 
 	public static final DeferredItem<Item> HAGIGORO_GOCHIZO = ITEMS.register("hagigoro_gochizo",
 			() -> new RiderFormChangeItem(new Item.Properties(),"_hagigoro","do_not_work","valenbuckle_belt")
