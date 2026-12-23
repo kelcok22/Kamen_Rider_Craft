@@ -5,10 +5,7 @@ import com.kelco.kamenridercraft.entity.mobs.summons.GrandSummonEntity;
 import com.kelco.kamenridercraft.item.base_items.BaseItem;
 import com.kelco.kamenridercraft.item.base_items.RiderDriverItem;
 import com.kelco.kamenridercraft.item.base_items.RiderFormChangeItem;
-import com.kelco.kamenridercraft.item.heisei_phase_2.FourzeRiderItems;
-import com.kelco.kamenridercraft.item.heisei_phase_2.GhostRiderItems;
-import com.kelco.kamenridercraft.item.heisei_phase_2.OOORiderItems;
-import com.kelco.kamenridercraft.item.heisei_phase_2.ZiORiderItems;
+import com.kelco.kamenridercraft.item.heisei_phase_2.*;
 import com.kelco.kamenridercraft.item.reiwa.GotchardRiderItems;
 import net.minecraft.core.component.DataComponents;
 import net.minecraft.network.chat.Component;
@@ -23,17 +20,12 @@ import net.minecraft.world.level.Level;
 import org.jetbrains.annotations.NotNull;
 
 import java.util.ArrayList;
-import java.util.HashMap;
 import java.util.List;
-import java.util.Map;
 
 
 public class FinalFormRidewatchItem extends BaseItem {
     private RiderDriverItem summonBelt;
     private RiderFormChangeItem summonForm = null;
-    private Map<Item, RiderFormChangeItem[]> summonAltForms = new HashMap<>();
-    private Map<Item, RiderDriverItem> summonAltBelts = new HashMap<>();
-    private Map<Item, Item[]> summonAltWeapons = new HashMap<>();
     private List<Item> summonWeapons = new ArrayList<>(2);
 
     public FinalFormRidewatchItem(Properties properties) {
@@ -47,21 +39,6 @@ public class FinalFormRidewatchItem extends BaseItem {
 
     public FinalFormRidewatchItem setSummonForm(RiderFormChangeItem form) {
         this.summonForm = form;
-        return this;
-    }
-
-    public FinalFormRidewatchItem addAltForm(Item item, RiderFormChangeItem... forms) {
-        this.summonAltForms.put(item, forms);
-        return this;
-    }
-
-    public FinalFormRidewatchItem addAltBelt(Item item, RiderDriverItem belt) {
-        this.summonAltBelts.put(item, belt);
-        return this;
-    }
-
-    public FinalFormRidewatchItem addAltWeapon(Item item, Item... weapons) {
-        this.summonAltWeapons.put(item, weapons);
         return this;
     }
 
@@ -79,16 +56,9 @@ public class FinalFormRidewatchItem extends BaseItem {
             summon.setItemSlot(EquipmentSlot.CHEST, new ItemStack(this.summonBelt.chestplate));
             summon.setItemSlot(EquipmentSlot.LEGS, new ItemStack(this.summonBelt.leggings));
             Item key = player.getOffhandItem().getItem();
+            summon.setItemSlot(EquipmentSlot.FEET, new ItemStack(this.summonBelt));
 
-            if (this.summonAltBelts.containsKey(key)) {
-                summon.setItemSlot(EquipmentSlot.FEET, new ItemStack(this.summonAltBelts.get(key)));
-            } else summon.setItemSlot(EquipmentSlot.FEET, new ItemStack(this.summonBelt));
-
-            if (this.summonAltWeapons.containsKey(key)) {
-                summon.setItemSlot(EquipmentSlot.MAINHAND, new ItemStack(this.summonAltWeapons.get(key)[0]));
-                if (this.summonAltWeapons.get(key).length > 1)
-                    summon.setItemSlot(EquipmentSlot.OFFHAND, new ItemStack(this.summonAltWeapons.get(key)[1]));
-            } else if (!summonWeapons.isEmpty()) {
+            if (!summonWeapons.isEmpty()) {
                 summon.setItemSlot(EquipmentSlot.MAINHAND, new ItemStack(this.summonWeapons.get(0)));
                 if (this.summonWeapons.size() == 2)
                     summon.setItemSlot(EquipmentSlot.OFFHAND, new ItemStack(summonWeapons.get(1)));
@@ -108,14 +78,10 @@ public class FinalFormRidewatchItem extends BaseItem {
                     RiderDriverItem.setFormItem(summon.getItemBySlot(EquipmentSlot.FEET), OOORiderItems.TYRANNO_MEDAL.get(), 3);
                 } else if (this.summonForm == FourzeRiderItems.COSMIC_ASTROSWITCH.get()) {
                     RiderDriverItem.setFormItem(summon.getItemBySlot(EquipmentSlot.FEET), FourzeRiderItems.FOURZE_COSMIC_STATES.get(), 5);
-                }else if (this.summonForm == GhostRiderItems.MUGEN_DAMASHII.get()) {
+                } else if (this.summonForm == GaimRiderItems.KIWAMI_LOCKSEED.get()) {
+                    RiderDriverItem.setFormItem(summon.getItemBySlot(EquipmentSlot.FEET), GaimRiderItems.GAIM_CORE_KIWAMI.get(), 2);
+                } else if (this.summonForm == GhostRiderItems.MUGEN_DAMASHII.get()) {
                     RiderDriverItem.setFormItem(summon.getItemBySlot(EquipmentSlot.FEET), GhostRiderItems.MUGEN_GHOST_EYECON.get(), 1);
-                }
-            }
-
-            if (this.summonAltForms.containsKey(key)) {
-                for (RiderFormChangeItem item : this.summonAltForms.get(key)) {
-                    RiderDriverItem.setFormItem(summon.getItemBySlot(EquipmentSlot.FEET), item, item.getSlot());
                 }
             }
 
