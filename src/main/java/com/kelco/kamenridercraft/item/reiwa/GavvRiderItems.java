@@ -936,12 +936,52 @@ public class GavvRiderItems {
 					.addToList(COOKIE,4).addToList(GAVV_TAB_ITEM).useBasicModel());
 
 	public static final DeferredItem<Item> CARAMELMEL_GOCHIZO = ITEMS.register("caramelmel_gochizo",
-			() -> new RiderFormChangeItem(new Item.Properties(),"_caramelmel","do_not_work","valenbuckle_belt")
-					.addToList(CANDY,2).addToList(GAVV_TAB_ITEM).useBasicModel());
+			() -> new RiderFormChangeItem(new Item.Properties(),"","gavv","henshin_belt_gavv_belt_caramelmel",
+					new MobEffectInstance(MobEffects.MOVEMENT_SPEED, 40, 0,true,false)
+					,new MobEffectInstance(MobEffects.JUMP, 40, 1,true,false)){
+				public void transformationEffect(ItemStack itemstack, LivingEntity player, Double tick) {
+					super.transformationEffect(itemstack, player, tick);
+					if (tick == 200d) {
+						((ServerLevel) player.level()).sendParticles(ModParticles.GUMMI_PARTICLES.get(),
+								player.getX(), player.getY()+1,
+								player.getZ(), 34, 0, 0, 0, 1);
+						((ServerLevel) player.level()).sendParticles(ModParticles.GUMMI_PARTICLES2.get(),
+								player.getX(), player.getY()+1,
+								player.getZ(), 34, 0, 0, 0, 1);
+						((ServerLevel) player.level()).sendParticles(ModParticles.GUMMI_PARTICLES3.get(),
+								player.getX(), player.getY()+1,
+								player.getZ(), 34, 0, 0, 0, 1);
+					}
+
+					if (tick == 2) RiderDriverItem.revertFormItem(itemstack, 1);
+				}
+			}.setSlotOneAbility("cannon", 1).setHenshinTick(200).isAttackForm().needBaseForm().isGlowing().changeBeltModel("geo/belts/gavv_belt.geo.json").addToList(CANDY,2).addToList(GAVV_TAB_ITEM).useBasicModel());
 
 	public static final DeferredItem<Item> POPBURN_GOCHIZO = ITEMS.register("popburn_gochizo",
-			() -> new RiderFormChangeItem(new Item.Properties(),"_popburn","do_not_work","valenbuckle_belt")
-					.addToList(CORN,3).addToList(GAVV_TAB_ITEM).useBasicModel());
+			() -> new RiderFormChangeItem(new Item.Properties(),"","gavv","henshin_belt_gavv_belt_popburn",
+					new MobEffectInstance(MobEffects.MOVEMENT_SPEED, 40, 0,true,false)
+					,new MobEffectInstance(MobEffects.JUMP, 40, 1,true,false)
+					,new MobEffectInstance(EffectCore.FIRE_ARMOR, 40, 1,true,false)){
+				public void transformationEffect(ItemStack itemstack, LivingEntity player, Double tick) {
+					super.transformationEffect(itemstack, player, tick);
+					if (tick == 200d) {
+						((ServerLevel) player.level()).sendParticles(ModParticles.GUMMI_PARTICLES.get(),
+								player.getX(), player.getY()+1,
+								player.getZ(), 34, 0, 0, 0, 1);
+						((ServerLevel) player.level()).sendParticles(ModParticles.GUMMI_PARTICLES2.get(),
+								player.getX(), player.getY()+1,
+								player.getZ(), 34, 0, 0, 0, 1);
+						((ServerLevel) player.level()).sendParticles(ModParticles.GUMMI_PARTICLES3.get(),
+								player.getX(), player.getY()+1,
+								player.getZ(), 34, 0, 0, 0, 1);
+					}
+
+					if (tick % 10d == 0d)
+						((ServerLevel) player.level()).sendParticles(ParticleTypes.LAVA, player.getX(), player.getY() + 1, player.getZ(), 3, 0, 0, 0, 1);
+
+					if (tick == 2) RiderDriverItem.revertFormItem(itemstack, 1);
+				}
+			}.setHenshinTick(200).isAttackForm().needBaseForm().isGlowing().changeBeltModel("geo/belts/gavv_belt.geo.json").addToList(CORN,3).addToList(GAVV_TAB_ITEM).useBasicModel());
 
 	public static final DeferredItem<Item> POPBURN_GOCHIZO_CARAMEL = ITEMS.register("popburn_gochizo_caramel",
 			() -> new RiderFormChangeItem(new Item.Properties(),"_popburn","do_not_work","valenbuckle_belt")
