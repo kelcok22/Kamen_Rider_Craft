@@ -1021,7 +1021,7 @@ public class GavvRiderItems {
 								player.getZ(), 40, 0, 0, 0, 1);
 					}
 
-					if (tick > 2 && !(player.onGround() || player.isInWater() || player.getDeltaMovement().y() >= 0)) {
+					if (tick > 2 && !(player.onGround() || player.isInPowderSnow || player.isInWater() || player.getDeltaMovement().y() >= 0)) {
 						((ServerLevel) player.level()).sendParticles(new DustParticleOptions(new Vector3f(0.8f, 1f, 1f), 4f),
 								player.getX(), player.getY()-1,
 								player.getZ(), 20, 0.75, 0.25, 0.75, 1);

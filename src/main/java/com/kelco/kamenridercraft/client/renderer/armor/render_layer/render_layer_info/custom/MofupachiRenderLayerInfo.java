@@ -14,6 +14,6 @@ public class MofupachiRenderLayerInfo extends RenderLayerInfo {
 
     public void ApplyRenderLayer(BakedGeoModel model, ItemStack stack, LivingEntity entity, float partialTick,
                                  MultiBufferSource bufferSource, PoseStack poseStack, int packedLight) {
-        model.getBone("fuwa").ifPresent(fuwa -> fuwa.setHidden(entity.onGround() || entity.isInWater()));
+        model.getBone("fuwa").ifPresent(fuwa -> fuwa.setHidden(entity.onGround() || entity.isInWater() || entity.isInPowderSnow));
     }
 }
