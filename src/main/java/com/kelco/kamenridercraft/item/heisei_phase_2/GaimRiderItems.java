@@ -207,7 +207,7 @@ public class GaimRiderItems {
                                 player.getZ(), 100, 0, 0, 0, 1);
                     }
                 }
-            }.changeSlot(2).setFormDelay(1).changeSlot(2).setModelName("gaim_logo").useBasicModel());
+            }.changeSlot(2).setFormDelay(10).changeSlot(2).setModelName("gaim_logo").useBasicModel());
 
     public static final DeferredItem<Item> GAIM_CORE_DRIVE = ITEMS.register("gaim_core_drive",
             () -> new RiderFormChangeItem(new Item.Properties(), "_drive", "gaim", "sengoku_driver_belt",

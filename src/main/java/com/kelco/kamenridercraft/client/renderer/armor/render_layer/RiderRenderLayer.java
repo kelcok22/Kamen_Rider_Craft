@@ -47,27 +47,23 @@ public class RiderRenderLayer<T extends RiderArmorItem> extends GeoRenderLayer<T
             }
         }
     }
+
+
+    protected void resetBones(GeoBone bone ) {
+            for (GeoBone bone2 : bone.getChildBones()) {
+                bone2.updatePosition(0, 0, 0);
+                bone2.updateRotation(0, 0, 0);
+                bone2.updateScale(1,1,1);
+                resetBones(bone2);
+            }
+    }
+
     protected void resetBones(BakedGeoModel bakedModel) {
         for (GeoBone bone : bakedModel.topLevelBones()) {
             bone.updatePosition(0, 0, 0);
             bone.updateRotation(0, 0, 0);
             bone.updateScale(1,1,1);
-            for (GeoBone bone2 : bone.getChildBones()) {
-                bone2.updatePosition(0, 0, 0);
-                bone2.updateRotation(0, 0, 0);
-                bone2.updateScale(1,1,1);
-                for (GeoBone bone3 : bone2.getChildBones()) {
-                    bone3.updatePosition(0, 0, 0);
-                    bone3.updateRotation(0, 0, 0);
-                    bone3.updateScale(1, 1, 1);
-
-                    for (GeoBone bone4 : bone3.getChildBones()) {
-                        bone4.updatePosition(0, 0, 0);
-                        bone4.updateRotation(0, 0, 0);
-                        bone4.updateScale(1, 1, 1);
-                    }
-                }
-            }
+            resetBones(bone);
         }
     }
 

@@ -55,7 +55,10 @@ public class SengokuDriverItem extends RiderDriverItem {
             } else return "blank";
 
         if (henshin_tick>11&&wasSlotChanged(itemstack,1)&&getFormItem(itemstack, 1)!=GaimRiderItems.KIWAMI_LOCKSEED.asItem()&&getFormItem(itemstack, 1)!=GaimRiderItems.KING_DURIAN_LOCKSEED.asItem()) return "blank_arms";
-        else if (getFormItem(itemstack, 1)==GaimRiderItems.KIWAMI_LOCKSEED.asItem()||getFormItem(itemstack, 1)==GaimRiderItems.KING_DURIAN_LOCKSEED.asItem())return  getFormItem(itemstack, 1,henshin_tick).getFormName(fly);
+        else if (getFormItem(itemstack, 2)==GaimRiderItems.GAIM_CORE_KIWAMI.asItem()||getFormItem(itemstack, 2)==GaimRiderItems.BRAVO_CORE_KING.asItem()){
+            if (getFormItem(itemstack, 1,henshin_tick)!=ModdedItemCore.BLANK_FORM.asItem())return  getFormItem(itemstack, 1,henshin_tick).getFormName(fly);
+            else return getFormItem(itemstack, 1).getFormName(fly);
+        }
         else return getFormItem(itemstack, 1).getFormName(fly);
     }
 
