@@ -49,21 +49,21 @@ public class RiderRenderLayer<T extends RiderArmorItem> extends GeoRenderLayer<T
     }
 
 
-    protected void resetBones(GeoBone bone ) {
+    protected void resetChildBones(GeoBone bone ) {
             for (GeoBone bone2 : bone.getChildBones()) {
-                bone2.updatePosition(0, 0, 0);
-                bone2.updateRotation(0, 0, 0);
-                bone2.updateScale(1,1,1);
-                resetBones(bone2);
+                bone2.updatePosition( 0, 0, 0);
+                bone2.updateRotation(bone2.getInitialSnapshot().getRotX(), bone2.getInitialSnapshot().getRotY(), bone2.getInitialSnapshot().getRotZ());
+                bone2.updateScale(bone2.getInitialSnapshot().getScaleX(),bone2.getInitialSnapshot().getScaleY(),bone2.getInitialSnapshot().getScaleZ());
+                resetChildBones(bone2);
             }
     }
 
     protected void resetBones(BakedGeoModel bakedModel) {
         for (GeoBone bone : bakedModel.topLevelBones()) {
-            bone.updatePosition(0, 0, 0);
-            bone.updateRotation(0, 0, 0);
-            bone.updateScale(1,1,1);
-            resetBones(bone);
+            if(bone.hasPositionChanged())bone.updatePosition( 0, 0, 0);
+            bone.updateRotation(bone.getInitialSnapshot().getRotX(), bone.getInitialSnapshot().getRotY(), bone.getInitialSnapshot().getRotZ());
+            bone.updateScale(bone.getInitialSnapshot().getScaleX(),bone.getInitialSnapshot().getScaleY(),bone.getInitialSnapshot().getScaleZ());
+            resetChildBones(bone);
         }
     }
 
