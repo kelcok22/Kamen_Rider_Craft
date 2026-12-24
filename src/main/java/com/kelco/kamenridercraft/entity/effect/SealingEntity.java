@@ -40,6 +40,11 @@ public class SealingEntity extends Entity implements GeoEntity {
         if (level() instanceof ServerLevel serverLevel) {
             if (TTL == 0) {
                 Random generator = new Random();
+                if (getData(MOB_STATE).isEmpty()) {
+                    setTTl(++TTL);
+                    return;
+                }
+
                 obtainedCard = switch (getData(MOB_STATE)) {
                     case "normal_undead" -> new ItemEntity(level(), getX(), getY() - 0.35, getZ(),
                             new ItemStack(NORMAL_UNDEAD_DROPS.get(generator.nextInt(NORMAL_UNDEAD_DROPS.size()))), 0, 0, 0);
