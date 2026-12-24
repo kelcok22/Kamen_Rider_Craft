@@ -10,7 +10,7 @@ public class BaseEffectModel extends GeoModel<BaseEffectEntity> {
     @Override
     public ResourceLocation getModelResource(BaseEffectEntity animatable) {
         if (animatable.getModel().isEmpty()) {
-            return ResourceLocation.fromNamespaceAndPath(KamenRiderCraftCore.MOD_ID, "geo/default.geo.json");
+            return ResourceLocation.fromNamespaceAndPath(KamenRiderCraftCore.MOD_ID, "geo/armor/default.geo.json");
         } else {
             return ResourceLocation.fromNamespaceAndPath(KamenRiderCraftCore.MOD_ID, "geo/effects/" + animatable.getModel());
         }
