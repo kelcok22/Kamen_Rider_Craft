@@ -101,7 +101,7 @@ public class LivingEntityMixin {
                             for (String condition : formItemDataList.get(2)) {
                                 switch (condition) {
                                     case "in_air":
-                                        if (livingEntity.onGround() || livingEntity.isInWater()) {
+                                        if (livingEntity.onGround() || livingEntity.isInWater() || livingEntity.isInPowderSnow) {
                                             canTakePose = false;
                                         }
                                         break;
