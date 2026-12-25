@@ -134,6 +134,26 @@ public class MyThRiderItems {
                 }
             }.isGlowing().addAlternative(RIDE_X_EGGS_1_EN_MY_TH.get()).useBasicModel().addToList(MY_TH_TAB_ITEM));
 
+    public static final DeferredItem<Item> RIDE_X_EGGS_2 = ITEMS.register("ride_x_eggs_2",
+            () -> new RiderFormChangeItem(new Item.Properties(),"_frog_frame","my_th","my_th_driver_belt_frog",
+                    new MobEffectInstance(MobEffects.JUMP, 40, 3,true,false),
+                    new MobEffectInstance(EffectCore.SWIFT_SWIM, 40, 1, true, false)) {
+                public void transformationEffect(ItemStack itemstack, LivingEntity player, Double tick) {
+                    super.transformationEffect(itemstack, player, tick);
+                    if (tick == 30d) {
+                        player.level().playSound(null, player.getX(), player.getY(), player.getZ(), SoundEvents.OMINOUS_BOTTLE_DISPOSE, SoundSource.PLAYERS, 1.0F, 1F);
+                        ((ServerLevel) player.level()).sendParticles(ModParticles.MY_TH_GEM_PARTICLES.get(),
+                                player.getX(), player.getY() + 1,
+                                player.getZ(), 100, 0, 0, 0, 1);
+                    }
+                    if (tick == 10d) {
+                        ((ServerLevel) player.level()).sendParticles(ModParticles.GREEN_SPARK_PARTICLES.get(),
+                                player.getX(), player.getY()+1,
+                                player.getZ(), 100, 0, 0, 0, 1);
+                    }
+                }
+            }.isGlowing().IsBeltGlowing().changeBeltModel("geo/belts/zeztz_riderbelt.geo.json").addToList(MY_TH_TAB_ITEM));
+
     public static final DeferredItem<Item> RIDE_X_EGGS_3_RID = ITEMS.register("ride_x_eggs_3_rid",
             () -> new RiderFormChangeItem(new Item.Properties(),"_tiger","rid","my_th_driver_belt_tigre",
                     new MobEffectInstance(EffectCore.SLASH, 40, 1,true,false),
