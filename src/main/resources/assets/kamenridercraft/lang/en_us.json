@@ -3044,7 +3044,7 @@
 "item.kamenridercraft.golden_spider": "Golden Spider",
 "item_info.kamenridercraft.golden_spider_warning": "§2You have an ominous feeling about using this…",
 
-  "item.kamenridercraft.card_deck_chalice": "Chalice Card Deck",
+"item.kamenridercraft.card_deck_chalice": "Chalice Card Deck",
 "item.kamenridercraft.card_deck_leangle": "Leangle Card Deck",
 "item.kamenridercraft.rouse_bank": "Rouze Bank",
 
@@ -9264,6 +9264,8 @@
 "kamenridercraft.name.ende": "Rider: Kamen Rider Ende",
 "item.kamenridercraft.maou_driver": "Maou Driver",
 "kamenridercraft.name.maou": "Rider: Kamen Rider Maou",
+"item.kamenridercraft.dibone_driver": "Dibone Driver",
+"kamenridercraft.name.dinoza": "Rider: Kamen Rider Dinoza",
 
 "item.kamenridercraft.hammer_born_buckle": "Hammer Born Buckle",
 "item.kamenridercraft.slash_born_buckle": "Slash Born Buckle",
@@ -9314,10 +9316,20 @@
 "kamenridercraft:ride_x_eggs_1_origin.form": "Form: Base Form",
 "item.kamenridercraft.ride_x_eggs_1_maou": "Ride X-Eggs 1 Fire",
 "kamenridercraft:ride_x_eggs_1_en_my_th.form": "Form: Fire Frame",
+"item.kamenridercraft.ride_x_eggs_10_fire": "Ride X-Eggs 10 Fire",
+"kamenridercraft:ride_x_eggs_10_fire.form": "Form: Fire Salmon Frame",
+"item.kamenridercraft.dirideful_x_eggs": "Dirideful X-Eggs",
+"kamenridercraft:dirideful_x_eggs.form": "Form: Base Form",
 "item.kamenridercraft.harinezumi_seed_x_egg": "Harinezumi Seed X-Eggs",
 "kamenridercraft:harinezumi_seed_x_egg.form": "Form: Hedgehog Plus",
 "item.kamenridercraft.zou_seed_x_eggs": "Zou Seed X-Eggs",
 "kamenridercraft:zou_seed_x_eggs.form": "Form: Elephant Plus",
+"item.kamenridercraft.triceratops_seed_x_eggs": "Triceratops Seed X-Eggs",
+"kamenridercraft:triceratops_seed_x_eggs.form": "Form: Tricera Amber",
+"item.kamenridercraft.pteranodon_seed_x_eggs": "Pteranodon Seed X-Eggs",
+"kamenridercraft:pteranodon_seed_x_eggs.form": "Form: Ptera Amber",
+"item.kamenridercraft.mammoth_seed_x_eggs": "Mammoth Seed X-Eggs",
+"kamenridercraft:mammoth_seed_x_eggs.form": "Form: Mammoth Amber",
 "item.kamenridercraft.my_th_seed_x_eggs_christmas": "My-Th Seed X-Eggs (Christmas Ver.)",
 "item.kamenridercraft.my_th_seed_x_eggs_charadeco": "My-Th Seed X-Eggs (Charadeco Ver.)",
 
@@ -9335,6 +9347,7 @@
 "item.kamenridercraft.snake_scythe": "Snake Scythe",
 "item.kamenridercraft.sheep_hammer": "Sheep Hammer",
 "item.kamenridercraft.valtz_lance": "Valtz Lance",
+"item.kamenridercraft.bakiboki_dino_sword": "Bakiboki Dino Sword",
 
 "item.kamenridercraft.g_logo": "G Logo",
 "item.kamenridercraft.ghead": "G Helmet",

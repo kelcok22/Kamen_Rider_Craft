@@ -3040,6 +3040,7 @@
 
 "item.kamenridercraft.rouze_absorber": "ラウズアブゾーバー",
 "item.kamenridercraft.golden_spider": "黄金の蜘蛛",
+"item_info.kamenridercraft.golden_spider_warning": "§2これを使うのは嫌な予感がする…",
 
 "item.kamenridercraft.card_deck_chalice": "カリスカードデッキ",
 "item.kamenridercraft.card_deck_leangle": "レンゲルカードデッキ",
@@ -9304,10 +9305,20 @@
 "kamenridercraft:ride_x_eggs_1_origin.form": "フォーム: 基本フォーム",
 "item.kamenridercraft.ride_x_eggs_1_maou": "ライドエグ1炎",
 "kamenridercraft:ride_x_eggs_1_en_my_th.form": "フォーム: ファイヤーフレーム",
+"item.kamenridercraft.ride_x_eggs_10_fire": "ライドエグ10炎",
+"kamenridercraft:ride_x_eggs_10_fire.form": "フォーム: ファイヤーサーモンフレーム",
+"item.kamenridercraft.dirideful_x_eggs": "ディライドフルエグズ",
+"kamenridercraft:dirideful_x_eggs.form": "フォーム: 基本フォーム",
 "item.kamenridercraft.harinezumi_seed_x_egg": "ハリネズミシードエグズ",
 "kamenridercraft:harinezumi_seed_x_egg.form": "フォーム: ヘッジホッグプラス",
 "item.kamenridercraft.zou_seed_x_eggs": "ゾウシードエグズ",
 "kamenridercraft:zou_seed_x_eggs.form": "フォーム: エレファントプラス",
+"item.kamenridercraft.triceratops_seed_x_eggs": "トリケラトプスシードエグズ",
+"kamenridercraft:triceratops_seed_x_eggs.form": "フォーム: トリケラアンバー",
+"item.kamenridercraft.pteranodon_seed_x_eggs": "プテラノドンシードエグズ",
+"kamenridercraft:pteranodon_seed_x_eggs.form": "フォーム: プテラアンバー",
+"item.kamenridercraft.mammoth_seed_x_eggs": "マンモスシードエグズ",
+"kamenridercraft:mammoth_seed_x_eggs.form": "フォーム: マンモスアンバー",
 "item.kamenridercraft.my_th_seed_x_eggs_christmas": "マイスシードエグズ（クリスマスver.）",
 "item.kamenridercraft.my_th_seed_x_eggs_charadeco": "マイスシードエグズ(キャラデコver.)",
 
@@ -9325,6 +9336,7 @@
 "item.kamenridercraft.snake_scythe": "スネークサイズ",
 "item.kamenridercraft.sheep_hammer": "シープハンマー",
 "item.kamenridercraft.valtz_lance": "ヴァルツランス",
+"item.kamenridercraft.bakiboki_dino_sword": "バキボキディノソード",
 
 "item.kamenridercraft.g_logo": "Gクレスト",
 "item.kamenridercraft.ghead": "Gのヘルメット",
