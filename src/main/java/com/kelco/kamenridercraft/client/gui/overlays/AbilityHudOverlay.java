@@ -94,11 +94,18 @@ public class AbilityHudOverlay implements LayeredDraw.Layer {
             if (player.getItemBySlot(EquipmentSlot.FEET).getItem() instanceof RiderDriverItem driverItem) {
                 if (!clientGetAbility(1).isEmpty()) {
                     ABILITY_ONE = returnAbilityIcon(clientGetAbility(1).getFirst().toLowerCase().substring(1));
+                } else {
+                    ABILITY_ONE = null;
                 }
                 if (!clientGetAbility(2).isEmpty()) {
                     ABILITY_TWO = returnAbilityIcon(clientGetAbility(2).getFirst().toLowerCase().substring(1));
+                } else {
+                    ABILITY_TWO = null;
                 }
             }
+        } else {
+            ABILITY_ONE = null;
+            ABILITY_TWO = null;
         }
 
         if (ABILITY_ONE != null && ABILITY_TWO != null) {

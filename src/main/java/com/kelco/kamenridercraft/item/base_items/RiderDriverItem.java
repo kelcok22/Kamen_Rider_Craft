@@ -616,7 +616,6 @@ public class RiderDriverItem extends RiderArmorItem {
             };
             CustomData.update(DataComponents.CUSTOM_DATA, itemStack, data);
             driver.setExtraFormItem(itemStack, item, slot, itemStack.get(DataComponents.CUSTOM_DATA).copyTag());
-            setUpdateForm(itemStack);
         }}
 
     public static void setFormItemNoExtra(ItemStack itemStack, Item item, int slot) {
