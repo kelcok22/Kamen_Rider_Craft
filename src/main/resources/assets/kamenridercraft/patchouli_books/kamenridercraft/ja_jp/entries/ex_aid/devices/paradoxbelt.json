@@ -1,0 +1,17 @@
+{
+	"name": "パラドクスバックル",
+	"icon": "kamenridercraft:paradoxbelt",
+	"category": "kamenridercraft:ex_aid/devices",
+	"sortnum": 4,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダーエグゼイド (2016年TV放送)$(br2)$(l:ex_aid/devices/armor)エグゼイド装備一式$(/l)と共に装備すると$(l:ex_aid/riders/para_dx)仮面ライダーパラドクス$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:exaid/paradoxbelt",
+          "text": "ドロップするmob:$(li)$(l:ex_aid/mobs/para-dx)仮面ライダーパラドクス$(/l)"
+		}
+	]
+}

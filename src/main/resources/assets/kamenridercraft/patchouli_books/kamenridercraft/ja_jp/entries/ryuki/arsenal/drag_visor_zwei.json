@@ -1,0 +1,19 @@
+{
+	"name": "ドラグバイザーツバイ",
+	"icon": "kamenridercraft:drag_visor_zwei",
+	"category": "kamenridercraft:ryuki/arsenal",
+	"sortnum": 6,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダー龍騎 (2002年TV放送)$(br2)$(l:ryuki/riders/ryuki#survive)龍騎サバイブ$(/l)の使用する武器として登場しました。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:drag_visor_zwei",
+			"title": " ",
+			"text": "$(l:ryuki/arsenal/shoot_vent_cards#drag_visor_zwei_vent)シュートベント(龍騎サバイブ)$(/l)を使用することで入手可能。"
+		}
+	]
+}

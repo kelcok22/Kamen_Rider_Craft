@@ -1,0 +1,7 @@
+{
+  "parent": "kamenridercraft:ghost/main",
+  "name": "モブ",
+  "description": "仮面ライダーゴーストに関連するすべてのモブの一覧です。",
+  "icon": "kamenridercraft:ghost_logo",
+  "sortnum": 4
+}

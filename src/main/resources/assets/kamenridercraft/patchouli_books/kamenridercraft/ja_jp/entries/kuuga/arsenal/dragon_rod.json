@@ -1,0 +1,16 @@
+{
+	"name": "ドラゴンロッド",
+	"icon": "kamenridercraft:dragon_rod",
+	"category": "kamenridercraft:kuuga/arsenal",
+	"sortnum": 0,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダークウガ (2000年TV放送)$(br2)$(l:kuuga/riders/kuuga#dragon)クウガドラゴンフォーム$(/l)の使用する武器として登場しました。$(l:kuuga/riders/kuuga#rising_dragon)ライジングドラゴンフォーム$(/l)時に持つと「ライジングドラゴンロッド」に変化します。また、$(l:kuuga/riders/kuuga#ultimate)アルティメットフォーム$(/l)時に持つと「アルティメットドラゴンロッド」に変化します。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:kuuga/dragon_rod"
+		}
+	]
+}

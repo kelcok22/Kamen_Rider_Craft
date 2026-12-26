@@ -1,0 +1,16 @@
+{
+	"name": "プローションレイジシールド",
+	"icon": "kamenridercraft:plosion_rage_shield",
+	"category": "kamenridercraft:geats/arsenal",
+	"sortnum": 14,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダーギーツ ジャマト・アウェイキング (2024年Vシネマ発売)$(br2)$(l:geats/riders/buffa#plosion_rage)プロージョンレイジフォーム$(/l)の使用する武器として登場しました。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:geats/plosion_rage_shield"
+		}
+	]
+}

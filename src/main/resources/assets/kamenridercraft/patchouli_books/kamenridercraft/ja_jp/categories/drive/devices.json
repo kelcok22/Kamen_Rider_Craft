@@ -1,0 +1,7 @@
+{
+	"parent": "kamenridercraft:drive/main",
+    "name": "変身ベルト",
+    "description": "仮面ライダードライブに関連するライダーと擬似ライダー、怪人の変身ベルト及び防具一覧です。また、このカテゴリ内のベルト、防具は$(l:drive/items/shift_alloy)シフト合金$(/l)を使い金床で修理することが可能です。",
+    "icon": "kamenridercraft:drivedriver",
+    "sortnum": 1
+}

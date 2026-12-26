@@ -1,0 +1,7 @@
+{
+    "parent": "kamenridercraft:main/reiwa",
+    "name": "仮面ライダーリバイス",
+    "description": "仮面ライダーリバイスに関連するカテゴリー一覧です。",
+    "icon": "kamenridercraft:revice_logo",
+    "sortnum": 2
+}

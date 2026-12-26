@@ -1,0 +1,7 @@
+{
+	"parent": "kamenridercraft:misc/misc",
+    "name": "Cityディメンション",
+    "description": "cityディメンションは森林に覆われた平坦な地形が広がっており、各所には仮面ライダーシリーズに登場する都市が存在しています。他のディメンションに比べKamenRiderCraft関連のモブが湧きやすく、ディメンション内に生成される構造物にはここでしか手に入らないアイテムも存在しています。",
+    "icon": "kamenridercraft:woz_time_majin_ridewatch",
+    "sortnum": 2
+}

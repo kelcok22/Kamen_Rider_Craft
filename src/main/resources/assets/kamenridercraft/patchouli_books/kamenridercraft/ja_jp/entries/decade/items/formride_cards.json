@@ -1,0 +1,336 @@
+{
+	"name": "フォームライドカード",
+	"icon": "kamenridercraft:kuuga_growing_card",
+	"category": "kamenridercraft:decade/items",
+	"sortnum": 3,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"anchor": "kuuga_growing_card",
+			"text": "登場作品:$(li)CSMライダーカードセット EXTRA (2022年玩具収録)$(br2)$(l:decade/devices/decadriver)ディケイドライバー$(/l)および$(l:decade/devices/dark_decadriver)ダークディケイドライバー$(/l)装備時に使用すると$(l:decade/riders/decade#kuuga_growing)クウガ グローイングフォーム$(/l)に変身できます。$(br2)$(l:kuuga/devices/arcle)アークル$(/l)装備時に使用すると$(l:kuuga/riders/kuuga#growing_onodera)グローイングフォーム(小野寺)$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:decade/kuuga_growing_card"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "kuuga_dragon_card",
+			"title": "フォームライド クウガ ドラゴンフォーム",
+			"text": "登場作品:$(li)CSMライダーカードセット EXTRA (2022年玩具収録)$(br2)$(l:decade/devices/decadriver)ディケイドライバー$(/l)および$(l:decade/devices/dark_decadriver)ダークディケイドライバー$(/l)装備時に使用すると$(l:decade/riders/decade#kuuga_dragon)クウガ ドラゴンフォーム$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:decade/kuuga_dragon_card"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "kuuga_pegasus_card",
+			"title": "フォームライド クウガ ペガサスフォーム",
+			"text": "登場作品:$(li)CSMライダーカードセット EXTRA (2022年玩具収録)$(br2)$(l:decade/devices/decadriver)ディケイドライバー$(/l)および$(l:decade/devices/dark_decadriver)ダークディケイドライバー$(/l)装備時に使用すると$(l:decade/riders/decade#kuuga_pegasus)クウガ ペガサスフォーム$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:decade/kuuga_pegasus_card"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "kuuga_titan_card",
+			"title": "フォームライド クウガ タイタンフォーム",
+			"text": "登場作品:$(li)CSMライダーカードセット EXTRA (2022年玩具収録)$(br2)$(l:decade/devices/decadriver)ディケイドライバー$(/l)および$(l:decade/devices/dark_decadriver)ダークディケイドライバー$(/l)装備時に使用すると$(l:decade/riders/decade#kuuga_titan)クウガ タイタンフォーム$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:decade/kuuga_titan_card"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "kuuga_rising_mighty_card",
+			"title": "フォームライド クウガ ライジングマイティフォーム",
+			"text": "登場作品:$(li)CSMライダーカードセット EXTRA (2022年玩具収録)$(br2)$(l:decade/devices/decadriver)ディケイドライバー$(/l)および$(l:decade/devices/dark_decadriver)ダークディケイドライバー$(/l)装備時に使用すると$(l:decade/riders/decade#kuuga_rising_mighty)クウガ ライジングマイティフォーム$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:decade/kuuga_rising_mighty_card"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "kuuga_rising_dragon_card",
+			"title": "フォームライド クウガ ライジングドラゴンフォーム",
+			"text": "登場作品:$(li)CSMライダーカードセット EXTRA (2022年玩具収録)$(br2)$(l:decade/devices/decadriver)ディケイドライバー$(/l)および$(l:decade/devices/dark_decadriver)ダークディケイドライバー$(/l)装備時に使用すると$(l:decade/riders/decade#kuuga_rising_dragon)クウガ ライジングドラゴンフォーム$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:decade/kuuga_rising_dragon_card"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "kuuga_rising_pegasus_card",
+			"title": "フォームライド クウガ ライジングペガサスフォーム",
+			"text": "登場作品:$(li)CSMライダーカードセット EXTRA (2022年玩具収録)$(br2)$(l:decade/devices/decadriver)ディケイドライバー$(/l)および$(l:decade/devices/dark_decadriver)ダークディケイドライバー$(/l)装備時に使用すると$(l:decade/riders/decade#kuuga_rising_pegasus)クウガ ライジングペガサスフォーム$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:decade/kuuga_rising_pegasus_card"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "kuuga_rising_titan_card",
+			"title": "フォームライド クウガ ライジングタイタンフォーム",
+			"text": "登場作品:$(li)CSMライダーカードセット EXTRA (2022年玩具収録)$(br2)$(l:decade/devices/decadriver)ディケイドライバー$(/l)および$(l:decade/devices/dark_decadriver)ダークディケイドライバー$(/l)装備時に使用すると$(l:decade/riders/decade#kuuga_rising_titan)クウガ ライジングタイタンフォーム$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:decade/kuuga_rising_titan_card"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "kuuga_amazing_mighty_card",
+			"title": "フォームライド クウガ アメイジングマイティフォーム",
+			"text": "登場作品:$(li)CSMライダーカードセット EXTRA (2022年玩具収録)$(br2)$(l:decade/devices/decadriver)ディケイドライバー$(/l)および$(l:decade/devices/dark_decadriver)ダークディケイドライバー$(/l)装備時に使用すると$(l:decade/riders/decade#kuuga_amazing_mighty)クウガ アメイジングマイティフォーム$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:decade/kuuga_amazing_mighty_card"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "agito_storm_card",
+			"title": "フォームライド アギト ストームフォーム",
+			"text": "登場作品:$(li)CSMライダーカードセット EXTRA (2022年玩具収録)$(br2)$(l:decade/devices/decadriver)ディケイドライバー$(/l)および$(l:decade/devices/dark_decadriver)ダークディケイドライバー$(/l)装備時に使用すると$(l:decade/riders/decade#agito_storm)アギト ストームフォーム$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:decade/agito_storm_card"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "agito_flame_card",
+			"title": "フォームライド アギト フレイムフォーム",
+			"text": "登場作品:$(li)CSMライダーカードセット EXTRA (2022年玩具収録)$(br2)$(l:decade/devices/decadriver)ディケイドライバー$(/l)および$(l:decade/devices/dark_decadriver)ダークディケイドライバー$(/l)装備時に使用すると$(l:decade/riders/decade#agito_flame)アギト フレイムフォーム$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:decade/agito_flame_card"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "agito_trinity_card",
+			"title": "フォームライド アギト トリニティフォーム",
+			"text": "登場作品:$(li)CSMライダーカードセット EXTRA (2022年玩具収録)$(br2)$(l:decade/devices/decadriver)ディケイドライバー$(/l)および$(l:decade/devices/dark_decadriver)ダークディケイドライバー$(/l)装備時に使用すると$(l:decade/riders/decade#agito_trinity)アギト トリニティフォーム$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:decade/agito_trinity_card"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "agito_burning_card",
+			"title": "フォームライド アギト バーニングフォーム",
+			"text": "登場作品:$(li)CSMライダーカードセット EXTRA (2022年玩具収録)$(br2)$(l:decade/devices/decadriver)ディケイドライバー$(/l)および$(l:decade/devices/dark_decadriver)ダークディケイドライバー$(/l)装備時に使用すると$(l:decade/riders/decade#agito_burning)アギト バーニングフォーム$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:decade/agito_burning_card"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "ryuki_blank_card",
+			"title": "フォームライド 龍騎 ブランク体",
+			"text": "登場作品:$(li)CSMライダーカードセット EXTRA (2022年玩具収録)$(br2)$(l:decade/devices/decadriver)ディケイドライバー$(/l)および$(l:decade/devices/dark_decadriver)ダークディケイドライバー$(/l)装備時に使用すると$(l:decade/riders/decade#ryuki_blank)龍騎 ブランク体$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:decade/ryuki_blank_card"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "faiz_axel_card",
+			"title": "フォームライド ファイズ アクセルフォーム",
+			"text": "登場作品:$(li)CSMライダーカードセット EXTRA (2022年玩具収録)$(br2)$(l:decade/devices/decadriver)ディケイドライバー$(/l)および$(l:decade/devices/dark_decadriver)ダークディケイドライバー$(/l)装備時に使用すると$(l:decade/riders/decade#faiz_axel)ファイズ アクセルフォーム$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:decade/faiz_axel_card"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "blade_jack_card",
+			"title": "フォームライド ブレイド ジャックフォーム",
+			"text": "登場作品:$(li)CSMライダーカードセット EXTRA (2022年玩具収録)$(br2)$(l:decade/devices/decadriver)ディケイドライバー$(/l)および$(l:decade/devices/dark_decadriver)ダークディケイドライバー$(/l)装備時に使用すると$(l:decade/riders/decade#blade_jack)ブレイド ジャックフォーム$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:decade/blade_jack_card"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "hibiki_kurenai_card",
+			"title": "フォームライド 響鬼紅",
+			"text": "登場作品:$(li)CSMライダーカードセット EXTRA (2022年玩具収録)$(br2)$(l:decade/devices/decadriver)ディケイドライバー$(/l)および$(l:decade/devices/dark_decadriver)ダークディケイドライバー$(/l)装備時に使用すると$(l:decade/riders/decade#hibiki_kurenai)響鬼紅$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:decade/hibiki_kurenai_card"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "kabuto_masked_card",
+			"title": "フォームライド カブト マスクドフォーム",
+			"text": "登場作品:$(li)CSMライダーカードセット EXTRA (2022年玩具収録)$(br2)$(l:decade/devices/decadriver)ディケイドライバー$(/l)および$(l:decade/devices/dark_decadriver)ダークディケイドライバー$(/l)装備時に使用すると$(l:decade/riders/decade#kabuto_masked)カブト マスクドフォーム$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:decade/kabuto_masked_card"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "den_o_plat_card",
+			"title": "フォームライド 電王 プラットフォーム",
+			"text": "登場作品:$(li)CSMライダーカードセット EXTRA (2022年玩具収録)$(br2)$(l:decade/devices/decadriver)ディケイドライバー$(/l)および$(l:decade/devices/dark_decadriver)ダークディケイドライバー$(/l)装備時に使用すると$(l:decade/riders/decade#den_o_plat)電王 プラットフォーム$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:decade/den_o_plat_card"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "den_o_rod_card",
+			"title": "フォームライド 電王 ロッドフォーム",
+			"text": "登場作品:$(li)CSMライダーカードセット EXTRA (2022年玩具収録)$(br2)$(l:decade/devices/decadriver)ディケイドライバー$(/l)および$(l:decade/devices/dark_decadriver)ダークディケイドライバー$(/l)装備時に使用すると$(l:decade/riders/decade#den_o_rod)電王 ロッドフォーム$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:decade/den_o_rod_card"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "den_o_ax_card",
+			"title": "フォームライド 電王 アックスフォーム",
+			"text": "登場作品:$(li)CSMライダーカードセット EXTRA (2022年玩具収録)$(br2)$(l:decade/devices/decadriver)ディケイドライバー$(/l)および$(l:decade/devices/dark_decadriver)ダークディケイドライバー$(/l)装備時に使用すると$(l:decade/riders/decade#den_o_ax)電王 アックスフォーム$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:decade/den_o_ax_card"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "den_o_gun_card",
+			"title": "フォームライド 電王 ガンフォーム",
+			"text": "登場作品:$(li)CSMライダーカードセット EXTRA (2022年玩具収録)$(br2)$(l:decade/devices/decadriver)ディケイドライバー$(/l)および$(l:decade/devices/dark_decadriver)ダークディケイドライバー$(/l)装備時に使用すると$(l:decade/riders/decade#den_o_gun)電王 ガンフォーム$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:decade/den_o_gun_card"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "den_o_wing_card",
+			"title": "フォームライド 電王 ウィングフォーム",
+			"text": "登場作品:$(li)CSMライダーカードセット EXTRA (2022年玩具収録)$(br2)$(l:decade/devices/decadriver)ディケイドライバー$(/l)および$(l:decade/devices/dark_decadriver)ダークディケイドライバー$(/l)装備時に使用すると$(l:decade/riders/decade#den_o_wing)電王 ウィングフォーム$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:decade/den_o_wing_card"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "den_o_climax_card",
+			"title": "フォームライド 電王 クライマックスフォーム",
+			"text": "登場作品:$(li)CSMライダーカードセット EXTRA (2022年玩具収録)$(br2)$(l:decade/devices/decadriver)ディケイドライバー$(/l)および$(l:decade/devices/dark_decadriver)ダークディケイドライバー$(/l)装備時に使用すると$(l:decade/riders/decade#den_o_climax)電王 クライマックスフォーム$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:decade/den_o_climax_card"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "kiva_garulu_card",
+			"title": "フォームライド キバ ガルルフォーム",
+			"text": "登場作品:$(li)CSMライダーカードセット EXTRA (2022年玩具収録)$(br2)$(l:decade/devices/decadriver)ディケイドライバー$(/l)および$(l:decade/devices/dark_decadriver)ダークディケイドライバー$(/l)装備時に使用すると$(l:decade/riders/decade#kiva_garulu)キバ ガルルフォーム$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:decade/kiva_garulu_card"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "kiva_basshaa_card",
+			"title": "フォームライド キバ バッシャーフォーム",
+			"text": "登場作品:$(li)CSMライダーカードセット EXTRA (2022年玩具収録)$(br2)$(l:decade/devices/decadriver)ディケイドライバー$(/l)および$(l:decade/devices/dark_decadriver)ダークディケイドライバー$(/l)装備時に使用すると$(l:decade/riders/decade#kiva_basshaa)キバ バッシャーフォーム$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:decade/kiva_basshaa_card"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "kiva_dogga_card",
+			"title": "フォームライド キバ ドッガフォーム",
+			"text": "登場作品:$(li)CSMライダーカードセット EXTRA (2022年玩具収録)$(br2)$(l:decade/devices/decadriver)ディケイドライバー$(/l)および$(l:decade/devices/dark_decadriver)ダークディケイドライバー$(/l)装備時に使用すると$(l:decade/riders/decade#kiva_dogga)キバ ドッガフォーム$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:decade/kiva_dogga_card"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "kiva_dogabaki_card",
+			"title": "フォームライド キバ ドガバキフォーム",
+			"text": "登場作品:$(li)CSMライダーカードセット EXTRA (2022年玩具収録)$(br2)$(l:decade/devices/decadriver)ディケイドライバー$(/l)および$(l:decade/devices/dark_decadriver)ダークディケイドライバー$(/l)装備時に使用すると$(l:decade/riders/decade#kiva_dogabaki)キバ ドガバキフォーム$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:decade/kiva_dogabaki_card"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "black_rx_roborider_card",
+			"title": "フォームライド BLACK RX ロボライダー",
+			"text": "登場作品:$(li)CSMライダーカードセット EXTRA (2022年玩具収録)$(br2)$(l:decade/devices/decadriver)ディケイドライバー$(/l)および$(l:decade/devices/dark_decadriver)ダークディケイドライバー$(/l)装備時に使用すると$(l:decade/riders/decade#black_rx_roborider)BLACK RX ロボライダー$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:decade/black_rx_roborider_card"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "black_rx_biorider_card",
+			"title": "フォームライド BLACK RX バイオライダー",
+			"text": "登場作品:$(li)CSMライダーカードセット EXTRA (2022年玩具収録)$(br2)$(l:decade/devices/decadriver)ディケイドライバー$(/l)および$(l:decade/devices/dark_decadriver)ダークディケイドライバー$(/l)装備時に使用すると$(l:decade/riders/decade#black_rx_biorider)BLACK RX バイオライダー$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:decade/black_rx_biorider_card"
+		}
+	]
+}

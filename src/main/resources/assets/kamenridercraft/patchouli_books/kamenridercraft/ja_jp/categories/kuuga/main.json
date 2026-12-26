@@ -1,0 +1,7 @@
+{
+    "parent": "kamenridercraft:main/heisei",
+    "name": "仮面ライダークウガ",
+    "description": "仮面ライダークウガに関連するカテゴリー一覧です。",
+    "icon": "kamenridercraft:kuuga_logo",
+    "sortnum": 15
+}

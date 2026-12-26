@@ -1,0 +1,16 @@
+{
+	"name": "ネガボルバー",
+	"icon": "kamenridercraft:nega_ryuvolver",
+	"category": "kamenridercraft:den_o/arsenal",
+	"sortnum": 28,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダーバトル ガンバライド (2008年アーケード初登場)$(br2)ネガタロスの使用する武器として登場しました。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:den_o/nega_ryuvolver"
+		}
+	]
+}

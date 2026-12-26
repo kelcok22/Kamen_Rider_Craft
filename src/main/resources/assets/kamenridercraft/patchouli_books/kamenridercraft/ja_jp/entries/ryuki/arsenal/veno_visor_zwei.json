@@ -1,0 +1,19 @@
+{
+	"name": "ベノバイザーツバイ",
+	"icon": "kamenridercraft:veno_visor_zwei",
+	"category": "kamenridercraft:ryuki/arsenal",
+	"sortnum": 27,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダーアウトサイダーズ (2022年配信開始)$(br2)$(l:ryuki/riders/ouja#survive)王蛇サバイブ$(/l)の使用する武器として登場しました。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:veno_visor_zwei",
+			"title": " ",
+			"text": "$(l:ryuki/arsenal/sword_vent_cards#veno_visor_zwei_vent)ソードベント(王蛇サバイブ)$(/l)を使用することで入手可能。"
+		}
+	]
+}

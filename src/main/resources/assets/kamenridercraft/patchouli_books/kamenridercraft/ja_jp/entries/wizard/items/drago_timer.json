@@ -1,0 +1,16 @@
+{
+	"name": "ドラゴタイマー",
+	"icon": "kamenridercraft:drago_timer",
+	"category": "kamenridercraft:wizard/items",
+	"sortnum": 3,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダーウィザード (2012年TV放送)$(br2)$(l:wizard/devices/wizardriver#wizardriver)ウィザードライバー$(/l)装備時に使用すると$(l:wizard/riders/wizard#all_dragon)オールドラゴンスタイル$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:wizard/drago_timer"
+		}
+	]
+}

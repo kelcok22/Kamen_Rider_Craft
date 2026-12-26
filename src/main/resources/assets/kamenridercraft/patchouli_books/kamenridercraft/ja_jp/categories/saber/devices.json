@@ -1,0 +1,7 @@
+{
+	"parent": "kamenridercraft:saber/main",
+    "name": "変身ベルト",
+    "description": "仮面ライダーセイバーに関連するライダーの変身ベルト及び防具一覧です。また、このカテゴリ内の武器は$(l:saber/items/blank_wonder_ride_book)ブランクワンダーライドブック$(/l)を使い金床で修理することが可能です。",
+    "icon": "kamenridercraft:seiken_swordriver_saber",
+    "sortnum": 1
+}

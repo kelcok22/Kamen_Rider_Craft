@@ -1,0 +1,190 @@
+{
+	"name": "仮面ライダーマッハ",
+	"icon": "kamenridercraft:mach_driver_honoh",
+	"category": "kamenridercraft:drive/riders",
+	"sortnum": 1,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"anchor": "mach",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:mach_driver_honoh\",components:{custom_data:{slot_tex1:\"kamenridercraft:signal_mach\",slot_tex2:\"kamenridercraft:basic_tire\"}},Count:1b},{id:\"kamenridercraft:drive_legs\",Count:1b},{id:\"kamenridercraft:drive_troso\",Count:1b},{id:\"kamenridercraft:drive_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": " ",
+			"text": "$(l:drive/items/signal_bikes#signal_mach)シグナルマッハ$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーマッハ",
+			"text": "登場作品:$(li)仮面ライダードライブ (2014年TV放送)$(br2)$(l:drive/devices/mach_driver_honoh#mach_driver_honoh)マッハドライバー炎(マッハ)$(/l)を装備することで変身可能。$(br2)タイプのステータス効果:$(li)移動速度上昇 II$(li)跳躍力上昇 II$(li)攻撃力上昇"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "magarl",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:mach_driver_honoh\",components:{custom_data:{slot_tex1:\"kamenridercraft:signal_mach\",slot_tex2:\"kamenridercraft:signal_magarl\"}},Count:1b},{id:\"kamenridercraft:drive_legs\",Count:1b},{id:\"kamenridercraft:drive_troso\",Count:1b},{id:\"kamenridercraft:drive_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "マッハマガール",
+			"text": "$(l:drive/items/signal_bikes#signal_magarl)シグナルマガール$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーマッハ",
+			"text": "登場作品:$(li)仮面ライダードライブ (2014年TV放送)$(br2)$(l:drive/devices/mach_driver_honoh#mach_driver_honoh)マッハドライバー炎(マッハ)$(/l)を装備することで変身可能。$(br2)タイプのステータス効果:$(li)移動速度上昇 II$(li)跳躍力上昇 II$(li)攻撃力上昇$(br2)シグナルのステータス効果:$(li)跳躍力上昇 III"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "kaksarn",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:mach_driver_honoh\",components:{custom_data:{slot_tex1:\"kamenridercraft:signal_mach\",slot_tex2:\"kamenridercraft:signal_kaksarn\"}},Count:1b},{id:\"kamenridercraft:drive_legs\",Count:1b},{id:\"kamenridercraft:drive_troso\",Count:1b},{id:\"kamenridercraft:drive_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "マッハカクサーン",
+			"text": "$(l:drive/items/signal_bikes#signal_kaksarn)シグナルカクサーン$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーマッハ",
+			"text": "登場作品:$(li)仮面ライダードライブ (2014年TV放送)$(br2)$(l:drive/devices/mach_driver_honoh#mach_driver_honoh)マッハドライバー炎(マッハ)$(/l)を装備することで変身可能。$(br2)タイプのステータス効果:$(li)移動速度上昇 II$(li)跳躍力上昇 II$(li)攻撃力上昇$(br2)シグナルのステータス効果:$(li)移動速度上昇 III"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "tomarle",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:mach_driver_honoh\",components:{custom_data:{slot_tex1:\"kamenridercraft:signal_mach\",slot_tex2:\"kamenridercraft:signal_tomarle\"}},Count:1b},{id:\"kamenridercraft:drive_legs\",Count:1b},{id:\"kamenridercraft:drive_troso\",Count:1b},{id:\"kamenridercraft:drive_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "マッハトマーレ",
+			"text": "$(l:drive/items/signal_bikes#signal_tomarle)シグナルトマーレ$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーマッハ",
+			"text": "登場作品:$(li)仮面ライダードライブ (2014年TV放送)$(br2)$(l:drive/devices/mach_driver_honoh#mach_driver_honoh)マッハドライバー炎(マッハ)$(/l)を装備することで変身可能。$(br2)タイプのステータス効果:$(li)移動速度上昇 II$(li)跳躍力上昇 II$(li)攻撃力上昇$(br2)シグナルのステータス効果:$(li)移動速度低下 X"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "kikern",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:mach_driver_honoh\",components:{custom_data:{slot_tex1:\"kamenridercraft:signal_mach\",slot_tex2:\"kamenridercraft:signal_kikern\"}},Count:1b},{id:\"kamenridercraft:drive_legs\",Count:1b},{id:\"kamenridercraft:drive_troso\",Count:1b},{id:\"kamenridercraft:drive_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "マッハキケーン",
+			"text": "$(l:drive/items/signal_bikes#signal_kikern)シグナルカクサーン$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーマッハ",
+			"text": "登場作品:$(li)仮面ライダードライブ (2014年TV放送)$(br2)$(l:drive/devices/mach_driver_honoh#mach_driver_honoh)マッハドライバー炎(マッハ)$(/l)を装備することで変身可能。$(br2)タイプのステータス効果:$(li)移動速度上昇 II$(li)跳躍力上昇 II$(li)攻撃力上昇$(br2)シグナルのステータス効果:$(li)攻撃力上昇 II"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "moerl",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:mach_driver_honoh\",components:{custom_data:{slot_tex1:\"kamenridercraft:signal_mach\",slot_tex2:\"kamenridercraft:maxflare\"}},Count:1b},{id:\"kamenridercraft:drive_legs\",Count:1b},{id:\"kamenridercraft:drive_troso\",Count:1b},{id:\"kamenridercraft:drive_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "マッハモエール",
+			"text": "$(l:drive/items/shift_cars#maxflare)マックスフレア$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーマッハ",
+			"text": "登場作品:$(li)仮面ライダードライブ (2014年TV放送)$(br2)$(l:drive/devices/mach_driver_honoh#mach_driver_honoh)マッハドライバー炎(マッハ)$(/l)を装備することで変身可能。$(br2)タイプのステータス効果:$(li)移動速度上昇 II$(li)跳躍力上昇 II$(li)攻撃力上昇$(br2)タイヤのステータス効果:$(li)火炎耐性"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "arabull",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:mach_driver_honoh\",components:{custom_data:{slot_tex1:\"kamenridercraft:signal_mach\",slot_tex2:\"kamenridercraft:rumble_dump\"}},Count:1b},{id:\"kamenridercraft:drive_legs\",Count:1b},{id:\"kamenridercraft:drive_troso\",Count:1b},{id:\"kamenridercraft:drive_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "マッハアラブール",
+			"text": "$(l:drive/items/shift_cars#rumble_dump)ランブルダンプ$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーマッハ",
+			"text": "登場作品:$(li)仮面ライダードライブ (2014年TV放送)$(br2)$(l:drive/devices/mach_driver_honoh#mach_driver_honoh)マッハドライバー炎(マッハ)$(/l)を装備することで変身可能。$(br2)タイプのステータス効果:$(li)移動速度上昇 II$(li)跳躍力上昇 II$(li)攻撃力上昇$(br2)タイヤのステータス効果:$(li)移動速度低下$(li)攻撃力上昇 II"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "mazerl",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:mach_driver_honoh\",components:{custom_data:{slot_tex1:\"kamenridercraft:signal_mach\",slot_tex2:\"kamenridercraft:spin_mixer\"}},Count:1b},{id:\"kamenridercraft:drive_legs\",Count:1b},{id:\"kamenridercraft:drive_troso\",Count:1b},{id:\"kamenridercraft:drive_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "マッハマゼール",
+			"text": "$(l:drive/items/shift_cars#spin_mixer)スピンミキサー$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーマッハ",
+			"text": "登場作品:$(li)手裏剣戦隊ニンニンジャーVS仮面ライダードライブ 春休み合体1時間スペシャル (2015年TV放送)$(br2)$(l:drive/devices/mach_driver_honoh#mach_driver_honoh)マッハドライバー炎(マッハ)$(/l)を装備することで変身可能。$(br2)タイプのステータス効果:$(li)移動速度上昇 II$(li)跳躍力上昇 II$(li)攻撃力上昇$(br2)タイヤのステータス効果:$(li)移動速度低下$(li)耐性"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "deadheat",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:mach_driver_honoh\",components:{custom_data:{slot_tex1:\"kamenridercraft:deadheatshift_mach\",slot_tex2:\"kamenridercraft:basic_tire\"}},Count:1b},{id:\"kamenridercraft:drive_legs\",Count:1b},{id:\"kamenridercraft:drive_troso\",Count:1b},{id:\"kamenridercraft:drive_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "デッドヒートマッハ",
+			"text": "$(l:drive/items/shift_cars#deadheatshift)シフトデッドヒート$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーマッハ",
+			"text": "登場作品:$(li)仮面ライダードライブ (2014年TV放送)$(br2)$(l:drive/devices/mach_driver_honoh#mach_driver_honoh)マッハドライバー炎(マッハ)$(/l)を装備することで変身可能。$(br2)タイプのステータス効果:$(li)移動速度上昇 III$(li)吐き気 II$(li)跳躍力上昇 III$(li)攻撃力上昇 IV"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "naorl",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:mach_driver_honoh\",components:{custom_data:{slot_tex1:\"kamenridercraft:deadheatshift_mach\",slot_tex2:\"kamenridercraft:mad_doctor\"}},Count:1b},{id:\"kamenridercraft:drive_legs\",Count:1b},{id:\"kamenridercraft:drive_troso\",Count:1b},{id:\"kamenridercraft:drive_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "デッドヒートマッハナオール",
+			"text": "$(l:drive/items/shift_cars#deadheatshift)シフトデッドヒート$(/l)と$(l:drive/items/shift_cars#mad_doctor)マッドドクター$(/l)を使用することで変身可能。s"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーマッハ",
+			"text": "登場作品:$(li)仮面ライダードライブ (2014年TV放送)$(br2)$(l:drive/devices/mach_driver_honoh#mach_driver_honoh)マッハドライバー炎(マッハ)$(/l)を装備することで変身可能。$(br2)タイプのステータス効果:$(li)移動速度上昇 III$(li)吐き気 II$(li)跳躍力上昇 III$(li)攻撃力上昇 IV$(br2)タイヤのステータス効果:$(li)再生能力 II"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "chaser_mach",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:mach_driver_honoh\",components:{custom_data:{slot_tex1:\"kamenridercraft:signal_chaser_mach\",slot_tex2:\"kamenridercraft:basic_tire\"}},Count:1b},{id:\"kamenridercraft:drive_legs\",Count:1b},{id:\"kamenridercraft:drive_troso\",Count:1b},{id:\"kamenridercraft:drive_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "チェイサーマッハ",
+			"text": "$(l:drive/items/signal_bikes#signal_chaser)シグナルチェイサー$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーマッハ",
+			"text": "登場作品:$(li)仮面ライダードライブ (2014年TV放送)$(br2)$(l:drive/devices/mach_driver_honoh#mach_driver_honoh)マッハドライバー炎(マッハ)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 IV$(li)耐性 III$(li)跳躍力上昇 II$(li)攻撃力上昇 IV"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "mach_chaser",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:mach_driver_honoh\",components:{custom_data:{slot_tex1:\"kamenridercraft:shift_ride_crosser\",slot_tex2:\"kamenridercraft:basic_tire\"}},Count:1b},{id:\"kamenridercraft:drive_legs\",Count:1b},{id:\"kamenridercraft:drive_troso\",Count:1b},{id:\"kamenridercraft:drive_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "マッハチェイサー",
+			"text": "$(l:drive/items/shift_cars#shift_ride_crosser)シフトライドクロッサー$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーマッハ",
+			"text": "登場作品:$(li)ドライブサーガ 仮面ライダーマッハ (2016年Vシネマ発売)$(br2)$(l:drive/devices/mach_driver_honoh#mach_driver_honoh)マッハドライバー炎(マッハ)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 V$(li)耐性 IV$(li)再生能力$(li)跳躍力上昇 III$(li)攻撃力上昇 V"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "super_deadheat",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:mach_driver_honoh\",components:{custom_data:{slot_tex1:\"kamenridercraft:shift_viral_core\",slot_tex2:\"kamenridercraft:basic_tire\"}},Count:1b},{id:\"kamenridercraft:drive_legs\",Count:1b},{id:\"kamenridercraft:drive_troso\",Count:1b},{id:\"kamenridercraft:drive_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "超デッドヒートマッハ",
+			"text": "$(l:drive/items/viral_cores#rhino_super_viral_core)ライノスーパーバイラルコア$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーマッハ",
+			"text": "登場作品:$(li)小説 仮面ライダードライブ マッハサーガ (2016年小説刊行)$(br2)$(l:drive/devices/mach_driver_honoh#mach_driver_honoh)マッハドライバー炎(マッハ)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 VI$(li)耐性 IV$(li)再生能力 II$(li)跳躍力上昇 III$(li)攻撃力上昇 VI"
+		}
+	]
+}

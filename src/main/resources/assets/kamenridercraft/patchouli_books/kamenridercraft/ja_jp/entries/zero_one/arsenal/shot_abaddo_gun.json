@@ -1,0 +1,17 @@
+{
+	"name": "ショットアバドライザー",
+	"icon": "kamenridercraft:shot_abaddo_gun",
+	"category": "kamenridercraft:zero_one/arsenal",
+	"sortnum": 9,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)劇場版 仮面ライダーゼロワン REAL×TIME (2020年劇場公開)$(br2)$(l:zero_one/riders/abaddon)仮面ライダーアバドン$(/l)の使用する武器として登場しました。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:zero_one/shot_abaddo_gun",
+          "text": "ドロップするmob:$(li)$(l:zero_one/mobs/abaddon)仮面ライダーアバドン$(/l)$(li)$(l:zero_one/mobs/abaddon_commander)仮面ライダーアバドン(指揮官仕様)$(/l)"
+		}
+	]
+}

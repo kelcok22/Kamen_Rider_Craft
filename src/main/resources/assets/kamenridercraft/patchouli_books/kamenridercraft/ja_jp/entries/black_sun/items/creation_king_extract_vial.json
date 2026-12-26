@@ -1,0 +1,16 @@
+{
+	"name": "世紀王エキス瓶",
+	"icon": "kamenridercraft:creation_king_extract_vial",
+	"category": "kamenridercraft:black_sun/items",
+	"sortnum": 1,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "$(l:misc/blocks/machine_blocks#kaijin_stone_generator)怪人ストーン生成器$(/l)に対して使用すると$(l:black_sun/items/kaijin_stone)怪人ストーン$(/l)と$(l:black_sun/items/kingstones#king_stone_sun)サンキングストーン$(/l)と$(l:black_sun/items/kingstones#king_stone_moon)ムーンキングストーン$(/l)が入手できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:black_sun/creation_king_extract_vial"
+		}
+	]
+}

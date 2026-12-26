@@ -1,0 +1,16 @@
+{
+	"name": "ガシャコンブレイカー",
+	"icon": "kamenridercraft:gashacon_breaker",
+	"category": "kamenridercraft:ex_aid/arsenal",
+	"sortnum": 0,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダーエグゼイド (2016年TV放送)$(br2)$(l:ex_aid/riders/ex_aid)仮面ライダーエグゼイド$(/l)の使用する武器として登場しました。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:exaid/gashacon_breaker"
+		}
+	]
+}

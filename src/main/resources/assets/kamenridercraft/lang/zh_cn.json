@@ -11724,5 +11724,8 @@
     "death.attack.rider_kick": "%1$s 用脸接骑士踢",
     "death.attack.rider_kick.player": "%1$s 被 %2$ 用骑士踢踹死了",
     "death.attack.medal": "%1$s 更改保留",
-    "death.attack.medal.player": "%2$  好心借给 %1$s 一些银子"
+    "death.attack.medal.player": "%2$  好心借给 %1$s 一些银子",
+    "item.krc.guide_book.name": "假面骑士工艺",
+    "item.krc.guide_book.subtitle": "假面骑士工艺 Guide",
+    "item.krc.guide_book.landing": "This guide contains various information about the 假面骑士工艺 MOD."
 }

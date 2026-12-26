@@ -1,0 +1,16 @@
+{
+	"name": "トリガーマグナム",
+	"icon": "kamenridercraft:trigger_magnum",
+	"category": "kamenridercraft:w/arsenal",
+	"sortnum": 0,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダーW (2009年TV放送)$(br2)ソウルサイドが$(l:w/riders/double#lunatrigger)トリガー$(/l)の際使用する武器として登場しました。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:w/triggermagnum"
+		}
+	]
+}

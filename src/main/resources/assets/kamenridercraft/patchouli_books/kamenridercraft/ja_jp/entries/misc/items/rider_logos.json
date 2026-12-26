@@ -1,0 +1,229 @@
+{
+	"name": "ライダーズクレスト",
+	"icon": "kamenridercraft:kamen_rider_logo",
+	"category": "kamenridercraft:misc/items",
+	"sortnum": 0,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "仮面ライダーシリーズに関連するクレスト一覧です。一部番外作品のクレストも含まれています。機織り機で使用すると、対応するシリーズのクレストをあしらった旗を作成できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:ichigo/ichigo_logo",
+			"text": "作成できる旗の模様：$(li)仮面ライダークレスト$(li)仮面ライダークレスト(額)$(li)ショッカーエンブレム"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:v3/v3_logo",
+			"text": "作成できる旗の模様：$(li)V3クレスト$(li)V3クレスト(V)$(li)V3クレスト(3)"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:v3/riderman_logo",
+			"text": "作成できる旗の模様：$(li)ライダーマンクレスト"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:x/x_logo",
+			"text": "作成できる旗の模様：$(li)Xクレスト"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:amazon/amazon_logo",
+			"text": "作成できる旗の模様：$(li)アマゾンクレスト$(li)アマゾンクレスト(ハイライト)"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:stronger/stronger_logo",
+			"text": "作成できる旗の模様：$(li)ストロンガークレスト"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:skyrider/skyrider_logo",
+			"text": "作成できる旗の模様：$(li)スカイライダークレスト"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:super_1/super1_logo",
+			"text": "作成できる旗の模様：$(li)スーパー1クレスト"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:zx/zx_logo",
+			"text": "作成できる旗の模様：$(li)ZXクレスト"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:black/black_logo",
+			"text": "作成できる旗の模様：$(li)BLACKクレスト"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:rx/black_rx_logo",
+			"text": "作成できる旗の模様：$(li)BLACK RXクレスト"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:shin/shin_logo",
+			"text": "作成できる旗の模様：$(li)真クレスト"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:zo/zo_logo",
+			"text": "作成できる旗の模様：$(li)ZOクレスト"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:j/j_logo",
+			"text": "作成できる旗の模様：$(li)Jクレスト"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:kuuga/kuuga_logo",
+			"text": "作成できる旗の模様：$(li)クウガクレスト"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:agito/agito_logo",
+			"text": "作成できる旗の模様：$(li)アギトクレスト"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:ryuki/ryuki_logo",
+			"text": "作成できる旗の模様：$(li)龍騎クレスト"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:faiz/faiz_logo",
+			"text": "作成できる旗の模様：$(li)555クレスト"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:blade/blade_logo",
+			"text": "作成できる旗の模様：$(li)剣クレスト"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:hibiki/hibiki_logo",
+			"text": "作成できる旗の模様：$(li)響鬼クレスト"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:kabuto/kabuto_logo",
+			"text": "作成できる旗の模様：$(li)カブトクレスト"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:den_o/den_o_logo",
+			"text": "作成できる旗の模様：$(li)電王クレスト"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:kiva/kiva_logo",
+			"text": "作成できる旗の模様：$(li)キバクレスト"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:decade/decade_logo",
+			"text": "作成できる旗の模様：$(li)ディケイドクレスト"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:g/g_logo",
+			"text": "作成できる旗の模様：$(li)Gクレスト"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:w/w_logo",
+			"text": "作成できる旗の模様：$(li)Wクレスト$(li)Wクレスト(ボディー)$(li)Wクレスト(ソウル)"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:ooo/ooo_logo",
+			"text": "作成できる旗の模様：$(li)オーズクレスト$(li)オーズクレスト(タカ)$(li)オーズクレスト(トラ)$(li)オーズクレスト(バッタ)"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:fourze/fourze_logo",
+			"text": "作成できる旗の模様：$(li)フォーゼクレスト"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:wizard/wizard_logo",
+			"text": "作成できる旗の模様：$(li)ウィザードクレスト"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:gaim/gaim_logo",
+			"text": "作成できる旗の模様：$(li)鎧武クレスト"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:drive/drive_logo",
+			"text": "作成できる旗の模様：$(li)ドライブクレスト"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:ghost/ghost_logo",
+			"text": "作成できる旗の模様：$(li)ゴーストクレスト"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:exaid/ex_aid_logo",
+			"text": "作成できる旗の模様：$(li)エグゼイドクレスト"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:build/build_logo",
+			"text": "作成できる旗の模様：$(li)ビルドクレスト$(li)東都エンブレム$(li)北都エンブレム$(li)西都エンブレム"
+		},
+		{
+			"type": "patchouli:empty"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:zi_o/zi_o_logo",
+			"text": "作成できる旗の模様：$(li)ジオウクレスト$(br2)$(l:zi_o/riders/zi_o#ohmaform)仮面ライダージオウオーマフォーム$(/l)及び$(l:zi_o/riders/ohma_zi_o)オーマジオウ$(/l)に変身した状態でオフハンドに対応したアイテムを持ちながら使用すると対応したライダーを召喚できます。"
+		},
+		{
+			"type": "patchouli:text",
+			"text": "$(li)$(l:kuuga/riders/manga_kuuga)仮面ライダークウガ(漫画)$(/l): $(l:kuuga/items/kuuga_manga)『仮面ライダークウガ』漫画$(/l)$(li)$(l:g/riders/g)仮面ライダーG$(/l): $(l:g/items/goro_wine_bottle)ゴロのワインボトル$(/l)$(li)$(l:gaim/riders/zangetsu#kachidoki)仮面ライダー斬月カチドキアームズ$(/l): $(l:gaim/items/lockseeds#zangetsu_kachidoki_lockseed)シン・カチドキロックシード$(/l)$(li)$(l:drive/riders/brain)仮面ライダーブレン$(/l): $(l:drive/items/roidmude_cores#roidmude_core_003)ロイミュードコア003$(/l)$(li)$(l:gorider/riders/akarider)アカライダー$(/l): $(l:gorider/items/gorider_cards#akarider_card)アカライダーカード$(/l)$(li)$(l:gorider/riders/aorider)アオライダー$(/l): $(l:gorider/items/gorider_cards#aorider_card)アオライダーカード$(/l)$(li)$(l:gorider/riders/kirider)キライダー$(/l): $(l:gorider/items/gorider_cards#kirider_card)キライダーカード$(/l)$(li)$(l:gorider/riders/momorider)モモライダー$(/l): $(l:gorider/items/gorider_cards#momorider_card)モモライダーカード$(/l)$(li)$(l:gorider/riders/midorider)ミドライダー$(/l): $(l:gorider/items/gorider_cards#midorider_card)ミドライダーカード$(/l)"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:zero_one/zero_one_logo",
+			"text": "作成できる旗の模様：$(li)ゼロワンクレスト$(li)滅亡迅雷.netクレスト"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:saber/saber_logo",
+			"text": "作成できる旗の模様：$(li)セイバークレスト$(li)ソードオブロゴクレスト$(li)ソードオブロゴクレスト(外)$(li)ソードオブロゴクレスト(中)"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:revice/revice_logo",
+			"text": "作成できる旗の模様：$(li)リバイスクレスト"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:geats/geats_logo",
+			"text": "作成できる旗の模様：$(li)ギーツクレスト$(li)ギャングライダークレスト"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:gotchard/gotchard_logo",
+			"text": "作成できる旗の模様：$(li)ガッチャードクレスト"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:gavv/gavv_logo",
+			"text": "作成できる旗の模様：$(li)ガヴクレスト"
+		},
+      {
+        "type": "patchouli:crafting",
+        "recipe": "kamenridercraft:zeztz/zeztz_logo",
+        "text": "作成できる旗の模様：$(li)ゼッツクレスト"
+      }
+	]
+}

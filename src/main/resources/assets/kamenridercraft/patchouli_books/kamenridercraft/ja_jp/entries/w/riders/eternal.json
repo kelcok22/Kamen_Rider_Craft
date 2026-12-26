@@ -1,0 +1,64 @@
+{
+	"name": "仮面ライダーエターナル",
+	"icon": "kamenridercraft:eternal_t2_memory",
+	"category": "kamenridercraft:w/riders",
+	"sortnum": 5,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"anchor": "red_flare",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:lostdriver_eternal\",components:{custom_data:{slot_tex1:\"kamenridercraft:eternal_memory\"}},Count:1b},{id:\"kamenridercraft:wlegs\",Count:1b},{id:\"kamenridercraft:wtroso\",Count:1b},{id:\"kamenridercraft:whead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "レッドフレア",
+			"text": "$(l:w/items/gaia_memories#eternal_memory)エターナルメモリ$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーエターナル",
+			"text": "登場作品:$(li)仮面ライダーW RETURNS 仮面ライダーエターナル (2011年Vシネマ発売)$(br2)$(l:w/devices/lostdriver#lostdriver_eternal)ロストドライバー(エターナル)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 III$(li)弱体化 II$(li)攻撃力上昇 III"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "blue_flare",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:lostdriver_eternal\",components:{custom_data:{slot_tex1:\"kamenridercraft:eternal_t2_memory\"}},Count:1b},{id:\"kamenridercraft:wlegs\",Count:1b},{id:\"kamenridercraft:wtroso\",Count:1b},{id:\"kamenridercraft:whead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ブルーフレア",
+			"text": "$(l:w/items/gaia_memories#eternal_t2_memory)エターナルメモリ(T2)$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーエターナル",
+			"text": "登場作品:$(li)仮面ライダーW FOREVER AtoZ/運命のガイアメモリ (2010年劇場公開)$(br2)$(l:w/devices/lostdriver#lostdriver_eternal)ロストドライバー(エターナル)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)パンチ III$(li)耐性 II$(li)採掘速度上昇 III$(li)跳躍力上昇 III$(li)攻撃力上昇 VI (素手状態のみ)$(li)攻撃力上昇 III (武器装備時)"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "strengthening_armament",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:lostdriver_eternal\",components:{custom_data:{slot_tex1:\"kamenridercraft:zone_t2_memory\"}},Count:1b},{id:\"kamenridercraft:wlegs\",Count:1b},{id:\"kamenridercraft:wtroso\",Count:1b},{id:\"kamenridercraft:whead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "強化武装",
+			"text": "$(l:w/items/gaia_memories#zone_t2_memory)ゾーンメモリ(T2)$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーエターナル",
+			"text": "登場作品:$(li)仮面ライダーW FOREVER AtoZ/運命のガイアメモリ (2010年劇場公開)$(br2)$(l:w/devices/lostdriver#lostdriver_eternal)ロストドライバー(エターナル)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)パンチ IV$(li)耐性 III$(li)採掘速度上昇 III$(li)跳躍力上昇 VI$(li)攻撃力上昇 VII (素手状態のみ)$(li)攻撃力上昇 IV (武器装備時)"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "yellowed",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:lostdriver_eternal\",components:{custom_data:{slot_tex1:\"kamenridercraft:eternal_ride_chemy_card\"}},Count:1b},{id:\"kamenridercraft:wlegs\",Count:1b},{id:\"kamenridercraft:wtroso\",Count:1b},{id:\"kamenridercraft:whead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ブルーフレア(ガッチャードver.)",
+			"text": "$(l:gotchard/items/ride_chemy_cards#eternal_ride_chemy_card)仮面ライダーエターナル(ライドケミーカード)$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーエターナル",
+			"text": "登場作品:$(li)仮面ライダーガッチャード (2023年TV放送)$(br2)$(l:w/devices/lostdriver#lostdriver_eternal)ロストドライバー(エターナル)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)パンチ III$(li)耐性 II$(li)採掘速度上昇 III$(li)跳躍力上昇 III$(li)攻撃力上昇 VI (素手状態のみ)$(li)攻撃力上昇 III (武器装備時)"
+		}
+	]
+}

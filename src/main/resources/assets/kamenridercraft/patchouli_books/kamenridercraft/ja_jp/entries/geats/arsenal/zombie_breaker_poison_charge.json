@@ -1,0 +1,16 @@
+{
+	"name": "ゾンビブレイカー (ポイズンチャージ)",
+	"icon": "kamenridercraft:zombie_breaker_poison_charge",
+	"category": "kamenridercraft:geats/arsenal",
+	"sortnum": 3,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダーギーツ (2022年TV放送)$(br2)$(l:geats/riders/buffa#zombie)ゾンビフォーム$(/l)の使用する武器として登場しました。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:geats/zombie_breaker_poison_charge"
+		}
+	]
+}

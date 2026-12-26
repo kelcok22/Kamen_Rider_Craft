@@ -1,0 +1,240 @@
+{
+	"name": "ラウズカード",
+	"icon": "kamenridercraft:change_beetle",
+	"category": "kamenridercraft:blade/items",
+	"sortnum": 1,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"anchor": "change_beetle",
+			"text": "登場作品:$(li)仮面ライダーブレイド (2004年TV放送)$(br2)$(l:blade/devices/blay_buckle)ブレイバックル$(/l)の作成に使用されます。$(br2)$(l:blade/devices/blay_buckle)ブレイバックル$(/l)装備時に使用すると$(l:blade/riders/blade#blade)基本フォーム$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:change_beetle",
+			"text": "ドロップするブロック:$(li)$(l:misc/blocks/stone_blade)ブレイド鉱石$(/l)$(li)$(l:misc/blocks/deepslate_stone_blade)深層ブレイド鉱石$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "fusion_eagle",
+			"title": "フュージョンイーグル",
+			"text": "登場作品:$(li)仮面ライダーブレイド (2004年TV放送)$(br2)$(l:blade/devices/blay_buckle)ブレイバックル$(/l)装備時に使用すると$(l:blade/riders/blade#jack)ジャックフォーム$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:fusion_eagle",
+			"title": " ",
+			"text": "ドロップするブロック:$(li)$(l:misc/blocks/stone_blade)ブレイド鉱石$(/l)$(li)$(l:misc/blocks/deepslate_stone_blade)深層ブレイド鉱石$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "absorb_capricorn",
+			"title": "アブソーブカプリコーン",
+			"text": "登場作品:$(li)仮面ライダーブレイド (2004年TV放送)$(br2)$(l:blade/items/rouze_absorber)ラウズアブゾーバー$(/l)の作成に使用されます。$(br2)$(l:blade/devices/blay_buckle)ブレイバックル$(/l)装備時に使用すると$(l:blade/riders/blade#jack)ジャックフォーム$(/l)と$(l:blade/riders/blade#king)キングフォーム$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:absorb_capricorn",
+			"title": " ",
+			"text": "ドロップするブロック:$(li)$(l:misc/blocks/stone_blade)ブレイド鉱石$(/l)$(li)$(l:misc/blocks/deepslate_stone_blade)深層ブレイド鉱石$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "evolution_caucasus",
+			"title": "エボリューションコーカサス",
+			"text": "登場作品:$(li)仮面ライダーブレイド (2004年TV放送)$(br2)$(l:blade/devices/blay_buckle)ブレイバックル$(/l)装備時に使用すると$(l:blade/riders/blade#king)キングフォーム$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:evolution_caucasus",
+			"title": " ",
+			"text": "ドロップするブロック:$(li)$(l:misc/blocks/stone_blade)ブレイド鉱石$(/l)$(li)$(l:misc/blocks/deepslate_stone_blade)深層ブレイド鉱石$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "silver_evolution_caucasus",
+			"title": "エボリューションコーカサスシルバーバージョン",
+			"text": "登場作品:$(li)ライダーヒーローシリーズ(てれびくん応募企画限定) (2004年玩具収録)$(br2)$(l:blade/devices/blay_buckle)ブレイバックル$(/l)装備時に使用すると$(l:blade/riders/blade#silver_king)キングフォームシルバーバージョン)$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:silver_evolution_caucasus",
+			"title": " ",
+			"text": "サバイバルでの入手は現時点で不可能です。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "change_stag",
+			"title": "チェンジスタッグ",
+			"text": "登場作品:$(li)仮面ライダーブレイド (2004年TV放送)$(br2)$(l:blade/devices/garren_buckle)ギャレンバックル$(/l)の作成に使用されます。$(br2)$(l:blade/devices/garren_buckle)ギャレンバックル$(/l)装備時に使用すると$(l:blade/riders/garren#garren)基本フォーム$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:change_stag",
+			"title": " ",
+			"text": "ドロップするブロック:$(li)$(l:misc/blocks/stone_blade)ブレイド鉱石$(/l)$(li)$(l:misc/blocks/deepslate_stone_blade)深層ブレイド鉱石$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "fusion_peacock",
+			"title": "フュージョンピーコック",
+			"text": "登場作品:$(li)仮面ライダーブレイド (2004年TV放送)$(br2)$(l:blade/devices/garren_buckle)ギャレンバックル$(/l)装備時に使用すると$(l:blade/riders/garren#jack)ジャックフォーム$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:fusion_peacock",
+			"title": " ",
+			"text": "ドロップするブロック:$(li)$(l:misc/blocks/stone_blade)ブレイド鉱石$(/l)$(li)$(l:misc/blocks/deepslate_stone_blade)深層ブレイド鉱石$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "absorb_serpent",
+			"title": "アブソーブサーベント",
+			"text": "登場作品:$(li)仮面ライダーブレイド (2004年TV放送)$(br2)$(l:blade/items/rouze_absorber)ラウズアブゾーバー$(/l)の作成に使用されます。$(br2)$(l:blade/devices/garren_buckle)ギャレンバックル$(/l)装備時に使用すると$(l:blade/riders/garren#jack)ジャックフォーム$(/l)と$(l:blade/riders/garren#king)キングフォーム$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:absorb_serpent",
+			"title": " ",
+			"text": "ドロップするブロック:$(li)$(l:misc/blocks/stone_blade)ブレイド鉱石$(/l)$(li)$(l:misc/blocks/deepslate_stone_blade)深層ブレイド鉱石$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "evolution_giraffa",
+			"title": "エボリューションギラファ",
+			"text": "登場作品:$(li)仮面ライダーアウトサイダーズ (2022年配信開始)$(br2)$(l:blade/devices/garren_buckle)ギャレンバックル$(/l)装備時に使用すると$(l:blade/riders/garren#king)キングフォーム$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:evolution_giraffa",
+			"title": " ",
+			"text": "ドロップするブロック:$(li)$(l:misc/blocks/stone_blade)ブレイド鉱石$(/l)$(li)$(l:misc/blocks/deepslate_stone_blade)深層ブレイド鉱石$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "change_mantis",
+			"title": "チェンジマンティス",
+			"text": "登場作品:$(li)仮面ライダーブレイド (2004年TV放送)$(br2)$(l:blade/devices/chalice_rouzer)カリスラウザー$(/l)の作成に使用されます。$(br2)$(l:blade/devices/chalice_rouzer)カリスラウザー$(/l)装備時に使用すると$(l:blade/riders/chalice#chalice)基本フォーム$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:change_mantis",
+			"title": " ",
+			"text": "ドロップするブロック:$(li)$(l:misc/blocks/stone_blade)ブレイド鉱石$(/l)$(li)$(l:misc/blocks/deepslate_stone_blade)深層ブレイド鉱石$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "evolution_paradoxa",
+			"title": "エボリューションパラドキサ",
+			"text": "登場作品:$(li)仮面ライダーブレイド (2004年TV放送)$(br2)$(l:blade/arsenal/wild_slasher)ワイルドスラッシャー$(/l)の作成に使用されます。$(br2)$(l:blade/devices/chalice_rouzer)カリスラウザー$(/l)装備時に使用すると$(l:blade/riders/chalice#wild)ワイルドカリス$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:evolution_paradoxa",
+			"title": " ",
+			"text": "ドロップするブロック:$(li)$(l:misc/blocks/stone_blade)ブレイド鉱石$(/l)$(li)$(l:misc/blocks/deepslate_stone_blade)深層ブレイド鉱石$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "change_spider",
+			"title": "チェンジスパイダー",
+			"text": "登場作品:$(li)仮面ライダーブレイド (2004年TV放送)$(br2)$(l:blade/devices/leangle_buckle)レンゲルバックル$(/l)の作成に使用されます。$(br2)$(l:blade/devices/leangle_buckle)レンゲルバックル$(/l)装備時に使用すると$(l:blade/riders/leangle#leangle)基本フォーム$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:change_spider",
+			"title": " ",
+			"text": "ドロップするブロック:$(li)$(l:misc/blocks/stone_blade)ブレイド鉱石$(/l)$(li)$(l:misc/blocks/deepslate_stone_blade)深層ブレイド鉱石$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "fusion_elephant",
+			"title": "フュージョンエレファント",
+			"text": "登場作品:$(li)S.I.C. HERO SAGA SPECIAL EDITION -FOUR CARDS- (2008年小説刊行)$(br2)$(l:blade/devices/leangle_buckle)レンゲルバックル$(/l)装備時に使用すると$(l:blade/riders/leangle#jack)ジャックフォーム$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:fusion_elephant",
+			"title": " ",
+			"text": "ドロップするブロック:$(li)$(l:misc/blocks/stone_blade)ブレイド鉱石$(/l)$(li)$(l:misc/blocks/deepslate_stone_blade)深層ブレイド鉱石$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "absorb_tiger",
+			"title": "アブソーブタイガー",
+			"text": "登場作品:$(li)S.I.C. HERO SAGA SPECIAL EDITION -FOUR CARDS- (2008年小説刊行)$(br2)$(l:blade/items/rouze_absorber)ラウズアブゾーバー$(/l)の作成に使用されます。$(br2)$(l:blade/devices/leangle_buckle)レンゲルバックル$(/l)装備時に使用すると$(l:blade/riders/leangle#jack)ジャックフォーム$(/l)と$(l:blade/riders/leangle#king)キングフォーム$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:absorb_tiger",
+			"title": " ",
+			"text": "ドロップするブロック:$(li)$(l:misc/blocks/stone_blade)ブレイド鉱石$(/l)$(li)$(l:misc/blocks/deepslate_stone_blade)深層ブレイド鉱石$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "evolution_tarantula",
+			"title": "エボリューションタランチュラ",
+			"text": "登場作品:$(li)仮面ライダー剣 20th Anniversary STAGE&TALK (2024年上演)$(br2)$(l:blade/devices/leangle_buckle)レンゲルバックル$(/l)装備時に使用すると$(l:blade/riders/leangle#king)キングフォーム$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:evolution_tarantula",
+			"title": " ",
+			"text": "ドロップするブロック:$(li)$(l:misc/blocks/stone_blade)ブレイド鉱石$(/l)$(li)$(l:misc/blocks/deepslate_stone_blade)深層ブレイド鉱石$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "change_kerberos_glaive",
+			"title": "チェンジケルベロス(グレイブ)",
+			"text": "登場作品:$(li)劇場版 仮面ライダー剣 MISSING ACE (2004年劇場公開)$(br2)$(l:blade/devices/glaive_buckle)グレイブバックル$(/l)の作成に使用されます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:change_kerberos_glaive",
+			"title": " ",
+			"text": "ドロップするブロック:$(li)$(l:misc/blocks/stone_blade)ブレイド鉱石$(/l)$(li)$(l:misc/blocks/deepslate_stone_blade)深層ブレイド鉱石$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "change_kerberos_larc",
+			"title": "チェンジケルベロス(ラルク)",
+			"text": "登場作品:$(li)劇場版 仮面ライダー剣 MISSING ACE (2004年劇場公開)$(br2)$(l:blade/devices/larc_buckle)ラルクバックル$(/l)の作成に使用されます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:change_kerberos_larc",
+			"title": " ",
+			"text": "ドロップするブロック:$(li)$(l:misc/blocks/stone_blade)ブレイド鉱石$(/l)$(li)$(l:misc/blocks/deepslate_stone_blade)深層ブレイド鉱石$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "change_kerberos_lance",
+			"title": "チェンジケルベロス(ランス)",
+			"text": "登場作品:$(li)劇場版 仮面ライダー剣 MISSING ACE (2004年劇場公開)$(br2)$(l:blade/devices/lance_buckle)ランスバックル$(/l)の作成に使用されます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:change_kerberos_lance",
+			"title": " ",
+			"text": "ドロップするブロック:$(li)$(l:misc/blocks/stone_blade)ブレイド鉱石$(/l)$(li)$(l:misc/blocks/deepslate_stone_blade)深層ブレイド鉱石$(/l)"
+		}
+	]
+}

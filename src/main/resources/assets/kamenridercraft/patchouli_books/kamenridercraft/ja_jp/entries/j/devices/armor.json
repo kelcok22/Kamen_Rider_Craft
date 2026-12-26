@@ -1,0 +1,24 @@
+{
+	"name": "J装備一式",
+	"icon": "kamenridercraft:jhead",
+	"category": "kamenridercraft:j/devices",
+	"sortnum": 0,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "$(l:j/devices/j_spirit)Jスピリット$(/l)と共に装備すると$(l:j/riders/j)仮面ライダーJ$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:j/jhead"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:j/jtroso"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:j/jlegs"
+		}
+	]
+}

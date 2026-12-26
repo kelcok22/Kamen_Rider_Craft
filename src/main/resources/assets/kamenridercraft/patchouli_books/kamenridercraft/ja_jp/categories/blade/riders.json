@@ -1,0 +1,7 @@
+{
+	"parent": "kamenridercraft:blade/main",
+    "name": "ライダー",
+    "description": "仮面ライダーブレイドに関連するプレイヤーが変身可能なライダーと擬似ライダー、怪人一覧です。",
+    "icon": "kamenridercraft:bladehead",
+    "sortnum": 0
+}

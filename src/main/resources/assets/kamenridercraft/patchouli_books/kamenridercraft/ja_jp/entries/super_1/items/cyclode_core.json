@@ -1,0 +1,19 @@
+{
+	"name": "サイクロードコア",
+	"icon": "kamenridercraft:cyclode_core",
+	"category": "kamenridercraft:super-1/items",
+	"sortnum": 1,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダースーパー1 (1980年TV放送)$(br2)$(l:super_1/devices/cyclode)サイクロード$(/l)の作成に使用されます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:cyclode_core",
+			"title": " ",
+			"text": "ドロップする:$(li)$(l:super_1/mobs/dogma_fighter)ドグマファイター$(/l)"
+		}
+	]
+}

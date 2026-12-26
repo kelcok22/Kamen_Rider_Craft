@@ -1,0 +1,21 @@
+{
+	"name": "仮面ライダーマッドローグ",
+	"icon": "kamenridercraft:evol_driver_mad_rogue",
+	"category": "kamenridercraft:build/riders",
+	"sortnum": 8,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:evol_driver_mad_rogue\",Count:1b},{id:\"kamenridercraft:buildlegs\",Count:1b},{id:\"kamenridercraft:buildtroso\",Count:1b},{id:\"kamenridercraft:buildhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "バットエンジン",
+			"text": ""
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーマッドローグ",
+			"text": "登場作品:$(li)仮面ライダービルド (2017年TV放送)$(br2)$(l:build/devices/evol_driver#evol_driver_mad_rogue)エボルドライバー(マッドローグ)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 II$(li)耐性 III$(li)暗視$(li)跳躍力上昇 III$(li)攻撃力上昇 III$(li)飛行"
+		}
+	]
+}

@@ -1,0 +1,17 @@
+{
+	"name": "コマンダー・ドーパント",
+	"icon": "kamenridercraft:w_logo",
+	"category": "kamenridercraft:w/mobs",
+	"sortnum": 8,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"entity": "kamenridercraft:commander_dopant",
+			"text": "登場作品:$(li)面ライダーW RETURNS 仮面ライダーアクセル (2011年Vシネマ発売)"
+		},
+		{
+			"type": "patchouli:text",
+			"text": "体力: 160$(br2)$(l:w/mobs/foundation_x_masquerade)マスカレイド・ドーパント(財団X)$(/l)を撃破した際に3.3％の確率で出現します。$(br2)ドロップ品$(li)3-5 $(l:w/items/gaiamemory)ガイアメモリ破片$(/l)$(li)1 $(l:w/items/gaiamemory)ガイアメモリ破片$(/l) (33%)$(li)1-3 $(l:w/items/unrefined_memory_g)未精製メモリ(金)$(/l) (33%)$(li)1-3 $(l:w/items/unrefined_memory_s)未精製メモリ(銀)$(/l) (33%)$(li)1 $(l:w/items/dopant_memories#commander_memory_enhancing_adapter)コマンダーメモリ(強化アダプター)$(/l)"
+		}
+	]
+}

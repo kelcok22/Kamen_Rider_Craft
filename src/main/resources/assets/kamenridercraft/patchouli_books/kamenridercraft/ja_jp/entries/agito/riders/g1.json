@@ -1,0 +1,21 @@
+{
+	"name": "仮面ライダーG1",
+	"icon": "kamenridercraft:g1",
+	"category": "kamenridercraft:agito/riders",
+	"sortnum": 10,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:g1_belt\",Count:1b},{id:\"kamenridercraft:agitolegs\",Count:1b},{id:\"kamenridercraft:agitotroso\",Count:1b},{id:\"kamenridercraft:agitohead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": " ",
+			"text": ""
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーG1",
+			"text": "登場作品:$(li)S.I.C. HERO SAGA MASKED RIDER AGITΩ EDITION -PROJECT G1- (2007年小説刊行)$(br2)$(l:agito/devices/g_buckle#g1_belt)Gバックル(G1)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)弱体化"
+		}
+	]
+}

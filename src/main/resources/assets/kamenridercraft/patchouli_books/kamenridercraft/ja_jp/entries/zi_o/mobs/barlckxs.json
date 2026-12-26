@@ -1,0 +1,17 @@
+{
+	"name": "仮面ライダーバールクス",
+	"icon": "kamenridercraft:zi_o_logo",
+	"category": "kamenridercraft:zi_o/mobs",
+	"sortnum": 5,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"entity": "kamenridercraft:barlckxs",
+			"text": "体力: 60$(br)$(l:misc/blocks/boss_blocks#quartzer_boss_block)クォーツァーボスブロック$(/l)を破壊することで召喚可能。$(br)特殊行動: $(l:zi_o/items/ridewatches#grand_zi_o_ridewatch)グランドジオウライドウォッチ$(/l)を持っている状態で攻撃すると$(l:zi_o/riders/barlckxs#giant)巨大化状態$(/l)に変身します。"
+		},
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)劇場版 仮面ライダージオウ Over Quartzer (2019年劇場公開)$(br2)体力: 60$(br2)ドロップ品$(li)4-6 $(l:zi_o/items/blank_watch)ブランクライドウォッチ$(/l)$(li)1 $(l:zi_o/items/ridewatches#barlckxs_ridewatch)バールクスライドウォッチ$(/l)$(li)1 $(l:zi_o/items/ridewatches#black_rx_ridewatch)BLACK RXライドウォッチ$(/l) (33%)$(li)1 $(l:zi_o/items/ridewatches#bio_rider_ridewatch)バイオライダーライドウォッチ$(/l) (33%)$(li)1 $(l:zi_o/items/ridewatches#robo_rider_ridewatch)ロボライダーライドウォッチ$(/l) (33%)$(li)1 $(l:zi_o/items/ridewatches#ohma_zi_o_ridewatch)オーマジオウライドウォッチ$(/l) (巨大化のバールクスを撃破した際にインベントリ内の$(l:zi_o/items/ridewatches#grand_zi_o_ridewatch)グランドジオウライドウォッチ$(/l)が変化します。)"
+		}
+	]
+}

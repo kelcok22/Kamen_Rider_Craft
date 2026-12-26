@@ -1,0 +1,16 @@
+{
+	"name": "ガイアタイフーン",
+	"icon": "kamenridercraft:gaia_belt",
+	"category": "kamenridercraft:ichigo/devices",
+	"sortnum": 4,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダーEVE-MASKED RIDER GAIA- (2004年小説刊行)$(br2)$(l:ichigo/devices/armor)1号装備一式$(/l)と共に装備すると$(l:ichigo/riders/gaia)仮面ライダーガイア$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:ichigo/gaia_belt"
+		}
+	]
+}

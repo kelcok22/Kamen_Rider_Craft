@@ -1,0 +1,21 @@
+{
+	"name": "改造兵士レベル3",
+	"icon": "kamenridercraft:cyborg_soldier_level_3_cell_sample",
+	"category": "kamenridercraft:shin/riders",
+	"sortnum": 1,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:cyborg_soldier_level_3_dna\",Count:1b},{id:\"kamenridercraft:shinlegs\",Count:1b},{id:\"kamenridercraft:shintroso\",Count:1b},{id:\"kamenridercraft:shinhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": " ",
+			"text": ""
+		},
+		{
+			"type": "patchouli:text",
+			"title": "改造兵士レベル3",
+			"text": "登場作品:$(li)真・仮面ライダー 序章 (1992年劇場公開)$(br2)$(l:shin/devices/cyborg_soldier_level_3_dna)改造兵士レベル3のDNA$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)パンチ II$(li)採掘速度上昇$(li)跳躍力上昇 II$(li)攻撃力上昇 V (素手状態のみ)$(li)攻撃力上昇 II (武器装備時)"
+		}
+	]
+}

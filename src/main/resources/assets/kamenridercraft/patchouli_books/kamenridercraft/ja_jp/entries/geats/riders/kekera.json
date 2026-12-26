@@ -1,0 +1,36 @@
+{
+	"name": "仮面ライダーケケラ",
+	"icon": "kamenridercraft:raise_riser_belt_kekera",
+	"category": "kamenridercraft:geats/riders",
+	"sortnum": 30,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"anchor": "kekera",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:raise_riser_belt_kekera\",components:{custom_data:{slot_tex1:\"kamenridercraft:kekera_raise_riser_card\"}},Count:1b},{id:\"kamenridercraft:geatslegs\",Count:1b},{id:\"kamenridercraft:geatstroso\",Count:1b},{id:\"kamenridercraft:geatshead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": " ",
+			"text": "$(l:geats/items/raise_riser_cards#kekera_raise_riser_card)レイズライザーカード(ケケラ)$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーケケラ",
+			"text": "登場作品:$(li)仮面ライダーギーツ (2022年TV放送)$(br2)$(l:geats/devices/raise_riser_belt#raise_riser_belt_kekera)レイズライザーベルト(ケケラ)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)ジャイアント II$(li)移動速度上昇 III$(li)暗視$(li)採掘速度上昇$(li)跳躍力上昇 IX"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "premium",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:raise_riser_belt_kekera\",components:{custom_data:{slot_tex1:\"kamenridercraft:kekera_black_raise_riser_card\"}},Count:1b},{id:\"kamenridercraft:geatslegs\",Count:1b},{id:\"kamenridercraft:geatstroso\",Count:1b},{id:\"kamenridercraft:geatshead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": " ",
+			"text": "$(l:geats/items/raise_riser_cards#kekera_black_raise_riser_card)ブラックレイズライザーカード(ケケラ)$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "プレミアムケケラ",
+			"text": "登場作品:$(li)仮面ライダーギーツ (2022年TV放送)$(br2)$(l:geats/devices/raise_riser_belt#raise_riser_belt_kekera)レイズライザーベルト(ケケラ)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 III$(li)暗視$(li)跳躍力上昇 IX$(li)攻撃力上昇 IV"
+		}
+	]
+}

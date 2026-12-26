@@ -1,0 +1,17 @@
+{
+	"name": "仮面ライダーコーカサス",
+	"icon": "kamenridercraft:kabuto_logo",
+	"category": "kamenridercraft:kabuto/mobs",
+	"sortnum": 3,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"entity": "kamenridercraft:caucasus",
+			"text": "登場作品:$(li)劇場版 仮面ライダーカブト GOD SPEED LOVE (2006年劇場公開)$(br)体力: 100"
+		},
+		{
+			"type": "patchouli:text",
+			"text": "$(l:kabuto/mobs/neotrooper)ネオトルーパー$(/l)を撃破した際に10％の確率で出現します。$(br2)特殊行動:$(li)体力が50を下回るとハイパークロックアップを発動します。$(br2)ドロップ品$(li)15-20 $(l:kabuto/items/mini_zecter)マイザーボマー$(/l)$(li)4-6 $(l:kabuto/items/unfinished_kabutick_zecter)未完成のカブティックゼクター$(/l)$(li)1 $(l:kabuto/items/zecters#caucasus_zecter)コーカサスゼクター$(/l)$(li)1 $(l:kabuto/devices/zect_buckle#caucasus_rider_belt)ZECTバックル(コーカサス)$(/l)$(li)1 $(l:kabuto/items/zecters#hyper_zecter)ハイパーゼクター$(/l)$(li)1 $(l:kabuto/items/zecters#hercus_zecter)ヘラクスゼクター$(/l) (33%)$(li)1 $(l:kabuto/items/zecters#ketaros_zecter)ケタロスゼクター$(/l) (33%)$(li)1 $(l:misc/blocks/decor_blocks#blue_rose)青い薔薇$(/l)"
+		}
+	]
+}

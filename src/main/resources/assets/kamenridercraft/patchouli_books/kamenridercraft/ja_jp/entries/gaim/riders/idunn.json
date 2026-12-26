@@ -1,0 +1,21 @@
+{
+	"name": "アーマードライダーイドゥン",
+	"icon": "kamenridercraft:sengoku_driver_idunn",
+	"category": "kamenridercraft:gaim/riders",
+	"sortnum": 14,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:sengoku_driver_idunn\",components:{custom_data:{slot_tex1:\"kamenridercraft:forbidden_ringo_lockseed\",slot_tex2:\"kamenridercraft:basic_idunn_core\"}},Count:1b},{id:\"kamenridercraft:gaimlegs\",Count:1b},{id:\"kamenridercraft:gaimtroso\",Count:1b},{id:\"kamenridercraft:gaimhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "リンゴアームズ",
+			"text": "$(l:gaim/items/lockseeds#forbidden_ringo_lockseed)禁断のリンゴロックシード$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "アーマードライダーイドゥン",
+			"text": "登場作品:$(li)鎧武外伝 仮面ライダー斬月 (2015年Vシネマ発売)$(br2)$(l:gaim/devices/sengoku_driver#sengoku_driver_idunn)戦極ドライバー(イドゥン)$(/l)を装備することで変身可能。$(br2)このフォームはすべての戦極ドライバー使用者が変身できます。$(br2)ステータス効果:$(li)移動速度上昇 III$(li)再生能力 II$(li)採掘速度上昇 II$(li)満腹度回復$(li)攻撃力上昇 IV"
+		}
+	]
+}

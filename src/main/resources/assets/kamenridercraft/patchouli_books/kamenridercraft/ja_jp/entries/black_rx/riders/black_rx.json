@@ -1,0 +1,50 @@
+{
+	"name": "仮面ライダーBLACK RX",
+	"icon": "kamenridercraft:rx_core",
+	"category": "kamenridercraft:black_rx/riders",
+	"sortnum": 0,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"anchor": "black_rx",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:sun_riser\",components:{custom_data:{slot_tex1:\"kamenridercraft:rx_core\"}},Count:1b},{id:\"kamenridercraft:rxlegs\",Count:1b},{id:\"kamenridercraft:rxtroso\",Count:1b},{id:\"kamenridercraft:rxhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": " ",
+			"text": "$(l:black_rx/items/rx_core)RXコア$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーBLACK RX",
+			"text": "登場作品:$(li)仮面ライダーBLACK RX (1988年TV放送)$(br2)$(l:black_rx/devices/sun_riser)サンライザー$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)パンチ II$(li)採掘速度上昇$(li)跳躍力上昇 II$(li)攻撃力上昇 V (素手状態のみ)$(li)攻撃力上昇 II (武器装備時)"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "roborider",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:sun_riser\",components:{custom_data:{slot_tex1:\"kamenridercraft:robo_core\"}},Count:1b},{id:\"kamenridercraft:rxlegs\",Count:1b},{id:\"kamenridercraft:rxtroso\",Count:1b},{id:\"kamenridercraft:rxhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ロボライダー",
+			"text": "$(l:black_rx/items/robo_core)ロボライダーコア$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーBLACK RX",
+			"text": "登場作品:$(li)仮面ライダーBLACK RX (1988年TV放送)$(br2)$(l:black_rx/devices/sun_riser)サンライザー$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)耐性 II$(li)採掘速度上昇$(li)跳躍力上昇 II$(li)攻撃力上昇 II"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "biorider",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:sun_riser\",components:{custom_data:{slot_tex1:\"kamenridercraft:bio_core\"}},Count:1b},{id:\"kamenridercraft:rxlegs\",Count:1b},{id:\"kamenridercraft:rxtroso\",Count:1b},{id:\"kamenridercraft:rxhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "バイオライダー",
+			"text": "$(l:black_rx/items/bio_core)バイオライダーコア$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーBLACK RX",
+			"text": "登場作品:$(li)仮面ライダーBLACK RX (1988年TV放送)$(br2)$(l:black_rx/devices/sun_riser)サンライザー$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)パンチ II$(li)イルカの好意 II$(li)水中呼吸$(li)攻撃力上昇 V (素手状態のみ)$(li)攻撃力上昇 II (武器装備時)"
+		}
+	]
+}

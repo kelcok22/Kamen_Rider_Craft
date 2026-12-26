@@ -1,0 +1,21 @@
+{
+	"name": "ファウストの基地",
+	"icon": "kamenridercraft:build_logo",
+	"category": "kamenridercraft:build/structures",
+	"sortnum": 0,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"title": "ファウストの基地",
+			"text": "登場作品:$(li)仮面ライダービルド (2017年TV放送)$(br2)出現場所: 森林、マングローブの沼地、平原、サバンナ、サバンナの高原、ヒマワリ平原、沼地、吹きさらしのサバンナ$(br2)内部に$(l:misc/blocks/boss_blocks#night_rogue_boss_block)ナイトローグボスブロック$(/l)が生成されます。"
+		},
+		{
+			"type": "patchouli:image",
+			"border": true,
+			"images": [
+				"kamenridercraft:patchouli_books/kamenridercraft/images/rogue_base.png"
+			],
+			"title": " "
+		}
+	]
+}

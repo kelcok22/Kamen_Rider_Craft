@@ -1,0 +1,29 @@
+{
+	"name": "カイザドライバー",
+	"icon": "kamenridercraft:kaixa_driver",
+	"category": "kamenridercraft:faiz/devices",
+	"sortnum": 2,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"anchor": "kaixa_driver",
+			"text": "登場作品:$(li)仮面ライダー555 (2003年TV放送)$(br2)$(l:faiz/devices/armor)ファイズ装備一式$(/l)と共に装備すると$(l:faiz/riders/kaixa)仮面ライダーカイザ$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:faiz/kaixa_driver"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "next_kaixa_driver",
+			"title": "カイザドライバー(Next)",
+			"text": "登場作品:$(li)仮面ライダー555 20th パラダイス・リゲインド (2024年劇場公開)$(br2)$(l:faiz/devices/armor)ファイズ装備一式$(/l)と共に装備すると$(l:faiz/riders/next_kaixa)仮面ライダーネクストカイザ$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:faiz/next_kaixa_driver"
+		}
+	]
+}

@@ -1,0 +1,183 @@
+{
+	"name": "Vバックル",
+	"icon": "kamenridercraft:v_buckle_ryuki",
+	"category": "kamenridercraft:ryuki/devices",
+	"sortnum": 1,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"anchor": "v_buckle_ryuki",
+			"text": "登場作品:$(li)仮面ライダー龍騎 (2002年TV放送)$(br2)$(l:ryuki/devices/armor)龍騎装備一式$(/l)と共に装備すると$(l:ryuki/riders/ryuki#ryuki)仮面ライダー龍騎$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:ryuki/v_buckle_ryuki"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "v_buckle_knight",
+			"title": "Vバックル(ナイト)",
+			"text": "登場作品:$(li)仮面ライダー龍騎 (2002年TV放送)$(br2)$(l:ryuki/devices/armor)龍騎装備一式$(/l)と共に装備すると$(l:ryuki/riders/knight#knight)仮面ライダーシザース$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:ryuki/v_buckle_knight"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "v_buckle_scissors",
+			"title": "Vバックル(シザース)",
+			"text": "登場作品:$(li)仮面ライダー龍騎 (2002年TV放送)$(br2)$(l:ryuki/devices/armor)龍騎装備一式$(/l)と共に装備すると$(l:ryuki/riders/scissors)仮面ライダーシザース$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:ryuki/v_buckle_scissors"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "v_buckle_zolda",
+			"title": "Vバックル(ゾルダ)",
+			"text": "登場作品:$(li)仮面ライダー龍騎 (2002年TV放送)$(br2)$(l:ryuki/devices/armor)龍騎装備一式$(/l)と共に装備すると$(l:ryuki/riders/zolda)仮面ライダーゾルダ$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:ryuki/v_buckle_zolda"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "v_buckle_raia",
+			"title": "Vバックル(ライア)",
+			"text": "登場作品:$(li)仮面ライダー龍騎 (2002年TV放送)$(br2)$(l:ryuki/devices/armor)龍騎装備一式$(/l)と共に装備すると$(l:ryuki/riders/raia#raia)仮面ライダーライア$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:ryuki/v_buckle_raia"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "v_buckle_gai",
+			"title": "Vバックル(ガイ)",
+			"text": "登場作品:$(li)仮面ライダー龍騎 (2002年TV放送)$(br2)$(l:ryuki/devices/armor)龍騎装備一式$(/l)と共に装備すると$(l:ryuki/riders/gai)仮面ライダーガイ$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:ryuki/v_buckle_gai"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "v_buckle_ouja",
+			"title": "Vバックル(王蛇)",
+			"text": "登場作品:$(li)仮面ライダー龍騎 (2002年TV放送)$(br2)$(l:ryuki/devices/armor)龍騎装備一式$(/l)と共に装備すると$(l:ryuki/riders/ouja#ouja)仮面ライダー王蛇$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:ryuki/v_buckle_ouja"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "v_buckle_odin",
+			"title": "Vバックル(オーディン)",
+			"text": "登場作品:$(li)仮面ライダー龍騎 (2002年TV放送)$(br2)$(l:ryuki/devices/armor)龍騎装備一式$(/l)と共に装備すると$(l:ryuki/riders/odin)仮面ライダーオーディン$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:ryuki/v_buckle_odin"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "v_buckle_tiger",
+			"title": "Vバックル(タイガ)",
+			"text": "登場作品:$(li)仮面ライダー龍騎 (2002年TV放送)$(br2)$(l:ryuki/devices/armor)龍騎装備一式$(/l)と共に装備すると$(l:ryuki/riders/tiger)仮面ライダータイガ$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:ryuki/v_buckle_tiger"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "v_buckle_imperer",
+			"title": "Vバックル(インペラー)",
+			"text": "登場作品:$(li)仮面ライダー龍騎 (2002年TV放送)$(br2)$(l:ryuki/devices/armor)龍騎装備一式$(/l)と共に装備すると$(l:ryuki/riders/imperer)仮面ライダーインペラー$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:ryuki/v_buckle_imperer"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "v_buckle_femme",
+			"title": "Vバックル(ファム)",
+			"text": "登場作品:$(li)劇場版 仮面ライダー龍騎 EPISODE FINAL (2002年劇場公開)$(br2)$(l:ryuki/devices/armor)龍騎装備一式$(/l)と共に装備すると$(l:ryuki/riders/femme)仮面ライダーファム$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:ryuki/v_buckle_femme"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "v_buckle_ryuga",
+			"title": "Vバックル(リュウガ)",
+			"text": "登場作品:$(li)劇場版 仮面ライダー龍騎 EPISODE FINAL (2002年劇場公開)$(br2)$(l:ryuki/devices/armor)龍騎装備一式$(/l)と共に装備すると$(l:ryuki/riders/ryuga#ryuga)仮面ライダーリュウガ$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:ryuki/v_buckle_ryuga"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "v_buckle_verde",
+			"title": "Vバックル(ベルデ)",
+			"text": "登場作品:$(li)仮面ライダー龍騎スペシャル 13RIDERS (2002年TV放送)$(br2)$(l:ryuki/devices/armor)龍騎装備一式$(/l)と共に装備すると$(l:ryuki/riders/verde)仮面ライダーベルデ$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:ryuki/v_buckle_verde"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "v_buckle_abyss",
+			"title": "Vバックル(アビス)",
+			"text": "登場作品:$(li)仮面ライダーディケイド (2009年TV放送)$(br2)$(l:ryuki/devices/armor)龍騎装備一式$(/l)と共に装備すると$(l:ryuki/riders/abyss)仮面ライダーアビス$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:ryuki/v_buckle_abyss"
+		},
+      {
+        "type": "patchouli:text",
+        "anchor": "v_buckle_fatale",
+        "title": "Vバックル(ファタル)",
+        "text": "登場作品:$(li)仮面ライダーアインズwithガールズリミックス (2025年配信開始)$(br2)$(l:ryuki/devices/armor)龍騎装備一式$(/l)と共に装備すると$(l:ryuki/riders/fatale)仮面ライダーファタル$(/l)に変身できます。"
+      },
+      {
+        "type": "patchouli:crafting",
+        "title": " ",
+        "recipe": "kamenridercraft:ryuki/v_buckle_fatale"
+      },
+      {
+        "type": "patchouli:text",
+        "anchor": "v_buckle_blade",
+        "title": "Vバックル(ブレイド)",
+        "text": "登場作品:$(li)ICON（イコン）篠原保画集 (2006年刊行)$(br2)$(l:ryuki/devices/armor)龍騎装備一式$(/l)と共に装備すると$(l:ryuki/riders/blade)仮面ライダーブレイド$(/l)に変身できます。"
+      },
+      {
+        "type": "patchouli:crafting",
+        "title": " ",
+        "recipe": "kamenridercraft:ryuki/v_buckle_blade"
+      }
+    ]
+}

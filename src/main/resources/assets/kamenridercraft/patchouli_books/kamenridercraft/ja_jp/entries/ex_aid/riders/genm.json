@@ -1,0 +1,358 @@
+{
+	"name": "仮面ライダーゲンム",
+	"icon": "kamenridercraft:gamer_driver_genmu",
+	"category": "kamenridercraft:ex_aid/riders",
+	"sortnum": 4,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"anchor": "action_1",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:gamer_driver_genmu\",components:{custom_data:{slot_tex1:\"kamenridercraft:proto_mighty_action_x_gashat_lv_1\",slot_tex2:\"kamenridercraft:blank_form\"}},Count:1b},{id:\"kamenridercraft:ex_aidlegs\",Count:1b},{id:\"kamenridercraft:ex_aidtroso\",Count:1b},{id:\"kamenridercraft:ex_aidhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "アクションゲーマーレベル1",
+			"text": "$(l:ex_aid/items/rider_gashats#proto_mighty_action_x_gashat)プロトマイティアクションXガシャット$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーゲンム",
+			"text": "登場作品:$(li)仮面ライダーエグゼイド (2016年TV放送)$(br2)$(l:ex_aid/devices/gamer_driver#gamer_driver_genmu)ゲーマドライバー(ゲンム)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)スラッシュ III$(li)攻撃力上昇 III (武器装備時)$(li)攻撃力上昇 II (素手状態のみ)$(li)移動速度上昇 II$(li)暗視$(li)採掘速度上昇 II"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "action_2",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:gamer_driver_genmu\",components:{custom_data:{slot_tex1:\"kamenridercraft:proto_mighty_action_x_gashat\",slot_tex2:\"kamenridercraft:blank_form\"}},Count:1b},{id:\"kamenridercraft:ex_aidlegs\",Count:1b},{id:\"kamenridercraft:ex_aidtroso\",Count:1b},{id:\"kamenridercraft:ex_aidhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "アクションゲーマーレベル2",
+			"text": "$(l:ex_aid/items/rider_gashats#proto_mighty_action_x_gashat)プロトマイティアクションXガシャット$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーゲンム",
+			"text": "登場作品:$(li)仮面ライダーエグゼイド (2016年TV放送)$(br2)$(l:ex_aid/devices/gamer_driver#gamer_driver_genmu)ゲーマドライバー(ゲンム)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇$(li)採掘速度上昇 II$(li)バグスターウィルス"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "sports",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:gamer_driver_genmu\",components:{custom_data:{slot_tex1:\"kamenridercraft:proto_mighty_action_x_gashat\",slot_tex2:\"kamenridercraft:shakariki_sports_gashat\"}},Count:1b},{id:\"kamenridercraft:ex_aidlegs\",Count:1b},{id:\"kamenridercraft:ex_aidtroso\",Count:1b},{id:\"kamenridercraft:ex_aidhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "スポーツアクションゲーマーレベル3",
+			"text": "$(l:ex_aid/items/rider_gashats#shakariki_sports_gashat)シャカリキスポーツガシャット$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーゲンム",
+			"text": "登場作品:$(li)仮面ライダーエグゼイド (2016年TV放送)$(br2)$(l:ex_aid/devices/gamer_driver#gamer_driver_genmu)ゲーマドライバー(ゲンム)$(/l)を装備することで変身可能。$(br2)このフォームは$(l:ex_aid/riders/ex_aid)エグゼイド$(/l)、$(l:ex_aid/riders/brave)ブレイブ$(/l)、$(l:ex_aid/riders/snipe)スナイプ$(/l)、$(l:ex_aid/riders/genm)ゲンム$(/l)が変身できます。$(br2)ステータス効果:$(li)移動速度上昇 II$(li)採掘速度上昇 II$(li)バグスターウィルス"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "hunter",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:gamer_driver_genmu\",components:{custom_data:{slot_tex1:\"kamenridercraft:proto_mighty_action_x_gashat\",slot_tex2:\"kamenridercraft:drago_knight_hunter_z_gashat_fang\"}},Count:1b},{id:\"kamenridercraft:ex_aidlegs\",Count:1b},{id:\"kamenridercraft:ex_aidtroso\",Count:1b},{id:\"kamenridercraft:ex_aidhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ハンターアクションゲーマーレベル5",
+			"text": "スニークしながら$(l:ex_aid/items/rider_gashats#drago_knight_hunter_z_gashat)ドラゴナイトハンターZガシャット$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーゲンム",
+			"text": "登場作品:$(li)仮面ライダーバトル ガンバライジング (2013年アーケード初登場)$(br2)$(l:ex_aid/devices/gamer_driver#gamer_driver_genmu)ゲーマドライバー(ゲンム)$(/l)を装備することで変身可能。$(br2)このフォームは$(l:ex_aid/riders/ex_aid)エグゼイド$(/l)、$(l:ex_aid/riders/brave)ブレイブ$(/l)、$(l:ex_aid/riders/snipe)スナイプ$(/l)、$(l:ex_aid/riders/lazer)レーザー$(/l)、$(l:ex_aid/riders/genm)ゲンム$(/l)が変身できます。$(br2)ステータス効果:$(li)移動速度上昇$(li)採掘速度上昇 II$(li)バグスターウィルス$(li)跳躍力上昇 III$(li)攻撃力上昇 III"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "zombie_x",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:gashacon_bugvisor_genmu\",components:{custom_data:{slot_tex1:\"kamenridercraft:dangerous_zombie_gashat_bd\"}},Count:1b},{id:\"kamenridercraft:ex_aidlegs\",Count:1b},{id:\"kamenridercraft:ex_aidtroso\",Count:1b},{id:\"kamenridercraft:ex_aidhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ゾンビゲーマーレベルX",
+			"text": "$(l:ex_aid/items/rider_gashats#dangerous_zombie_gashat)デンジャラスゾンビガシャット$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーゲンム",
+			"text": "登場作品:$(li)仮面ライダーエグゼイド (2016年TV放送)$(br2)$(l:ex_aid/devices/gashacon_bugvisor_genmu)ガシャコンバグヴァイザー$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 II$(li)耐性 II$(li)再生能力 IV$(li)採掘速度上昇 II$(li)攻撃力上昇 III"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "action_0",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:gamer_driver_genmu\",components:{custom_data:{slot_tex1:\"kamenridercraft:proto_mighty_action_x_gashat_origin\",slot_tex2:\"kamenridercraft:blank_form\"}},Count:1b},{id:\"kamenridercraft:ex_aidlegs\",Count:1b},{id:\"kamenridercraft:ex_aidtroso\",Count:1b},{id:\"kamenridercraft:ex_aidhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "アクションゲーマーレベル0 (プロトオリジン)",
+			"text": "$(l:ex_aid/items/rider_gashats#proto_mighty_action_x_gashat_origin)プロトマイティアクションXガシャットオリジン$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーゲンム",
+			"text": "登場作品:$(li)仮面ライダーエグゼイド (2016年TV放送)$(br2)$(l:ex_aid/devices/gamer_driver#gamer_driver_genmu)ゲーマドライバー(ゲンム)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 III$(li)耐性$(li)採掘速度上昇 II$(li)バグスターウィルス II$(li)攻撃力上昇 II"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "zombie_action_x_0",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:gamer_driver_genmu\",components:{custom_data:{slot_tex1:\"kamenridercraft:dangerous_zombie_gashat\",slot_tex2:\"kamenridercraft:blank_form\"}},Count:1b},{id:\"kamenridercraft:ex_aidlegs\",Count:1b},{id:\"kamenridercraft:ex_aidtroso\",Count:1b},{id:\"kamenridercraft:ex_aidhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ゾンビアクションゲーマーレベルX-0",
+			"text": "$(l:ex_aid/riders/genm#action_0)アクションゲーマーレベル0 (プロトオリジン)$(/l)変身後に$(l:ex_aid/items/rider_gashats#dangerous_zombie_gashat)デンジャラスゾンビガシャット$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーゲンム",
+			"text": "登場作品:$(li)仮面ライダーエグゼイド (2016年TV放送)$(br2)$(l:ex_aid/devices/gamer_driver#gamer_driver_genmu)ゲーマドライバー(ゲンム)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 III$(li)耐性 II$(li)再生能力 IV$(li)採掘速度上昇 II$(li)攻撃力上昇 III"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "totema",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:gashacon_bugvisor_genmu\",components:{custom_data:{slot_tex1:\"kamenridercraft:the_unbeatable_game\"}},Count:1b},{id:\"kamenridercraft:ex_aidlegs\",Count:1b},{id:\"kamenridercraft:ex_aidtroso\",Count:1b},{id:\"kamenridercraft:ex_aidhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "トーテマ外装態",
+			"text": "$(l:ex_aid/items/rider_gashats#the_unbeatable_game)クリア不可能なゲームガシャット$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーゲンム",
+			"text": "登場作品:$(li)仮面戦隊ゴライダー (2017年配信開始)$(br2)$(l:ex_aid/devices/gashacon_bugvisor_genmu)ガシャコンバグヴァイザー$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 II$(li)耐性 II$(li)再生能力 IV$(li)採掘速度上昇 II$(li)攻撃力上昇 III"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "god_maximum",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:gamer_driver_genmu\",components:{custom_data:{slot_tex1:\"kamenridercraft:god_maximum_mighty_x_gashat\",slot_tex2:\"kamenridercraft:blank_form\"}},Count:1b},{id:\"kamenridercraft:ex_aidlegs\",Count:1b},{id:\"kamenridercraft:ex_aidtroso\",Count:1b},{id:\"kamenridercraft:ex_aidhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ゴッドマキシマムゲーマーレベルビリオン",
+			"text": "$(l:ex_aid/items/rider_gashats#god_maximum_mighty_x_gashat)ゴッドマキシマムマイティXガシャット$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーゲンム",
+			"text": "登場作品:$(li)仮面ライダーエグゼイド トリロジー アナザー・エンディング Part.III 仮面ライダーゲンムVSレーザー (2018年Vシネマ発売)$(br2)$(l:ex_aid/devices/gamer_driver#gamer_driver_genmu)ゲーマドライバー(ゲンム)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度低下 II$(li)耐性 IV$(li)暗視 II$(li)再生能力 V$(li)採掘速度上昇 II$(li)満腹度回復 III$(li)跳躍力上昇 IV$(li)攻撃力上昇 V"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "god_maximum_unequipped",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:gamer_driver_genmu\",components:{custom_data:{slot_tex1:\"kamenridercraft:god_maximum_mighty_x_gashat_lv0\",slot_tex2:\"kamenridercraft:blank_form\"}},Count:1b},{id:\"kamenridercraft:ex_aidlegs\",Count:1b},{id:\"kamenridercraft:ex_aidtroso\",Count:1b},{id:\"kamenridercraft:ex_aidhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ゴッドマキシマムゲーマーレベルビリオン (未装備)",
+			"text": "$(l:ex_aid/items/rider_gashats#god_maximum_mighty_x_gashat)ゴッドマキシマムマイティXガシャット$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーゲンム",
+			"text": "登場作品:$(li)仮面ライダーエグゼイド トリロジー アナザー・エンディング Part.III 仮面ライダーゲンムVSレーザー (2018年Vシネマ発売)$(br2)$(l:ex_aid/devices/gamer_driver#gamer_driver_genmu)ゲーマドライバー(ゲンム)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 IV$(li)耐性 IV$(li)暗視 II$(li)再生能力 V$(li)採掘速度上昇 V$(li)満腹度回復 III$(li)跳躍力上昇 IV$(li)攻撃力上昇 V"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "musou",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:gamer_driver_genmu\",components:{custom_data:{slot_tex1:\"kamenridercraft:genm_musou_gashat\",slot_tex2:\"kamenridercraft:blank_form\"}},Count:1b},{id:\"kamenridercraft:ex_aidlegs\",Count:1b},{id:\"kamenridercraft:ex_aidtroso\",Count:1b},{id:\"kamenridercraft:ex_aidhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "無双ゲーマー",
+			"text": "$(l:ex_aid/items/rider_gashats#genm_musou_gashat)ゲンム無双ガシャット$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーゲンム",
+			"text": "登場作品:$(li)仮面ライダーゲンムズ スマートブレインと1000％のクライシス (2022年配信開始)$(br2)$(l:ex_aid/devices/gamer_driver#gamer_driver_genmu)ゲーマドライバー(ゲンム)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 V$(li)耐性 VII$(li)暗視 II$(li)採掘速度上昇 V$(li)満腹度回復 III$(li)跳躍力上昇 IV$(li)火炎耐性$(li)攻撃力上昇 VI$(li)セイブ"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "fumetsu",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:gamer_driver_genmu\",components:{custom_data:{slot_tex1:\"kamenridercraft:hyper_fumetsu_gashat\",slot_tex2:\"kamenridercraft:blank_form\"}},Count:1b},{id:\"kamenridercraft:ex_aidlegs\",Count:1b},{id:\"kamenridercraft:ex_aidtroso\",Count:1b},{id:\"kamenridercraft:ex_aidhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ハイパー不滅ゲーマー",
+			"text": "$(l:ex_aid/items/rider_gashats#maximum_zombie_gashat)マキシマムゾンビガシャット$(/l)を所持している状態で$(l:ex_aid/items/rider_gashats#hyper_fumetsu_gashat)ハイパー不滅ガシャット$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーゲンム",
+			"text": "登場作品:$(li)仮面ライダーアウトサイダーズ (2022年配信開始)$(br2)$(l:ex_aid/devices/gamer_driver#gamer_driver_genmu)ゲーマドライバー(ゲンム)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 IV$(li)耐性 VII$(li)暗視$(li)採掘速度上昇 V$(li)満腹度回復 III$(li)跳躍力上昇 IV$(li)火炎耐性$(li)攻撃力上昇 V$(li)セイブ"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "robot",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:gamer_driver_genmu\",components:{custom_data:{slot_tex1:\"kamenridercraft:proto_mighty_action_x_gashat\",slot_tex2:\"kamenridercraft:gekitotsu_robots_gashat\"}},Count:1b},{id:\"kamenridercraft:ex_aidlegs\",Count:1b},{id:\"kamenridercraft:ex_aidtroso\",Count:1b},{id:\"kamenridercraft:ex_aidhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ロボットアクションゲーマーレベル3",
+			"text": "$(l:ex_aid/items/rider_gashats#gekitotsu_robots_gashat)ゲキトツロボッツガシャット$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーゲンム",
+			"text": "登場作品:$(li)仮面ライダーバトル ガンバライジング (2013年アーケード初登場)$(br2)$(l:ex_aid/devices/gamer_driver#gamer_driver_genmu)ゲーマドライバー(ゲンム)$(/l)を装備することで変身可能。$(br2)このフォームは$(l:ex_aid/riders/ex_aid)エグゼイド$(/l)、$(l:ex_aid/riders/brave)ブレイブ$(/l)、$(l:ex_aid/riders/snipe)スナイプ$(/l)、$(l:ex_aid/riders/genm)ゲンム$(/l)が変身できます。$(br2)ステータス効果:$(li)移動速度上昇$(li)採掘速度上昇 II$(li)バグスターウィルス$(li)攻撃力上昇 II"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "beat",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:gamer_driver_genmu\",components:{custom_data:{slot_tex1:\"kamenridercraft:proto_mighty_action_x_gashat\",slot_tex2:\"kamenridercraft:doremifa_beat_gashat\"}},Count:1b},{id:\"kamenridercraft:ex_aidlegs\",Count:1b},{id:\"kamenridercraft:ex_aidtroso\",Count:1b},{id:\"kamenridercraft:ex_aidhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ビートアクションゲーマーレベル3",
+			"text": "$(l:ex_aid/items/rider_gashats#doremifa_beat_gashat)ドレミファビートガシャット$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーゲンム",
+			"text": "登場作品:$(li)仮面ライダーバトル ガンバライジング (2013年アーケード初登場)$(br2)$(l:ex_aid/devices/gamer_driver#gamer_driver_genmu)ゲーマドライバー(ゲンム)$(/l)を装備することで変身可能。$(br2)このフォームは$(l:ex_aid/riders/ex_aid)エグゼイド$(/l)、$(l:ex_aid/riders/brave)ブレイブ$(/l)、$(l:ex_aid/riders/snipe)スナイプ$(/l)、$(l:ex_aid/riders/genm)ゲンム$(/l)が変身できます。$(br2)ステータス効果:$(li)移動速度上昇$(li)採掘速度上昇 III$(li)バグスターウィルス"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "combat",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:gamer_driver_genmu\",components:{custom_data:{slot_tex1:\"kamenridercraft:proto_mighty_action_x_gashat\",slot_tex2:\"kamenridercraft:jet_combat_gashat\"}},Count:1b},{id:\"kamenridercraft:ex_aidlegs\",Count:1b},{id:\"kamenridercraft:ex_aidtroso\",Count:1b},{id:\"kamenridercraft:ex_aidhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "コンバットアクションゲーマーレベル3",
+			"text": "$(l:ex_aid/items/rider_gashats#jet_combat_gashat)ジェットコンバットガシャット$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーゲンム",
+			"text": "登場作品:$(li)仮面ライダーバトル ガンバライジング (2013年アーケード初登場)$(br2)$(l:ex_aid/devices/gamer_driver#gamer_driver_genmu)ゲーマドライバー(ゲンム)$(/l)を装備することで変身可能。$(br2)このフォームは$(l:ex_aid/riders/ex_aid)エグゼイド$(/l)、$(l:ex_aid/riders/brave)ブレイブ$(/l)、$(l:ex_aid/riders/snipe)スナイプ$(/l)、$(l:ex_aid/riders/genm)ゲンム$(/l)が変身できます。$(br2)ステータス効果:$(li)移動速度上昇$(li)採掘速度上昇 II$(li)バグスターウィルス$(li)ブースト II"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "agito",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:gamer_driver_genmu\",components:{custom_data:{slot_tex1:\"kamenridercraft:agito_of_the_sun_gashat\",slot_tex2:\"kamenridercraft:blank_form\"}},Count:1b},{id:\"kamenridercraft:ex_aidlegs\",Count:1b},{id:\"kamenridercraft:ex_aidtroso\",Count:1b},{id:\"kamenridercraft:ex_aidhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "アギトゲーマーレベル2",
+			"text": "$(l:ex_aid/items/rider_gashats#agito_of_the_sun_gashat)太陽のアギトガシャット$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーゲンム",
+			"text": "登場作品:$(li)仮面ライダーバトル ガンバライジング (2013年アーケード初登場)$(br2)$(l:ex_aid/devices/gamer_driver#gamer_driver_genmu)ゲーマドライバー(ゲンム)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇$(li)攻撃力上昇"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "faiz",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:gamer_driver_genmu\",components:{custom_data:{slot_tex1:\"kamenridercraft:moshi_moshi_faiz_gashat\",slot_tex2:\"kamenridercraft:blank_form\"}},Count:1b},{id:\"kamenridercraft:ex_aidlegs\",Count:1b},{id:\"kamenridercraft:ex_aidtroso\",Count:1b},{id:\"kamenridercraft:ex_aidhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ファイズゲーマーレベル2",
+			"text": "$(l:ex_aid/items/rider_gashats#moshi_moshi_faiz_gashat)モシモシファイズガシャット$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーゲンム",
+			"text": "登場作品:$(li)仮面ライダーバトル ガンバライジング (2013年アーケード初登場)$(br2)$(l:ex_aid/devices/gamer_driver#gamer_driver_genmu)ゲーマドライバー(ゲンム)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)耐性$(li)暗視$(li)攻撃力上昇 III"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "blade",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:gamer_driver_genmu\",components:{custom_data:{slot_tex1:\"kamenridercraft:king_of_poker_blade_gashat\",slot_tex2:\"kamenridercraft:blank_form\"}},Count:1b},{id:\"kamenridercraft:ex_aidlegs\",Count:1b},{id:\"kamenridercraft:ex_aidtroso\",Count:1b},{id:\"kamenridercraft:ex_aidhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ブレイドゲーマーレベル2",
+			"text": "$(l:ex_aid/items/rider_gashats#king_of_poker_blade_gashat)キングオブポーカーブレイドガシャット$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーゲンム",
+			"text": "登場作品:$(li)仮面ライダーバトル ガンバライジング (2013年アーケード初登場)$(br2)$(l:ex_aid/devices/gamer_driver#gamer_driver_genmu)ゲーマドライバー(ゲンム)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)採掘速度上昇 II$(li)攻撃力上昇 II"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "hibiki",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:gamer_driver_genmu\",components:{custom_data:{slot_tex1:\"kamenridercraft:taiko_master_hibiki_gashat\",slot_tex2:\"kamenridercraft:blank_form\"}},Count:1b},{id:\"kamenridercraft:ex_aidlegs\",Count:1b},{id:\"kamenridercraft:ex_aidtroso\",Count:1b},{id:\"kamenridercraft:ex_aidhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "響鬼ゲーマーレベル2",
+			"text": "$(l:ex_aid/items/rider_gashats#taiko_master_hibiki_gashat)太鼓マスター響鬼ガシャット$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーゲンム",
+			"text": "登場作品:$(li)仮面ライダーバトル ガンバライジング (2013年アーケード初登場)$(br2)$(l:ex_aid/devices/gamer_driver#gamer_driver_genmu)ゲーマドライバー(ゲンム)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇$(li)採掘速度上昇 II$(li)攻撃力上昇"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "den_o",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:gamer_driver_genmu\",components:{custom_data:{slot_tex1:\"kamenridercraft:time_express_den_o_gashat\",slot_tex2:\"kamenridercraft:blank_form\"}},Count:1b},{id:\"kamenridercraft:ex_aidlegs\",Count:1b},{id:\"kamenridercraft:ex_aidtroso\",Count:1b},{id:\"kamenridercraft:ex_aidhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "電王ゲーマーレベル2",
+			"text": "$(l:ex_aid/items/rider_gashats#time_express_den_o_gashat)時空特急電王ガシャット$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーゲンム",
+			"text": "登場作品:$(li)仮面ライダーバトル ガンバライジング (2013年アーケード初登場)$(br2)$(l:ex_aid/devices/gamer_driver#gamer_driver_genmu)ゲーマドライバー(ゲンム)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)採掘速度上昇$(li)攻撃力上昇 II"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "decade",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:gamer_driver_genmu\",components:{custom_data:{slot_tex1:\"kamenridercraft:barcode_warrior_decade_gashat\",slot_tex2:\"kamenridercraft:blank_form\"}},Count:1b},{id:\"kamenridercraft:ex_aidlegs\",Count:1b},{id:\"kamenridercraft:ex_aidtroso\",Count:1b},{id:\"kamenridercraft:ex_aidhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ディケイドゲーマーレベル2",
+			"text": "$(l:ex_aid/items/rider_gashats#barcode_warrior_decade_gashat)バーコードウォリアディケイドガシャット$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーゲンム",
+			"text": "登場作品:$(li)仮面ライダーバトル ガンバライジング (2013年アーケード初登場)$(br2)$(l:ex_aid/devices/gamer_driver#gamer_driver_genmu)ゲーマドライバー(ゲンム)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)採掘速度上昇 III$(li)攻撃力上昇"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "ooo",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:gamer_driver_genmu\",components:{custom_data:{slot_tex1:\"kamenridercraft:jungle_ooo_gashat\",slot_tex2:\"kamenridercraft:blank_form\"}},Count:1b},{id:\"kamenridercraft:ex_aidlegs\",Count:1b},{id:\"kamenridercraft:ex_aidtroso\",Count:1b},{id:\"kamenridercraft:ex_aidhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "オーズゲーマーレベル2",
+			"text": "$(l:ex_aid/items/rider_gashats#jungle_ooo_gashat)ジャングルオーズガシャット$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーゲンム",
+			"text": "登場作品:$(li)仮面ライダーバトル ガンバライジング (2013年アーケード初登場)$(br2)$(l:ex_aid/devices/gamer_driver#gamer_driver_genmu)ゲーマドライバー(ゲンム)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)暗視 II$(li)採掘速度上昇 II$(li)跳躍力上昇 III"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "fourze",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:gamer_driver_genmu\",components:{custom_data:{slot_tex1:\"kamenridercraft:space_galaxy_fourze_gashat\",slot_tex2:\"kamenridercraft:blank_form\"}},Count:1b},{id:\"kamenridercraft:ex_aidlegs\",Count:1b},{id:\"kamenridercraft:ex_aidtroso\",Count:1b},{id:\"kamenridercraft:ex_aidhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "フォーゼゲーマーレベル2",
+			"text": "$(l:ex_aid/items/rider_gashats#space_galaxy_fourze_gashat)スペースギャラクシーフォーゼガシャット$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーゲンム",
+			"text": "登場作品:$(li)仮面ライダーバトル ガンバライジング (2013年アーケード初登場)$(br2)$(l:ex_aid/devices/gamer_driver#gamer_driver_genmu)ゲーマドライバー(ゲンム)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇$(li)耐性$(li)攻撃力上昇"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "wizard_1",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:gamer_driver_genmu\",components:{custom_data:{slot_tex1:\"kamenridercraft:magic_the_wizard_gashat_lv_1\",slot_tex2:\"kamenridercraft:blank_form\"}},Count:1b},{id:\"kamenridercraft:ex_aidlegs\",Count:1b},{id:\"kamenridercraft:ex_aidtroso\",Count:1b},{id:\"kamenridercraft:ex_aidhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ウィザードゲーマーレベル1",
+			"text": "$(l:ex_aid/items/rider_gashats#magic_the_wizard_gashat)マジックザウィザードガシャット$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーゲンム",
+			"text": "登場作品:$(li)仮面ライダーエグゼイド [裏技] 仮面ライダーゲンム (2016年配信開始)$(br2)$(l:ex_aid/devices/gamer_driver#gamer_driver_genmu)ゲーマドライバー(ゲンム)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)跳躍力上昇 IV"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "wizard_2",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:gamer_driver_genmu\",components:{custom_data:{slot_tex1:\"kamenridercraft:magic_the_wizard_gashat\",slot_tex2:\"kamenridercraft:blank_form\"}},Count:1b},{id:\"kamenridercraft:ex_aidlegs\",Count:1b},{id:\"kamenridercraft:ex_aidtroso\",Count:1b},{id:\"kamenridercraft:ex_aidhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ウィザードゲーマーレベル2",
+			"text": "$(l:ex_aid/items/rider_gashats#magic_the_wizard_gashat)マジックザウィザードガシャット$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーゲンム",
+			"text": "登場作品:$(li)仮面ライダーエグゼイド [裏技] 仮面ライダーゲンム (2016年配信開始)$(br2)$(l:ex_aid/devices/gamer_driver#gamer_driver_genmu)ゲーマドライバー(ゲンム)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇$(li)火炎耐性"
+		}
+	]
+}

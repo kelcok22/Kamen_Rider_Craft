@@ -1,0 +1,24 @@
+{
+	"name": "ゼッツ装備一式",
+	"icon": "kamenridercraft:zeztz_head",
+	"category": "kamenridercraft:zeztz/devices",
+	"sortnum": 0,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "ゼッツ系ライダーのベルトと共に装備することで、該当するライダーや擬似ライダー、怪人に変身することができます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:zeztz/zeztz_head"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:zeztz/zeztz_troso"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:zeztz/zeztz_legs"
+		}
+	]
+}

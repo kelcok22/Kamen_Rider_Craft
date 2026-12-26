@@ -1,0 +1,7 @@
+{
+	"parent": "kamenridercraft:ryuki/main",
+    "name": "ライダー",
+    "description": "仮面ライダー龍騎に関連するプレイヤーが変身可能なライダーと擬似ライダーの一覧です。",
+    "icon": "kamenridercraft:ryukihead",
+    "sortnum": 0
+}

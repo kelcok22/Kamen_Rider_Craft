@@ -1,0 +1,36 @@
+{
+	"name": "仮面ライダーLOQ",
+	"icon": "kamenridercraft:chaos_driver_loq",
+	"category": "kamenridercraft:ride_kamens/riders",
+	"sortnum": 7,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+          "anchor": "lance",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:chaos_driver_loq\",components:{custom_data:{slot_tex1:\"kamenridercraft:chaos_ring_loq\"}},Count:1b},{id:\"kamenridercraft:ride_kamens_legs\",Count:1b},{id:\"kamenridercraft:ride_kamens_troso\",Count:1b},{id:\"kamenridercraft:ride_kamens_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "LOQ (ランス天堂)",
+			"text": "$(l:ride_kamens/items/chaos_rings#chaos_ring_loq)カオスリング(LOQ)$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーLOQ",
+			"text": "登場作品:$(li)ライドカメンズ (2024年サービス開始)$(br2)$(l:ride_kamens/devices/chaos_driver#chaos_driver_loq)カオスドライバー(LOQ)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)パンチ II$(li)採掘速度上昇$(li)跳躍力上昇 II$(li)攻撃力上昇 V (素手状態のみ)$(li)攻撃力上昇 II (武器装備時)"
+		},
+      {
+        "type": "patchouli:entity",
+        "anchor": "q",
+        "entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:chaos_driver_loq\",components:{custom_data:{slot_tex1:\"kamenridercraft:chaos_ring_loq_q\"}},Count:1b},{id:\"kamenridercraft:ride_kamens_legs\",Count:1b},{id:\"kamenridercraft:ride_kamens_troso\",Count:1b},{id:\"kamenridercraft:ride_kamens_head\",Count:1b}]}",
+        "scale": -1,
+        "offset": 0.1,
+        "name": "LOQ (Q)",
+        "text": "$(l:ride_kamens/items/chaos_rings#chaos_ring_loq)カオスリング(LOQ)$(/l)を使用することで変身可能。"
+      },
+      {
+        "type": "patchouli:text",
+        "title": "仮面ライダーLOQ",
+        "text": "登場作品:$(li)ライドカメンズ (2024年サービス開始)$(br2)$(l:ride_kamens/devices/chaos_driver#chaos_driver_loq)カオスドライバー(LOQ)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)パンチ II$(li)採掘速度上昇$(li)跳躍力上昇 II$(li)攻撃力上昇 V (素手状態のみ)$(li)攻撃力上昇 II (武器装備時)"
+      }
+	]
+}

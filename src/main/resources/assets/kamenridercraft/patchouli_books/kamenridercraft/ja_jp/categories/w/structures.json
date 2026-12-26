@@ -1,0 +1,7 @@
+{
+	"parent": "kamenridercraft:w/main",
+    "name": "地球の記憶の泉",
+    "description": "",
+    "icon": "kamenridercraft:pure_gaia_memory_block",
+    "sortnum": 5
+}

@@ -1,0 +1,19 @@
+{
+	"name": "エボルトリガー",
+	"icon": "kamenridercraft:evol_trigger",
+	"category": "kamenridercraft:build/items",
+	"sortnum": 11,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダービルド (2017年TV放送)$(br2)$(l:build/devices/evol_driver#evol_driver)エボルドライバー$(/l)装備時に使用すると$(l:build/riders/evol#black_hole)ブラックホールフォーム$(/l)または$(l:build/riders/evol#phantom_state)エボルト怪人態$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:evol_trigger",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:build/mobs/evol)仮面ライダーエボル$(/l)"
+		}
+	]
+}

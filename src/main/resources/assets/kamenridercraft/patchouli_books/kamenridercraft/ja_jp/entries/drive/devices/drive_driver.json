@@ -1,0 +1,65 @@
+{
+	"name": "ドライブドライバー",
+	"icon": "kamenridercraft:drivedriver",
+	"category": "kamenridercraft:drive/devices",
+	"sortnum": 1,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"anchor": "drivedriver",
+			"text": "登場作品:$(li)仮面ライダードライブ (2014年TV放送)$(br2)$(l:drive/devices/armor)ドライブ装備一式$(/l)と共に装備すると$(l:drive/riders/drive)仮面ライダードライブ$(/l)に変身できます。$(br2)シフトカー、シグナルバイク、バイラルコアを3スタック分まで収納できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:drive/drivedriver"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "drivedriver_protodrive",
+			"title": "ドライブドライバー(プロトドライブ)",
+			"text": "登場作品:$(li)仮面ライダードライブ (2014年TV放送)$(br2)$(l:drive/devices/armor)ドライブ装備一式$(/l)と共に装備すると$(l:drive/riders/protodrive)仮面ライダープロトドライブ$(/l)に変身できます。$(br2)シフトカー、シグナルバイク、バイラルコアを3スタック分まで収納できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:drive/drivedriver_protodrive"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "drivedriver_heart",
+			"title": "ドライブドライバー(ハート)",
+			"text": "登場作品:$(li)ドライブサーガ 仮面ライダーハート (2016年Vシネマ発売)$(br2)$(l:drive/devices/armor)ドライブ装備一式$(/l)と共に装備すると$(l:drive/riders/heart)仮面ライダーハート$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:drive/drivedriver_heart"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "drivedriver_darkdrive",
+			"title": "ドライブドライバー(ダークドライブ)",
+			"text": "登場作品:$(li)劇場版 仮面ライダードライブ サプライズ・フューチャー (2015年劇場公開)$(br2)$(l:drive/devices/armor)ドライブ装備一式$(/l)と共に装備すると$(l:drive/riders/dark_drive)仮面ライダーダークドライブ$(/l)に変身できます。$(br2)シフトカー、シグナルバイク、バイラルコアを3スタック分まで収納できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:drive/drivedriver_darkdrive",
+          "text": "ドロップするmob:$(li)$(l:drive/mobs/dark_drive)仮面ライダーダークドライブ$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "fake_drivedriver",
+			"title": "ドライブドライバー(にせドライブ)",
+			"text": "登場作品:$(li)仮面ライダードライブ シークレットミッション type HIGH SPEED! ホンモノの力! タイプハイスピード誕生！ (2015年OV発売)$(br2)$(l:drive/devices/armor)ドライブ装備一式$(/l)と共に装備すると$(l:drive/riders/fake_drive)にせドライブ$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:fake_drivedriver",
+			"title": " ",
+			"text": "サバイバルでの入手は現時点で不可能です。"
+		}
+	]
+}

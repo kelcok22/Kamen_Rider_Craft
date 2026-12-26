@@ -1,0 +1,7 @@
+{
+    "parent": "kamenridercraft:main/heisei",
+    "name": "仮面ライダーウィザード",
+    "description": "仮面ライダーウィザードに関連するカテゴリー一覧です。",
+    "icon": "kamenridercraft:wizard_logo",
+    "sortnum": 28
+}

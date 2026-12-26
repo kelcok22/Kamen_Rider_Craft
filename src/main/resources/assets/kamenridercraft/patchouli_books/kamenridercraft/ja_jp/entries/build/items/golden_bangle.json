@@ -1,0 +1,19 @@
+{
+	"name": "金色のバングル",
+	"icon": "kamenridercraft:golden_bangle",
+	"category": "kamenridercraft:build/items",
+	"sortnum": 4,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダービルド (2017年TV放送)$(br2)$(l:misc/blocks/machine_blocks#fullbottle_purifier)フルボトル浄化機$(/l)に使用すると$(l:build/items/fullbottles#low_rabbit_full_bottle)ローラビットフルボトル$(/l)を入手できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:golden_bangle",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:build/mobs/blood_stalk)ブラッドスターク$(/l)"
+		}
+	]
+}

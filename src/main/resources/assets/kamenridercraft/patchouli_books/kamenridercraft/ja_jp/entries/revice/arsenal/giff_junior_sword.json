@@ -1,0 +1,19 @@
+{
+	"name": "ギフジュニアソード",
+	"icon": "kamenridercraft:giff_junior_sword",
+	"category": "kamenridercraft:revice/arsenal",
+	"sortnum": 14,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダーリバイス (2021年TV放送)$(br2)$(l:revice/mobs/giff_junior)ギフジュニア$(/l)の使用する武器として登場しました。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:giff_junior_sword",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:revice/mobs/giff_junior)ギフジュニア$(/l)"
+		}
+	]
+}

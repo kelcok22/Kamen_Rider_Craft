@@ -1,0 +1,64 @@
+{
+	"name": "アーマードライダーセイヴァー",
+	"icon": "kamenridercraft:sengoku_driver_saver",
+	"category": "kamenridercraft:gaim/riders",
+	"sortnum": 16,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"anchor": "blood_zakuro",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:sengoku_driver_saver\",components:{custom_data:{slot_tex1:\"kamenridercraft:zakuro_lockseed\",slot_tex2:\"kamenridercraft:basic_saver_core\"}},Count:1b},{id:\"kamenridercraft:gaimlegs\",Count:1b},{id:\"kamenridercraft:gaimtroso\",Count:1b},{id:\"kamenridercraft:gaimhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ブラッドザクロアームズ",
+			"text": "$(l:gaim/items/lockseeds#zakuro_lockseed)ザクロロックシード$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "アーマードライダーセイヴァー",
+			"text": "登場作品:$(li)鎧武外伝 仮面ライダーデューク (2015年Vシネマ発売)$(br2)$(l:gaim/devices/sengoku_driver#sengoku_driver_saver)戦極ドライバー(セイヴァー)$(/l)を装備することで変身可能。$(br2)このフォームはすべての戦極ドライバー使用者が変身できます。$(br2)ステータス効果:$(li)盲目$(li)移動速度上昇$(li)採掘速度上昇$(li)満腹度回復$(li)攻撃力上昇 III"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "golden",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:sengoku_driver_saver\",components:{custom_data:{slot_tex1:\"kamenridercraft:golden_ringo_lockseed\",slot_tex2:\"kamenridercraft:basic_saver_core\"}},Count:1b},{id:\"kamenridercraft:gaimlegs\",Count:1b},{id:\"kamenridercraft:gaimtroso\",Count:1b},{id:\"kamenridercraft:gaimhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ゴールデンアームズ",
+			"text": "$(l:gaim/items/lockseeds#golden_ringo_lockseed)金のリンゴロックシード$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "アーマードライダーセイヴァー",
+			"text": "登場作品:$(li)小説 仮面ライダー鎧武 (2016年小説刊行)$(br2)$(l:gaim/devices/sengoku_driver#sengoku_driver_saver)戦極ドライバー(セイヴァー)$(/l)を装備することで変身可能。$(br2)このフォームはすべての戦極ドライバー使用者が変身できます。$(br2)ステータス効果:$(li)移動速度上昇$(li)再生能力 II$(li)採掘速度上昇$(li)満腹度回復$(li)攻撃力上昇 III"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "darkness",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:sengoku_driver_saver\",components:{custom_data:{slot_tex1:\"kamenridercraft:black_ringo_lockseed\",slot_tex2:\"kamenridercraft:basic_saver_core\"}},Count:1b},{id:\"kamenridercraft:gaimlegs\",Count:1b},{id:\"kamenridercraft:gaimtroso\",Count:1b},{id:\"kamenridercraft:gaimhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ダークネスアームズ",
+			"text": "$(l:gaim/items/lockseeds#black_ringo_lockseed)黒のリンゴアームズ$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "アーマードライダーセイヴァー",
+			"text": "登場作品:$(li)小説 仮面ライダー鎧武 (2016年小説刊行)$(br2)$(l:gaim/devices/sengoku_driver#sengoku_driver_saver)戦極ドライバー(セイヴァー)$(/l)を装備することで変身可能。$(br2)このフォームはすべての戦極ドライバー使用者が変身できます。$(br2)ステータス効果:$(li)移動速度上昇 III$(li)再生能力 III$(li)採掘速度上昇 II$(li)満腹度回復$(li)攻撃力上昇 IV"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "maja",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:sengoku_driver_saver\",components:{custom_data:{slot_tex1:\"kamenridercraft:maja_lockseed\",slot_tex2:\"kamenridercraft:basic_saver_core\"}},Count:1b},{id:\"kamenridercraft:gaimlegs\",Count:1b},{id:\"kamenridercraft:gaimtroso\",Count:1b},{id:\"kamenridercraft:gaimhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "魔邪アームズ",
+			"text": "$(l:gaim/items/lockseeds#maja_lockseed)魔邪ロックシード$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "アーマードライダーセイヴァー",
+			"text": "登場作品:$(li)小説 仮面ライダー鎧武 (2016年小説刊行)$(br2)$(l:gaim/devices/sengoku_driver#sengoku_driver_saver)戦極ドライバー(セイヴァー)$(/l)を装備することで変身可能。$(br2)このフォームはすべての戦極ドライバー使用者が変身できます。$(br2)ステータス効果:$(li)移動速度上昇 II$(li)耐性 II$(li)採掘速度上昇 II$(li)満腹度回復$(li)攻撃力上昇 III"
+		}
+	]
+}

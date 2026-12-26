@@ -1,0 +1,21 @@
+{
+	"name": "仮面ライダーキルバス",
+	"icon": "kamenridercraft:build_driver_killbus",
+	"category": "kamenridercraft:build/riders",
+	"sortnum": 5,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:build_driver_killbus\",Count:1b},{id:\"kamenridercraft:buildlegs\",Count:1b},{id:\"kamenridercraft:buildtroso\",Count:1b},{id:\"kamenridercraft:buildhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": " ",
+			"text": ""
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーキルバス",
+			"text": "登場作品:$(li)ビルド NEW WORLD 仮面ライダークローズ (2019年Vシネマ発売)$(br2)$(l:build/devices/build_driver#build_driver_killbus)ビルドドライバー(キルバス)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 III$(li)耐性 II$(li)暗視$(li)採掘速度上昇 II$(li)跳躍力上昇 II$(li)攻撃力上昇 IV"
+		}
+	]
+}

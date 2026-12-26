@@ -1,0 +1,21 @@
+{
+	"name": "トリロバイトマギア",
+	"icon": "kamenridercraft:zero_one_logo",
+	"category": "kamenridercraft:zero_one/mobs",
+	"sortnum": 0,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"entity": "kamenridercraft:trilobite_magia",
+			"text": "登場作品:$(li)仮面ライダーゼロワン (2019年TV放送)$(br)体力: 30"
+		},
+		{
+			"type": "patchouli:text",
+			"text": "出現場所:平原、ヒマワリ平原、森林、暗い森$(br2)ドロップ品$(li)1-3 $(l:zero_one/items/hiden_metal)Hiden Metal(飛電メタル)$(/l)$(li)1 $(l:zero_one/items/blank_progrisekey)ブランクプログライズキー$(/l) (50%)$(li)1 $(l:zero_one/items/progrisekeys#rising_hopper_progrisekey)ライジングホッパープログライズキー$(/l) (3.7%)$(li)1 $(l:zero_one/items/progrisekeys#shooting_wolf_progrisekey)シューティングウルフプログライズキー$(/l) (3.7%)$(li)1 $(l:zero_one/items/progrisekeys#rushing_cheetah_progrisekey)ラッシングチータープログライズキー$(/l) (3.7%)$(li)1 $(l:zero_one/items/humagear_progrisekey)ブランクヒューマギアプログライズキー$(/l) (3.7%)$(br2)撃破時に出現するmobは次のページに記載"
+		},
+		{
+			"type": "patchouli:text",
+			"text": "撃破時に出現$(li)$(l:zero_one/mobs/magia)マギア$(/l) (3.3%)$(li)$(l:zero_one/mobs/jin)仮面ライダー迅$(/l) (3.3%)$(li)$(l:zero_one/mobs/giger)ギーガー$(/l) (3.3%)"
+		}
+	]
+}

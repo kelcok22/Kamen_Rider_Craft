@@ -1,0 +1,1483 @@
+{
+	"name": "フルボトル",
+	"icon": "kamenridercraft:rabbit_full_bottle",
+	"category": "kamenridercraft:build/items",
+	"sortnum": 5,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"anchor": "rabbit_full_bottle",
+			"text": "登場作品:$(li)仮面ライダービルド (2017年TV放送)$(br2)$(l:build/devices/build_driver#build_driver)ビルドドライバー(ビルド)$(/l)の作成に使用されます。$(br2)$(l:build/devices/build_driver#build_driver)ビルドドライバー(ビルド)$(/l)装備時に使用すると$(l:build/riders/build#rabbittank)ラビット$(/l)系フォームに変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:rabbit_full_bottle",
+			"text": "$(l:misc/blocks/machine_blocks#fullbottle_purifier)フルボトル浄化機$(/l)に$(l:build/items/smash_bottle)スマッシュボトル$(/l)を使用することで入手可能。$(br2)ドロップするmob:$(li)$(l:build/mobs/touto_guardian)ガーディアン(東都ver.)$(/l)$(li)$(l:build/mobs/needle_smash)ニードルスマッシュ$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "tank_full_bottle",
+			"title": "タンクフルボトル",
+			"text": "登場作品:$(li)仮面ライダービルド (2017年TV放送)$(br2)$(l:build/devices/build_driver#build_driver)ビルドドライバー(ビルド)$(/l)の作成に使用されます。$(br2)$(l:build/devices/build_driver#build_driver)ビルドドライバー(ビルド)$(/l)装備時に使用すると$(l:build/riders/build#rabbittank)タンク$(/l)系フォームに変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:tank_full_bottle",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#fullbottle_purifier)フルボトル浄化機$(/l)に$(l:build/items/smash_bottle)スマッシュボトル$(/l)を使用することで入手可能。$(br2)ドロップするmob:$(li)$(l:build/mobs/touto_guardian)ガーディアン(東都ver.)$(/l)$(li)$(l:build/mobs/needle_smash)ニードルスマッシュ$(/l)$(li)$(l:build/mobs/downfall_guardian)ガーディアン(ダウンフォールver.)$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "gorilla_full_bottle",
+			"title": "ゴリラフルボトル",
+			"text": "登場作品:$(li)仮面ライダービルド (2017年TV放送)$(br2)$(l:build/devices/build_driver#build_driver)ビルドドライバー(ビルド)$(/l)装備時に使用すると$(l:build/riders/build#gorillamond)ゴリラ$(/l)系フォームに変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:gorilla_full_bottle",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#fullbottle_purifier)フルボトル浄化機$(/l)に$(l:build/items/smash_bottle)スマッシュボトル$(/l)を使用することで入手可能。$(br2)ドロップするmob:$(li)$(l:build/mobs/touto_guardian)ガーディアン(東都ver.)$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "diamond_full_bottle",
+			"title": "ダイヤモンドフルボトル",
+			"text": "登場作品:$(li)仮面ライダービルド (2017年TV放送)$(br2)$(l:build/devices/build_driver#build_driver)ビルドドライバー(ビルド)$(/l)装備時に使用すると$(l:build/riders/build#gorillamond)ダイヤモンド$(/l)系フォームに変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:diamond_full_bottle",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#fullbottle_purifier)フルボトル浄化機$(/l)に$(l:build/items/smash_bottle)スマッシュボトル$(/l)を使用することで入手可能。$(br2)ドロップするmob:$(li)$(l:build/mobs/touto_guardian)ガーディアン(東都ver.)$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "taka_full_bottle",
+			"title": "タカフルボトル",
+			"text": "登場作品:$(li)仮面ライダービルド (2017年TV放送)$(br2)$(l:build/devices/build_driver#build_driver)ビルドドライバー(ビルド)$(/l)装備時に使用すると$(l:build/riders/build#hawkgatling)タカ$(/l)系フォームに変身できます。$(br2)$(l:build/devices/sclash_driver#sclash_driver)スクラッシュドライバー(クローズ)$(/l)装備時に使用すると$(l:build/riders/cross-z#taka)ソレスタルウィング付き$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:taka_full_bottle",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#fullbottle_purifier)フルボトル浄化機$(/l)に$(l:build/items/smash_bottle)スマッシュボトル$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "gatling_full_bottle",
+			"title": "ガトリングフルボトル",
+			"text": "登場作品:$(li)仮面ライダービルド (2017年TV放送)$(br2)$(l:build/devices/build_driver#build_driver)ビルドドライバー(ビルド)$(/l)装備時に使用すると$(l:build/riders/build#hawkgatling)ガトリング$(/l)系フォームに変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:gatling_full_bottle",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#fullbottle_purifier)フルボトル浄化機$(/l)に$(l:build/items/smash_bottle)スマッシュボトル$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "ninja_full_bottle",
+			"title": "忍者フルボトル",
+			"text": "登場作品:$(li)仮面ライダービルド (2017年TV放送)$(br2)$(l:build/devices/build_driver#build_driver)ビルドドライバー(ビルド)$(/l)装備時に使用すると$(l:build/riders/build#ninnincomic)ニンジャ$(/l)系フォームに変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:ninja_full_bottle",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#fullbottle_purifier)フルボトル浄化機$(/l)に$(l:build/items/smash_bottle)スマッシュボトル$(/l)を使用することで入手可能。$(br2)ドロップするmob:$(li)$(l:build/mobs/build)仮面ライダービルド(葛城忍ver)$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "comic_full_bottle",
+			"title": "コミックフルボトル",
+			"text": "登場作品:$(li)仮面ライダービルド (2017年TV放送)$(br2)$(l:build/devices/build_driver#build_driver)ビルドドライバー(ビルド)$(/l)装備時に使用すると$(l:build/riders/build#ninnincomic)コミック$(/l)系フォームに変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:comic_full_bottle",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#fullbottle_purifier)フルボトル浄化機$(/l)に$(l:build/items/smash_bottle)スマッシュボトル$(/l)を使用することで入手可能。$(br2)ドロップするmob:$(li)$(l:build/mobs/build)仮面ライダービルド(葛城忍ver)$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "panda_full_bottle",
+			"title": "パンダフルボトル",
+			"text": "登場作品:$(li)仮面ライダービルド (2017年TV放送)$(br2)$(l:build/devices/build_driver#build_driver)ビルドドライバー(ビルド)$(/l)装備時に使用すると$(l:build/riders/build#rocketpanda)パンダ$(/l)系フォームに変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:panda_full_bottle",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#fullbottle_purifier)フルボトル浄化機$(/l)に$(l:build/items/smash_bottle)スマッシュボトル$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "rocket_full_bottle",
+			"title": "ロケットフルボトル",
+			"text": "登場作品:$(li)仮面ライダービルド (2017年TV放送)$(br2)$(l:build/devices/build_driver#build_driver)ビルドドライバー(ビルド)$(/l)装備時に使用すると$(l:build/riders/build#rocketpanda)ロケット$(/l)系フォームに変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:rocket_full_bottle",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#fullbottle_purifier)フルボトル浄化機$(/l)に$(l:build/items/smash_bottle)スマッシュボトル$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "harinezumi_full_bottle",
+			"title": "ハリネズミフルボトル",
+			"text": "登場作品:$(li)仮面ライダービルド (2017年TV放送)$(br2)$(l:build/devices/build_driver#build_driver)ビルドドライバー(ビルド)$(/l)装備時に使用すると$(l:build/riders/build#firehedgehog)ハリネズミ$(/l)系フォームに変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:harinezumi_full_bottle",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#fullbottle_purifier)フルボトル浄化機$(/l)に$(l:build/items/smash_bottle)スマッシュボトル$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "shoubousha_full_bottle",
+			"title": "消防車フルボトル",
+			"text": "登場作品:$(li)仮面ライダービルド (2017年TV放送)$(br2)$(l:build/devices/build_driver#build_driver)ビルドドライバー(ビルド)$(/l)装備時に使用すると$(l:build/riders/build#firehedgehog)消防車$(/l)系フォームに変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:shoubousha_full_bottle",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#fullbottle_purifier)フルボトル浄化機$(/l)に$(l:build/items/smash_bottle)スマッシュボトル$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "lion_full_bottle",
+			"title": "ライオンフルボトル",
+			"text": "登場作品:$(li)仮面ライダービルド (2017年TV放送)$(br2)$(l:build/devices/build_driver#build_driver)ビルドドライバー(ビルド)$(/l)装備時に使用すると$(l:build/riders/build#lioncleaner)ライオン$(/l)系フォームに変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:lion_full_bottle",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#fullbottle_purifier)フルボトル浄化機$(/l)に$(l:build/items/smash_bottle)スマッシュボトル$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "soujiki_full_bottle",
+			"title": "掃除機フルボトル",
+			"text": "登場作品:$(li)仮面ライダービルド (2017年TV放送)$(br2)$(l:build/devices/build_driver#build_driver)ビルドドライバー(ビルド)$(/l)装備時に使用すると$(l:build/riders/build#lioncleaner)掃除機$(/l)系フォームに変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:soujiki_full_bottle",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#fullbottle_purifier)フルボトル浄化機$(/l)に$(l:build/items/smash_bottle)スマッシュボトル$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "dragon_full_bottle",
+			"title": "ドラゴンフルボトル",
+			"text": "登場作品:$(li)仮面ライダービルド (2017年TV放送)$(br2)$(l:build/devices/build_driver#build_driver_cross_z)ビルドドライバー(クローズ)$(/l)の作成に使用されます。$(br2)$(l:build/devices/build_driver#build_driver)ビルドドライバー(ビルド)$(/l)装備時に使用すると$(l:build/riders/build#keydragon)ドラゴン$(/l)系フォームに変身できます。$(br2)$(l:build/devices/build_driver#build_driver_cross_z)ビルドドライバー(クローズ)$(/l)装備時に使用すると$(l:build/riders/cross-z)基本フォーム$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:dragon_full_bottle",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#fullbottle_purifier)フルボトル浄化機$(/l)に$(l:build/items/smash_bottle)スマッシュボトル$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "lock_full_bottle",
+			"title": "ロックフルボトル",
+			"text": "登場作品:$(li)仮面ライダービルド (2017年TV放送)$(br2)$(l:build/devices/build_driver#build_driver)ビルドドライバー(ビルド)$(/l)装備時に使用すると$(l:build/riders/build#keydragon)ロック$(/l)系フォームに変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:lock_full_bottle",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#fullbottle_purifier)フルボトル浄化機$(/l)に$(l:build/items/smash_bottle)スマッシュボトル$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "kaizoku_full_bottle",
+			"title": "海賊フルボトル",
+			"text": "登場作品:$(li)仮面ライダービルド (2017年TV放送)$(br2)$(l:build/devices/build_driver#build_driver)ビルドドライバー(ビルド)$(/l)装備時に使用すると$(l:build/riders/build#kaizokuressya)海賊$(/l)系フォームに変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:kaizoku_full_bottle",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#fullbottle_purifier)フルボトル浄化機$(/l)に$(l:build/items/smash_bottle)スマッシュボトル$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "densha_full_bottle",
+			"title": "電車フルボトル",
+			"text": "登場作品:$(li)仮面ライダービルド (2017年TV放送)$(br2)$(l:build/devices/build_driver#build_driver)ビルドドライバー(ビルド)$(/l)装備時に使用すると$(l:build/riders/build#kaizokuressya)電車$(/l)系フォームに変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:densha_full_bottle",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#fullbottle_purifier)フルボトル浄化機$(/l)に$(l:build/items/smash_bottle)スマッシュボトル$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "octopus_full_bottle",
+			"title": "オクトパスルボトル",
+			"text": "登場作品:$(li)仮面ライダービルド (2017年TV放送)$(br2)$(l:build/devices/build_driver#build_driver)ビルドドライバー(ビルド)$(/l)装備時に使用すると$(l:build/riders/build#octopuslight)オクトパス$(/l)系フォームに変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:octopus_full_bottle",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#fullbottle_purifier)フルボトル浄化機$(/l)に$(l:build/items/smash_bottle)スマッシュボトル$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "light_full_bottle",
+			"title": "ライトフルボトル",
+			"text": "登場作品:$(li)仮面ライダービルド (2017年TV放送)$(br2)$(l:build/devices/build_driver#build_driver)ビルドドライバー(ビルド)$(/l)装備時に使用すると$(l:build/riders/build#octopuslight)ライト$(/l)系フォームに変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:light_full_bottle",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#fullbottle_purifier)フルボトル浄化機$(/l)に$(l:build/items/smash_bottle)スマッシュボトル$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "phoenix_full_bottle",
+			"title": "フェニックスフルボトル",
+			"text": "登場作品:$(li)仮面ライダービルド (2017年TV放送)$(br2)$(l:build/devices/build_driver#build_driver)ビルドドライバー(ビルド)$(/l)装備時に使用すると$(l:build/riders/build#phoenixrobo)フェニックス$(/l)系フォームに変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:phoenix_full_bottle",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#fullbottle_purifier)フルボトル浄化機$(/l)に$(l:build/items/smash_bottle)スマッシュボトル$(/l)を使用することで入手可能。$(br2)ドロップするmob:$(li)$(l:build/mobs/hokuto_guardian)ガーディアン(北都ver.)$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "robot_full_bottle",
+			"title": "ロボットフルボトル",
+			"text": "登場作品:$(li)仮面ライダービルド (2017年TV放送)$(br2)$(l:build/devices/build_driver#build_driver)ビルドドライバー(ビルド)$(/l)装備時に使用すると$(l:build/riders/build#phoenixrobo)ロボット$(/l)系フォームに変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:robot_full_bottle",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#fullbottle_purifier)フルボトル浄化機$(/l)に$(l:build/items/smash_bottle)スマッシュボトル$(/l)を使用することで入手可能。$(br2)ドロップするmob:$(li)$(l:build/mobs/hokuto_guardian)ガーディアン(北都ver.)$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "wolf_full_bottle",
+			"title": "ウルフフルボトル",
+			"text": "登場作品:$(li)仮面ライダービルド (2017年TV放送)$(br2)$(l:build/devices/build_driver#build_driver)ビルドドライバー(ビルド)$(/l)装備時に使用すると$(l:build/riders/build#smaphowolf)ウルフ$(/l)系フォームに変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:wolf_full_bottle",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#fullbottle_purifier)フルボトル浄化機$(/l)に$(l:build/items/smash_bottle)スマッシュボトル$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "smapho_full_bottle",
+			"title": "スマホフルボトル",
+			"text": "登場作品:$(li)仮面ライダービルド (2017年TV放送)$(br2)$(l:build/devices/build_driver#build_driver)ビルドドライバー(ビルド)$(/l)装備時に使用すると$(l:build/riders/build#wolfsmapho)スマホ$(/l)系フォームに変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:smapho_full_bottle",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#fullbottle_purifier)フルボトル浄化機$(/l)に$(l:build/items/smash_bottle)スマッシュボトル$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "unicorn_full_bottle",
+			"title": "ユニコーンフルボトル",
+			"text": "登場作品:$(li)仮面ライダーバトル ガンバライジング (2013年アーケード初登場)$(br2)$(l:build/devices/build_driver#build_driver)ビルドドライバー(ビルド)$(/l)装備時に使用すると$(l:build/riders/build#uniraser)ユニコーン$(/l)系フォームに変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:unicorn_full_bottle",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#fullbottle_purifier)フルボトル浄化機$(/l)に$(l:build/items/smash_bottle)スマッシュボトル$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "keshigomu_full_bottle",
+			"title": "消しゴムフルボトル",
+			"text": "登場作品:$(li)仮面ライダーバトル ガンバライジング (2013年アーケード初登場)$(br2)$(l:build/devices/build_driver#build_driver)ビルドドライバー(ビルド)$(/l)装備時に使用すると$(l:build/riders/build#uniraser)消しゴム$(/l)系フォームに変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:keshigomu_full_bottle",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#fullbottle_purifier)フルボトル浄化機$(/l)に$(l:build/items/smash_bottle)スマッシュボトル$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "rose_full_bottle",
+			"title": "ローズフルボトル",
+			"text": "登場作品:$(li)仮面ライダービルド (2017年TV放送)$(br2)$(l:build/devices/build_driver#build_driver)ビルドドライバー(ビルド)$(/l)装備時に使用すると$(l:build/riders/build#rosecopter)ローズ$(/l)系フォームに変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:rose_full_bottle",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#fullbottle_purifier)フルボトル浄化機$(/l)に$(l:build/items/smash_bottle)スマッシュボトル$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "helicopter_full_bottle",
+			"title": "ヘリコプターフルボトル",
+			"text": "登場作品:$(li)仮面ライダービルド (2017年TV放送)$(br2)$(l:build/devices/build_driver#build_driver)ビルドドライバー(ビルド)$(/l)装備時に使用すると$(l:build/riders/build#rosecopter)ヘリコプター$(/l)系フォームに変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:helicopter_full_bottle",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#fullbottle_purifier)フルボトル浄化機$(/l)に$(l:build/items/smash_bottle)スマッシュボトル$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "turtle_full_bottle",
+			"title": "タートルフルボトル",
+			"text": "登場作品:$(li)仮面ライダーバトル ガンバライジング (2013年アーケード初登場)$(br2)$(l:build/devices/build_driver#build_driver)ビルドドライバー(ビルド)$(/l)装備時に使用すると$(l:build/riders/build#turtlewatch)タートル$(/l)系フォームに変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:turtle_full_bottle",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#fullbottle_purifier)フルボトル浄化機$(/l)に$(l:build/items/smash_bottle)スマッシュボトル$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "watch_full_bottle",
+			"title": "ウォッチフルボトル",
+			"text": "登場作品:$(li)仮面ライダーバトル ガンバライジング (2013年アーケード初登場)$(br2)$(l:build/devices/build_driver#build_driver)ビルドドライバー(ビルド)$(/l)装備時に使用すると$(l:build/riders/build#turtlewatch)ウォッチ$(/l)系フォームに変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:watch_full_bottle",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#fullbottle_purifier)フルボトル浄化機$(/l)に$(l:build/items/smash_bottle)スマッシュボトル$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "kuma_full_bottle",
+			"title": "クマフルボトル",
+			"text": "登場作品:$(li)仮面ライダービルド 誕生！クマテレビ！！ VS仮面ライダーグリス (2017年OV発売)$(br2)$(l:build/devices/build_driver#build_driver)ビルドドライバー(ビルド)$(/l)装備時に使用すると$(l:build/riders/build#kumatv)クマ$(/l)系フォームに変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:kuma_full_bottle",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#fullbottle_purifier)フルボトル浄化機$(/l)に$(l:build/items/smash_bottle)スマッシュボトル$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "televi_full_bottle",
+			"title": "テレビフルボトル",
+			"text": "登場作品:$(li)仮面ライダービルド 誕生！クマテレビ！！ VS仮面ライダーグリス (2017年OV発売)$(br2)$(l:build/devices/build_driver#build_driver)ビルドドライバー(ビルド)$(/l)装備時に使用すると$(l:build/riders/build#kumatv)テレビ$(/l)系フォームに変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:televi_full_bottle",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#fullbottle_purifier)フルボトル浄化機$(/l)に$(l:build/items/smash_bottle)スマッシュボトル$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "kabutomushi_full_bottle",
+			"title": "カブトムシフルボトル",
+			"text": "登場作品:$(li)仮面ライダーバトル ガンバライジング (2013年アーケード初登場)$(br2)$(l:build/devices/build_driver#build_driver)ビルドドライバー(ビルド)$(/l)装備時に使用すると$(l:build/riders/build#beetlecamera)カブトムシ$(/l)系フォームに変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:kabutomushi_full_bottle",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#fullbottle_purifier)フルボトル浄化機$(/l)に$(l:build/items/smash_bottle)スマッシュボトル$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "camera_full_bottle",
+			"title": "カメラフルボトル",
+			"text": "登場作品:$(li)仮面ライダーバトル ガンバライジング (2013年アーケード初登場)$(br2)$(l:build/devices/build_driver#build_driver)ビルドドライバー(ビルド)$(/l)装備時に使用すると$(l:build/riders/build#beetlecamera)カメラ$(/l)系フォームに変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:camera_full_bottle",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#fullbottle_purifier)フルボトル浄化機$(/l)に$(l:build/items/smash_bottle)スマッシュボトル$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "spider_full_bottle",
+			"title": "スパイダーフルボトル",
+			"text": "登場作品:$(li)DXパンドラパネルブルー (2018年玩具収録)$(br2)$(l:build/devices/build_driver#build_driver)ビルドドライバー(ビルド)$(/l)装備時に使用すると$(l:build/riders/build#spidercooler)スパイダー$(/l)系フォームに変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:spider_full_bottle",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#fullbottle_purifier)フルボトル浄化機$(/l)に$(l:build/items/smash_bottle)スマッシュボトル$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "reizouko_full_bottle",
+			"title": "冷蔵庫フルボトル",
+			"text": "登場作品:$(li)DXパンドラパネルレッド (2018年玩具収録)$(br2)$(l:build/devices/build_driver#build_driver)ビルドドライバー(ビルド)$(/l)装備時に使用すると$(l:build/riders/build#spidercooler)冷蔵庫$(/l)系フォームに変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:reizouko_full_bottle",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#fullbottle_purifier)フルボトル浄化機$(/l)に$(l:build/items/smash_bottle)スマッシュボトル$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "dog_full_bottle",
+			"title": "ドッグフルボトル",
+			"text": "登場作品:$(li)仮面ライダーバトル ガンバライジング (2013年アーケード初登場)$(br2)$(l:build/devices/build_driver#build_driver)ビルドドライバー(ビルド)$(/l)装備時に使用すると$(l:build/riders/build#dogmic)ドッグ$(/l)系フォームに変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:dog_full_bottle",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#fullbottle_purifier)フルボトル浄化機$(/l)に$(l:build/items/smash_bottle)スマッシュボトル$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "mic_full_bottle",
+			"title": "マイクフルボトル",
+			"text": "登場作品:$(li)仮面ライダーバトル ガンバライジング (2013年アーケード初登場)$(br2)$(l:build/devices/build_driver#build_driver)ビルドドライバー(ビルド)$(/l)装備時に使用すると$(l:build/riders/build#dogmic)マイク$(/l)系フォームに変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:mic_full_bottle",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#fullbottle_purifier)フルボトル浄化機$(/l)に$(l:build/items/smash_bottle)スマッシュボトル$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "santa_claus_full_bottle",
+			"title": "サンタクロースフルボトル",
+			"text": "登場作品:$(li)仮面ライダーバトル ガンバライジング (2013年アーケード初登場)$(br2)$(l:build/devices/build_driver#build_driver)ビルドドライバー(ビルド)$(/l)装備時に使用すると$(l:build/riders/build#merrychristmas)サンタクロース$(/l)系フォームに変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:santa_claus_full_bottle",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#fullbottle_purifier)フルボトル浄化機$(/l)に$(l:build/items/smash_bottle)スマッシュボトル$(/l)を使用することで入手可能。$(br2)$(l:misc/items/gift)プレゼント$(/l)を開封することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "cake_full_bottle",
+			"title": "ケーキフルボトル",
+			"text": "登場作品:$(li)仮面ライダーバトル ガンバライジング (2013年アーケード初登場)$(br2)$(l:build/devices/build_driver#build_driver)ビルドドライバー(ビルド)$(/l)装備時に使用すると$(l:build/riders/build#merrychristmas)ケーキ$(/l)系フォームに変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:cake_full_bottle",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#fullbottle_purifier)フルボトル浄化機$(/l)に$(l:build/items/smash_bottle)スマッシュボトル$(/l)を使用することで入手可能。$(br2)$(l:misc/items/gift)プレゼント$(/l)を開封することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "tora_full_bottle",
+			"title": "トラフルボトル",
+			"text": "登場作品:$(li)仮面ライダービルド (2017年TV放送)$(br2)$(l:build/devices/build_driver#build_driver)ビルドドライバー(ビルド)$(/l)装備時に使用すると$(l:build/riders/build#toraufo)トラ$(/l)系フォームに変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:tora_full_bottle",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#fullbottle_purifier)フルボトル浄化機$(/l)に$(l:build/items/smash_bottle)スマッシュボトル$(/l)を使用することで入手可能。$(br2)ドロップするmob:$(li)$(l:build/mobs/seito_guardian)ガーディアン(西都ver.)$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "ufo_full_bottle",
+			"title": "UFOフルボトル",
+			"text": "登場作品:$(li)仮面ライダービルド (2017年TV放送)$(br2)$(l:build/devices/build_driver#build_driver)ビルドドライバー(ビルド)$(/l)装備時に使用すると$(l:build/riders/build#toraufo)UFO$(/l)系フォームに変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:ufo_full_bottle",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#fullbottle_purifier)フルボトル浄化機$(/l)に$(l:build/items/smash_bottle)スマッシュボトル$(/l)を使用することで入手可能。$(br2)ドロップするmob:$(li)$(l:build/mobs/seito_guardian)ガーディアン(西都ver.)$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "kujira_full_bottle",
+			"title": "クジラフルボトル",
+			"text": "登場作品:$(li)仮面ライダービルド (2017年TV放送)$(br2)$(l:build/devices/build_driver#build_driver)ビルドドライバー(ビルド)$(/l)装備時に使用すると$(l:build/riders/build#kujirajet)クジラ$(/l)系フォームに変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:kujira_full_bottle",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#fullbottle_purifier)フルボトル浄化機$(/l)に$(l:build/items/smash_bottle)スマッシュボトル$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "jet_full_bottle",
+			"title": "ジェットフルボトル",
+			"text": "登場作品:$(li)仮面ライダービルド (2017年TV放送)$(br2)$(l:build/devices/build_driver#build_driver)ビルドドライバー(ビルド)$(/l)装備時に使用すると$(l:build/riders/build#kujirajet)ジェット$(/l)系フォームに変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:jet_full_bottle",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#fullbottle_purifier)フルボトル浄化機$(/l)に$(l:build/items/smash_bottle)スマッシュボトル$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "shika_full_bottle",
+			"title": "シカフルボトル",
+			"text": "登場作品:$(li)仮面ライダーバトル ガンバライジング (2013年アーケード初登場)$(br2)$(l:build/devices/build_driver#build_driver)ビルドドライバー(ビルド)$(/l)装備時に使用すると$(l:build/riders/build#shikamid)シカ$(/l)系フォームに変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:shika_full_bottle",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#fullbottle_purifier)フルボトル浄化機$(/l)に$(l:build/items/smash_bottle)スマッシュボトル$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "pyramid_full_bottle",
+			"title": "ピラミッドフルボトル",
+			"text": "登場作品:$(li)仮面ライダーバトル ガンバライジング (2013年アーケード初登場)$(br2)$(l:build/devices/build_driver#build_driver)ビルドドライバー(ビルド)$(/l)装備時に使用すると$(l:build/riders/build#shikamid)ピラミッド$(/l)系フォームに変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:pyramid_full_bottle",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#fullbottle_purifier)フルボトル浄化機$(/l)に$(l:build/items/smash_bottle)スマッシュボトル$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "kirin_full_bottle",
+			"title": "キリンフルボトル",
+			"text": "登場作品:$(li)仮面ライダービルド (2017年TV放送)$(br2)$(l:build/devices/build_driver#build_driver)ビルドドライバー(ビルド)$(/l)装備時に使用すると$(l:build/riders/build#kirincyclone)キリン$(/l)系フォームに変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:kirin_full_bottle",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#fullbottle_purifier)フルボトル浄化機$(/l)に$(l:build/items/smash_bottle)スマッシュボトル$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "senpuuki_full_bottle",
+			"title": "扇風機フルボトル",
+			"text": "登場作品:$(li)仮面ライダービルド (2017年TV放送)$(br2)$(l:build/devices/build_driver#build_driver)ビルドドライバー(ビルド)$(/l)装備時に使用すると$(l:build/riders/build#kirincyclone)扇風機$(/l)系フォームに変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:senpuuki_full_bottle",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#fullbottle_purifier)フルボトル浄化機$(/l)に$(l:build/items/smash_bottle)スマッシュボトル$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "penguin_full_bottle",
+			"title": "ペンギンフルボトル",
+			"text": "登場作品:$(li)仮面ライダーバトル ガンバライジング (2013年アーケード初登場)$(br2)$(l:build/devices/build_driver#build_driver)ビルドドライバー(ビルド)$(/l)装備時に使用すると$(l:build/riders/build#penguinskater)ペンギン$(/l)系フォームに変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:penguin_full_bottle",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#fullbottle_purifier)フルボトル浄化機$(/l)に$(l:build/items/smash_bottle)スマッシュボトル$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "skebo_full_bottle",
+			"title": "スケボーフルボトル",
+			"text": "登場作品:$(li)仮面ライダーバトル ガンバライジング (2013年アーケード初登場)$(br2)$(l:build/devices/build_driver#build_driver)ビルドドライバー(ビルド)$(/l)装備時に使用すると$(l:build/riders/build#penguinskater)スケボー$(/l)系フォームに変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:skebo_full_bottle",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#fullbottle_purifier)フルボトル浄化機$(/l)に$(l:build/items/smash_bottle)スマッシュボトル$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "same_full_bottle",
+			"title": "サメフルボトル",
+			"text": "登場作品:$(li)仮面ライダービルド 〜ハザードレベルを上げる7つのベストマッチ〜 (2018年配信開始)$(br2)$(l:build/devices/build_driver#build_driver)ビルドドライバー(ビルド)$(/l)装備時に使用すると$(l:build/riders/build#samebike)サメ$(/l)系フォームに変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:same_full_bottle",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#fullbottle_purifier)フルボトル浄化機$(/l)に$(l:build/items/smash_bottle)スマッシュボトル$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "bike_full_bottle",
+			"title": "バイクフルボトル",
+			"text": "登場作品:$(li)仮面ライダービルド 〜ハザードレベルを上げる7つのベストマッチ〜 (2018年配信開始)$(br2)$(l:build/devices/build_driver#build_driver)ビルドドライバー(ビルド)$(/l)装備時に使用すると$(l:build/riders/build#samebike)バイク$(/l)系フォームに変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:bike_full_bottle",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#fullbottle_purifier)フルボトル浄化機$(/l)に$(l:build/items/smash_bottle)スマッシュボトル$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "hachi_full_bottle",
+			"title": "ハチフルボトル",
+			"text": "登場作品:$(li)DXハチマリンフルボトルセット (2018年玩具収録)$(br2)$(l:build/devices/build_driver#build_driver)ビルドドライバー(ビルド)$(/l)装備時に使用すると$(l:build/riders/build#hachimarine)ハチ$(/l)系フォームに変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:hachi_full_bottle",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#fullbottle_purifier)フルボトル浄化機$(/l)に$(l:build/items/smash_bottle)スマッシュボトル$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "sensuikan_full_bottle",
+			"title": "潜水艦フルボトル",
+			"text": "登場作品:$(li)DXハチマリンフルボトルセット (2018年玩具収録)$(br2)$(l:build/devices/build_driver#build_driver)ビルドドライバー(ビルド)$(/l)装備時に使用すると$(l:build/riders/build#hachimarine)潜水艦$(/l)系フォームに変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:sensuikan_full_bottle",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#fullbottle_purifier)フルボトル浄化機$(/l)に$(l:build/items/smash_bottle)スマッシュボトル$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "sai_full_bottle",
+			"title": "サイフルボトル",
+			"text": "登場作品:$(li)DXサイドライヤーフルボトルセット (2018年玩具収録)$(br2)$(l:build/devices/build_driver#build_driver)ビルドドライバー(ビルド)$(/l)装備時に使用すると$(l:build/riders/build#saidryer)サイ$(/l)系フォームに変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:sai_full_bottle",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#fullbottle_purifier)フルボトル浄化機$(/l)に$(l:build/items/smash_bottle)スマッシュボトル$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "dryer_full_bottle",
+			"title": "ドライヤーフルボトル",
+			"text": "登場作品:$(li)DXサイドライヤーフルボトルセット (2018年玩具収録)$(br2)$(l:build/devices/build_driver#build_driver)ビルドドライバー(ビルド)$(/l)装備時に使用すると$(l:build/riders/build#saidryer)ドライヤー$(/l)系フォームに変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:dryer_full_bottle",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#fullbottle_purifier)フルボトル浄化機$(/l)に$(l:build/items/smash_bottle)スマッシュボトル$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "bat_full_bottle",
+			"title": "バットフルボトル",
+			"text": "登場作品:$(li)DXバットエンジンフルボトルセット (2018年玩具収録)$(br2)$(l:build/devices/evol_driver#evol_driver_mad_rogue)エボルドライバー(マッドローグ)$(/l)の作成に使用されます。$(br2)$(l:build/devices/build_driver#build_driver)ビルドドライバー(ビルド)$(/l)装備時に使用すると$(l:build/riders/build#batengine)バット$(/l)系フォームに変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:bat_full_bottle",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#fullbottle_purifier)フルボトル浄化機$(/l)に$(l:build/items/smash_bottle)スマッシュボトル$(/l)を使用することで入手可能。$(br2)ドロップするmob:$(li)$(l:build/mobs/mad_rogue)仮面ライダーマッドローグ$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "engine_full_bottle",
+			"title": "エンジンフルボトル",
+			"text": "登場作品:$(li)DXバットエンジンフルボトルセット (2018年玩具収録)$(br2)$(l:build/devices/evol_driver#evol_driver_mad_rogue)エボルドライバー(マッドローグ)$(/l)の作成に使用されます。$(br2)$(l:build/devices/build_driver#build_driver)ビルドドライバー(ビルド)$(/l)装備時に使用すると$(l:build/riders/build#batengine)エンジン$(/l)系フォームに変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:engine_full_bottle",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#fullbottle_purifier)フルボトル浄化機$(/l)に$(l:build/items/smash_bottle)スマッシュボトル$(/l)を使用することで入手可能。$(br2)ドロップするmob:$(li)$(l:build/mobs/mad_rogue)仮面ライダーマッドローグ$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "obake_full_bottle",
+			"title": "おばけフルボトル",
+			"text": "登場作品:$(li)仮面ライダービルドコラボUT (2018年アパレルキャンペーン)$(br2)$(l:build/devices/build_driver#build_driver)ビルドドライバー(ビルド)$(/l)装備時に使用すると$(l:build/riders/build#magghost)おばけ$(/l)系フォームに変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:obake_full_bottle",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#fullbottle_purifier)フルボトル浄化機$(/l)に$(l:build/items/smash_bottle)スマッシュボトル$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "magnet_full_bottle",
+			"title": "マグネットフルボトル",
+			"text": "登場作品:$(li)仮面ライダービルドコラボUT (2018年アパレルキャンペーン)$(br2)$(l:build/devices/build_driver#build_driver)ビルドドライバー(ビルド)$(/l)装備時に使用すると$(l:build/riders/build#goldscorpion)マグネット$(/l)系フォームに変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:magnet_full_bottle",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#fullbottle_purifier)フルボトル浄化機$(/l)に$(l:build/items/smash_bottle)スマッシュボトル$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "scorpion_full_bottle",
+			"title": "スコーピオンフルボトル",
+			"text": "登場作品:$(li)DXゴールドスコーピオンフルボトルセット(※未発売) (2018年玩具収録)$(br2)$(l:build/devices/build_driver#build_driver)ビルドドライバー(ビルド)$(/l)装備時に使用すると$(l:build/riders/build#goldscorpion)スコーピオン$(/l)系フォームに変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:scorpion_full_bottle",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#fullbottle_purifier)フルボトル浄化機$(/l)に$(l:build/items/smash_bottle)スマッシュボトル$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "gold_full_bottle",
+			"title": "ゴールドフルボトル",
+			"text": "登場作品:$(li)DXゴールドスコーピオンフルボトルセット(※未発売) (2018年玩具収録)$(br2)$(l:build/devices/build_driver#build_driver)ビルドドライバー(ビルド)$(/l)装備時に使用すると$(l:build/riders/build#goldscorpion)ゴールド$(/l)系フォームに変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:gold_full_bottle",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#fullbottle_purifier)フルボトル浄化機$(/l)に$(l:build/items/smash_bottle)スマッシュボトル$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "rabbittank_sparkling_full_bottle",
+			"title": "ラビットタンクスパークリングフルボトル",
+			"text": "登場作品:$(li)仮面ライダービルド (2017年TV放送)$(br2)$(l:build/devices/build_driver#build_driver)ビルドドライバー(ビルド)$(/l)装備時に使用すると$(l:build/riders/build#sparkling)ラビットタンクスパークリング$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:build/rabbittank_sparkling_full_bottle"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "low_rabbit_full_bottle",
+			"title": "ローラビットフルボトル",
+			"text": "登場作品:$(li)仮面ライダービルド (2017年TV放送)$(br2)$(l:build/items/fullbottles#fullfull_rabbit_tank_bottle)フルフルラビットタンクボトル$(/l)の作成に使用されます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:low_rabbit_full_bottle",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#fullbottle_purifier)フルボトル浄化機$(/l)に$(l:build/items/golden_bangle)金色のバングル$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "fullfull_rabbit_tank_bottle",
+			"title": "フルフルラビットタンクボトル",
+			"text": "登場作品:$(li)仮面ライダービルド (2017年TV放送)$(br2)$(l:build/devices/build_driver#build_driver)ビルドドライバー(ビルド)$(/l)装備時に使用すると$(l:build/riders/build#rabbitrabbit)ラビットラビット$(/l)または$(l:build/riders/build#tanktank)タンクタンク$(/l)フォームに変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:build/fullfull_rabbit_tank_bottle"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "unfinished_genius_full_bottle",
+			"title": "未完成のジーニアスフルボトル",
+			"text": "登場作品:$(li)仮面ライダービルド (2017年TV放送)$(br2)$(l:build/items/fullbottles#genius_full_bottle)ジーニアスフルボトル$(/l)の作成に使用されます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:unfinished_genius_full_bottle",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:build/mobs/build)仮面ライダービルド(葛城忍ver)$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "genius_full_bottle",
+			"title": "ジーニアスフルボトル",
+			"text": "登場作品:$(li)仮面ライダービルド (2017年TV放送)$(br2)$(l:build/devices/build_driver#build_driver)ビルドドライバー(ビルド)$(/l)装備時に使用すると$(l:build/riders/build#genius)ジーニアス$(/l)フォームに変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:build/genius_full_bottle"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "gold_rabbit_full_bottle",
+			"title": "ゴールドラビットフルボトル",
+			"text": "登場作品:$(li)仮面ライダービルド (2017年TV放送)$(br2)$(l:build/devices/build_driver#build_driver)ビルドドライバー(ビルド)$(/l)装備時に使用すると$(l:build/riders/build#rabbitdragon)ゴールドラビット$(/l)系フォームに変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:gold_rabbit_full_bottle",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:build/mobs/evol)仮面ライダーエボル$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "silver_dragon_full_bottle",
+			"title": "シルバードラゴンフルボトル",
+			"text": "登場作品:$(li)仮面ライダービルド (2017年TV放送)$(br2)$(l:build/devices/build_driver#build_driver)ビルドドライバー(ビルド)$(/l)装備時に使用すると$(l:build/riders/build#rabbitdragon)シルバードラゴン$(/l)系フォームに変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:silver_dragon_full_bottle",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:build/mobs/evol)仮面ライダーエボル$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "momotaros_full_bottle",
+			"title": "モモタロスフルボトル",
+			"text": "登場作品:$(li)仮面ライダーバトル ガンバライジング (2013年アーケード初登場)$(br2)$(l:build/devices/build_driver#build_driver)ビルドドライバー(ビルド)$(/l)装備時に使用すると$(l:build/riders/build#den_o)モモタロス$(/l)系フォームに変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:momotaros_full_bottle",
+			"title": " ",
+			"text": "サバイバルでの入手は現時点で不可能です。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "rider_card_full_bottle",
+			"title": "ライダーカードフルボトル",
+			"text": "登場作品:$(li)仮面ライダーバトル ガンバライジング (2013年アーケード初登場)$(br2)$(l:build/devices/build_driver#build_driver)ビルドドライバー(ビルド)$(/l)装備時に使用すると$(l:build/riders/build#decade)ライダーカード$(/l)系フォームに変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:rider_card_full_bottle",
+			"title": " ",
+			"text": "サバイバルでの入手は現時点で不可能です。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "tantei_full_bottle",
+			"title": "探偵フルボトル",
+			"text": "登場作品:$(li)仮面ライダーバトル ガンバライジング (2013年アーケード初登場)$(br2)$(l:build/devices/build_driver#build_driver)ビルドドライバー(ビルド)$(/l)装備時に使用すると$(l:build/riders/build#double)探偵$(/l)系フォームに変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:tantei_full_bottle",
+			"title": " ",
+			"text": "サバイバルでの入手は現時点で不可能です。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "usb_memory_full_bottle",
+			"title": "USBメモリフルボトル",
+			"text": "登場作品:$(li)仮面ライダーバトル ガンバライジング (2013年アーケード初登場)$(br2)$(l:build/devices/build_driver#build_driver)ビルドドライバー(ビルド)$(/l)装備時に使用すると$(l:build/riders/build#double)USBメモリ$(/l)系フォームに変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:usb_memory_full_bottle",
+			"title": " ",
+			"text": "サバイバルでの入手は現時点で不可能です。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "medal_full_bottle",
+			"title": "メダルフルボトル",
+			"text": "登場作品:$(li)仮面ライダーバトル ガンバライジング (2013年アーケード初登場)$(br2)$(l:build/devices/build_driver#build_driver)ビルドドライバー(ビルド)$(/l)装備時に使用すると$(l:build/riders/build#ooo)メダル$(/l)系フォームに変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:medal_full_bottle",
+			"title": " ",
+			"text": "サバイバルでの入手は現時点で不可能です。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "yuujou_full_bottle",
+			"title": "友情フルボトル",
+			"text": "登場作品:$(li)仮面ライダーバトル ガンバライジング (2013年アーケード初登場)$(br2)$(l:build/devices/build_driver#build_driver)ビルドドライバー(ビルド)$(/l)装備時に使用すると$(l:build/riders/build#fourze)友情$(/l)系フォームに変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:yuujou_full_bottle",
+			"title": " ",
+			"text": "サバイバルでの入手は現時点で不可能です。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "mahoutsukai_full_bottle",
+			"title": "魔法使いフルボトル",
+			"text": "登場作品:$(li)仮面ライダーバトル ガンバライジング (2013年アーケード初登場)$(br2)$(l:build/devices/build_driver#build_driver)ビルドドライバー(ビルド)$(/l)装備時に使用すると$(l:build/riders/build#wizard)魔法使い$(/l)系フォームに変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:mahoutsukai_full_bottle",
+			"title": " ",
+			"text": "サバイバルでの入手は現時点で不可能です。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "orange_full_bottle",
+			"title": "オレンジフルボトル",
+			"text": "登場作品:$(li)仮面ライダーバトル ガンバライジング (2013年アーケード初登場)$(br2)$(l:build/devices/build_driver#build_driver)ビルドドライバー(ビルド)$(/l)装備時に使用すると$(l:build/riders/build#gaim)オレンジ$(/l)系フォームに変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:orange_full_bottle",
+			"title": " ",
+			"text": "サバイバルでの入手は現時点で不可能です。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "parka_full_bottle",
+			"title": "パーカーフルボトル",
+			"text": "登場作品:$(li)仮面ライダーバトル ガンバライジング (2013年アーケード初登場)$(br2)$(l:build/devices/build_driver#build_driver)ビルドドライバー(ビルド)$(/l)装備時に使用すると$(l:build/riders/build#ghost)パーカー$(/l)系フォームに変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:parka_full_bottle",
+			"title": " ",
+			"text": "サバイバルでの入手は現時点で不可能です。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "doctor_full_bottle",
+			"title": "ドクターフルボトル",
+			"text": "登場作品:$(li)仮面ライダー平成ジェネレーションズ FINAL ビルド&エグゼイドwithレジェンドライダー (2017年劇場公開)$(br2)$(l:build/devices/build_driver#build_driver)ビルドドライバー(ビルド)$(/l)装備時に使用すると$(l:build/riders/build#ex_aid)ドクター$(/l)系フォームに変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:doctor_full_bottle",
+			"title": " ",
+			"text": "サバイバルでの入手は現時点で不可能です。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "game_full_bottle",
+			"title": "ゲームフルボトル",
+			"text": "登場作品:$(li)仮面ライダー平成ジェネレーションズ FINAL ビルド&エグゼイドwithレジェンドライダー (2017年劇場公開)$(br2)$(l:build/devices/build_driver#build_driver)ビルドドライバー(ビルド)$(/l)装備時に使用すると$(l:build/riders/build#ex_aid)ゲーム$(/l)系フォームに変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:game_full_bottle",
+			"title": " ",
+			"text": "サバイバルでの入手は現時点で不可能です。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "dragon_magma_full_bottle",
+			"title": "ドラゴンマグマフルボトル",
+			"text": "登場作品:$(li)仮面ライダービルド (2017年TV放送)$(br2)$(l:build/devices/build_driver#build_driver_cross_z)ビルドドライバー(クローズ)$(/l)装備時に使用すると$(l:build/riders/cross-z#magma)クローズマグマ$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:smelting",
+			"title": " ",
+			"recipe": "kamenridercraft:build/dragon_magma_full_bottle"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "muscle_galaxy_full_bottle",
+			"title": "マッスルギャラクシーフルボトル",
+			"text": "登場作品:$(li)ビルド NEW WORLD 仮面ライダークローズ (2019年Vシネマ発売)$(br2)$(l:build/devices/build_driver#build_driver_cross_z)ビルドドライバー(クローズ)$(/l)装備時に使用すると$(l:build/riders/cross-z#cross_zevol)クローズエボル$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:build/muscle_galaxy_full_bottle"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "north_blizzard_full_bottle",
+			"title": "ノースブリザードフルボトル",
+			"text": "登場作品:$(li)仮面ライダービルド (2017年TV放送)$(br2)$(l:build/devices/build_driver#build_driver_grease)ビルドドライバー(グリス)$(/l)の作成に使用されます。$(br2)$(l:build/devices/build_driver#build_driver_grease)ビルドドライバー(グリス)$(/l)装備時に使用すると$(l:build/riders/grease#blizzard)グリスブリザード$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:build/north_blizzard_full_bottle"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "grease_full_bottle",
+			"title": "グリスフルボトル",
+			"text": "登場作品:$(li)ビルド NEW WORLD 仮面ライダーグリス (2019年Vシネマ発売)$(br2)$(l:build/devices/build_driver#build_driver_grease)ビルドドライバー(グリス)$(/l)装備時に使用すると$(l:build/riders/grease#perfect)パーフェクトキングダム$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:build/grease_full_bottle"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "crocodile_crack_full_bottle",
+			"title": "クロコダイルクラックフルボトル",
+			"text": "登場作品:$(li)仮面ライダービルド (2017年TV放送)$(br2)$(l:build/devices/sclash_driver#sclash_driver_rogue)スクラッシュドライバー(ローグ)$(/l)の作成に使用されます。$(br2)$(l:build/devices/sclash_driver#sclash_driver_rogue)スクラッシュドライバー(ローグ)$(/l)装備時に使用すると$(l:build/riders/rogue#rogue)基本フォーム$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:crocodile_crack_full_bottle",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#fullbottle_solidifier)フルボトル浄化機$(/l)に$(l:build/items/fullbottles#lost_bat_full_bottle)バットフルボトル(ロスト)$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "prime_rogue_full_bottle",
+			"title": "プライムローグフルボトル",
+			"text": "登場作品:$(li)仮面ライダープライムローグ (2018年OV発売)$(br2)$(l:build/devices/build_driver#build_driver_rogue)ビルドドライバー(ローグ)$(/l)の作成に使用されます。$(br2)$(l:build/devices/build_driver#build_driver_rogue)ビルドドライバー(ローグ)$(/l)装備時に使用すると$(l:build/riders/rogue#prime)プライムローグ$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:build/prime_rogue_full_bottle"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "evol_x_full_bottle",
+			"title": "エボルXフルボトル",
+			"text": "登場作品:$(li)仮面ライダーアウトサイダーズ (2022年配信開始)$(br2)$(l:build/devices/evol_driver#evol_driver)エボルドライバー$(/l)装備時に使用すると$(l:build/riders/evol#x)エボルX$(/l)に変身できます。"
+		},
+      {
+        "type": "patchouli:crafting",
+        "title": " ",
+        "recipe": "kamenridercraft:build/evol_x_full_bottle"
+      },
+		{
+			"type": "patchouli:text",
+			"anchor": "killbus_spider_full_bottle",
+			"title": "キルバスパイダーフルボトル",
+			"text": "登場作品:$(li)ビルド NEW WORLD 仮面ライダークローズ (2019年Vシネマ発売)$(br2)$(l:build/devices/build_driver#build_driver_killbus)ビルドドライバー(キルバス)$(/l)の作成に使用されます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:killbus_spider_full_bottle",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:build/mobs/killbus)仮面ライダーキルバス$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "metal_tank_tank_full_bottle",
+			"title": "メタルタンクタンクフルボトル",
+			"text": "登場作品:$(li)ビルド NEW WORLD 仮面ライダーグリス (2019年Vシネマ発売)$(br2)$(l:build/devices/build_driver#build_driver_metal)ビルドドライバー(メタルビルド)$(/l)と$(l:build/devices/build_driver#build_driver_phantom)ビルドドライバー(ファントムビルド)$(/l)の作成に使用されます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:metal_tank_tank_full_bottle",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:build/mobs/phantom_crusher)ファントムクラッシャー$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "metal_full_bottle",
+			"title": "メタルフルボトル",
+			"text": "登場作品:$(li)ビルド NEW WORLD 仮面ライダーグリス (2019年Vシネマ発売)$(br2)$(l:build/devices/build_driver#build_driver_phantom)ビルドドライバー(ファントムビルド)$(/l)の作成に使用されます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:metal_full_bottle",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:build/mobs/phantom_crusher)ファントムクラッシャー$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "lost_bat_full_bottle",
+			"title": "バットフルボトル(ロスト)",
+			"text": "登場作品:$(li)仮面ライダービルド (2017年TV放送)$(br2)$(l:build/arsenal/transteam_gun)トランスチームガン$(/l)の作成に使用されます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:lost_bat_full_bottle",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:build/mobs/night_rogue)ナイトローグ$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "lost_cobra_full_bottle",
+			"title": "コブラフルボトル",
+			"text": "登場作品:$(li)仮面ライダービルド (2017年TV放送)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:lost_cobra_full_bottle",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:build/mobs/blood_stalk)ブラッドスターク$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "black_lost_cobra_full_bottle",
+			"title": "コブラロストフルボトル",
+			"text": "登場作品:$(li)仮面ライダービルド (2017年TV放送)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:black_lost_cobra_full_bottle",
+			"title": " ",
+			"text": "$(l:build/structures/pandora_tower)パンドラタワー$(/l)内部の試練のスポナーから入手できます。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "black_lost_bat_full_bottle",
+			"title": "バットロストフルボトル",
+			"text": "登場作品:$(li)仮面ライダービルド (2017年TV放送)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:black_lost_bat_full_bottle",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:build/mobs/hard_guardian)ハードガーディアン$(/l)$(li)$(l:build/mobs/mad_rogue)仮面ライダーマッドローグ$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "black_lost_cd_full_bottle",
+			"title": "CDロストフルボトル",
+			"text": "登場作品:$(li)仮面ライダービルド (2017年TV放送)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:black_lost_cd_full_bottle",
+			"title": " ",
+			"text": "$(l:build/structures/pandora_tower)パンドラタワー$(/l)内部の試練のスポナーから入手できます。$(br2)ドロップするmob:$(li)$(l:build/mobs/hard_guardian)ハードガーディアン$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "black_lost_castle_full_bottle",
+			"title": "キャッスルロストフルボトル",
+			"text": "登場作品:$(li)仮面ライダービルド (2017年TV放送)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:black_lost_castle_full_bottle",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:build/mobs/hard_guardian)ハードガーディアン$(/l)$(li)$(l:build/mobs/castle_lost_smash)キャッスルロストスマッシュ$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "black_lost_kuwagata_full_bottle",
+			"title": "クワガタロストフルボトル",
+			"text": "登場作品:$(li)仮面ライダービルド (2017年TV放送)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:black_lost_kuwagata_full_bottle",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:build/mobs/hard_guardian)ハードガーディアン$(/l)$(li)$(l:build/mobs/stag_lost_smash)スタッグロストスマッシュ$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "black_lost_fukurou_full_bottle",
+			"title": "フクロウロストフルボトル",
+			"text": "登場作品:$(li)仮面ライダービルド (2017年TV放送)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:black_lost_fukurou_full_bottle",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:build/mobs/hard_guardian)ハードガーディアン$(/l)$(li)$(l:build/mobs/owl_lost_smash)フクロウロストスマッシュ$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "black_lost_shimauma_full_bottle",
+			"title": "シマウマロストフルボトル",
+			"text": "登場作品:$(li)仮面ライダービルド (2017年TV放送)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:black_lost_shimauma_full_bottle",
+			"title": " ",
+			"text": "$(l:build/structures/pandora_tower)パンドラタワー$(/l)内部の試練のスポナーから入手できます。$(br2)ドロップするmob:$(li)$(l:build/mobs/hard_guardian)ハードガーディアン$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "black_lost_spanner_full_bottle",
+			"title": "スパナロストフルボトル",
+			"text": "登場作品:$(li)仮面ライダービルド (2017年TV放送)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:black_lost_spanner_full_bottle",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:build/mobs/hard_guardian)ハードガーディアン$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "black_lost_hammer_full_bottle",
+			"title": "ハンマーロストフルボトル",
+			"text": "登場作品:$(li)仮面ライダービルド (2017年TV放送)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:black_lost_hammer_full_bottle",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:build/mobs/hard_guardian)ハードガーディアン$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "black_lost_hasami_full_bottle",
+			"title": "ハサミロストフルボトル",
+			"text": "登場作品:$(li)仮面ライダービルド (2017年TV放送)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:black_lost_hasami_full_bottle",
+			"title": " ",
+			"text": "$(l:build/structures/pandora_tower)パンドラタワー$(/l)内部の試練のスポナーから入手できます。$(br2)ドロップするmob:$(li)$(l:build/mobs/hard_guardian)ハードガーディアン$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "lost_castle_full_bottle",
+			"title": "キャッスルフルボトル",
+			"text": "登場作品:$(li)ビルド NEW WORLD 仮面ライダーグリス (2019年Vシネマ発売)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:lost_castle_full_bottle",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:build/mobs/grease)仮面ライダーグリス$(/l)$(li)$(l:build/mobs/castle_lost_smash)キャッスルロストスマッシュ$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "lost_kuwagata_full_bottle",
+			"title": "クワガタフルボトル",
+			"text": "登場作品:$(li)ビルド NEW WORLD 仮面ライダーグリス (2019年Vシネマ発売)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:lost_kuwagata_full_bottle",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:build/mobs/grease)仮面ライダーグリス$(/l)$(li)$(l:build/mobs/stag_lost_smash)スタッグロストスマッシュ$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "lost_fukurou_full_bottle",
+			"title": "フクロウフルボトル",
+			"text": "登場作品:$(li)ビルド NEW WORLD 仮面ライダーグリス (2019年Vシネマ発売)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:lost_fukurou_full_bottle",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:build/mobs/grease)仮面ライダーグリス$(/l)$(li)$(l:build/mobs/owl_lost_smash)フクロウロストスマッシュ$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "buttobasoul_full_bottle",
+			"title": "ブットバソウルフルボトル",
+			"text": "登場作品:$(li)ブットバソウルプレミアムセット (2018年玩具収録)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:buttobasoul_full_bottle",
+			"title": " ",
+			"text": "$(l:build/structures/pandora_tower)パンドラタワー$(/l)内部の試練のスポナーから入手できます。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "ganbarizing_full_bottle",
+			"title": "ガンバライジングフルボトル",
+			"text": "登場作品:$(li)SUPERてれびくん (2018年7月号)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:ganbarizing_full_bottle",
+			"title": " ",
+			"text": "$(l:build/structures/pandora_tower)パンドラタワー$(/l)内部の試練のスポナーから入手できます。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "kamen_rider_full_bottle",
+			"title": "仮面ライダーフルボトル",
+			"text": "登場作品:$(li)てれびくん (2018年8月号)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:kamen_rider_full_bottle",
+			"title": " ",
+			"text": "サバイバルでの入手は現時点で不可能です。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "super_sentai_full_bottle",
+			"title": "スーパー戦隊フルボトル",
+			"text": "登場作品:$(li)てれびくん (2018年9月号)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:super_sentai_full_bottle",
+			"title": " ",
+			"text": "サバイバルでの入手は現時点で不可能です。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "ex_aid_full_bottle",
+			"title": "エグゼイドフルボトル",
+			"text": "登場作品:$(li)劇場版 仮面ライダーエグゼイド トゥルー・エンディング (2017年劇場公開)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:ex_aid_full_bottle",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:build/mobs/bikaiser)バイカイザー$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "ghost_full_bottle",
+			"title": "ゴーストフルボトル",
+			"text": "登場作品:$(li)DX5大レジェンドライダーフルボトルセット (2017年玩具収録)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:ghost_full_bottle",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:build/mobs/bikaiser)バイカイザー$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "drive_full_bottle",
+			"title": "ドライブフルボトル",
+			"text": "登場作品:$(li)DX5大レジェンドライダーフルボトルセット (2017年玩具収録)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:drive_full_bottle",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:build/mobs/kaiser_reverse)カイザーリバース$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "gaim_full_bottle",
+			"title": "鎧武フルボトル",
+			"text": "登場作品:$(li)DX5大レジェンドライダーフルボトルセット (2017年玩具収録)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:gaim_full_bottle",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:build/mobs/kaiser)カイザー$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "wizard_full_bottle",
+			"title": "ウィザードフルボトル",
+			"text": "登場作品:$(li)DX5大レジェンドライダーフルボトルセット (2017年玩具収録)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:wizard_full_bottle",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:build/mobs/kaiser_reverse)カイザーリバース$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "fourze_full_bottle",
+			"title": "フォーゼフルボトル",
+			"text": "登場作品:$(li)DX5大レジェンドライダーフルボトルセット (2017年玩具収録)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:fourze_full_bottle",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:build/mobs/kaiser)カイザー$(/l)"
+		}
+	]
+}

@@ -1,0 +1,17 @@
+{
+	"name": "バイカイザー",
+	"icon": "kamenridercraft:build_logo",
+	"category": "kamenridercraft:build/mobs",
+	"sortnum": 21,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"entity": "kamenridercraft:bikaiser",
+			"text": "登場作品:$(li)仮面ライダー平成ジェネレーションズ FINAL ビルド&エグゼイドwithレジェンドライダー (2017年劇場公開)$(br)体力: 100"
+		},
+		{
+			"type": "patchouli:text",
+			"text": "$(l:misc/blocks/boss_blocks#bikaiser_boss_block)バイカイザーボスブロック$(/l)を破壊することで召喚可能。$(br2)ドロップ品$(li)2-3 $(l:build/items/full_bottle)エンプティボトル$(/l)$(li)1 $(l:build/items/gears#gear_engine_red)ギアエンジン(赤)$(/l) (50%)$(li)1 $(l:build/items/fullbottles#ghost_full_bottle)ゴーストフルボトル$(/l) (50%)$(li)1 $(l:build/items/gears#gear_remocon_blue)ギアリモコン(青)$(/l) (50%)$(li)1 $(l:build/items/fullbottles#ex_aid_full_bottle)エグゼイドフルボトル$(/l) (50%)$(li)1 $(l:ooo/items/foundation_x_core_medals#foundation_x_kujaku_medal)クジャクメダル(財団X製)$(/l) (20%)$(li)1 $(l:ooo/items/foundation_x_core_medals#foundation_x_kamakiri_medal)カマキリメダル(財団X製)$(/l) (20%)$(li)1 $(l:ooo/items/foundation_x_core_medals#foundation_x_tora_medal)トラメダル(財団X製)$(/l) (20%)$(li)1 $(l:ooo/items/foundation_x_core_medals#foundation_x_gorilla_medal)ゴリラメダル(財団X製)$(/l) (20%)$(li)1 $(l:ooo/items/foundation_x_core_medals#foundation_x_unagi_medal)ウナギメダル(財団X製)$(/l) (20%)"
+		}
+	]
+}

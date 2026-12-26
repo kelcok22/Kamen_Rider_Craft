@@ -1,0 +1,19 @@
+{
+	"name": "ゴルドシールド",
+	"icon": "kamenridercraft:gold_shield",
+	"category": "kamenridercraft:ryuki/arsenal",
+	"sortnum": 30,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダー龍騎 (2002年TV放送)$(br2)$(l:ryuki/riders/odin)仮面ライダーオーディン$(/l)の使用する武器として登場しました。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:gold_shield",
+			"title": " ",
+			"text": "$(l:ryuki/arsenal/guard_vent_cards#gold_shield_vent)ガードベント(オーディン)$(/l)を使用することで入手可能。"
+		}
+	]
+}

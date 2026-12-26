@@ -1,0 +1,85 @@
+{
+	"name": "ミミックキー",
+	"icon": "kamenridercraft:nyelv_mimic_key",
+	"category": "kamenridercraft:gavv/items",
+	"sortnum": 6,
+	"pages": [
+      {
+        "type": "patchouli:text",
+        "anchor": "jeeb_mimic_key",
+        "text": "登場作品:$(li)仮面ライダーガヴ (2024年TV放送)"
+      },
+      {
+        "type": "patchouli:spotlight",
+        "link_recipe": true,
+        "item": "kamenridercraft:jeeb_mimic_key",
+        "title": "ジープのミミックキー",
+        "text": "ドロップするmob:$(li)$(l:gavv/mobs/jeeb_stomach)ジープ・ストマック$(/l)"
+      },
+      {
+        "type": "patchouli:text",
+        "anchor": "shiita_mimic_key",
+        "title": "シータのミミックキー",
+        "text": "登場作品:$(li)仮面ライダーガヴ (2024年TV放送)"
+      },
+      {
+        "type": "patchouli:spotlight",
+        "link_recipe": true,
+        "item": "kamenridercraft:shiita_mimic_key",
+        "title": " ",
+        "text": "ドロップするmob:$(li)$(l:gavv/mobs/shiita_stomach)シータ・ストマック$(/l)"
+      },
+		{
+			"type": "patchouli:text",
+			"anchor": "nyelv_mimic_key",
+          "title": "ニェルブのミミックキー",
+			"text": "登場作品:$(li)仮面ライダーガヴ (2024年TV放送)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:nyelv_mimic_key",
+          "title": " ",
+			"text": "ドロップするmob:$(li)$(l:gavv/mobs/nyelv_stomach)ニェルブ・ストマック$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "glotta_mimic_key",
+			"title": "グロッタのミミックキー",
+			"text": "登場作品:$(li)仮面ライダーガヴ (2024年TV放送)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:glotta_mimic_key",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:gavv/mobs/glotta_stomach)グロッタ・ストマック$(/l)"
+		},
+      {
+        "type": "patchouli:text",
+        "anchor": "lango_mimic_key",
+        "title": "ランゴのミミックキー",
+        "text": "登場作品:$(li)仮面ライダーガヴ (2024年TV放送)"
+      },
+      {
+        "type": "patchouli:spotlight",
+        "link_recipe": true,
+        "item": "kamenridercraft:lango_mimic_key",
+        "title": " ",
+        "text": "ドロップするmob:$(li)$(l:gavv/mobs/lango_stomach)ランゴ・ストマック$(/l)"
+      },
+      {
+        "type": "patchouli:text",
+        "anchor": "bocca_mimic_key",
+        "title": "ボッカのミミックキー",
+        "text": "登場作品:$(li)仮面ライダーガヴ (2024年TV放送)"
+      },
+      {
+        "type": "patchouli:spotlight",
+        "link_recipe": true,
+        "item": "kamenridercraft:bocca_mimic_key",
+        "title": " ",
+        "text": "ドロップするmob:$(li)$(l:gavv/mobs/bocca_jaldak)ボッカ・ジャルダック$(/l)"
+      }
+    ]
+}

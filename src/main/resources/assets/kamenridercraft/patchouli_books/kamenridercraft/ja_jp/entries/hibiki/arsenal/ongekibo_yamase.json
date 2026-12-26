@@ -1,0 +1,16 @@
+{
+	"name": "音撃棒・山背風",
+	"icon": "kamenridercraft:ongekibo_yamase",
+	"category": "kamenridercraft:hibiki/arsenal",
+	"sortnum": 2,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダー響鬼 (2005年TV放送)$(br2)$(l:hibiki/riders/ibuki)仮面ライダー伊吹鬼$(/l)の使用する武器として登場しました。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:hibiki/ongekibo_yamase"
+		}
+	]
+}

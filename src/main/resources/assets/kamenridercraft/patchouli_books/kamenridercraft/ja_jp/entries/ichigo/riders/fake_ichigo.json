@@ -1,0 +1,20 @@
+{
+	"name": "にせ1号",
+	"icon": "kamenridercraft:typhoon_core",
+	"category": "kamenridercraft:ichigo/riders",
+	"sortnum": 8,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:typhoon_fake_ichigo\",Count:1b},{id:\"kamenridercraft:ichigolegs\",Count:1b},{id:\"kamenridercraft:ichigotroso\",Count:1b},{id:\"kamenridercraft:ichigohead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": " "
+		},
+		{
+			"type": "patchouli:text",
+			"title": "にせ1号",
+			"text": "登場作品:$(li)仮面ライダースーパーライブ2017 (2017年上演)$(br2)$(l:ichigo/devices/typhoon#typhoon_fake_ichigo)タイフーン(にせ1号)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 II$(li)跳躍力上昇 III$(li)攻撃力上昇 II"
+		}
+	]
+}

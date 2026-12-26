@@ -1,0 +1,16 @@
+{
+	"name": "キングストーン",
+	"icon": "kamenridercraft:vital_charger",
+	"category": "kamenridercraft:black/devices",
+	"sortnum": 1,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダーBLACK (1987年TV放送)$(br2)$(l:black/devices/armor)BLACK装備一式$(/l)と共に装備すると$(l:black/riders/black)仮面ライダーBLACK$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:black/vital_charger"
+		}
+	]
+}

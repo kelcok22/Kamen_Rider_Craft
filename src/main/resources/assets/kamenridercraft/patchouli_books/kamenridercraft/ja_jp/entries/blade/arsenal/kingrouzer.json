@@ -1,0 +1,16 @@
+{
+	"name": "キングラウザー",
+	"icon": "kamenridercraft:kingrouzer",
+	"category": "kamenridercraft:blade/arsenal",
+	"sortnum": 1,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダーブレイド (2004年TV放送)$(br2)ブレイド$(l:blade/riders/blade#king)キングフォーム$(/l)の使用する武器として登場しました。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:blade/kingrouzer"
+		}
+	]
+}

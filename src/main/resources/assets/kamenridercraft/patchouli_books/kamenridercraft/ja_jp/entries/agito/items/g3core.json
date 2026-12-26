@@ -1,0 +1,17 @@
+{
+	"name": "ブランクGシステムチップ",
+	"icon": "kamenridercraft:g3core",
+	"category": "kamenridercraft:agito/items",
+	"sortnum": 2,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダーアギト (2001年TV放送)$(br2)Gシステムに関連するほとんどの武器と装備の作成、修理に使われます。$(br2)$(l:misc/blocks/machine_blocks#g_chip_programer)Gチッププログラマー$(/l)に対して使用すると様々なGシステムチップを入手できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:agito/g3core",
+			"text": "ドロップするmob:$(li)$(l:agito/mobs/anguis_masculus)アングィス・マルクルス$(/l)"
+		}
+	]
+}

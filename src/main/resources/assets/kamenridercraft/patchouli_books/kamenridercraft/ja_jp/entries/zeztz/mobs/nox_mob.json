@@ -1,0 +1,17 @@
+{
+	"name": "ノクスナイト",
+	"icon": "kamenridercraft:zeztz_logo",
+	"category": "kamenridercraft:zeztz/mobs",
+	"sortnum": 1,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"entity": "kamenridercraft:nox_mob",
+			"text": "登場作品:$(li)仮面ライダーゼッツ (2025年TV放送)$(br)体力: 60"
+		},
+		{
+			"type": "patchouli:text",
+			"text": "ドロップ品:$(li)1 $(l:zeztz/items/code_capsem)コードカプセム$(/l) (50%)$(li)1 $(l:zeztz/items/capsems#void_capsem)ヴォイドカプセム$(/l) (50%)$(li)1 $(l:zeztz/items/capsems#erase_capsem)イレイスカプセム$(/l)$(li)1 $(l:zeztz/items/capsems#shadow_capsem)シャドウカプセム$(/l) (33.3%)$(li)1 $(l:zeztz/items/capsems#gun_capsem)ガンカプセム$(/l) (33.3%)$(li)1 $(l:zeztz/items/capsems#wolf_capsem)ウルフカプセム$(/l) (33.3%)"
+      }
+	]
+}

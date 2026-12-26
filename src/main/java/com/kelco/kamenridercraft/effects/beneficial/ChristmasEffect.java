@@ -28,7 +28,7 @@ public class ChristmasEffect extends MobEffect {
 
     @Override
     public boolean applyEffectTick(LivingEntity livingEntity, int amplifier) {
-        if (livingEntity.level().isClientSide() && livingEntity instanceof Player player) {
+        if (!livingEntity.level().isClientSide() && livingEntity instanceof Player player) {
             player.addItem(new ItemStack(ExtraRiderItems.GIFT.get(), 1));
         }
         return true;

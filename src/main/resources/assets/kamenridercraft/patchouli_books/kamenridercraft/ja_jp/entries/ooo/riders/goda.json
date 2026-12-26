@@ -1,0 +1,21 @@
+{
+	"name": "仮面ライダーゴーダ",
+	"icon": "kamenridercraft:goda_ooodriver",
+	"category": "kamenridercraft:ooo/riders",
+	"sortnum": 8,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:goda_ooodriver\",Count:1b},{id:\"kamenridercraft:ooolegs\",Count:1b},{id:\"kamenridercraft:oootroso\",Count:1b},{id:\"kamenridercraft:ooohead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": " ",
+			"text": ""
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーゴーダ",
+			"text": "登場作品:$(li)仮面ライダーオーズ 10th 復活のコアメダル (2022年Vシネマ発売)$(br2)$(l:ooo/devices/ooo_driver#goda_ooodriver)オーズドライバー(ゴーダ)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 III$(li)アンチ毒$(li)耐性 IV$(li)再生能力 III$(li)採掘速度上昇 IV$(li)跳躍力上昇 V$(li)攻撃力上昇 VI"
+		}
+	]
+}

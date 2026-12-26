@@ -1,0 +1,181 @@
+{
+	"name": "賢者の石",
+	"icon": "kamenridercraft:agito_ground",
+	"category": "kamenridercraft:agito/items",
+	"sortnum": 1,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"anchor": "agito_ground",
+			"text": "登場作品:$(li)仮面ライダーアギト (2001年TV放送)$(br2)$(l:agito/devices/altering#alter_ring)オルタリング$(/l)の作成に使用されます。$(br2)$(l:agito/devices/altering#alter_ring)オルタリング$(/l)装備時に使用すると$(l:agito/riders/agito#ground)グランドフォーム$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:agito_ground",
+			"text": "ドロップするmob:$(li)$(l:agito/mobs/pantheras_luteus)パンテラス・ルテウス$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "agito_storm",
+			"title": "アギトストーム賢者の石",
+			"text": "登場作品:$(li)仮面ライダーアギト (2001年TV放送)$(br2)$(l:agito/devices/altering#alter_ring)オルタリング$(/l)装備時に使用すると$(l:agito/riders/agito#storm)ストームフォーム$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:agito_storm",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:agito/mobs/pantheras_luteus)パンテラス・ルテウス$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "agito_flame",
+			"title": "アギトフレイム賢者の石",
+			"text": "登場作品:$(li)仮面ライダーアギト (2001年TV放送)$(br2)$(l:agito/devices/altering#alter_ring)オルタリング$(/l)装備時に使用すると$(l:agito/riders/agito#flame)フレイムフォーム$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:agito_flame",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:agito/mobs/pantheras_luteus)パンテラス・ルテウス$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "agito_trinity",
+			"title": "アギトトリニティ賢者の石",
+			"text": "登場作品:$(li)仮面ライダーアギト (2001年TV放送)$(br2)$(l:agito/devices/altering#alter_ring_reiko)オルタリング(高野玲子)$(/l)の作成に使用されます。$(br2)$(l:agito/devices/altering#alter_ring)オルタリング$(/l)装備時に使用すると$(l:agito/riders/agito#trinity)トリニティフォーム$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:agito/agito_trinity"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "agito_burning",
+			"title": "アギトバーニング賢者の石",
+			"text": "登場作品:$(li)仮面ライダーアギト (2001年TV放送)$(br2)$(br2)$(l:agito/devices/altering#alter_ring)オルタリング$(/l)装備時に使用すると$(l:agito/riders/agito#burning)バーニングフォーム$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:agito_burning",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:agito/mobs/el_of_the_water)水のエル$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "agito_shining",
+			"title": "アギトシャイニング賢者の石",
+			"text": "登場作品:$(li)仮面ライダーアギト (2001年TV放送)$(br2)$(l:agito/devices/altering#alter_ring)オルタリング$(/l)装備時に使用すると$(l:agito/riders/agito#shining)シャイニングフォーム$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:agito/agito_shining"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "iconga_no_akai_agito",
+			"title": "イコン画の赤いアギト賢者の石",
+			"text": "登場作品:$(li)S.H.Figuarts（真骨彫製法） イコン画の赤いアギト (2026年玩具収録)$(br2)$(l:agito/devices/altering#alter_ring)オルタリング$(/l)装備時に使用すると$(l:agito/riders/agito#iconga_no_akai_agito)イコン画の赤いアギト$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:iconga_no_akai_agito",
+			"text": "サバイバルでの入手は現時点で不可能です。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "gills",
+			"title": "ギルス賢者の石",
+			"text": "登場作品:$(li)仮面ライダーアギト (2001年TV放送)$(br2)$(l:agito/devices/meta_factor)メタファクター$(/l)の作成に使用されます。$(br2)$(l:agito/devices/meta_factor)メタファクター$(/l)装備時に使用すると$(l:agito/riders/gills#gills)基本フォーム$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:gills",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:agito/mobs/anguis_masculus)アングィス・マルクルス$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "exceed_gills",
+			"title": "エクシードギルス賢者の石",
+			"text": "登場作品:$(li)仮面ライダーアギト (2001年TV放送)$(br2)$(l:agito/devices/meta_factor)メタファクター$(/l)装備時に使用すると$(l:agito/riders/gills#exceed_gills)エクシードギルス$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:agito/exceed_gills"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "gold_exceed_gills",
+			"title": "エクシードギルスブラックバージョン賢者の石",
+			"text": "登場作品:$(li)ライダーヒーローシリーズ(てれびくん応募企画限定) (2001年玩具収録)$(br2)$(l:agito/devices/meta_factor)メタファクター$(/l)装備時に使用すると$(l:agito/riders/gills#exceed_gills)エクシードギルス (ブラックVer)$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:gold_exceed_gills",
+			"title": " ",
+			"text": "サバイバルでの入手は現時点で不可能です。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "another_agito",
+			"title": "アナザーアギト賢者の石",
+			"text": "登場作品:$(li)仮面ライダーアギト (2001年TV放送)$(br2)$(l:agito/devices/ank_point#ank_point)アンクポイント$(/l)の作成に使用されます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:another_agito",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:agito/mobs/another_agito)アナザーアギト$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "agito_miracle",
+			"title": "ミラージュアギト賢者の石",
+			"text": "登場作品:$(li)MASKED RIDER AGITΩ EDITION -HEAVEN'S DOOR- (2003年小説刊行)$(br2)$(l:agito/devices/altering#alter_ring_miracle)オルタリング(ミラージュアギト)$(/l)の作成に使用されます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:agito_miracle",
+			"title": " ",
+			"text": "サバイバルでの入手は現時点で不可能です。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "another_agito_koji",
+			"title": "アナザーアギト賢者の石(真島浩二)",
+			"text": "登場作品:$(li)S.I.C. HERO SAGA MASKED RIDER GILLS -仮面ライダーになってしまった男- (2012年小説刊行)$(br2)$(l:agito/devices/ank_point#ank_point_burning)アンクポイント(真島浩二)$(/l)の作成に使用されます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:another_agito_koji",
+			"title": " ",
+			"text": "サバイバルでの入手は現時点で不可能です。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "another_agito_burning_form",
+			"title": "アナザーアギトバーニング賢者の石",
+			"text": "登場作品:$(li)S.I.C. HERO SAGA MASKED RIDER GILLS -仮面ライダーになってしまった男- (2012年小説刊)$(br2)$(l:agito/devices/ank_point#ank_point_burning)アンクポイント(真島浩二)$(/l)装備時に使用すると$(l:agito/riders/another_agito_kouji_majima#burning)バーニングフォーム$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:another_agito_burning_form",
+			"title": " ",
+			"text": "サバイバルでの入手は現時点で不可能です。"
+		}
+	]
+}

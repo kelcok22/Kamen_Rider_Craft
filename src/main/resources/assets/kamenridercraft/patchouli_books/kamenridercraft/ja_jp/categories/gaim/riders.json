@@ -1,0 +1,7 @@
+{
+	"parent": "kamenridercraft:gaim/main",
+    "name": "アーマードライダー",
+    "description": "仮面ライダービルドに関連するプレイヤーが変身可能なライダーと擬似ライダー、怪人一覧です。",
+    "icon": "kamenridercraft:gaimhead",
+    "sortnum": 0
+}

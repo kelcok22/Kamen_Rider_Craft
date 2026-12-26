@@ -1,0 +1,16 @@
+{
+	"name": "バリッドシールド",
+	"icon": "kamenridercraft:egg_shield",
+	"category": "kamenridercraft:revice/arsenal",
+	"sortnum": 4,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダーリバイス (2021年TV放送)$(br2)$(l:revice/riders/vice#barid_rex)バリッドレックスゲノム$(/l)の使用する武器として登場しました。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:revice/egg_shield"
+		}
+	]
+}

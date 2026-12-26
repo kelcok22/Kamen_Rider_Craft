@@ -1,0 +1,21 @@
+{
+	"name": "アーマードライダー邪武",
+	"icon": "kamenridercraft:sengoku_driver_jam",
+	"category": "kamenridercraft:gaim/riders",
+	"sortnum": 12,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:sengoku_driver_jam\",components:{custom_data:{slot_tex1:\"kamenridercraft:black_ringo_lockseed\",slot_tex2:\"kamenridercraft:basic_jam_core\"}},Count:1b},{id:\"kamenridercraft:gaimlegs\",Count:1b},{id:\"kamenridercraft:gaimtroso\",Count:1b},{id:\"kamenridercraft:gaimhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ダークネスアームズ",
+			"text": "$(l:gaim/items/lockseeds#black_ringo_lockseed)黒のリンゴロックシード$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "アーマードライダー邪武",
+			"text": "登場作品:$(li)仮面ライダー鎧武 (2013年TV放送)$(br2)$(l:gaim/devices/sengoku_driver#sengoku_driver_jam)戦極ドライバー(邪武)$(/l)を装備することで変身可能。$(br2)このフォームはすべての戦極ドライバー使用者が変身できます。$(br2)ステータス効果:$(li)移動速度上昇 III$(li)再生能力 III$(li)採掘速度上昇 II$(li)満腹度回復$(li)攻撃力上昇 IV"
+		}
+	]
+}

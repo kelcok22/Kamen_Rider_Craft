@@ -1,0 +1,17 @@
+{
+	"name": "仮面ライダーデュランダル",
+	"icon": "kamenridercraft:saber_logo",
+	"category": "kamenridercraft:saber/mobs",
+	"sortnum": 4,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"entity": "kamenridercraft:durendal",
+			"text": "登場作品:$(li)仮面ライダーセイバー (2020年TV放送)$(br)体力: 180"
+		},
+		{
+			"type": "patchouli:text",
+			"text": "$(l:misc/blocks/boss_blocks#durendal_boss_block)仮面ライダーデュランダル$(/l)を破壊することで召喚可能。$(br2)特殊行動:$(li)体力が100を下回ると界時抹消を発動します。$(br2)ドロップ品$(li)4-6 $(l:saber/items/blank_wonder_ride_book)ブランクワンダーライドブック$(/l)$(li)1 $(l:saber/items/blank_wonder_world_story_wonder_ride_book)ブランクワンダーワールド物語ワンダーライドブック$(/l)$(li)1 $(l:saber/items/wonder_ride_books#ocean_history_wonder_ride_book)オーシャンヒストリー$(/l)$(li)1 $(l:saber/devices/royal_sword_of_logos_buckle#royal_sword_of_logos_buckle_durendal)ロイヤルソードオブロゴスバックル(デュランダル)$(/l)$(li)1 $(l:saber/arsenal/jikokuken_kaiji)時国剣界時$(/l)"
+		}
+	]
+}

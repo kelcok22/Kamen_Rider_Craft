@@ -1,0 +1,36 @@
+{
+	"name": "仮面ライダー1号(THE FIRST&NEXT)",
+	"icon": "kamenridercraft:the_typhoon_core",
+	"category": "kamenridercraft:the_series/riders",
+	"sortnum": 0,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"anchor": "the_first",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:the_typhoon_ichigo\",components:{custom_data:{slot_tex1:\"kamenridercraft:the_typhoon_core\"}},Count:1b},{id:\"kamenridercraft:the_ichigo_legs\",Count:1b},{id:\"kamenridercraft:the_ichigo_troso\",Count:1b},{id:\"kamenridercraft:the_ichigo_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "THE FIRST",
+			"text": "$(l:the_series/items/typhoon_cores#the_typhoon_core)タイフーンコア(1号)$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダー1号",
+			"text": "登場作品:$(li)仮面ライダー THE FIRST (2005年劇場公開)$(br2)$(l:the_series/devices/the_typhoon#the_typhoon_ichigo)タイフーン(1号THE FIRST&NEXT)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 II$(li)跳躍力上昇 III$(li)攻撃力上昇 II"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "the_next",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:the_typhoon_ichigo\",components:{custom_data:{slot_tex1:\"kamenridercraft:the_next_typhoon_core\"}},Count:1b},{id:\"kamenridercraft:the_ichigo_legs\",Count:1b},{id:\"kamenridercraft:the_ichigo_troso\",Count:1b},{id:\"kamenridercraft:the_ichigo_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "THE NEXT",
+			"text": "$(l:the_series/items/typhoon_cores#the_next_typhoon_core)タイフーンコア(THE NEXT)$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダー1号",
+			"text": "登場作品:$(li)仮面ライダー THE NEXT (2007年劇場公開)$(br2)$(l:the_series/devices/the_typhoon#the_typhoon_ichigo)タイフーン(1号THE FIRST&NEXT)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 II$(li)跳躍力上昇 III$(li)攻撃力上昇 II"
+		}
+	]
+}

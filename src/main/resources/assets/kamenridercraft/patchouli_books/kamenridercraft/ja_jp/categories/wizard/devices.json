@@ -1,0 +1,7 @@
+{
+	"parent": "kamenridercraft:wizard/main",
+    "name": "変身ベルト",
+    "description": "仮面ライダーウィザードに関連するライダーの変身ベルト及び防具一覧です。また、このカテゴリ内の武器は$(l:wizard/items/magic_stones#wizardgem)オレンジの魔宝石$(/l)を使い金床で修理することが可能です。",
+    "icon": "kamenridercraft:wizardriver",
+    "sortnum": 1
+}

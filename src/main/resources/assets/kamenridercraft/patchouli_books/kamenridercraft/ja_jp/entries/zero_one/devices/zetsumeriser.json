@@ -1,0 +1,151 @@
+{
+	"name": "ゼツメライザー",
+	"icon": "kamenridercraft:zetsumeriser_berotha",
+	"category": "kamenridercraft:zero_one/devices",
+	"sortnum": 15,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"anchor": "zetsumeriser_berotha",
+			"text": "登場作品:$(li)仮面ライダーゼロワン (2019年TV放送)$(br2)$(l:zero_one/devices/armor)ゼロワン装備一式$(/l)と共に装備すると$(l:zero_one/riders/magia#berotha)ベローサマギア$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:zero_one/zetsumeriser_berotha",
+          "text": "ドロップするmob:$(li)$(l:zero_one/mobs/magia)マギア$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "zetsumeriser_kuehne",
+			"title": "ゼツメライザー(クエネマギア)",
+			"text": "登場作品:$(li)仮面ライダーゼロワン (2019年TV放送)$(br2)$(l:zero_one/devices/armor)ゼロワン装備一式$(/l)と共に装備すると$(l:zero_one/riders/magia#kuehne)クエネマギア$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:zero_one/zetsumeriser_kuehne",
+          "text": "ドロップするmob:$(li)$(l:zero_one/mobs/magia)マギア$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "zetsumeriser_ekal",
+			"title": "ゼツメライザー(エカルマギア)",
+			"text": "登場作品:$(li)仮面ライダーゼロワン (2019年TV放送)$(br2)$(l:zero_one/devices/armor)ゼロワン装備一式$(/l)と共に装備すると$(l:zero_one/riders/magia#ekal)エカルマギア$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:zero_one/zetsumeriser_ekal",
+          "text": "ドロップするmob:$(li)$(l:zero_one/mobs/magia)マギア$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "zetsumeriser_neohi",
+			"title": "ゼツメライザー(ネオヒマギア)",
+			"text": "登場作品:$(li)仮面ライダーゼロワン (2019年TV放送)$(br2)$(l:zero_one/devices/armor)ゼロワン装備一式$(/l)と共に装備すると$(l:zero_one/riders/magia#neohi)ネオヒマギア$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:zero_one/zetsumeriser_neohi",
+          "text": "ドロップするmob:$(li)$(l:zero_one/mobs/magia)マギア$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "zetsumeriser_onycho",
+			"title": "ゼツメライザー(オニコマギア)",
+			"text": "登場作品:$(li)仮面ライダーゼロワン (2019年TV放送)$(br2)$(l:zero_one/devices/armor)ゼロワン装備一式$(/l)と共に装備すると$(l:zero_one/riders/magia#onycho)オニコマギア$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:zero_one/zetsumeriser_onycho",
+          "text": "ドロップするmob:$(li)$(l:zero_one/mobs/magia)マギア$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "zetsumeriser_vicarya",
+			"title": "ゼツメライザー(ビカリアマギア)",
+			"text": "登場作品:$(li)仮面ライダーゼロワン (2019年TV放送)$(br2)$(l:zero_one/devices/armor)ゼロワン装備一式$(/l)と共に装備すると$(l:zero_one/riders/magia#vicarya)ビカリアマギア$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:zero_one/zetsumeriser_vicarya",
+          "text": "ドロップするmob:$(li)$(l:zero_one/mobs/magia)マギア$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "zetsumeriser_gaeru",
+			"title": "ゼツメライザー(ガエルマギア)",
+			"text": "登場作品:$(li)仮面ライダーゼロワン (2019年TV放送)$(br2)$(l:zero_one/devices/armor)ゼロワン装備一式$(/l)と共に装備すると$(l:zero_one/riders/magia#gaeru)ガエルマギア$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:zero_one/zetsumeriser_gaeru",
+          "text": "ドロップするmob:$(li)$(l:zero_one/mobs/magia)マギア$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "zetsumeriser_mammoth",
+			"title": "ゼツメライザー(マンモスマギア)",
+			"text": "登場作品:$(li)仮面ライダーゼロワン (2019年TV放送)$(br2)$(l:zero_one/devices/armor)ゼロワン装備一式$(/l)と共に装備すると$(l:zero_one/riders/magia#mammoth)マンモスマギア$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:zero_one/zetsumeriser_mammoth",
+          "text": "ドロップするmob:$(li)$(l:zero_one/mobs/magia)マギア$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "zetsumeriser_dodo",
+			"title": "ゼツメライザー(ドードーマギア)",
+			"text": "登場作品:$(li)仮面ライダーゼロワン (2019年TV放送)$(br2)$(l:zero_one/devices/armor)ゼロワン装備一式$(/l)と共に装備すると$(l:zero_one/riders/magia#dodo)ドードーマギア$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:zero_one/zetsumeriser_dodo",
+          "text": "ドロップするmob:$(li)$(l:zero_one/mobs/dodo_magia)ドードーマギア$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "zetsumeriser_dodo_custom",
+			"title": "ゼツメライザー(ドードーマギア改)",
+			"text": "登場作品:$(li)仮面ライダーゼロワン (2019年TV放送)$(br2)$(l:zero_one/devices/armor)ゼロワン装備一式$(/l)と共に装備すると$(l:zero_one/riders/magia#dodo_custom)ドードーマギア改$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:zero_one/zetsumeriser_dodo_custom",
+          "text": "ドロップするmob:$(li)$(l:zero_one/mobs/dodo_magia)ドードーマギア$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "zetsumeriser_dodo_custom_two",
+			"title": "ゼツメライザー(ドードーマギア改[#12~])",
+			"text": "登場作品:$(li)仮面ライダーゼロワン (2019年TV放送)$(br2)$(l:zero_one/devices/armor)ゼロワン装備一式$(/l)と共に装備すると$(l:zero_one/riders/magia#dodo_custom_two)ドードーマギア改[#12~]$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:zero_one/zetsumeriser_dodo_custom_two",
+          "text": "ドロップするmob:$(li)$(l:zero_one/mobs/dodo_magia)ドードーマギア$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "zetsumeriser_arsino",
+			"title": "ゼツメライザー(アルシノマギア)",
+			"text": "登場作品:$(li)仮面ライダーゼロワン (2019年TV放送)$(br2)$(l:zero_one/devices/armor)ゼロワン装備一式$(/l)と共に装備すると$(l:zero_one/riders/magia#arsino)アルシノマギア$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:zero_one/zetsumeriser_arsino",
+          "text": "ドロップするmob:$(li)$(l:zero_one/mobs/magia)マギア$(/l)"
+		}
+	]
+}

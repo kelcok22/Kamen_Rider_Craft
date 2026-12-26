@@ -1,0 +1,7 @@
+{
+	"parent": "kamenridercraft:shin/main",
+    "name": "ライダー",
+    "description": "仮面ライダー真に関連するプレイヤーが変身可能なライダーと怪人一覧です。",
+    "icon": "kamenridercraft:shinhead",
+    "sortnum": 0
+}

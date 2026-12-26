@@ -1,0 +1,16 @@
+{
+	"name": "ガシャコンバグヴァイザーG",
+	"icon": "kamenridercraft:gashacon_bugvisor_g",
+	"category": "kamenridercraft:ex_aid/arsenal",
+	"sortnum": 9,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダーエグゼイド トリロジー アナザー・エンディング Part.II 『仮面ライダーパラドクスwithポッピー』 (2018年Vシネマ発売)$(br2)八乙女紗衣子の使用する武器として登場しました。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:exaid/gashacon_bugvisor_g"
+		}
+	]
+}

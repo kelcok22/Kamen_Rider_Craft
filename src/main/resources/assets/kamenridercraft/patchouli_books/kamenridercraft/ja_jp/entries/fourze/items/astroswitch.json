@@ -1,0 +1,17 @@
+{
+	"name": "ブランクスイッチ",
+	"icon": "kamenridercraft:astroswitch",
+	"category": "kamenridercraft:fourze/items",
+	"sortnum": 0,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダーフォーゼ (2011年TV放送)$(br2)仮面ライダーフォーゼに関連するほとんどの武器と装備の作成、修理に使われます。$(br2)$(l:misc/blocks/machine_blocks#astroswitch_programmer)アストロスイッチプログラマー$(/l)に対して使用すると様々なアストロスイッチを入手できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:fourze/astroswitch",
+			"text": "$(l:fourze/structures/rabbit_hutch)ラビットハッチ$(/l)と$(l:fourze/structures/m_bus)M-BUS$(/l)内部にて入手できます。$(br2)ドロップするmob:$(li)$(l:fourze/mobs/super_gingaoh)超銀河王$(/l)"
+		}
+	]
+}

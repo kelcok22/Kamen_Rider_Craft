@@ -1,0 +1,36 @@
+{
+	"name": "仮面ライダーダークネクロムB",
+	"icon": "kamenridercraft:proto_mega_ulorder_blue",
+	"category": "kamenridercraft:ghost/riders",
+	"sortnum": 8,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"anchor": "dark_necrom_blue",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:proto_mega_ulorder_blue\",components:{custom_data:{slot_tex1:\"kamenridercraft:necrom_ghost_eyecon\",slot_tex2:\"kamenridercraft:dark_necrom_blue_ghost_eyecon\"}},Count:1b},{id:\"kamenridercraft:ghost_legs\",Count:1b},{id:\"kamenridercraft:ghost_troso\",Count:1b},{id:\"kamenridercraft:ghost_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ダークネクロムB魂",
+			"text": "$(l:ghost/items/ghost_eyecons#dark_necrom_blue_ghost_eyecon)ダークネクロムBゴースト眼魂$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーダークネクロムB",
+			"text": "登場作品:$(li)劇場版 仮面ライダーゴースト 100の眼魂とゴースト運命の瞬間 (2016年劇場公開)$(br2)$(l:ghost/devices/proto_mega_ulorder#proto_mega_ulorder_blue)プロトメガウルオウダー(ダークネクロムB)$(/l)を装備することで変身可能。$(br2)このフォームは全てのゴーストドライバー、メガウルオウダー使用者が変身できます。$(br2)ステータス効果:$(li)移動速度上昇 II$(li)耐性$(li)攻撃力上昇 II"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "billy_the_kid",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:proto_mega_ulorder_blue\",components:{custom_data:{slot_tex1:\"kamenridercraft:necrom_ghost_eyecon\",slot_tex2:\"kamenridercraft:billy_the_kid_ghost_eyecon\"}},Count:1b},{id:\"kamenridercraft:ghost_legs\",Count:1b},{id:\"kamenridercraft:ghost_troso\",Count:1b},{id:\"kamenridercraft:ghost_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ビリー・ザ・キッド魂",
+			"text": "$(l:ghost/items/ghost_eyecons#billy_the_kid_ghost_eyecon)ビリー・ザ・キッドゴースト眼魂$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーダークネクロムB",
+			"text": "登場作品:$(li)劇場版 仮面ライダーゴースト 100の眼魂とゴースト運命の瞬間 (2016年劇場公開)$(br2)$(l:ghost/devices/proto_mega_ulorder#proto_mega_ulorder_blue)プロトメガウルオウダー(ダークネクロムB)$(/l)を装備することで変身可能。$(br2)このフォームは全てのゴーストドライバー、メガウルオウダー使用者が変身できます。$(br2)ステータス効果:$(li)移動速度上昇 II$(li)耐性$(li)暗視$(li)採掘速度上昇 II$(li)攻撃力上昇 II"
+		}
+	]
+}

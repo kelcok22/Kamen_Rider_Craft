@@ -1,0 +1,19 @@
+{
+	"name": "エクストリーマードライバー",
+	"icon": "kamenridercraft:extremer_driver",
+	"category": "kamenridercraft:ghost/devices",
+	"sortnum": 4,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)劇場版 仮面ライダーゴースト 100の眼魂とゴースト運命の瞬間 (2016年劇場公開)$(br2)$(l:ghost/devices/armor)ゴースト装備一式$(/l)と共に装備すると$(l:ghost/riders/extremer)仮面ライダーエクストリーマー$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:extremer_driver",
+			"title": " ",
+			"text": "サバイバルでの入手は現時点で不可能です。"
+		}
+	]
+}

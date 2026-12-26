@@ -1,0 +1,16 @@
+{
+	"name": "カプセムシリンダー",
+	"icon": "kamenridercraft:capsem_cylinder",
+	"category": "kamenridercraft:zeztz/arsenal",
+	"sortnum": 15,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダーゼッツ (2025年TV放送)$(br2)カプセムを5スタックまで収納できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:zeztz/capsem_cylinder"
+		}
+	]
+}

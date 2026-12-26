@@ -1,0 +1,19 @@
+{
+	"name": "ライダーパス(仮面ライダーG電王)",
+	"icon": "kamenridercraft:g_den_o_rider_pass",
+	"category": "kamenridercraft:den_o/arsenal",
+	"sortnum": 2,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダー×仮面ライダー×仮面ライダー THE MOVIE 超・電王トリロジー EPISODE YELLOW お宝DEエンド・パイレーツ (2010年劇場公開)$(br2)$(l:den_o/riders/g_den_o)仮面ライダーG電王$(/l)の使用するアイテムとして登場しました。$(br2)使用すると$(l:den_o/dimensions/sands_of_time)時の砂漠$(/l)に移動できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:g_den_o_rider_pass",
+			"title": " ",
+			"text": "サバイバルでの入手は現時点で不可能です。"
+		}
+	]
+}

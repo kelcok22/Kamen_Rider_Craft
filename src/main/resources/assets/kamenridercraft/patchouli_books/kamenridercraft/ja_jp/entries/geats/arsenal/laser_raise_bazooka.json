@@ -1,0 +1,19 @@
+{
+	"name": "レザーレイズバズーカ",
+	"icon": "kamenridercraft:laser_raise_bazooka",
+	"category": "kamenridercraft:geats/arsenal",
+	"sortnum": 26,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダーギーツ GOLDEN DESIRE NIGHT (2023年上演)$(br2)$(l:geats/riders/buffa)仮面ライダーバッファ$(/l)と$(l:geats/riders/ziin)仮面ライダージーン$(/l)の使用する武器として登場しました。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:laser_raise_bazooka",
+			"title": " ",
+			"text": "$(l:misc/stageshow)ステージショー$(/l)内部にて入手可能。"
+		}
+	]
+}

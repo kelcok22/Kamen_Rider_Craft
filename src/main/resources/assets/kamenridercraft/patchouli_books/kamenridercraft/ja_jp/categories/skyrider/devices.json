@@ -1,0 +1,7 @@
+{
+	"parent": "kamenridercraft:skyrider/main",
+    "name": "変身ベルト",
+    "description": "スカイライダーに関連するライダーと擬似ライダーの変身ベルト及び防具一覧です。また、このカテゴリ内のベルト、防具は$(l:misc/items/rider_circuit)ライダーサーキット$(/l)を使い金床で修理することが可能です。",
+    "icon": "kamenridercraft:tornado",
+    "sortnum": 1
+}

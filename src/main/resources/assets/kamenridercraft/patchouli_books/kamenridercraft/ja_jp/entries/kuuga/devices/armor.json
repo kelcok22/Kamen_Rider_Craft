@@ -1,0 +1,24 @@
+{
+	"name": "クウガ装備一式",
+	"icon": "kamenridercraft:kuugahead",
+	"category": "kamenridercraft:kuuga/devices",
+	"sortnum": 0,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "クウガ系ライダーのベルトと共に装備することで、該当するライダーや怪人に変身することができます。$(br2)ドロップするmob:$(li)$(l:kuuga/mobs/n_daguva_zeba)ン・ダグバ・ゼバ$(/l)"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:kuuga/kuugahead"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:kuuga/kuugatroso"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:kuuga/kuugalegs"
+		}
+	]
+}

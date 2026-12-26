@@ -1,0 +1,7 @@
+{
+	"parent": "kamenridercraft:decade/main",
+    "name": "モブ",
+    "description": "仮面ライダーディケイドに関連するすべてのモブの一覧です。",
+    "icon": "kamenridercraft:decade_logo",
+    "sortnum": 4
+}

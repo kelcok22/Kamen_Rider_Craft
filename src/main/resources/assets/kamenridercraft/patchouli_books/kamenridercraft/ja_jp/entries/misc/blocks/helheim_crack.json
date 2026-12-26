@@ -1,0 +1,18 @@
+{
+	"name": "ヘルヘイムクラック",
+	"icon": "kamenridercraft:helheim_crack",
+	"category": "kamenridercraft:misc/blocks",
+	"sortnum": 42,
+	"pages": [
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:helheim_crack",
+			"text": "このブロックを通り抜けると$(l:gaim/dimensions/helheim)ヘルヘイムの森$(/l)$(br2)出現場所:竹林、シラカバの森、暗い森、 花の森、森林、林、ジャングル、マングローブの沼地、シラカバの原生林、平原、まばらなジャングル、ヒマワリ平原、沼地、$(l:gaim/dimensions/helheim)ヘルヘイムの森$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"text": "$(l:gaim/arsenal/sid_lockseed)シドロックシード$(/l)を使用することで開けることができます。"
+		}
+	]
+}

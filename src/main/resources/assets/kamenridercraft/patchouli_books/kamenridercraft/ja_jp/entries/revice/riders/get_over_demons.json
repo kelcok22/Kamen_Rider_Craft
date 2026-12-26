@@ -1,0 +1,21 @@
+{
+	"name": "仮面ライダーゲットオーバーデモンズ",
+	"icon": "kamenridercraft:get_over_demons_driver",
+	"category": "kamenridercraft:revice/riders",
+	"sortnum": 8,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:get_over_demons_driver\",Count:1b},{id:\"kamenridercraft:revice_legs\",Count:1b},{id:\"kamenridercraft:revice_troso\",Count:1b},{id:\"kamenridercraft:revice_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": " ",
+			"text": ""
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーゲットオーバーデモンズ",
+			"text": "登場作品:$(li)仮面ライダーギーツ×リバイス MOVIEバトルロワイヤル (2022年劇場公開)$(br2)$(l:revice/devices/demons_driver#get_over_demons_driver)デモンズドライバー(ゲットオーバーデモンズ)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 IV$(li)耐性 III$(li)暗視$(li)攻撃力上昇 IV$(li)飛行"
+		}
+	]
+}

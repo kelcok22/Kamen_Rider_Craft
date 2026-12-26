@@ -1,0 +1,16 @@
+{
+	"name": "ダブルドライバー",
+	"icon": "kamenridercraft:wdriver",
+	"category": "kamenridercraft:w/devices",
+	"sortnum": 1,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダーW (2009年TV放送)$(br2)$(l:w/devices/armor)W装備一式$(/l)と共に装備すると$(l:w/riders/double)仮面ライダーW$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:w/wdriver"
+		}
+	]
+}

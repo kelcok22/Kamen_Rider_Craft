@@ -1,0 +1,24 @@
+{
+	"name": "ゴースト装備一式",
+	"icon": "kamenridercraft:ghost_head",
+	"category": "kamenridercraft:ghost/devices",
+	"sortnum": 0,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "ゴースト系ライダーのベルトと共に装備することで、該当するライダーや怪人に変身することができます。$(br2)ドロップするmob:$(li)$(l:ghost/mobs/igor)イゴール$(/l)$(li)$(l:ghost/mobs/necrom)仮面ライダーネクロム$(/l)$(li)$(l:ghost/mobs/dark_necrom)仮面ライダーダークネクロム$(/l)"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:ghost/ghost_head"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:ghost/ghost_troso"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:ghost/ghost_legs"
+		}
+	]
+}

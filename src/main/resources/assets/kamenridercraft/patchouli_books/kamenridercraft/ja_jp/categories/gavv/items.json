@@ -1,0 +1,7 @@
+{
+	"parent": "kamenridercraft:gavv/main",
+    "name": "アイテム",
+    "description": "武器や装備以外の仮面ライダーガヴに関連するアイテム一覧です。",
+    "icon": "kamenridercraft:poppingummy_gochizo",
+    "sortnum": 2
+}

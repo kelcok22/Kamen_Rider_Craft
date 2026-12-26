@@ -1,0 +1,21 @@
+{
+	"name": "仮面ライダーリバース",
+	"icon": "kamenridercraft:rebirth_driver",
+	"category": "kamenridercraft:ooo/riders",
+	"sortnum": 4,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:rebirth_driver\",Count:1b},{id:\"kamenridercraft:ooolegs\",Count:1b},{id:\"kamenridercraft:oootroso\",Count:1b},{id:\"kamenridercraft:ooohead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": " ",
+			"text": ""
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーリバース",
+			"text": "登場作品:$(li)S.I.C. HERO SAGA KAMEN RIDER WIZARD EDITION -魔法使いの弟子- (2014年小説刊行)$(br2)$(l:ooo/devices/rebirth_driver)リバースドライバー$(/l)を装備することで変身可能。"
+		}
+	]
+}

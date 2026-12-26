@@ -1,0 +1,19 @@
+{
+	"name": "カイジンストーン",
+	"icon": "kamenridercraft:kaijin_stone",
+	"category": "kamenridercraft:black_sun/items",
+	"sortnum": 0,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "$(l:black_sun/devices/armor)BLACK SUN装備一式$(/l)及びBLACK SUNに関連するほとんどの武器と変身ベルトの作成に使われます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:kaijin_stone",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#kaijin_stone_generator)怪人ストーン生成器$(/l)に$(l:black_sun/items/creation_king_extract_vial)創世王エキス瓶$(/l)を使用することで入手可能。"
+		}
+	]
+}

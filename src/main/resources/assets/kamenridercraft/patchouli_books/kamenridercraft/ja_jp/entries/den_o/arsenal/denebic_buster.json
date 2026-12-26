@@ -1,0 +1,16 @@
+{
+	"name": "デネビックバスター",
+	"icon": "kamenridercraft:denebic_buster",
+	"category": "kamenridercraft:den_o/arsenal",
+	"sortnum": 30,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダー電王 (2007年TV放送)$(br2)$(l:den_o/riders/zeronos#zero)ゼロフォーム$(/l)の使用する武器として登場しました。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:den_o/denebic_buster"
+		}
+	]
+}

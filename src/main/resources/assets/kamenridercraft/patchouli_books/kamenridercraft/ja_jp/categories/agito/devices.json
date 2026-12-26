@@ -1,0 +1,7 @@
+{
+	"parent": "kamenridercraft:agito/main",
+    "name": "変身ベルト",
+    "description": "仮面ライダーアギトに関連するライダーと擬似ライダーの変身ベルト及び防具一覧です。また、このカテゴリ内のベルト、防具は$(l:agito/items/agito_of_seed)アギトの種子$(/l)を使い金床で修理することができます。",
+    "icon": "kamenridercraft:alter_ring",
+    "sortnum": 1
+}

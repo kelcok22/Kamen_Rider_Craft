@@ -1,0 +1,24 @@
+{
+	"name": "ファイズ装備一式",
+	"icon": "kamenridercraft:faizhead",
+	"category": "kamenridercraft:faiz/devices",
+	"sortnum": 0,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "ファイズ系ライダーのベルトと共に装備することで、該当するライダーに変身することができます。$(br2)ドロップするmob:$(li)$(l:faiz/mobs/riotrooper)ライオトルーパー$(/l)$(li)$(l:faiz/mobs/orga)仮面ライダーオーガ$(/l)$(li)$(l:faiz/mobs/muez)仮面ライダーミューズ$(/l)"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:faiz/faizhead"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:faiz/faiztroso"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:faiz/faizlegs"
+		}
+	]
+}

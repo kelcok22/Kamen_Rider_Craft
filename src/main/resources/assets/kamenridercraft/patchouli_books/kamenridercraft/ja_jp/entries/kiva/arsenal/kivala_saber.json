@@ -1,0 +1,16 @@
+{
+	"name": "キバーラセイバー",
+	"icon": "kamenridercraft:kivala_saber",
+	"category": "kamenridercraft:kiva/arsenal",
+	"sortnum": 13,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダー×仮面ライダー W&ディケイド MOVIE大戦2010 (2009年劇場公開)$(br2)$(l:kiva/riders/kiva-la)仮面ライダーキバーラ$(/l)の使用する武器として登場しました。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:kiva/kivala_saber"
+		}
+	]
+}

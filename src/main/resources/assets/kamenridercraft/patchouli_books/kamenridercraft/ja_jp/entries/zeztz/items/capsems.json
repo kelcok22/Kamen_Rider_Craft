@@ -1,0 +1,805 @@
+{
+	"name": "カプセム",
+	"icon": "kamenridercraft:impact_capsem",
+	"category": "kamenridercraft:zeztz/items",
+	"sortnum": 1,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"anchor": "impact_capsem",
+			"text": "登場作品:$(li)仮面ライダーゼッツ (2025年TV放送)$(br2)$(l:zeztz/devices/zeztz_driver)ゼッツドライバー$(/l)の作成に使用されます。$(br2)$(l:zeztz/devices/zeztz_driver)ゼッツドライバー$(/l)装備時に使用すると$(l:zeztz/riders/zeztz#impact)フィジカムインパクト$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:impact_capsem",
+			"text": "$(l:misc/blocks/machine_blocks#capsem_dropper)カプセムドロッパー$(/l)に$(l:zeztz/items/code_capsem)コードカプセム$(/l)を使用することで一定確率で入手可能。"
+		},
+      {
+        "type": "patchouli:text",
+        "anchor": "transform_capsem",
+        "title": "トランスフォームカプセム",
+        "text": "登場作品:$(li)仮面ライダーゼッツ (2025年TV放送)$(br2)$(l:zeztz/devices/zeztz_driver)ゼッツドライバー$(/l)装備時に使用すると$(l:zeztz/riders/zeztz#transform)フィジカムトランスフォーム$(/l)に変身できます。"
+      },
+      {
+        "type": "patchouli:spotlight",
+        "link_recipe": true,
+        "item": "kamenridercraft:transform_capsem",
+        "title": " ",
+        "text": "$(l:misc/blocks/machine_blocks#capsem_dropper)カプセムドロッパー$(/l)に$(l:zeztz/items/code_capsem)コードカプセム$(/l)を使用することで一定確率で入手可能。"
+      },
+      {
+        "type": "patchouli:text",
+        "anchor": "wing_capsem",
+        "title": "ウイングカプセム",
+        "text": "登場作品:$(li)仮面ライダーゼッツ (2025年TV放送)$(br2)$(l:zeztz/devices/zeztz_driver)ゼッツドライバー$(/l)装備時に使用すると$(l:zeztz/riders/zeztz#wing)フィジカムウイング$(/l)に変身できます。"
+      },
+      {
+        "type": "patchouli:spotlight",
+        "link_recipe": true,
+        "item": "kamenridercraft:wing_capsem",
+        "title": " ",
+        "text": "$(l:misc/blocks/machine_blocks#capsem_dropper)カプセムドロッパー$(/l)に$(l:zeztz/items/code_capsem)コードカプセム$(/l)を使用することで一定確率で入手可能。"
+      },
+		{
+			"type": "patchouli:text",
+			"anchor": "stream_capsem",
+			"title": "ストリームカプセム",
+			"text": "登場作品:$(li)仮面ライダーゼッツ (2025年TV放送)$(br2)$(l:zeztz/devices/zeztz_driver)ゼッツドライバー$(/l)装備時に使用すると$(l:zeztz/riders/zeztz#stream)テクノロムストリーム$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:stream_capsem",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#capsem_dropper)カプセムドロッパー$(/l)に$(l:zeztz/items/code_capsem)コードカプセム$(/l)を使用することで一定確率で入手可能。"
+		},
+      {
+        "type": "patchouli:text",
+        "anchor": "machinery_capsem",
+        "title": "マシナリーカプセム",
+        "text": "登場作品:$(li)仮面ライダーゼッツ (2025年TV放送)$(br2)$(l:zeztz/devices/zeztz_driver)ゼッツドライバー$(/l)装備時に使用すると$(l:zeztz/riders/zeztz#machinery)テクノロムマシナリー$(/l)に変身できます。"
+      },
+      {
+        "type": "patchouli:spotlight",
+        "link_recipe": true,
+        "item": "kamenridercraft:machinery_capsem",
+        "title": " ",
+        "text": "$(l:misc/blocks/machine_blocks#capsem_dropper)カプセムドロッパー$(/l)に$(l:zeztz/items/code_capsem)コードカプセム$(/l)を使用することで一定確率で入手可能。"
+      },
+      {
+        "type": "patchouli:text",
+        "anchor": "projection_capsem",
+        "title": "プロジェクションカプセム",
+        "text": "登場作品:$(li)仮面ライダーゼッツ (2025年TV放送)$(br2)$(l:zeztz/devices/zeztz_driver)ゼッツドライバー$(/l)装備時に使用すると$(l:zeztz/riders/zeztz#projection)ゼッツテクノロムプロジェクション$(/l)に変身できます。$(br2)$(l:zeztz/devices/metamateriam_belt)メタマテリアムベルト$(/l)装備時に使用すると$(l:zeztz/riders/zeztz#projection)メタマテリアムテクノロムプロジェクション$(/l)に変身できます。"
+      },
+      {
+        "type": "patchouli:spotlight",
+        "link_recipe": true,
+        "item": "kamenridercraft:projection_capsem",
+        "title": " ",
+        "text": "$(l:misc/blocks/machine_blocks#capsem_dropper)カプセムドロッパー$(/l)に$(l:zeztz/items/code_capsem)コードカプセム$(/l)を使用することで一定確率で入手可能。"
+      },
+		{
+			"type": "patchouli:text",
+			"anchor": "recovery_capsem",
+			"title": "リカバリーカプセム",
+			"text": "登場作品:$(li)仮面ライダーゼッツ (2025年TV放送)$(br2)$(l:zeztz/devices/zeztz_driver)ゼッツドライバー$(/l)装備時に使用すると$(l:zeztz/riders/zeztz#recovery)エスプリムリカバリー$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:recovery_capsem",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#capsem_dropper)カプセムドロッパー$(/l)に$(l:zeztz/items/code_capsem)コードカプセム$(/l)を使用することで一定確率で入手可能。"
+		},
+      {
+        "type": "patchouli:text",
+        "anchor": "barrier_capsem",
+        "title": "バリアカプセム",
+        "text": "登場作品:$(li)仮面ライダーゼッツ (2025年TV放送)$(br2)$(l:zeztz/devices/zeztz_driver)ゼッツドライバー$(/l)装備時に使用すると$(l:zeztz/riders/zeztz#barrier)エスプリムバリア$(/l)に変身できます。"
+      },
+      {
+        "type": "patchouli:spotlight",
+        "link_recipe": true,
+        "item": "kamenridercraft:barrier_capsem",
+        "title": " ",
+        "text": "$(l:misc/blocks/machine_blocks#capsem_dropper)カプセムドロッパー$(/l)に$(l:zeztz/items/code_capsem)コードカプセム$(/l)を使用することで一定確率で入手可能。"
+      },
+		{
+			"type": "patchouli:text",
+			"anchor": "wonder_capsem",
+			"title": "ワンダーカプセム",
+			"text": "登場作品:$(li)仮面ライダーゼッツ (2025年TV放送)$(br2)$(l:zeztz/devices/zeztz_driver)ゼッツドライバー$(/l)装備時に使用すると$(l:zeztz/riders/zeztz#wonder)パラダイムワンダー$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:wonder_capsem",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#capsem_dropper)カプセムドロッパー$(/l)に$(l:zeztz/items/code_capsem)コードカプセム$(/l)を使用することで一定確率で入手可能。"
+		},
+      {
+        "type": "patchouli:text",
+        "anchor": "gravity_capsem",
+        "title": "グラビティカプセム",
+        "text": "登場作品:$(li)仮面ライダーゼッツ (2025年TV放送)$(br2)$(l:zeztz/devices/zeztz_driver)ゼッツドライバー$(/l)装備時に使用すると$(l:zeztz/riders/zeztz#gravity)パラダイムグラビティ$(/l)に変身できます。"
+      },
+      {
+        "type": "patchouli:spotlight",
+        "link_recipe": true,
+        "item": "kamenridercraft:gravity_capsem",
+        "title": " ",
+        "text": "$(l:misc/blocks/machine_blocks#capsem_dropper)カプセムドロッパー$(/l)に$(l:zeztz/items/code_capsem)コードカプセム$(/l)を使用することで一定確率で入手可能。"
+      },
+      {
+        "type": "patchouli:text",
+        "anchor": "plasma_capsem",
+        "title": "プラズマカプセム",
+        "text": "登場作品:$(li)仮面ライダーゼッツ (2025年TV放送)$(br2)$(l:zeztz/devices/zeztz_driver)ゼッツドライバー$(/l)装備時に使用すると$(l:zeztz/riders/zeztz#plasma)ゼッツイナズマプラズマ$(/l)に変身できます。$(br2)$(l:zeztz/devices/metamateriam_belt)メタマテリアムベルト$(/l)装備時に使用すると$(l:zeztz/riders/zeztz#plasma)メタマテリアムイナズマプラズマ$(/l)に変身できます。"
+      },
+      {
+        "type": "patchouli:spotlight",
+        "link_recipe": true,
+        "item": "kamenridercraft:plasma_capsem",
+        "title": " ",
+        "text": "$(l:zeztz/items/capsems#void_capsem)ヴォイドカプセム$(/l)を所持している状態で落雷に遭うことで入手可能。"
+      },
+      {
+        "type": "patchouli:text",
+        "anchor": "booster_capsem",
+        "title": "ブースターカプセム",
+        "text": "登場作品:$(li)仮面ライダーゼッツ (2025年TV放送)$(br2)$(l:zeztz/devices/zeztz_driver)ゼッツドライバー$(/l)装備時に使用すると$(l:zeztz/riders/zeztz#booster)プラズマブースター$(/l)に変身できます。"
+      },
+      {
+        "type": "patchouli:spotlight",
+        "link_recipe": true,
+        "item": "kamenridercraft:booster_capsem",
+        "title": " ",
+        "text": "$(l:zeztz/items/capsems#plasma_capsem)プラズマカプセム$(/l)を所持した状態で$(l:misc/blocks/machine_blocks#capsem_dropper)カプセムドロッパー$(/l)に$(l:zeztz/items/code_capsem)コードカプセム$(/l)を使用することで一定確率で入手可能。"
+      },
+      {
+        "type": "patchouli:text",
+        "anchor": "dualmare_capsem",
+        "title": "デュアルメアカプセム",
+        "text": "登場作品:$(li)仮面ライダーゼッツ (2025年TV放送)$(br2)$(l:zeztz/devices/zeztz_driver)ゼッツドライバー$(/l)装備時に使用すると$(l:zeztz/riders/zeztz#catastrom)カタストロム$(/l)または$(l:zeztz/riders/zeztz#orderm)オルデルム$(/l)に変身できます。"
+      },
+      {
+        "type": "patchouli:crafting",
+        "recipe": "kamenridercraft:zeztz/dualmare_capsem"
+      },
+      {
+        "type": "patchouli:text",
+        "anchor": "exdreamrise_capsem",
+        "title": "エクスドリームライズカプセム",
+        "text": "登場作品:$(li)仮面ライダーゼッツ (2025年TV放送)$(br2)$(l:zeztz/devices/zeztz_exdream_driver)ゼッツエクスドリームドライバー$(/l)の作成に使用されます。$(br2)$(l:zeztz/devices/zeztz_exdream_driver)ゼッツエクスドリームドライバー$(/l)装備時に使用すると$(l:zeztz/riders/zeztz_exdream)エクスドリーム$(/l)に変身できます。"
+      },
+      {
+        "type": "patchouli:spotlight",
+        "link_recipe": true,
+        "item": "kamenridercraft:exdreamrise_capsem",
+        "title": " ",
+        "text": "サバイバルでの入手は現時点で不可能です。"
+      },
+      {
+        "type": "patchouli:text",
+        "anchor": "zeztz_and_code_zeroider_capsem",
+        "title": "ゼッツ&コードゼロイダーカプセム",
+        "text": "登場作品:$(li)仮面ライダーゼッツ かっとばせ！巨大ロボット コードゼロイダー！！ (2026年OV発売)$(br2)$(l:zeztz/devices/zeztz_driver)ゼッツドライバー$(/l)装備時に使用すると$(l:zeztz/riders/zeztz#zeroider)インパクトゼロイダー$(/l)に変身できます。"
+      },
+      {
+        "type": "patchouli:crafting",
+        "recipe": "kamenridercraft:zeztz/zeztz_and_code_zeroider_capsem"
+      },
+      {
+        "type": "patchouli:text",
+        "anchor": "charge_capsem",
+        "title": "チャージカプセム",
+        "text": "登場作品:$(li)仮面ライダーゼッツ Into the Dream (2026年上演)$(br2)$(l:zeztz/devices/zeztz_driver)ゼッツドライバー$(/l)装備時に使用すると$(l:zeztz/riders/zeztz#charge)ヴィジョンズ$(/l)に変身できます。"
+      },
+      {
+        "type": "patchouli:spotlight",
+        "link_recipe": true,
+        "item": "kamenridercraft:charge_capsem",
+        "title": " ",
+        "text": "$(l:misc/stageshow)ステージショー$(/l)内部にて入手可能。"
+      },
+      {
+        "type": "patchouli:text",
+        "anchor": "erase_capsem",
+        "title": "イレイスカプセム",
+        "text": "登場作品:$(li)仮面ライダーゼッツ (2025年TV放送)$(br2)$(l:zeztz/devices/knight_invoker)ナイトインヴォーカー$(/l)の作成に使用されます。"
+      },
+      {
+        "type": "patchouli:spotlight",
+        "link_recipe": true,
+        "item": "kamenridercraft:erase_capsem",
+        "title": " ",
+        "text": "ドロップするmob:$(li)$(l:zeztz/mobs/nox_mob)ノクスナイト$(/l)"
+      },
+      {
+        "type": "patchouli:text",
+        "anchor": "extra_capsem",
+        "title": "エクストラカプセム",
+        "text": "登場作品:$(li)仮面ライダーゼッツ (2025年TV放送)$(br2)$(l:zeztz/devices/lord_invoker#lord_invoker_three)ロードインヴォーカー(ロードスリー)$(/l)の作成に使用されます。$(br2)$(l:zeztz/devices/lord_invoker#lord_invoker_three)ロードインヴォーカー(ロードスリー)$(/l)装備時に使用すると$(l:zeztz/riders/lord_three#extra)基本フォーム$(/l)に変身できます。"
+      },
+      {
+        "type": "patchouli:spotlight",
+        "link_recipe": true,
+        "item": "kamenridercraft:extra_capsem",
+        "title": " ",
+        "text": "サバイバルでの入手は現時点で不可能です。"
+      },
+      {
+        "type": "patchouli:text",
+        "anchor": "shock_capsem",
+        "title": "ショックカプセム",
+        "text": "登場作品:$(li)仮面ライダーゼッツ (2025年TV放送)$(br2)$(l:zeztz/devices/lord_invoker#lord_invoker_five)ロードインヴォーカー(ロードファイブ)$(/l)の作成に使用されます。"
+      },
+      {
+        "type": "patchouli:spotlight",
+        "link_recipe": true,
+        "item": "kamenridercraft:shock_capsem",
+        "title": " ",
+        "text": "サバイバルでの入手は現時点で不可能です。"
+      },
+      {
+        "type": "patchouli:text",
+        "anchor": "panic_capsem",
+        "title": "パニックカプセム",
+        "text": "登場作品:$(li)仮面ライダーゼッツ (2025年TV放送)$(br2)$(l:zeztz/devices/lord_invoker#lord_invoker_six)ロードインヴォーカー(ロードシックス)$(/l)の作成に使用されます。"
+      },
+      {
+        "type": "patchouli:spotlight",
+        "link_recipe": true,
+        "item": "kamenridercraft:panic_capsem",
+        "title": " ",
+        "text": "サバイバルでの入手は現時点で不可能です。"
+      },
+      {
+        "type": "patchouli:text",
+        "anchor": "clear_capsem",
+        "title": "クリアカプセム",
+        "text": "登場作品:$(li)仮面ライダーゼッツ (2025年TV放送)"
+      },
+      {
+        "type": "patchouli:spotlight",
+        "link_recipe": true,
+        "item": "kamenridercraft:clear_capsem",
+        "title": " ",
+        "text": "サバイバルでの入手は現時点で不可能です。"
+      },
+      {
+        "type": "patchouli:text",
+        "anchor": "lord_booster_capsem",
+        "title": "ロードブースターカプセム",
+        "text": "登場作品:$(li)仮面ライダーゼッツ (2025年TV放送)$(br2)$(l:zeztz/devices/lord_invoker#lord_invoker_three)ロードインヴォーカー(ロードスリー)$(/l)装備時に使用すると$(l:zeztz/riders/lord_three#booster)ブースター$(/l)に変身できます。"
+      },
+      {
+        "type": "patchouli:spotlight",
+        "link_recipe": true,
+        "item": "kamenridercraft:lord_booster_capsem",
+        "title": " ",
+        "text": "サバイバルでの入手は現時点で不可能です。"
+      },
+      {
+        "type": "patchouli:text",
+        "anchor": "punish_capsem",
+        "title": "Punishカプセム",
+        "text": "登場作品:$(li)仮面ライダーゼッツ (2025年TV放送)"
+      },
+      {
+        "type": "patchouli:spotlight",
+        "link_recipe": true,
+        "item": "kamenridercraft:punish_capsem",
+        "title": " ",
+        "text": "サバイバルでの入手は現時点で不可能です。"
+      },
+      {
+        "type": "patchouli:text",
+        "anchor": "shadow_capsem",
+        "title": "シャドウカプセム",
+        "text": "登場作品:$(li)仮面ライダーゼッツ (2025年TV放送)$(br2)$(l:zeztz/devices/nox_driver)ノクスドライバー$(/l)の作成に使用されます。$(br2)$(br2)$(l:zeztz/devices/nox_driver)ノクスドライバー$(/l)装備時に使用すると$(l:zeztz/riders/nox#shadow)ノーマルの状態$(/l)に変身できます。"
+      },
+      {
+        "type": "patchouli:spotlight",
+        "link_recipe": true,
+        "item": "kamenridercraft:shadow_capsem",
+        "title": " ",
+        "text": "ドロップするmob:$(li)$(l:zeztz/mobs/nox_mob)ノクスナイト$(/l)"
+      },
+      {
+        "type": "patchouli:text",
+        "anchor": "gun_capsem",
+        "title": "ガンカプセム",
+        "text": "登場作品:$(li)仮面ライダーゼッツ (2025年TV放送)$(br2)$(br2)$(l:zeztz/devices/nox_driver)ノクスドライバー$(/l)装備時に使用すると$(l:zeztz/riders/nox#gun)ガンシャドウ$(/l)に変身できます。"
+      },
+      {
+        "type": "patchouli:spotlight",
+        "link_recipe": true,
+        "item": "kamenridercraft:gun_capsem",
+        "title": " ",
+        "text": "ドロップするmob:$(li)$(l:zeztz/mobs/nox_mob)ノクスナイト$(/l)"
+      },
+      {
+        "type": "patchouli:text",
+        "anchor": "wolf_capsem",
+        "title": "ウルフカプセム",
+        "text": "登場作品:$(li)仮面ライダーゼッツ (2025年TV放送)$(br2)$(br2)$(l:zeztz/devices/nox_driver)ノクスドライバー$(/l)装備時に使用すると$(l:zeztz/riders/nox#wolf)ウルフシャドウ$(/l)に変身できます。"
+      },
+      {
+        "type": "patchouli:spotlight",
+        "link_recipe": true,
+        "item": "kamenridercraft:wolf_capsem",
+        "title": " ",
+        "text": "ドロップするmob:$(li)$(l:zeztz/mobs/nox_mob)ノクスナイト$(/l)"
+      },      {
+        "type": "patchouli:text",
+        "anchor": "midnight_shadow_capsem",
+        "title": "ミッドナイトシャドウカプセム",
+        "text": "登場作品:$(li)仮面ライダーゼッツ (2025年TV放送)$(br2)$(br2)$(l:zeztz/devices/nox_driver)ノクスドライバー$(/l)装備時に使用すると$(l:zeztz/riders/nox#midnight_shadow)ミッドナイトシャドウフォーム$(/l)に変身できます。"
+      },
+      {
+        "type": "patchouli:spotlight",
+        "link_recipe": true,
+        "item": "kamenridercraft:midnight_shadow_capsem",
+        "title": " ",
+        "text": "サバイバルでの入手は現時点で不可能です。"
+      },
+      {
+        "type": "patchouli:text",
+        "anchor": "darkness_capsem",
+        "title": "ダークネスカプセム",
+        "text": "登場作品:$(li)仮面ライダーゼッツ (2025年TV放送)$(br2)$(l:zeztz/devices/zeztz_darkness_belt)ゼッツダークネスベルト$(/l)装備時に使用すると$(l:zeztz/riders/zeztz_darkness#normal)基本フォーム$(/l)及び$(l:zeztz/riders/zeztz_darkness#powered_up)強化$(/l)に変身できます。"
+      },
+      {
+        "type": "patchouli:spotlight",
+        "link_recipe": true,
+        "item": "kamenridercraft:darkness_capsem",
+        "title": " ",
+        "text": "サバイバルでの入手は現時点では不可能です。"
+      },
+      {
+        "type": "patchouli:text",
+        "anchor": "void_capsem",
+        "title": "ヴォイドカプセム",
+        "text": "登場作品:$(li)仮面ライダーゼッツ (2025年TV放送)"
+      },
+      {
+        "type": "patchouli:spotlight",
+        "link_recipe": true,
+        "item": "kamenridercraft:void_capsem",
+        "title": " ",
+        "text": "ドロップするmob:$(li)$(l:zeztz/mobs/nox_mob)ノクスナイト$(/l)"
+      },
+      {
+        "type": "patchouli:text",
+        "anchor": "song_capsem",
+        "title": "ゼッツカプセム(シンギングver.)",
+        "text": "登場作品:$(li)ライダーカプセム付き主題歌CD・ゼッツカプセム（シンギングver） (2025年玩具収録)"
+      },
+      {
+        "type": "patchouli:spotlight",
+        "link_recipe": true,
+        "item": "kamenridercraft:song_capsem",
+        "title": " ",
+        "text": "$(l:misc/blocks/machine_blocks#capsem_dropper)カプセムドロッパー$(/l)に$(l:zeztz/items/code_capsem)コードカプセム$(/l)を使用することで一定確率で入手可能。"
+      },
+      {
+        "type": "patchouli:text",
+        "anchor": "sweets_capsem",
+        "title": "ゼッツカプセム(スイーツver.)",
+        "text": "登場作品:$(li)DXゼッツブーツ (2025年玩具収録)"
+      },
+      {
+        "type": "patchouli:spotlight",
+        "link_recipe": true,
+        "item": "kamenridercraft:sweets_capsem",
+        "title": " ",
+        "text": "$(l:misc/items/gashapon_capsules#halloween_gashapon_capsule)ハロウィーンガシャポンカプセル$(/l)を開封することで入手可能。"
+      },
+      {
+        "type": "patchouli:text",
+        "anchor": "charadeco_capsem",
+        "title": "ゼッツカプセム(キャラデコver.)",
+        "text": "登場作品:$(li)キャラデコお祝いケーキ 仮面ライダーゼッツ (2025年発売)"
+      },
+      {
+        "type": "patchouli:spotlight",
+        "link_recipe": true,
+        "item": "kamenridercraft:charadeco_capsem",
+        "title": " ",
+        "text": "$(l:misc/items/gift)プレゼント$(/l)を開封することで入手可能。"
+      },
+      {
+        "type": "patchouli:text",
+        "anchor": "gochizo_capsem",
+        "title": "ゴチゾウカプセム",
+        "text": "登場作品:$(li)DXゼッツゴチゾウ＆ゴチゾウカプセムセット (2025年玩具収録)"
+      },
+      {
+        "type": "patchouli:spotlight",
+        "link_recipe": true,
+        "item": "kamenridercraft:gochizo_capsem",
+        "title": " ",
+        "text": "cityディメンション内で$(l:misc/blocks/machine_blocks#capsem_dropper)カプセムドロッパー$(/l)に$(l:zeztz/items/code_capsem)コードカプセム$(/l)を使用することで一定確率で入手可能。"
+      },
+      {
+        "type": "patchouli:text",
+        "anchor": "impact_capsem_gold",
+        "title": "インパクトカプセム(ゴールドVer.)",
+        "text": "登場作品:$(li)DXライダーカプセムセットEX フィジカムゴールドver. (2025年玩具収録)"
+      },
+      {
+        "type": "patchouli:spotlight",
+        "link_recipe": true,
+        "item": "kamenridercraft:impact_capsem_gold",
+        "title": " ",
+        "text": "サバイバルでの入手は現時点で不可能です。"
+      },
+      {
+        "type": "patchouli:text",
+        "anchor": "transform_capsem_gold",
+        "title": "トランスフォームカプセム(ゴールドVer.)",
+        "text": "登場作品:$(li)DXライダーカプセムセットEX フィジカムゴールドver. (2025年玩具収録)"
+      },
+      {
+        "type": "patchouli:spotlight",
+        "link_recipe": true,
+        "item": "kamenridercraft:transform_capsem_gold",
+        "title": " ",
+        "text": "サバイバルでの入手は現時点で不可能です。"
+      },
+      {
+        "type": "patchouli:text",
+        "anchor": "wing_capsem_gold",
+        "title": "ウィングカプセム(ゴールドVer.)",
+        "text": "登場作品:$(li)DXライダーカプセムセットEX フィジカムゴールドver. (2025年玩具収録)"
+      },
+      {
+        "type": "patchouli:spotlight",
+        "link_recipe": true,
+        "item": "kamenridercraft:wing_capsem_gold",
+        "title": " ",
+        "text": "サバイバルでの入手は現時点で不可能です。"
+      },
+      {
+        "type": "patchouli:text",
+        "anchor": "kuuga_capsem",
+        "title": "クウガカプセム",
+        "text": "登場作品:$(li)DXレジェンドライダーカプセムセット01 (2025年玩具収録)"
+      },
+      {
+        "type": "patchouli:spotlight",
+        "link_recipe": true,
+        "item": "kamenridercraft:kuuga_capsem",
+        "title": " ",
+        "text": "cityディメンション内で$(l:misc/blocks/machine_blocks#capsem_dropper)カプセムドロッパー$(/l)に$(l:zeztz/items/code_capsem)コードカプセム$(/l)を使用することで一定確率で入手可能。"
+      },
+      {
+        "type": "patchouli:text",
+        "anchor": "agito_capsem",
+        "title": "アギトカプセム",
+        "text": "登場作品:$(li)DXレジェンドライダーカプセムセット02 (2025年玩具収録)"
+      },
+      {
+        "type": "patchouli:spotlight",
+        "link_recipe": true,
+        "item": "kamenridercraft:agito_capsem",
+        "title": " ",
+        "text": "cityディメンション内で$(l:misc/blocks/machine_blocks#capsem_dropper)カプセムドロッパー$(/l)に$(l:zeztz/items/code_capsem)コードカプセム$(/l)を使用することで一定確率で入手可能。"
+      },
+      {
+        "type": "patchouli:text",
+        "anchor": "ryuki_capsem",
+        "title": "龍騎カプセム",
+        "text": "登場作品:$(li)GPライダーカプセム01 (2025年玩具収録)"
+      },
+      {
+        "type": "patchouli:spotlight",
+        "link_recipe": true,
+        "item": "kamenridercraft:ryuki_capsem",
+        "title": " ",
+        "text": "cityディメンション内で$(l:misc/blocks/machine_blocks#capsem_dropper)カプセムドロッパー$(/l)に$(l:zeztz/items/code_capsem)コードカプセム$(/l)を使用することで一定確率で入手可能。"
+      },
+      {
+        "type": "patchouli:text",
+        "anchor": "faiz_capsem",
+        "title": "ファイズカプセム",
+        "text": "登場作品:$(li)DXゼッツフォン (2025年玩具収録)"
+      },
+      {
+        "type": "patchouli:spotlight",
+        "link_recipe": true,
+        "item": "kamenridercraft:faiz_capsem",
+        "title": " ",
+        "text": "cityディメンション内で$(l:misc/blocks/machine_blocks#capsem_dropper)カプセムドロッパー$(/l)に$(l:zeztz/items/code_capsem)コードカプセム$(/l)を使用することで一定確率で入手可能。"
+      },
+      {
+        "type": "patchouli:text",
+        "anchor": "blade_capsem",
+        "title": "ブレイドカプセム",
+        "text": "登場作品:$(li)GPライダーカプセム01 (2025年玩具収録)"
+      },
+      {
+        "type": "patchouli:spotlight",
+        "link_recipe": true,
+        "item": "kamenridercraft:blade_capsem",
+        "title": " ",
+        "text": "cityディメンション内で$(l:misc/blocks/machine_blocks#capsem_dropper)カプセムドロッパー$(/l)に$(l:zeztz/items/code_capsem)コードカプセム$(/l)を使用することで一定確率で入手可能。"
+      },
+      {
+        "type": "patchouli:text",
+        "anchor": "hibiki_capsem",
+        "title": "響鬼カプセム",
+        "text": "登場作品:$(li)SGライダーカプセム01 (2025年玩具収録)"
+      },
+      {
+        "type": "patchouli:spotlight",
+        "link_recipe": true,
+        "item": "kamenridercraft:hibiki_capsem",
+        "title": " ",
+        "text": "cityディメンション内で$(l:misc/blocks/machine_blocks#capsem_dropper)カプセムドロッパー$(/l)に$(l:zeztz/items/code_capsem)コードカプセム$(/l)を使用することで一定確率で入手可能。"
+      },
+      {
+        "type": "patchouli:text",
+        "anchor": "kabuto_capsem",
+        "title": "カブトカプセム",
+        "text": "登場作品:$(li)DXレジェンドライダーカプセムセット04 (2025年玩具収録)"
+      },
+      {
+        "type": "patchouli:spotlight",
+        "link_recipe": true,
+        "item": "kamenridercraft:kabuto_capsem",
+        "title": " ",
+        "text": "cityディメンション内で$(l:misc/blocks/machine_blocks#capsem_dropper)カプセムドロッパー$(/l)に$(l:zeztz/items/code_capsem)コードカプセム$(/l)を使用することで一定確率で入手可能。"
+      },
+      {
+        "type": "patchouli:text",
+        "anchor": "den_o_capsem",
+        "title": "電王カプセム",
+        "text": "登場作品:$(li)DXゼッツライセンス (2025年玩具収録)"
+      },
+      {
+        "type": "patchouli:spotlight",
+        "link_recipe": true,
+        "item": "kamenridercraft:den_o_capsem",
+        "title": " ",
+        "text": "cityディメンション内で$(l:misc/blocks/machine_blocks#capsem_dropper)カプセムドロッパー$(/l)に$(l:zeztz/items/code_capsem)コードカプセム$(/l)を使用することで一定確率で入手可能。"
+      },
+      {
+        "type": "patchouli:text",
+        "anchor": "kiva_capsem",
+        "title": "キバカプセム",
+        "text": "登場作品:$(li)GPライダーカプセム02 (2025年玩具収録)"
+      },
+      {
+        "type": "patchouli:spotlight",
+        "link_recipe": true,
+        "item": "kamenridercraft:kiva_capsem",
+        "title": " ",
+        "text": "cityディメンション内で$(l:misc/blocks/machine_blocks#capsem_dropper)カプセムドロッパー$(/l)に$(l:zeztz/items/code_capsem)コードカプセム$(/l)を使用することで一定確率で入手可能。"
+      },
+      {
+        "type": "patchouli:text",
+        "anchor": "decade_capsem",
+        "title": "ディケイドカプセム",
+        "text": "登場作品:$(li)DXぜッツカメラ (2025年玩具収録)"
+      },
+      {
+        "type": "patchouli:spotlight",
+        "link_recipe": true,
+        "item": "kamenridercraft:decade_capsem",
+        "title": " ",
+        "text": "cityディメンション内で$(l:misc/blocks/machine_blocks#capsem_dropper)カプセムドロッパー$(/l)に$(l:zeztz/items/code_capsem)コードカプセム$(/l)を使用することで一定確率で入手可能。"
+      },
+      {
+        "type": "patchouli:text",
+        "anchor": "w_capsem",
+        "title": "Wカプセム",
+        "text": "登場作品:$(li)DXぜッツセンサー (2025年玩具収録)"
+      },
+      {
+        "type": "patchouli:spotlight",
+        "link_recipe": true,
+        "item": "kamenridercraft:w_capsem",
+        "title": " ",
+        "text": "cityディメンション内で$(l:misc/blocks/machine_blocks#capsem_dropper)カプセムドロッパー$(/l)に$(l:zeztz/items/code_capsem)コードカプセム$(/l)を使用することで一定確率で入手可能。"
+      },
+      {
+        "type": "patchouli:text",
+        "anchor": "ooo_capsem",
+        "title": "オーズカプセム",
+        "text": "登場作品:$(li)DXレジェンドライダーカプセムセット02 (2025年玩具収録)"
+      },
+      {
+        "type": "patchouli:spotlight",
+        "link_recipe": true,
+        "item": "kamenridercraft:ooo_capsem",
+        "title": " ",
+        "text": "cityディメンション内で$(l:misc/blocks/machine_blocks#capsem_dropper)カプセムドロッパー$(/l)に$(l:zeztz/items/code_capsem)コードカプセム$(/l)を使用することで一定確率で入手可能。"
+      },
+      {
+        "type": "patchouli:text",
+        "anchor": "fourze_capsem",
+        "title": "フォーゼカプセム",
+        "text": "登場作品:$(li)DXレジェンドライダーカプセムセット01 (2025年玩具収録)"
+      },
+      {
+        "type": "patchouli:spotlight",
+        "link_recipe": true,
+        "item": "kamenridercraft:fourze_capsem",
+        "title": " ",
+        "text": "cityディメンション内で$(l:misc/blocks/machine_blocks#capsem_dropper)カプセムドロッパー$(/l)に$(l:zeztz/items/code_capsem)コードカプセム$(/l)を使用することで一定確率で入手可能。"
+      },
+      {
+        "type": "patchouli:text",
+        "anchor": "wizard_capsem",
+        "title": "ウィザードカプセム",
+        "text": "登場作品:$(li)SGライダーカプセム01 (2025年玩具収録)"
+      },
+      {
+        "type": "patchouli:spotlight",
+        "link_recipe": true,
+        "item": "kamenridercraft:wizard_capsem",
+        "title": " ",
+        "text": "cityディメンション内で$(l:misc/blocks/machine_blocks#capsem_dropper)カプセムドロッパー$(/l)に$(l:zeztz/items/code_capsem)コードカプセム$(/l)を使用することで一定確率で入手可能。"
+      },
+      {
+        "type": "patchouli:text",
+        "anchor": "gaim_capsem",
+        "title": "鎧武カプセム",
+        "text": "登場作品:$(li)DXレジェンドライダーカプセムセット04 (2025年玩具収録)"
+      },
+      {
+        "type": "patchouli:spotlight",
+        "link_recipe": true,
+        "item": "kamenridercraft:gaim_capsem",
+        "title": " ",
+        "text": "cityディメンション内で$(l:misc/blocks/machine_blocks#capsem_dropper)カプセムドロッパー$(/l)に$(l:zeztz/items/code_capsem)コードカプセム$(/l)を使用することで一定確率で入手可能。"
+      },
+      {
+        "type": "patchouli:text",
+        "anchor": "drive_capsem",
+        "title": "ドライブカプセム",
+        "text": "登場作品:$(li)ドライブカプセム付属ヒーロー柄Tシャツ (2025年玩具収録)"
+      },
+      {
+        "type": "patchouli:spotlight",
+        "link_recipe": true,
+        "item": "kamenridercraft:drive_capsem",
+        "title": " ",
+        "text": "cityディメンション内で$(l:misc/blocks/machine_blocks#capsem_dropper)カプセムドロッパー$(/l)に$(l:zeztz/items/code_capsem)コードカプセム$(/l)を使用することで一定確率で入手可能。"
+      },
+      {
+        "type": "patchouli:text",
+        "anchor": "ghost_capsem",
+        "title": "ゴーストカプセム",
+        "text": "登場作品:$(li)テレビマガジン (2025年冬号収録)"
+      },
+      {
+        "type": "patchouli:spotlight",
+        "link_recipe": true,
+        "item": "kamenridercraft:ghost_capsem",
+        "title": " ",
+        "text": "cityディメンション内で$(l:misc/blocks/machine_blocks#capsem_dropper)カプセムドロッパー$(/l)に$(l:zeztz/items/code_capsem)コードカプセム$(/l)を使用することで一定確率で入手可能。"
+      },
+      {
+        "type": "patchouli:text",
+        "anchor": "ex_aid_capsem",
+        "title": "エグゼイドカプセム",
+        "text": "登場作品:$(li)DXレジェンドライダーカプセムセット03 (2025年玩具収録)"
+      },
+      {
+        "type": "patchouli:spotlight",
+        "link_recipe": true,
+        "item": "kamenridercraft:ex_aid_capsem",
+        "title": " ",
+        "text": "cityディメンション内で$(l:misc/blocks/machine_blocks#capsem_dropper)カプセムドロッパー$(/l)に$(l:zeztz/items/code_capsem)コードカプセム$(/l)を使用することで一定確率で入手可能。"
+      },
+      {
+        "type": "patchouli:text",
+        "anchor": "build_capsem",
+        "title": "ビルドカプセム",
+        "text": "登場作品:$(li)DXカプセムシリンダー (2025年玩具収録)"
+      },
+      {
+        "type": "patchouli:spotlight",
+        "link_recipe": true,
+        "item": "kamenridercraft:build_capsem",
+        "title": " ",
+        "text": "cityディメンション内で$(l:misc/blocks/machine_blocks#capsem_dropper)カプセムドロッパー$(/l)に$(l:zeztz/items/code_capsem)コードカプセム$(/l)を使用することで一定確率で入手可能。"
+      },
+      {
+        "type": "patchouli:text",
+        "anchor": "zi_o_capsem",
+        "title": "ジオウカプセム",
+        "text": "登場作品:$(li)DXレジェンドライダーカプセムセット03 (2025年玩具収録)"
+      },
+      {
+        "type": "patchouli:spotlight",
+        "link_recipe": true,
+        "item": "kamenridercraft:zi_o_capsem",
+        "title": " ",
+        "text": "cityディメンション内で$(l:misc/blocks/machine_blocks#capsem_dropper)カプセムドロッパー$(/l)に$(l:zeztz/items/code_capsem)コードカプセム$(/l)を使用することで一定確率で入手可能。"
+      },
+      {
+        "type": "patchouli:text",
+        "anchor": "zero_one_capsem",
+        "title": "ゼロワンカプセム",
+        "text": "登場作品:$(li)DXレジェンドライダーカプセムセット04 (2025年玩具収録)"
+      },
+      {
+        "type": "patchouli:spotlight",
+        "link_recipe": true,
+        "item": "kamenridercraft:zero_one_capsem",
+        "title": " ",
+        "text": "cityディメンション内で$(l:misc/blocks/machine_blocks#capsem_dropper)カプセムドロッパー$(/l)に$(l:zeztz/items/code_capsem)コードカプセム$(/l)を使用することで一定確率で入手可能。"
+      },
+      {
+        "type": "patchouli:text",
+        "anchor": "saber_capsem",
+        "title": "セイバーカプセム",
+        "text": "登場作品:$(li)てれびくん (2025年1月号収録)"
+      },
+      {
+        "type": "patchouli:spotlight",
+        "link_recipe": true,
+        "item": "kamenridercraft:saber_capsem",
+        "title": " ",
+        "text": "cityディメンション内で$(l:misc/blocks/machine_blocks#capsem_dropper)カプセムドロッパー$(/l)に$(l:zeztz/items/code_capsem)コードカプセム$(/l)を使用することで一定確率で入手可能。"
+      },
+      {
+        "type": "patchouli:text",
+        "anchor": "revice_capsem",
+        "title": "リバイスカプセム",
+        "text": "登場作品:$(li)てれびくん (2025年11月号収録)"
+      },
+      {
+        "type": "patchouli:spotlight",
+        "link_recipe": true,
+        "item": "kamenridercraft:revice_capsem",
+        "title": " ",
+        "text": "cityディメンション内で$(l:misc/blocks/machine_blocks#capsem_dropper)カプセムドロッパー$(/l)に$(l:zeztz/items/code_capsem)コードカプセム$(/l)を使用することで一定確率で入手可能。"
+      },
+      {
+        "type": "patchouli:text",
+        "anchor": "geats_capsem",
+        "title": "ギーツカプセム",
+        "text": "登場作品:$(li)DXレジェンドライダーカプセムセット04 (2025年玩具収録)"
+      },
+      {
+        "type": "patchouli:spotlight",
+        "link_recipe": true,
+        "item": "kamenridercraft:geats_capsem",
+        "title": " ",
+        "text": "cityディメンション内で$(l:misc/blocks/machine_blocks#capsem_dropper)カプセムドロッパー$(/l)に$(l:zeztz/items/code_capsem)コードカプセム$(/l)を使用することで一定確率で入手可能。"
+      },
+      {
+        "type": "patchouli:text",
+        "anchor": "gotchard_capsem",
+        "title": "ガッチャードカプセム",
+        "text": "登場作品:$(li)DXレジェンドライダーカプセムセット02 (2025年玩具収録)"
+      },
+      {
+        "type": "patchouli:spotlight",
+        "link_recipe": true,
+        "item": "kamenridercraft:gotchard_capsem",
+        "title": " ",
+        "text": "cityディメンション内で$(l:misc/blocks/machine_blocks#capsem_dropper)カプセムドロッパー$(/l)に$(l:zeztz/items/code_capsem)コードカプセム$(/l)を使用することで一定確率で入手可能。"
+      },
+      {
+        "type": "patchouli:text",
+        "anchor": "gavv_capsem",
+        "title": "ガヴカプセム",
+        "text": "登場作品:$(li)DXレジェンドライダーカプセムセット01 (2025年玩具収録)"
+      },
+      {
+        "type": "patchouli:spotlight",
+        "link_recipe": true,
+        "item": "kamenridercraft:gavv_capsem",
+        "title": " ",
+        "text": "cityディメンション内で$(l:misc/blocks/machine_blocks#capsem_dropper)カプセムドロッパー$(/l)に$(l:zeztz/items/code_capsem)コードカプセム$(/l)を使用することで一定確率で入手可能。"
+      }
+    ]
+}

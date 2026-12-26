@@ -1,0 +1,16 @@
+{
+	"name": "スパナーダー＆スクリューダー",
+	"icon": "kamenridercraft:spannerder_screwder",
+	"category": "kamenridercraft:zi_o/items",
+	"sortnum": 14,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダージオウ (2018年TV放送)$(br2)$(l:zi_o/devices/kikai_driver)キカイドライバー$(/l)の作成に使用されます。"
+		},
+		{
+          "type": "patchouli:crafting",
+          "recipe": "kamenridercraft:zi_o/spannerder_screwder"
+		}
+	]
+}

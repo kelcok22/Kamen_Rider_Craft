@@ -1,0 +1,17 @@
+{
+	"name": "エターナルエッジ",
+	"icon": "kamenridercraft:eternal_edge",
+	"category": "kamenridercraft:w/arsenal",
+	"sortnum": 4,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダーW FOREVER AtoZ/運命のガイアメモリ (2010年劇場公開)$(br2)$(l:w/riders/eternal)仮面ライダーエターナル$(/l)の使用する武器として登場しました。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:w/eternaledge",
+          "text": "ドロップするmob:$(li)$(l:w/mobs/eternal_mob)仮面ライダーエターナル$(/l)"
+		}
+	]
+}

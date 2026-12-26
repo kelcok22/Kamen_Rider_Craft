@@ -1,0 +1,78 @@
+{
+	"name": "仮面ライダーライブ",
+	"icon": "kamenridercraft:two_sidriver_live",
+	"category": "kamenridercraft:revice/riders",
+	"sortnum": 2,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"anchor": "bat",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:two_sidriver_live\",components:{custom_data:{slot_tex1:\"kamenridercraft:bat_vistamp\"}},Count:1b},{id:\"kamenridercraft:revice_legs\",Count:1b},{id:\"kamenridercraft:revice_troso\",Count:1b},{id:\"kamenridercraft:revice_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "バットゲノム",
+			"text": "$(l:revice/items/vistamps#bat_vistamp)バットバイスタンプ$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーライブ",
+			"text": "登場作品:$(li)仮面ライダーリバイス (2021年TV放送)$(br2)$(l:revice/devices/two_sidriver#two_sidriver_live)ツーサイドライバー(ライブ)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇$(li)攻撃力上昇"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "jackal",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:two_sidriver_live\",components:{custom_data:{slot_tex1:\"kamenridercraft:jackal_vistamp_live\"}},Count:1b},{id:\"kamenridercraft:revice_legs\",Count:1b},{id:\"kamenridercraft:revice_troso\",Count:1b},{id:\"kamenridercraft:revice_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ジャッカルゲノム",
+			"text": "$(l:revice/items/vistamps#jackal_vistamp)ジャッカルバイスタンプ$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーライブ",
+			"text": "登場作品:$(li)仮面ライダーリバイス (2021年TV放送)$(br2)$(l:revice/devices/two_sidriver#two_sidriver_live)ツーサイドライバー(ライブ)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 III$(li)採掘速度上昇 II"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "holy_live",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:two_sidriver_live\",components:{custom_data:{slot_tex1:\"kamenridercraft:holy_wing_vistamp\"}},Count:1b},{id:\"kamenridercraft:revice_legs\",Count:1b},{id:\"kamenridercraft:revice_troso\",Count:1b},{id:\"kamenridercraft:revice_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ホーリーライブ",
+			"text": "$(l:revice/items/vistamps#holy_wing_vistamp)ホーリーウイングバイスタンプ$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーライブ",
+			"text": "登場作品:$(li)仮面ライダーリバイス (2021年TV放送)$(br2)$(l:revice/devices/two_sidriver#two_sidriver_live)ツーサイドライバー(ライブ)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 VI$(li)耐性 IV$(li)暗視$(li)攻撃力上昇 IV$(li)飛行"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "evilytylive",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:two_sidriver_live\",components:{custom_data:{slot_tex1:\"kamenridercraft:perfect_wing_vistamp\"}},Count:1b},{id:\"kamenridercraft:revice_legs\",Count:1b},{id:\"kamenridercraft:revice_troso\",Count:1b},{id:\"kamenridercraft:revice_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "エビリティライブ",
+			"text": "$(l:revice/items/vistamps#perfect_wing_vistamp)パーフェクトウイングバイスタンプ$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーライブ",
+			"text": "登場作品:$(li)仮面ライダーリバイス (2021年TV放送)$(br2)$(l:revice/devices/two_sidriver#two_sidriver_live)ツーサイドライバー(ライブ)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 VI$(li)耐性 IV$(li)暗視$(li)攻撃力上昇 VI$(li)飛行"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "marvelous",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:revice_driver_live\",Count:1b},{id:\"kamenridercraft:revice_legs\",Count:1b},{id:\"kamenridercraft:revice_troso\",Count:1b},{id:\"kamenridercraft:revice_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ライブマーベラス",
+			"text": ""
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーライブ",
+			"text": "登場作品:$(li)リバイスForward 仮面ライダーライブ&エビル&デモンズ (2023年Vシネマ発売)$(br2)$(l:revice/devices/revice_driver#revice_driver_live)リバイスドライバー(ライブ)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 VII$(li)耐性 IV$(li)暗視$(li)攻撃力上昇 VII"
+		}
+	]
+}

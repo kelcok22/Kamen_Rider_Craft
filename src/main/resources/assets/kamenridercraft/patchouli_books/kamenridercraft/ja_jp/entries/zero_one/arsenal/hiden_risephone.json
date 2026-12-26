@@ -1,0 +1,18 @@
+{
+  "name": "飛電ライズフォンとライズホッパー",
+  "icon": "kamenridercraft:hiden_risephone",
+  "category": "kamenridercraft:zero_one/arsenal",
+  "sortnum": 99,
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "kamenridercraft:zero_one/hiden_risephone",
+      "text": "登場作品:$(li)仮面ライダーゼロワン (2019年TV放送)$(br2)ブロックに対して使用するとライズホッパーを召喚できます。"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "kamenridercraft:risehopper",
+      "text": "$(l:zero_one/riders/zero_one)仮面ライダーゼロワン$(/l)の使用するマシンとして登場しました。"
+    }
+  ]
+}

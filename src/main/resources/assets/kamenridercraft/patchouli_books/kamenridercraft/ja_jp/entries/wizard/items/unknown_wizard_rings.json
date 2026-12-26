@@ -1,0 +1,117 @@
+{
+	"name": "不明ウィザードリング",
+	"icon": "kamenridercraft:unknown_amber_ring",
+	"category": "kamenridercraft:wizard/items",
+	"sortnum": 4,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"anchor": "unknown_amber_ring",
+			"text": "登場作品:$(li)仮面ライダーウィザード (2012年TV放送)$(br2)所持すると様々な$(l:wizard/items/wizard_rings#special_rush_ring)ウィザードリング$(/l)に変化します。$(br2)入手できるウィザードリング:$(li)$(l:wizard/items/wizard_rings#special_rush_ring)スペシャルラッシュウィザードリング$(/l) (4%)$(li)$(l:wizard/items/wizard_rings#mage_o_ring)メイジウィザードリング$(/l) (4%)$(li)$(l:wizard/arsenal/wizard_rings#light_ring)ライトウィザードリング$(/l) (4%)$(li)$(l:wizard/arsenal/wizard_rings#excite_ring)エキサイトウィザードリング$(/l) (4%)$(li)$(l:wizard/arsenal/wizard_rings#defend_ring)ディフェンドウィザードリング$(/l) (4%)"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:wizard/unknown_amber_ring",
+			"text": "$(li)$(l:wizard/arsenal/wizard_rings#connect_ring)コネクトウィザードリング$(/l) (4%)$(li)$(l:wizard/arsenal/wizard_rings#sleep_ring)スリープウィザードリング$(/l) (4%)$(li)$(l:wizard/arsenal/wizard_rings#kick_strike_ring)キックストライクウィザードリング$(/l) (4%)$(li)$(l:wizard/arsenal/wizard_rings#bind_ring)バインドウィザードリング$(/l) (4%)$(li)$(l:wizard/arsenal/wizard_rings#liquid_ring)リキッドウィザードリング$(/l) (4%)$(li)$(l:wizard/arsenal/wizard_rings#drill_ring)ドリルウィザードリング$(/l) (4%)$(li)$(l:wizard/arsenal/wizard_rings#big_ring)ビッグウィザードリング$(/l) (4%)"
+		},
+		{
+			"type": "patchouli:text",
+			"text": "$(li)$(l:wizard/arsenal/wizard_rings#big_ring_color_ver)ビッグウィザードリング(オリジナルカラーver.)$(/l) (4%)$(li)$(l:wizard/arsenal/wizard_rings#small_ring)スモールウィザードリング$(/l) (4%)$(li)$(l:wizard/items/wizard_rings#dress_up_ring)ドレスアップウィザードリング$(/l) (4%)$(li)$(l:wizard/arsenal/wizard_rings#flower_ring)フラワーウィザードリング$(/l) (4%)$(li)$(l:wizard/arsenal/wizard_rings#extend_ring)エクステンドウィザードリング$(/l) (4%)$(li)$(l:wizard/arsenal/wizard_rings#smell_ring)スメルウィザードリング$(/l) (4%)$(li)$(l:wizard/arsenal/wizard_rings#merry_christmas_ring)メリークリスマスウィザードリング$(/l) (4%)$(li)$(l:wizard/items/wizard_rings#dragorise_ring)ドラゴライズウィザードリング$(/l) (4%)$(li)$(l:wizard/items/wizard_rings#engage_ring)エンゲージウィザードリング$(/l) (4%)$(li)$(l:wizard/items/wizard_rings#please_ring)プリーズウィザードリング$(/l) (4%)$(li)$(l:wizard/items/wizard_rings#common_wizard_ring)コモンウィザードリング$(/l) (4%)$(li)$(l:wizard/items/wizard_rings#chichin_pui_pui_ring)チチンプイプイウィザードリング$(/l) (4%)$(li)$(l:wizard/arsenal/wizard_rings#copy_ring)コピーウィザードリング$(/l) (4%)"
+		},
+		{
+			"type": "patchouli:empty"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "unknown_red_ring",
+			"title": "不明ウィザードリング",
+			"text": "登場作品:$(li)仮面ライダーウィザード (2012年TV放送)$(br2)所持すると様々な$(l:wizard/items/wizard_rings#flame_ring)ウィザードリング$(/l)に変化します。$(br2)入手できるウィザードリング:$(li)$(l:wizard/items/wizard_rings#flame_ring)フレイムウィザードリング$(/l) (50%)$(li)$(l:wizard/items/wizard_rings#flame_ring_dragon)フレイムドラゴンウィザードリング$(/l) (10%)$(li)$(l:wizard/items/wizard_rings#special_ring)スペシャルウィザードリング$(/l) (10%)$(li)$(l:wizard/items/wizard_rings#garuda_ring)ガルーダウィザードリング$(/l) (10%)$(li)$(l:wizard/items/wizard_rings#garuda_ring_color_ver)ガルーダウィザードリング(オリジナルカラーVer.)$(/l) (10%)"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:wizard/unknown_red_ring",
+          "text": "$(li)$(l:wizard/arsenal/wizard_rings#flame_ring_color_ver)フレイムウィザードリング(オリジナルカラーver.)$(/l) (10%)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "unknown_blue_ring",
+			"title": "不明ウィザードリング",
+			"text": "登場作品:$(li)仮面ライダーウィザード (2012年TV放送)$(br2)所持すると様々な$(l:wizard/items/wizard_rings#water_ring)ウィザードリング$(/l)に変化します。$(br2)入手できるウィザードリング:$(li)$(l:wizard/items/wizard_rings#water_ring)ウォーターウィザードリング$(/l) (50%)$(li)$(l:wizard/items/wizard_rings#water_ring_dragon)ウォータードラゴンウィザードリング$(/l) (10%)$(li)$(l:wizard/items/wizard_rings#mage_b_ring)メイジウィザードリング$(/l) (10%)$(li)$(l:wizard/arsenal/wizard_rings#blizzard_ring)ブリザードウィザードリング$(/l) (10%)$(li)$(l:wizard/items/wizard_rings#unicorn_ring)ユニコーンウィザードリング$(/l) (10%)"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:wizard/unknown_blue_ring",
+          "text": "$(li)$(l:wizard/arsenal/wizard_rings#water_ring_color_ver)ウォーターウィザードリング(オリジナルカラーver.)$(/l) (10%)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "unknown_green_ring",
+			"title": "不明ウィザードリング",
+			"text": "登場作品:$(li)仮面ライダーウィザード (2012年TV放送)$(br2)所持すると様々な$(l:wizard/items/wizard_rings#hurricane_ring)ウィザードリング$(/l)に変化します。$(br2)入手できるウィザードリング:$(li)$(l:wizard/items/wizard_rings#hurricane_ring)ハリケーンウィザードリング$(/l) (62.5%)$(li)$(l:wizard/items/wizard_rings#hurricane_ring_dragon)ハリケーンドラゴンウィザードリング$(/l) (12.5%)$(li)$(l:wizard/items/wizard_rings#mage_g_ring)メイジウィザードリング$(/l) (12.5%)$(li)$(l:wizard/arsenal/wizard_rings#thunder_ring)サンダーウィザードリング$(/l) (12.5%)"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:wizard/unknown_green_ring"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "unknown_yellow_ring",
+			"title": "不明ウィザードリング",
+			"text": "登場作品:$(li)仮面ライダーウィザード (2012年TV放送)$(br2)所持すると様々な$(l:wizard/items/wizard_rings#land_ring)ウィザードリング$(/l)に変化します。$(br2)入手できるウィザードリング:$(li)$(l:wizard/items/wizard_rings#land_ring)ランドウィザードリング$(/l) (55.6%)$(li)$(l:wizard/items/wizard_rings#land_ring_dragon)ランドドラゴンウィザードリング$(/l) (11.1%)$(li)$(l:wizard/arsenal/wizard_rings#gravity_ring)グラビティウィザードリング$(/l) (11.1%)$(li)$(l:wizard/items/wizard_rings#kraken_ring)クラーケンウィザードリング$(/l) (11.1%)$(li)$(l:wizard/items/wizard_rings#kraken_ring_color_ver)クラーケンウィザードリング(オリジナルカラーVer.)$(/l) (11.1%)"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:wizard/unknown_yellow_ring"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "unknown_violet_ring",
+			"title": "不明ウィザードリング",
+			"text": "登場作品:$(li)仮面ライダーウィザード (2012年TV放送)$(br2)所持すると様々な$(l:wizard/arsenal/wizard_rings#explosion_ring)ウィザードリング$(/l)に変化します。$(br2)入手できるウィザードリング:$(li)$(l:wizard/items/wizard_rings#dark_ring)ダークウィザードリング$(/l) (20%)$(li)$(l:wizard/arsenal/wizard_rings#explosion_ring)エクスプロージョンウィザードリング$(/l) (20%)$(li)$(l:wizard/arsenal/wizard_rings#teleport_ring)テレポートウィザードリング$(/l) (20%)$(li)$(l:wizard/arsenal/wizard_rings#eclipse_ring)エクリプスウィザードリング$(/l) (20%)$(li)$(l:wizard/items/wizard_rings#golem_ring)ゴーレムウィザードリング$(/l) (20%)"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:wizard/unknown_violet_ring"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "unknown_black_ring",
+			"title": "不明ウィザードリング",
+			"text": "登場作品:$(li)仮面ライダーウィザード (2012年TV放送)$(br2)所持すると様々な$(l:wizard/items/wizard_rings#sorcerer_ring)ウィザードリング$(/l)に変化します。$(br2)入手できるウィザードリング:$(li)$(l:wizard/items/wizard_rings#sorcerer_ring)ソーサラーウィザードリング$(/l) (25%)$(li)$(l:wizard/items/wizard_rings#black_ring)ブラックウィザードリング$(/l) (25%)$(li)$(l:wizard/items/wizard_rings#create_ring)クリエイトウィザードリング$(/l) (25%)$(li)$(l:wizard/items/wizard_rings#cerberus_ring)ケルベロスウィザードリング$(/l) (25%)"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:wizard/unknown_black_ring"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "unknown_cyan_ring",
+			"title": "不明ウィザードリング",
+			"text": "登場作品:$(li)仮面ライダーウィザード (2012年TV放送)$(br2)所持すると様々な$(l:wizard/arsenal/wizard_rings#fall_ring)ウィザードリング$(/l)に変化します。$(br2)入手できるウィザードリング:$(li)$(l:wizard/arsenal/wizard_rings#fall_ring)フォールウィザードリング$(/l) (33.3%)$(li)$(l:wizard/arsenal/wizard_rings#time_ring)タイムウィザードリング$(/l) (33.3%)$(li)$(l:wizard/items/wizard_rings#miracle_ring)ミラクルウィザードリング$(/l) (33.3%)"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:wizard/unknown_cyan_ring"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "unknown_beast_ring",
+			"title": "不明ウィザードリング",
+			"text": "登場作品:$(li)仮面ライダーウィザード (2012年TV放送)$(br2)所持すると様々な$(l:wizard/items/wizard_rings#beast_ring)ウィザードリング$(/l)に変化します。$(br2)入手できるウィザードリング:$(li)$(l:wizard/items/wizard_rings#beast_ring)ビーストウィザードリング$(/l) (22.7%)$(li)$(l:wizard/items/wizard_rings#falco_ring)ファルコウィザードリング$(/l) (13.6%)$(li)$(l:wizard/items/wizard_rings#chameleo_ring)カメレオウィザードリング$(/l) (13.6%)$(li)$(l:wizard/items/wizard_rings#buffa_ring)バッファウィザードリング$(/l) (13.6%)$(li)$(l:wizard/items/wizard_rings#dolphi_ring)ドルフィウィザードリング$(/l) (13.6%)$(li)$(l:wizard/items/wizard_rings#hyper_ring)ハイパーウィザードリング$(/l) (4.5%)$(li)$(l:wizard/items/wizard_rings#beast_engage_ring)エンゲージウィザードリング(ビースト)$(/l) (4.5%)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:unknown_beast_ring",
+			"title": " ",
+			"text": "$(li)$(l:wizard/items/wizard_rings#chimarise_ring)クリスマスウィザードリング$(/l) (4.5%)$(li)$(l:wizard/items/wizard_rings#beast_driver_on_ring)ドライバーオンウィザードリング(ビースト)$(/l) (4.5%)$(li)$(l:wizard/items/wizard_rings#griffin_ring)グリフォンウィザードリング$(/l) (4.5%)$(br2)砂漠のピラミッド内部にて入手可能。"
+		}
+	]
+}

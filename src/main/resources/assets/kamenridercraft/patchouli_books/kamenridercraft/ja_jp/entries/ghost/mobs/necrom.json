@@ -1,0 +1,17 @@
+{
+	"name": "仮面ライダーネクロム",
+	"icon": "kamenridercraft:ghost_logo",
+	"category": "kamenridercraft:ghost/mobs",
+	"sortnum": 2,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"entity": "kamenridercraft:necrom",
+			"text": "登場作品:$(li)仮面ライダーゴースト (2015年TV放送)$(br)体力: 50"
+		},
+		{
+			"type": "patchouli:text",
+			"text": "$(l:ghost/mobs/gamma_commandos)眼魔コマンド$(/l)を撃破した際に5％の確率で出現します。$(br2)特殊行動:$(li)体力が30を下回ると$(l:ghost/riders/necrom#grimm)グリム魂$(/l)または$(l:ghost/riders/necrom#sanzo)サンゾウ魂$(/l)に変身します。$(li)$(l:ghost/items/ghost_eyecons#deep_specter_ghost_eyecon)ディープスペクターゴースト眼魂$(/l)をプレイヤーが所持している状態で体力が30を下回ると$(l:ghost/riders/necrom#yujou_burst)友情バースト魂$(/l)に変身します。$(br2)ドロップ品$(li)2-4 $(l:ghost/items/blank_ghost_eyecon)ブランクゴースト眼魂$(/l)$(li)1 $(l:ghost/items/ghost_eyecons#necrom_ghost_eyecon)ネクロムゴースト眼魂$(/l)$(li)1 $(l:ghost/items/ghost_eyecons#grimm_ghost_eyecon)グリムゴースト眼魂$(/l) (40%)$(li)1 $(l:ghost/items/ghost_eyecons#sanzo_ghost_eyecon)サンゾウゴースト眼魂$(/l) (40%)$(li)1 $(l:ghost/items/ghost_eyecons#nightingale_ghost_eyecon)ナインチンゲールゴースト眼魂$(/l) (10%)$(li)1 $(l:ghost/items/ghost_eyecons#da_vinci_ghost_eyecon)ダヴィンチゴースト眼魂$(/l) (10%)$(li)1 $(l:ghost/items/ghost_eyecons#yujou_burst_ghost_eyecon)友情バーストゴースト眼魂$(/l) ($(l:ghost/items/ghost_eyecons#deep_specter_ghost_eyecon)ディープスペクターゴースト眼魂$(/l)を所持している状態でのみドロップ)"
+		}
+	]
+}

@@ -1,0 +1,43 @@
+{
+	"name": "ドレッドライバー",
+	"icon": "kamenridercraft:dreadriver",
+	"category": "kamenridercraft:gotchard/devices",
+	"sortnum": 6,
+	"pages": [
+		{
+			"type": "patchouli:text",
+            "anchor": "dreadriver",
+			"text": "登場作品:$(li)仮面ライダーガッチャード (2023年TV放送)$(br2)$(l:gotchard/devices/armor)ガッチャード装備一式$(/l)と共に装備すると$(l:gotchard/riders/dread)仮面ライダードレッド$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:gotchard/dreadriver"
+		},
+      {
+        "type": "patchouli:text",
+        "anchor": "dreadriver_trooper",
+        "title": "ドレッドライバー(ドレットルーパー)",
+        "text": "登場作品:$(li)仮面ライダーガッチャード (2023年TV放送)$(br2)$(l:gotchard/devices/armor)ガッチャード装備一式$(/l)と共に装備すると$(l:gotchard/riders/dreatrooper)ドレットルーパー$(/l)に変身できます。"
+      },
+      {
+        "type": "patchouli:spotlight",
+        "link_recipe": true,
+        "item": "kamenridercraft:dreadriver_trooper",
+        "title": " ",
+        "text": "サバイバルでの入手は現時点で不可能です。"
+      },
+      {
+        "type": "patchouli:text",
+        "anchor": "dreadriver_meikoku_no_sanshimai",
+        "title": "ドレッドライバー(黒冥の三姉妹)",
+        "text": "登場作品:$(li)黒冥の三姉妹プレゼンツ 仮面ライダーガッチャード未完計画 (2024年配信開始 音声ドラマ)$(br2)$(l:gotchard/devices/armor)ガッチャード装備一式$(/l)と共に装備すると$(l:gotchard/riders/meikoku_no_sanshimai)仮面ライダー冥黒の三姉妹$(/l)に変身できます。"
+      },
+      {
+        "type": "patchouli:spotlight",
+        "link_recipe": true,
+        "item": "kamenridercraft:dreadriver_meikoku_no_sanshimai",
+        "title": " ",
+        "text": "サバイバルでの入手は現時点で不可能です。"
+      }
+    ]
+}

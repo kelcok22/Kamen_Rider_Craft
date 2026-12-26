@@ -1,0 +1,58 @@
+{
+	"name": "キングストーン",
+	"icon": "kamenridercraft:king_stone_sun",
+	"category": "kamenridercraft:black_sun/items",
+	"sortnum": 2,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"anchor": "king_stone_sun",
+			"text": "登場作品:$(li)仮面ライダーBLACK SUN (2022年配信開始)$(br2)$(l:black_sun/devices/century_king_sun_driver)世紀王サンドライバー$(/l)の作成に使用されます。$(br2)$(l:black_sun/devices/century_king_sun_driver)世紀王サンドライバー$(/l)装備時に使用すると$(l:black_sun/riders/black_sun#black_sun)基本フォーム$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:king_stone_sun",
+			"text": "$(l:misc/blocks/machine_blocks#kaijin_stone_generator)怪人ストーン生成器$(/l)に$(l:black_sun/items/creation_king_extract_vial)創世王エキス瓶$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "glowing_king_stone_sun",
+			"title": "明るいサンキングストーン",
+			"text": "登場作品:$(li)仮面ライダーBLACK SUN (2022年配信開始)$(br2)$(l:black_sun/devices/century_king_sun_driver)世紀王サンドライバー$(/l)装備時に使用すると$(l:black_sun/riders/black_sun#glowing_eyes)明るい目$(/l)状態に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:glowing_king_stone_sun",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#kaijin_stone_generator)怪人ストーン生成器$(/l)に$(l:black_sun/items/creation_king_extract_vial)創世王エキス瓶$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "king_stone_moon",
+			"title": "ムーンキングストーン",
+			"text": "登場作品:$(li)仮面ライダーBLACK SUN (2022年配信開始)$(br2)$(l:black_sun/devices/century_king_moon_driver)世紀王ムーンドライバー$(/l)の作成に使用されます。$(br2)$(l:black_sun/devices/century_king_moon_driver)世紀王ムーンドライバー$(/l)装備時に使用すると$(l:black_sun/riders/shadowmoon#shadowmoon)基本フォーム$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:king_stone_moon",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#kaijin_stone_generator)怪人ストーン生成器$(/l)に$(l:black_sun/items/creation_king_extract_vial)創世王エキス瓶$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "glowing_king_stone_moon",
+			"title": "明るいムーンキングストーン",
+			"text": "登場作品:$(li)仮面ライダーBLACK SUN (2022年配信開始)$(br2)$(l:black_sun/devices/century_king_moon_driver)世紀王ムーンドライバー$(/l)装備時に使用すると$(l:black_sun/riders/shadowmoon#glowing_eyes)明るい目$(/l)状態に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:glowing_king_stone_moon",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#kaijin_stone_generator)怪人ストーン生成器$(/l)に$(l:black_sun/items/creation_king_extract_vial)創世王エキス瓶$(/l)を使用することで入手可能。"
+		}
+	]
+}

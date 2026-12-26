@@ -1,0 +1,17 @@
+{
+	"name": "仮面ライダーソロモン",
+	"icon": "kamenridercraft:saber_logo",
+	"category": "kamenridercraft:saber/mobs",
+	"sortnum": 5,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"entity": "kamenridercraft:solomon",
+			"text": "登場作品:$(li)仮面ライダーセイバー (2020年TV放送)$(br)体力: 200"
+		},
+		{
+			"type": "patchouli:text",
+			"text": "$(l:misc/blocks/boss_blocks#solomon_boss_block)仮面ライダーソロモンボスブロック$(/l)を破壊することで召喚可能。$(br2)ドロップ品$(li)10-12 $(l:saber/items/blank_wonder_ride_book)ブランクワンダーライドブック$(/l)$(li)5 $(l:saber/items/blank_wonder_world_story_wonder_ride_book)ブランクワンダーワールド物語ワンダーライドブック$(/l)$(li)1 $(l:saber/items/wonder_ride_books#omni_force_wonder_ride_book)オムニフォース$(/l)$(li)1 $(l:saber/items/wonder_ride_books#tassel_dark_wonder_ride_book)タッセルダーク$(/l)$(li)1 $(l:saber/devices/dooms_driver_buckle#dooms_driver_buckle_solomon)ドゥームズドライバーバックル(ソロモン)$(/l)$(li)1 $(l:saber/arsenal/caladbolg)カラドボルグ$(/l)"
+		}
+	]
+}

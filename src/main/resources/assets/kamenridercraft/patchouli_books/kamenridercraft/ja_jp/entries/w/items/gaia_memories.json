@@ -1,0 +1,668 @@
+{
+	"name": "ガイアメモリ",
+	"icon": "kamenridercraft:joker_memory",
+	"category": "kamenridercraft:w/items",
+	"sortnum": 4,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"anchor": "cyclone_memory",
+			"text": "登場作品:$(li)仮面ライダーW (2009年TV放送)$(br2)$(l:w/devices/wdriver)ダブルドライバー$(/l)の作成に使用されます。$(br2)$(l:w/devices/wdriver)ダブルドライバー$(/l)装備時に使用すると$(l:w/riders/double#cyclonejoker)サイクロン$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:cyclone_memory",
+			"text": "$(l:misc/blocks/machine_blocks#gaia_memory_refiner)ガイアメモリ精製器$(/l)に$(l:w/items/unrefined_memory_s)未精製メモリ(銀)$(/l)を使用することで入手可能。$(br2)ドロップするmob:$(li)$(l:w/mobs/masquerade)マスカレイド・ドーパント$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "heat_memory",
+			"title": "ヒートメモリ",
+			"text": "登場作品:$(li)仮面ライダーW (2009年TV放送)$(br2)$(l:w/devices/wdriver)ダブルドライバー$(/l)装備時に使用すると$(l:w/riders/double#heatmetal)ヒート$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:heat_memory",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#gaia_memory_refiner)ガイアメモリ精製器$(/l)に$(l:w/items/unrefined_memory_s)未精製メモリ(銀)$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "luna_memory",
+			"title": "ルナメモリ",
+			"text": "登場作品:$(li)仮面ライダーW (2009年TV放送)$(br2)$(l:w/devices/wdriver)ダブルドライバー$(/l)装備時に使用すると$(l:w/riders/double#lunatrigger)ルナ$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:luna_memory",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#gaia_memory_refiner)ガイアメモリ精製器$(/l)に$(l:w/items/unrefined_memory_s)未精製メモリ(銀)$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "fang_memory",
+			"title": "ファングメモリ",
+			"text": "登場作品:$(li)仮面ライダーW (2009年TV放送)$(br2)$(l:w/devices/wdriver)ダブルドライバー$(/l)装備時に使用すると$(l:w/riders/double#fangjoker)ファング$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:w/fang_memory"	
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "joker_joker_memory",
+			"title": "ジョーカージョーカーメモリ",
+			"text": "登場作品:$(li)仮面ライダー×仮面ライダー W&ディケイド MOVIE大戦2010 (2009年劇場公開)$(br2)$(l:w/devices/wdriver)ダブルドライバー$(/l)装備時に使用すると$(l:w/riders/double#jokerjoker)ジョーカージョーカー$(/l)に変身できます。※どのガイアメモリとも組むことができます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:w/joker_joker_memory",
+          "text": "ドロップするmob:$(li)$(l:decade/mobs/decade_violent)仮面ライダーディケイド激情態$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "joker_memory",
+			"title": "ジョーカーメモリ",
+			"text": "登場作品:$(li)仮面ライダーW (2009年TV放送)$(br2)$(l:w/devices/wdriver)ダブルドライバー$(/l)の作成に使用されます。$(br2)$(l:w/devices/wdriver)ダブルドライバー$(/l)装備時に使用すると$(l:w/riders/double#cyclonejoker)ジョーカー$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:joker_memory",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#gaia_memory_refiner)ガイアメモリ精製器$(/l)に$(l:w/items/unrefined_memory_g)未精製メモリ(金)$(/l)を使用することで入手可能。$(br2)ドロップするmob:$(li)$(l:w/mobs/masquerade)マスカレイド・ドーパント$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "metal_memory",
+			"title": "メタルメモリ",
+			"text": "登場作品:$(li)仮面ライダーW (2009年TV放送)$(br2)$(l:w/devices/wdriver)ダブルドライバー$(/l)装備時に使用すると$(l:w/riders/double#heatmetal)メタル$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:metal_memory",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#gaia_memory_refiner)ガイアメモリ精製器$(/l)に$(l:w/items/unrefined_memory_g)未精製メモリ(金)$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "trigger_memory",
+			"title": "トリガーメモリ",
+			"text": "登場作品:$(li)仮面ライダーW (2009年TV放送)$(br2)$(l:w/devices/wdriver)ダブルドライバー$(/l)装備時に使用すると$(l:w/riders/double#lunatrigger)トリガー$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:trigger_memory",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#gaia_memory_refiner)ガイアメモリ精製器$(/l)に$(l:w/items/unrefined_memory_g)未精製メモリ(金)$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "cyclone_cyclone_memory",
+			"title": "サイクロンサイクロンメモリ",
+			"text": "登場作品:$(li)仮面ライダー×仮面ライダー W&ディケイド MOVIE大戦2010 (2009年劇場公開)$(br2)$(l:w/devices/wdriver)ダブルドライバー$(/l)装備時に使用すると$(l:w/riders/double#cyclonecyclone)サイクロンサイクロン$(/l)に変身できます。※どのガイアメモリとも組むことができます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:w/cyclone_cyclone_memory",
+          "text": "ドロップするmob:$(li)$(l:decade/mobs/decade_violent)仮面ライダーディケイド激情態$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "xtreme_memory",
+			"title": "エクストリームメモリ",
+			"text": "登場作品:$(li)仮面ライダーW (2009年TV放送)$(br2)$(l:w/devices/wdriver)ダブルドライバー$(/l)装備時に使用すると$(l:w/riders/double#xtreme)サイクロンジョーカーエクストリーム$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:w/xtreme_memory"	
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "xtreme_gold_memory",
+			"title": "ゴールドエクストリームメモリ",
+			"text": "登場作品:$(li)仮面ライダーW FOREVER AtoZ/運命のガイアメモリ (2010年劇場公開)$(br2)$(l:w/devices/wdriver)ダブルドライバー$(/l)装備時に使用すると$(l:w/riders/double#gold_xtreme)サイクロンジョーカーゴールドエクストリーム$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:xtreme_gold_memory",
+			"title": " ",
+			"text": "サバイバルでの入手は現時点で不可能です。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "xtreme_accel_memory",
+			"title": "サイクロンアクセルエクストリームメモリ",
+			"text": "登場作品:$(li)仮面ライダーW (2009年TV放送)$(li)仮面ライダー クライマックスヒーローズ オーズ (2010年発売)$(br2)$(l:w/devices/wdriver)ダブルドライバー$(/l)装備時に使用すると$(l:w/riders/double#accel_xtreme)サイクロンアクセルエクストリーム$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:xtreme_accel_memory",
+			"title": " ",
+			"text": "サバイバルでの入手は現時点で不可能です。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "accel_memory",
+			"title": "アクセルメモリ",
+			"text": "登場作品:$(li)仮面ライダーW (2009年TV放送)$(br2)$(l:w/devices/acceldriver)アクセルドライバー$(/l)の作成に使用されます。$(br2)$(l:w/devices/acceldriver)アクセルドライバー$(/l)装備時に使用すると$(l:w/riders/accel#accel)基本フォーム$(/l)および$(l:w/riders/accel#bikeform)バイクフォーム$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:accel_memory",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#gaia_memory_refiner)ガイアメモリ精製器$(/l)に$(l:w/items/unrefined_memory_g)未精製メモリ(金)$(/l)を使用することで入手可能。$(br2)ドロップするmob:$(li)$(l:w/mobs/masquerade)マスカレイド・ドーパント$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "trial_memory",
+			"title": "トライアルメモリ",
+			"text": "登場作品:$(li)仮面ライダーW (2009年TV放送)$(br2)$(l:w/devices/acceldriver)アクセルドライバー$(/l)装備時に使用すると$(l:w/riders/accel#trial)トライアル$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:w/trial_memory"	
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "accel_booster_memory",
+			"title": "アクセルブースターメモリ",
+			"text": "登場作品:$(li)面ライダーW RETURNS 仮面ライダーアクセル (2011年Vシネマ発売)$(br2)$(l:w/devices/acceldriver)アクセルドライバー$(/l)装備時に使用すると$(l:w/riders/accel#booster)アクセルブースター$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:w/accel_booster_memory"	
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "skull_memory",
+			"title": "スカルメモリ",
+			"text": "登場作品:$(li)仮面ライダー×仮面ライダー W&ディケイド MOVIE大戦2010 (2009年劇場公開)$(li)仮面ライダー×仮面ライダー オーズ&ダブル feat.スカル MOVIE大戦CORE (2010年劇場公開)$(br2)$(l:w/devices/lostdriver#lostdriver_skull)ロストドライバー(スカル)$(/l)の作成に使用されます。$(br2)$(l:w/devices/lostdriver#lostdriver_skull)ロストドライバー(スカル)$(/l)装備時に使用すると$(l:w/riders/skull#skull)基本フォーム$(/l)および$(l:w/riders/skull#skull_crystal)スカルクリスタル$(/l)に変身できます。$(br2)$(l:w/devices/wdriver)ダブルドライバー$(/l)装備時に使用すると$(l:w/riders/double#cycloneskull)サイクロンスカル$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:skull_memory",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#gaia_memory_refiner)ガイアメモリ精製器$(/l)に$(l:w/items/unrefined_memory_s)未精製メモリ(銀)$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "eternal_memory",
+			"title": "エターナルメモリ",
+			"text": "登場作品:$(li)仮面ライダーW RETURNS 仮面ライダーエターナル (2011年Vシネマ発売)$(br2)$(l:w/devices/lostdriver#lostdriver_eternal)ロストドライバー(エターナル)$(/l)装備時に使用すると$(l:w/riders/eternal#red_flare)レッドフレア$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:eternal_memory",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#gaia_memory_refiner)ガイアメモリ精製器$(/l)に$(l:w/items/unrefined_memory_s)未精製メモリ(銀)$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "prism_memory",
+			"title": "プリズムメモリ",
+			"text": "登場作品:$(li)仮面ライダーW (2009年TV放送)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:prism_memory",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#gaia_memory_refiner)ガイアメモリ精製器$(/l)に$(l:w/items/unrefined_memory_s)未精製メモリ(銀)$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "engine_memory",
+			"title": "エンジンメモリ",
+			"text": "登場作品:$(li)仮面ライダーW (2009年TV放送)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:engine_memory",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#gaia_memory_refiner)ガイアメモリ精製器$(/l)に$(l:w/items/unrefined_memory_s)未精製メモリ(銀)$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "bomb_memory",
+			"title": "ボムメモリ",
+			"text": "登場作品:$(li)仮面ライダーW (2009年TV放送)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:bomb_memory",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#gaia_memory_refiner)ガイアメモリ精製器$(/l)に$(l:w/items/unrefined_memory_s)未精製メモリ(銀)$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "trial_memory_un",
+			"title": "未完成のトライアルメモリ",
+			"text": "登場作品:$(li)仮面ライダーW DXサウンド カプセルガイアメモリ (2009年玩具収録)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:trial_memory_un",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#gaia_memory_refiner)ガイアメモリ精製器$(/l)に$(l:w/items/unrefined_memory_g)未精製メモリ(金)$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "fang_memory_un",
+			"title": "未完成のファングメモリ",
+			"text": "登場作品:$(li)仮面ライダーW DXサウンド カプセルガイアメモリ (2009年玩具収録)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:fang_memory_un",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#gaia_memory_refiner)ガイアメモリ精製器$(/l)に$(l:w/items/unrefined_memory_s)未精製メモリ(銀)$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "xtreme_memory_g",
+			"title": "エクストリームメモリ(金)",
+			"text": "登場作品:$(li)仮面ライダーW DXサウンド カプセルガイアメモリ (2009年玩具収録)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:xtreme_memory_g",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#gaia_memory_refiner)ガイアメモリ精製器$(/l)に$(l:w/items/unrefined_memory_g)未精製メモリ(金)$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "xtreme_memory_s",
+			"title": "エクストリームメモリ(銀)",
+			"text": "登場作品:$(li)仮面ライダーW DXサウンド カプセルガイアメモリ (2009年玩具収録)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:xtreme_memory_s",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#gaia_memory_refiner)ガイアメモリ精製器$(/l)に$(l:w/items/unrefined_memory_s)未精製メモリ(銀)$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "shippu_memory",
+			"title": "疾風メモリ",
+			"text": "登場作品:$(li)仮面ライダーW (2009年TV放送)$(br2)$(l:w/devices/wdriver)ダブルドライバー$(/l)装備時に使用すると$(l:w/riders/double#cyclonejoker)サイクロン$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:w/shippu_memory"	
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "kirifuda_memory",
+			"title": "切り札メモリ",
+			"text": "登場作品:$(li)仮面ライダーW (2009年TV放送)$(br2)$(l:w/devices/wdriver)ダブルドライバー$(/l)装備時に使用すると$(l:w/riders/double#cyclonejoker)ジョーカー$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:w/kirifuda_memory"	
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "accel_t2_memory",
+			"title": "アクセルメモリ(T2)",
+			"text": "登場作品:$(li)仮面ライダーW FOREVER AtoZ/運命のガイアメモリ (2010年劇場公開)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:accel_t2_memory",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#gaia_memory_refiner)ガイアメモリ精製器$(/l)に$(l:w/items/unrefined_memory_t2)未精製メモリ(T2)$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "bird_t2_memory",
+			"title": "バードメモリ(T2)",
+			"text": "登場作品:$(li)仮面ライダーW FOREVER AtoZ/運命のガイアメモリ (2010年劇場公開)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:bird_t2_memory",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#gaia_memory_refiner)ガイアメモリ精製器$(/l)に$(l:w/items/unrefined_memory_t2)未精製メモリ(T2)$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "cyclone_t2_memory",
+			"title": "サイクロンメモリ(T2)",
+			"text": "登場作品:$(li)小説 仮面ライダーW 〜Zを継ぐ者〜 (2012年小説刊行)$(br2)$(l:w/devices/lostdriver#lostdriver_cyclone)ロストドライバー(サイクロン)$(/l)の作成に使用されます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:cyclone_t2_memory",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#gaia_memory_refiner)ガイアメモリ精製器$(/l)に$(l:w/items/unrefined_memory_t2)未精製メモリ(T2)$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "dummy_t2_memory",
+			"title": "ダミーメモリ(T2)",
+			"text": "登場作品:$(li)仮面ライダーW FOREVER AtoZ/運命のガイアメモリ (2010年劇場公開)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:dummy_t2_memory",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#gaia_memory_refiner)ガイアメモリ精製器$(/l)に$(l:w/items/unrefined_memory_t2)未精製メモリ(T2)$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "eternal_t2_memory",
+			"title": "エターナルメモリ(T2)",
+			"text": "登場作品:$(li)仮面ライダーW FOREVER AtoZ/運命のガイアメモリ (2010年劇場公開)$(br2)$(l:w/devices/lostdriver#lostdriver_eternal)ロストドライバー(エターナル)$(/l)の作成に使用されます。$(br2)$(l:w/devices/lostdriver#lostdriver_eternal)ロストドライバー(エターナル)$(/l)装備時に使用すると$(l:w/riders/eternal#blue_flare)ブルーフレア$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:eternal_t2_memory",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#gaia_memory_refiner)ガイアメモリ精製器$(/l)に$(l:w/items/unrefined_memory_t2)未精製メモリ(T2)$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "fang_t2_memory",
+			"title": "ファングメモリ(T2)",
+			"text": "登場作品:$(li)仮面ライダーW FOREVER AtoZ/運命のガイアメモリ (2010年劇場公開)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:fang_t2_memory",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#gaia_memory_refiner)ガイアメモリ精製器$(/l)に$(l:w/items/unrefined_memory_t2)未精製メモリ(T2)$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "gene_t2_memory",
+			"title": "ジーンメモリ(T2)",
+			"text": "登場作品:$(li)仮面ライダーW FOREVER AtoZ/運命のガイアメモリ (2010年劇場公開)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:gene_t2_memory",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#gaia_memory_refiner)ガイアメモリ精製器$(/l)に$(l:w/items/unrefined_memory_t2)未精製メモリ(T2)$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "heat_t2_memory",
+			"title": "ヒートメモリ(T2)",
+			"text": "登場作品:$(li)仮面ライダーW FOREVER AtoZ/運命のガイアメモリ (2010年劇場公開)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:heat_t2_memory",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#gaia_memory_refiner)ガイアメモリ精製器$(/l)に$(l:w/items/unrefined_memory_t2)未精製メモリ(T2)$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "iceage_t2_memory",
+			"title": "アイスエイジメモリ(T2)",
+			"text": "登場作品:$(li)仮面ライダーW FOREVER AtoZ/運命のガイアメモリ (2010年劇場公開)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:iceage_t2_memory",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#gaia_memory_refiner)ガイアメモリ精製器$(/l)に$(l:w/items/unrefined_memory_t2)未精製メモリ(T2)$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "joker_t2_memory",
+			"title": "ジョーカーメモリ(T2)",
+			"text": "登場作品:$(li)仮面ライダーW FOREVER AtoZ/運命のガイアメモリ (2010年劇場公開)$(br2)$(l:w/devices/lostdriver#lostdriver_joker)ロストドライバー(ジョーカー)$(/l)の作成に使用されます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:joker_t2_memory",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#gaia_memory_refiner)ガイアメモリ精製器$(/l)に$(l:w/items/unrefined_memory_t2)未精製メモリ(T2)$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "key_t2_memory",
+			"title": "キーメモリ(T2)",
+			"text": "登場作品:$(li)仮面ライダーW FOREVER AtoZ/運命のガイアメモリ (2010年劇場公開)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:key_t2_memory",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#gaia_memory_refiner)ガイアメモリ精製器$(/l)に$(l:w/items/unrefined_memory_t2)未精製メモリ(T2)$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "luna_t2_memory",
+			"title": "ルナメモリ(T2)",
+			"text": "登場作品:$(li)仮面ライダーW FOREVER AtoZ/運命のガイアメモリ (2010年劇場公開)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:luna_t2_memory",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#gaia_memory_refiner)ガイアメモリ精製器$(/l)に$(l:w/items/unrefined_memory_t2)未精製メモリ(T2)$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "metal_t2_memory",
+			"title": "メタルメモリ(T2)",
+			"text": "登場作品:$(li)仮面ライダーW FOREVER AtoZ/運命のガイアメモリ (2010年劇場公開)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:metal_t2_memory",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#gaia_memory_refiner)ガイアメモリ精製器$(/l)に$(l:w/items/unrefined_memory_t2)未精製メモリ(T2)$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "nasca_t2_memory",
+			"title": "ナスカメモリ(T2)",
+			"text": "登場作品:$(li)仮面ライダーW FOREVER AtoZ/運命のガイアメモリ (2010年劇場公開)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:nasca_t2_memory",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#gaia_memory_refiner)ガイアメモリ精製器$(/l)に$(l:w/items/unrefined_memory_t2)未精製メモリ(T2)$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "ocean_t2_memory",
+			"title": "オーシャンメモリ(T2)",
+			"text": "登場作品:$(li)仮面ライダーW FOREVER AtoZ/運命のガイアメモリ (2010年劇場公開)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:ocean_t2_memory",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#gaia_memory_refiner)ガイアメモリ精製器$(/l)に$(l:w/items/unrefined_memory_t2)未精製メモリ(T2)$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "puppeteer_t2_memory",
+			"title": "パペティアーメモリ(T2)",
+			"text": "登場作品:$(li)仮面ライダーW FOREVER AtoZ/運命のガイアメモリ (2010年劇場公開)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:puppeteer_t2_memory",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#gaia_memory_refiner)ガイアメモリ精製器$(/l)に$(l:w/items/unrefined_memory_t2)未精製メモリ(T2)$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "queen_t2_memory",
+			"title": "クイーンメモリ(T2)",
+			"text": "登場作品:$(li)仮面ライダーW FOREVER AtoZ/運命のガイアメモリ (2010年劇場公開)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:queen_t2_memory",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#gaia_memory_refiner)ガイアメモリ精製器$(/l)に$(l:w/items/unrefined_memory_t2)未精製メモリ(T2)$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "rocket_t2_memory",
+			"title": "ロケットメモリ(T2)",
+			"text": "登場作品:$(li)仮面ライダーW FOREVER AtoZ/運命のガイアメモリ (2010年劇場公開)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:rocket_t2_memory",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#gaia_memory_refiner)ガイアメモリ精製器$(/l)に$(l:w/items/unrefined_memory_t2)未精製メモリ(T2)$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "skull_t2_memory",
+			"title": "スカルメモリ(T2)",
+			"text": "登場作品:$(li)仮面ライダーW FOREVER AtoZ/運命のガイアメモリ (2010年劇場公開)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:skull_t2_memory",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#gaia_memory_refiner)ガイアメモリ精製器$(/l)に$(l:w/items/unrefined_memory_t2)未精製メモリ(T2)$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "trigger_t2_memory",
+			"title": "トリガーメモリ(T2)",
+			"text": "登場作品:$(li)仮面ライダーW FOREVER AtoZ/運命のガイアメモリ (2010年劇場公開)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:trigger_t2_memory",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#gaia_memory_refiner)ガイアメモリ精製器$(/l)に$(l:w/items/unrefined_memory_t2)未精製メモリ(T2)$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "unicorn_t2_memory",
+			"title": "ユニコーンメモリ(T2)",
+			"text": "登場作品:$(li)仮面ライダーW FOREVER AtoZ/運命のガイアメモリ (2010年劇場公開)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:unicorn_t2_memory",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#gaia_memory_refiner)ガイアメモリ精製器$(/l)に$(l:w/items/unrefined_memory_t2)未精製メモリ(T2)$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "violence_t2_memory",
+			"title": "バイオレンスメモリ(T2)",
+			"text": "登場作品:$(li)仮面ライダーW FOREVER AtoZ/運命のガイアメモリ (2010年劇場公開)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:violence_t2_memory",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#gaia_memory_refiner)ガイアメモリ精製器$(/l)に$(l:w/items/unrefined_memory_t2)未精製メモリ(T2)$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "weather_t2_memory",
+			"title": "ウェザーメモリ(T2)",
+			"text": "登場作品:$(li)仮面ライダーW FOREVER AtoZ/運命のガイアメモリ (2010年劇場公開)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:weather_t2_memory",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#gaia_memory_refiner)ガイアメモリ精製器$(/l)に$(l:w/items/unrefined_memory_t2)未精製メモリ(T2)$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "xtreme_t2_memory",
+			"title": "エクストリームメモリ(T2)",
+			"text": "登場作品:$(li)仮面ライダーW FOREVER AtoZ/運命のガイアメモリ (2010年劇場公開)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:xtreme_t2_memory",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#gaia_memory_refiner)ガイアメモリ精製器$(/l)に$(l:w/items/unrefined_memory_t2)未精製メモリ(T2)$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "yesterday_t2_memory",
+			"title": "イエスタディメモリ(T2)",
+			"text": "登場作品:$(li)仮面ライダーW FOREVER AtoZ/運命のガイアメモリ (2010年劇場公開)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:yesterday_t2_memory",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#gaia_memory_refiner)ガイアメモリ精製器$(/l)に$(l:w/items/unrefined_memory_t2)未精製メモリ(T2)$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "zone_t2_memory",
+			"title": "ゾーンメモリ(T2)",
+			"text": "登場作品:$(li)仮面ライダーW FOREVER AtoZ/運命のガイアメモリ (2010年劇場公開)$(br2)$(l:w/devices/lostdriver#lostdriver_eternal)ロストドライバー(エターナル)$(/l)装備時に使用すると$(l:w/riders/eternal#strengthening_armament)強化武装$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:zone_t2_memory",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#gaia_memory_refiner)ガイアメモリ精製器$(/l)に$(l:w/items/unrefined_memory_t2)未精製メモリ(T2)$(/l)を使用することで入手可能。"
+		}
+	]
+}

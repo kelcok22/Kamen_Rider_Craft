@@ -1,0 +1,40 @@
+{
+	"name": "マッハドライバー炎",
+	"icon": "kamenridercraft:mach_driver_honoh",
+	"category": "kamenridercraft:drive/devices",
+	"sortnum": 2,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"anchor": "mach_driver_honoh",
+			"text": "登場作品:$(li)仮面ライダードライブ (2014年TV放送)$(br2)$(l:drive/devices/armor)ドライブ装備一式$(/l)と共に装備すると$(l:drive/riders/mach)仮面ライダーマッハ$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:drive/mach_driver_honoh"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "mach_driver_honoh_chaser",
+			"title": "マッハドライバー炎(チェイサー)",
+			"text": "登場作品:$(li)仮面ライダードライブ (2014年TV放送)$(br2)$(l:drive/devices/armor)ドライブ装備一式$(/l)と共に装備すると$(l:drive/riders/chaser)仮面ライダーチェイサー$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:drive/mach_driver_honoh_chaser"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "mach_driver_honoh_drive",
+			"title": "マッハドライバー炎(ドライブ)",
+			"text": "登場作品:$(li)劇場版 仮面ライダードライブ サプライズ・フューチャー (2015年劇場公開)$(li)仮面ライダー×仮面ライダー ゴースト&ドライブ 超MOVIE大戦ジェネシス (2015年劇場公開)$(br2)$(l:drive/devices/armor)ドライブ装備一式$(/l)と共に装備すると$(l:drive/riders/drive#dead_heat_mach)仮面ライダードライブ$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:drive/mach_driver_honoh_drive"
+		}
+	]
+}

@@ -1,0 +1,7 @@
+{
+	"parent": "kamenridercraft:x/main",
+    "name": "アイテム",
+    "description": "武器や装備以外の仮面ライダーXに関連するアイテムの一覧です。",
+    "icon": "kamenridercraft:ridol_core",
+    "sortnum": 2
+}

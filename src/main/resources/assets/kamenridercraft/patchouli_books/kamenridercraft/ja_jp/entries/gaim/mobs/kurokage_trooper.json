@@ -1,0 +1,17 @@
+{
+	"name": "黒影トルーパー",
+	"icon": "kamenridercraft:gaim_logo",
+	"category": "kamenridercraft:gaim/mobs",
+	"sortnum": 1,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"entity": "kamenridercraft:kurokage_trooper",
+			"text": "登場作品:$(li)仮面ライダー鎧武 (2013年TV放送)$(br)体力: 30"
+		},
+		{
+			"type": "patchouli:text",
+			"text": "出現場所: $(l:gaim/structures/yggdrasil_base)ユグドラシルの研究キャンプ$(/l)、$(l:misc/city/centers#yggdrasil_tower)ユグドラシルタワー$(/l)$(br2)ドロップ品$(li)2-4 $(l:gaim/items/himawari_lockseed)ヒマワリロックシード$(/l)$(li)1 $(l:gaim/items/energy_lockseeds#matsubokkuri_energy_lockseed)マツボックリエナジーロックシード$(/l) (5%)$(li)1 $(l:gaim/items/lockseeds#fake_donguri_lockseed)ドングリロックシード$(/l) (5%)$(li)1 $(l:gaim/devices/sengoku_driver#sengoku_driver_kurokage_troopers)戦極ドライバー(黒影トルーパー)$(/l) (15%)$(br2)撃破時に出現$(li)$(l:gaim/mobs/zangetsu_shin)アーマードライダー斬月・真$(/l) (2.5%)$(li)$(l:gaim/mobs/marika)アーマードライダーマリカ$(/l) (2.5%)$(li)$(l:gaim/mobs/duke)アーマードライダーデューク$(/l) (2.5%)$(li)$(l:gaim/mobs/sigurd)アーマードライダーシグルド$(/l) (2.5%)"
+		}
+	]
+}

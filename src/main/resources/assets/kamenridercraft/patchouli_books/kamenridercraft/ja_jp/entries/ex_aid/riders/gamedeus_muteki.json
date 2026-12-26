@@ -1,0 +1,21 @@
+{
+	"name": "ゲムデウスムテキ",
+	"icon": "kamenridercraft:gamer_driver_gamedeus_muteki",
+	"category": "kamenridercraft:ex_aid/riders",
+	"sortnum": 10,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:gamer_driver_gamedeus_muteki\",Count:1b},{id:\"kamenridercraft:ex_aidlegs\",Count:1b},{id:\"kamenridercraft:ex_aidtroso\",Count:1b},{id:\"kamenridercraft:ex_aidhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": " ",
+			"text": ""
+		},
+		{
+			"type": "patchouli:text",
+			"title": "ゲムデウスムテキ",
+			"text": "登場作品:$(li)仮面ライダーエグゼイド ファイナルステージ～約束のドレミファビート～ (2017年上演)$(br2)$(l:ex_aid/devices/gamer_driver#gamer_driver_gamedeus_muteki)ゲーマドライバー(ゲムデウスムテキ)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 IV$(li)耐性 VII$(li)暗視$(li)採掘速度上昇 V$(li)満腹度回復 III$(li)跳躍力上昇 IV$(li)火炎耐性$(li)攻撃力上昇 V$(li)セイブ"
+		}
+	]
+}

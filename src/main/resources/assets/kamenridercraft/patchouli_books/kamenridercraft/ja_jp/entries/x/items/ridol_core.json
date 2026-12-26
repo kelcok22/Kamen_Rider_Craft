@@ -1,0 +1,19 @@
+{
+	"name": "ライドルコア",
+	"icon": "kamenridercraft:ridol_core",
+	"category": "kamenridercraft:x/items",
+	"sortnum": 1,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダーX (1974年TV放送)$(br2)$(l:x/devices/ridol)ライドル$(/l)の作成に使用されます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:ridol_core",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:x/mobs/god_warfare_agent)GOD戦闘工作員$(/l)"
+		}
+	]
+}

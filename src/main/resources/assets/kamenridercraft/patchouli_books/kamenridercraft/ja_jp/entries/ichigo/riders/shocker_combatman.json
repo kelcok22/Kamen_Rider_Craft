@@ -1,0 +1,35 @@
+{
+	"name": "ショッカー戦闘員",
+	"icon": "kamenridercraft:shocker_emblem",
+	"category": "kamenridercraft:ichigo/riders",
+	"sortnum": 12,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:shocker_belt\",Count:1b},{id:\"kamenridercraft:ichigolegs\",Count:1b},{id:\"kamenridercraft:ichigotroso\",Count:1b},{id:\"kamenridercraft:ichigohead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": " ",
+			"text": ""
+		},
+		{
+			"type": "patchouli:text",
+			"title": "ショッカー戦闘員",
+			"text": "登場作品:$(li)仮面ライダー (1971年TV放送)$(br2)$(l:ichigo/devices/shocker_belt)ショッカーベルト$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)攻撃力上昇 II"
+		},
+      {
+        "type": "patchouli:entity",
+        "anchor": "chinese_grasshopper_man",
+        "entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:shocker_belt\",components:{custom_data:{slot_tex1:\"kamenridercraft:grasshopper_man_core\"}},Count:1b},{id:\"kamenridercraft:ichigolegs\",Count:1b},{id:\"kamenridercraft:ichigotroso\",Count:1b},{id:\"kamenridercraft:ichigohead\",Count:1b}]}",
+        "scale": -1,
+        "offset": 0.1,
+        "name": "ショウリョウバッタ男",
+        "text": "$(l:ichigo/items/typhoon_cores#typhoon_core)タイフーンコア$(/l)を使用することで変身可能。"
+      },
+      {
+        "type": "patchouli:text",
+        "title": "ショウリョウバッタ男",
+        "text": "登場作品:$(li)仮面ライダー作戦ファイル1 (1997年ゲーム発売)$(br2)T$(l:ichigo/devices/shocker_belt)ショッカーベルト$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 II$(li)跳躍力上昇 III$(li)攻撃力上昇 II"
+      }
+	]
+}

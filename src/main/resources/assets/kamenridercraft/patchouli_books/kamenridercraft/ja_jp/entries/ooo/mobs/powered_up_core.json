@@ -1,0 +1,17 @@
+{
+	"name": "仮面ライダーコア(強化形態)",
+	"icon": "kamenridercraft:ooo_logo",
+	"category": "kamenridercraft:ooo/mobs",
+	"sortnum": 14,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"entity": "kamenridercraft:powered_up_core",
+			"text": "登場作品:$(li)仮面ライダー クライマックススクランブル ジオウ (2018年発売)$(br)体力: 300"
+		},
+		{
+			"type": "patchouli:text",
+			"text": "$(l:misc/blocks/boss_blocks#powered_up_core_boss_block)仮面ライダーコア(強化形態)ボスブロック$(/l)を破壊することで召喚可能。$(br2)ドロップ品$(li)3-6 $(l:ooo/items/cellmedal)セルメダル$(/l)$(li)1 $(l:ooo/items/core_medals#ebi_new_medal)エビメダル$(/l)$(li)1 $(l:ooo/items/core_medals#kani_new_medal)カニメダル$(/l)$(li)1 $(l:ooo/items/core_medals#sasori_new_medal)サソリメダル$(/l)$(li)1 $(l:ooo/devices/gaia_core_typhoon#powered_up_core_driver)強化ガイアコアタイフーン$(/l)"
+		}
+	]
+}

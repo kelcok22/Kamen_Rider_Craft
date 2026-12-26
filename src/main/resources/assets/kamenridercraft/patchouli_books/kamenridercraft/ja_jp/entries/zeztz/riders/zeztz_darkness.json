@@ -1,0 +1,36 @@
+{
+	"name": "ゼッツダークネスナイトメア",
+	"icon": "kamenridercraft:darkness_capsem",
+	"category": "kamenridercraft:zeztz/riders",
+	"sortnum": 9,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"anchor": "normal",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:zeztz_darkness_belt\",components:{custom_data:{slot_tex1:\"kamenridercraft:darkness_capsem\"}},Count:1b},{id:\"kamenridercraft:zeztz_legs\",Count:1b},{id:\"kamenridercraft:zeztz_troso\",Count:1b},{id:\"kamenridercraft:zeztz_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": " ",
+			"text": "$(l:zeztz/items/capsems#darkness_capsem)ダークネスカプセム$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "ゼッツダークネスナイトメア",
+			"text": "登場作品:$(li)仮面ライダーゼッツ (2025年TV放送)$(br2)$(l:zeztz/devices/zeztz_darkness_belt)ゼッツダークネスベルト$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)パンチ III$(li)攻撃力上昇 VI (素手状態のみ)$(li)攻撃力上昇 (武器装備時)"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "powered_up",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:zeztz_darkness_belt\",components:{custom_data:{slot_tex1:\"kamenridercraft:darkness_capsem_driver\"}},Count:1b},{id:\"kamenridercraft:zeztz_legs\",Count:1b},{id:\"kamenridercraft:zeztz_troso\",Count:1b},{id:\"kamenridercraft:zeztz_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "強化",
+			"text": "$(l:zeztz/items/capsems#darkness_capsem)ダークネスカプセム$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "ゼッツダークネスナイトメア",
+			"text": "登場作品:$(li)仮面ライダーゼッツ (2025年TV放送)$(br2)$(l:zeztz/devices/zeztz_darkness_belt)ゼッツダークネスベルト$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)パンチ III$(li)攻撃力上昇 VI (素手状態のみ)$(li)攻撃力上昇 (武器装備時)"
+		}
+    ]
+}

@@ -1,0 +1,16 @@
+{
+	"name": "ディケイドバズーカ",
+	"icon": "kamenridercraft:decade_bazooka",
+	"category": "kamenridercraft:decade/arsenal",
+	"sortnum": 6,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダーディケイド 超アドベンチャーDVDくん 守れ！〈てれびの世界〉 (2009年OV発売)$(br2)$(l:decade/riders/decade#decade)仮面ライダーディケイド$(/l)の使用する武器として登場しました。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:decade/decade_bazooka"
+		}
+	]
+}

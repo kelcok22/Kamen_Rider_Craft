@@ -1,0 +1,19 @@
+{
+	"name": "『仮面ライダー』漫画",
+	"icon": "kamenridercraft:ichigo_manga",
+	"category": "kamenridercraft:ichigo/items",
+	"sortnum": 1,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダー (1971年漫画連載)$(br2)$(l:ichigo/devices/typhoon#typhoon_ichigo)タイフーン$(/l)装備時に使用すると$(l:ichigo/riders/ichigo#manga_ichigo)基本フォーム(漫画)$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:ichigo_manga",
+			"title": " ",
+			"text": "サバイバルでの入手は現時点で不可能です。"
+		}
+	]
+}

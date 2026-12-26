@@ -1,0 +1,19 @@
+{
+	"name": "ガルル彫像",
+	"icon": "kamenridercraft:garulu_statue",
+	"category": "kamenridercraft:kiva/arsenal",
+	"sortnum": 16,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダーキバ (2008年TV放送)$(br2)使用すると$(l:kiva/mobs/garulu)ガルル$(/l)を召喚できます。"
+		},
+      {
+        "type": "patchouli:spotlight",
+        "link_recipe": true,
+        "item": "kamenridercraft:garulu_statue",
+        "title": " ",
+        "text": "$(l:kiva/structures/castle_doran)キャッスルドラン$(/l)内部にて入手可能。"
+      }
+	]
+}

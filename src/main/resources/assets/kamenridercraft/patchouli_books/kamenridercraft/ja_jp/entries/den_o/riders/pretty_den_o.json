@@ -1,0 +1,21 @@
+{
+	"name": "仮面ライダープリティ電王",
+	"icon": "kamenridercraft:rider_ticket_sword",
+	"category": "kamenridercraft:den_o/riders",
+	"sortnum": 7,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:pretty_den_o_belt\",Count:1b},{id:\"kamenridercraft:den_olegs\",Count:1b},{id:\"kamenridercraft:den_otroso\",Count:1b},{id:\"kamenridercraft:den_ohead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": " ",
+			"text": ""
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダープリティ電王",
+			"text": "登場作品:$(li)仮面ライダー電王 プリティ電王とうじょう! (2020年劇場公開)$(br2)$(l:den_o/devices/den_o_belt#pretty_den_o_belt)デンオウベルト(プリティ電王)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)採掘速度上昇$(li)攻撃力上昇 II$(li)シュリンク II"
+		}
+	]
+}

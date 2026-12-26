@@ -1,0 +1,54 @@
+{
+	"name": "ゼロノスカード",
+	"icon": "kamenridercraft:zeronos_plat_card",
+	"category": "kamenridercraft:den_o/items",
+	"sortnum": 3,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"anchor": "zeronos_plat_card",
+			"text": "登場作品:$(li)仮面ライダー電王 (2007年TV放送)$(br2)$(l:den_o/devices/zeronos_belt)ゼロノスベルト$(/l)の作成に使用されます。$(br2)$(l:den_o/devices/zeronos_belt)ゼロノスベルト$(/l)装備時に使用することで$(l:den_o/riders/zeronos#plat)プラットフォーム$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:zeronos_plat_card",
+			"text": "$(l:den_o/structures/zeroliner)ゼロライナー$(/l)内部にて入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "zeronos_altair_card",
+			"title": "ゼロノスカード(アルタイル)",
+			"text": "登場作品:$(li)仮面ライダー電王 (2007年TV放送)$(br2)$(l:den_o/devices/zeronos_belt)ゼロノスベルト$(/l)装備時に使用することで$(l:den_o/riders/zeronos#altair)アルタイルフォーム$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:zeronos_altair_card",
+			"text": "$(l:den_o/structures/zeroliner)ゼロライナー$(/l)内部にて入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "zeronos_vega_card",
+			"title": "ゼロノスカード(ベガ)",
+			"text": "登場作品:$(li)仮面ライダー電王 (2007年TV放送)$(br2)$(l:den_o/devices/zeronos_belt)ゼロノスベルト$(/l)装備時に使用することで$(l:den_o/riders/zeronos#vega)ベガフォーム$(/l)に変身できます。$(br2)$(l:den_o/devices/new_den_o_belt)NEWデンオウベルト$(/l)装備時に使用することで$(l:den_o/riders/new_den_o#vega)ベガフォーム$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:zeronos_vega_card",
+			"text": "$(l:den_o/structures/zeroliner)ゼロライナー$(/l)内部にて入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "zeronos_zero_card",
+			"title": "ゼロノスカード(赤)",
+			"text": "登場作品:$(li)仮面ライダー電王 (2007年TV放送)$(br2)$(l:den_o/devices/zeronos_belt)ゼロノスベルト$(/l)装備時に使用することで$(l:den_o/riders/zeronos#zero)ゼロフォーム$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:den_o/zeronos_zero_card"
+		}
+	]
+}

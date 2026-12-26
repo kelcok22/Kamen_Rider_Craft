@@ -1,0 +1,58 @@
+{
+	"name": "ギア",
+	"icon": "kamenridercraft:gear_engine_red",
+	"category": "kamenridercraft:build/items",
+	"sortnum": 12,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"anchor": "gear_engine_red",
+			"text": "登場作品:$(li)仮面ライダー平成ジェネレーションズ FINAL ビルド&エグゼイドwithレジェンドライダー (2017年劇場公開)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:gear_engine_red",
+			"text": "ドロップするmob:$(li)$(l:build/mobs/kaiser_reverse)カイザーリバース$(/l)$(li)$(l:build/mobs/bikaiser)バイカイザー$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "gear_remocon_blue",
+			"title": "ギアリモコン(青)",
+			"text": "登場作品:$(li)仮面ライダー平成ジェネレーションズ FINAL ビルド&エグゼイドwithレジェンドライダー (2017年劇場公開)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:gear_remocon_blue",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:build/mobs/kaiser)カイザー$(/l)$(li)$(l:build/mobs/bikaiser)バイカイザー$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "gear_engine",
+			"title": "ギアエンジン(白)",
+			"text": "登場作品:$(li)仮面ライダービルド (2017年TV放送)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:gear_engine",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:build/mobs/engine_bros)エンジンブロス$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "gear_remocon",
+			"title": "ギアリモコン(緑)",
+			"text": "登場作品:$(li)仮面ライダービルド (2017年TV放送)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:gear_remocon",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:build/mobs/remocon_bros)リモコンブロス$(/l)"
+		}
+	]
+}

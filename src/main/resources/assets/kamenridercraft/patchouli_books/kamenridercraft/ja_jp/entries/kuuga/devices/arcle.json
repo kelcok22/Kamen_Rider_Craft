@@ -1,0 +1,16 @@
+{
+	"name": "アークル",
+	"icon": "kamenridercraft:arcle",
+	"category": "kamenridercraft:kuuga/devices",
+	"sortnum": 1,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダークウガ (2000年TV放送)$(br2)$(l:kuuga/devices/armor)クウガ装備一式$(/l)と共に装備すると$(l:kuuga/riders/kuuga#mighty)仮面ライダークウガ$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:kuuga/kuuga_arcle"
+		}
+	]
+}

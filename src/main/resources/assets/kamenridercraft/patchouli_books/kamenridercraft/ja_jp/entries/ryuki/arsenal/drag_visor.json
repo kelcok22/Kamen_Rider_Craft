@@ -1,0 +1,16 @@
+{
+	"name": "ドラグバイザー",
+	"icon": "kamenridercraft:drag_visor",
+	"category": "kamenridercraft:ryuki/arsenal",
+	"sortnum": 2,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダー龍騎 (2002年TV放送)$(br2)$(l:ryuki/riders/ryuki#ryuki)仮面ライダー龍騎$(/l)の使用する武器として登場しました。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:ryuki/drag_visor"
+		}
+	]
+}

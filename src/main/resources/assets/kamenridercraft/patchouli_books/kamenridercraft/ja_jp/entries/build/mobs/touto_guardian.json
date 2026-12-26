@@ -1,0 +1,21 @@
+{
+	"name": "ガーディアン(東都ver.)",
+	"icon": "kamenridercraft:build_logo",
+	"category": "kamenridercraft:build/mobs",
+	"sortnum": 0,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"entity": "kamenridercraft:touto_guardian",
+			"text": "登場作品:$(li)仮面ライダービルド (2017年TV放送)$(br)体力: 30"
+		},
+		{
+			"type": "patchouli:text",
+			"text": "出現場所: $(l:build/structures/pandora_tower)パンドラタワー$(/l)、シラカバの森、暗い森、森林、花の森、林、草地、シラカバの原生林、平原、河川、ヒマワリ平原$(br2)ドロップ品$(li)2-4 $(l:build/items/full_bottle)エンプティボトル$(/l)$(li)1 $(l:build/items/nebula_gas_sample)ネビュラガス管$(/l) (55.6%)$(li)1 $(l:build/items/fullbottles#rabbit_full_bottle)ラビットフルボトル$(/l) (11.1%)$(li)1 $(l:build/items/fullbottles#tank_full_bottle)タンクフルボトル$(/l) (11.1%)$(li)1 $(l:build/items/fullbottles#gorilla_full_bottle)ゴリラフルボトル$(/l) (11.1%)$(li)1 $(l:build/items/fullbottles#diamond_full_bottle)ダイヤモンドフルボトル$(/l) (11.1%)$(br2)撃破時に出現するmobは次のページに記載"
+		},
+		{
+			"type": "patchouli:text",
+			"text": "撃破時に出現$(li)$(l:build/mobs/blood_stalk)ブラッドスターク$(/l) (5%)$(li)$(l:build/mobs/needle_smash)ニードルスマッシュ$(/l) (5%)"
+		}
+	]
+}

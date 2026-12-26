@@ -1,0 +1,17 @@
+{
+	"name": "アンク",
+	"icon": "kamenridercraft:ooo_logo",
+	"category": "kamenridercraft:ooo/mobs",
+	"sortnum": 2,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"entity": "kamenridercraft:ankh_mob",
+			"text": "登場作品:$(li)仮面ライダーオーズ (2010年TV放送)$(br)体力: 40"
+		},
+		{
+			"type": "patchouli:text",
+			"text": "出現場所: 平原、ヒマワリ平原、砂漠、吹きさらしの丘、森林、タイガ、沼地、マングローブの沼地、河川、凍った海、凍った深海、凍った川、雪原$(br2)$(l:misc/items/foods#icepop)アイス$(/l)を与えることで仲間にできます。$(br2)仲間にした状態で$(l:ooo/devices/greeed_belt#greeed_blet_ankh_lost)グリードベルト(ロストアンク)$(/l)を使用することで$(l:ooo/mobs/ankh_complete_mob)アンク(完全体)$(/l)に変身します。$(br2)ドロップ品$(li)2-4 $(l:ooo/items/cellmedal)セルメダル$(/l)$(li)1 $(l:ooo/items/cellmedal)セルメダル$(/l) (50%)$(li)1 $(l:ooo/items/core_medals#taka_medal)タカメダル$(/l) (50%)"
+		}
+	]
+}

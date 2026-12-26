@@ -1,0 +1,46 @@
+{
+	"name": "ガシャポンカプセル",
+	"icon": "kamenridercraft:gashapon_capsule",
+	"category": "kamenridercraft:misc/items",
+	"sortnum": 14,
+	"pages": [
+		{
+			"type": "patchouli:text",
+          "anchor": "gashapon_capsule",
+			"text": "開けるとランダムにアイテムを入手できます。$(br2)ドロップ品:$(li)$(l:misc/blocks/chair_blocks#ichigo_chair)1号椅子$(/l) (5%)$(li)$(l:misc/blocks/chair_blocks#red_ichigo_chair)アカライダー椅子$(/l) (5%)$(li)$(l:misc/items/ichigo_mask)1号お面$(/l) (5%)$(li)$(l:misc/items/v3_mask)V3お面$(/l) (5%)$(li)$(l:skyrider/items/gg_core)がんがんじいエンブレム$(/l) (5%)$(li)$(l:kuuga/arsenal/kuuga_phone)一条の携帯$(/l) (5%)$(li)$(l:den_o/devices/shin_o_belt)しん王ベルト$(/l) (5%)$(li)$(l:kiva/items/bloody_rose)ブラッディ・ローズ$(/l) (5%)$(li)$(l:decade/items/final_formride_cards#kuuga_ball)ファイナルフォームライド クウガボール$(/l) (5%)$(li)$(l:w/items/akiko_no_slipper)亜樹子のスリッパ$(/l) (5%)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:gashapon_capsule",
+			"title": "ガシャポンカプセル",
+			"text": "$(li)$(l:ooo/items/tomorrows_underwear)明日のパンツ$(/l) (5%)$(li)$(l:fourze/items/astroswitches#shin_chan_switch)しんちゃんスイッチ$(/l) (5%)$(li)$(l:ghost/items/gamma_eyecons#yurusen_gamma_eyecon)眼魔眼魂(ユルセン)$(/l) (5%)$(li)$(l:ghost/items/gamma_eyecons#sister_gamma_eyecon)眼魔眼魂(妹)$(/l) (5%)$(li)$(l:misc/blocks/decor_blocks#genm_continue)コンテニュー土管$(/l) (5%)$(li)$(l:revice/items/vistamps#kirin_vistamp)キリンバイスタンプ$(/l) (5%)$(li)$(l:revice/items/vistamps#niwatori_vistamp)ニワトリバイスタンプ$(/l) (5%)$(li)$(l:revice/items/vistamps#funkorogashi_vistamp)フンコロガシバイスタンプ$(/l) (5%)$(li)$(l:geats/items/raise_buckles#shark_raise_buckle)シャークバックル$(/l) (5%)$(li)$(l:gavv/items/gochizo#gumgumgum_gochizo)ガムガムガムゴチゾウ$(/l) (5%)$(li)$(l:zeztz/arsenal/zeztz_horse_armor)ゼッツ馬鎧$(/l) (5%)$(br2)$(l:misc/blocks/machine_blocks#gashapon_machine)ガシャポンマシン$(/l)に対してエメラルドを使用することで入手可能。"
+		},
+      {
+        "type": "patchouli:text",
+        "anchor": "halloween_gashapon_capsule",
+        "title": "ハロウィンガシャポンカプセル",
+        "text": "開けるとランダムにアイテムを入手できます。$(br2)ドロップ品:$(li)$(l:zi_o/items/ridewatches#bibiru_geiz_ridewatch)ビビルライドウォッチ$(/l) (11.1%)$(li)$(l:geats/items/raise_buckles#clear_arrow_raise_buckle)アローバックル(クリアカラーVer.)$(/l) (11.1%)$(li)$(l:misc/blocks/punkjackolantern)パンクジャック・オ・ランタン$(/l) (11.1%)$(li)$(l:gavv/items/gochizo#poppingummy_gochizo_halloween)いたずらポッピングミゴチゾウ$(/l) (11.1%)$(li)$(l:gavv/items/gochizo#chocozon_gochizo)チョコゾンゴチゾウ$(/l) (11.1%)$(li)$(l:gavv/items/gochizo#doracan_gochizo)ドラキャンゴチゾウ$(/l) (11.1%)$(li)$(l:gavv/items/gochizo#pumpkin_gochizo)パンプキーマカロンゴチゾウ$(/l) (11.1%)"
+      },
+      {
+        "type": "patchouli:spotlight",
+        "link_recipe": true,
+        "item": "kamenridercraft:halloween_gashapon_capsule",
+        "title": " ",
+        "text": "$(li)$(l:zeztz/items/capsems#sweets_capsem)ゼッツカプセム(スイーツVer.)$(/l) (11.1%)$(li)$(l:misc/blocks/ferbus)ファーバス$(/l) (11.1%)$(br2)10月24日から31日の間に$(l:misc/blocks/machine_blocks#gashapon_machine)ガシャポンマシン$(/l)にエメラルドを使用することで入手可能。"
+      },
+      {
+        "type": "patchouli:text",
+        "anchor": "valentine_gashapon_capsule",
+        "title": "バレンタインガシャポンカプセル",
+        "text": "開けるとランダムにアイテムを入手できます。$(br2)ドロップ品:$(li)$(l:zi_o/items/manhole_cover)マンホールの蓋$(/l) (11.1%)$(li)$(l:decade/items/final_formride_cards#chalice_choco)ファイナルフォームライド カリスチョコ$(/l) (11.1%)$(li)$(l:ooo/items/core_medals#love_core_medal)ラブメダル(頭部)$(/l) (11.1%)$(li)$(l:ooo/items/core_medals#love_core2_medal)ラブメダル(胴体)$(/l) (11.1%)$(li)$(l:ooo/items/core_medals#love_core3_medal)ラブメダル(脚部)$(/l) (11.1%)$(li)$(l:misc/blocks/lovekov_plush)ラブコフのぬいぐるみ$(/l) (11.1%)$(li)$(l:ex_aid/items/rider_gashats#toki_meki_bridal_gashat)ときめきブライタルガシャット$(/l) (11.1%)"
+      },
+      {
+        "type": "patchouli:spotlight",
+        "link_recipe": true,
+        "item": "kamenridercraft:valentine_gashapon_capsule",
+        "title": " ",
+        "text": "$(li)$(l:gotchard/items/ride_chemy_cards#firemars_ride_chemy_card_televikun)ファイヤマルス(てれびくんVer.)$(/l) (11.1%)$(li)$(l:gotchard/items/ride_chemy_cards#inphoenix_ride_chemy_card_televikun)インフェニックス(てれびくんVer.)$(/l) (11.1%)$(br2)2月13日から18日の間に$(l:misc/blocks/machine_blocks#gashapon_machine)ガシャポンマシン$(/l)にエメラルドを使用することで入手可能。"
+      }
+	]
+}

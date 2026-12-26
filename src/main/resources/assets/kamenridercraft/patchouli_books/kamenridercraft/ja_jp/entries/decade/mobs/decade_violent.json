@@ -1,0 +1,17 @@
+{
+	"name": "仮面ライダーディケイド激情態",
+	"icon": "kamenridercraft:decade_violent_emotion_boss_block",
+	"category": "kamenridercraft:decade/mobs",
+	"sortnum": 1,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"entity": "kamenridercraft:decade_violent",
+			"text": "登場作品:$(li)仮面ライダー×仮面ライダー W&ディケイド MOVIE大戦2010 (2009年劇場公開)"
+		},
+		{
+			"type": "patchouli:text",
+			"text": "体力: 50$(br2)$(l:misc/blocks/boss_blocks#decade_violent_emotion_boss_block)仮面ライダーディケイド激情態ボスブロック$(/l)を破壊することで召喚可能。$(br2)ドロップ品$(li)4-6 $(l:decade/items/blank_card)ブランク(カード)$(/l)$(li)3-4 $(l:misc/items/rider_circuit)ライダーサーキット$(/l)$(li)1 $(l:decade/items/kamenride_cards#decade_violent_emotion_card)カメンライド ディケイド(激情態)$(/l)$(li)1 $(l:decade/items/final_formride_cards#decade_ooo_armor_card)ファイナルフォームライド オーズアーマー$(/l) (33.3%)$(li)1 $(l:w/items/gaia_memories#cyclone_cyclone_memory)サイクロンサイクロンメモリ$(/l) (33.3%)$(li)1 $(l:w/items/gaia_memories#joker_joker_memory)ジョーカージョーカーメモリ$(/l) (33.3%)"
+		}
+	]
+}

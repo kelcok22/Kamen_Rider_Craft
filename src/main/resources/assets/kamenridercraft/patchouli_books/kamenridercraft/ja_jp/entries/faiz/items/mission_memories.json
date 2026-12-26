@@ -1,0 +1,234 @@
+{
+	"name": "ミッションメモリー",
+	"icon": "kamenridercraft:faiz_mission_memory",
+	"category": "kamenridercraft:faiz/items",
+	"sortnum": 1,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"anchor": "faiz_mission_memory",
+			"text": "登場作品:$(li)仮面ライダー555 (2003年TV放送)$(br2)$(l:faiz/devices/faiz_driver)ファイズドライバー$(/l)の作成に使用されます。$(br2)$(l:faiz/devices/faiz_driver)ファイズドライバー$(/l)装備時に使用すると$(l:faiz/riders/faiz#faiz)基本フォーム$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:faiz_mission_memory",
+			"text": "ドロップするmob:$(li)$(l:faiz/mobs/riotrooper)ライオトルーパー$(/l)$(li)$(l:faiz/mobs/faiz)仮面ライダーファイズ$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "faiz_axel_mission_memory",
+			"title": "ファイズアクセルミッションメモリー",
+			"text": "登場作品:$(li)仮面ライダー555 (2003年TV放送)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:faiz_axel_mission_memory",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:faiz/mobs/riotrooper)ライオトルーパー$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "faiz_blaster_mission_memory",
+			"title": "ファイズブラスターミッションメモリー",
+			"text": "登場作品:$(li)仮面ライダー555 (2003年TV放送)$(br2)$(l:faiz/devices/faiz_driver)ファイズドライバー$(/l)装備時に使用すると$(l:faiz/riders/faiz#blaster)ブラスターフォーム$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:faiz_blaster_mission_memory",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:faiz/mobs/orga)仮面ライダーオーガ$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "faiz_gold_blaster_mission_memory",
+			"title": "ファイズブラスターゴールドバージョンミッションメモリー",
+			"text": "登場作品:$(li)ライダーヒーローシリーズ(てれびくん応募企画限定) (2003年玩具収録)$(br2)$(l:faiz/riders/faiz#gold_blaster)ブラスターフォームゴールドバージョン$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:faiz_gold_blaster_mission_memory",
+			"title": " ",
+			"text": "サバイバルでの入手は現時点で不可能です。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "kaixa_mission_memory",
+			"title": "カイザミッションメモリー",
+			"text": "登場作品:$(li)仮面ライダー555 (2003年TV放送)$(br2)$(l:faiz/devices/kaixa_driver#kaixa_driver)カイザドライバー$(/l)の作成に使用されます。$(br2)$(l:faiz/devices/kaixa_driver#kaixa_driver)カイザドライバー$(/l)装備時に使用すると$(l:faiz/riders/kaixa#kaixa)基本フォーム$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:kaixa_mission_memory",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:faiz/mobs/riotrooper)ライオトルーパー$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "delta_mission_memory",
+			"title": "デルタミッションメモリー",
+			"text": "登場作品:$(li)仮面ライダー555 (2003年TV放送)$(br2)$(l:faiz/devices/delta_driver)デルタドライバー$(/l)の作成に使用されます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:delta_mission_memory",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:faiz/mobs/riotrooper)ライオトルーパー$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "psyga_mission_memory",
+			"title": "サイガミッションメモリー",
+			"text": "登場作品:$(li)劇場版 仮面ライダー555 パラダイス・ロスト (2003年劇場公開)$(br2)$(l:faiz/devices/psyga_driver)サイガドライバー$(/l)の作成に使用されます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:psyga_mission_memory",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:faiz/mobs/riotrooper)ライオトルーパー$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "orga_mission_memory",
+			"title": "オーガミッションメモリー",
+			"text": "登場作品:$(li)劇場版 仮面ライダー555 パラダイス・ロスト (2003年劇場公開)$(br2)$(l:faiz/arsenal/orga_stlanzer)オーガストランザー$(/l)の作成に使用されます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:orga_mission_memory",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:faiz/mobs/orga)仮面ライダーオーガ$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "next_faiz_mission_memory",
+			"title": "ネクストファイズミッションメモリー",
+			"text": "登場作品:$(li)仮面ライダー555 20th パラダイス・リゲインド (2024年劇場公開)"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:faiz/next_faiz_mission_memory"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "next_kaixa_mission_memory",
+			"title": "ネクストカイザミッションメモリー",
+			"text": "登場作品:$(li)仮面ライダー555 20th パラダイス・リゲインド (2024年劇場公開)"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:faiz/next_kaixa_mission_memory"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "muez_mission_memory",
+			"title": "ミューズミッションメモリー",
+			"text": "登場作品:$(li)仮面ライダー555 20th パラダイス・リゲインド (2024年劇場公開)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:muez_mission_memory",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:faiz/mobs/muez)仮面ライダーミューズ$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "neo_alpa_mission_memory",
+			"title": "ネオアルパミッションメモリー",
+			"text": "登場作品:$(li)ICON（イコン）篠原保画集 (2006年刊行)$(br2)$(l:faiz/devices/neo_alpa_driver)ネオ・アルパドライバー$(/l)の作成に使用されます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:neo_alpa_mission_memory",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:faiz/mobs/riotrooper)ライオトルーパー$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "pyron_mission_memory",
+			"title": "白龍ミッションメモリー",
+			"text": "登場作品:$(li)ICON（イコン）篠原保画集 (2006年刊行)$(br2)$(l:faiz/devices/pyron_driver#pyron_driver)白龍ドライバー$(/l)の作成に使用されます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:pyron_mission_memory",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:faiz/mobs/riotrooper)ライオトルーパー$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "seeda_mission_memory",
+			"title": "シーダミッションメモリー",
+			"text": "登場作品:$(li)ICON（イコン）篠原保画集 (2006年刊行)$(br2)$(l:faiz/devices/seeda_driver#seeda_driver)シーダドライバー$(/l)の作成に使用されます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:seeda_mission_memory",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:faiz/mobs/riotrooper)ライオトルーパー$(/l)"
+		},
+      {
+        "type": "patchouli:text",
+        "anchor": "faiz_mission_memory_toy",
+        "title": "ファイズミッションメモリー(玩具版)",
+        "text": "登場作品:$(li)DXファイズエッジ (2003年玩具収録)"
+      },
+      {
+        "type": "patchouli:spotlight",
+        "link_recipe": true,
+        "item": "kamenridercraft:faiz_mission_memory_toy",
+        "title": " ",
+        "text": "$(l:misc/city/urban_area#kikuchi_cleaners)西洋洗濯舗菊池$(/l)内部にて入手可能。"
+      },
+      {
+        "type": "patchouli:text",
+        "anchor": "kaixa_mission_memory_toy",
+        "title": "カイザミッションメモリー(玩具版)",
+        "text": "登場作品:$(li)DXカイザブレイガン (2003年玩具収録)"
+      },
+      {
+        "type": "patchouli:spotlight",
+        "link_recipe": true,
+        "item": "kamenridercraft:kaixa_mission_memory_toy",
+        "title": " ",
+        "text": "$(l:misc/city/urban_area#kikuchi_cleaners)西洋洗濯舗菊池$(/l)内部にて入手可能。"
+      },
+      {
+        "type": "patchouli:text",
+        "anchor": "alpha_mission_memory",
+        "title": "アルファミッションメモリー",
+        "text": "登場作品:$(li)仮面ライダーバトルステージ ファイズvsデルタ (2003年上演)$(br2)$(l:faiz/devices/alpha_driver)アルファドライバー$(/l)の作成に使用されます。"
+      },
+      {
+        "type": "patchouli:spotlight",
+        "link_recipe": true,
+        "item": "kamenridercraft:alpha_mission_memory",
+        "title": " ",
+        "text": "サバイバルでの入手は現時点で不可能です。"
+      },
+      {
+        "type": "patchouli:text",
+        "anchor": "beta_mission_memory",
+        "title": "ベータミッションメモリー",
+        "text": "登場作品:$(li)仮面ライダーバトルステージ ファイズvsデルタ (2003年上演)$(br2)$(l:faiz/devices/beta_driver)ベータドライバー$(/l)の作成に使用されます。"
+      },
+      {
+        "type": "patchouli:spotlight",
+        "link_recipe": true,
+        "item": "kamenridercraft:beta_mission_memory",
+        "title": " ",
+        "text": "サバイバルでの入手は現時点で不可能です。"
+      }
+    ]
+}

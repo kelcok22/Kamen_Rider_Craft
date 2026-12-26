@@ -1,0 +1,17 @@
+{
+	"name": "仮面ライダー滅",
+	"icon": "kamenridercraft:zero_one_logo",
+	"category": "kamenridercraft:zero_one/mobs",
+	"sortnum": 6,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"entity": "kamenridercraft:horobi",
+			"text": "登場作品:$(li)仮面ライダーゼロワン (2019年TV放送)$(br)体力: 80"
+		},
+		{
+			"type": "patchouli:text",
+			"text": "$(l:misc/blocks/boss_blocks#horobi_boss_block)仮面ライダー滅ボスブロック$(/l)を破壊することで召喚可能。$(br2)ドロップ品$(li)3-6 $(l:zero_one/items/hiden_metal)Hiden Metal(飛電メタル)$(/l)$(li)2-4 $(l:zero_one/items/blank_progrisekey)ブランクプログライズキー$(/l)$(li)1 $(l:zero_one/items/progrisekeys#sting_scorpion_progrisekey)スティングスコーピオンプログライズキー$(/l)$(li)1 $(l:zero_one/items/progrisekeys#horobi_progrisekey)滅のプログライズキー$(/l)"
+		}
+	]
+}

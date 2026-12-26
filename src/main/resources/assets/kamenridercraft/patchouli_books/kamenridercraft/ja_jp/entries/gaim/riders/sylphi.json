@@ -1,0 +1,21 @@
+{
+	"name": "アーマードライダーシルフィー",
+	"icon": "kamenridercraft:sengoku_driver_sylphi",
+	"category": "kamenridercraft:gaim/riders",
+	"sortnum": 18,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:sengoku_driver_sylphi\",components:{custom_data:{slot_tex1:\"kamenridercraft:helheim_lockseed\",slot_tex2:\"kamenridercraft:basic_sylphi_core\"}},Count:1b},{id:\"kamenridercraft:gaimlegs\",Count:1b},{id:\"kamenridercraft:gaimtroso\",Count:1b},{id:\"kamenridercraft:gaimhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ヘルズアームズ",
+			"text": "$(l:gaim/items/lockseeds#helheim_lockseed)ヘルヘイムロックシード$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "アーマードライダーシルフィー",
+			"text": "登場作品:$(li)鎧武外伝 仮面ライダーグリドンVS仮面ライダーブラーボ (2020年公開)$(br2)$(l:gaim/devices/sengoku_driver#sengoku_driver_sylphi)戦極ドライバー(シルフィー)$(/l)を装備することで変身可能。$(br2)このフォームはすべての戦極ドライバー使用者が変身できます。$(br2)ステータス効果:$(li)移動速度上昇 II$(li)耐性 II$(li)満腹度回復$(li)攻撃力上昇 III"
+		}
+	]
+}

@@ -1,0 +1,16 @@
+{
+	"name": "クリスマックス(ヴァレン)",
+	"icon": "kamenridercraft:xmax_valen",
+	"category": "kamenridercraft:gavv/arsenal",
+	"sortnum": 11,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダーガヴ (2024年TV放送)$(br2)$(l:gavv/riders/valen#bushel)ブシュエルフォーム$(/l)の使用する武器として登場しました。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:gavv/xmax_valen"
+		}
+	]
+}

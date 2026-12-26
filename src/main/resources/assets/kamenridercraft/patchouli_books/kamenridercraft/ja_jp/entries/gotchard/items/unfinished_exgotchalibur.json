@@ -1,0 +1,19 @@
+{
+	"name": "未完成のエクスガッチャリバー",
+	"icon": "kamenridercraft:unfinished_exgotchalibur",
+	"category": "kamenridercraft:gotchard/items",
+	"sortnum": 7,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダーガッチャード (2023年TV放送)"
+		},
+      {
+        "type": "patchouli:spotlight",
+        "link_recipe": true,
+        "item": "kamenridercraft:unfinished_exgotchalibur",
+        "title": " ",
+        "text": "$(l:gotchard/arsenal/chemy_riser)ケミーライザー$(/l)または$(l:gotchard/arsenal/chemy_riser_supana)ケミーライザー(黒鋼スパナVer.)$(/l)に$(l:gotchard/items/ride_chemy_cards#ufo_x_ride_chemy_card)ユーフォーエックス$(/l)と$(l:gotchard/items/alchemist_rings#alchemist_ring_blue)アルケミストリング$(/l)を装填した状態で使用することで入手可能。"
+      }
+    ]
+}

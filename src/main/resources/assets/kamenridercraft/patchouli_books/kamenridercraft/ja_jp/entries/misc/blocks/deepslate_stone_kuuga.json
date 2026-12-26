@@ -1,0 +1,19 @@
+{
+	"name": "深層クウガ鉱石",
+	"icon": "kamenridercraft:deepslate_stone_kuuga",
+	"category": "kamenridercraft:misc/blocks",
+	"sortnum": 7,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "採掘することで$(l:kuuga/items/amadam_stones#kuuga_mighty)霊石アマダム$(/l)を入手できます。$(br2)鉄のツルハシかそれ以上のグレードのツルハシで採掘可能。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:deepslate_stone_kuuga",
+			"title": " ",
+			"text": "ドロップ品:$(li)$(l:kuuga/items/kuuga_growing)グローイングアマダム$(/l) (40%)$(li)$(l:kuuga/items/amadam_stones#kuuga_mighty)クウガマイティーアマダム$(/l) (30%)$(li)$(l:kuuga/items/amadam_stones#kuuga_dragon)クウガドラゴンアマダム$(/l) (10%)$(li)$(l:kuuga/items/amadam_stones#kuuga_pegasus)クウガペガサスアマダム$(/l) (10%)$(li)$(l:kuuga/items/amadam_stones#kuuga_titan)クウガタイタンアマダム$(/l) (10%)"
+		}
+	]
+}

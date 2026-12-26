@@ -1,0 +1,17 @@
+{
+	"name": "仮面ライダーミューズ",
+	"icon": "kamenridercraft:faiz_logo",
+	"category": "kamenridercraft:faiz/mobs",
+	"sortnum": 2,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"entity": "kamenridercraft:muez",
+			"text": "登場作品:$(li)仮面ライダー555 20th パラダイス・リゲインド (2024年劇場公開)"
+		},
+		{
+			"type": "patchouli:text",
+			"text": "体力: 100$(br2)$(l:faiz/mobs/riotrooper)ライオトルーパー$(/l)を撃破した際に5％の確率で出現します。$(br2)特殊行動:$(li)体力が50を下回ると予測AIを起動します。$(br2)ドロップ品$(li)8-10 $(l:faiz/items/blank_mission_memory)ブランクミッションメモリー$(/l)$(li)1 $(l:faiz/items/mission_memories#muez_mission_memory)ミューズミッションメモリー$(/l)"
+		}
+	]
+}

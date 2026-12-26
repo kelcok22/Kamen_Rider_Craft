@@ -1,0 +1,19 @@
+{
+	"name": "ディエンドベルト",
+	"icon": "kamenridercraft:diend_belt",
+	"category": "kamenridercraft:decade/devices",
+	"sortnum": 3,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダーディケイド (2009年TV放送)$(br2)$(l:decade/devices/armor)ディケイドライバー$(/l)と共に装備すると$(l:decade/riders/diend)仮面ライダーディエンド$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:diend_belt",
+			"title": " ",
+			"text": "足に何も装備していない状態で$(l:decade/arsenal/diendriver)ディエンドライバー$(/l)を持って右クリックすることで装備可能。"
+		}
+	]
+}

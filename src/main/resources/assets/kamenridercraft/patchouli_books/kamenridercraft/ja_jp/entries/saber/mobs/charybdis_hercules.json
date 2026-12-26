@@ -1,0 +1,17 @@
+{
+	"name": "カリュブディス・ハーキュリス",
+	"icon": "kamenridercraft:saber_logo",
+	"category": "kamenridercraft:saber/mobs",
+	"sortnum": 14,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"entity": "kamenridercraft:charybdis_hercules",
+			"text": "登場作品:$(li)仮面ライダーセイバー (2020年TV放送)$(br)体力: 100"
+		},
+		{
+			"type": "patchouli:text",
+			"text": "$(l:saber/mobs/charybdis)カリュブディス$(/l)を撃破した際に10％の確率で出現します。$(br2)ドロップ品$(li)4-6 $(l:saber/items/blank_wonder_ride_book)ブランクワンダーライドブック$(/l)$(li)1 $(l:saber/items/blank_wonder_world_story_wonder_ride_book)ブランクワンダーワールド物語ワンダーライドブック$(/l)$(li)1 $(l:saber/items/alter_ride_books#charybdis_alter_ride_book)カリュブディス(アルターライドブック)$(/l)"
+		}
+	]
+}

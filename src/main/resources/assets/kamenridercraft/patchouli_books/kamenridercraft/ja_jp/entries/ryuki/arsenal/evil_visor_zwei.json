@@ -1,0 +1,19 @@
+{
+	"name": "エビルバイザーツバイ",
+	"icon": "kamenridercraft:evil_visor_zwei",
+	"category": "kamenridercraft:ryuki/arsenal",
+	"sortnum": 22,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)宇宙船 Vol.104 (2003年刊行)$(br2)$(l:ryuki/riders/raia#survive)ライアサバイブ$(/l)の使用する武器として登場しました。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:evil_visor_zwei",
+			"title": " ",
+			"text": "$(l:ryuki/arsenal/shoot_vent_cards#evil_visor_zwei_vent)シュートベント(ライアサバイブ)$(/l)を使用することで入手可能。"
+		}
+	]
+}

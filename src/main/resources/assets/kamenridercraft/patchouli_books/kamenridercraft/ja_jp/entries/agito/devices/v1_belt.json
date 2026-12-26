@@ -1,0 +1,16 @@
+{
+	"name": "V1ベルト",
+	"icon": "kamenridercraft:v1_belt",
+	"category": "kamenridercraft:agito/devices",
+	"sortnum": 5,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダーアギト (2001年TV放送)$(br2)$(l:agito/devices/armor)アギト装備一式$(/l)と共に装備すると$(l:agito/riders/v-1)V-1$(/l)に変身できます。$(br2)金床で$(l:agito/items/g3core)ブランクGシステムチップ$(/l)を使用することで修理をすることが可能です。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:agito/v1_belt"
+		}
+	]
+}

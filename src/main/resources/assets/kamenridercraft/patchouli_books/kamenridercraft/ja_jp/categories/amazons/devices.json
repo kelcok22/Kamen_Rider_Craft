@@ -1,0 +1,7 @@
+{
+	"parent": "kamenridercraft:amazons/main",
+    "name": "変身ベルト",
+    "description": "仮面ライダーアマゾンズに関連するライダーの変身ベルト及び防具一覧です。また、このカテゴリ内のベルト、防具は$(l:misc/items/rider_circuit)ライダーサーキット$(/l)を使い金床で修理することができます。",
+    "icon": "kamenridercraft:amazons_driver_omega",
+    "sortnum": 1
+}

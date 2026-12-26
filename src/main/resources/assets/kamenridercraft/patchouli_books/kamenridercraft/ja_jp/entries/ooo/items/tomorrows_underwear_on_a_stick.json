@@ -1,0 +1,16 @@
+{
+	"name": "明日のパンツ付の棒",
+	"icon": "kamenridercraft:tomorrows_underwear_on_a_stick",
+	"category": "kamenridercraft:ooo/items",
+	"sortnum": 14,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダーオーズ (2010年TV放送)$(br2)グリードのステータス効果の発生を防ぎます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:ooo/tomorrows_underwear_on_a_stick"
+		}
+	]
+}

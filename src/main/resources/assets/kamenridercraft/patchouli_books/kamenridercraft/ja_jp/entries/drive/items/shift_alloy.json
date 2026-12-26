@@ -1,0 +1,27 @@
+{
+	"name": "シフト合金",
+	"icon": "kamenridercraft:shift_alloy",
+	"category": "kamenridercraft:drive/items",
+	"sortnum": 0,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダードライブ (2014年TV放送)$(br2)仮面ライダードライブに関連するほとんどの武器と装備の作成、修理に使われます。"
+		},
+		{
+			"type": "patchouli:smelting",
+			"recipe": "kamenridercraft:drive/shift_alloy_ingot",
+			"text": "ドロップするmob:$(li)$(l:drive/mobs/roidmude)ロイミュード$(/l)$(li)$(l:drive/mobs/mashin_chaser)魔進チェイサー$(/l)$(li)$(l:drive/mobs/heart_roidmude)ハートロイミュード$(/l)$(li)$(l:drive/mobs/brain_roidmude)ブレンロイミュード$(/l)$(li)$(l:drive/mobs/reaper_legion)死神部隊員$(/l)$(li)$(l:drive/mobs/medic_roidmude)メディックロイミュード$(/l)$(li)$(l:drive/mobs/gord_drive)ゴルドドライブ$(/l)$(li)$(l:drive/mobs/dark_drive)仮面ライダーダークドライブ$(/l)"
+		},
+		{
+			"type": "patchouli:smelting",
+			"recipe": "kamenridercraft:drive/shift_alloy_ingot_chaser",
+			"text": "ドロップするmob:$(li)$(l:drive/mobs/roidmude)ロイミュード$(/l)$(li)$(l:drive/mobs/mashin_chaser)魔進チェイサー$(/l)$(li)$(l:drive/mobs/heart_roidmude)ハートロイミュード$(/l)$(li)$(l:drive/mobs/brain_roidmude)ブレンロイミュード$(/l)$(li)$(l:drive/mobs/reaper_legion)死神部隊員$(/l)$(li)$(l:drive/mobs/medic_roidmude)メディックロイミュード$(/l)$(li)$(l:drive/mobs/gord_drive)ゴルドドライブ$(/l)$(li)$(l:drive/mobs/dark_drive)仮面ライダーダークドライブ$(/l)"
+		},
+		{
+			"type": "patchouli:smelting",
+			"recipe": "kamenridercraft:drive/shift_alloy_ingot_neo",
+			"text": "ドロップするmob:$(li)$(l:drive/mobs/roidmude)ロイミュード$(/l)$(li)$(l:drive/mobs/mashin_chaser)魔進チェイサー$(/l)$(li)$(l:drive/mobs/heart_roidmude)ハートロイミュード$(/l)$(li)$(l:drive/mobs/brain_roidmude)ブレンロイミュード$(/l)$(li)$(l:drive/mobs/reaper_legion)死神部隊員$(/l)$(li)$(l:drive/mobs/medic_roidmude)メディックロイミュード$(/l)$(li)$(l:drive/mobs/gord_drive)ゴルドドライブ$(/l)$(li)$(l:drive/mobs/dark_drive)仮面ライダーダークドライブ$(/l)"
+		}
+	]
+}

@@ -1,0 +1,1064 @@
+{
+	"name": "ライダーガシャット",
+	"icon": "kamenridercraft:mighty_action_x_gashat",
+	"category": "kamenridercraft:ex_aid/items",
+	"sortnum": 2,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"anchor": "mighty_action_x_gashat",
+			"text": "登場作品:$(li)仮面ライダーエグゼイド (2016年TV放送)$(br2)$(l:ex_aid/devices/gamer_driver#gamer_driver_ex_aid)ゲーマドライバー(エグゼイド)$(/l)の作成に使用されます。$(br2)$(l:ex_aid/devices/gamer_driver#gamer_driver_ex_aid)ゲーマドライバー(エグゼイド)$(/l)装備時に使用すると$(l:ex_aid/riders/ex_aid#action_2)アクションゲーマーレベル2$(/l)またはレベル1に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:mighty_action_x_gashat",
+			"text": "$(l:misc/blocks/machine_blocks#gamecreator)ゲームクリエイター$(/l)に$(l:ex_aid/items/blank_gashat)未完成のガシャット$(/l)を使用することで入手可能。$(br2)ドロップするmob:$(li)$(l:ex_aid/mobs/bugstervirus_mob)バグスターウイルス$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "taddle_quest_gashat",
+			"title": "タドルクエストガシャット",
+			"text": "登場作品:$(li)仮面ライダーエグゼイド (2016年TV放送)$(br2)$(l:ex_aid/devices/gamer_driver#gamer_driver_brave)ゲーマドライバー(ブレイブ)$(/l)の作成に使用されます。$(br2)$(l:ex_aid/devices/gamer_driver#gamer_driver_brave)ゲーマドライバー(ブレイブ)$(/l)装備時に使用すると$(l:ex_aid/riders/brave#quest_2)クエストゲーマーレベル2$(/l)またはレベル1に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:taddle_quest_gashat",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#gamecreator)ゲームクリエイター$(/l)に$(l:ex_aid/items/blank_gashat)未完成のガシャット$(/l)を使用することで入手可能。$(br2)ドロップするmob:$(li)$(l:ex_aid/mobs/bugstervirus_mob)バグスターウイルス$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "bang_bang_shooting_gashat",
+			"title": "バンバンシューティングガシャット",
+			"text": "登場作品:$(li)仮面ライダーエグゼイド (2016年TV放送)$(br2)$(l:ex_aid/devices/gamer_driver#gamer_driver_snipe)ゲーマドライバー(スナイプ)$(/l)の作成に使用されます。$(br2)$(l:ex_aid/devices/gamer_driver#gamer_driver_snipe)ゲーマドライバー(スナイプ)$(/l)装備時に使用すると$(l:ex_aid/riders/snipe#shooting_2)シューティングゲーマーレベル2$(/l)またはレベル1に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:bang_bang_shooting_gashat",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#gamecreator)ゲームクリエイター$(/l)に$(l:ex_aid/items/blank_gashat)未完成のガシャット$(/l)を使用することで入手可能。$(br2)ドロップするmob:$(li)$(l:ex_aid/mobs/bugstervirus_mob)バグスターウイルス$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "bakusou_bike_gashat",
+			"title": "爆走バイクガシャット",
+			"text": "登場作品:$(li)仮面ライダーエグゼイド (2016年TV放送)$(br2)$(l:ex_aid/devices/gamer_driver#gamer_driver_lazer)ゲーマドライバー(レーザー)$(/l)の作成に使用されます。$(br2)$(l:ex_aid/devices/gamer_driver#gamer_driver_lazer)ゲーマドライバー(レーザー)$(/l)装備時に使用すると$(l:ex_aid/riders/lazer#bike_2)バイクゲーマーレベル2$(/l)またはレベル1に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:bakusou_bike_gashat",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#gamecreator)ゲームクリエイター$(/l)に$(l:ex_aid/items/blank_gashat)未完成のガシャット$(/l)を使用することで入手可能。$(br2)ドロップするmob:$(li)$(l:ex_aid/mobs/bugstervirus_mob)バグスターウイルス$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "bakusou_bike_gashat_turbo",
+			"title": "爆走バイクガシャット(レーザーターボ)",
+			"text": "登場作品:$(li)仮面ライダーエグゼイド (2016年TV放送)$(br2)$(l:ex_aid/devices/gamer_driver#gamer_driver_lazer)ゲーマドライバー(レーザー)$(/l)装備時に使用すると$(l:ex_aid/riders/lazer#bike_0)バイクゲーマーレベル0$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:exaid/bakusou_bike_gashat_turbo"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "gekitotsu_robots_gashat",
+			"title": "ゲキトツロボッツガシャット",
+			"text": "登場作品:$(li)仮面ライダーエグゼイド (2016年TV放送)$(br2)$(l:ex_aid/devices/gamer_driver)ゲーマドライバー$(/l)装備時に使用すると$(l:ex_aid/riders/ex_aid#robot)ロボットゲーマー$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:gekitotsu_robots_gashat",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#gamecreator)ゲームクリエイター$(/l)に$(l:ex_aid/items/blank_gashat)未完成のガシャット$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "doremifa_beat_gashat",
+			"title": "ドレミファビートガシャット",
+			"text": "登場作品:$(li)仮面ライダーエグゼイド (2016年TV放送)$(br2)$(l:ex_aid/devices/gamer_driver)ゲーマドライバー$(/l)装備時に使用すると$(l:ex_aid/riders/brave#beat)ビートゲーマー$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:doremifa_beat_gashat",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#gamecreator)ゲームクリエイター$(/l)に$(l:ex_aid/items/blank_gashat)未完成のガシャット$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "jet_combat_gashat",
+			"title": "ジェットコンバットガシャット",
+			"text": "登場作品:$(li)仮面ライダーエグゼイド (2016年TV放送)$(br2)$(l:ex_aid/devices/gamer_driver)ゲーマドライバー$(/l)装備時に使用すると$(l:ex_aid/riders/snipe#combat)コンバットゲーマー$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:jet_combat_gashat",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#gamecreator)ゲームクリエイター$(/l)に$(l:ex_aid/items/blank_gashat)未完成のガシャット$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "giri_giri_chambara_gashat",
+			"title": "ギリギリチャンバラガシャット",
+			"text": "登場作品:$(li)仮面ライダーエグゼイド (2016年TV放送)$(br2)$(l:ex_aid/devices/gashacon_bugvisor_ii#gashacon_bugvisor_ii_lazer)ガシャコンバグヴァイザーII(レーザー)$(/l)の作成に使用されます。$(br2)$(l:ex_aid/devices/gamer_driver#gamer_driver_lazer)ゲーマドライバー(レーザー)$(/l)装備時に使用すると$(l:ex_aid/riders/lazer#chambara)チャンバラバイクゲーマーレベル3$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:giri_giri_chambara_gashat",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#gamecreator)ゲームクリエイター$(/l)に$(l:ex_aid/items/blank_gashat)未完成のガシャット$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "shakariki_sports_gashat",
+			"title": "シャカリキスポーツガシャット",
+			"text": "登場作品:$(li)仮面ライダーエグゼイド (2016年TV放送)$(br2)$(l:ex_aid/devices/gamer_driver)ゲーマドライバー$(/l)装備時に使用すると$(l:ex_aid/riders/genm#sports)スポーツゲーマー$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:shakariki_sports_gashat",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#gamecreator)ゲームクリエイター$(/l)に$(l:ex_aid/items/blank_gashat)未完成のガシャット$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "drago_knight_hunter_z_gashat",
+			"title": "ドラゴナイトハンターZガシャット",
+			"text": "登場作品:$(li)仮面ライダーエグゼイド (2016年TV放送)$(br2)$(l:ex_aid/devices/gamer_driver)ゲーマドライバー$(/l)装備時に使用すると$(l:ex_aid/riders/ex_aid#hunter_full)ハンターゲーマー$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:drago_knight_hunter_z_gashat",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#gamecreator)ゲームクリエイター$(/l)に$(l:ex_aid/items/blank_gashat)未完成のガシャット$(/l)を使用することで入手可能。$(br2)ドロップするmob:$(li)$(l:ex_aid/mobs/graphite_bugster_mob)グラファイトバグスター$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "proto_mighty_action_x_gashat",
+			"title": "プロトマイティアクションX",
+			"text": "登場作品:$(li)仮面ライダーエグゼイド (2016年TV放送)$(br2)$(l:ex_aid/devices/gamer_driver#gamer_driver_genmu)ゲーマドライバー(ゲンム)$(/l)の作成に使用されます。$(br2)$(l:ex_aid/devices/gamer_driver#gamer_driver_genmu)ゲーマドライバー(ゲンム)$(/l)装備時に使用すると$(l:ex_aid/riders/genm#action_2)アクションゲーマーレベル2$(/l)またはレベル1に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:proto_mighty_action_x_gashat",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:ex_aid/mobs/genm_mob)仮面ライダーゲンム$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "proto_taddle_quest_gashat",
+			"title": "プロトタドルクエストガシャット",
+			"text": "登場作品:$(li)仮面ライダーエグゼイド (2016年TV放送)$(br2)$(l:ex_aid/devices/gamer_driver#gamer_driver_brave)ゲーマドライバー(ブレイブ)$(/l)装備時に使用すると$(l:ex_aid/riders/brave#proto_quest_2)クエストゲーマーレベル2(プロト)$(/l)またはレベル1に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:proto_taddle_quest_gashat",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:ex_aid/mobs/genm_mob)仮面ライダーゲンム$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "proto_bang_bang_shooting_gashat",
+			"title": "プロトバンバンシューティングガシャット",
+			"text": "登場作品:$(li)仮面ライダーエグゼイド (2016年TV放送)$(br2)$(l:ex_aid/devices/gamer_driver#gamer_driver_snipe)ゲーマドライバー(スナイプ)$(/l)装備時に使用すると$(l:ex_aid/riders/snipe#proto_shooting_2)シューティングゲーマーレベル2(プロト)$(/l)またはレベル1に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:proto_bang_bang_shooting_gashat",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:ex_aid/mobs/genm_mob)仮面ライダーゲンム$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "proto_bakusou_bike_gashat",
+			"title": "プロト爆走バイクガシャット",
+			"text": "登場作品:$(li)仮面ライダーエグゼイド (2016年TV放送)$(br2)$(l:ex_aid/devices/gamer_driver#gamer_driver_lazer)ゲーマドライバー(レーザー)$(/l)装備時に使用すると$(l:ex_aid/riders/lazer#proto_bike_1)バイクゲーマーレベル1(プロト)$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:proto_bakusou_bike_gashat",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:ex_aid/mobs/genm_mob)仮面ライダーゲンム$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "proto_gekitotsu_robots_gashat",
+			"title": "プロトゲキトツロボッツガシャット",
+			"text": "登場作品:$(li)仮面ライダーエグゼイド (2016年TV放送)$(br2)$(l:ex_aid/devices/gamer_driver)ゲーマドライバー$(/l)装備時に使用すると$(l:ex_aid/riders/ex_aid#proto_robot)プロトロボットゲーマー$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:proto_gekitotsu_robots_gashat",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:ex_aid/mobs/genm_mob)仮面ライダーゲンム$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "proto_doremifa_beat_gashat",
+			"title": "プロトドレミファビートガシャット",
+			"text": "登場作品:$(li)仮面ライダーエグゼイド (2016年TV放送)$(br2)$(l:ex_aid/devices/gamer_driver)ゲーマドライバー$(/l)装備時に使用すると$(l:ex_aid/riders/brave#proto_beat)プロトビートゲーマー$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:proto_doremifa_beat_gashat",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:ex_aid/mobs/genm_mob)仮面ライダーゲンム$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "proto_jet_combat_gashat",
+			"title": "プロトジェットコンバットガシャット",
+			"text": "登場作品:$(li)仮面ライダーエグゼイド (2016年TV放送)$(br2)$(l:ex_aid/devices/gamer_driver)ゲーマドライバー$(/l)装備時に使用すると$(l:ex_aid/riders/snipe#proto_combat)プロトコンバットゲーマー$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:proto_jet_combat_gashat",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:ex_aid/mobs/genm_mob)仮面ライダーゲンム$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "proto_giri_giri_chambara_gashat",
+			"title": "プロトギリギリチャンバラガシャット",
+			"text": "登場作品:$(li)仮面ライダーエグゼイド (2016年TV放送)$(br2)$(l:ex_aid/devices/gamer_driver#gamer_driver_lazer)ゲーマドライバー(レーザー)$(/l)装備時に使用すると$(l:ex_aid/riders/lazer#proto_chambara)プロトチャンバラゲーマー$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:proto_giri_giri_chambara_gashat",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:ex_aid/mobs/genm_mob)仮面ライダーゲンム$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "proto_shakariki_sports_gashat",
+			"title": "プロトシャカリキスポーツガシャット",
+			"text": "登場作品:$(li)仮面ライダーエグゼイド (2016年TV放送)$(br2)$(l:ex_aid/devices/gamer_driver)ゲーマドライバー$(/l)装備時に使用すると$(l:ex_aid/riders/lazer#proto_sports)プロトスポーツゲーマー$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:proto_shakariki_sports_gashat",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:ex_aid/mobs/genm_mob)仮面ライダーゲンム$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "proto_drago_knight_hunter_z_gashat",
+			"title": "プロトドラゴナイトハンターZガシャット",
+			"text": "登場作品:$(li)仮面ライダーエグゼイド (2016年TV放送)$(br2)$(l:ex_aid/devices/gamer_driver)ゲーマドライバー$(/l)装備時に使用すると$(l:ex_aid/riders/ex_aid#proto_hunter)プロトハンターゲーマー$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:proto_drago_knight_hunter_z_gashat",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:ex_aid/mobs/genm_mob)仮面ライダーゲンム$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "proto_mighty_action_x_gashat_origin",
+			"title": "プロトマイティアクションXガシャットオリジン",
+			"text": "登場作品:$(li)仮面ライダーエグゼイド (2016年TV放送)$(br2)$(l:ex_aid/devices/gamer_driver#gamer_driver_genmu)ゲーマドライバー(ゲンム)$(/l)装備時に使用すると$(l:ex_aid/riders/genm#action_0)アクションゲーマーレベル0(プロトオリジン)$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:exaid/proto_mighty_action_x_gashat_origin"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "proto_bakusou_bike_combi_fukkatsu_gashat",
+			"title": "プロト爆走バイクガシャット コンビ復活ver",
+			"text": "登場作品:$(li)仮面ライダーエグゼイド ［裏技］仮面ライダーレーザー (2016年OV発売)$(br2)$(l:ex_aid/devices/gamer_driver#gamer_driver_ex_aid)ゲーマドライバー(エグゼイド)$(/l)装備時に使用すると$(l:ex_aid/riders/ex_aid#bike_0)バイクアクションゲーマーレベル0$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:proto_bakusou_bike_combi_fukkatsu_gashat",
+			"title": " ",
+			"text": "サバイバルでの入手は現時点で不可能です。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "dangerous_zombie_gashat",
+			"title": "デンジャラスゾンビガシャット",
+			"text": "登場作品:$(li)仮面ライダーエグゼイド (2016年TV放送)$(br2)$(l:ex_aid/devices/gashacon_bugvisor_genmu)ガシャコンバグヴァイザー$(/l)装備時に使用すると$(l:ex_aid/riders/genm#zombie_x)ゾンビゲーマーレベルX$(/l)に変身できます。$(br2)$(l:ex_aid/devices/gamer_driver#gamer_driver_lazer)ゲーマドライバー(レーザー)$(/l)装備時に使用すると$(l:ex_aid/riders/lazer#chambara_zombie)チャンバラバイクゲーマーレベル3(ゾンビ)$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:dangerous_zombie_gashat",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:ex_aid/mobs/genm_mob)仮面ライダーゲンム$(/l) ($(l:ex_aid/items/rider_gashats#bakusou_bike_gashat)爆走バイクガシャット$(/l)を所持している状態でのみドロップ)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "unfinished_kamen_rider_chronicle_gashat",
+			"title": "未完成のクロニクルガシャット",
+			"text": "登場作品:$(li)仮面ライダーエグゼイド (2016年TV放送)$(br2)ガシャコンバグヴァイザーIIの作成に使用されます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:unfinished_kamen_rider_chronicle_gashat",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:ex_aid/mobs/rideplayer)ライドプレイヤー$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "kamen_rider_chronicle_gashat_gamedeus",
+			"title": "仮面ライダークロニクルガシャット(ゲムデウス)",
+			"text": "登場作品:$(li)仮面ライダーエグゼイド (2016年TV放送)$(br2)$(l:ex_aid/devices/gashacon_bugvisor_ii#gashacon_bugvisor_ii_chronos)ガシャコンバグヴァイザーII(クロノス)$(/l)装備時に使用すると$(l:ex_aid/riders/cronus#gamedeus)ゲムデウスクロノス$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:kamen_rider_chronicle_gashat_gamedeus",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:ex_aid/mobs/cronus)仮面ライダークロノス$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "kamen_rider_chronicle_gashat",
+			"title": "仮面ライダークロニクルガシャット",
+			"text": "登場作品:$(li)仮面ライダーエグゼイド (2016年TV放送)$(br2)$(l:ex_aid/devices/gashacon_bugvisor_ii#gashacon_bugvisor_ii_chronos)ガシャコンバグヴァイザーII(クロノス)$(/l)の作成に使用されます。$(br)$(l:ex_aid/devices/ride_player_buckle#rideplayerbelt)ライドプレイヤーバックル$(/l)の作成に使用されます。$(br)$(l:ex_aid/devices/ride_player_buckle#rideplayerbelt_nico)ライドプレイヤーバックル(ニコ)$(/l)と$(l:ex_aid/devices/gamer_driver#gamer_driver_nico_snipe)ゲーマドライバー(ニコスナイプ)$(/l)の作成に使用されます。$(br2)$(l:ex_aid/devices/gashacon_bugvisor_ii#gashacon_bugvisor_ii_chronos)ガシャコンバグヴァイザーII(クロノス)$(/l)装備時に使用すると$(l:ex_aid/riders/cronus#chronicle)クロニクルゲーマー$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:kamen_rider_chronicle_gashat",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:ex_aid/mobs/cronus)仮面ライダークロノス$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "toki_meki_crisis_gashat",
+			"title": "ときめきクライシスガシャット",
+			"text": "登場作品:$(li)仮面ライダーエグゼイド (2016年TV放送)$(br2)$(l:ex_aid/devices/gashacon_bugvisor_ii#gashacon_bugvisor_ii_poppy)ガシャコンバグヴァイザーII(ポッピー)$(/l)の作成に使用されます。$(br2)$(l:ex_aid/devices/gashacon_bugvisor_ii#gashacon_bugvisor_ii_poppy)ガシャコンバグヴァイザーII(ポッピー)$(/l)装備時に使用すると$(l:ex_aid/riders/poppy#toki_meki_crisis)ときめきクライシスゲーマーレベルX$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:toki_meki_crisis_gashat",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:ex_aid/mobs/poppy_red_mob)仮面ライダーポッピー$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "mighty_creator_vrx_gashat",
+			"title": "マイティクリエイターVRXガシャット",
+			"text": "登場作品:$(li)劇場版 仮面ライダーエグゼイド トゥルー・エンディング (2017年劇場公開)$(br2)$(l:ex_aid/devices/gamer_driver#gamer_driver_ex_aid)ゲーマドライバー(エグゼイド)$(/l)装備時に使用すると$(l:ex_aid/riders/ex_aid#creator)クリエイターゲーマー$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:mighty_creator_vrx_gashat",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#gamecreator)ゲームクリエイター$(/l)に$(l:ex_aid/items/blank_gashat)未完成のガシャット$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "mighty_novel_x_gashat",
+			"title": "マイティノベルXガシャット",
+			"text": "登場作品:$(li)小説　仮面ライダーエグゼイド　～マイティノベルＸ～ (2018年小説刊行)$(br2)$(l:ex_aid/devices/gamer_driver#gamer_driver_ex_aid)ゲーマドライバー(エグゼイド)$(/l)装備時に使用すると$(l:ex_aid/riders/ex_aid#novel)ノベルゲーマーレベルX$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:mighty_novel_x_gashat",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#gamecreator)ゲームクリエイター$(/l)に$(l:ex_aid/items/blank_gashat)未完成のガシャット$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "ju_ju_burger_gashat",
+			"title": "ジュージューバーガーガシャット",
+			"text": "登場作品:$(li)仮面ライダーエグゼイド (2016年TV放送)$(br2)$(l:ex_aid/devices/gamer_driver)ゲーマドライバー$(/l)装備時に使用すると$(l:ex_aid/riders/ex_aid#burger)バーガーゲーマー$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:ju_ju_burger_gashat",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#gamecreator)ゲームクリエイター$(/l)に$(l:ex_aid/items/blank_gashat)未完成のガシャット$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "night_of_safari_gashat",
+			"title": "ナイトオブサファリガシャット",
+			"text": "登場作品:$(li)仮面ライダーブレイブ ～Surviveせよ！復活のビーストライダー・スクワッド！～ (2017年配信開始)$(br2)$(l:ex_aid/devices/gamer_driver)ゲーマドライバー$(/l)装備時に使用すると$(l:ex_aid/riders/brave#safari)サファリゲーマー$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:night_of_safari_gashat",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#gamecreator)ゲームクリエイター$(/l)に$(l:ex_aid/items/blank_gashat)未完成のガシャット$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "bang_bang_tank_gashat",
+			"title": "バンバンタンクガシャット",
+			"text": "登場作品:$(li)【裏技】仮面ライダースナイプ エピソードZERO (2017年配信開始)$(br2)$(l:ex_aid/devices/gamer_driver)ゲーマドライバー$(/l)装備時に使用すると$(l:ex_aid/riders/snipe#tank)タンクゲーマー$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:bang_bang_tank_gashat",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#gamecreator)ゲームクリエイター$(/l)に$(l:ex_aid/items/blank_gashat)未完成のガシャット$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "taddle_legacy_gashat",
+			"title": "タドルレガシーガシャット",
+			"text": "登場作品:$(li)仮面ライダーエグゼイド (2016年TV放送)$(br2)$(l:ex_aid/devices/gamer_driver#gamer_driver_true_brave)ゲーマドライバー(トゥルーブレイブ)$(/l)の作成に使用されます。$(br2)$(l:ex_aid/devices/gamer_driver#gamer_driver_brave)ゲーマドライバー(ブレイブ)$(/l)装備時に使用すると$(l:ex_aid/riders/brave#legacy)レガシーゲーマーレベル100$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:taddle_legacy_gashat",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#gamecreator)ゲームクリエイター$(/l)に$(l:ex_aid/items/blank_gashat)未完成のガシャット$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "hurricane_ninja_gashat",
+			"title": "ハリケーンニンジャガシャット",
+			"text": "登場作品:$(li)劇場版 仮面ライダーエグゼイド トゥルー・エンディング (2017年劇場公開)$(br2)$(l:ex_aid/devices/gamer_driver#gamer_driver_fuuma)ゲーマドライバー(風魔)$(/l)の作成に使用されます。$(br2)$(l:ex_aid/devices/ninjaplayerbelt)忍者プレイヤーバックル$(/l)の作成に使用されます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:hurricane_ninja_gashat",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#gamecreator)ゲームクリエイター$(/l)に$(l:ex_aid/items/blank_gashat)未完成のガシャット$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "pac_adventure_gashat",
+			"title": "パックアドベンチャーガシャット",
+			"text": "登場作品:$(li)仮面ライダーエグゼイド [裏技] 仮面ライダーゲンム (2016年配信開始)$(br2)$(l:ex_aid/devices/gamer_driver)ゲーマドライバー$(/l)装備時に使用すると$(l:ex_aid/riders/ex_aid#pac)パックゲーマー$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:pac_adventure_gashat",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#gamecreator)ゲームクリエイター$(/l)に$(l:ex_aid/items/blank_gashat)未完成のガシャット$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "famitsa_gashat",
+			"title": "ファミスタガシャット",
+			"text": "登場作品:$(li)仮面ライダーエグゼイド [裏技] 仮面ライダーゲンム (2016年配信開始)$(br2)$(l:ex_aid/devices/gamer_driver)ゲーマドライバー$(/l)装備時に使用すると$(l:ex_aid/riders/brave#famista)ファミスタゲーマー$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:famitsa_gashat",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#gamecreator)ゲームクリエイター$(/l)に$(l:ex_aid/items/blank_gashat)未完成のガシャット$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "xevious_gashat",
+			"title": "ゼビウスガシャット",
+			"text": "登場作品:$(li)仮面ライダーエグゼイド [裏技] 仮面ライダーゲンム (2016年配信開始)$(br2)$(l:ex_aid/devices/gamer_driver)ゲーマドライバー$(/l)装備時に使用すると$(l:ex_aid/riders/snipe#xevious)ゼビウスゲーマー$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:xevious_gashat",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#gamecreator)ゲームクリエイター$(/l)に$(l:ex_aid/items/blank_gashat)未完成のガシャット$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "galaxian_gashat",
+			"title": "ギャラクシアンガシャット",
+			"text": "登場作品:$(li)仮面ライダー×スーパー戦隊 超スーパーヒーロー大戦 (2017年劇場公開)$(br2)$(l:ex_aid/devices/gamer_driver)ゲーマドライバー$(/l)装備時に使用すると$(l:ex_aid/riders/brave#galaxian)ギャラクシアンゲーマー$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:galaxian_gashat",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#gamecreator)ゲームクリエイター$(/l)に$(l:ex_aid/items/blank_gashat)未完成のガシャット$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "taiko_no_tatsujin_gashat",
+			"title": "太鼓の達人ガシャット",
+			"text": "登場作品:$(li)仮面ライダーエグゼイド [裏技] 仮面ライダーゲンム (2016年配信開始)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:taiko_no_tatsujin_gashat",
+			"title": " ",
+			"text": "サバイバルでの入手は現時点で不可能です。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "ganbarizing_gashat",
+			"title": "ガンバライジングガシャット",
+			"text": "登場作品:$(li)仮面ライダーエグゼイド [裏技] 仮面ライダーゲンム (2016年配信開始)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:ganbarizing_gashat",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#gamecreator)ゲームクリエイター$(/l)に$(l:ex_aid/items/blank_gashat)未完成のガシャット$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "proto_mighty_action_x_gashat_origin_remake",
+			"title": "プロトマイティアクションXガシャットノワール",
+			"text": "登場作品:$(li)仮面ライダーアウトサイダーズ (2022年配信開始)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:proto_mighty_action_x_gashat_origin_remake",
+			"title": " ",
+			"text": "$(l:zero_one/items/progrisekeys#president_dan_kuroto_progrisekey)プレジデント：壇 黎斗$(/l)を所持している状態で$(l:misc/blocks/machine_blocks#gamecreator)ゲームクリエイター$(/l)に$(l:ex_aid/items/blank_gashat)未完成のガシャット$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "toki_meki_bridal_gashat",
+			"title": "ときめきブライダルガシャット",
+			"text": "登場作品:$(li)仮面ライダーアウトサイダーズ (2022年配信開始)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:toki_meki_bridal_gashat",
+			"title": " ",
+			"text": "$(l:zero_one/items/progrisekeys#president_dan_kuroto_progrisekey)プレジデント：壇 黎斗$(/l)を所持している状態で$(l:misc/blocks/machine_blocks#gamecreator)ゲームクリエイター$(/l)に$(l:ex_aid/items/blank_gashat)未完成のガシャット$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "poppy_doremifa_beat_gashat",
+			"title": "ドレミファビートガシャット(ポッピーVer.)",
+			"text": "登場作品:$(li)DXドレミファビートガシャット ポッピーピポパポver. (2017年玩具収録)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:poppy_doremifa_beat_gashat",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:ex_aid/mobs/poppy_red_mob)仮面ライダーポッピー$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "mighty_brothers_xx_unfinished_gashat",
+			"title": "未完成のXXガシャット",
+			"text": "登場作品:$(li)仮面ライダーエグゼイド (2016年TV放送)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:mighty_brothers_xx_unfinished_gashat",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:ex_aid/mobs/poppy_red_mob)仮面ライダーポッピー$(/l)$(li)$(l:ex_aid/mobs/para-dx)仮面ライダーパラドクス$(/l)$(li)$(l:ex_aid/mobs/cronus)仮面ライダークロノス$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "mighty_brothers_xx_gashat",
+			"title": "マイティブラザーズXXガシャット",
+			"text": "登場作品:$(li)仮面ライダーエグゼイド (2016年TV放送)$(br2)$(l:ex_aid/devices/gamer_driver#gamer_driver_ex_aid)ゲーマドライバー(エグゼイド)$(/l)装備時に使用すると$(l:ex_aid/riders/ex_aid#double_action_x)ダブルアクションゲーマーレベルXX$(/l)またはレベルXに変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:mighty_brothers_xx_gashat",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#gamecreator)ゲームクリエイター$(/l)に$(l:ex_aid/items/rider_gashats#mighty_brothers_xx_unfinished_gashat)未完成のXXガシャット$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "doctor_mighty_xx_gashat",
+			"title": "ドクターマイティXXガシャット",
+			"text": "登場作品:$(li)仮面ライダーエグゼイド (2016年TV放送)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:doctor_mighty_xx_gashat",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#gamecreator)ゲームクリエイター$(/l)に$(l:ex_aid/items/rider_gashats#mighty_brothers_xx_unfinished_gashat)未完成のXXガシャット$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "knock_out_fighter_2_gashat",
+			"title": "ノックアウトファイター2ガシャット",
+			"text": "登場作品:$(li)仮面ライダーエグゼイド [裏技] 仮面ライダーパラドクス (2017年OV発売)$(br2)$(l:ex_aid/devices/gamer_driver#gamer_driver_ex_aid)ゲーマドライバー(エグゼイド)$(/l)装備時に使用すると$(l:ex_aid/riders/ex_aid#double_fighter)ダブルファイタ―ゲーマーレベル39$(/l)に変身できます。$(br)$(l:ex_aid/devices/gamer_driver#gamer_driver_paradx)ゲーマドライバー(パラドクス)$(/l)装備時に使用すると$(l:ex_aid/riders/para_dx#double_fighter)ダブルファイタ―ゲーマーレベル39$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:knock_out_fighter_2_gashat",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#gamecreator)ゲームクリエイター$(/l)に$(l:ex_aid/items/rider_gashats#mighty_brothers_xx_unfinished_gashat)未完成のXXガシャット$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "taddle_fantasy_gashat",
+			"title": "タドルファンタジーガシャット",
+			"text": "登場作品:$(li)仮面ライダーエグゼイド (2016年TV放送)$(br2)$(l:ex_aid/devices/gamer_driver#gamer_driver_brave)ゲーマドライバー(ブレイブ)$(/l)装備時に使用すると$(l:ex_aid/riders/brave#fantasy)ファンタジーゲーマーレベル50$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:taddle_fantasy_gashat",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#gamecreator)ゲームクリエイター$(/l)に$(l:ex_aid/items/rider_gashats#mighty_brothers_xx_unfinished_gashat)未完成のXXガシャット$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "bang_bang_simulation_gashat",
+			"title": "バンバンシミュレーションガシャット",
+			"text": "登場作品:$(li)仮面ライダーエグゼイド (2016年TV放送)$(br2)$(l:ex_aid/devices/gamer_driver#gamer_driver_snipe)ゲーマドライバー(スナイプ)$(/l)装備時に使用すると$(l:ex_aid/riders/snipe#simulation)シミュレーションゲーマーレベル50$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:bang_bang_simulation_gashat",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#gamecreator)ゲームクリエイター$(/l)に$(l:ex_aid/items/rider_gashats#mighty_brothers_xx_unfinished_gashat)未完成のXXガシャット$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "perfect_puzzle_gashat",
+			"title": "パーフェクトパズルガシャット",
+			"text": "登場作品:$(li)仮面ライダーエグゼイド (2016年TV放送)$(br2)$(l:ex_aid/devices/paradoxbelt)パラドクスバックル$(/l)の作成に使用されます。$(br2)$(l:ex_aid/devices/paradoxbelt)パラドクスバックル$(/l)装備時に使用すると$(l:ex_aid/riders/para_dx#puzzle)パズルゲーマーレベル50$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:perfect_puzzle_gashat",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#gamecreator)ゲームクリエイター$(/l)に$(l:ex_aid/items/rider_gashats#mighty_brothers_xx_unfinished_gashat)未完成のXXガシャット$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "knock_out_fighter_gashat",
+			"title": "ノックアウトファイターガシャット",
+			"text": "登場作品:$(li)仮面ライダーエグゼイド (2016年TV放送)$(br2)$(l:ex_aid/devices/paradoxbelt)パラドクスバックル$(/l)の作成に使用されます。$(br2)$(l:ex_aid/devices/paradoxbelt)パラドクスバックル$(/l)装備時に使用すると$(l:ex_aid/riders/para_dx#fighter)ファイターゲーマーレベル50$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:knock_out_fighter_gashat",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#gamecreator)ゲームクリエイター$(/l)に$(l:ex_aid/items/rider_gashats#mighty_brothers_xx_unfinished_gashat)未完成のXXガシャット$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "gashat_gear_dual_another",
+			"title": "ガシャットギアデュアルアナザー",
+			"text": "登場作品:$(li)仮面ライダーエグゼイド トリロジー アナザー・エンディング Part.II 『仮面ライダーパラドクスwithポッピー』 (2018年Vシネマ発売)$(br2)$(l:ex_aid/devices/gamer_driver#gamer_driver_anotherparadox)ゲーマドライバー(アナザーパラドクス)$(/l)の作成に使用されます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:gashat_gear_dual_another",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#gamecreator)ゲームクリエイター$(/l)に$(l:ex_aid/items/rider_gashats#mighty_brothers_xx_unfinished_gashat)未完成のXXガシャット$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "genm_musou_gashat",
+			"title": "ゲンム無双ガシャット",
+			"text": "登場作品:$(li)仮面ライダーゲンムズ スマートブレインと1000％のクライシス (2022年配信開始)$(br2)$(l:ex_aid/devices/gamer_driver#gamer_driver_genmu)ゲーマドライバー(ゲンム)$(/l)装備時に使用すると$(l:ex_aid/riders/genm#musou)無双ゲーマー$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:genm_musou_gashat",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#gamecreator)ゲームクリエイター$(/l)に$(l:zero_one/items/progrisekeys#president_dan_kuroto_progrisekey)プレジデント：壇 黎斗$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "unfinished_maximum_mighty_x_gashat",
+			"title": "未完成のマキシマムガシャット",
+			"text": "登場作品:$(li)仮面ライダーエグゼイド (2016年TV放送)"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:exaid/unfinished_maximum_mighty_x_gashat"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "maximum_mighty_x_gashat",
+			"title": "マキシマムマイティXガシャット",
+			"text": "登場作品:$(li)仮面ライダーエグゼイド (2016年TV放送)$(br2)$(l:ex_aid/devices/gamer_driver#gamer_driver_ex_aid)ゲーマドライバー(エグゼイド)$(/l)装備時に使用すると$(l:ex_aid/riders/ex_aid#maximum)マキシマムゲーマーレベル99$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:maximum_mighty_x_gashat",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#gamecreator)ゲームクリエイター$(/l)に$(l:ex_aid/items/rider_gashats#unfinished_maximum_mighty_x_gashat)未完成のマキシマムガシャット$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "god_maximum_mighty_x_gashat",
+			"title": "ゴッドマキシマムマイティXガシャット",
+			"text": "登場作品:$(li)仮面ライダーエグゼイド トリロジー アナザー・エンディング Part.III 仮面ライダーゲンムVSレーザー (2018年Vシネマ発売)$(br2)$(l:ex_aid/devices/gamer_driver#gamer_driver_genmu)ゲーマドライバー(ゲンム)$(/l)装備時に使用すると$(l:ex_aid/riders/genm#god_maximum)ゴッドマキシマムゲーマーレベルビリオン$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:god_maximum_mighty_x_gashat",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#gamecreator)ゲームクリエイター$(/l)に$(l:ex_aid/items/rider_gashats#unfinished_maximum_mighty_x_gashat)未完成のマキシマムガシャット$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "maximum_zombie_gashat",
+			"title": "マキシマムゾンビガシャット",
+			"text": "登場作品:$(li)仮面ライダーアウトサイダーズ (2022年配信開始)$(br2)$(l:ex_aid/devices/gamer_driver#gamer_driver_genmu)ゲーマドライバー(ゲンム)$(/l)装備時に使用すると$(l:ex_aid/riders/genm#fumetsu)ハイパー不滅ゲーマー$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:maximum_zombie_gashat",
+			"title": " ",
+          "text": "$(l:ex_aid/items/rider_gashats#proto_mighty_action_x_gashat_origin_remake)プロトマイティアクションXガシャットノワール$(/l)を所持している状態で$(l:misc/blocks/machine_blocks#gamecreator)ゲームクリエイター$(/l)に$(l:ex_aid/items/rider_gashats#unfinished_maximum_mighty_x_gashat)未完成のマキシマムガシャット$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "unfinished_hyper_muteki_gashat",
+			"title": "未完成のハイパーガシャット",
+			"text": "登場作品:$(li)仮面ライダーエグゼイド (2016年TV放送)"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:exaid/unfinished_hyper_muteki_gashat"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "hyper_muteki_gashat",
+			"title": "ハイパームテキガシャット",
+			"text": "登場作品:$(li)仮面ライダーエグゼイド (2016年TV放送)$(br2)$(l:ex_aid/devices/gamer_driver#gamer_driver_ex_aid)ゲーマドライバー(エグゼイド)$(/l)装備時に使用すると$(l:ex_aid/riders/ex_aid#muteki)ムテキゲーマー$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:hyper_muteki_gashat",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#gamecreator)ゲームクリエイター$(/l)に$(l:ex_aid/items/rider_gashats#unfinished_hyper_muteki_gashat)未完成のハイパーガシャット$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "gamedeus_hyper_muteki_gashat",
+			"title": "ゲムデウスハイパームテキガシャット",
+			"text": "登場作品:$(li)仮面ライダーエグゼイド ファイナルステージ～約束のドレミファビート～ (2017年上演)$(br2)$(l:ex_aid/devices/gamer_driver#gamer_driver_gamedeus_muteki)ゲーマドライバー(ゲムデウスムテキ)$(/l)の作成に使用されます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:gamedeus_hyper_muteki_gashat",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#gamecreator)ゲームクリエイター$(/l)に$(l:ex_aid/items/rider_gashats#unfinished_hyper_muteki_gashat)未完成のハイパーガシャット$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "hyper_fumetsu_gashat",
+			"title": "ハイパー不滅ガシャット",
+			"text": "登場作品:$(li)仮面ライダーアウトサイダーズ (2022年配信開始)$(br2)$(l:ex_aid/devices/gamer_driver#gamer_driver_genmu)ゲーマドライバー(ゲンム)$(/l)装備時に使用すると$(l:ex_aid/riders/genm#fumetsu)ハイパー不滅ゲーマー$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:hyper_fumetsu_gashat",
+			"title": " ",
+          "text": "$(l:ex_aid/items/rider_gashats#proto_mighty_action_x_gashat_origin_remake)プロトマイティアクションXガシャットノワール$(/l)を所持している状態で$(l:misc/blocks/machine_blocks#gamecreator)ゲームクリエイター$(/l)に$(l:ex_aid/items/rider_gashats#unfinished_hyper_muteki_gashat)未完成のハイパーガシャット$(/l)を使用することで入手可能。 "
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "the_unbeatable_game",
+			"title": "クリア不可能なゲームガシャット",
+			"text": "登場作品:$(li)仮面戦隊ゴライダー (2017年配信開始)$(br2)$(l:ex_aid/devices/gashacon_bugvisor_genmu)ガシャコンバグヴァイザー$(/l)装備時に使用すると$(l:ex_aid/riders/genm#totema)トーテマ外装態$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:the_unbeatable_game",
+			"title": " ",
+			"text": "サバイバルでの入手は現時点で不可能です。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "kamen_rider_build_gashat",
+			"title": "仮面ライダービルドガシャット",
+			"text": "登場作品:$(li)仮面ライダー平成ジェネレーションズ FINAL ビルド&エグゼイドwithレジェンドライダー (2017年劇場公開)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:kamen_rider_build_gashat",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#ganbarizing_machine)ガンバライジングゲーム機$(/l)に$(l:ex_aid/items/blank_gashat)未完成のガシャット$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "kaigan_ghost_gashat",
+			"title": "カイガンゴーストガシャット",
+			"text": "登場作品:$(li)仮面ライダー平成ジェネレーションズ Dr.パックマン対エグゼイド&ゴーストwithレジェンドライダー (2016年劇場公開)$(br2)$(l:ex_aid/devices/gamer_driver#gamer_driver_ex_aid)ゲーマドライバー(エグゼイド)$(/l)装備時に使用すると$(l:ex_aid/riders/ex_aid#ghost_2)ゴーストゲーマーレベル2$(/l)またはレベル1に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:kaigan_ghost_gashat",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#ganbarizing_machine)ガンバライジングゲーム機$(/l)に$(l:ex_aid/items/blank_gashat)未完成のガシャット$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "full_throttle_drive_gashat",
+			"title": "フルスロットルドライブガシャット",
+			"text": "登場作品:$(li)仮面ライダーエグゼイド [裏技] 仮面ライダーゲンム (2016年配信開始)$(br2)$(l:ex_aid/devices/gamer_driver#gamer_driver_ex_aid)ゲーマドライバー(エグゼイド)$(/l)装備時に使用すると$(l:ex_aid/riders/ex_aid#drive)ドライブゲーマーレベル2$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:full_throttle_drive_gashat",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#ganbarizing_machine)ガンバライジングゲーム機$(/l)に$(l:ex_aid/items/blank_gashat)未完成のガシャット$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "toukenden_gaim_gashat",
+			"title": "刀剣伝鎧武ガシャット",
+			"text": "登場作品:$(li)仮面ライダーエグゼイド [裏技] 仮面ライダーゲンム (2016年配信開始)$(br2)$(l:ex_aid/devices/gamer_driver#gamer_driver_ex_aid)ゲーマドライバー(エグゼイド)$(/l)装備時に使用すると$(l:ex_aid/riders/ex_aid#gaim)鎧武ゲーマーレベル2$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:toukenden_gaim_gashat",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#ganbarizing_machine)ガンバライジングゲーム機$(/l)に$(l:ex_aid/items/blank_gashat)未完成のガシャット$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "magic_the_wizard_gashat",
+			"title": "マジックザウィザードガシャット",
+			"text": "登場作品:$(li)仮面ライダーエグゼイド [裏技] 仮面ライダーゲンム (2016年配信開始)$(br2)$(l:ex_aid/devices/gamer_driver#gamer_driver_genmu)ゲーマドライバー(ゲンム)$(/l)装備時に使用すると$(l:ex_aid/riders/genm#wizard_2)ウィザードゲーマーレベル2$(/l)またはレベル1に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:magic_the_wizard_gashat",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#ganbarizing_machine)ガンバライジングゲーム機$(/l)に$(l:ex_aid/items/blank_gashat)未完成のガシャット$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "space_galaxy_fourze_gashat",
+			"title": "スペースギャラクシーフォーゼガシャット",
+			"text": "登場作品:$(li)仮面ライダーエグゼイド [裏技] 仮面ライダーゲンム (2016年配信開始)$(br2)$(l:ex_aid/devices/gamer_driver#gamer_driver_genmu)ゲーマドライバー(ゲンム)$(/l)装備時に使用すると$(l:ex_aid/riders/genm#fourze)フォーゼゲーマーレベル2$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:space_galaxy_fourze_gashat",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#ganbarizing_machine)ガンバライジングゲーム機$(/l)に$(l:ex_aid/items/blank_gashat)未完成のガシャット$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "jungle_ooo_gashat",
+			"title": "ジャングルオーズガシャット",
+			"text": "登場作品:$(li)仮面ライダーエグゼイド [裏技] 仮面ライダーゲンム (2016年配信開始)$(br2)$(l:ex_aid/devices/gamer_driver#gamer_driver_genmu)ゲーマドライバー(ゲンム)$(/l)装備時に使用すると$(l:ex_aid/riders/genm#ooo)オーズゲーマーレベル2$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:jungle_ooo_gashat",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#ganbarizing_machine)ガンバライジングゲーム機$(/l)に$(l:ex_aid/items/blank_gashat)未完成のガシャット$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "detective_double_gashat",
+			"title": "名探偵ダブルガシャット",
+			"text": "登場作品:$(li)仮面ライダーエグゼイド [裏技] 仮面ライダーゲンム (2016年配信開始)$(br2)$(l:ex_aid/devices/gamer_driver#gamer_driver_ex_aid)ゲーマドライバー(エグゼイド)$(/l)装備時に使用すると$(l:ex_aid/riders/ex_aid#double)ダブルゲーマーレベル2$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:detective_double_gashat",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#ganbarizing_machine)ガンバライジングゲーム機$(/l)に$(l:ex_aid/items/blank_gashat)未完成のガシャット$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "barcode_warrior_decade_gashat",
+			"title": "バーコードウォリアディケイドガシャット",
+			"text": "登場作品:$(li)仮面ライダーエグゼイド [裏技] 仮面ライダーゲンム (2016年配信開始)$(br2)$(l:ex_aid/devices/gamer_driver#gamer_driver_ex_aid)ゲーマドライバー(エグゼイド)$(/l)装備時に使用すると$(l:ex_aid/riders/ex_aid#decade)ディケイドゲーマーレベル2$(/l)に変身できます。$(br2)$(l:ex_aid/devices/gamer_driver#gamer_driver_genmu)ゲーマドライバー(ゲンム)$(/l)装備時に使用すると$(l:ex_aid/riders/genm#decade)ディケイドゲーマーレベル2$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:barcode_warrior_decade_gashat",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#ganbarizing_machine)ガンバライジングゲーム機$(/l)に$(l:ex_aid/items/blank_gashat)未完成のガシャット$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "dokidoki_makai_castle_kiva_gashat",
+			"title": "ドキドキ魔界城キバガシャット",
+			"text": "登場作品:$(li)仮面ライダーエグゼイド [裏技] 仮面ライダーゲンム (2016年配信開始)$(br2)$(l:ex_aid/devices/gamer_driver#gamer_driver_ex_aid)ゲーマドライバー(エグゼイド)$(/l)装備時に使用すると$(l:ex_aid/riders/ex_aid#kiva)キバゲーマーレベル2$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:dokidoki_makai_castle_kiva_gashat",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#ganbarizing_machine)ガンバライジングゲーム機$(/l)に$(l:ex_aid/items/blank_gashat)未完成のガシャット$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "time_express_den_o_gashat",
+			"title": "時空特急電王ガシャット",
+			"text": "登場作品:$(li)仮面ライダーエグゼイド [裏技] 仮面ライダーゲンム (2016年配信開始)$(br2)$(l:ex_aid/devices/gamer_driver#gamer_driver_genmu)ゲーマドライバー(ゲンム)$(/l)装備時に使用すると$(l:ex_aid/riders/genm#den_o)電王ゲーマーレベル2$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:time_express_den_o_gashat",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#ganbarizing_machine)ガンバライジングゲーム機$(/l)に$(l:ex_aid/items/blank_gashat)未完成のガシャット$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "insect_wars_kabuto_gashat",
+			"title": "昆虫大戦争カブトガシャット",
+			"text": "登場作品:$(li)仮面ライダーエグゼイド [裏技] 仮面ライダーゲンム (2016年配信開始)$(br2)$(l:ex_aid/devices/gamer_driver#gamer_driver_ex_aid)ゲーマドライバー(エグゼイド)$(/l)装備時に使用すると$(l:ex_aid/riders/ex_aid#kabuto)カブトゲーマーレベル2$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:insect_wars_kabuto_gashat",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#ganbarizing_machine)ガンバライジングゲーム機$(/l)に$(l:ex_aid/items/blank_gashat)未完成のガシャット$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "taiko_master_hibiki_gashat",
+			"title": "太鼓マスター響鬼ガシャット",
+			"text": "登場作品:$(li)仮面ライダーエグゼイド [裏技] 仮面ライダーゲンム (2016年配信開始)$(br2)$(l:ex_aid/devices/gamer_driver#gamer_driver_genmu)ゲーマドライバー(ゲンム)$(/l)装備時に使用すると$(l:ex_aid/riders/genm#hibiki)響鬼ゲーマーレベル2$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:taiko_master_hibiki_gashat",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#ganbarizing_machine)ガンバライジングゲーム機$(/l)に$(l:ex_aid/items/blank_gashat)未完成のガシャット$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "king_of_poker_blade_gashat",
+			"title": "キングオブポーカーブレイドガシャット",
+			"text": "登場作品:$(li)仮面ライダーエグゼイド [裏技] 仮面ライダーゲンム (2016年配信開始)$(br2)$(l:ex_aid/devices/gamer_driver#gamer_driver_genmu)ゲーマドライバー(ゲンム)$(/l)装備時に使用すると$(l:ex_aid/riders/genm#blade)ブレイドゲーマーレベル2$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:king_of_poker_blade_gashat",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#ganbarizing_machine)ガンバライジングゲーム機$(/l)に$(l:ex_aid/items/blank_gashat)未完成のガシャット$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "moshi_moshi_faiz_gashat",
+			"title": "モシモシファイズガシャット",
+			"text": "登場作品:$(li)仮面ライダーエグゼイド [裏技] 仮面ライダーゲンム (2016年配信開始)$(br2)$(l:ex_aid/devices/gamer_driver#gamer_driver_genmu)ゲーマドライバー(ゲンム)$(/l)装備時に使用すると$(l:ex_aid/riders/genm#faiz)ファイズゲーマーレベル2$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:moshi_moshi_faiz_gashat",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#ganbarizing_machine)ガンバライジングゲーム機$(/l)に$(l:ex_aid/items/blank_gashat)未完成のガシャット$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "mirror_labryinth_ryuki_gashat",
+			"title": "ミラーラビリンス龍騎ガシャット",
+			"text": "登場作品:$(li)仮面ライダーエグゼイド [裏技] 仮面ライダーゲンム (2016年配信開始)$(br2)$(l:ex_aid/devices/gamer_driver#gamer_driver_ex_aid)ゲーマドライバー(エグゼイド)$(/l)装備時に使用すると$(l:ex_aid/riders/ex_aid#ryuki)龍騎ゲーマーレベル2$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:mirror_labryinth_ryuki_gashat",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#ganbarizing_machine)ガンバライジングゲーム機$(/l)に$(l:ex_aid/items/blank_gashat)未完成のガシャット$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "agito_of_the_sun_gashat",
+			"title": "太陽のアギトガシャット",
+			"text": "登場作品:$(li)仮面ライダーエグゼイド [裏技] 仮面ライダーゲンム (2016年配信開始)$(br2)$(l:ex_aid/devices/gamer_driver#gamer_driver_genmu)ゲーマドライバー(ゲンム)$(/l)装備時に使用すると$(l:ex_aid/riders/genm#agito)アギトゲーマーレベル2$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:agito_of_the_sun_gashat",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#ganbarizing_machine)ガンバライジングゲーム機$(/l)に$(l:ex_aid/items/blank_gashat)未完成のガシャット$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "adventure_guy_kuuga_gashat",
+			"title": "冒険野郎クウガガシャット",
+			"text": "登場作品:$(li)仮面ライダーエグゼイド [裏技] 仮面ライダーゲンム (2016年配信開始)$(br2)$(l:ex_aid/devices/gamer_driver#gamer_driver_ex_aid)ゲーマドライバー(エグゼイド)$(/l)装備時に使用すると$(l:ex_aid/riders/ex_aid#kuuga)クウガゲーマーレベル2$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:adventure_guy_kuuga_gashat",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#ganbarizing_machine)ガンバライジングゲーム機$(/l)に$(l:ex_aid/items/blank_gashat)未完成のガシャット$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "lets_go_ichigou_gashat",
+			"title": "レッツゴー1号！ガシャット",
+			"text": "登場作品:$(li)DXレッツゴー1号！ガシャット (2017年玩具収録)$(br2)$(l:ex_aid/devices/gamer_driver#gamer_driver_ex_aid)ゲーマドライバー(エグゼイド)$(/l)装備時に使用すると$(l:ex_aid/riders/ex_aid#ichigo)1号ゲーマーレベル2$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:lets_go_ichigou_gashat",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#ganbarizing_machine)ガンバライジングゲーム機$(/l)に$(l:ex_aid/items/blank_gashat)未完成のガシャット$(/l)を使用することで入手可能。"
+		}
+	]
+}

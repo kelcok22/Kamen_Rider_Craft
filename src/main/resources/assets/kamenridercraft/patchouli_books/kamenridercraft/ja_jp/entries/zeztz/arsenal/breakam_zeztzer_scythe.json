@@ -1,0 +1,16 @@
+{
+	"name": "ブレイカムゼッツァー(サイスモード)",
+	"icon": "kamenridercraft:breakam_zeztzer_scythe",
+	"category": "kamenridercraft:zeztz/arsenal",
+	"sortnum": 3,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダーゼッツ (2025年TV放送)$(br2)$(l:zeztz/riders/zeztz#wonder)ゼッツパラダイムフォーム$(/l)の使用する武器として登場しました。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:zeztz/breakam_zeztzer_scythe"
+		}
+	]
+}

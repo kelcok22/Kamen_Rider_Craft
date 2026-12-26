@@ -1,0 +1,71 @@
+{
+	"name": "デザイアカード",
+	"icon": "kamenridercraft:boost_mkii_wish_card",
+	"category": "kamenridercraft:geats/items",
+	"sortnum": 11,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"anchor": "boost_mkii_wish_card",
+			"text": "登場作品:$(li)仮面ライダーギーツ (2022年TV放送)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:boost_mkii_wish_card",
+			"text": "ドロップするmob:$(li)$(l:geats/mobs/jyamatorider)ジャマトライダー$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "jyamashin_wish_card",
+			"title": "ジャマ神デザイアカード",
+			"text": "登場作品:$(li)仮面ライダーギーツ (2022年TV放送)$(br2)$(l:geats/riders/buffa)仮面ライダーバッファ$(/l)変身時に使用すると、エントリーフォーム(ジャマ神)へ変身し、その他の$(l:geats/riders/buffa#jyamashin)ジャマ神フォーム$(/l)への変身が可能になります。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:jyamashin_wish_card",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:geats/mobs/premium_beroba)プレミアムベロバ$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "bujin_wish_card",
+			"title": "ブジンソードデザイアカード",
+			"text": "登場作品:$(li)仮面ライダーギーツ (2022年TV放送)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:bujin_wish_card",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:geats/mobs/premium_kekera)プレミアムケケラ$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "fantasy_wish_card",
+			"title": "ファンタシーデザイアカード",
+			"text": "登場作品:$(li)仮面ライダーギーツ (2022年TV放送)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:fantasy_wish_card",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:geats/mobs/gazer)仮面ライダーゲイザー$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "kuroto_dan_card",
+			"title": "壇 黎斗デザイアカード",
+			"text": "登場作品:$(li)仮面ライダーアウトサイダーズ (2022年配信開始)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:kuroto_dan_card",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:ex_aid/mobs/genm_mob)仮面ライダーゲンム$(/l) ($(l:ex_aid/items/rider_gashats#hyper_fumetsu_gashat)ハイパー不滅ガシャット$(/l)を所持している状態でのみドロップ)"
+		}
+	]
+}

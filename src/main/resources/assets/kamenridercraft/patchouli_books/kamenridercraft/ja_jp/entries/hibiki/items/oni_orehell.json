@@ -1,0 +1,19 @@
+{
+	"name": "緑の鬼石",
+	"icon": "kamenridercraft:oni_orehell",
+	"category": "kamenridercraft:hibiki/items",
+	"sortnum": 2,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダー響鬼 (2005年TV放送)$(br2)響鬼に関連するいくつかの変身ベルトの作成に使われます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:oni_orehell",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:hibiki/mobs/makamou_ninja_group)魔化魍忍群$(/l)$(li)$(l:hibiki/mobs/kabuki)仮面ライダー歌舞鬼$(/l)"
+		}
+	]
+}

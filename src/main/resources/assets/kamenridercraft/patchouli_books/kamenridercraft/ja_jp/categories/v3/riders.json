@@ -1,0 +1,7 @@
+{
+	"parent": "kamenridercraft:v3/main",
+    "name": "ライダー",
+    "description": "仮面ライダーV3に関連するプレイヤーが変身可能なライダーと擬似ライダー一覧です。",
+    "icon": "kamenridercraft:v3head",
+    "sortnum": 0
+}

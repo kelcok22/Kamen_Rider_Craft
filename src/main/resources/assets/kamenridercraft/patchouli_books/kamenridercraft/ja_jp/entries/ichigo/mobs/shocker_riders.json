@@ -1,0 +1,17 @@
+{
+	"name": "ショッカーライダー",
+	"icon": "kamenridercraft:shocker_emblem",
+	"category": "kamenridercraft:ichigo/mobs",
+	"sortnum": 0,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"entity": "kamenridercraft:shocker_riders",
+			"text": "登場作品:$(li)仮面ライダー (1971年TV放送)$(br)体力: 45"
+		},
+		{
+			"type": "patchouli:text",
+			"text": "$(l:ichigo/mobs/shocker_combatman)ショッカー戦闘員$(/l)を撃破した際に10％の確率で出現します。$(br2)ドロップ品$(li)4-6 $(l:misc/items/rider_circuit)ライダーサーキット$(/l)$(li)1 $(l:ichigo/items/shocker_emblem)ショッカーエンブレム$(/l) (80%)$(li)1 $(l:ichigo/items/typhoon_cores#new_typhoon_core)パワーアップタイフーンコア$(/l) (20%)"
+		}
+	]
+}

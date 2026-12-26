@@ -1,0 +1,19 @@
+{
+	"name": "マキナスラッシャー",
+	"icon": "kamenridercraft:deus_rusher_red",
+	"category": "kamenridercraft:ex_aid/arsenal",
+	"sortnum": 19,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)劇場版 仮面ライダーエグゼイド トゥルー・エンディング (2017年劇場公開)$(br2)ゲムデウスマキナの使用する武器として登場しました。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:deus_rusher_red",
+			"title": " ",
+			"text": "サバイバルでの入手は現時点で不可能です。"
+		}
+	]
+}

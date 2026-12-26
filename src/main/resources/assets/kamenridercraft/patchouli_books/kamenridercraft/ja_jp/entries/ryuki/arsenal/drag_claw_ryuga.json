@@ -1,0 +1,19 @@
+{
+	"name": "ドラグクロー(リュウガ)",
+	"icon": "kamenridercraft:drag_claw_ryuga",
+	"category": "kamenridercraft:ryuki/arsenal",
+	"sortnum": 40,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)劇場版 仮面ライダー龍騎 EPISODE FINAL (2002年劇場公開)$(br2)$(l:ryuki/riders/ryuga#ryuga)仮面ライダーリュウガ$(/l)の使用する武器として登場しました。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:drag_claw_ryuga",
+			"title": " ",
+			"text": "$(l:ryuki/arsenal/strike_vent_cards#drag_claw_vent_ryuga)ストライクベント(リュウガ)$(/l)を使用することで入手可能。"
+		}
+	]
+}

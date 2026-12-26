@@ -1,0 +1,40 @@
+{
+	"name": "デンオウベルト",
+	"icon": "kamenridercraft:den_o_belt",
+	"category": "kamenridercraft:den_o/devices",
+	"sortnum": 1,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"anchor": "den_o_belt",
+			"text": "登場作品:$(li)仮面ライダー電王 (2007年TV放送)$(br2)$(l:den_o/devices/armor)電王装備一式$(/l)と共に装備すると$(l:den_o/riders/den_o)仮面ライダー電王$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:den_o/den_o_belt"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "nega_den_o_belt",
+			"title": "デンオウベルト(ネガ電王)",
+			"text": "登場作品:$(li)劇場版 仮面ライダー電王&キバ クライマックス刑事 (2008年劇場公開)$(br2)$(l:den_o/devices/armor)電王装備一式$(/l)と共に装備すると$(l:den_o/riders/nega_den_o)仮面ライダーネガ電王$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:den_o/nega_den_o_belt"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "pretty_den_o_belt",
+			"title": "デンオウベルト(プリティ電王)",
+			"text": "登場作品:$(li)仮面ライダー電王 プリティ電王とうじょう! (2020年劇場公開)$(br2)$(l:den_o/devices/armor)電王装備一式$(/l)と共に装備すると$(l:den_o/riders/pretty_den_o)仮面ライダープリティ電王$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:den_o/pretty_den_o_belt"
+		}
+	]
+}

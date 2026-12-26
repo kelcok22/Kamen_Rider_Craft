@@ -1,0 +1,19 @@
+{
+	"name": "ザイアスペック",
+	"icon": "kamenridercraft:zaia_spec",
+	"category": "kamenridercraft:zero_one/arsenal",
+	"sortnum": 11,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダーゼロワン (2019年TV放送)$(br2)頭に装備することができます。$(br2)装備するとレーダーのステータス効果が付与されます。"
+		},
+		{
+          "type": "patchouli:spotlight",
+          "link_recipe": true,
+          "item": "kamenridercraft:zaia_spec",
+          "title": " ",
+          "text": "$(l:misc/villagers#humagear_villager)ヒューマギア(村人)$(/l)との取引で入手可能。"
+        }
+	]
+}

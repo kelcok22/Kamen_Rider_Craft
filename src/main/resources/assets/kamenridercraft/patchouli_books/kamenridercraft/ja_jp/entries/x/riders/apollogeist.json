@@ -1,0 +1,34 @@
+{
+	"name": "アポロガイスト",
+	"icon": "kamenridercraft:apollogeist_core",
+	"category": "kamenridercraft:x/riders",
+	"sortnum": 3,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:apollogeist_belt\",Count:1b},{id:\"kamenridercraft:xlegs\",Count:1b},{id:\"kamenridercraft:xtroso\",Count:1b},{id:\"kamenridercraft:xhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "アポロガイスト"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "アポロガイスト",
+			"text": "登場作品:$(li)仮面ライダーX (1974年TV放送)$(br2)$(l:x/devices/apollogeist_belt)アポロガイストベルト$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 III$(li)耐性 II$(li)跳躍力上昇 III$(li)火炎耐性"
+		},
+      {
+        "type": "patchouli:entity",
+        "anchor": "apollogeist_reborn",
+        "entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:apollogeist_belt\",components:{custom_data:{slot_tex1:\"kamenridercraft:apollogeist_reborn_core\"}},Count:1b},{id:\"kamenridercraft:xlegs\",Count:1b},{id:\"kamenridercraft:xtroso\",Count:1b},{id:\"kamenridercraft:xhead\",Count:1b}]}",
+        "scale": -1,
+        "offset": 0.1,
+        "name": "再生アポロガイスト",
+        "text": "$(l:x/items/apollogeist_reborn_core)再生アポロガイストコア$(/l)を使用することで変身可能。"
+      },
+      {
+        "type": "patchouli:text",
+        "title": "再生アポロガイスト",
+        "text": "登場作品:$(li)仮面ライダーX (1974年TV放送)$(br2)$(l:x/devices/apollogeist_belt)アポロガイストベルト$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 III$(li)耐性 III$(li)ファイアボディー III$(li)跳躍力上昇 IV$(li)火炎耐性$(li)攻撃力上昇 II"
+      }
+    ]
+}

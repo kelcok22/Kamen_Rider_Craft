@@ -1,0 +1,21 @@
+{
+	"name": "デイブレイクタウン",
+	"icon": "kamenridercraft:zero_one_logo",
+	"category": "kamenridercraft:zero_one/structures",
+	"sortnum": 0,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"title": "デイブレイクタウン",
+			"text": "登場作品:$(li)仮面ライダーゼロワン (2019年TV放送)$(br2)出現場所:森林、平原、サバンナ、沼地$(br2)内部に$(l:zero_one/mobs/trilobite_magia)トリロバイトマギア$(/l)のスポナーが2つ生成されます。$(br2)内部に$(l:misc/blocks/boss_blocks#horobi_boss_block)仮面ライダー滅ボスブロック$(/l)が生成されます。$(br2)内部に$(l:misc/blocks/machine_blocks#zaia_3d_printer)ザイア3Dプリンター$(/l)が生成されます。"
+		},
+		{
+			"type": "patchouli:image",
+			"border": true,
+			"images": [
+				"kamenridercraft:patchouli_books/kamenridercraft/images/daybreak_town.png"
+			],
+			"title": " "
+		}
+	]
+}

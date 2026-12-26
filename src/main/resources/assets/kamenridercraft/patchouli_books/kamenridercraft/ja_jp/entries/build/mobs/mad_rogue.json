@@ -1,0 +1,17 @@
+{
+	"name": "仮面ライダーマッドローグ",
+	"icon": "kamenridercraft:build_logo",
+	"category": "kamenridercraft:build/mobs",
+	"sortnum": 18,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"entity": "kamenridercraft:mad_rogue",
+			"text": "登場作品:$(li)仮面ライダービルド (2017年TV放送)$(br)体力: 100"
+		},
+		{
+			"type": "patchouli:text",
+			"text": "$(l:misc/blocks/boss_blocks#mad_rogue_boss_block)仮面ライダーマッドローグボスブロック$(/l)を破壊することで召喚可能。$(br2)特殊行動:$(li)飛行することができます。$(br2)ドロップ品$(li)3-5 $(l:build/items/full_bottle)エンプティボトル$(/l)$(li)1 $(l:build/items/fullbottles#bat_full_bottle)バットフルボトル$(/l)$(li)1 $(l:build/items/fullbottles#engine_full_bottle)エンジンフルボトル$(/l) (50%)$(li)1 $(l:build/items/fullbottles#black_lost_bat_full_bottle)バットロストフルボトル$(/l) (50%)"
+		}
+	]
+}

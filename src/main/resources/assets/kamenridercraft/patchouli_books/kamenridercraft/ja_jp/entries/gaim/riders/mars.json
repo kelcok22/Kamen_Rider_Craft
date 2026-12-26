@@ -1,0 +1,21 @@
+{
+	"name": "アーマードライダーマリス",
+	"icon": "kamenridercraft:sengoku_driver_mars",
+	"category": "kamenridercraft:gaim/riders",
+	"sortnum": 10,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:sengoku_driver_mars\",components:{custom_data:{slot_tex1:\"kamenridercraft:golden_ringo_lockseed\",slot_tex2:\"kamenridercraft:basic_mars_core\"}},Count:1b},{id:\"kamenridercraft:gaimlegs\",Count:1b},{id:\"kamenridercraft:gaimtroso\",Count:1b},{id:\"kamenridercraft:gaimhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ゴールデンアームズ",
+			"text": "$(l:gaim/items/lockseeds#golden_ringo_lockseed)金のリンゴロックシード$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "アーマードライダーマリス",
+			"text": "登場作品:$(li)劇場版 仮面ライダー鎧武 サッカー大決戦!黄金の果実争奪杯! (2014年劇場公開)$(br2)$(l:gaim/devices/sengoku_driver#sengoku_driver_mars)戦極ドライバー(マリス)$(/l)を装備することで変身可能。$(br2)このフォームはすべての戦極ドライバー使用者が変身できます。$(br2)ステータス効果:$(li)移動速度上昇$(li)再生能力 II$(li)採掘速度上昇$(li)満腹度回復$(li)攻撃力上昇 III"
+		}
+	]
+}

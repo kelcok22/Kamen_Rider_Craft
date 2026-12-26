@@ -1,0 +1,232 @@
+{
+	"name": "仮面ライダーゼッツ",
+	"icon": "kamenridercraft:impact_capsem",
+	"category": "kamenridercraft:zeztz/riders",
+	"sortnum": 0,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"anchor": "impact",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:zeztz_driver\",components:{custom_data:{slot_tex1:\"kamenridercraft:impact_capsem\"}},Count:1b},{id:\"kamenridercraft:zeztz_legs\",Count:1b},{id:\"kamenridercraft:zeztz_troso\",Count:1b},{id:\"kamenridercraft:zeztz_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "フィジカムインパクト",
+			"text": "$(l:zeztz/items/capsems#impact_capsem)インパクトカプセム$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーゼッツ",
+			"text": "登場作品:$(li)仮面ライダーゼッツ (2025年TV放送)$(br2)$(l:zeztz/devices/zeztz_driver)ゼッツドライバー$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)パンチ III$(li)攻撃力上昇 VI (素手状態のみ)$(li)攻撃力上昇 (武器装備時)"
+		},
+      {
+        "type": "patchouli:entity",
+        "anchor": "transform",
+        "entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:zeztz_driver\",components:{custom_data:{slot_tex1:\"kamenridercraft:transform_capsem\"}},Count:1b},{id:\"kamenridercraft:zeztz_legs\",Count:1b},{id:\"kamenridercraft:zeztz_troso\",Count:1b},{id:\"kamenridercraft:zeztz_head\",Count:1b}]}",
+        "scale": -1,
+        "offset": 0.1,
+        "name": "フィジカムトランスフォーム",
+        "text": "$(l:zeztz/items/capsems#transform_capsem)トランスフォームカプセム$(/l)を使用することで変身可能。"
+      },
+      {
+        "type": "patchouli:text",
+        "title": "仮面ライダーゼッツ",
+        "text": "登場作品:$(li)仮面ライダーゼッツ (2025年TV放送)$(br2)$(l:zeztz/devices/zeztz_driver)ゼッツドライバー$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)パンチ III$(li)攻撃力上昇 VI (素手状態のみ)$(li)攻撃力上昇 (武器装備時)$(li)長腕 III"
+      },
+      {
+        "type": "patchouli:entity",
+        "anchor": "wing",
+        "entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:zeztz_driver\",components:{custom_data:{slot_tex1:\"kamenridercraft:wing_capsem\"}},Count:1b},{id:\"kamenridercraft:zeztz_legs\",Count:1b},{id:\"kamenridercraft:zeztz_troso\",Count:1b},{id:\"kamenridercraft:zeztz_head\",Count:1b}]}",
+        "scale": -1,
+        "offset": 0.1,
+        "name": "フィジカムウイング",
+        "text": "$(l:zeztz/items/capsems#wing_capsem)ウィングカプセム$(/l)を使用することで変身可能。"
+      },
+      {
+        "type": "patchouli:text",
+        "title": "仮面ライダーゼッツ",
+        "text": "登場作品:$(li)仮面ライダーゼッツ (2025年TV放送)$(br2)$(l:zeztz/devices/zeztz_driver)ゼッツドライバー$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)パンチ III$(li)攻撃力上昇 VI (素手状態のみ)$(li)攻撃力上昇 (武器装備時)$(li)飛行 III"
+      },
+		{
+			"type": "patchouli:entity",
+			"anchor": "stream",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:zeztz_driver\",components:{custom_data:{slot_tex1:\"kamenridercraft:stream_capsem\"}},Count:1b},{id:\"kamenridercraft:zeztz_legs\",Count:1b},{id:\"kamenridercraft:zeztz_troso\",Count:1b},{id:\"kamenridercraft:zeztz_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "テクロノムストリーム",
+			"text": "$(l:zeztz/items/capsems#stream_capsem)ストリームカプセム$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーゼッツ",
+			"text": "登場作品:$(li)仮面ライダーゼッツ (2025年TV放送)$(br2)$(l:zeztz/devices/zeztz_driver)ゼッツドライバー$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇$(li)採掘速度上昇 II$(li)攻撃力上昇"
+		},
+      {
+        "type": "patchouli:entity",
+        "anchor": "machinery",
+        "entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:zeztz_driver\",components:{custom_data:{slot_tex1:\"kamenridercraft:machinery_capsem\"}},Count:1b},{id:\"kamenridercraft:zeztz_legs\",Count:1b},{id:\"kamenridercraft:zeztz_troso\",Count:1b},{id:\"kamenridercraft:zeztz_head\",Count:1b}]}",
+        "scale": -1,
+        "offset": 0.1,
+        "name": "テクロノムマシナリー",
+        "text": "を使用することで変身可能。$(l:zeztz/items/capsems#machinery_capsem)マシナリーカプセム$(/l)"
+      },
+      {
+        "type": "patchouli:text",
+        "title": "仮面ライダーゼッツ",
+        "text": "登場作品:$(li)仮面ライダーゼッツ (2025年TV放送)$(br2)$(l:zeztz/devices/zeztz_driver)ゼッツドライバー$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)パンチ II$(li)攻撃力上昇 V (素手状態のみ)$(li)移動速度上昇$(li)ドリル"
+      },
+      {
+        "type": "patchouli:entity",
+        "anchor": "projection",
+        "entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:zeztz_driver\",components:{custom_data:{slot_tex1:\"kamenridercraft:projection_capsem\"}},Count:1b},{id:\"kamenridercraft:zeztz_legs\",Count:1b},{id:\"kamenridercraft:zeztz_troso\",Count:1b},{id:\"kamenridercraft:zeztz_head\",Count:1b}]}",
+        "scale": -1,
+        "offset": 0.1,
+        "name": "テクロノムプロジェクション",
+        "text": "$(l:zeztz/items/capsems#projection_capsem)プロジェクションカプセム$(/l)を使用することで変身可能。"
+      },
+      {
+        "type": "patchouli:text",
+        "title": "仮面ライダーゼッツ",
+        "text": "登場作品:$(li)仮面ライダーゼッツ (2025年TV放送)$(br2)$(l:zeztz/devices/zeztz_driver)ゼッツドライバー$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇$(li)跳躍力上昇 II"
+      },
+		{
+			"type": "patchouli:entity",
+			"anchor": "recovery",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:zeztz_driver\",components:{custom_data:{slot_tex1:\"kamenridercraft:recovery_capsem\"}},Count:1b},{id:\"kamenridercraft:zeztz_legs\",Count:1b},{id:\"kamenridercraft:zeztz_troso\",Count:1b},{id:\"kamenridercraft:zeztz_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "エスプリムリカバリー",
+			"text": "$(l:zeztz/items/capsems#recovery_capsem)リカバリーカプセム$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーゼッツ",
+			"text": "登場作品:$(li)仮面ライダーゼッツ (2025年TV放送)$(br2)$(l:zeztz/devices/zeztz_driver)ゼッツドライバー$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇$(li)アンチ毒"
+		},
+      {
+        "type": "patchouli:entity",
+        "anchor": "barrier",
+        "entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:zeztz_driver\",components:{custom_data:{slot_tex1:\"kamenridercraft:barrier_capsem\"}},Count:1b},{id:\"kamenridercraft:zeztz_legs\",Count:1b},{id:\"kamenridercraft:zeztz_troso\",Count:1b},{id:\"kamenridercraft:zeztz_head\",Count:1b}]}",
+        "scale": -1,
+        "offset": 0.1,
+        "name": "エスプリムバリア",
+        "text": "$(l:zeztz/items/capsems#barrier_capsem)バリアカプセム$(/l)を使用することで変身可能。"
+      },
+      {
+        "type": "patchouli:text",
+        "title": "仮面ライダーゼッツ",
+        "text": "登場作品:$(li)仮面ライダーゼッツ (2025年TV放送)$(br2)$(l:zeztz/devices/zeztz_driver)ゼッツドライバー$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇$(li)耐性"
+      },
+		{
+			"type": "patchouli:entity",
+			"anchor": "wonder",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:zeztz_driver\",components:{custom_data:{slot_tex1:\"kamenridercraft:wonder_capsem\"}},Count:1b},{id:\"kamenridercraft:zeztz_legs\",Count:1b},{id:\"kamenridercraft:zeztz_troso\",Count:1b},{id:\"kamenridercraft:zeztz_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "パラダイムワンダー",
+			"text": "を使用することで変身可能。$(l:zeztz/items/capsems#wonder_capsem)ワンダーカプセム$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーゼッツ",
+			"text": "登場作品:$(li)仮面ライダーゼッツ (2025年TV放送)$(br2)$(l:zeztz/devices/zeztz_driver)ゼッツドライバー$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)ワンダー$(li)移動速度上昇$(li)採掘速度上昇 II"
+		},
+      {
+        "type": "patchouli:entity",
+        "anchor": "gravity",
+        "entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:zeztz_driver\",components:{custom_data:{slot_tex1:\"kamenridercraft:gravity_capsem\"}},Count:1b},{id:\"kamenridercraft:zeztz_legs\",Count:1b},{id:\"kamenridercraft:zeztz_troso\",Count:1b},{id:\"kamenridercraft:zeztz_head\",Count:1b}]}",
+        "scale": -1,
+        "offset": 0.1,
+        "name": "パラダイムグラビティ",
+        "text": "$(l:zeztz/items/capsems#gravity_capsem)グラビティカプセム$(/l)を使用することで変身可能。"
+      },
+      {
+        "type": "patchouli:text",
+        "title": "仮面ライダーゼッツ",
+        "text": "登場作品:$(li)仮面ライダーゼッツ (2025年TV放送)$(br2)$(l:zeztz/devices/zeztz_driver)ゼッツドライバー$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇$(li)低重力 VI"
+      },
+      {
+        "type": "patchouli:entity",
+        "anchor": "plasma",
+        "entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:zeztz_driver\",components:{custom_data:{slot_tex1:\"kamenridercraft:plasma_capsem\"}},Count:1b},{id:\"kamenridercraft:zeztz_legs\",Count:1b},{id:\"kamenridercraft:zeztz_troso\",Count:1b},{id:\"kamenridercraft:zeztz_head\",Count:1b}]}",
+        "scale": -1,
+        "offset": 0.1,
+        "name": "イナズマプラズマ",
+        "text": "$(l:zeztz/items/capsems#plasma_capsem)プラズマカプセム$(/l)を使用することで変身可能。"
+      },
+      {
+        "type": "patchouli:text",
+        "title": "仮面ライダーゼッツ",
+        "text": "登場作品:$(li)仮面ライダーゼッツ (2025年TV放送)$(br2)$(l:zeztz/devices/zeztz_driver)ゼッツドライバー$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)パンチ IV$(li)攻撃力上昇 VII (素手状態のみ)$(li)攻撃力上昇 II (武器装備時)$(li)移動速度上昇 II$(li)サンダーパンチ"
+      },
+      {
+        "type": "patchouli:entity",
+        "anchor": "booster",
+        "entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:zeztz_driver\",components:{custom_data:{slot_tex1:\"kamenridercraft:booster_capsem\"}},Count:1b},{id:\"kamenridercraft:zeztz_legs\",Count:1b},{id:\"kamenridercraft:zeztz_troso\",Count:1b},{id:\"kamenridercraft:zeztz_head\",Count:1b}]}",
+        "scale": -1,
+        "offset": 0.1,
+        "name": "プラズマブースター",
+        "text": "$(l:zeztz/items/capsems#booster_capsem)ブーズターカプセム$(/l)を使用することで変身可能。"
+      },
+      {
+        "type": "patchouli:text",
+        "title": "仮面ライダーゼッツ",
+        "text": "登場作品:$(li)仮面ライダーゼッツ (2025年TV放送)$(br2)$(l:zeztz/devices/zeztz_driver)ゼッツドライバー$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)パンチ IV$(li)攻撃力上昇 VII (素手状態のみ)$(li)攻撃力上昇 II (武器装備時)$(li)移動速度上昇 III$(li)サンダーパンチ$(li)ブースト"
+      },
+      {
+        "type": "patchouli:entity",
+        "anchor": "catastrom",
+        "entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:zeztz_driver\",components:{custom_data:{slot_tex1:\"kamenridercraft:dualmare_capsem\"}},Count:1b},{id:\"kamenridercraft:zeztz_legs\",Count:1b},{id:\"kamenridercraft:zeztz_troso\",Count:1b},{id:\"kamenridercraft:zeztz_head\",Count:1b}]}",
+        "scale": -1,
+        "offset": 0.1,
+        "name": "カタストロム",
+        "text": "$(l:zeztz/items/capsems#dualmare_capsem)デュアルメアカプセム$(/l)を使用することで変身可能。"
+      },
+      {
+        "type": "patchouli:text",
+        "title": "仮面ライダーゼッツ",
+        "text": "登場作品:$(li)仮面ライダーゼッツ (2025年TV放送)$(br2)$(l:zeztz/devices/zeztz_driver)ゼッツドライバー$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)パンチ V$(li)攻撃力上昇 VIII (素手状態のみ)$(li)攻撃力上昇 III (武器装備時)$(li)移動速度上昇 II$(li)耐性 III$(li)暗視$(li)跳躍力上昇 II"
+      },
+      {
+        "type": "patchouli:entity",
+        "anchor": "orderm",
+        "entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:zeztz_driver\",components:{custom_data:{slot_tex1:\"kamenridercraft:dualmare_capsem_orderm\"}},Count:1b},{id:\"kamenridercraft:zeztz_legs\",Count:1b},{id:\"kamenridercraft:zeztz_troso\",Count:1b},{id:\"kamenridercraft:zeztz_head\",Count:1b}]}",
+        "scale": -1,
+        "offset": 0.1,
+        "name": "オルデルム",
+        "text": "$(l:zeztz/items/capsems#dualmare_capsem)デュアルメアカプセム$(/l)を使用することで変身可能。"
+      },
+      {
+        "type": "patchouli:text",
+        "title": "仮面ライダーゼッツ",
+        "text": "登場作品:$(li)仮面ライダーゼッツ (2025年TV放送)$(br2)$(l:zeztz/devices/zeztz_driver)ゼッツドライバー$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 IV$(li)攻撃力上昇 III$(li)採掘速度上昇 III$(li)耐性 II$(li)暗視$(li)跳躍力上昇 III"
+      },
+      {
+        "type": "patchouli:entity",
+        "anchor": "zeroider",
+        "entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:zeztz_driver\",components:{custom_data:{slot_tex1:\"kamenridercraft:zeztz_and_code_zeroider_capsem\"}},Count:1b},{id:\"kamenridercraft:zeztz_legs\",Count:1b},{id:\"kamenridercraft:zeztz_troso\",Count:1b},{id:\"kamenridercraft:zeztz_head\",Count:1b}]}",
+        "scale": -1,
+        "offset": 0.1,
+        "name": "インパクトゼロイダー",
+        "text": "$(l:zeztz/items/capsems#zeztz_and_code_zeroider_capsem)ゼッツ&コードゼロイダーカプセム$(/l)を使用することで変身可能。"
+      },
+      {
+        "type": "patchouli:text",
+        "title": "仮面ライダーゼッツ",
+        "text": "登場作品:$(li)仮面ライダーゼッツ かっとばせ！巨大ロボット コードゼロイダー！！ (2026年OV発売)$(br2)$(l:zeztz/devices/zeztz_driver)ゼッツドライバー$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)パンチ III$(li)攻撃力上昇 VI (素手状態のみ)$(li)攻撃力上昇 (武器装備時)$(li)移動速度上昇 II$(li)ブースト"
+      },
+      {
+        "type": "patchouli:entity",
+        "anchor": "charge",
+        "entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:zeztz_driver\",components:{custom_data:{slot_tex1:\"kamenridercraft:charge_capsem\"}},Count:1b},{id:\"kamenridercraft:zeztz_legs\",Count:1b},{id:\"kamenridercraft:zeztz_troso\",Count:1b},{id:\"kamenridercraft:zeztz_head\",Count:1b}]}",
+        "scale": -1,
+        "offset": 0.1,
+        "name": "ヴィジョンズ",
+        "text": "$(l:zeztz/items/capsems#charge_capsem)チャージカプセム$(/l)を使用することで変身可能。"
+      },
+      {
+        "type": "patchouli:text",
+        "title": "仮面ライダーゼッツ",
+        "text": "登場作品:$(li)仮面ライダーゼッツ Into the Dream (2026年上演)$(br2)$(l:zeztz/devices/zeztz_driver)ゼッツドライバー$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)パンチ III$(li)攻撃力上昇 VI (素手状態のみ)$(li)攻撃力上昇 (武器装備時)$(li)移動速度上昇 II$(li)採掘速度上昇"
+      }
+    ]
+}

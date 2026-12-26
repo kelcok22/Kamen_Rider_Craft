@@ -1,0 +1,36 @@
+{
+	"name": "仮面ライダーカリバー",
+	"icon": "kamenridercraft:jaken_caliburdriver",
+	"category": "kamenridercraft:saber/riders",
+	"sortnum": 6,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"anchor": "jaaku_dragon",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:jaken_caliburdriver\",components:{custom_data:{slot_tex1:\"kamenridercraft:jaaku_dragon_wonder_ride_book_calibur\"}},Count:1b},{id:\"kamenridercraft:saberlegs\",Count:1b},{id:\"kamenridercraft:sabertroso\",Count:1b},{id:\"kamenridercraft:saberhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ジャアクドラゴン",
+			"text": "$(l:saber/items/wonder_ride_books#jaaku_dragon_wonder_ride_book)ジャアクドラゴン$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーカリバー",
+			"text": "登場作品:$(li)仮面ライダーセイバー (2020年TV放送)$(br2)$(l:saber/devices/jaken_caliburdriver)邪剣カリバードライバー$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)スラッシュ$(li)攻撃力上昇 (武器装備時)$(li)採掘速度上昇$(li)火炎耐性"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "jaou_dragon",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:jaken_caliburdriver\",components:{custom_data:{slot_tex1:\"kamenridercraft:jaou_dragon_wonder_ride_book\"}},Count:1b},{id:\"kamenridercraft:saberlegs\",Count:1b},{id:\"kamenridercraft:sabertroso\",Count:1b},{id:\"kamenridercraft:saberhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ジャオウドラゴン",
+			"text": "$(l:saber/items/wonder_ride_books#jaou_dragon_wonder_ride_book)ジャオウドラゴン$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーカリバー",
+			"text": "登場作品:$(li)仮面ライダーセイバー (2020年TV放送)$(br2)$(l:saber/devices/jaken_caliburdriver)邪剣カリバードライバー$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)スラッシュ$(li)移動速度上昇 III$(li)採掘速度上昇 II$(li)跳躍力上昇 IV$(li)火炎耐性$(li)攻撃力上昇 II"
+		}
+	]
+}

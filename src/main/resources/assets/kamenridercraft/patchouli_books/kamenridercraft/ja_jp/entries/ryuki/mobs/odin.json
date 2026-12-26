@@ -1,0 +1,19 @@
+{
+	"name": "仮面ライダーオーディン",
+	"icon": "kamenridercraft:odin_boss_block",
+	"category": "kamenridercraft:ryuki/mobs",
+	"sortnum": 1,
+	"pages": [
+      {
+        "type": "patchouli:entity",
+        "anchor": "odin",
+        "entity": "kamenridercraft:odin",
+        "text": "$(l:misc/blocks/boss_blocks#odin_boss_block)仮面ライダーオーディンボスブロック$(/l)を破壊することで召喚可能。"
+      },
+      {
+        "type": "patchouli:text",
+        "title": "仮面ライダーオーディン",
+        "text": "登場作品:$(li)仮面ライダー龍騎 (2002年TV放送)$(br)体力: 40$(br)特殊行動:$(li)アドベントカードを使用して武器を装備することがあります。$(br2)ドロップ品$(li)1 $(l:ryuki/items/contract_advent_cards#goldphoenix_advent)アドベントカード$(/l)$(li)1-2 $(l:ryuki/arsenal/sword_vent_cards#gold_saber_vent)ソードベント(オーディン)$(/l)、$(l:ryuki/arsenal/guard_vent_cards#gold_shield_vent)ガードベント(オーディン)$(/l)、$(l:ryuki/arsenal/time_vent)タイムベント(オーディン)$(/l)"
+      }
+    ]
+}

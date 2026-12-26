@@ -1,0 +1,20 @@
+{
+	"name": "仮面ライダーアマゾンネオ",
+	"icon": "kamenridercraft:amazon_injector_neo",
+	"category": "kamenridercraft:amazons/riders",
+	"sortnum": 3,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:neo_amazons_driver_neo\",Count:1b},{id:\"kamenridercraft:amazonslegs\",Count:1b},{id:\"kamenridercraft:amazonstroso\",Count:1b},{id:\"kamenridercraft:amazonshead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": " "
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーアマゾンネオ",
+			"text": "登場作品:$(li)仮面ライダーアマゾンズ シーズン2 (2017年配信開始)$(br2)$(l:amazons/devices/neo_amazons_driver#neo_amazons_driver_neo)ネオアマゾンズドライバー(ネオ)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)パンチ VII$(li)移動速度上昇 IV$(li)耐性 II$(li)再生能力 II$(li)跳躍力上昇 IV$(li)攻撃力上昇 X (素手状態のみ)"
+		}
+	]
+}

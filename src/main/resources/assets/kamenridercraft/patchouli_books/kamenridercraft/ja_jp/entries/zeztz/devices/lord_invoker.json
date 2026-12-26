@@ -1,0 +1,40 @@
+{
+	"name": "ロードインヴォーカー",
+	"icon": "kamenridercraft:lord_invoker_three",
+	"category": "kamenridercraft:zeztz/devices",
+	"sortnum": 6,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"anchor": "lord_invoker_three",
+			"text": "登場作品:$(li)仮面ライダーゼッツ (2025年TV放送)$(br2)$(l:zeztz/devices/armor)ゼッツ装備一式$(/l)と共に装備すると$(l:zeztz/riders/lord_three)ロードスリー$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:zeztz/lord_invoker_three"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "lord_invoker_five",
+			"title": "ロードインヴォーカー(ロードファイブ)",
+			"text": "登場作品:$(li)仮面ライダーゼッツ (2025年TV放送)$(br2)$(l:zeztz/devices/armor)ゼッツ装備一式$(/l)と共に装備すると$(l:zeztz/riders/lord_five)ロードファイブ$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:zeztz/lord_invoker_five"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "lord_invoker_six",
+			"title": "ロードインヴォーカー(ロードシックス)",
+			"text": "登場作品:$(li)仮面ライダーゼッツ (2025年TV放送)$(br2)$(l:zeztz/devices/armor)ゼッツ装備一式$(/l)と共に装備すると$(l:zeztz/riders/lord_six)ロードシックス$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:zeztz/lord_invoker_six"
+		}
+	]
+}

@@ -1,0 +1,19 @@
+{
+	"name": "NEXTシステムカー",
+	"icon": "kamenridercraft:next_system_car",
+	"category": "kamenridercraft:drive/items",
+	"sortnum": 3,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)劇場版 仮面ライダードライブ サプライズ・フューチャー (2015年劇場公開)$(br2)$(l:misc/blocks/machine_blocks#shift_chassis_assembler)シフトシャシー組立機$(/l)に対して使用すると様々なNEXTシステムシフトカーを入手できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:next_system_car",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:drive/mobs/dark_drive)仮面ライダーダークドライブ$(/l)"
+		}
+	]
+}

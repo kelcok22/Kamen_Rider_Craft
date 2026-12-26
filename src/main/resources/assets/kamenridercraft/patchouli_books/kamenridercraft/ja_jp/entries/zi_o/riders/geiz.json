@@ -1,0 +1,176 @@
+{
+	"name": "仮面ライダーゲイツ",
+	"icon": "kamenridercraft:ziku_driver_geiz",
+	"category": "kamenridercraft:zi_o/riders",
+	"sortnum": 1,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"anchor": "geiz",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:ziku_driver_geiz\",components:{custom_data:{slot_tex1:\"kamenridercraft:geiz_ridewatch\"}},Count:1b},{id:\"kamenridercraft:zi_o_legs\",Count:1b},{id:\"kamenridercraft:zi_o_troso\",Count:1b},{id:\"kamenridercraft:zi_o_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": " ",
+			"text": "$(l:zi_o/items/ridewatches#geiz_ridewatch)ゲイツライドウォッチ$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーゲイツ",
+			"text": "登場作品:$(li)仮面ライダージオウ (2018年TV放送)$(br2)$(l:zi_o/devices/ziku_driver#ziku_driver_geiz)ジクウドライバー(ゲイツ)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇$(li)採掘速度上昇$(li)攻撃力上昇 II"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "faiz",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:ziku_driver_geiz\",components:{custom_data:{slot_tex1:\"kamenridercraft:faiz_ridewatch\"}},Count:1b},{id:\"kamenridercraft:zi_o_legs\",Count:1b},{id:\"kamenridercraft:zi_o_troso\",Count:1b},{id:\"kamenridercraft:zi_o_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ファイズアーマー",
+			"text": "$(l:zi_o/items/ridewatches#faiz_ridewatch)ファイズライドウォッチ$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーゲイツ",
+			"text": "登場作品:$(li)仮面ライダージオウ (2018年TV放送)$(br2)$(l:zi_o/devices/ziku_driver#ziku_driver_geiz)ジクウドライバー(ゲイツ)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 II$(li)採掘速度上昇$(li)攻撃力上昇 II$(li)暗視"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "wizard",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:ziku_driver_geiz\",components:{custom_data:{slot_tex1:\"kamenridercraft:wizard_ridewatch\"}},Count:1b},{id:\"kamenridercraft:zi_o_legs\",Count:1b},{id:\"kamenridercraft:zi_o_troso\",Count:1b},{id:\"kamenridercraft:zi_o_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ウィザードアーマー",
+			"text": "$(l:zi_o/items/ridewatches#wizard_ridewatch)ウィザードライドウォッチ$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーゲイツ",
+			"text": "登場作品:$(li)仮面ライダージオウ (2018年TV放送)$(br2)$(l:zi_o/devices/ziku_driver#ziku_driver_geiz)ジクウドライバー(ゲイツ)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 II$(li)採掘速度上昇$(li)火炎耐性$(li)攻撃力上昇 II"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "drive",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:ziku_driver_geiz\",components:{custom_data:{slot_tex1:\"kamenridercraft:drive_ridewatch\"}},Count:1b},{id:\"kamenridercraft:zi_o_legs\",Count:1b},{id:\"kamenridercraft:zi_o_troso\",Count:1b},{id:\"kamenridercraft:zi_o_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ドライブアーマー",
+			"text": "$(l:zi_o/items/ridewatches#drive_ridewatch)ドライブライドウォッチ$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーゲイツ",
+			"text": "登場作品:$(li)仮面ライダージオウ (2018年TV放送)$(br2)$(l:zi_o/devices/ziku_driver#ziku_driver_geiz)ジクウドライバー(ゲイツ)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 II$(li)採掘速度上昇$(li)攻撃力上昇 II$(li)跳躍力上昇 II"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "ghost",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:ziku_driver_geiz\",components:{custom_data:{slot_tex1:\"kamenridercraft:ghost_ridewatch\"}},Count:1b},{id:\"kamenridercraft:zi_o_legs\",Count:1b},{id:\"kamenridercraft:zi_o_troso\",Count:1b},{id:\"kamenridercraft:zi_o_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ゴーストアーマー",
+			"text": "$(l:zi_o/items/ridewatches#ghost_ridewatch)ゴーストライドウォッチ$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーゲイツ",
+			"text": "登場作品:$(li)仮面ライダージオウ (2018年TV放送)$(br2)$(l:zi_o/devices/ziku_driver#ziku_driver_geiz)ジクウドライバー(ゲイツ)$(/l)を装備することで変身可能。$(br2)ステータス効果$(li)移動速度上昇 II$(li)採掘速度上昇$(li)攻撃力上昇 II$(li)ゴースト"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "ex_aid",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:ziku_driver_geiz\",components:{custom_data:{slot_tex1:\"kamenridercraft:ex_aid_ridewatch_geiz\"}},Count:1b},{id:\"kamenridercraft:zi_o_legs\",Count:1b},{id:\"kamenridercraft:zi_o_troso\",Count:1b},{id:\"kamenridercraft:zi_o_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "エグゼイドアーマー",
+			"text": "$(l:zi_o/items/ridewatches#ex_aid_ridewatch)エグゼイドライドウォッチ$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーゲイツ",
+			"text": "登場作品:$(li)仮面ライダージオウ (2018年TV放送)$(br2)$(l:zi_o/devices/ziku_driver#ziku_driver_geiz)ジクウドライバー(ゲイツ)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 II$(li)採掘速度上昇$(li)攻撃力上昇 II$(li)跳躍力上昇 IV"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "genm",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:ziku_driver_geiz\",components:{custom_data:{slot_tex1:\"kamenridercraft:genm_ridewatch\"}},Count:1b},{id:\"kamenridercraft:zi_o_legs\",Count:1b},{id:\"kamenridercraft:zi_o_troso\",Count:1b},{id:\"kamenridercraft:zi_o_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ゲンムアーマー",
+			"text": "$(l:zi_o/items/ridewatches#genm_ridewatch)ゲンムライドウォッチ$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーゲイツ",
+			"text": "登場作品:$(li)仮面ライダージオウ (2018年TV放送)$(br2)$(l:zi_o/devices/ziku_driver#ziku_driver_geiz)ジクウドライバー(ゲイツ)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 IV$(li)採掘速度上昇 III$(li)攻撃力上昇 II"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "build",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:ziku_driver_geiz\",components:{custom_data:{slot_tex1:\"kamenridercraft:build_ridewatch_geiz\"}},Count:1b},{id:\"kamenridercraft:zi_o_legs\",Count:1b},{id:\"kamenridercraft:zi_o_troso\",Count:1b},{id:\"kamenridercraft:zi_o_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ビルドアーマー",
+			"text": "$(l:zi_o/items/ridewatches#build_ridewatch)ビルドライドウォッチ$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーゲイツ",
+			"text": "登場作品:$(li)仮面ライダージオウ (2018年TV放送)$(br2)$(l:zi_o/devices/ziku_driver#ziku_driver_geiz)ジクウドライバー(ゲイツ)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)パンチ$(li)攻撃力上昇 IV (素手状態のみ)$(li)攻撃力上昇 II (武器装備時)$(li)移動速度上昇 II$(li)採掘速度上昇$(li)跳躍力上昇"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "revive_goretsu",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:ziku_driver_geiz\",components:{custom_data:{slot_tex1:\"kamenridercraft:geiz_revive_ridewatch\"}},Count:1b},{id:\"kamenridercraft:zi_o_legs\",Count:1b},{id:\"kamenridercraft:zi_o_troso\",Count:1b},{id:\"kamenridercraft:zi_o_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ゲイツリバイブ 剛烈",
+			"text": "$(l:zi_o/items/ridewatches#geiz_revive_ridewatch)ゲイツリバイブライドウォッチ$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーゲイツ",
+			"text": "登場作品:$(li)仮面ライダージオウ (2018年TV放送)$(br2)$(l:zi_o/devices/ziku_driver#ziku_driver_geiz)ジクウドライバー(ゲイツ)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 II$(li)採掘速度上昇$(li)跳躍力上昇 III$(li)攻撃力上昇 III"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "revive_shippu",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:ziku_driver_geiz\",components:{custom_data:{slot_tex1:\"kamenridercraft:geiz_revive_shippu_ridewatch\"}},Count:1b},{id:\"kamenridercraft:zi_o_legs\",Count:1b},{id:\"kamenridercraft:zi_o_troso\",Count:1b},{id:\"kamenridercraft:zi_o_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ゲイツリバイブ 疾風",
+			"text": "$(l:zi_o/items/ridewatches#geiz_revive_ridewatch)ゲイツリバイブライドウォッチ$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーゲイツ",
+			"text": "登場作品:$(li)仮面ライダージオウ (2018年TV放送)$(br2)$(l:zi_o/devices/ziku_driver#ziku_driver_geiz)ジクウドライバー(ゲイツ)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 II$(li)採掘速度上昇$(li)跳躍力上昇 III$(li)攻撃力上昇 III"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "majesty",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:ziku_driver_geiz\",components:{custom_data:{slot_tex1:\"kamenridercraft:geiz_majesty_ridewatch\"}},Count:1b},{id:\"kamenridercraft:zi_o_legs\",Count:1b},{id:\"kamenridercraft:zi_o_troso\",Count:1b},{id:\"kamenridercraft:zi_o_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ゲイツマジェスティ",
+			"text": "$(l:zi_o/items/ridewatches#geiz_majesty_ridewatch)ゲイツマジェスティライドウォッチ$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーゲイツ",
+			"text": "登場作品:$(li)仮面ライダージオウ NEXT TIME ゲイツ、マジェスティ (2020年Vシネマ発売)$(br2)$(l:zi_o/devices/ziku_driver#ziku_driver_geiz)ジクウドライバー(ゲイツ)$(/l)を装備することで変身可能。$(br2)対応する2号ライダーのライドウォッチをスニークしながら使用するとそのライダーの武器を召喚できます。(オフハンドに対応するフォームの変身アイテムを持つことで、召喚する武器を選択できます)$(br2)ステータス効果:$(li)移動速度上昇 III$(li)耐性 IV$(li)水中呼吸$(li)暗視$(li)再生能力 III$(li)採掘速度上昇 III$(li)満腹度回復$(li)火炎耐性$(li)攻撃力上昇 V"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "bibill",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:ziku_driver_geiz\",components:{custom_data:{slot_tex1:\"kamenridercraft:bibiru_geiz_ridewatch\"}},Count:1b},{id:\"kamenridercraft:zi_o_legs\",Count:1b},{id:\"kamenridercraft:zi_o_troso\",Count:1b},{id:\"kamenridercraft:zi_o_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ビビルアーマー",
+			"text": "$(l:zi_o/items/ridewatches#bibiru_geiz_ridewatch)ビビルライドウォッチ$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーゲイツ",
+			"text": "登場作品:$(li)仮面ライダービビビのビビルゲイツ (2019年OV発売)$(br2)$(l:zi_o/devices/ziku_driver#ziku_driver_geiz)ジクウドライバー(ゲイツ)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 IV$(li)採掘速度上昇 III$(li)攻撃力上昇 II"
+		}
+	]
+}

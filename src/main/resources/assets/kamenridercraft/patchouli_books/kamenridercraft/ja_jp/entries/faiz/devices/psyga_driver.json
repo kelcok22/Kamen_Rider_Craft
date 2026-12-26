@@ -1,0 +1,16 @@
+{
+	"name": "サイガドライバー",
+	"icon": "kamenridercraft:psyga_driver",
+	"category": "kamenridercraft:faiz/devices",
+	"sortnum": 4,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)劇場版 仮面ライダー555 パラダイス・ロスト (2003年劇場公開)$(br2)$(l:faiz/devices/armor)ファイズ装備一式$(/l)と共に装備すると$(l:faiz/riders/psyga)仮面ライダーサイガ$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:faiz/psyga_driver"
+		}
+	]
+}

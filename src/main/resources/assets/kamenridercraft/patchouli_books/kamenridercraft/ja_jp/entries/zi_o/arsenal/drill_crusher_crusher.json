@@ -1,0 +1,16 @@
+{
+	"name": "ドリルクラッシャークラッシャー",
+	"icon": "kamenridercraft:drill_crusher_crusher",
+	"category": "kamenridercraft:zi_o/arsenal",
+	"sortnum": 3,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダージオウ (2018年TV放送)$(br2)$(l:zi_o/riders/zi_o#build)ビルドアーマー$(/l)の使用する武器として登場しました。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:zi_o/drill_crusher_crusher"
+		}
+	]
+}

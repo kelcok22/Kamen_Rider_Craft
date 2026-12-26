@@ -1,0 +1,7 @@
+{
+	"parent": "kamenridercraft:zx/main",
+    "name": "ライダー",
+    "description": "仮面ライダーZXに関連するプレイヤーが変身可能なライダーと擬似ライダー一覧です。",
+    "icon": "kamenridercraft:zxhead",
+    "sortnum": 0
+}

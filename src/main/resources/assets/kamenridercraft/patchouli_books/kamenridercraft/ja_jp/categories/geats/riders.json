@@ -1,0 +1,7 @@
+{
+	"parent": "kamenridercraft:geats/main",
+    "name": "ライダー",
+    "description": "仮面ライダーギーツに関連するプレイヤーが変身可能なライダー一覧です。",
+    "icon": "kamenridercraft:geatshead",
+    "sortnum": 0
+}

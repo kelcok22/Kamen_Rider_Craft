@@ -1,0 +1,19 @@
+{
+	"name": "スサノオベルト",
+	"icon": "kamenridercraft:susanoo_belt",
+	"category": "kamenridercraft:zx/devices",
+	"sortnum": 2,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダーSPIRITS (2001年漫画連載)$(br2)$(l:zx/devices/armor)ZX装備一式$(/l)と共に装備すると$(l:zx/riders/susanoo)スサノオ$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:susanoo_belt",
+			"title": " ",
+			"text": "サバイバルでの入手は現時点で不可能です。"
+		}
+	]
+}

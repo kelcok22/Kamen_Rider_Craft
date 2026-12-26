@@ -1,0 +1,19 @@
+{
+	"name": "難波の杖",
+	"icon": "kamenridercraft:nanba_walking_stick",
+	"category": "kamenridercraft:build/arsenal",
+	"sortnum": 14,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダービルド (2017年TV放送)$(br2)難波重三郎のしようする武器として登場しました。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:nanba_walking_stick",
+			"title": " ",
+			"text": "$(l:build/structures/pandora_tower)パンドラタワー$(/l)内部の試練のスポナーから入手できます。"
+		}
+	]
+}

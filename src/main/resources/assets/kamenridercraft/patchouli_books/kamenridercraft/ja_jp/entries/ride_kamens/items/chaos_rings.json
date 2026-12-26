@@ -1,0 +1,110 @@
+{
+	"name": "カオスリング",
+	"icon": "kamenridercraft:chaos_ring_saigo",
+	"category": "kamenridercraft:ride_kamens/items",
+	"sortnum": 1,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"anchor": "chaos_ring_saigo",
+			"text": "登場作品:$(li)ライドカメンズ (2024年サービス開始)$(br2)$(l:ride_kamens/devices/chaos_driver#chaos_driver_saigo)カオスドライバー(才悟)$(/l)の作成に使用されます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:chaos_ring_saigo",
+			"text": "ドロップするアイテム:$(li)$(l:ride_kamens/items/gasha_ticket)ガシャチケット$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "chaos_ring_haruma",
+			"title": "カオスリング(陽真)",
+			"text": "登場作品:$(li)ライドカメンズ (2024年サービス開始)$(br2)$(l:ride_kamens/devices/chaos_driver#chaos_driver_haruma)カオスドライバー(陽真)$(/l)の作成に使用されます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:chaos_ring_haruma",
+			"title": " ",
+			"text": "ドロップするアイテム:$(li)$(l:ride_kamens/items/gasha_ticket)ガシャチケット$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "chaos_ring_shion",
+			"title": "カオスリング(紫苑)",
+			"text": "登場作品:$(li)ライドカメンズ (2024年サービス開始)$(br2)$(l:ride_kamens/devices/chaos_driver#chaos_driver_shion)カオスドライバー(紫苑)$(/l)の作成に使用されます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:chaos_ring_shion",
+			"title": " ",
+			"text": "ドロップするアイテム:$(li)$(l:ride_kamens/items/gasha_ticket)ガシャチケット$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "chaos_ring_jigen",
+			"title": "カオスリング(慈玄)",
+			"text": "登場作品:$(li)ライドカメンズ (2024年サービス開始)$(br2)$(l:ride_kamens/devices/chaos_driver#chaos_driver_jigen)カオスドライバー(慈玄)$(/l)の作成に使用されます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:chaos_ring_jigen",
+			"title": " ",
+			"text": "ドロップするアイテム:$(li)$(l:ride_kamens/items/gasha_ticket)ガシャチケット$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "chaos_ring_araki",
+			"title": "カオスリング(荒鬼)",
+			"text": "登場作品:$(li)ライドカメンズ (2024年サービス開始)$(br2)$(l:ride_kamens/devices/chaos_driver#chaos_driver_araki)カオスドライバー(荒鬼)$(/l)の作成に使用されます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:chaos_ring_araki",
+			"title": " ",
+			"text": "ドロップするアイテム:$(li)$(l:ride_kamens/items/gasha_ticket)ガシャチケット$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "chaos_ring_kamui",
+			"title": "カオスリング(神威)",
+			"text": "登場作品:$(li)ライドカメンズ (2024年サービス開始)$(br2)$(l:ride_kamens/devices/chaos_driver#chaos_driver_kamui)カオスドライバー(神威)$(/l)の作成に使用されます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:chaos_ring_kamui",
+			"title": " ",
+			"text": "ドロップするアイテム:$(li)$(l:ride_kamens/items/gasha_ticket)ガシャチケット$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "chaos_ring_agata",
+			"title": "カオスリング(阿形)",
+			"text": "登場作品:$(li)ライドカメンズ (2024年サービス開始)$(br2)$(l:ride_kamens/devices/chaos_driver#chaos_driver_agata)カオスドライバー(阿形)$(/l)の作成に使用されます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:chaos_ring_agata",
+			"title": " ",
+			"text": "ドロップするアイテム:$(li)$(l:ride_kamens/items/gasha_ticket)ガシャチケット$(/l)"
+		},
+      {
+        "type": "patchouli:text",
+        "anchor": "chaos_ring_loq",
+        "title": "カオスリング(LOQ)",
+        "text": "登場作品:$(li)ライドカメンズ (2024年サービス開始)$(br2)$(l:ride_kamens/devices/chaos_driver#chaos_driver_loq)カオスドライバー(LOQ)$(/l)の作成に使用されます。$(br2)$(l:ride_kamens/devices/chaos_driver#chaos_driver_loq)カオスドライバー(LOQ)$(/l)装備時に使用すると$(l:ride_kamens/riders/loq#lance)ランス天堂$(/l)と$(l:ride_kamens/riders/loq#q)Q$(/l)に変身できます。"
+      },
+      {
+        "type": "patchouli:spotlight",
+        "link_recipe": true,
+        "item": "kamenridercraft:chaos_ring_loq",
+        "title": " ",
+        "text": "ドロップするアイテム:$(li)$(l:ride_kamens/items/gasha_ticket)ガシャチケット$(/l)"
+      }
+	]
+}

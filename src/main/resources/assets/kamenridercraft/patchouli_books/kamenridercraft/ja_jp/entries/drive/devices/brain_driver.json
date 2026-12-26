@@ -1,0 +1,16 @@
+{
+	"name": "ブレンドライバー",
+	"icon": "kamenridercraft:brain_driver",
+	"category": "kamenridercraft:drive/devices",
+	"sortnum": 7,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)ドライブサーガ 仮面ライダーブレン (2019年公開)$(br2)$(l:drive/devices/armor)ドライブ装備一式$(/l)と共に装備すると$(l:drive/riders/brain)仮面ライダーブレン$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:drive/brain_driver"
+		}
+	]
+}

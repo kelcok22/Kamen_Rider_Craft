@@ -1,0 +1,1016 @@
+{
+	"name": "仮面ライダーフォーゼ",
+	"icon": "kamenridercraft:fourze_driver",
+	"category": "kamenridercraft:fourze/riders",
+	"sortnum": 0,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"anchor": "basestates",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:fourze_driver\",components:{custom_data:{slot_tex1:\"kamenridercraft:circle_astroswitch\",slot_tex2:\"kamenridercraft:cross_astroswitch\",slot_tex3:\"kamenridercraft:triangle_astroswitch\",slot_tex4:\"kamenridercraft:square_astroswitch\",slot_tex5:\"kamenridercraft:fourze_basestates\"}},Count:1b},{id:\"kamenridercraft:fourze_legs\",Count:1b},{id:\"kamenridercraft:fourze_troso\",Count:1b},{id:\"kamenridercraft:fourze_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ベースステイツ",
+			"text": ""
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーフォーゼ",
+			"text": "登場作品:$(li)仮面ライダーフォーゼ (2011年TV放送)$(br2)$(l:fourze/devices/fourze_driver)フォーゼドライバー$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇$(li)跳躍力上昇 II"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "elekstates",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:fourze_driver\",components:{custom_data:{slot_tex1:\"kamenridercraft:elek_switch\",slot_tex2:\"kamenridercraft:cross_astroswitch\",slot_tex3:\"kamenridercraft:triangle_astroswitch\",slot_tex4:\"kamenridercraft:square_astroswitch\",slot_tex5:\"kamenridercraft:fourze_elekstates\"}},Count:1b},{id:\"kamenridercraft:fourze_legs\",Count:1b},{id:\"kamenridercraft:fourze_troso\",Count:1b},{id:\"kamenridercraft:fourze_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "エレキステイツ",
+			"text": "$(l:fourze/items/astroswitches#elek_switch)No.10 エレキスイッチ$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーフォーゼ",
+			"text": "登場作品:$(li)仮面ライダーフォーゼ (2011年TV放送)$(br2)$(l:fourze/devices/fourze_driver)フォーゼドライバー$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 II$(li)サンダースラッシュ$(li)跳躍力上昇 II"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "firestates",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:fourze_driver\",components:{custom_data:{slot_tex1:\"kamenridercraft:fire_switch\",slot_tex2:\"kamenridercraft:cross_astroswitch\",slot_tex3:\"kamenridercraft:triangle_astroswitch\",slot_tex4:\"kamenridercraft:square_astroswitch\",slot_tex5:\"kamenridercraft:fourze_firestates\"}},Count:1b},{id:\"kamenridercraft:fourze_legs\",Count:1b},{id:\"kamenridercraft:fourze_troso\",Count:1b},{id:\"kamenridercraft:fourze_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ファイヤーステイツ",
+			"text": "$(l:fourze/items/astroswitches#fire_switch)No.20 ファイヤースイッチ$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーフォーゼ",
+			"text": "登場作品:$(li)仮面ライダーフォーゼ (2011年TV放送)$(br2)$(l:fourze/devices/fourze_driver)フォーゼドライバー$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 II$(li)フレイムショット$(li)跳躍力上昇 II$(li)火炎耐性"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "magnetstates",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:fourze_driver\",components:{custom_data:{slot_tex1:\"kamenridercraft:magnet_switch_n\",slot_tex2:\"kamenridercraft:cross_astroswitch\",slot_tex3:\"kamenridercraft:triangle_astroswitch\",slot_tex4:\"kamenridercraft:magnet_switch_s\",slot_tex5:\"kamenridercraft:fourze_magnetstates\"}},Count:1b},{id:\"kamenridercraft:fourze_legs\",Count:1b},{id:\"kamenridercraft:fourze_troso\",Count:1b},{id:\"kamenridercraft:fourze_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "マグネットステイツ",
+			"text": "$(l:fourze/items/astroswitches#magnet_switch_n)No.30 Nマグネットスイッチ$(/l)と$(l:fourze/items/astroswitches#magnet_switch_s)No.31 Sマグネットスイッチ$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーフォーゼ",
+			"text": "登場作品:$(li)仮面ライダーフォーゼ (2011年TV放送)$(br2)$(l:fourze/devices/fourze_driver)フォーゼドライバー$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)キャノン III$(li)プッシュ III$(li)プル III$(li)移動速度低下$(li)耐性 III"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "cosmicstates",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:fourze_driver\",components:{custom_data:{slot_tex1:\"kamenridercraft:cosmic_switch\",slot_tex2:\"kamenridercraft:cross_astroswitch\",slot_tex3:\"kamenridercraft:triangle_astroswitch\",slot_tex4:\"kamenridercraft:square_astroswitch\",slot_tex5:\"kamenridercraft:fourze_cosmicstates\"}},Count:1b},{id:\"kamenridercraft:fourze_legs\",Count:1b},{id:\"kamenridercraft:fourze_troso\",Count:1b},{id:\"kamenridercraft:fourze_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "コズミックステイツ",
+			"text": "$(l:fourze/items/astroswitches#cosmic_switch)No.40 コズミックスイッチ$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーフォーゼ",
+			"text": "登場作品:$(li)仮面ライダーフォーゼ (2011年TV放送)$(br2)$(l:fourze/devices/fourze_driver)フォーゼドライバー$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)スラッシュ III$(li)コズミックエナジー$(li)耐性 III$(li)火炎耐性 II$(li)攻撃力上昇 IV"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "rocketstates",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:fourze_driver\",components:{custom_data:{slot_tex1:\"kamenridercraft:super_rocket_switch\",slot_tex2:\"kamenridercraft:cross_astroswitch\",slot_tex3:\"kamenridercraft:triangle_astroswitch\",slot_tex4:\"kamenridercraft:square_astroswitch\",slot_tex5:\"kamenridercraft:fourze_rocketstates\"}},Count:1b},{id:\"kamenridercraft:fourze_legs\",Count:1b},{id:\"kamenridercraft:fourze_troso\",Count:1b},{id:\"kamenridercraft:fourze_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ロケットステイツ",
+			"text": "$(l:fourze/items/astroswitches#super_rocket_switch)ロケットスイッチスーパーワン$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーフォーゼ",
+			"text": "登場作品:$(li)仮面ライダー×仮面ライダー フォーゼ&オーズ MOVIE大戦MEGA MAX (2011年劇場公開)$(br2)$(l:fourze/devices/fourze_driver)フォーゼドライバー$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇$(li)跳躍力上昇 II$(li)ブースト II"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "rocket_drill_states",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:fourze_driver\",components:{custom_data:{slot_tex1:\"kamenridercraft:clear_drill_switch\",slot_tex2:\"kamenridercraft:cross_astroswitch\",slot_tex3:\"kamenridercraft:triangle_astroswitch\",slot_tex4:\"kamenridercraft:square_astroswitch\",slot_tex5:\"kamenridercraft:fourze_rocketdrillstates\"}},Count:1b},{id:\"kamenridercraft:fourze_legs\",Count:1b},{id:\"kamenridercraft:fourze_troso\",Count:1b},{id:\"kamenridercraft:fourze_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ロケットドリルステイツ",
+			"text": "$(l:fourze/items/astroswitches#rocket_switch)ロケットスイッチ$(/l)を所持している状態で$(l:fourze/items/astroswitches#clear_drill_switch)クリアードリルスイッチ$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーフォーゼ",
+			"text": "登場作品:$(li)仮面ライダーフォーゼ 友情のロケットドリルステイツ (2012年OV発売)$(br2)$(l:fourze/devices/fourze_driver)フォーゼドライバー$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇$(li)採掘速度上昇 III$(li)跳躍力上昇 II$(li)ブースト II"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "launcherstates",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:fourze_driver\",components:{custom_data:{slot_tex1:\"kamenridercraft:circle_astroswitch\",slot_tex2:\"kamenridercraft:super_launcher_switch\",slot_tex3:\"kamenridercraft:triangle_astroswitch\",slot_tex4:\"kamenridercraft:square_astroswitch\",slot_tex5:\"kamenridercraft:fourze_launcherstates\"}},Count:1b},{id:\"kamenridercraft:fourze_legs\",Count:1b},{id:\"kamenridercraft:fourze_troso\",Count:1b},{id:\"kamenridercraft:fourze_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ランチャーステイツ",
+			"text": "$(l:fourze/items/astroswitches#super_launcher_switch)ランチャースイッチスーパーツー$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーフォーゼ",
+			"text": "登場作品:$(li)小説 仮面ライダーフォーゼ ～天・高・卒・業～ (2014年小説刊行)$(br2)$(l:fourze/devices/fourze_driver)フォーゼドライバー$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇$(li)跳躍力上昇 II$(li)キャノン VII"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "meteor_fusionstates",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:fourze_driver\",components:{custom_data:{slot_tex1:\"kamenridercraft:circle_astroswitch\",slot_tex2:\"kamenridercraft:cross_astroswitch\",slot_tex3:\"kamenridercraft:triangle_astroswitch\",slot_tex4:\"kamenridercraft:fusion_switch_og\",slot_tex5:\"kamenridercraft:fourze_meteor_fusionstates\"}},Count:1b},{id:\"kamenridercraft:fourze_legs\",Count:1b},{id:\"kamenridercraft:fourze_troso\",Count:1b},{id:\"kamenridercraft:fourze_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "メテオフュージョンステイツ",
+			"text": "$(l:fourze/items/astroswitches#fusion_switch)フュージョンスイッチ$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーフォーゼ",
+			"text": "登場作品:$(li)仮面ライダーフォーゼ THE MOVIE みんなで宇宙キターッ! (2012年劇場公開)$(br2)$(l:fourze/devices/fourze_driver)フォーゼドライバー$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)スラッシュ III$(li)移動速度上昇$(li)コズミックエナジー$(li)耐性 III$(li)跳躍力上昇 II$(li)火炎耐性$(li)攻撃力上昇 IV"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "meteor_nadeshiko_fusionstates",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:fourze_driver\",components:{custom_data:{slot_tex1:\"kamenridercraft:circle_astroswitch\",slot_tex2:\"kamenridercraft:cross_astroswitch\",slot_tex3:\"kamenridercraft:triangle_astroswitch\",slot_tex4:\"kamenridercraft:fusion_switch\",slot_tex5:\"kamenridercraft:fourze_meteor_nadeshiko_fusionstates\"}},Count:1b},{id:\"kamenridercraft:fourze_legs\",Count:1b},{id:\"kamenridercraft:fourze_troso\",Count:1b},{id:\"kamenridercraft:fourze_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "メテオなでしこフュージョンステイツ",
+			"text": "$(l:fourze/items/astroswitches#meteor_switch)メテオスイッチ$(/l)と$(l:fourze/items/astroswitches#nadeshiko_switch)なでしこスイッチ$(/l)を所持している状態で$(l:fourze/items/astroswitches#fusion_switch)フュージョンスイッチ$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーフォーゼ",
+			"text": "登場作品:$(li)仮面ライダー×仮面ライダー ウィザード&フォーゼ MOVIE大戦アルティメイタム (2012年劇場公開)$(br2)$(l:fourze/devices/fourze_driver)フォーゼドライバー$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)スラッシュ III$(li)移動速度上昇$(li)コズミックエナジー$(li)耐性 III$(li)跳躍力上昇 II$(li)火炎耐性$(li)攻撃力上昇 IV"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "shin-chan",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:fourze_driver\",components:{custom_data:{slot_tex1:\"kamenridercraft:circle_astroswitch\",slot_tex2:\"kamenridercraft:cross_astroswitch\",slot_tex3:\"kamenridercraft:triangle_astroswitch\",slot_tex4:\"kamenridercraft:square_astroswitch\",slot_tex5:\"kamenridercraft:shin_chan_switch\"}},Count:1b},{id:\"kamenridercraft:fourze_legs\",Count:1b},{id:\"kamenridercraft:fourze_troso\",Count:1b},{id:\"kamenridercraft:fourze_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ベースステイツ(しんちゃん)",
+			"text": "$(l:fourze/items/astroswitches#shin_chan_switch)しんちゃんスイッチ$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーフォーゼ",
+			"text": "登場作品:$(li)仮面ライダーフォーゼ×クレヨンしんちゃん (2012年TV放送)$(br2)$(l:fourze/devices/fourze_driver)フォーゼドライバー$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇$(li)フラット$(li)跳躍力上昇 II$(li)ブースト II$(li)ハッピーモード V"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "rocket",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:fourze_driver\",components:{custom_data:{slot_tex1:\"kamenridercraft:rocket_switch\",slot_tex2:\"kamenridercraft:cross_astroswitch\",slot_tex3:\"kamenridercraft:triangle_astroswitch\",slot_tex4:\"kamenridercraft:square_astroswitch\",slot_tex5:\"kamenridercraft:fourze_basestates\"}},Count:1b},{id:\"kamenridercraft:fourze_legs\",Count:1b},{id:\"kamenridercraft:fourze_troso\",Count:1b},{id:\"kamenridercraft:fourze_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ロケットモジュール",
+			"text": "$(l:fourze/items/astroswitches#rocket_switch)No.1 ロケットスイッチ$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーフォーゼ",
+			"text": "登場作品:$(li)仮面ライダーフォーゼ (2011年TV放送)$(br2)$(l:fourze/devices/fourze_driver)フォーゼドライバー$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)ステイツのステータス効果+以下のステータス効果が付与されます。$(li)ブースト"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "launcher",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:fourze_driver\",components:{custom_data:{slot_tex1:\"kamenridercraft:circle_astroswitch\",slot_tex2:\"kamenridercraft:launcher_switch\",slot_tex3:\"kamenridercraft:triangle_astroswitch\",slot_tex4:\"kamenridercraft:square_astroswitch\",slot_tex5:\"kamenridercraft:fourze_basestates\"}},Count:1b},{id:\"kamenridercraft:fourze_legs\",Count:1b},{id:\"kamenridercraft:fourze_troso\",Count:1b},{id:\"kamenridercraft:fourze_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ランチャーモジュール",
+			"text": "$(l:fourze/items/astroswitches#launcher_switch)No.2 ランチャースイッチ$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーフォーゼ",
+			"text": "登場作品:$(li)仮面ライダーフォーゼ (2011年TV放送)$(br2)$(l:fourze/devices/fourze_driver)フォーゼドライバー$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)ステイツのステータス効果+以下のステータス効果が付与されます。$(li)キャノン"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "drill",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:fourze_driver\",components:{custom_data:{slot_tex1:\"kamenridercraft:circle_astroswitch\",slot_tex2:\"kamenridercraft:cross_astroswitch\",slot_tex3:\"kamenridercraft:drill_switch\",slot_tex4:\"kamenridercraft:square_astroswitch\",slot_tex5:\"kamenridercraft:fourze_basestates\"}},Count:1b},{id:\"kamenridercraft:fourze_legs\",Count:1b},{id:\"kamenridercraft:fourze_troso\",Count:1b},{id:\"kamenridercraft:fourze_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ドリルモジュール",
+			"text": "$(l:fourze/items/astroswitches#drill_switch)No.3 ドリルスイッチ$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーフォーゼ",
+			"text": "登場作品:$(li)仮面ライダーフォーゼ (2011年TV放送)$(br2)$(l:fourze/devices/fourze_driver)フォーゼドライバー$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)ステイツのステータス効果+以下のステータス効果が付与されます。$(li)ドリル"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "radar",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:fourze_driver\",components:{custom_data:{slot_tex1:\"kamenridercraft:circle_astroswitch\",slot_tex2:\"kamenridercraft:cross_astroswitch\",slot_tex3:\"kamenridercraft:triangle_astroswitch\",slot_tex4:\"kamenridercraft:radar_switch\",slot_tex5:\"kamenridercraft:fourze_basestates\"}},Count:1b},{id:\"kamenridercraft:fourze_legs\",Count:1b},{id:\"kamenridercraft:fourze_troso\",Count:1b},{id:\"kamenridercraft:fourze_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "レーダーモジュール",
+			"text": "$(l:fourze/items/astroswitches#radar_switch)No.4 レーダースイッチ$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーフォーゼ",
+			"text": "登場作品:$(li)仮面ライダーフォーゼ (2011年TV放送)$(br2)$(l:fourze/devices/fourze_driver)フォーゼドライバー$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)ステイツのステータス効果+以下のステータス効果が付与されます。$(li)レーダー"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "magichand",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:fourze_driver\",components:{custom_data:{slot_tex1:\"kamenridercraft:magic_hand_switch\",slot_tex2:\"kamenridercraft:cross_astroswitch\",slot_tex3:\"kamenridercraft:triangle_astroswitch\",slot_tex4:\"kamenridercraft:square_astroswitch\",slot_tex5:\"kamenridercraft:fourze_basestates\"}},Count:1b},{id:\"kamenridercraft:fourze_legs\",Count:1b},{id:\"kamenridercraft:fourze_troso\",Count:1b},{id:\"kamenridercraft:fourze_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "マジックハンドモジュール",
+			"text": "$(l:fourze/items/astroswitches#magic_hand_switch)No.5 マジックハンドスイッチ$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーフォーゼ",
+			"text": "登場作品:$(li)仮面ライダーフォーゼ (2011年TV放送)$(br2)$(l:fourze/devices/fourze_driver)フォーゼドライバー$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)ステイツのステータス効果+以下のステータス効果が付与されます。$(li)長腕 III"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "camera",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:fourze_driver\",components:{custom_data:{slot_tex1:\"kamenridercraft:circle_astroswitch\",slot_tex2:\"kamenridercraft:cross_astroswitch\",slot_tex3:\"kamenridercraft:triangle_astroswitch\",slot_tex4:\"kamenridercraft:camera_switch\",slot_tex5:\"kamenridercraft:fourze_basestates\"}},Count:1b},{id:\"kamenridercraft:fourze_legs\",Count:1b},{id:\"kamenridercraft:fourze_troso\",Count:1b},{id:\"kamenridercraft:fourze_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "カメラモジュール",
+			"text": "$(l:fourze/items/astroswitches#camera_switch)No.6 カメラスイッチ$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーフォーゼ",
+			"text": "登場作品:$(li)仮面ライダーフォーゼ (2011年TV放送)$(br2)$(l:fourze/devices/fourze_driver)フォーゼドライバー$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)ステイツのステータス効果+以下のステータス効果が付与されます。$(li)暗視"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "parachute",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:fourze_driver\",components:{custom_data:{slot_tex1:\"kamenridercraft:circle_astroswitch\",slot_tex2:\"kamenridercraft:cross_astroswitch\",slot_tex3:\"kamenridercraft:triangle_astroswitch\",slot_tex4:\"kamenridercraft:parachute_switch\",slot_tex5:\"kamenridercraft:fourze_basestates\"}},Count:1b},{id:\"kamenridercraft:fourze_legs\",Count:1b},{id:\"kamenridercraft:fourze_troso\",Count:1b},{id:\"kamenridercraft:fourze_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "パラシュートモジュール",
+			"text": "$(l:fourze/items/astroswitches#parachute_switch)No.7 パラシュートスイッチ$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーフォーゼ",
+			"text": "登場作品:$(li)仮面ライダーフォーゼ (2011年TV放送)$(br2)$(l:fourze/devices/fourze_driver)フォーゼドライバー$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)ステイツのステータス効果+以下のステータス効果が付与されます。$(li)落下速度低下 VII"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "chainsaw",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:fourze_driver\",components:{custom_data:{slot_tex1:\"kamenridercraft:circle_astroswitch\",slot_tex2:\"kamenridercraft:chainsaw_switch\",slot_tex3:\"kamenridercraft:triangle_astroswitch\",slot_tex4:\"kamenridercraft:square_astroswitch\",slot_tex5:\"kamenridercraft:fourze_basestates\"}},Count:1b},{id:\"kamenridercraft:fourze_legs\",Count:1b},{id:\"kamenridercraft:fourze_troso\",Count:1b},{id:\"kamenridercraft:fourze_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "チェーンソーモジュール",
+			"text": "$(l:fourze/items/astroswitches#chainsaw_switch)No.8 チェーンソースイッチ$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーフォーゼ",
+			"text": "登場作品:$(li)仮面ライダーフォーゼ (2011年TV放送)$(br2)$(l:fourze/devices/fourze_driver)フォーゼドライバー$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)ステイツのステータス効果+以下のステータス効果が付与されます。$(li)攻撃力上昇 II"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "hopping",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:fourze_driver\",components:{custom_data:{slot_tex1:\"kamenridercraft:circle_astroswitch\",slot_tex2:\"kamenridercraft:cross_astroswitch\",slot_tex3:\"kamenridercraft:hopping_switch\",slot_tex4:\"kamenridercraft:square_astroswitch\",slot_tex5:\"kamenridercraft:fourze_basestates\"}},Count:1b},{id:\"kamenridercraft:fourze_legs\",Count:1b},{id:\"kamenridercraft:fourze_troso\",Count:1b},{id:\"kamenridercraft:fourze_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ホッピングモジュール",
+			"text": "$(l:fourze/items/astroswitches#hopping_switch)No.9 ホッピングスイッチ$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーフォーゼ",
+			"text": "登場作品:$(li)仮面ライダーフォーゼ (2011年TV放送)$(br2)$(l:fourze/devices/fourze_driver)フォーゼドライバー$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)ステイツのステータス効果+以下のステータス効果が付与されます。$(li)跳躍力上昇 VI"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "scissors",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:fourze_driver\",components:{custom_data:{slot_tex1:\"kamenridercraft:circle_astroswitch\",slot_tex2:\"kamenridercraft:cross_astroswitch\",slot_tex3:\"kamenridercraft:triangle_astroswitch\",slot_tex4:\"kamenridercraft:scissors_switch\",slot_tex5:\"kamenridercraft:fourze_basestates\"}},Count:1b},{id:\"kamenridercraft:fourze_legs\",Count:1b},{id:\"kamenridercraft:fourze_troso\",Count:1b},{id:\"kamenridercraft:fourze_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "シザースモジュール",
+			"text": "$(l:fourze/items/astroswitches#scissors_switch)No.11 シザーススイッチ$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーフォーゼ",
+			"text": "登場作品:$(li)仮面ライダーフォーゼ (2011年TV放送)$(br2)$(l:fourze/devices/fourze_driver)フォーゼドライバー$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)ステイツのステータス効果+以下のステータス効果が付与されます。$(li)スラッシュ$(li)攻撃力上昇 (武器装備時)"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "beat",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:fourze_driver\",components:{custom_data:{slot_tex1:\"kamenridercraft:circle_astroswitch\",slot_tex2:\"kamenridercraft:beat_switch\",slot_tex3:\"kamenridercraft:triangle_astroswitch\",slot_tex4:\"kamenridercraft:square_astroswitch\",slot_tex5:\"kamenridercraft:fourze_basestates\"}},Count:1b},{id:\"kamenridercraft:fourze_legs\",Count:1b},{id:\"kamenridercraft:fourze_troso\",Count:1b},{id:\"kamenridercraft:fourze_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ビートモジュール",
+			"text": "$(l:fourze/items/astroswitches#beat_switch)No.12 ビートスイッチ$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーフォーゼ",
+			"text": "登場作品:$(li)仮面ライダーフォーゼ (2011年TV放送)$(br2)$(l:fourze/devices/fourze_driver)フォーゼドライバー$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)ステイツのステータス効果+以下のステータス効果が付与されます。$(li)Note"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "chain_array",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:fourze_driver\",components:{custom_data:{slot_tex1:\"kamenridercraft:chain_array_switch\",slot_tex2:\"kamenridercraft:cross_astroswitch\",slot_tex3:\"kamenridercraft:triangle_astroswitch\",slot_tex4:\"kamenridercraft:square_astroswitch\",slot_tex5:\"kamenridercraft:fourze_basestates\"}},Count:1b},{id:\"kamenridercraft:fourze_legs\",Count:1b},{id:\"kamenridercraft:fourze_troso\",Count:1b},{id:\"kamenridercraft:fourze_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "チェーンアレイモジュール",
+			"text": "$(l:fourze/items/astroswitches#chain_array_switch)No.13 チェーンアレイスイッチ$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーフォーゼ",
+			"text": "登場作品:$(li)仮面ライダーフォーゼ (2011年TV放送)$(br2)$(l:fourze/devices/fourze_driver)フォーゼドライバー$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)ステイツのステータス効果+以下のステータス効果が付与されます。$(li)パンチ VI$(li)攻撃力上昇 IX (素手状態のみ)"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "smoke",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:fourze_driver\",components:{custom_data:{slot_tex1:\"kamenridercraft:smoke_switch\",slot_tex2:\"kamenridercraft:cross_astroswitch\",slot_tex3:\"kamenridercraft:triangle_astroswitch\",slot_tex4:\"kamenridercraft:square_astroswitch\",slot_tex5:\"kamenridercraft:fourze_basestates\"}},Count:1b},{id:\"kamenridercraft:fourze_legs\",Count:1b},{id:\"kamenridercraft:fourze_troso\",Count:1b},{id:\"kamenridercraft:fourze_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "スモークモジュール",
+			"text": "$(l:fourze/items/astroswitches#smoke_switch)No.14 スモークスイッチ$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーフォーゼ",
+			"text": "登場作品:$(li)仮面ライダーフォーゼ (2011年TV放送)$(br2)$(l:fourze/devices/fourze_driver)フォーゼドライバー$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)ステイツのステータス効果+以下のステータス効果が付与されます。$(li)スモーク"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "spike",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:fourze_driver\",components:{custom_data:{slot_tex1:\"kamenridercraft:circle_astroswitch\",slot_tex2:\"kamenridercraft:cross_astroswitch\",slot_tex3:\"kamenridercraft:spike_switch\",slot_tex4:\"kamenridercraft:square_astroswitch\",slot_tex5:\"kamenridercraft:fourze_basestates\"}},Count:1b},{id:\"kamenridercraft:fourze_legs\",Count:1b},{id:\"kamenridercraft:fourze_troso\",Count:1b},{id:\"kamenridercraft:fourze_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "スパイクモジュール",
+			"text": "$(l:fourze/items/astroswitches#spike_switch)No.15 スパイクスイッチ$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーフォーゼ",
+			"text": "登場作品:$(li)仮面ライダーフォーゼ (2011年TV放送)$(br2)$(l:fourze/devices/fourze_driver)フォーゼドライバー$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)ステイツのステータス効果+以下のステータス効果が付与されます。$(li)ミラー"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "winch",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:fourze_driver\",components:{custom_data:{slot_tex1:\"kamenridercraft:circle_astroswitch\",slot_tex2:\"kamenridercraft:cross_astroswitch\",slot_tex3:\"kamenridercraft:triangle_astroswitch\",slot_tex4:\"kamenridercraft:winch_switch\",slot_tex5:\"kamenridercraft:fourze_basestates\"}},Count:1b},{id:\"kamenridercraft:fourze_legs\",Count:1b},{id:\"kamenridercraft:fourze_troso\",Count:1b},{id:\"kamenridercraft:fourze_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ウィンチモジュール",
+			"text": "$(l:fourze/items/astroswitches#winch_switch)No.16 ウィンチスイッチ$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーフォーゼ",
+			"text": "登場作品:$(li)仮面ライダーフォーゼ (2011年TV放送)$(br2)$(l:fourze/devices/fourze_driver)フォーゼドライバー$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)ステイツのステータス効果+以下のステータス効果が付与されます。$(li)長腕 IV"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "flash",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:fourze_driver\",components:{custom_data:{slot_tex1:\"kamenridercraft:flash_switch\",slot_tex2:\"kamenridercraft:cross_astroswitch\",slot_tex3:\"kamenridercraft:triangle_astroswitch\",slot_tex4:\"kamenridercraft:square_astroswitch\",slot_tex5:\"kamenridercraft:fourze_basestates\"}},Count:1b},{id:\"kamenridercraft:fourze_legs\",Count:1b},{id:\"kamenridercraft:fourze_troso\",Count:1b},{id:\"kamenridercraft:fourze_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "フラッシュモジュール",
+			"text": "$(l:fourze/items/astroswitches#flash_switch)No.17 フラッシュスイッチ$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーフォーゼ",
+			"text": "登場作品:$(li)仮面ライダーフォーゼ (2011年TV放送)$(br2)$(l:fourze/devices/fourze_driver)フォーゼドライバー$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)ステイツのステータス効果+以下のステータス効果が付与されます。$(li)暗視"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "shield",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:fourze_driver\",components:{custom_data:{slot_tex1:\"kamenridercraft:circle_astroswitch\",slot_tex2:\"kamenridercraft:cross_astroswitch\",slot_tex3:\"kamenridercraft:triangle_astroswitch\",slot_tex4:\"kamenridercraft:shield_switch\",slot_tex5:\"kamenridercraft:fourze_basestates\"}},Count:1b},{id:\"kamenridercraft:fourze_legs\",Count:1b},{id:\"kamenridercraft:fourze_troso\",Count:1b},{id:\"kamenridercraft:fourze_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "シールドモジュール",
+			"text": "$(l:fourze/items/astroswitches#shield_switch)No.18 シールドスイッチ$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーフォーゼ",
+			"text": "登場作品:$(li)仮面ライダーフォーゼ (2011年TV放送)$(br2)$(l:fourze/devices/fourze_driver)フォーゼドライバー$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)ステイツのステータス効果+以下のステータス効果が付与されます。$(li)耐性 IV"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "gatling",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:fourze_driver\",components:{custom_data:{slot_tex1:\"kamenridercraft:circle_astroswitch\",slot_tex2:\"kamenridercraft:cross_astroswitch\",slot_tex3:\"kamenridercraft:gatling_switch\",slot_tex4:\"kamenridercraft:square_astroswitch\",slot_tex5:\"kamenridercraft:fourze_basestates\"}},Count:1b},{id:\"kamenridercraft:fourze_legs\",Count:1b},{id:\"kamenridercraft:fourze_troso\",Count:1b},{id:\"kamenridercraft:fourze_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ガトリングモジュール",
+			"text": "$(l:fourze/items/astroswitches#gatling_switch)No.19 ガトリングスイッチ$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーフォーゼ",
+			"text": "登場作品:$(li)仮面ライダーフォーゼ (2011年TV放送)$(br2)$(l:fourze/devices/fourze_driver)フォーゼドライバー$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)ステイツのステータス効果+以下のステータス効果が付与されます。$(li)ガトリング"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "stealth",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:fourze_driver\",components:{custom_data:{slot_tex1:\"kamenridercraft:circle_astroswitch\",slot_tex2:\"kamenridercraft:stealth_switch\",slot_tex3:\"kamenridercraft:triangle_astroswitch\",slot_tex4:\"kamenridercraft:square_astroswitch\",slot_tex5:\"kamenridercraft:fourze_basestates\"}},Count:1b},{id:\"kamenridercraft:fourze_legs\",Count:1b},{id:\"kamenridercraft:fourze_troso\",Count:1b},{id:\"kamenridercraft:fourze_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ステルスモジュール",
+			"text": "$(l:fourze/items/astroswitches#stealth_switch)No.21 ステルススイッチ$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーフォーゼ",
+			"text": "登場作品:$(li)仮面ライダーフォーゼ (2011年TV放送)$(br2)$(l:fourze/devices/fourze_driver)フォーゼドライバー$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)ステイツのステータス効果+以下のステータス効果が付与されます。$(li)ステルス"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "hammer",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:fourze_driver\",components:{custom_data:{slot_tex1:\"kamenridercraft:circle_astroswitch\",slot_tex2:\"kamenridercraft:cross_astroswitch\",slot_tex3:\"kamenridercraft:triangle_astroswitch\",slot_tex4:\"kamenridercraft:hammer_switch\",slot_tex5:\"kamenridercraft:fourze_basestates\"}},Count:1b},{id:\"kamenridercraft:fourze_legs\",Count:1b},{id:\"kamenridercraft:fourze_troso\",Count:1b},{id:\"kamenridercraft:fourze_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ハンマーモジュール",
+			"text": "$(l:fourze/items/astroswitches#hammer_switch)No.22 ハンマースイッチ$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーフォーゼ",
+			"text": "登場作品:$(li)仮面ライダーフォーゼ (2011年TV放送)$(br2)$(l:fourze/devices/fourze_driver)フォーゼドライバー$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)ステイツのステータス効果+以下のステータス効果が付与されます。$(li)スラッシュ$(li)攻撃力上昇 (武器装備時)"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "water",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:fourze_driver\",components:{custom_data:{slot_tex1:\"kamenridercraft:circle_astroswitch\",slot_tex2:\"kamenridercraft:cross_astroswitch\",slot_tex3:\"kamenridercraft:water_switch\",slot_tex4:\"kamenridercraft:square_astroswitch\",slot_tex5:\"kamenridercraft:fourze_basestates\"}},Count:1b},{id:\"kamenridercraft:fourze_legs\",Count:1b},{id:\"kamenridercraft:fourze_troso\",Count:1b},{id:\"kamenridercraft:fourze_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ウォーターモジュール",
+			"text": "$(l:fourze/items/astroswitches#water_switch)No.23 ウォータースイッチ$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーフォーゼ",
+			"text": "登場作品:$(li)仮面ライダーフォーゼ (2011年TV放送)$(br2)$(l:fourze/devices/fourze_driver)フォーゼドライバー$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)ステイツのステータス効果+以下のステータス効果が付与されます。$(li)水中呼吸"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "medical",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:fourze_driver\",components:{custom_data:{slot_tex1:\"kamenridercraft:circle_astroswitch\",slot_tex2:\"kamenridercraft:cross_astroswitch\",slot_tex3:\"kamenridercraft:triangle_astroswitch\",slot_tex4:\"kamenridercraft:medical_switch\",slot_tex5:\"kamenridercraft:fourze_basestates\"}},Count:1b},{id:\"kamenridercraft:fourze_legs\",Count:1b},{id:\"kamenridercraft:fourze_troso\",Count:1b},{id:\"kamenridercraft:fourze_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "メディカルモジュール",
+			"text": "$(l:fourze/items/astroswitches#medical_switch)No.24 メディカルスイッチ$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーフォーゼ",
+			"text": "登場作品:$(li)仮面ライダーフォーゼ (2011年TV放送)$(br2)$(l:fourze/devices/fourze_driver)フォーゼドライバー$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)ステイツのステータス効果+以下のステータス効果が付与されます。$(li)アンチ毒"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "pen",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:fourze_driver\",components:{custom_data:{slot_tex1:\"kamenridercraft:circle_astroswitch\",slot_tex2:\"kamenridercraft:pen_switch\",slot_tex3:\"kamenridercraft:triangle_astroswitch\",slot_tex4:\"kamenridercraft:square_astroswitch\",slot_tex5:\"kamenridercraft:fourze_basestates\"}},Count:1b},{id:\"kamenridercraft:fourze_legs\",Count:1b},{id:\"kamenridercraft:fourze_troso\",Count:1b},{id:\"kamenridercraft:fourze_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ペンモジュール",
+			"text": "$(l:fourze/items/astroswitches#pen_switch)No.25 ペンスイッチ$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーフォーゼ",
+			"text": "登場作品:$(li)仮面ライダーフォーゼ (2011年TV放送)$(br2)$(l:fourze/devices/fourze_driver)フォーゼドライバー$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)ステイツのステータス効果+以下のステータス効果が付与されます。$(li)水中呼吸"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "wheel",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:fourze_driver\",components:{custom_data:{slot_tex1:\"kamenridercraft:circle_astroswitch\",slot_tex2:\"kamenridercraft:cross_astroswitch\",slot_tex3:\"kamenridercraft:wheel_switch\",slot_tex4:\"kamenridercraft:square_astroswitch\",slot_tex5:\"kamenridercraft:fourze_basestates\"}},Count:1b},{id:\"kamenridercraft:fourze_legs\",Count:1b},{id:\"kamenridercraft:fourze_troso\",Count:1b},{id:\"kamenridercraft:fourze_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ホイールモジュール",
+			"text": "$(l:fourze/items/astroswitches#wheel_switch)No.26 ホイールスイッチ$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーフォーゼ",
+			"text": "登場作品:$(li)仮面ライダーフォーゼ (2011年TV放送)$(br2)$(l:fourze/devices/fourze_driver)フォーゼドライバー$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)ステイツのステータス効果+以下のステータス効果が付与されます。$(li)移動速度上昇 IV"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "screw",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:fourze_driver\",components:{custom_data:{slot_tex1:\"kamenridercraft:circle_astroswitch\",slot_tex2:\"kamenridercraft:cross_astroswitch\",slot_tex3:\"kamenridercraft:screw_switch\",slot_tex4:\"kamenridercraft:square_astroswitch\",slot_tex5:\"kamenridercraft:fourze_basestates\"}},Count:1b},{id:\"kamenridercraft:fourze_legs\",Count:1b},{id:\"kamenridercraft:fourze_troso\",Count:1b},{id:\"kamenridercraft:fourze_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "スクリューモジュール",
+			"text": "$(l:fourze/items/astroswitches#screw_switch)No.27 スクリュースイッチ$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーフォーゼ",
+			"text": "登場作品:$(li)仮面ライダーフォーゼ (2011年TV放送)$(br2)$(l:fourze/devices/fourze_driver)フォーゼドライバー$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)ステイツのステータス効果+以下のステータス効果が付与されます。$(li)泳ぎ速度上昇"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "hand",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:fourze_driver\",components:{custom_data:{slot_tex1:\"kamenridercraft:circle_astroswitch\",slot_tex2:\"kamenridercraft:hand_switch\",slot_tex3:\"kamenridercraft:triangle_astroswitch\",slot_tex4:\"kamenridercraft:square_astroswitch\",slot_tex5:\"kamenridercraft:fourze_basestates\"}},Count:1b},{id:\"kamenridercraft:fourze_legs\",Count:1b},{id:\"kamenridercraft:fourze_troso\",Count:1b},{id:\"kamenridercraft:fourze_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ハンドモジュール",
+			"text": "$(l:fourze/items/astroswitches#hand_switch)No.28 ハンドスイッチ$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーフォーゼ",
+			"text": "登場作品:$(li)仮面ライダーフォーゼ (2011年TV放送)$(br2)$(l:fourze/devices/fourze_driver)フォーゼドライバー$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)ステイツのステータス効果+以下のステータス効果が付与されます。$(li)長腕 VI"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "scoop",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:fourze_driver\",components:{custom_data:{slot_tex1:\"kamenridercraft:scoop_switch\",slot_tex2:\"kamenridercraft:cross_astroswitch\",slot_tex3:\"kamenridercraft:triangle_astroswitch\",slot_tex4:\"kamenridercraft:square_astroswitch\",slot_tex5:\"kamenridercraft:fourze_basestates\"}},Count:1b},{id:\"kamenridercraft:fourze_legs\",Count:1b},{id:\"kamenridercraft:fourze_troso\",Count:1b},{id:\"kamenridercraft:fourze_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "スコップモジュール",
+			"text": "$(l:fourze/items/astroswitches#scoop_switch)No.29 スコップスイッチ$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーフォーゼ",
+			"text": "登場作品:$(li)仮面ライダーフォーゼ (2011年TV放送)$(br2)$(l:fourze/devices/fourze_driver)フォーゼドライバー$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)ステイツのステータス効果+以下のステータス効果が付与されます。$(li)採掘速度上昇 V"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "n_magnet",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:fourze_driver\",components:{custom_data:{slot_tex1:\"kamenridercraft:magnet_switch_n\",slot_tex2:\"kamenridercraft:cross_astroswitch\",slot_tex3:\"kamenridercraft:triangle_astroswitch\",slot_tex4:\"kamenridercraft:square_astroswitch\",slot_tex5:\"kamenridercraft:fourze_basestates\"}},Count:1b},{id:\"kamenridercraft:fourze_legs\",Count:1b},{id:\"kamenridercraft:fourze_troso\",Count:1b},{id:\"kamenridercraft:fourze_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "Nマグネットモジュール",
+			"text": "$(l:fourze/items/astroswitches#magnet_switch_n)No.30 Nマグネットスイッチ$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーフォーゼ",
+			"text": "登場作品:$(li)仮面ライダーフォーゼ (2011年TV放送)$(br2)$(l:fourze/devices/fourze_driver)フォーゼドライバー$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)ステイツのステータス効果+以下のステータス効果が付与されます。$(li)プル III"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "s_magnet",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:fourze_driver\",components:{custom_data:{slot_tex1:\"kamenridercraft:circle_astroswitch\",slot_tex2:\"kamenridercraft:cross_astroswitch\",slot_tex3:\"kamenridercraft:triangle_astroswitch\",slot_tex4:\"kamenridercraft:magnet_switch_s\",slot_tex5:\"kamenridercraft:fourze_basestates\"}},Count:1b},{id:\"kamenridercraft:fourze_legs\",Count:1b},{id:\"kamenridercraft:fourze_troso\",Count:1b},{id:\"kamenridercraft:fourze_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "Sマグネットモジュール",
+			"text": "$(l:fourze/items/astroswitches#magnet_switch_s)No.31 Sマグネットスイッチ$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーフォーゼ",
+			"text": "登場作品:$(li)仮面ライダーフォーゼ (2011年TV放送)$(br2)$(l:fourze/devices/fourze_driver)フォーゼドライバー$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)ステイツのステータス効果+以下のステータス効果が付与されます。$(li)プッシュ III"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "freeze",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:fourze_driver\",components:{custom_data:{slot_tex1:\"kamenridercraft:circle_astroswitch\",slot_tex2:\"kamenridercraft:freeze_switch\",slot_tex3:\"kamenridercraft:triangle_astroswitch\",slot_tex4:\"kamenridercraft:square_astroswitch\",slot_tex5:\"kamenridercraft:fourze_basestates\"}},Count:1b},{id:\"kamenridercraft:fourze_legs\",Count:1b},{id:\"kamenridercraft:fourze_troso\",Count:1b},{id:\"kamenridercraft:fourze_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "フリーズモジュール",
+			"text": "$(l:fourze/items/astroswitches#freeze_switch)No.32 フリーズスイッチ$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーフォーゼ",
+			"text": "登場作品:$(li)仮面ライダーフォーゼ (2011年TV放送)$(br2)$(l:fourze/devices/fourze_driver)フォーゼドライバー$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)ステイツのステータス効果+以下のステータス効果が付与されます。$(li)ブリザード"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "claw",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:fourze_driver\",components:{custom_data:{slot_tex1:\"kamenridercraft:claw_switch\",slot_tex2:\"kamenridercraft:cross_astroswitch\",slot_tex3:\"kamenridercraft:triangle_astroswitch\",slot_tex4:\"kamenridercraft:square_astroswitch\",slot_tex5:\"kamenridercraft:fourze_basestates\"}},Count:1b},{id:\"kamenridercraft:fourze_legs\",Count:1b},{id:\"kamenridercraft:fourze_troso\",Count:1b},{id:\"kamenridercraft:fourze_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "クローモジュール",
+			"text": "$(l:fourze/items/astroswitches#claw_switch)No.33 クロースイッチ$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーフォーゼ",
+			"text": "登場作品:$(li)仮面ライダーフォーゼ (2011年TV放送)$(br2)$(l:fourze/devices/fourze_driver)フォーゼドライバー$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)ステイツのステータス効果+以下のステータス効果が付与されます。$(li)パンチ V$(li)攻撃力上昇 VIII (素手状態のみ)"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "board",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:fourze_driver\",components:{custom_data:{slot_tex1:\"kamenridercraft:circle_astroswitch\",slot_tex2:\"kamenridercraft:cross_astroswitch\",slot_tex3:\"kamenridercraft:board_switch\",slot_tex4:\"kamenridercraft:square_astroswitch\",slot_tex5:\"kamenridercraft:fourze_basestates\"}},Count:1b},{id:\"kamenridercraft:fourze_legs\",Count:1b},{id:\"kamenridercraft:fourze_troso\",Count:1b},{id:\"kamenridercraft:fourze_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ボードモジュール",
+			"text": "$(l:fourze/items/astroswitches#board_switch)No.34 ボードスイッチ$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーフォーゼ",
+			"text": "登場作品:$(li)仮面ライダーフォーゼ (2011年TV放送)$(br2)$(l:fourze/devices/fourze_driver)フォーゼドライバー$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)ステイツのステータス効果+以下のステータス効果が付与されます。$(li)移動速度上昇"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "giantfoot",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:fourze_driver\",components:{custom_data:{slot_tex1:\"kamenridercraft:circle_astroswitch\",slot_tex2:\"kamenridercraft:giantfoot_switch\",slot_tex3:\"kamenridercraft:triangle_astroswitch\",slot_tex4:\"kamenridercraft:square_astroswitch\",slot_tex5:\"kamenridercraft:fourze_basestates\"}},Count:1b},{id:\"kamenridercraft:fourze_legs\",Count:1b},{id:\"kamenridercraft:fourze_troso\",Count:1b},{id:\"kamenridercraft:fourze_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ジャイアントフットモジュール",
+			"text": "$(l:fourze/items/astroswitches#giantfoot_switch)No.35 ジャイアントフットスイッチ$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーフォーゼ",
+			"text": "登場作品:$(li)仮面ライダーフォーゼ (2011年TV放送)$(br2)$(l:fourze/devices/fourze_driver)フォーゼドライバー$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)ステイツのステータス効果+以下のステータス効果が付与されます。$(li)ステップ"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "aero",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:fourze_driver\",components:{custom_data:{slot_tex1:\"kamenridercraft:circle_astroswitch\",slot_tex2:\"kamenridercraft:cross_astroswitch\",slot_tex3:\"kamenridercraft:aero_switch\",slot_tex4:\"kamenridercraft:square_astroswitch\",slot_tex5:\"kamenridercraft:fourze_basestates\"}},Count:1b},{id:\"kamenridercraft:fourze_legs\",Count:1b},{id:\"kamenridercraft:fourze_troso\",Count:1b},{id:\"kamenridercraft:fourze_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "エアロモジュール",
+			"text": "$(l:fourze/items/astroswitches#aero_switch)No.36 エアロスイッチ$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーフォーゼ",
+			"text": "登場作品:$(li)仮面ライダーフォーゼ (2011年TV放送)$(br2)$(l:fourze/devices/fourze_driver)フォーゼドライバー$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)ステイツのステータス効果+以下のステータス効果が付与されます。$(li)跳躍力上昇 VI"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "gyro",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:fourze_driver\",components:{custom_data:{slot_tex1:\"kamenridercraft:circle_astroswitch\",slot_tex2:\"kamenridercraft:cross_astroswitch\",slot_tex3:\"kamenridercraft:triangle_astroswitch\",slot_tex4:\"kamenridercraft:gyro_switch\",slot_tex5:\"kamenridercraft:fourze_basestates\"}},Count:1b},{id:\"kamenridercraft:fourze_legs\",Count:1b},{id:\"kamenridercraft:fourze_troso\",Count:1b},{id:\"kamenridercraft:fourze_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ジャイロモジュール",
+			"text": "$(l:fourze/items/astroswitches#gyro_switch)No.37 ジャイロスイッチ$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーフォーゼ",
+			"text": "登場作品:$(li)仮面ライダーフォーゼ (2011年TV放送)$(br2)$(l:fourze/devices/fourze_driver)フォーゼドライバー$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)ステイツのステータス効果+以下のステータス効果が付与されます。$(li)飛行"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "net",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:fourze_driver\",components:{custom_data:{slot_tex1:\"kamenridercraft:circle_astroswitch\",slot_tex2:\"kamenridercraft:net_switch\",slot_tex3:\"kamenridercraft:triangle_astroswitch\",slot_tex4:\"kamenridercraft:square_astroswitch\",slot_tex5:\"kamenridercraft:fourze_basestates\"}},Count:1b},{id:\"kamenridercraft:fourze_legs\",Count:1b},{id:\"kamenridercraft:fourze_troso\",Count:1b},{id:\"kamenridercraft:fourze_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ネットモジュール",
+			"text": "$(l:fourze/items/astroswitches#net_switch)No.38 ネットスイッチ$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーフォーゼ",
+			"text": "登場作品:$(li)仮面ライダーフォーゼ (2011年TV放送)$(br2)$(l:fourze/devices/fourze_driver)フォーゼドライバー$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)ステイツのステータス効果+以下のステータス効果が付与されます。$(li)Fish!"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "stamper",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:fourze_driver\",components:{custom_data:{slot_tex1:\"kamenridercraft:circle_astroswitch\",slot_tex2:\"kamenridercraft:cross_astroswitch\",slot_tex3:\"kamenridercraft:stamper_switch\",slot_tex4:\"kamenridercraft:square_astroswitch\",slot_tex5:\"kamenridercraft:fourze_basestates\"}},Count:1b},{id:\"kamenridercraft:fourze_legs\",Count:1b},{id:\"kamenridercraft:fourze_troso\",Count:1b},{id:\"kamenridercraft:fourze_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "スタンパーモジュール",
+			"text": "$(l:fourze/items/astroswitches#stamper_switch)No.39 スタンパースイッチ$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーフォーゼ",
+			"text": "登場作品:$(li)仮面ライダーフォーゼ (2011年TV放送)$(br2)$(l:fourze/devices/fourze_driver)フォーゼドライバー$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)ステイツのステータス効果+以下のステータス効果が付与されます。$(li)水中呼吸"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "ichigo",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:fourze_driver\",components:{custom_data:{slot_tex1:\"kamenridercraft:circle_astroswitch\",slot_tex2:\"kamenridercraft:rider1_switch\",slot_tex3:\"kamenridercraft:triangle_astroswitch\",slot_tex4:\"kamenridercraft:square_astroswitch\",slot_tex5:\"kamenridercraft:fourze_basestates\"}},Count:1b},{id:\"kamenridercraft:fourze_legs\",Count:1b},{id:\"kamenridercraft:fourze_troso\",Count:1b},{id:\"kamenridercraft:fourze_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "1号モジュール",
+			"text": "$(l:fourze/items/astroswitches#rider1_switch)1号スイッチ$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーフォーゼ",
+			"text": "登場作品:$(li)仮面ライダーバトル ガンバライド (2008年アーケード初登場)$(br2)$(l:fourze/devices/fourze_driver)フォーゼドライバー$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)ステイツのステータス効果+以下のステータス効果が付与されます。$(li)跳躍力上昇 III"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "nigo",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:fourze_driver\",components:{custom_data:{slot_tex1:\"kamenridercraft:circle_astroswitch\",slot_tex2:\"kamenridercraft:cross_astroswitch\",slot_tex3:\"kamenridercraft:triangle_astroswitch\",slot_tex4:\"kamenridercraft:rider2_switch\",slot_tex5:\"kamenridercraft:fourze_basestates\"}},Count:1b},{id:\"kamenridercraft:fourze_legs\",Count:1b},{id:\"kamenridercraft:fourze_troso\",Count:1b},{id:\"kamenridercraft:fourze_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "2号モジュール",
+			"text": "$(l:fourze/items/astroswitches#rider2_switch)2号スイッチ$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーフォーゼ",
+			"text": "登場作品:$(li)仮面ライダーバトル ガンバライド (2008年アーケード初登場)$(br2)$(l:fourze/devices/fourze_driver)フォーゼドライバー$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)ステイツのステータス効果+以下のステータス効果が付与されます。$(li)パンチ IV$(li)攻撃力上昇 VII (素手状態のみ)"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "v3",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:fourze_driver\",components:{custom_data:{slot_tex1:\"kamenridercraft:circle_astroswitch\",slot_tex2:\"kamenridercraft:cross_astroswitch\",slot_tex3:\"kamenridercraft:v3_switch\",slot_tex4:\"kamenridercraft:square_astroswitch\",slot_tex5:\"kamenridercraft:fourze_basestates\"}},Count:1b},{id:\"kamenridercraft:fourze_legs\",Count:1b},{id:\"kamenridercraft:fourze_troso\",Count:1b},{id:\"kamenridercraft:fourze_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "V3モジュール",
+			"text": "$(l:fourze/items/astroswitches#v3_switch)V3スイッチ$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーフォーゼ",
+			"text": "登場作品:$(li)仮面ライダーバトル ガンバライド (2008年アーケード初登場)$(br2)$(l:fourze/devices/fourze_driver)フォーゼドライバー$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)ステイツのステータス効果+以下のステータス効果が付与されます。$(li)移動速度上昇 IV"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "riderman",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:fourze_driver\",components:{custom_data:{slot_tex1:\"kamenridercraft:riderman_switch\",slot_tex2:\"kamenridercraft:cross_astroswitch\",slot_tex3:\"kamenridercraft:triangle_astroswitch\",slot_tex4:\"kamenridercraft:square_astroswitch\",slot_tex5:\"kamenridercraft:fourze_basestates\"}},Count:1b},{id:\"kamenridercraft:fourze_legs\",Count:1b},{id:\"kamenridercraft:fourze_troso\",Count:1b},{id:\"kamenridercraft:fourze_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ライダーマンモジュール",
+			"text": "$(l:fourze/items/astroswitches#riderman_switch)ライダーマンスイッチ$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーフォーゼ",
+			"text": "登場作品:$(li)仮面ライダーバトル ガンバライド (2008年アーケード初登場)$(br2)$(l:fourze/devices/fourze_driver)フォーゼドライバー$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)ステイツのステータス効果+以下のステータス効果が付与されます。$(li)長腕 V"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "x",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:fourze_driver\",components:{custom_data:{slot_tex1:\"kamenridercraft:circle_astroswitch\",slot_tex2:\"kamenridercraft:x_switch\",slot_tex3:\"kamenridercraft:triangle_astroswitch\",slot_tex4:\"kamenridercraft:square_astroswitch\",slot_tex5:\"kamenridercraft:fourze_basestates\"}},Count:1b},{id:\"kamenridercraft:fourze_legs\",Count:1b},{id:\"kamenridercraft:fourze_troso\",Count:1b},{id:\"kamenridercraft:fourze_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "Xモジュール",
+			"text": "$(l:fourze/items/astroswitches#x_switch)Xスイッチ$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーフォーゼ",
+			"text": "登場作品:$(li)仮面ライダーバトル ガンバライド (2008年アーケード初登場)$(br2)$(l:fourze/devices/fourze_driver)フォーゼドライバー$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)ステイツのステータス効果+以下のステータス効果が付与されます。$(li)スラッシュ IV$(li)攻撃力上昇 IV (武器装備時)"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "amazon",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:fourze_driver\",components:{custom_data:{slot_tex1:\"kamenridercraft:circle_astroswitch\",slot_tex2:\"kamenridercraft:cross_astroswitch\",slot_tex3:\"kamenridercraft:triangle_astroswitch\",slot_tex4:\"kamenridercraft:amazon_switch\",slot_tex5:\"kamenridercraft:fourze_basestates\"}},Count:1b},{id:\"kamenridercraft:fourze_legs\",Count:1b},{id:\"kamenridercraft:fourze_troso\",Count:1b},{id:\"kamenridercraft:fourze_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "アマゾンモジュール",
+			"text": "$(l:fourze/items/astroswitches#amazon_switch)アマゾンスイッチ$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーフォーゼ",
+			"text": "登場作品:$(li)仮面ライダーバトル ガンバライド (2008年アーケード初登場)$(br2)$(l:fourze/devices/fourze_driver)フォーゼドライバー$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)ステイツのステータス効果+以下のステータス効果が付与されます。$(li)パンチ IV$(li)攻撃力上昇 VIII (素手状態のみ)"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "stronger",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:fourze_driver\",components:{custom_data:{slot_tex1:\"kamenridercraft:stronger_switch\",slot_tex2:\"kamenridercraft:cross_astroswitch\",slot_tex3:\"kamenridercraft:triangle_astroswitch\",slot_tex4:\"kamenridercraft:square_astroswitch\",slot_tex5:\"kamenridercraft:fourze_basestates\"}},Count:1b},{id:\"kamenridercraft:fourze_legs\",Count:1b},{id:\"kamenridercraft:fourze_troso\",Count:1b},{id:\"kamenridercraft:fourze_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ストロンガーモジュール",
+			"text": "$(l:fourze/items/astroswitches#stronger_switch)ストロンガースイッチ$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーフォーゼ",
+			"text": "登場作品:$(li)仮面ライダーバトル ガンバライド (2008年アーケード初登場)$(br2)$(l:fourze/devices/fourze_driver)フォーゼドライバー$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)ステイツのステータス効果+以下のステータス効果が付与されます。$(li)サンダーパンチ IV"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "skyrider",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:fourze_driver\",components:{custom_data:{slot_tex1:\"kamenridercraft:skyrider_switch\",slot_tex2:\"kamenridercraft:cross_astroswitch\",slot_tex3:\"kamenridercraft:triangle_astroswitch\",slot_tex4:\"kamenridercraft:square_astroswitch\",slot_tex5:\"kamenridercraft:fourze_basestates\"}},Count:1b},{id:\"kamenridercraft:fourze_legs\",Count:1b},{id:\"kamenridercraft:fourze_troso\",Count:1b},{id:\"kamenridercraft:fourze_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "スカイライダーモジュール",
+			"text": "$(l:fourze/items/astroswitches#skyrider_switch)スカイライダースイッチ$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーフォーゼ",
+			"text": "登場作品:$(li)仮面ライダーバトル ガンバライド (2008年アーケード初登場)$(br2)$(l:fourze/devices/fourze_driver)フォーゼドライバー$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)ステイツのステータス効果+以下のステータス効果が付与されます。$(li)ブースト"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "super_1",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:fourze_driver\",components:{custom_data:{slot_tex1:\"kamenridercraft:circle_astroswitch\",slot_tex2:\"kamenridercraft:cross_astroswitch\",slot_tex3:\"kamenridercraft:triangle_astroswitch\",slot_tex4:\"kamenridercraft:super_1_switch\",slot_tex5:\"kamenridercraft:fourze_basestates\"}},Count:1b},{id:\"kamenridercraft:fourze_legs\",Count:1b},{id:\"kamenridercraft:fourze_troso\",Count:1b},{id:\"kamenridercraft:fourze_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "スーパー1モジュール",
+			"text": "$(l:fourze/items/astroswitches#super_1_switch)スーパー1スイッチ$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーフォーゼ",
+			"text": "登場作品:$(li)仮面ライダーバトル ガンバライド (2008年アーケード初登場)$(br2)$(l:fourze/devices/fourze_driver)フォーゼドライバー$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)ステイツのステータス効果+以下のステータス効果が付与されます。$(li)パンチ IV$(li)攻撃力上昇 VIII (素手状態のみ)"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "zx",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:fourze_driver\",components:{custom_data:{slot_tex1:\"kamenridercraft:zx_switch\",slot_tex2:\"kamenridercraft:cross_astroswitch\",slot_tex3:\"kamenridercraft:triangle_astroswitch\",slot_tex4:\"kamenridercraft:square_astroswitch\",slot_tex5:\"kamenridercraft:fourze_basestates\"}},Count:1b},{id:\"kamenridercraft:fourze_legs\",Count:1b},{id:\"kamenridercraft:fourze_troso\",Count:1b},{id:\"kamenridercraft:fourze_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ZXモジュール",
+			"text": "$(l:fourze/items/astroswitches#zx_switch)ZXスイッチ$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーフォーゼ",
+			"text": "登場作品:$(li)仮面ライダーバトル ガンバライド (2008年アーケード初登場)$(br2)$(l:fourze/devices/fourze_driver)フォーゼドライバー$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)ステイツのステータス効果+以下のステータス効果が付与されます。$(li)キャノン IV"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "black",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:fourze_driver\",components:{custom_data:{slot_tex1:\"kamenridercraft:circle_astroswitch\",slot_tex2:\"kamenridercraft:cross_astroswitch\",slot_tex3:\"kamenridercraft:black_switch\",slot_tex4:\"kamenridercraft:square_astroswitch\",slot_tex5:\"kamenridercraft:fourze_basestates\"}},Count:1b},{id:\"kamenridercraft:fourze_legs\",Count:1b},{id:\"kamenridercraft:fourze_troso\",Count:1b},{id:\"kamenridercraft:fourze_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "BLACKモジュール",
+			"text": "$(l:fourze/items/astroswitches#black_switch)BLACKスイッチ$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーフォーゼ",
+			"text": "登場作品:$(li)仮面ライダーバトル ガンバライド (2008年アーケード初登場)$(br2)$(l:fourze/devices/fourze_driver)フォーゼドライバー$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)ステイツのステータス効果+以下のステータス効果が付与されます。$(li)パンチ IV$(li)攻撃力上昇 VIII (素手状態のみ)"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "rx",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:fourze_driver\",components:{custom_data:{slot_tex1:\"kamenridercraft:rx_switch\",slot_tex2:\"kamenridercraft:cross_astroswitch\",slot_tex3:\"kamenridercraft:triangle_astroswitch\",slot_tex4:\"kamenridercraft:square_astroswitch\",slot_tex5:\"kamenridercraft:fourze_basestates\"}},Count:1b},{id:\"kamenridercraft:fourze_legs\",Count:1b},{id:\"kamenridercraft:fourze_troso\",Count:1b},{id:\"kamenridercraft:fourze_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "BLACK RXモジュール",
+			"text": "$(l:fourze/items/astroswitches#rx_switch)BLACK RXスイッチ$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーフォーゼ",
+			"text": "登場作品:$(li)仮面ライダーバトル ガンバライド (2008年アーケード初登場)$(br2)$(l:fourze/devices/fourze_driver)フォーゼドライバー$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)ステイツのステータス効果+以下のステータス効果が付与されます。$(li)スラッシュ III$(li)攻撃力上昇 III (武器装備時)"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "kuuga",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:fourze_driver\",components:{custom_data:{slot_tex1:\"kamenridercraft:circle_astroswitch\",slot_tex2:\"kamenridercraft:kuuga_switch\",slot_tex3:\"kamenridercraft:triangle_astroswitch\",slot_tex4:\"kamenridercraft:square_astroswitch\",slot_tex5:\"kamenridercraft:fourze_basestates\"}},Count:1b},{id:\"kamenridercraft:fourze_legs\",Count:1b},{id:\"kamenridercraft:fourze_troso\",Count:1b},{id:\"kamenridercraft:fourze_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "クウガモジュール",
+			"text": "$(l:fourze/items/astroswitches#kuuga_switch)クウガスイッチ$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーフォーゼ",
+			"text": "登場作品:$(li)仮面ライダーバトル ガンバライド (2008年アーケード初登場)$(br2)$(l:fourze/devices/fourze_driver)フォーゼドライバー$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)ステイツのステータス効果+以下のステータス効果が付与されます。$(li)パンチ IV$(li)攻撃力上昇 VIII (素手状態のみ)"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "agito",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:fourze_driver\",components:{custom_data:{slot_tex1:\"kamenridercraft:circle_astroswitch\",slot_tex2:\"kamenridercraft:cross_astroswitch\",slot_tex3:\"kamenridercraft:agito_switch\",slot_tex4:\"kamenridercraft:square_astroswitch\",slot_tex5:\"kamenridercraft:fourze_basestates\"}},Count:1b},{id:\"kamenridercraft:fourze_legs\",Count:1b},{id:\"kamenridercraft:fourze_troso\",Count:1b},{id:\"kamenridercraft:fourze_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "アギトモジュール",
+			"text": "$(l:fourze/items/astroswitches#agito_switch)アギトスイッチ$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーフォーゼ",
+			"text": "登場作品:$(li)仮面ライダーバトル ガンバライド (2008年アーケード初登場)$(br2)$(l:fourze/devices/fourze_driver)フォーゼドライバー$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)ステイツのステータス効果+以下のステータス効果が付与されます。$(li)パンチ IV$(li)攻撃力上昇 VIII (素手状態のみ)"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "ryuki",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:fourze_driver\",components:{custom_data:{slot_tex1:\"kamenridercraft:ryuki_switch\",slot_tex2:\"kamenridercraft:cross_astroswitch\",slot_tex3:\"kamenridercraft:triangle_astroswitch\",slot_tex4:\"kamenridercraft:square_astroswitch\",slot_tex5:\"kamenridercraft:fourze_basestates\"}},Count:1b},{id:\"kamenridercraft:fourze_legs\",Count:1b},{id:\"kamenridercraft:fourze_troso\",Count:1b},{id:\"kamenridercraft:fourze_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "龍騎モジュール",
+			"text": "$(l:fourze/items/astroswitches#ryuki_switch)龍騎スイッチ$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーフォーゼ",
+			"text": "登場作品:$(li)仮面ライダーバトル ガンバライド (2008年アーケード初登場)$(br2)$(l:fourze/devices/fourze_driver)フォーゼドライバー$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)ステイツのステータス効果+以下のステータス効果が付与されます。$(li)Fire Fist IV"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "faiz",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:fourze_driver\",components:{custom_data:{slot_tex1:\"kamenridercraft:circle_astroswitch\",slot_tex2:\"kamenridercraft:cross_astroswitch\",slot_tex3:\"kamenridercraft:faiz_switch\",slot_tex4:\"kamenridercraft:square_astroswitch\",slot_tex5:\"kamenridercraft:fourze_basestates\"}},Count:1b},{id:\"kamenridercraft:fourze_legs\",Count:1b},{id:\"kamenridercraft:fourze_troso\",Count:1b},{id:\"kamenridercraft:fourze_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ファイズモジュール",
+			"text": "$(l:fourze/items/astroswitches#faiz_switch)ファイズスイッチ$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーフォーゼ",
+			"text": "登場作品:$(li)仮面ライダーバトル ガンバライド (2008年アーケード初登場)$(br2)$(l:fourze/devices/fourze_driver)フォーゼドライバー$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)ステイツのステータス効果+以下のステータス効果が付与されます。$(li)パンチ IV$(li)攻撃力上昇 VIII (素手状態のみ)"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "blade",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:fourze_driver\",components:{custom_data:{slot_tex1:\"kamenridercraft:circle_astroswitch\",slot_tex2:\"kamenridercraft:blade_switch\",slot_tex3:\"kamenridercraft:triangle_astroswitch\",slot_tex4:\"kamenridercraft:square_astroswitch\",slot_tex5:\"kamenridercraft:fourze_basestates\"}},Count:1b},{id:\"kamenridercraft:fourze_legs\",Count:1b},{id:\"kamenridercraft:fourze_troso\",Count:1b},{id:\"kamenridercraft:fourze_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ブレイドモジュール",
+			"text": "$(l:fourze/items/astroswitches#blade_switch)ブレイドスイッチ$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーフォーゼ",
+			"text": "登場作品:$(li)仮面ライダーバトル ガンバライド (2008年アーケード初登場)$(br2)$(l:fourze/devices/fourze_driver)フォーゼドライバー$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)ステイツのステータス効果+以下のステータス効果が付与されます。$(li)サンダースラッシュ"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "hibiki",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:fourze_driver\",components:{custom_data:{slot_tex1:\"kamenridercraft:circle_astroswitch\",slot_tex2:\"kamenridercraft:cross_astroswitch\",slot_tex3:\"kamenridercraft:triangle_astroswitch\",slot_tex4:\"kamenridercraft:hibiki_switch\",slot_tex5:\"kamenridercraft:fourze_basestates\"}},Count:1b},{id:\"kamenridercraft:fourze_legs\",Count:1b},{id:\"kamenridercraft:fourze_troso\",Count:1b},{id:\"kamenridercraft:fourze_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "響鬼モジュール",
+			"text": "$(l:fourze/items/astroswitches#hibiki_switch)響鬼スイッチ$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーフォーゼ",
+			"text": "登場作品:$(li)仮面ライダーバトル ガンバライド (2008年アーケード初登場)$(br2)$(l:fourze/devices/fourze_driver)フォーゼドライバー$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)ステイツのステータス効果+以下のステータス効果が付与されます。$(li)Note"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "kabuto",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:fourze_driver\",components:{custom_data:{slot_tex1:\"kamenridercraft:circle_astroswitch\",slot_tex2:\"kamenridercraft:cross_astroswitch\",slot_tex3:\"kamenridercraft:kabuto_switch\",slot_tex4:\"kamenridercraft:square_astroswitch\",slot_tex5:\"kamenridercraft:fourze_basestates\"}},Count:1b},{id:\"kamenridercraft:fourze_legs\",Count:1b},{id:\"kamenridercraft:fourze_troso\",Count:1b},{id:\"kamenridercraft:fourze_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "カブトモジュール",
+			"text": "$(l:fourze/items/astroswitches#kabuto_switch)カブトスイッチ$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーフォーゼ",
+			"text": "登場作品:$(li)仮面ライダーバトル ガンバライド (2008年アーケード初登場)$(br2)$(l:fourze/devices/fourze_driver)フォーゼドライバー$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)ステイツのステータス効果+以下のステータス効果が付与されます。$(li)移動速度上昇 VII"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "den_o",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:fourze_driver\",components:{custom_data:{slot_tex1:\"kamenridercraft:den_o_switch\",slot_tex2:\"kamenridercraft:cross_astroswitch\",slot_tex3:\"kamenridercraft:triangle_astroswitch\",slot_tex4:\"kamenridercraft:square_astroswitch\",slot_tex5:\"kamenridercraft:fourze_basestates\"}},Count:1b},{id:\"kamenridercraft:fourze_legs\",Count:1b},{id:\"kamenridercraft:fourze_troso\",Count:1b},{id:\"kamenridercraft:fourze_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "電王モジュール",
+			"text": "$(l:fourze/items/astroswitches#den_o_switch)電王スイッチ$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーフォーゼ",
+			"text": "登場作品:$(li)仮面ライダーバトル ガンバライド (2008年アーケード初登場)$(br2)$(l:fourze/devices/fourze_driver)フォーゼドライバー$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)ステイツのステータス効果+以下のステータス効果が付与されます。$(li)パンチ IV$(li)攻撃力上昇 VIII (素手状態のみ)"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "kiva",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:fourze_driver\",components:{custom_data:{slot_tex1:\"kamenridercraft:circle_astroswitch\",slot_tex2:\"kamenridercraft:cross_astroswitch\",slot_tex3:\"kamenridercraft:kiva_switch\",slot_tex4:\"kamenridercraft:square_astroswitch\",slot_tex5:\"kamenridercraft:fourze_basestates\"}},Count:1b},{id:\"kamenridercraft:fourze_legs\",Count:1b},{id:\"kamenridercraft:fourze_troso\",Count:1b},{id:\"kamenridercraft:fourze_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "キバモジュール",
+			"text": "$(l:fourze/items/astroswitches#kiva_switch)キバスイッチ$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーフォーゼ",
+			"text": "登場作品:$(li)仮面ライダーバトル ガンバライド (2008年アーケード初登場)$(br2)$(l:fourze/devices/fourze_driver)フォーゼドライバー$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)ステイツのステータス効果+以下のステータス効果が付与されます。$(li)跳躍力上昇 VIII"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "decade",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:fourze_driver\",components:{custom_data:{slot_tex1:\"kamenridercraft:circle_astroswitch\",slot_tex2:\"kamenridercraft:cross_astroswitch\",slot_tex3:\"kamenridercraft:decade_switch\",slot_tex4:\"kamenridercraft:square_astroswitch\",slot_tex5:\"kamenridercraft:fourze_basestates\"}},Count:1b},{id:\"kamenridercraft:fourze_legs\",Count:1b},{id:\"kamenridercraft:fourze_troso\",Count:1b},{id:\"kamenridercraft:fourze_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ディケイドモジュール",
+			"text": "$(l:fourze/items/astroswitches#decade_switch)ディケイドスイッチ$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーフォーゼ",
+			"text": "登場作品:$(li)仮面ライダーバトル ガンバライド (2008年アーケード初登場)$(br2)$(l:fourze/devices/fourze_driver)フォーゼドライバー$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)ステイツのステータス効果+以下のステータス効果が付与されます。$(li)ミラー"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "w",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:fourze_driver\",components:{custom_data:{slot_tex1:\"kamenridercraft:circle_astroswitch\",slot_tex2:\"kamenridercraft:cross_astroswitch\",slot_tex3:\"kamenridercraft:triangle_astroswitch\",slot_tex4:\"kamenridercraft:double_switch\",slot_tex5:\"kamenridercraft:fourze_basestates\"}},Count:1b},{id:\"kamenridercraft:fourze_legs\",Count:1b},{id:\"kamenridercraft:fourze_troso\",Count:1b},{id:\"kamenridercraft:fourze_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "Wモジュール",
+			"text": "$(l:fourze/items/astroswitches#double_switch)Wスイッチ$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーフォーゼ",
+			"text": "登場作品:$(li)仮面ライダーバトル ガンバライド (2008年アーケード初登場)$(br2)$(l:fourze/devices/fourze_driver)フォーゼドライバー$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)ステイツのステータス効果+以下のステータス効果が付与されます。$(li)パンチ IV$(li)攻撃力上昇 VIII (素手状態のみ)"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "ooo",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:fourze_driver\",components:{custom_data:{slot_tex1:\"kamenridercraft:circle_astroswitch\",slot_tex2:\"kamenridercraft:cross_astroswitch\",slot_tex3:\"kamenridercraft:triangle_astroswitch\",slot_tex4:\"kamenridercraft:ooo_switch\",slot_tex5:\"kamenridercraft:fourze_basestates\"}},Count:1b},{id:\"kamenridercraft:fourze_legs\",Count:1b},{id:\"kamenridercraft:fourze_troso\",Count:1b},{id:\"kamenridercraft:fourze_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "オーズモジュール",
+			"text": "$(l:fourze/items/astroswitches#ooo_switch)オーズスイッチ$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーフォーゼ",
+			"text": "登場作品:$(li)仮面ライダーバトル ガンバライド (2008年アーケード初登場)$(br2)$(l:fourze/devices/fourze_driver)フォーゼドライバー$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)ステイツのステータス効果+以下のステータス効果が付与されます。$(li)キャノン II"
+		}
+	]
+}

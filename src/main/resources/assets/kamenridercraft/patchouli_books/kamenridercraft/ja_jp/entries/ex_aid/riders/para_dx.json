@@ -1,0 +1,64 @@
+{
+	"name": "仮面ライダーパラドクス",
+	"icon": "kamenridercraft:gamer_driver_paradx",
+	"category": "kamenridercraft:ex_aid/riders",
+	"sortnum": 5,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"anchor": "puzzle",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:paradoxbelt\",components:{custom_data:{slot_tex1:\"kamenridercraft:perfect_puzzle_gashat\"}},Count:1b},{id:\"kamenridercraft:ex_aidlegs\",Count:1b},{id:\"kamenridercraft:ex_aidtroso\",Count:1b},{id:\"kamenridercraft:ex_aidhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "パズルゲーマーレベル50",
+			"text": "$(l:ex_aid/items/rider_gashats#perfect_puzzle_gashat)パーフェクトパズルガシャット$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーパラドクス",
+			"text": "登場作品:$(li)仮面ライダーエグゼイド (2016年TV放送)$(br2)$(l:ex_aid/devices/paradoxbelt)パラドクスバックル$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 III$(li)耐性$(li)暗視$(li)採掘速度上昇 III$(li)攻撃力上昇"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "fighter",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:paradoxbelt\",components:{custom_data:{slot_tex1:\"kamenridercraft:knock_out_fighter_gashat\"}},Count:1b},{id:\"kamenridercraft:ex_aidlegs\",Count:1b},{id:\"kamenridercraft:ex_aidtroso\",Count:1b},{id:\"kamenridercraft:ex_aidhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ファイターゲーマーレベル50",
+			"text": "$(l:ex_aid/items/rider_gashats#knock_out_fighter_gashat)ノックアウトファイターガシャット$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーパラドクス",
+			"text": "登場作品:$(li)仮面ライダーエグゼイド (2016年TV放送)$(br2)$(l:ex_aid/devices/paradoxbelt)パラドクスバックル$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇$(li)耐性 II$(li)暗視$(li)採掘速度上昇$(li)攻撃力上昇 IV"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "perfect_knock_out",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:gamer_driver_paradx\",components:{custom_data:{slot_tex1:\"kamenridercraft:gashat_gear_dual\",slot_tex2:\"kamenridercraft:blank_form\"}},Count:1b},{id:\"kamenridercraft:ex_aidlegs\",Count:1b},{id:\"kamenridercraft:ex_aidtroso\",Count:1b},{id:\"kamenridercraft:ex_aidhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "パーフェクトノックアウトゲーマーレベル99",
+			"text": "$(l:ex_aid/items/rider_gashats#perfect_puzzle_gashat)パーフェクトパズルガシャット$(/l)または$(l:ex_aid/items/rider_gashats#knock_out_fighter_gashat)ノックアウトファイターガシャット$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーパラドクス",
+			"text": "登場作品:$(li)仮面ライダーエグゼイド (2016年TV放送)$(br2)$(l:ex_aid/devices/gamer_driver#gamer_driver_paradx)ゲーマドライバー(パラドクス)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 III$(li)耐性 III$(li)暗視$(li)採掘速度上昇 III$(li)攻撃力上昇 IV"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "double_fighter",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:gamer_driver_paradx\",components:{custom_data:{slot_tex1:\"kamenridercraft:knock_out_fighter_2_gashat\",slot_tex2:\"kamenridercraft:blank_form\"}},Count:1b},{id:\"kamenridercraft:ex_aidlegs\",Count:1b},{id:\"kamenridercraft:ex_aidtroso\",Count:1b},{id:\"kamenridercraft:ex_aidhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ダブルファイタ―ゲーマーレベル39",
+			"text": "$(l:ex_aid/items/rider_gashats#knock_out_fighter_2_gashat)ノックアウトファイター2ガシャット$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーパラドクス",
+			"text": "登場作品:$(li)仮面ライダーエグゼイド [裏技] 仮面ライダーパラドクス (2017年OV発売)$(br2)$(l:ex_aid/devices/gamer_driver#gamer_driver_paradx)ゲーマドライバー(パラドクス)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇$(li)耐性 II$(li)採掘速度上昇$(li)攻撃力上昇 IV"
+		}
+	]
+}

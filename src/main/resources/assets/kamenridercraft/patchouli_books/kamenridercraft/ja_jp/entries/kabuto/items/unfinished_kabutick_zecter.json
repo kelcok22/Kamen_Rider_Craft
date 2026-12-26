@@ -1,0 +1,19 @@
+{
+	"name": "未完成のカブティックゼクター",
+	"icon": "kamenridercraft:unfinished_kabutick_zecter",
+	"category": "kamenridercraft:kabuto/items",
+	"sortnum": 1,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)劇場版 仮面ライダーカブト GOD SPEED LOVE (2006年劇場公開)$(br2)$(l:kabuto/riders/hercus)仮面ライダーヘラクス$(/l)、$(l:kabuto/riders/ketaros)仮面ライダーケタロス$(/l)、$(l:kabuto/riders/caucasus)仮面ライダーコーカサス$(/l)に関連するアイテムの作成に使用されます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:unfinished_kabutick_zecter",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:kabuto/mobs/neotrooper)ネオトルーパー$(/l)$(li)$(l:kabuto/mobs/caucasus)仮面ライダーコーカサス$(/l)"
+		}
+	]
+}

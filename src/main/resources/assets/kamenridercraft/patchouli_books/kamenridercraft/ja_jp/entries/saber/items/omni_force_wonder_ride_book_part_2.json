@@ -1,0 +1,16 @@
+{
+	"name": "オムニフォースワンダーライドブック断片",
+	"icon": "kamenridercraft:omni_force_wonder_ride_book_part_2",
+	"category": "kamenridercraft:saber/items",
+	"sortnum": 5,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダーセイバー (2020年TV放送)"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:saber/omni_force_wonder_ride_book_part_2"
+		}
+	]
+}

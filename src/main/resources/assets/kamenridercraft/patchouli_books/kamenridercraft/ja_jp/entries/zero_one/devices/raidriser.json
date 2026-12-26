@@ -1,0 +1,91 @@
+{
+	"name": "レイドライザー",
+	"icon": "kamenridercraft:raidriser_battle",
+	"category": "kamenridercraft:zero_one/devices",
+	"sortnum": 16,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"anchor": "raidriser_battle",
+			"text": "登場作品:$(li)仮面ライダーゼロワン (2019年TV放送)$(br2)$(l:zero_one/devices/armor)ゼロワン装備一式$(/l)と共に装備すると$(l:zero_one/riders/raider#battle)通称バトルレイダー$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:zero_one/raidriser_battle",
+          "text": "ドロップするmob:$(li)$(l:zero_one/mobs/battle_raider)通称バトルレイダー$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "raidriser_buffalo",
+			"title": "レイドライザー(クラッシングバッファローレイダー)",
+			"text": "登場作品:$(li)仮面ライダーゼロワン (2019年TV放送)$(br2)$(l:zero_one/devices/armor)ゼロワン装備一式$(/l)と共に装備すると$(l:zero_one/riders/raider#buffalo)クラッシングバッファローレイダー$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:zero_one/raidriser_buffalo",
+          "text": "ドロップするmob:$(li)$(l:zero_one/mobs/raider)レイダー$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "raidriser_whale",
+			"title": "レイドライザー(スプラッシングホエールレイダー)",
+			"text": "登場作品:$(li)仮面ライダーゼロワン (2019年TV放送)$(br2)$(l:zero_one/devices/armor)ゼロワン装備一式$(/l)と共に装備すると$(l:zero_one/riders/raider#whale)スプラッシングホエールレイダー$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:zero_one/raidriser_whale",
+          "text": "ドロップするmob:$(li)$(l:zero_one/mobs/raider)レイダー$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "raidriser_lion",
+			"title": "レイドライザー(ダイナマイティングライオンレイダー)",
+			"text": "登場作品:$(li)仮面ライダーゼロワン (2019年TV放送)$(br2)$(l:zero_one/devices/armor)ゼロワン装備一式$(/l)と共に装備すると$(l:zero_one/riders/raider#lion)ダイナマイティングライオンレイダー$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:zero_one/raidriser_lion",
+          "text": "ドロップするmob:$(li)$(l:zero_one/mobs/raider)レイダー$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "raidriser_penguin",
+			"title": "レイドライザー(ストーミングペンギンレイダー)",
+			"text": "登場作品:$(li)仮面ライダーゼロワン (2019年TV放送)$(br2)$(l:zero_one/devices/armor)ゼロワン装備一式$(/l)と共に装備すると$(l:zero_one/riders/raider#penguin)ストーミングペンギンレイダー$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:zero_one/raidriser_penguin",
+          "text": "ドロップするmob:$(li)$(l:zero_one/mobs/raider)レイダー$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "raidriser_panda",
+			"title": "レイドライザー(スカウティングパンダレイダー)",
+			"text": "登場作品:$(li)仮面ライダーゼロワン (2019年TV放送)$(br2)$(l:zero_one/devices/armor)ゼロワン装備一式$(/l)と共に装備すると$(l:zero_one/riders/raider#panda)スカウティングパンダレイダー$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:zero_one/raidriser_panda",
+          "text": "ドロップするmob:$(li)$(l:zero_one/mobs/raider)レイダー$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "raidriser_jackal",
+			"title": "レイドライザー(ファイティングジャッカルレイダー)",
+			"text": "登場作品:$(li)仮面ライダーゼロワン (2019年TV放送)$(br2)$(l:zero_one/devices/armor)ゼロワン装備一式$(/l)と共に装備すると$(l:zero_one/riders/raider#jackal)ファイティングジャッカルレイダー$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:zero_one/raidriser_jackal",
+          "text": "ドロップするmob:$(li)$(l:zero_one/mobs/raider)レイダー$(/l)"
+		}
+	]
+}

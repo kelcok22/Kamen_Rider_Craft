@@ -1,0 +1,24 @@
+{
+	"name": "リバイス装備一式",
+	"icon": "kamenridercraft:revice_head",
+	"category": "kamenridercraft:revice/devices",
+	"sortnum": 0,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "リバイス系ライダーのベルトと共に装備することで、該当するライダーや擬似ライダー、悪魔に変身することができます。$(br2)ドロップするmob:$(li)$(l:revice/mobs/evil)仮面ライダーエビル$(/l)$(li)$(l:revice/mobs/vail)クリムゾンベイル$(/l)"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:revice/revice_head"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:revice/revice_troso"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:revice/revice_legs"
+		}
+	]
+}

@@ -1,0 +1,16 @@
+{
+	"name": "オーインバスター50",
+	"icon": "kamenridercraft:ohin_buster_50",
+	"category": "kamenridercraft:revice/arsenal",
+	"sortnum": 0,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダーリバイス (2021年TV放送)$(br2)$(l:revice/riders/revi)仮面ライダーリバイ$(/l)と$(l:revice/riders/vice)仮面ライダーバイス$(/l)の使用する武器として登場しました。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:revice/ohin_buster_50"
+		}
+	]
+}

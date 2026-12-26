@@ -1,0 +1,17 @@
+{
+  "name": "プラーナ蓄積循環外部補助機構簡易タイフーン(量産型)",
+  "icon": "kamenridercraft:simplified_typhoon",
+  "category": "kamenridercraft:shin_kamen_rider/devices",
+  "sortnum": 3,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "登場作品:$(li)シン・仮面ライダー (2023年劇場公開)$(br2)$(l:shin_kamen_rider/devices/armor)シン・仮面ライダー装備一式$(/l)と共に装備すると$(l:shin_kamen_rider/riders/phase_variation_batta_aug)大量発生型相変異バッタオーグ$(/l)に変身できます。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "title": " ",
+      "recipe": "kamenridercraft:shin_kamen_rider/simplified_typhoon"
+    }
+  ]
+}

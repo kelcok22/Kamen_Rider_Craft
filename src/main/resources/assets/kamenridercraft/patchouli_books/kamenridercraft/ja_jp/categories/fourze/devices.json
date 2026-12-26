@@ -1,0 +1,7 @@
+{
+	"parent": "kamenridercraft:fourze/main",
+    "name": "変身ベルト",
+    "description": "仮面ライダーフォーゼに関連するライダーと擬似ライダーの変身ベルト及び防具一覧です。また、このカテゴリ内のベルト、防具は$(l:fourze/items/astroswitch)ブランクスイッチ$(/l)を使い金床で修理することが可能です。",
+    "icon": "kamenridercraft:fourze_driver",
+    "sortnum": 1
+}

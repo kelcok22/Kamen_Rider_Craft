@@ -1,0 +1,36 @@
+{
+	"name": "仮面ライダースカル",
+	"icon": "kamenridercraft:skull_memory",
+	"category": "kamenridercraft:w/riders",
+	"sortnum": 4,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"anchor": "skull",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:lostdriver_skull\",components:{custom_data:{slot_tex1:\"kamenridercraft:skull_memory\"}},Count:1b},{id:\"kamenridercraft:wlegs\",Count:1b},{id:\"kamenridercraft:wtroso\",Count:1b},{id:\"kamenridercraft:whead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": " ",
+			"text": "$(l:w/items/gaia_memories#skull_memory)スカルメモリ$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダースカル",
+			"text": "登場作品:$(li)仮面ライダー×仮面ライダー W&ディケイド MOVIE大戦2010 (2009年劇場公開)$(br2)$(l:w/devices/lostdriver#lostdriver_skull)ロストドライバー(スカル)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)パンチ$(li)耐性$(li)跳躍力上昇 III$(li)攻撃力上昇 IV (素手状態のみ)$(li)攻撃力上昇 II (武器装備時)"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "skull_crystal",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:lostdriver_skull\",components:{custom_data:{slot_tex1:\"kamenridercraft:skull_memory_crystal\"}},Count:1b},{id:\"kamenridercraft:wlegs\",Count:1b},{id:\"kamenridercraft:wtroso\",Count:1b},{id:\"kamenridercraft:whead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "スカルクリスタル",
+			"text": "$(l:w/items/gaia_memories#skull_memory)スカルメモリ$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダースカル",
+			"text": "登場作品:$(li)仮面ライダー×仮面ライダー オーズ&ダブル feat.スカル MOVIE大戦CORE (2010年劇場公開)$(br2)$(l:w/devices/lostdriver#lostdriver_skull)ロストドライバー(スカル)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)パンチ$(li)耐性$(li)跳躍力上昇 III$(li)攻撃力上昇 IV (素手状態のみ)$(li)攻撃力上昇 II (武器装備時)"
+		}
+	]
+}

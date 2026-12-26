@@ -1,0 +1,16 @@
+{
+	"name": "メンセンカナボウ",
+	"icon": "kamenridercraft:mensen_kanabo",
+	"category": "kamenridercraft:gavv/arsenal",
+	"sortnum": 25,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダーガヴ ファイナルステージ (2025年上演)$(br2)$(l:gavv/riders/gavv#men_sen)メンセンフォーム$(/l)の使用する武器として登場しました。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:gavv/mensen_kanabo"
+		}
+	]
+}

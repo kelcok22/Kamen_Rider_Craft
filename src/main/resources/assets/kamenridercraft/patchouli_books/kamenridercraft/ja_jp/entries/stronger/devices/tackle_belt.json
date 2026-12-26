@@ -1,0 +1,31 @@
+{
+	"name": "タックルベルト",
+	"icon": "kamenridercraft:tackle_belt",
+	"category": "kamenridercraft:stronger/devices",
+	"sortnum": 2,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"anchor": "tackle_belt",
+			"text": "登場作品:$(li)仮面ライダーストロンガー (1975年TV放送)$(br2)$(l:stronger/devices/armor)ストロンガー装備一式$(/l)と共に装備すると$(l:stronger/riders/tackle#tackle)電波人間タックル$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:stronger/tackle_belt"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "black_tackle_belt",
+			"title": "ブラックタックルベルト",
+			"text": "登場作品:$(li)仮面ライダージャンヌ＆仮面ライダーアギレラ withガールズリミックス (2022年配信開始)$(br2)$(l:stronger/devices/armor)ストロンガー装備一式$(/l)と共に装備すると$(l:stronger/riders/black_tackle)電波人間ブラックタックル$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:black_tackle_belt",
+			"title": " ",
+			"text": "サバイバルでの入手は現時点で不可能です。"
+		}
+	]
+}

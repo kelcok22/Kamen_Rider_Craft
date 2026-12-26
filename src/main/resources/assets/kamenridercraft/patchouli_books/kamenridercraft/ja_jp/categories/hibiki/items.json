@@ -1,0 +1,7 @@
+{
+	"parent": "kamenridercraft:hibiki/main",
+    "name": "アイテム",
+    "description": "武器や装備以外の仮面ライダー響鬼に関連するアイテム一覧です。",
+    "icon": "kamenridercraft:henshin_onsa",
+    "sortnum": 2
+}

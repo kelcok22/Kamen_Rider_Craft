@@ -1,0 +1,39 @@
+{
+	"name": "白龍ドライバー",
+	"icon": "kamenridercraft:pyron_driver",
+	"category": "kamenridercraft:faiz/devices",
+	"sortnum": 10,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"anchor": "pyron_driver",
+			"text": "登場作品:$(li)ICON（イコン）篠原保画集 (2006年刊行)$(br2)$(l:faiz/devices/armor)ファイズ装備一式$(/l)と共に装備すると$(l:faiz/riders/pyron#grand_prix_blue)仮面ライダー白龍(グランプリブルー)$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:faiz/pyron_driver"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "pyron_driver_sr",
+			"title": "白龍ドライバー(ソニアレッド)",
+			"text": "登場作品:$(li)ICON（イコン）篠原保画集 (2006年刊行)$(br2)$(l:faiz/devices/armor)ファイズ装備一式$(/l)と共に装備すると$(l:faiz/riders/pyron#sonia_red)仮面ライダー白龍(ソニアレッド)$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:faiz/pyron_driver_sr"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "pyron_driver_mb",
+			"title": "白龍ドライバー(ミッドナイトブラック)",
+			"text": "登場作品:$(li)ICON（イコン）篠原保画集 (2006年刊行)$(br2)$(l:faiz/devices/armor)ファイズ装備一式$(/l)と共に装備すると$(l:faiz/riders/pyron#midnight_black)仮面ライダー白龍(ミッドナイトブラック)$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:faiz/pyron_driver_mb"
+		}
+	]
+}

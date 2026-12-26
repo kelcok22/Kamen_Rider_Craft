@@ -1,0 +1,21 @@
+{
+	"name": "仮面ライダージオウ(ミラーワールドバージョン)",
+	"icon": "kamenridercraft:ziku_driver_zi_o_mirror",
+	"category": "kamenridercraft:zi_o/riders",
+	"sortnum": 5,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:ziku_driver_zi_o_mirror\",Count:1b},{id:\"kamenridercraft:zi_o_legs\",Count:1b},{id:\"kamenridercraft:zi_o_troso\",Count:1b},{id:\"kamenridercraft:zi_o_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": " ",
+			"text": ""
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダージオウ(ミラーワールドバージョン)",
+			"text": "登場作品:$(li)仮面ライダージオウ (2018年TV放送)$(br2)$(l:zi_o/devices/ziku_driver#ziku_driver_zi_o_mirror)ジクウドライバー(ミラーワールドバージョン)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 II$(li)採掘速度上昇$(li)攻撃力上昇"
+		}
+	]
+}

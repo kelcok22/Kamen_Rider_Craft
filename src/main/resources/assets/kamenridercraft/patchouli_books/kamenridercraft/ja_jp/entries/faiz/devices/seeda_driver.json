@@ -1,0 +1,50 @@
+{
+	"name": "シーダドライバー",
+	"icon": "kamenridercraft:seeda_driver",
+	"category": "kamenridercraft:faiz/devices",
+	"sortnum": 11,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"anchor": "seeda_driver",
+			"text": "登場作品:$(li)ICON（イコン）篠原保画集 (2006年刊行)$(br2)$(l:faiz/devices/armor)ファイズ装備一式$(/l)と共に装備すると$(l:faiz/riders/seeda#silver_mint)仮面ライダーシーダ(シルバーミント)$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:faiz/seeda_driver"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "seeda_driver_gb",
+			"title": "シーダドライバー(ガーディアンブルー)",
+			"text": "登場作品:$(li)ICON（イコン）篠原保画集 (2006年刊行)$(br2)$(l:faiz/devices/armor)ファイズ装備一式$(/l)と共に装備すると$(l:faiz/riders/seeda#guardian_blue)仮面ライダーシーダ(ガーディアンブルー)$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:faiz/seeda_driver_gb"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "seeda_driver_ro",
+			"title": "シーダドライバー(レスキューオレンジ)",
+			"text": "登場作品:$(li)ICON（イコン）篠原保画集 (2006年刊行)$(br2)$(l:faiz/devices/armor)ファイズ装備一式$(/l)と共に装備すると$(l:faiz/riders/seeda#rescue_orange)仮面ライダーシーダ(レスキューオレンジ)$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:faiz/seeda_driver_ro"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "seeda_driver_uw",
+			"title": "シーダドライバー(アーバンホワイト)",
+			"text": "登場作品:$(li)ICON（イコン）篠原保画集 (2006年刊行)$(br2)$(l:faiz/devices/armor)ファイズ装備一式$(/l)と共に装備すると$(l:faiz/riders/seeda#urban_white)仮面ライダーシーダ(アーバンホワイト)$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:faiz/seeda_driver_uw"
+		}
+	]
+}

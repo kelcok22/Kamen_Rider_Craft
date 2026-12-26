@@ -1,0 +1,7 @@
+{
+	"parent": "kamenridercraft:black_rx/main",
+    "name": "アイテム",
+    "description": "武器や装備、マシン以外の仮面ライダーBLACK RXに関連するアイテムの一覧です。",
+    "icon": "kamenridercraft:rx_core",
+    "sortnum": 2
+}

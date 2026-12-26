@@ -1,0 +1,19 @@
+{
+	"name": "フェイクフエッスル",
+	"icon": "kamenridercraft:fuestlefake",
+	"category": "kamenridercraft:kiva/items",
+	"sortnum": 1,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダーキバ (2008年TV放送)$(br2)イクサに関連するほとんどの武器と装備の作成、修理に使われます。"
+		},
+        {
+          "type": "kamenridercraft:fuestle_replicator",
+          "base": "kamenridercraft:fuestle",
+          "modifier": "minecraft:iron_nugget",
+          "result": "kamenridercraft:fuestlefake",
+          "text": "ドロップするブロック:$(li)$(l:misc/blocks/deepslate_stone_kiva)深層フエッスル鉱石$(/l)"
+		}
+	]
+}

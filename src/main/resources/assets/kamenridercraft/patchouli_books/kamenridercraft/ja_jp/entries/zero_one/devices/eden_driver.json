@@ -1,0 +1,30 @@
+{
+	"name": "エデンドライバー",
+	"icon": "kamenridercraft:eden_driver",
+	"category": "kamenridercraft:zero_one/devices",
+	"sortnum": 10,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"anchor": "eden_driver",
+			"text": "登場作品:$(li)劇場版 仮面ライダーゼロワン REAL×TIME (2020年劇場公開)$(br2)$(l:zero_one/devices/armor)ゼロワン装備一式$(/l)と共に装備すると$(l:zero_one/riders/eden)仮面ライダーエデン$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:zero_one/eden_driver",
+          "text": "ドロップするmob:$(li)$(l:zero_one/mobs/eden)仮面ライダーエデン$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "eden_driver_lucifer",
+			"title": "エデンドライバー(ルシファー)",
+			"text": "登場作品:$(li)劇場版 仮面ライダーゼロワン REAL×TIME (2020年劇場公開)$(br2)$(l:zero_one/devices/armor)ゼロワン装備一式$(/l)と共に装備すると$(l:zero_one/riders/lucifer)仮面ライダールシファー$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:zero_one/eden_driver_lucifer"
+		}
+	]
+}

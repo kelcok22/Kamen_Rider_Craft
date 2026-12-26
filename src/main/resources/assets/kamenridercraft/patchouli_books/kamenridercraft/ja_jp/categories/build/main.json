@@ -1,0 +1,7 @@
+{ 
+    "parent": "kamenridercraft:main/heisei",
+    "name": "仮面ライダービルド",
+    "description": "仮面ライダービルドに関連するカテゴリー一覧です。",
+    "icon": "kamenridercraft:build_logo",
+    "sortnum": 33
+}

@@ -1,0 +1,21 @@
+{
+	"name": "アーマード魔邪",
+	"icon": "kamenridercraft:sengoku_driver_maja",
+	"category": "kamenridercraft:gaim/riders",
+	"sortnum": 17,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:sengoku_driver_maja\",components:{custom_data:{slot_tex1:\"kamenridercraft:maja_lockseed\",slot_tex2:\"kamenridercraft:basic_maja_core\"}},Count:1b},{id:\"kamenridercraft:gaimlegs\",Count:1b},{id:\"kamenridercraft:gaimtroso\",Count:1b},{id:\"kamenridercraft:gaimhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "魔邪アームズ",
+			"text": "$(l:gaim/items/lockseeds#maja_lockseed)魔邪ロックシード$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "アーマード魔邪",
+			"text": "登場作品:$(li)仮面ライダー鎧武 ファイナルステージ＆番組キャストトークショー (2014年上演)$(br2)$(l:gaim/devices/sengoku_driver#sengoku_driver_maja)戦国ドライバー(魔邪)$(/l)を装備することで変身可能。$(br2)このフォームはすべての戦極ドライバー使用者が変身できます。$(br2)ステータス効果:$(li)移動速度上昇 II$(li)耐性 II$(li)採掘速度上昇 II$(li)満腹度回復$(li)攻撃力上昇 III"
+		}
+	]
+}

@@ -1,0 +1,19 @@
+{
+	"name": "バッタ男キングストーン",
+	"icon": "kamenridercraft:batta_man_king_stone",
+	"category": "kamenridercraft:black/items",
+	"sortnum": 2,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダーBLACK (1987年TV放送)$(br2)$(l:black/devices/vital_charger)キングストーン$(/l)創世$(l:black/riders/black#batta_man)バッタ男$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:batta_man_king_stone",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:black_rx/mobs/chap)チャップ$(/l)"
+		}
+	]
+}

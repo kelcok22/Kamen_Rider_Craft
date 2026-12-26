@@ -1,0 +1,2241 @@
+{
+	"name": "ゴチゾウ",
+	"icon": "kamenridercraft:poppingummy_gochizo",
+	"category": "kamenridercraft:gavv/items",
+	"sortnum": 4,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"anchor": "poppingummy_gochizo",
+			"text": "登場作品:$(li)仮面ライダーガヴ (2024年TV放送)$(br2)$(l:gavv/devices/henshin_belt_gavv)ガヴ$(/l)の作成に使用されます。$(br2)$(l:gavv/devices/henshin_belt_gavv)ガヴ$(/l)装備時に使用すると$(l:gavv/riders/gavv#poppingummy)ポッピングミフォーム$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:poppingummy_gochizo",
+			"text": "$(l:gavv/items/blank_gochizo)ブランクゴチゾウ$(/l)を所持した状態で$(l:misc/items/foods#gummi_candy)グミキャンディ$(/l)を食べることで入手可能。$(br2)ドロップするmob:$(li)$(l:gavv/mobs/agent)エージェント$(/l)"
+		},
+      {
+        "type": "patchouli:text",
+        "anchor": "poppingummy_gochizo_peach",
+        "title": "ポッピングミゴチゾウ ピーチ味",
+        "text": "登場作品:$(li)仮面ライダーガヴ お菓子の家の侵略者 (2025年劇場公開)"
+      },
+      {
+        "type": "patchouli:spotlight",
+        "link_recipe": true,
+        "item": "kamenridercraft:poppingummy_gochizo_peach",
+        "title": " ",
+        "text": "$(l:gavv/items/blank_gochizo)ブランクゴチゾウ$(/l)を所持した状態で$(l:misc/items/foods#gummi_candy)グミキャンディ$(/l)を食べることで入手可能。"
+      },
+      {
+        "type": "patchouli:text",
+        "anchor": "poppingummy_gochizo_honey",
+        "title": "ポッピングミゴチゾウ はちみつ味",
+        "text": "登場作品:$(li)仮面ライダーガヴ お菓子の家の侵略者 (2025年劇場公開)"
+      },
+      {
+        "type": "patchouli:spotlight",
+        "link_recipe": true,
+        "item": "kamenridercraft:poppingummy_gochizo_honey",
+        "title": " ",
+        "text": "$(l:gavv/items/blank_gochizo)ブランクゴチゾウ$(/l)を所持した状態で$(l:misc/items/foods#gummi_candy)グミキャンディ$(/l)を食べることで入手可能。"
+      },
+      {
+        "type": "patchouli:text",
+        "anchor": "poppingummy_gochizo_muscat",
+        "title": "ポッピングミゴチゾウ マスカット味",
+        "text": "登場作品:$(li)DXライダーゴチゾウセット 新種発見！ver.01 (2025年玩具収録)"
+      },
+      {
+        "type": "patchouli:spotlight",
+        "link_recipe": true,
+        "item": "kamenridercraft:poppingummy_gochizo_muscat",
+        "title": " ",
+        "text": "$(l:gavv/items/blank_gochizo)ブランクゴチゾウ$(/l)を所持した状態で$(l:misc/items/foods#gummi_candy)グミキャンディ$(/l)を食べることで入手可能。"
+      },
+		{
+			"type": "patchouli:text",
+			"anchor": "punchingummy_gochizo",
+			"title": "パンチングミゴチゾウ",
+			"text": "登場作品:$(li)仮面ライダーガヴ (2024年TV放送)$(br2)$(l:gavv/devices/henshin_belt_gavv)ガヴ$(/l)装備時に使用すると$(l:gavv/riders/gavv#punchingummy)パンチングミゴチゾウ$(/l)または$(l:gavv/riders/gavv#kickingummy_punchingummy)キッキングミ&パンチングミアシスト$(/l)に変身できます。$(br2)$(l:gavv/devices/vrastumgear#vrastumgear_valen)ヴラスタムギア(ヴァレン)$(/l)装備時に使用すると$(l:gavv/riders/valen#frappe_punchingummy)パンチングミアシスト$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:punchingummy_gochizo",
+			"title": " ",
+			"text": "$(l:gavv/items/blank_gochizo)ブランクゴチゾウ$(/l)を所持した状態で$(l:misc/items/foods#gummi_candy)グミキャンディ$(/l)を食べることで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "kickingummy_gochizo",
+			"title": "キッキングミゴチゾウ",
+			"text": "登場作品:$(li)仮面ライダーガヴ (2024年TV放送)$(br2)$(l:gavv/devices/henshin_belt_gavv)ガヴ$(/l)装備時に使用すると$(l:gavv/riders/gavv#kickingummy)キッキングミアシスト$(/l)または$(l:gavv/riders/gavv#kickingummy_punchingummy)キッキングミ&パンチングミアシスト$(/l)に変身できます。$(br2)$(l:gavv/devices/vrastumgear#vrastumgear_valen)ヴラスタムギア(ヴァレン)$(/l)装備時に使用すると$(l:gavv/riders/valen#frappe_kickingummy)キッキングミアシスト$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:kickingummy_gochizo",
+			"title": " ",
+			"text": "$(l:gavv/items/blank_gochizo)ブランクゴチゾウ$(/l)を所持した状態で$(l:misc/items/foods#gummi_candy)グミキャンディ$(/l)を食べることで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "tsurigummy_gochizo",
+			"title": "釣りグミゴチゾウ",
+			"text": "登場作品:$(li)DXライダーゴチゾウスペシャルセット (2024年玩具収録)$(br2)$(l:gavv/devices/henshin_belt_gavv)ガヴ$(/l)装備時に使用すると$(l:gavv/riders/gavv#fishingummy)フィッシングミアシスト$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:tsurigummy_gochizo",
+			"title": " ",
+			"text": "$(l:gavv/items/blank_gochizo)ブランクゴチゾウ$(/l)を所持した状態で$(l:misc/items/foods#gummi_candy)グミキャンディ$(/l)を食べることで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "zakuzakuchips_gochizo",
+			"title": "ザクザクチップスゴチゾウ",
+			"text": "登場作品:$(li)仮面ライダーガヴ (2024年TV放送)$(br2)$(l:gavv/devices/henshin_belt_gavv)ガヴ$(/l)装備時に使用すると$(l:gavv/riders/gavv#zakuzakuchips)ザクザクチップスフォーム$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:zakuzakuchips_gochizo",
+			"title": " ",
+			"text": "$(l:gavv/items/blank_gochizo)ブランクゴチゾウ$(/l)を所持した状態で$(l:misc/items/foods#potato_snacks)ポテトチップス$(/l)を食べることで入手可能。"
+		},
+      {
+        "type": "patchouli:text",
+        "anchor": "zakuzakuchips_gochizo_garlic",
+        "title": "ザクザクチップスゴチゾウ ガーリック味",
+        "text": "登場作品:$(li)DXライダーゴチゾウセット 新種発見！ver.02 (2025年玩具収録)"
+      },
+      {
+        "type": "patchouli:spotlight",
+        "link_recipe": true,
+        "item": "kamenridercraft:zakuzakuchips_gochizo_garlic",
+        "title": " ",
+        "text": "$(l:gavv/items/blank_gochizo)ブランクゴチゾウ$(/l)を所持した状態で$(l:misc/items/foods#potato_snacks)ポテトチップス$(/l)を食べることで入手可能。"
+      },
+      {
+        "type": "patchouli:text",
+        "anchor": "zakuzakuchips_gochizo_barbecue",
+        "title": "ザクザクチップスゴチゾウ バーベキュー味",
+        "text": "登場作品:$(li)DXライダーゴチゾウセット 新種発見！ver.03 (2025年玩具収録)"
+      },
+      {
+        "type": "patchouli:spotlight",
+        "link_recipe": true,
+        "item": "kamenridercraft:zakuzakuchips_gochizo_barbecue",
+        "title": " ",
+        "text": "$(l:gavv/items/blank_gochizo)ブランクゴチゾウ$(/l)を所持した状態で$(l:misc/items/foods#potato_snacks)ポテトチップス$(/l)を食べることで入手可能。"
+      },
+		{
+			"type": "patchouli:text",
+			"anchor": "hirihirichips_gochizo",
+			"title": "ヒリヒリチップスゴチゾウ",
+			"text": "登場作品:$(li)仮面ライダーガヴ (2024年TV放送)$(br2)$(l:gavv/devices/henshin_belt_gavv)ガヴ$(/l)装備時に使用すると$(l:gavv/riders/gavv#hirihirichips)ヒリヒリチップスアシスト$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:hirihirichips_gochizo",
+			"title": " ",
+			"text": "$(l:gavv/items/blank_gochizo)ブランクゴチゾウ$(/l)を所持した状態で$(l:misc/items/foods#potato_snacks)ポテトチップス$(/l)を食べることで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "fuwamallow_gochizo",
+			"title": "ふわマロゴチゾウ",
+			"text": "登場作品:$(li)仮面ライダーガヴ (2024年TV放送)$(br2)$(l:gavv/devices/henshin_belt_gavv)ガヴ$(/l)装備時に使用すると$(l:gavv/riders/gavv#fuwamallow)ふわマロフォーム$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:fuwamallow_gochizo",
+			"title": " ",
+			"text": "$(l:gavv/items/blank_gochizo)ブランクゴチゾウ$(/l)を所持した状態で$(l:misc/items/foods#marshmallow)マシュマロ$(/l)を食べることで入手可能。"
+		},
+      {
+        "type": "patchouli:text",
+        "anchor": "fuwamallow_gochizo_lemon",
+        "title": "ふわマロゴチゾウ レモン味",
+        "text": "登場作品:$(li)DXライダーゴチゾウセット 新種発見！ver.01 (2025年玩具収録)"
+      },
+      {
+        "type": "patchouli:spotlight",
+        "link_recipe": true,
+        "item": "kamenridercraft:fuwamallow_gochizo_lemon",
+        "title": " ",
+        "text": "$(l:gavv/items/blank_gochizo)ブランクゴチゾウ$(/l)を所持した状態で$(l:misc/items/foods#marshmallow)マシュマロ$(/l)を食べることで入手可能。"
+      },
+		{
+			"type": "patchouli:text",
+			"anchor": "marumallow_gochizo",
+			"title": "まるマロゴチゾウ",
+			"text": "登場作品:$(li)仮面ライダーガヴ (2024年TV放送)$(br2)$(l:gavv/devices/henshin_belt_gavv)ガヴ$(/l)装備時に使用すると$(l:gavv/riders/gavv#marumallow)まるマロアシスト$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:marumallow_gochizo",
+			"title": " ",
+			"text": "$(l:gavv/items/blank_gochizo)ブランクゴチゾウ$(/l)を所持した状態で$(l:misc/items/foods#marshmallow)マシュマロ$(/l)を食べることで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "chocodan_gochizo",
+			"title": "チョコダンゴチゾウ",
+			"text": "登場作品:$(li)仮面ライダーガヴ (2024年TV放送)$(br2)$(l:gavv/arsenal/valenbuster)ヴァレンバスター$(/l)の作成に使用されます。$(br2)$(l:gavv/devices/henshin_belt_gavv)ガヴ$(/l)装備時に使用すると$(l:gavv/riders/gavv#chocodan)チョコダンフォーム$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:chocodan_gochizo",
+			"title": " ",
+			"text": "$(l:gavv/items/blank_gochizo)ブランクゴチゾウ$(/l)を所持した状態で$(l:misc/items/foods#chocolate_bar)チョコレート$(/l)を食べることで入手可能。"
+		},
+      {
+        "type": "patchouli:text",
+        "anchor": "chocodan_gochizo_strawberry",
+        "title": "チョコダンゴチゾウ いちご味",
+        "text": "登場作品:$(li)DXライダーゴチゾウセット 新種発見！ver.02 (2025年玩具収録)"
+      },
+      {
+        "type": "patchouli:spotlight",
+        "link_recipe": true,
+        "item": "kamenridercraft:chocodan_gochizo_strawberry",
+        "title": " ",
+        "text": "$(l:gavv/items/blank_gochizo)ブランクゴチゾウ$(/l)を所持した状態で$(l:misc/items/foods#chocolate_bar)チョコレート$(/l)を食べることで入手可能。"
+      },
+      {
+        "type": "patchouli:text",
+        "anchor": "chocodan_gochizo_matcha",
+        "title": "チョコダンゴチゾウ 抹茶味",
+        "text": "登場作品:$(li)DXライダーゴチゾウセット 新種発見！ver.01 (2025年玩具収録)"
+      },
+      {
+        "type": "patchouli:spotlight",
+        "link_recipe": true,
+        "item": "kamenridercraft:chocodan_gochizo_matcha",
+        "title": " ",
+        "text": "$(l:gavv/items/blank_gochizo)ブランクゴチゾウ$(/l)を所持した状態で$(l:misc/items/foods#chocolate_bar)チョコレート$(/l)を食べることで入手可能。"
+      },
+		{
+			"type": "patchouli:text",
+			"anchor": "chocodon_gochizo",
+			"title": "チョコドンゴチゾウ",
+			"text": "登場作品:$(li)仮面ライダーガヴ (2024年TV放送)$(br2)$(l:gavv/arsenal/valenbuster)ヴァレンバスター$(/l)の作成に使用されます。$(br2)$(l:gavv/devices/valenbuckle)ヴァレンバックル$(/l)装備時に使用すると$(l:gavv/riders/valen#chocodon)チョコドンフォーム$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:chocodon_gochizo",
+			"title": " ",
+			"text": "$(l:gavv/items/blank_gochizo)ブランクゴチゾウ$(/l)を所持した状態で$(l:misc/items/foods#chocolate_bar)チョコレート$(/l)を食べることで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "chocold_gochizo",
+			"title": "チョコルドゴチゾウ",
+			"text": "登場作品:$(li)仮面ライダーガヴ (2024年TV放送)$(br2)$(l:gavv/arsenal/valenbuster)ヴァレンバスター$(/l)の作成に使用されます。$(br2)$(l:gavv/devices/valenbuckle)ヴァレンバックル$(/l)装備時に使用すると$(l:gavv/riders/valen#chocold)チョコルドフォーム$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:chocold_gochizo",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:gavv/mobs/bitter_gavv)仮面ライダービターガヴ$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "gurucan_gochizo",
+			"title": "グルキャンゴチゾウ",
+			"text": "登場作品:$(li)仮面ライダーガヴ (2024年TV放送)$(br2)$(l:gavv/devices/henshin_belt_gavv)ガヴ$(/l)装備時に使用すると$(l:gavv/riders/gavv#gurucan)グルキャンフォーム$(/l)に変身できます。$(br2)$(l:gavv/devices/vrastumgear#vrastumgear_valen)ヴラスタムギア(ヴァレン)$(/l)装備時に使用すると$(l:gavv/riders/valen#frappe_gurucan)グルキャンアシスト$(/l)に変身できます。"
+		},
+      {
+        "type": "patchouli:spotlight",
+        "link_recipe": true,
+        "item": "kamenridercraft:gurucan_gochizo",
+        "title": " ",
+        "text": "$(l:gavv/items/blank_gochizo)ブランクゴチゾウ$(/l)を所持した状態で$(l:misc/items/foods#lollipop)グルキャンディー$(/l)または$(l:misc/items/foods#candy)滋養強壮キャンディーS$(/l)を食べることで入手可能。"
+      },
+      {
+        "type": "patchouli:text",
+        "anchor": "gurucan_gochizo_matcha_milk",
+        "title": "グルキャンゴチゾウ 抹茶ミルク味",
+        "text": "登場作品:$(li)DXライダーゴチゾウセット 新種発見！ver.01 (2025年玩具収録)"
+      },
+      {
+        "type": "patchouli:spotlight",
+        "link_recipe": true,
+        "item": "kamenridercraft:gurucan_gochizo_matcha_milk",
+        "title": " ",
+        "text": "$(l:gavv/items/blank_gochizo)ブランクゴチゾウ$(/l)を所持した状態で$(l:misc/items/foods#lollipop)グルキャンディー$(/l)または$(l:misc/items/foods#candy)滋養強壮キャンディーS$(/l)を食べることで入手可能。"
+      },
+      {
+        "type": "patchouli:text",
+        "anchor": "gurucan_gochizo_orange",
+        "title": "グルキャンゴチゾウ オレンジ味",
+        "text": "登場作品:$(li)DXライダーゴチゾウセット 新種発見！ver.02 (2025年玩具収録)"
+      },
+      {
+        "type": "patchouli:spotlight",
+        "link_recipe": true,
+        "item": "kamenridercraft:gurucan_gochizo_orange",
+        "title": " ",
+        "text": "$(l:gavv/items/blank_gochizo)ブランクゴチゾウ$(/l)を所持した状態で$(l:misc/items/foods#lollipop)グルキャンディー$(/l)または$(l:misc/items/foods#candy)滋養強壮キャンディーS$(/l)を食べることで入手可能。"
+      },
+		{
+			"type": "patchouli:text",
+			"anchor": "vrocan_gochizo",
+			"title": "ブルキャンゴチゾウ",
+			"text": "登場作品:$(li)仮面ライダーガヴ (2024年TV放送)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:vrocan_gochizo",
+			"title": " ",
+			"text": "$(l:gavv/items/blank_gochizo)ブランクゴチゾウ$(/l)を所持した状態で$(l:misc/items/foods#lollipop)グルキャンディー$(/l)または$(l:misc/items/foods#candy)滋養強壮キャンディーS$(/l)を食べることで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "bakucan_gochizo",
+			"title": "バクキャンゴチゾウ",
+			"text": "登場作品:$(li)仮面ライダーガヴ (2024年TV放送)$(br2)$(l:gavv/devices/henshin_belt_gavv)ガヴ$(/l)装備時に使用すると$(l:gavv/riders/gavv#bakucan)バクキャンアシスト$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:bakucan_gochizo",
+			"title": " ",
+			"text": "$(l:gavv/items/blank_gochizo)ブランクゴチゾウ$(/l)を所持した状態で$(l:misc/items/foods#lollipop)グルキャンディー$(/l)または$(l:misc/items/foods#candy)滋養強壮キャンディーS$(/l)を食べることで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "partea_gochizo",
+			"title": "パーティースコーンゴチゾウ",
+			"text": "登場作品:$(li)仮面ライダーガヴ おかしなお菓子なティーパーティー (2025年上演)$(br2)$(l:gavv/devices/henshin_belt_gavv)ガヴ$(/l)装備時に使用すると$(l:gavv/riders/gavv#partea_scone)パーティースコーンフォーム$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:partea_gochizo",
+			"title": " ",
+			"text": "$(l:misc/stageshow)ステージショー$(/l)内部にて入手可能。"
+		},
+      {
+        "type": "patchouli:text",
+        "anchor": "kinchoco_gochizo",
+        "title": "金チョコゴチゾウ",
+        "text": "登場作品:$(li)仮面ライダーガヴ ファイナルステージ (2025年上演)$(br2)$(l:gavv/devices/henshin_belt_gavv)ガヴ$(/l)装備時に使用すると$(l:gavv/riders/gavv#kin_choco)金チョコフォーム$(/l)に変身できます。"
+      },
+      {
+        "type": "patchouli:spotlight",
+        "link_recipe": true,
+        "item": "kamenridercraft:kinchoco_gochizo",
+        "title": " ",
+        "text": "$(l:misc/stageshow)ステージショー$(/l)内部にて入手可能。"
+      },
+      {
+        "type": "patchouli:text",
+        "anchor": "uirou_gochizo",
+        "title": "ういろうゴチゾウ",
+        "text": "登場作品:$(li)仮面ライダーガヴ ファイナルステージ (2025年上演)$(br2)$(l:gavv/devices/henshin_belt_gavv)ガヴ$(/l)装備時に使用すると$(l:gavv/riders/gavv#uirou)ういろうフォーム$(/l)に変身できます。"
+      },
+      {
+        "type": "patchouli:spotlight",
+        "link_recipe": true,
+        "item": "kamenridercraft:uirou_gochizo",
+        "title": " ",
+        "text": "$(l:misc/stageshow)ステージショー$(/l)内部にて入手可能。"
+      },
+      {
+        "type": "patchouli:text",
+        "anchor": "mensen_gochizo",
+        "title": "メンセンゴチゾウ",
+        "text": "登場作品:$(li)仮面ライダーガヴ ファイナルステージ (2025年上演)$(br2)$(l:gavv/devices/henshin_belt_gavv)ガヴ$(/l)装備時に使用すると$(l:gavv/riders/gavv#men_sen)メンセンフォーム$(/l)に変身できます。"
+      },
+      {
+        "type": "patchouli:spotlight",
+        "link_recipe": true,
+        "item": "kamenridercraft:mensen_gochizo",
+        "title": " ",
+        "text": "$(l:misc/stageshow)ステージショー$(/l)内部にて入手可能。"
+      },
+      {
+        "type": "patchouli:text",
+        "anchor": "takosen_gochizo",
+        "title": "たこせんゴチゾウ",
+        "text": "登場作品:$(li)仮面ライダーガヴ ファイナルステージ (2025年上演)$(br2)$(l:gavv/devices/henshin_belt_gavv)ガヴ$(/l)装備時に使用すると$(l:gavv/riders/gavv#tako_sen)たこせんフォーム$(/l)に変身できます。"
+      },
+      {
+        "type": "patchouli:spotlight",
+        "link_recipe": true,
+        "item": "kamenridercraft:takosen_gochizo",
+        "title": " ",
+        "text": "$(l:misc/stageshow)ステージショー$(/l)内部にて入手可能。"
+      },
+      {
+        "type": "patchouli:text",
+        "anchor": "ningyo_gochizo",
+        "title": "ニンギョーゴチゾウ",
+        "text": "登場作品:$(li)仮面ライダーガヴ ファイナルステージ (2025年上演)$(br2)$(l:gavv/devices/henshin_belt_gavv)ガヴ$(/l)装備時に使用すると$(l:gavv/riders/gavv#ningyo)ニンギョーフォーム$(/l)に変身できます。"
+      },
+      {
+        "type": "patchouli:spotlight",
+        "link_recipe": true,
+        "item": "kamenridercraft:ningyo_gochizo",
+        "title": " ",
+        "text": "$(l:misc/stageshow)ステージショー$(/l)内部にて入手可能。"
+      },
+		{
+			"type": "patchouli:text",
+			"anchor": "bushel_gochizo",
+			"title": "ブシュエルゴチゾウ",
+			"text": "登場作品:$(li)仮面ライダーガヴ (2024年TV放送)$(br2)$(l:gavv/devices/henshin_belt_gavv)ガヴ$(/l)装備時に使用すると$(l:gavv/riders/gavv#bushel)ブシュエルフォーム$(/l)に変身できます。$(br2)$(l:gavv/devices/valenbuckle)ヴァレンバックル$(/l)装備時に使用すると$(l:gavv/riders/valen#bushel)ブシュエルフォーム$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:bushel_gochizo",
+			"title": " ",
+			"text": "$(l:gavv/items/blank_gochizo)ブランクゴチゾウ$(/l)を所持した状態でケーキを食べることで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "kungfu_ramen_gochizo",
+			"title": "カンフーラーメンゴチゾウ",
+			"text": "登場作品:$(li)仮面ライダーガヴ お菓子なグルメで Woo! マイ ワカメーン！ (2025年OV発売)$(br2)$(l:gavv/devices/henshin_belt_gavv)ガヴ$(/l)装備時に使用すると$(l:gavv/riders/gavv#shield_snack)シールドスナックフォーム$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:kungfu_ramen_gochizo",
+			"title": " ",
+          "text": "$(l:gavv/items/blank_gochizo)ブランクゴチゾウ$(/l)を所持した状態で$(l:misc/items/foods#potato_snacks)ポテトチップス$(/l)を食べることで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "choco_treasure_gochizo",
+			"title": "チョコトレジャーゴチゾウ",
+			"text": "登場作品:$(li)仮面ライダーガヴ お菓子なグルメで Woo! マイ ワカメーン！ (2025年OV発売)$(br2)$(l:gavv/devices/henshin_belt_gavv)ガヴ$(/l)装備時に使用すると$(l:gavv/riders/gavv#choco_t)チョコティーアシスト$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:choco_treasure_gochizo",
+			"title": " ",
+          "text": "$(l:gavv/items/blank_gochizo)ブランクゴチゾウ$(/l)を所持した状態で$(l:misc/items/foods#chocolate_bar)チョコレート$(/l)を食べることで入手可能。"
+		},
+      {
+        "type": "patchouli:text",
+        "anchor": "umaibo_gochizo",
+        "title": "うまい棒ゴチゾウ",
+        "text": "登場作品:$(li)DXライダーゴチゾウ スペシャルセット -うまい棒コラボver.- (2025年玩具収録)$(br2)$(l:gavv/devices/henshin_belt_gavv)ガヴ$(/l)装備時に使用すると$(l:gavv/riders/gavv#shot_snack)ショットスナックフォーム$(/l)に変身できます。"
+      },
+      {
+        "type": "patchouli:spotlight",
+        "link_recipe": true,
+        "item": "kamenridercraft:umaibo_gochizo",
+        "title": " ",
+        "text": "$(l:gavv/items/blank_gochizo)ブランクゴチゾウ$(/l)を所持した状態で$(l:misc/items/foods#corn_snack)コーンスナック$(/l)を食べることで入手可能。"
+      },
+		{
+			"type": "patchouli:text",
+			"anchor": "caking_gochizo",
+			"title": "ケーキングゴチゾウ",
+			"text": "登場作品:$(li)仮面ライダーガヴ (2024年TV放送)$(br2)$(l:gavv/devices/henshin_belt_gavv)ガヴ$(/l)装備時に使用すると$(l:gavv/riders/gavv#caking)ケーキングフォーム$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:caking_gochizo",
+			"title": " ",
+			"text": "$(l:gavv/items/blank_gochizo)ブランクゴチゾウ$(/l)を所持した状態でケーキを食べることで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "blizzardsorbei_gochizo",
+			"title": "ブリザードソルベエゴチゾウ",
+			"text": "登場作品:$(li)仮面ライダーガヴ (2024年TV放送)$(br2)$(l:gavv/devices/henshin_belt_gavv)ガヴ$(/l)装備時に使用すると$(l:gavv/riders/gavv#blizzardsorbet)ブリザードソルベフォーム$(/l)に変身できます。$(br2)スニークしながら右クリックをすることで$(l:gavv/mobs/whipped_soldier)ホイップ兵$(/l)の大きさを変えることができます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:blizzardsorbei_gochizo",
+			"title": " ",
+			"text": "$(l:gavv/items/prototype_cup_gochizo)人造ゴチゾウ$(/l)を所持した状態で$(l:misc/items/foods#icepop)アイス$(/l)を食べることで入手可能。"
+		},
+      {
+        "type": "patchouli:text",
+        "anchor": "amazingummy_gochizo",
+        "title": "アメイジングミゴチゾウ",
+        "text": "登場作品:$(li)仮面ライダーガヴ (2024年TV放送)$(br2)$(l:gavv/devices/henshin_belt_gavv)ガヴ$(/l)装備時に使用すると$(l:gavv/riders/gavv#amazingummy)アメイジングミフォーム$(/l)に変身できます。"
+      },
+      {
+        "type": "patchouli:spotlight",
+        "link_recipe": true,
+        "item": "kamenridercraft:amazingummy_gochizo",
+        "title": " ",
+        "text": "ドロップするmob:$(li)$(l:gavv/mobs/bocca_jaldak)ボッカ・ジャルダック$(/l) (満タンの$(l:gavv/items/gochipod)ゴチポッド$(/l)を所持した状態のみ)"
+      },
+      {
+        "type": "patchouli:text",
+        "anchor": "hexenheim_gochizo",
+        "title": "ヘクセンハイムゴチゾウ",
+        "text": "登場作品:$(li)仮面ライダーガヴ お菓子の家の侵略者 (2025年劇場公開)$(br2)$(l:gavv/devices/henshin_belt_gavv)ガヴ$(/l)装備時に使用すると$(l:gavv/riders/gavv#hexenheim)ヘクセンハイムフォーム$(/l)に変身できます。"
+      },
+      {
+        "type": "patchouli:spotlight",
+        "link_recipe": true,
+        "item": "kamenridercraft:hexenheim_gochizo",
+        "title": " ",
+        "text": "ドロップするmob:$(li)$(l:gavv/mobs/caries)仮面ライダーカリエス$(/l)"
+      },
+      {
+        "type": "patchouli:text",
+        "anchor": "uehouse_gochizo",
+        "title": "ウエハウスゴチゾウ",
+        "text": "登場作品:$(li)仮面ライダーガヴ お菓子の家の侵略者 (2025年劇場公開)"
+      },
+      {
+        "type": "patchouli:spotlight",
+        "link_recipe": true,
+        "item": "kamenridercraft:uehouse_gochizo",
+        "title": " ",
+        "text": "$(l:gavv/items/prototype_cup_gochizo)人造ゴチゾウ$(/l)を所持した状態でケーキを食べることで入手可能。"
+      },
+		{
+			"type": "patchouli:text",
+			"anchor": "doumaru_gochizo",
+			"title": "ドーマルゴチゾウ",
+			"text": "登場作品:$(li)仮面ライダーガヴ (2024年TV放送)$(br2)$(l:gavv/devices/valenbuckle)ヴァレンバックル$(/l)装備時に使用すると$(l:gavv/riders/valen#doumaru)ドーマルフォーム$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:doumaru_gochizo",
+			"title": " ",
+			"text": "$(l:gavv/items/blank_gochizo)ブランクゴチゾウ$(/l)を所持した状態で$(l:misc/items/foods#donut)ドーナツ$(/l)を食べることで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "frappeis_gochizo",
+			"title": "フラッペいずゴチゾウ",
+			"text": "登場作品:$(li)仮面ライダーガヴ (2024年TV放送)$(br2)$(l:gavv/devices/vrastumgear)ヴラスタムギア(ヴァレン)$(/l)装備時に使用すると$(l:gavv/riders/valen#frappe)フラッペカスタム$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:frappeis_gochizo",
+			"title": " ",
+			"text": "$(l:gavv/items/prototype_cup_gochizo)人造ゴチゾウ$(/l)を所持した状態で$(l:misc/items/foods#coffee)コーヒー$(/l)または$(l:misc/items/foods#chocolate_bar)チョコレート$(/l)を食べることで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "chocorappa_gochizo",
+			"title": "チョコらっぱゴチゾウ",
+			"text": "登場作品:$(li)仮面ライダーガヴ ギルティパルフェ (2025年Vシネマ発売)$(br2)$(l:gavv/devices/valenbuckle)ヴァレンバックル$(/l)装備時に使用すると$(l:gavv/riders/valen#parfait)パフェモード$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:chocorappa_gochizo",
+			"title": " ",
+			"text": "サバイバルでの入手は現時点で不可能です。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "doppudding_gochizo",
+			"title": "どっプリンゴチゾウ",
+			"text": "登場作品:$(li)仮面ライダーガヴ (2024年TV放送)$(br2)$(l:gavv/devices/vrastumgear)ヴラスタムギア(ヴラム)$(/l)装備時に使用すると$(l:gavv/riders/vram#doppudding)プリンカスタム$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:doppudding_gochizo",
+			"title": " ",
+			"text": "$(l:misc/villagers#agent_villager)ストマック社エージェント$(/l)との取引で入手可能。"
+		},
+      {
+        "type": "patchouli:text",
+        "anchor": "purujelly_gochizo",
+        "title": "ぷるゼリーゴチゾウ",
+        "text": "登場作品:$(li)仮面ライダーガヴ (2024年TV放送)$(br2)$(l:gavv/devices/vrastumgear)ヴラスタムギア(ヴラム)$(/l)装備時に使用すると$(l:gavv/riders/vram#purujelly)ゼリーカスタム$(/l)に変身できます。"
+      },
+      {
+        "type": "patchouli:spotlight",
+        "link_recipe": true,
+        "item": "kamenridercraft:purujelly_gochizo",
+        "title": " ",
+        "text": "$(l:misc/villagers#agent_villager)ストマック社エージェント$(/l)との取引で入手可能。"
+      },
+      {
+        "type": "patchouli:text",
+        "anchor": "purujelly_noir_gochizo",
+        "title": "ぷるゼリーノアールゴチゾウ",
+        "text": "登場作品:$(li)仮面ライダーヴラム ルートストマック (2025年配信開始)$(br2)$(l:gavv/devices/vrastumgear)ヴラスタムギア(ヴラム)$(/l)装備時に使用すると$(l:gavv/riders/vram#purujelly_noir)ゼリーカスタムノアール$(/l)に変身できます。"
+      },
+      {
+        "type": "patchouli:spotlight",
+        "link_recipe": true,
+        "item": "kamenridercraft:purujelly_noir_gochizo",
+        "title": " ",
+        "text": "$(l:misc/villagers#agent_villager)ストマック社エージェント$(/l)との取引で入手可能。"
+      },
+		{
+			"type": "patchouli:text",
+			"anchor": "puddinte_gochizo",
+			"title": "プリンテゴチゾウ",
+			"text": "登場作品:$(li)仮面ライダーガヴ (2024年TV放送)$(br2)$(l:gavv/devices/vrastumgear)ヴラスタムギア(ヴラム)$(/l)装備時に使用すると$(l:gavv/riders/vram#a_la_mode)アラモードモード$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:puddinte_gochizo",
+			"title": " ",
+			"text": "$(l:gavv/items/prototype_cup_gochizo)人造ゴチゾウ$(/l)を所持した状態で$(l:misc/items/foods#pudding)プリン$(/l)を食べることで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "shouma_doppudding_gochizo",
+			"title": "どっプリンゴチゾウ(ショウマVer.)",
+			"text": "登場作品:$(li)仮面ライダーガヴ (2024年TV放送)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:shouma_doppudding_gochizo",
+			"title": " ",
+			"text": "$(l:gavv/items/blank_gochizo)ブランクゴチゾウ$(/l)を所持した状態で$(l:misc/items/foods#pudding)プリン$(/l)を食べることで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "prujelly_gochizo",
+			"title": "ぷるゼリーゴチゾウ",
+			"text": "登場作品:$(li)仮面ライダーガヴ (2024年TV放送)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:prujelly_gochizo",
+			"title": " ",
+			"text": "$(l:gavv/items/blank_gochizo)ブランクゴチゾウ$(/l)を所持した状態で$(l:misc/items/foods#pudding)プリン$(/l)を食べることで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "sparkingummy_gochizo",
+			"title": "スパーキングミゴチゾウ",
+			"text": "登場作品:$(li)仮面ライダーガヴ (2024年TV放送)$(br2)$(l:gavv/devices/henshin_belt_bitter_gavv)ビターガヴ$(/l)装備時に使用すると$(l:gavv/riders/bitter_gavv#sparkingummy)スパーキングミフォーム$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:sparkingummy_gochizo",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:gavv/mobs/bitter_gavv)仮面ライダービターガヴ$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "breacookie_gochizo",
+			"title": "ブレイクッキーゴチゾウ",
+			"text": "登場作品:$(li)仮面ライダーガヴ (2024年TV放送)$(br2)$(l:gavv/arsenal/bakemagnum)ベイクマグナム$(/l)の作成に使用されます。$(br2)$(l:gavv/devices/henshin_belt_bitter_gavv)ビターガヴ$(/l)装備時に使用すると$(l:gavv/riders/bitter_gavv#breacookie)ブレイクッキーフォーム$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:breacookie_gochizo",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:gavv/mobs/bitter_gavv)仮面ライダービターガヴ$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "bakibakistick_gochizo",
+			"title": "バキバキスティックゴチゾウ",
+			"text": "登場作品:$(li)仮面ライダーガヴ (2024年TV放送)$(br2)$(l:gavv/devices/henshin_belt_bitter_gavv)ビターガヴ$(/l)装備時に使用すると$(l:gavv/riders/bitter_gavv#bakibaki_stick)バキバキスティックフォーム$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:bakibakistick_gochizo",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:gavv/mobs/bitter_gavv)仮面ライダービターガヴ$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "marble_breacookie_gochizo",
+			"title": "マーブルブレイクッキーゴチゾウ",
+			"text": "登場作品:$(li)仮面ライダーガヴ (2024年TV放送)$(br2)$(l:gavv/devices/henshin_belt_bitter_gavv)ビターガヴ$(/l)装備時に使用すると$(l:gavv/riders/bitter_gavv#marble_breacookie)マーブルブレイクッキーフォーム$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:marble_breacookie_gochizo",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:gavv/mobs/bitter_gavv)仮面ライダービターガヴ$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "vrocanspicy_gochizo",
+			"title": "ブルキャンスパイシーゴチゾウ",
+			"text": "登場作品:$(li)仮面ライダーガヴ (2024年TV放送)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:vrocanspicy_gochizo",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:gavv/mobs/bitter_gavv)仮面ライダービターガヴ$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "terror_gochizo",
+			"title": "テラーゴチゾウ",
+			"text": "登場作品:$(li)仮面ライダーガヴ お菓子の家の侵略者 (2025年劇場公開)$(br2)$(l:gavv/devices/henshin_belt_caries_gavv)ブリードガヴ$(/l)の作成に使用されます。$(br2)$(l:gavv/devices/henshin_belt_caries_gavv)ブリードガヴ$(/l)装備時に使用すると$(l:gavv/riders/caries#c1)C1$(/l)または$(l:gavv/riders/caries#c3)C3$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:terror_gochizo",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:gavv/mobs/caries)仮面ライダーカリエス$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "cookiekie_gochizo",
+			"title": "クッキッキーゴチゾウ",
+			"text": "登場作品:$(li)仮面ライダーガヴ (2024年TV放送)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:cookiekie_gochizo",
+			"title": " ",
+			"text": "$(l:gavv/items/blank_gochizo)ブランクゴチゾウ$(/l)を所持した状態でクッキーを食べることで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "byunbei_gochizo",
+			"title": "ビュンベイゴチゾウ",
+			"text": "登場作品:$(li)仮面ライダーガヴ (2024年TV放送)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:byunbei_gochizo",
+			"title": " ",
+			"text": "$(l:gavv/items/blank_gochizo)ブランクゴチゾウ$(/l)を所持した状態でクッキーを食べることで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "eleganmacaron_gochizo",
+			"title": "エレガンマカロンゴチゾウ",
+			"text": "登場作品:$(li)仮面ライダーガヴ (2024年TV放送)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:eleganmacaron_gochizo",
+			"title": " ",
+			"text": "$(l:gavv/items/blank_gochizo)ブランクゴチゾウ$(/l)を所持した状態でクッキーを食べることで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "caramelmel_gochizo",
+			"title": "キャラメルメルゴチゾウ",
+			"text": "登場作品:$(li)DXキャラメルメルゴチゾウ (2024年玩具収録)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:caramelmel_gochizo",
+			"title": " ",
+			"text": "$(l:gavv/items/blank_gochizo)ブランクゴチゾウ$(/l)を所持した状態で$(l:misc/items/foods#lollipop)グルキャンディー$(/l)または$(l:misc/items/foods#candy)滋養強壮キャンディーS$(/l)を食べることで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "popburn_gochizo",
+			"title": "ポップバーンゴチゾウ",
+			"text": "登場作品:$(li)仮面ライダーガヴ (2024年TV放送)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:popburn_gochizo",
+			"title": " ",
+			"text": "$(l:gavv/items/blank_gochizo)ブランクゴチゾウ$(/l)を所持した状態で$(l:misc/items/foods#corn_snack)コーンスナック$(/l)を食べることで入手可能。"
+		},
+      {
+        "type": "patchouli:text",
+        "anchor": "popburn_gochizo_caramel",
+        "title": "ポップバーンゴチゾウ キャラメル味",
+        "text": "登場作品:$(li)DX ポップバーンゴチゾウ キャラメル味 (2025年玩具収録)"
+      },
+      {
+        "type": "patchouli:spotlight",
+        "link_recipe": true,
+        "item": "kamenridercraft:popburn_gochizo_caramel",
+        "title": " ",
+        "text": "$(l:gavv/items/blank_gochizo)ブランクゴチゾウ$(/l)を所持した状態で$(l:misc/items/foods#corn_snack)コーンスナック$(/l)を食べることで入手可能。"
+      },
+		{
+			"type": "patchouli:text",
+			"anchor": "oshiruko_gochizo",
+			"title": "おしるこゴチゾウ",
+			"text": "登場作品:$(li)仮面ライダーガヴ (2024年TV放送)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:oshiruko_gochizo",
+			"title": " ",
+			"text": "$(l:gavv/items/blank_gochizo)ブランクゴチゾウ$(/l)を所持した状態で$(l:misc/items/foods#marshmallow)マシュマロ$(/l)を食べることで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "bubbleramune_gochizo",
+			"title": "バブルラムネゴチゾウ",
+			"text": "登場作品:$(li)仮面ライダーガヴ (2024年TV放送)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:bubbleramune_gochizo",
+			"title": " ",
+			"text": "$(l:gavv/items/blank_gochizo)ブランクゴチゾウ$(/l)を所持した状態で$(l:misc/items/foods#lollipop)グルキャンディー$(/l)または$(l:misc/items/foods#candy)滋養強壮キャンディーS$(/l)を食べることで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "bubbleramune_gochizo_peach",
+			"title": "バブルラムネゴチゾウ ピーチ味",
+			"text": "登場作品:$(li)DXライダーゴチゾウセット03 (2024年玩具収録)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:bubbleramune_gochizo_peach",
+			"title": " ",
+			"text": "$(l:gavv/items/blank_gochizo)ブランクゴチゾウ$(/l)を所持した状態で$(l:misc/items/foods#lollipop)グルキャンディー$(/l)または$(l:misc/items/foods#candy)滋養強壮キャンディーS$(/l)を食べることで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "wafusaku_gochizo",
+			"title": "ワフサクゴチゾウ",
+			"text": "登場作品:$(li)DXライダーゴチゾウセット04 (2025年玩具収録)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:wafusaku_gochizo",
+			"title": " ",
+			"text": "$(l:gavv/items/blank_gochizo)ブランクゴチゾウ$(/l)を所持した状態で$(l:misc/items/foods#pancake)ホットケーキ$(/l)を食べることで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "mofupachi_gochizo",
+			"title": "もふパチゴチゾウ",
+			"text": "登場作品:$(li)DXライダーゴチゾウセット04 (2025年玩具収録)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:mofupachi_gochizo",
+			"title": " ",
+			"text": "$(l:gavv/items/blank_gochizo)ブランクゴチゾウ$(/l)を所持した状態で$(l:misc/items/foods#lollipop)グルキャンディー$(/l)または$(l:misc/items/foods#candy)滋養強壮キャンディーS$(/l)を食べることで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "hagigoro_gochizo",
+			"title": "はぎごろゴチゾウ",
+			"text": "登場作品:$(li)DXライダーゴチゾウセット04 (2025年玩具収録)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:hagigoro_gochizo",
+			"title": " ",
+			"text": "$(l:gavv/items/blank_gochizo)ブランクゴチゾウ$(/l)を所持した状態で$(l:misc/items/foods#dango)団子$(/l)を食べることで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "hotcaken_gochizo",
+			"title": "ホットケイクンゴチゾウ",
+			"text": "登場作品:$(li)DXライダーゴチゾウセット05 (2025年玩具収録)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:hotcaken_gochizo",
+			"title": " ",
+			"text": "$(l:gavv/items/blank_gochizo)ブランクゴチゾウ$(/l)を所持した状態で$(l:misc/items/foods#pancake)ホットケーキ$(/l)を食べることで入手可能。"
+		},
+      {
+        "type": "patchouli:text",
+        "anchor": "happimuffi_gochizo",
+        "title": "ハピマフィゴチゾウ",
+        "text": "登場作品:$(li)仮面ライダーガヴ (2024年TV放送)$(br2)$(l:gavv/devices/henshin_belt_gavv)ガヴ$(/l)装備時に使用すると$(l:gavv/riders/gavv#caking)ケーキングフォーム$(/l)に変身できます。"
+      },
+      {
+        "type": "patchouli:spotlight",
+        "link_recipe": true,
+        "item": "kamenridercraft:happimuffi_gochizo",
+        "title": " ",
+        "text": "$(l:gavv/items/blank_gochizo)ブランクゴチゾウ$(/l)を所持した状態でケーキを食べることで入手可能。"
+      },
+      {
+        "type": "patchouli:text",
+        "anchor": "konpeiton_gochizo",
+        "title": "コンペイトンゴチゾウ",
+        "text": "登場作品:$(li)ゴチゾウパーティー (2025年配信開始)$(br2)$(l:gavv/devices/henshin_belt_gavv)ガヴ$(/l)装備時に使用すると$(l:gavv/riders/gavv#caking)ケーキングフォーム$(/l)に変身できます。"
+      },
+      {
+        "type": "patchouli:spotlight",
+        "link_recipe": true,
+        "item": "kamenridercraft:konpeiton_gochizo",
+        "title": " ",
+        "text": "$(l:gavv/items/blank_gochizo)ブランクゴチゾウ$(/l)を所持した状態で$(l:misc/items/foods#lollipop)グルキャンディー$(/l)または$(l:misc/items/foods#candy)滋養強壮キャンディーS$(/l)を食べることで入手可能。"
+      },
+		{
+			"type": "patchouli:text",
+			"anchor": "crepuna_gochizo",
+			"title": "クレプーナゴチゾウ",
+			"text": "登場作品:$(li)DXライダーゴチゾウセット05 (2025年玩具収録)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:crepuna_gochizo",
+			"title": " ",
+			"text": "$(l:gavv/items/blank_gochizo)ブランクゴチゾウ$(/l)を所持した状態で$(l:misc/items/foods#pancake)ホットケーキ$(/l)を食べることで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "amondcokikkie_gochizo",
+			"title": "アモンドクッキッキーゴチゾウ",
+			"text": "登場作品:$(li)DXライダーゴチゾウセット05 (2025年玩具収録)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:amondcokikkie_gochizo",
+			"title": " ",
+			"text": "$(l:gavv/items/blank_gochizo)ブランクゴチゾウ$(/l)を所持した状態でクッキーを食べることで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "doranosuke_gochizo",
+			"title": "どらのすけゴチゾウ",
+			"text": "登場作品:$(li)DXライダーゴチゾウセット06 (2025年玩具収録)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:doranosuke_gochizo",
+			"title": " ",
+			"text": "$(l:gavv/items/blank_gochizo)ブランクゴチゾウ$(/l)を所持した状態で$(l:misc/items/foods#pancake)ホットケーキ$(/l)を食べることで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "mitaramotti_gochizo",
+			"title": "みたらもっちゴチゾウ",
+			"text": "登場作品:$(li)DXライダーゴチゾウセット06 (2025年玩具収録)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:mitaramotti_gochizo",
+			"title": " ",
+			"text": "$(l:gavv/items/blank_gochizo)ブランクゴチゾウ$(/l)を所持した状態で$(l:misc/items/foods#dango)団子$(/l)を食べることで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "mogimaru_gochizo",
+			"title": "もぎまるゴチゾウ",
+			"text": "登場作品:$(li)DXライダーゴチゾウセット06 (2025年玩具収録)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:mogimaru_gochizo",
+			"title": " ",
+			"text": "$(l:gavv/items/blank_gochizo)ブランクゴチゾウ$(/l)を所持した状態で$(l:misc/items/foods#dango)団子$(/l)を食べることで入手可能。"
+		},
+      {
+        "type": "patchouli:text",
+        "anchor": "sporki_gochizo",
+        "title": "スポーキゴチゾウ",
+        "text": "登場作品:$(li)ゴチゾウパーティー (2025年配信開始)"
+      },
+      {
+        "type": "patchouli:spotlight",
+        "link_recipe": true,
+        "item": "kamenridercraft:sporki_gochizo",
+        "title": " ",
+        "text": "$(l:gavv/items/blank_gochizo)ブランクゴチゾウ$(/l)を所持した状態でケーキを食べることで入手可能。"
+      },
+      {
+        "type": "patchouli:text",
+        "anchor": "gumgumgum_gochizo",
+        "title": "ガムガムガムゴチゾウ",
+        "text": "登場作品:$(li)ゴチゾウパーティー (2025年配信開始)"
+      },
+      {
+        "type": "patchouli:spotlight",
+        "link_recipe": true,
+        "item": "kamenridercraft:gumgumgum_gochizo",
+        "title": " ",
+        "text": "$(l:misc/items/gashapon_capsules#gashapon_capsule)ガシャポンカプセル$(/l)を開封することで入手可能。"
+      },
+		{
+			"type": "patchouli:text",
+			"anchor": "morinagaramune_gochizo",
+			"title": "森永ラムネゴチゾウ",
+			"text": "登場作品:$(li)仮面ライダーガヴ お菓子ガヴガヴキャンペーン (2024年開催)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:morinagaramune_gochizo",
+			"title": " ",
+			"text": "$(l:gavv/items/blank_gochizo)ブランクゴチゾウ$(/l)を所持した状態で$(l:misc/items/foods#lollipop)グルキャンディー$(/l)または$(l:misc/items/foods#candy)滋養強壮キャンディーS$(/l)を食べることで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "angelpie_gochizo",
+			"title": "エンゼルパイゴチゾウ",
+			"text": "登場作品:$(li)仮面ライダーガヴ お菓子ガヴガヴキャンペーン (2024年開催)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:angelpie_gochizo",
+			"title": " ",
+			"text": "$(l:gavv/items/blank_gochizo)ブランクゴチゾウ$(/l)を所持した状態で$(l:misc/items/foods#marshmallow)マシュマロ$(/l)を食べることで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "artcandy_gochizo",
+			"title": "パパバブルアートキャンディゴチゾウ",
+			"text": "登場作品:$(li)仮面ライダーガヴ お菓子ガヴガヴキャンペーン (2024年開催)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:artcandy_gochizo",
+			"title": " ",
+			"text": "$(l:gavv/items/blank_gochizo)ブランクゴチゾウ$(/l)を所持した状態で$(l:misc/items/foods#lollipop)グルキャンディー$(/l)または$(l:misc/items/foods#candy)滋養強壮キャンディーS$(/l)を食べることで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "bonchiage_gochizo",
+			"title": "ぼんち揚ゴチゾウ",
+			"text": "登場作品:$(li)仮面ライダーガヴ お菓子ガヴガヴキャンペーン (2024年開催)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:bonchiage_gochizo",
+			"title": " ",
+			"text": "$(l:gavv/items/blank_gochizo)ブランクゴチゾウ$(/l)を所持した状態で$(l:misc/items/foods#potato_snacks)ポテトチップス$(/l)を食べることで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "chocoball_gochizo",
+			"title": "チョコボールゴチゾウ",
+			"text": "登場作品:$(li)仮面ライダーガヴ お菓子ガヴガヴキャンペーン (2024年開催)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:chocoball_gochizo",
+			"title": " ",
+			"text": "$(l:gavv/items/blank_gochizo)ブランクゴチゾウ$(/l)を所持した状態で$(l:misc/items/foods#chocolate_bar)チョコレート$(/l)を食べることで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "chocopie_gochizo",
+			"title": "チョコパイゴチゾウ",
+			"text": "登場作品:$(li)仮面ライダーガヴ お菓子ガヴガヴキャンペーン (2024年開催)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:chocopie_gochizo",
+			"title": " ",
+			"text": "$(l:gavv/items/blank_gochizo)ブランクゴチゾウ$(/l)を所持した状態でクッキーを食べることで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "crunky_gochizo",
+			"title": "クランキーゴチゾウ",
+			"text": "登場作品:$(li)仮面ライダーガヴ お菓子ガヴガヴキャンペーン (2024年開催)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:crunky_gochizo",
+			"title": " ",
+			"text": "$(l:gavv/items/blank_gochizo)ブランクゴチゾウ$(/l)を所持した状態で$(l:misc/items/foods#chocolate_bar)チョコレート$(/l)を食べることで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "custardcake_gochizo",
+			"title": "カスタードケーキゴチゾウ",
+			"text": "登場作品:$(li)仮面ライダーガヴ お菓子ガヴガヴキャンペーン (2024年開催)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:custardcake_gochizo",
+			"title": " ",
+			"text": "$(l:gavv/items/blank_gochizo)ブランクゴチゾウ$(/l)を所持した状態でケーキを食べることで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "ghana_gochizo",
+			"title": "ガーナチョコレートゴチゾウ",
+			"text": "登場作品:$(li)仮面ライダーガヴ お菓子ガヴガヴキャンペーン (2024年開催)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:ghana_gochizo",
+			"title": " ",
+			"text": "$(l:gavv/items/blank_gochizo)ブランクゴチゾウ$(/l)を所持した状態で$(l:misc/items/foods#chocolate_bar)チョコレート$(/l)を食べることで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "happyturn_gochizo",
+			"title": "ハッピーターンゴチゾウ",
+			"text": "登場作品:$(li)仮面ライダーガヴ お菓子ガヴガヴキャンペーン (2024年開催)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:happyturn_gochizo",
+			"title": " ",
+			"text": "$(l:gavv/items/blank_gochizo)ブランクゴチゾウ$(/l)を所持した状態で$(l:misc/items/foods#potato_snacks)ポテトチップス$(/l)を食べることで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "hichew_gochizo",
+			"title": "ハイチュウゴチゾウ",
+			"text": "登場作品:$(li)仮面ライダーガヴ お菓子ガヴガヴキャンペーン (2024年開催)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:hichew_gochizo",
+			"title": " ",
+			"text": "$(l:gavv/items/blank_gochizo)ブランクゴチゾウ$(/l)を所持した状態で$(l:misc/items/foods#gummi_candy)グミキャンディ$(/l)を食べることで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "koalamarch_gochizo",
+			"title": "コアラのマーチゴチゾウ",
+			"text": "登場作品:$(li)仮面ライダーガヴ お菓子ガヴガヴキャンペーン (2024年開催)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:koalamarch_gochizo",
+			"title": " ",
+			"text": "$(l:gavv/items/blank_gochizo)ブランクゴチゾウ$(/l)を所持した状態でクッキーを食べることで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "meitoalphabet_gochizo",
+			"title": "メイトアルファベットチョコレートゴチゾウ",
+			"text": "登場作品:$(li)仮面ライダーガヴ お菓子ガヴガヴキャンペーン (2024年開催)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:meitoalphabet_gochizo",
+			"title": " ",
+			"text": "$(l:gavv/items/blank_gochizo)ブランクゴチゾウ$(/l)を所持した状態で$(l:misc/items/foods#chocolate_bar)チョコレート$(/l)を食べることで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "moonlightcookie_gochizo",
+			"title": "ムーンライトゴチゾウ",
+			"text": "登場作品:$(li)仮面ライダーガヴ お菓子ガヴガヴキャンペーン (2024年開催)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:moonlightcookie_gochizo",
+			"title": " ",
+			"text": "$(l:gavv/items/blank_gochizo)ブランクゴチゾウ$(/l)を所持した状態でクッキーを食べることで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "ottotto_gochizo",
+			"title": "おっとっとゴチゾウ",
+			"text": "登場作品:$(li)仮面ライダーガヴ お菓子ガヴガヴキャンペーン (2024年開催)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:ottotto_gochizo",
+			"title": " ",
+			"text": "$(l:gavv/items/blank_gochizo)ブランクゴチゾウ$(/l)を所持した状態で$(l:misc/items/foods#potato_snacks)ポテトチップス$(/l)を食べることで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "pienomi_gochizo",
+			"title": "パイの実ゴチゾウ",
+			"text": "登場作品:$(li)仮面ライダーガヴ お菓子ガヴガヴキャンペーン (2024年開催)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:pienomi_gochizo",
+			"title": " ",
+			"text": "$(l:gavv/items/blank_gochizo)ブランクゴチゾウ$(/l)を所持した状態でクッキーを食べることで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "peanutage_gochizo",
+			"title": "ピーナッツあげゴチゾウ",
+			"text": "登場作品:$(li)仮面ライダーガヴ お菓子ガヴガヴキャンペーン (2024年開催)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:peanutage_gochizo",
+			"title": " ",
+			"text": "$(l:gavv/items/blank_gochizo)ブランクゴチゾウ$(/l)を所持した状態で$(l:misc/items/foods#potato_snacks)ポテトチップス$(/l)を食べることで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "pukupukutai_gochizo",
+			"title": "ぷくぷくたいゴチゾウ",
+			"text": "登場作品:$(li)仮面ライダーガヴ お菓子ガヴガヴキャンペーン (2024年開催)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:pukupukutai_gochizo",
+			"title": " ",
+			"text": "$(l:gavv/items/blank_gochizo)ブランクゴチゾウ$(/l)を所持した状態でクッキーを食べることで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "tarakomentaiko_gochizo",
+			"title": "たらこ明太子ゴチゾウ",
+			"text": "登場作品:$(li)仮面ライダーガヴ お菓子ガヴガヴキャンペーン (2024年開催)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:tarakomentaiko_gochizo",
+			"title": " ",
+			"text": "$(l:gavv/items/blank_gochizo)ブランクゴチゾウ$(/l)を所持した状態で生のタラを食べることで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "toppo_gochizo",
+			"title": "トッポゴチゾウ",
+			"text": "登場作品:$(li)仮面ライダーガヴ お菓子ガヴガヴキャンペーン (2024年開催)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:toppo_gochizo",
+			"title": " ",
+			"text": "$(l:gavv/items/blank_gochizo)ブランクゴチゾウ$(/l)を所持した状態でクッキーを食べることで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "tirolchocolate_gochizo",
+			"title": "チロルチョコゴチゾウ",
+			"text": "登場作品:$(li)仮面ライダーガヴ お菓子ガヴガヴキャンペーン (2024年開催)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:tirolchocolate_gochizo",
+			"title": " ",
+			"text": "$(l:gavv/items/blank_gochizo)ブランクゴチゾウ$(/l)を所持した状態で$(l:misc/items/foods#chocolate_bar)チョコレート$(/l)を食べることで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "tirolchocolate_gochizo_variety",
+			"title": "チロルチョコゴチゾウ (バラエティーパックver.)",
+			"text": "登場作品:$(li)DXライダーゴチゾウスペシャルセット チロルチョココラボver (2025年玩具収録)$(br2)$(l:gavv/devices/henshin_belt_gavv)ガヴ$(/l)装備時に使用すると$(l:gavv/riders/gavv#tirol)チロルフォーム$(/l)に変身できます。$(br2)$(l:gavv/devices/valenbuckle)ヴァレンバックル$(/l)装備時に使用すると$(l:gavv/riders/valen#tirol)チロルフォーム$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:tirolchocolate_gochizo_variety",
+			"title": " ",
+			"text": "$(l:gavv/items/blank_gochizo)ブランクゴチゾウ$(/l)を所持した状態で$(l:misc/items/foods#chocolate_bar)チョコレート$(/l)を食べることで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "strawberryjellytirol_gochizo",
+			"title": "いちごゼリーチロルチョコゴチゾウ",
+			"text": "登場作品:$(li)DXライダーゴチゾウスペシャルセット チロルチョココラボver (2025年玩具収録)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:strawberryjellytirol_gochizo",
+			"title": " ",
+			"text": "$(l:gavv/items/blank_gochizo)ブランクゴチゾウ$(/l)を所持した状態で$(l:misc/items/foods#chocolate_bar)チョコレート$(/l)を食べることで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "nougattirol_gochizo",
+			"title": "ミルクヌガーチロルチョコゴチゾウ",
+			"text": "登場作品:$(li)DXライダーゴチゾウスペシャルセット チロルチョココラボver (2025年玩具収録)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:nougattirol_gochizo",
+			"title": " ",
+			"text": "$(l:gavv/items/blank_gochizo)ブランクゴチゾウ$(/l)を所持した状態で$(l:misc/items/foods#chocolate_bar)チョコレート$(/l)を食べることで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "milktirol_gochizo",
+			"title": "ミルクチロルチョコゴチゾウ",
+			"text": "登場作品:$(li)DXライダーゴチゾウスペシャルセット チロルチョココラボver (2025年玩具収録)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:milktirol_gochizo",
+			"title": " ",
+			"text": "$(l:gavv/items/blank_gochizo)ブランクゴチゾウ$(/l)を所持した状態で$(l:misc/items/foods#chocolate_bar)チョコレート$(/l)を食べることで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "bispinktirol_gochizo",
+			"title": "ビス・ピンクチロルチョコゴチゾウ",
+			"text": "登場作品:$(li)DXライダーゴチゾウスペシャルセット チロルチョココラボver (2025年玩具収録)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:bispinktirol_gochizo",
+			"title": " ",
+			"text": "$(l:gavv/items/blank_gochizo)ブランクゴチゾウ$(/l)を所持した状態で$(l:misc/items/foods#chocolate_bar)チョコレート$(/l)を食べることで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "whiteandcookiestirol_gochizo",
+			"title": "ホワイト&クッキーチロルチョコゴチゾウ",
+			"text": "登場作品:$(li)DXライダーゴチゾウスペシャルセット チロルチョココラボver (2025年玩具収録)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:whiteandcookiestirol_gochizo",
+			"title": " ",
+			"text": "$(l:gavv/items/blank_gochizo)ブランクゴチゾウ$(/l)を所持した状態で$(l:misc/items/foods#chocolate_bar)チョコレート$(/l)を食べることで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "crunchtirol_gochizo",
+			"title": "ザクチロゴチゾウ",
+			"text": "登場作品:$(li)DXライダーゴチゾウスペシャルセット チロルチョココラボver (2025年玩具収録)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:crunchtirol_gochizo",
+			"title": " ",
+			"text": "$(l:gavv/items/blank_gochizo)ブランクゴチゾウ$(/l)を所持した状態で$(l:misc/items/foods#chocolate_bar)チョコレート$(/l)を食べることで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "almondtirol_gochizo",
+			"title": "アーモンドチロルチョコゴチゾウ",
+			"text": "登場作品:$(li)DXライダーゴチゾウスペシャルセット チロルチョココラボver (2025年玩具収録)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:almondtirol_gochizo",
+			"title": " ",
+			"text": "$(l:gavv/items/blank_gochizo)ブランクゴチゾウ$(/l)を所持した状態で$(l:misc/items/foods#chocolate_bar)チョコレート$(/l)を食べることで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "bisbluetirol_gochizo",
+			"title": "ビス・ブルーチロルチョコゴチゾウ",
+			"text": "登場作品:$(li)DXライダーゴチゾウスペシャルセット チロルチョココラボver (2025年玩具収録)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:bisbluetirol_gochizo",
+			"title": " ",
+			"text": "$(l:gavv/items/blank_gochizo)ブランクゴチゾウ$(/l)を所持した状態で$(l:misc/items/foods#chocolate_bar)チョコレート$(/l)を食べることで入手可能。"
+		},
+      {
+        "type": "patchouli:text",
+        "anchor": "teriyaki_umaibo_gochizo",
+        "title": "うまい棒ゴチゾウ テリヤキバーガー味",
+        "text": "登場作品:$(li)DXライダーゴチゾウ スペシャルセット -うまい棒コラボver.- (2025年玩具収録)"
+      },
+      {
+        "type": "patchouli:spotlight",
+        "link_recipe": true,
+        "item": "kamenridercraft:teriyaki_umaibo_gochizo",
+        "title": " ",
+        "text": "$(l:gavv/items/blank_gochizo)ブランクゴチゾウ$(/l)を所持した状態で$(l:misc/items/foods#corn_snack)コーンスナック$(/l)を食べることで入手可能。"
+      },
+      {
+        "type": "patchouli:text",
+        "anchor": "salad_umaibo_gochizo",
+        "title": "うまい棒ゴチゾウ やさいサラダ味",
+        "text": "登場作品:$(li)DXライダーゴチゾウ スペシャルセット -うまい棒コラボver.- (2025年玩具収録)"
+      },
+      {
+        "type": "patchouli:spotlight",
+        "link_recipe": true,
+        "item": "kamenridercraft:salad_umaibo_gochizo",
+        "title": " ",
+        "text": "$(l:gavv/items/blank_gochizo)ブランクゴチゾウ$(/l)を所持した状態で$(l:misc/items/foods#corn_snack)コーンスナック$(/l)を食べることで入手可能。"
+      },
+      {
+        "type": "patchouli:text",
+        "anchor": "tonkatsu_umaibo_gochizo",
+        "title": "うまい棒ゴチゾウ とんかつソース味",
+        "text": "登場作品:$(li)DXライダーゴチゾウ スペシャルセット -うまい棒コラボver.- (2025年玩具収録)"
+      },
+      {
+        "type": "patchouli:spotlight",
+        "link_recipe": true,
+        "item": "kamenridercraft:tonkatsu_umaibo_gochizo",
+        "title": " ",
+        "text": "$(l:gavv/items/blank_gochizo)ブランクゴチゾウ$(/l)を所持した状態で$(l:misc/items/foods#corn_snack)コーンスナック$(/l)を食べることで入手可能。"
+      },
+      {
+        "type": "patchouli:text",
+        "anchor": "potage_umaibo_gochizo",
+        "title": "うまい棒ゴチゾウ コーンポタージュ味",
+        "text": "登場作品:$(li)DXライダーゴチゾウ スペシャルセット -うまい棒コラボver.- (2025年玩具収録)"
+      },
+      {
+        "type": "patchouli:spotlight",
+        "link_recipe": true,
+        "item": "kamenridercraft:potage_umaibo_gochizo",
+        "title": " ",
+        "text": "$(l:gavv/items/blank_gochizo)ブランクゴチゾウ$(/l)を所持した状態で$(l:misc/items/foods#corn_snack)コーンスナック$(/l)を食べることで入手可能。"
+      },
+      {
+        "type": "patchouli:text",
+        "anchor": "natto_umaibo_gochizo",
+        "title": "うまい棒ゴチゾウ なっとう味",
+        "text": "登場作品:$(li)DXライダーゴチゾウ スペシャルセット -うまい棒コラボver.- (2025年玩具収録)"
+      },
+      {
+        "type": "patchouli:spotlight",
+        "link_recipe": true,
+        "item": "kamenridercraft:natto_umaibo_gochizo",
+        "title": " ",
+        "text": "$(l:gavv/items/blank_gochizo)ブランクゴチゾウ$(/l)を所持した状態で$(l:misc/items/foods#corn_snack)コーンスナック$(/l)を食べることで入手可能。"
+      },
+      {
+        "type": "patchouli:text",
+        "anchor": "salami_umaibo_gochizo",
+        "title": "うまい棒ゴチゾウ サラミ味",
+        "text": "登場作品:$(li)DXライダーゴチゾウ スペシャルセット -うまい棒コラボver.- (2025年玩具収録)"
+      },
+      {
+        "type": "patchouli:spotlight",
+        "link_recipe": true,
+        "item": "kamenridercraft:salami_umaibo_gochizo",
+        "title": " ",
+        "text": "$(l:gavv/items/blank_gochizo)ブランクゴチゾウ$(/l)を所持した状態で$(l:misc/items/foods#corn_snack)コーンスナック$(/l)を食べることで入手可能。"
+      },
+      {
+        "type": "patchouli:text",
+        "anchor": "takoyaki_umaibo_gochizo",
+        "title": "うまい棒ゴチゾウ たこ焼き味",
+        "text": "登場作品:$(li)DXライダーゴチゾウ スペシャルセット -うまい棒コラボver.- (2025年玩具収録)"
+      },
+      {
+        "type": "patchouli:spotlight",
+        "link_recipe": true,
+        "item": "kamenridercraft:takoyaki_umaibo_gochizo",
+        "title": " ",
+        "text": "$(l:gavv/items/blank_gochizo)ブランクゴチゾウ$(/l)を所持した状態で$(l:misc/items/foods#corn_snack)コーンスナック$(/l)を食べることで入手可能。"
+      },
+      {
+        "type": "patchouli:text",
+        "anchor": "mentaiko_umaibo_gochizo",
+        "title": "うまい棒ゴチゾウ めんたい味",
+        "text": "登場作品:$(li)DXライダーゴチゾウ スペシャルセット -うまい棒コラボver.- (2025年玩具収録)"
+      },
+      {
+        "type": "patchouli:spotlight",
+        "link_recipe": true,
+        "item": "kamenridercraft:mentaiko_umaibo_gochizo",
+        "title": " ",
+        "text": "$(l:gavv/items/blank_gochizo)ブランクゴチゾウ$(/l)を所持した状態で$(l:misc/items/foods#corn_snack)コーンスナック$(/l)を食べることで入手可能。"
+      },
+		{
+			"type": "patchouli:text",
+			"anchor": "charapaki_gochizo",
+			"title": "キャラパキゴチゾウ",
+			"text": "登場作品:$(li)SG キャラパキゴチゾウ (2024年玩具収録)$(br2)$(l:gavv/devices/henshin_belt_gavv)ガヴ$(/l)装備時に使用すると$(l:gavv/riders/gavv#chocohone)チョコホネフォーム$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:charapaki_gochizo",
+			"title": " ",
+			"text": "$(l:gavv/items/blank_gochizo)ブランクゴチゾウ$(/l)を所持した状態で$(l:misc/items/foods#chocolate_bar)チョコレート$(/l)を食べることで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "charapaki_gochizo_special",
+			"title": "キャラパキゴチゾウ (スペシャルセットVer.)",
+			"text": "登場作品:$(li)SG キャラパキゴチゾウ (2024年玩具収録)$(br2)$(l:gavv/devices/henshin_belt_gavv)ガヴ$(/l)装備時に使用すると$(l:gavv/riders/gavv#chocohone_special)チョコホネフォーム$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:charapaki_gochizo_special",
+			"title": " ",
+			"text": "$(l:gavv/items/blank_gochizo)ブランクゴチゾウ$(/l)を所持した状態で$(l:misc/items/foods#chocolate_bar)チョコレート$(/l)を食べることで入手可能。"
+		},
+      {
+        "type": "patchouli:text",
+        "anchor": "ope_dummy_gochizo",
+        "title": "ダミーゴチゾウ:OPE",
+        "text": "登場作品:$(li)仮面ライダーガヴ (2024年TV放送)"
+      },
+      {
+        "type": "patchouli:spotlight",
+        "link_recipe": true,
+        "item": "kamenridercraft:ope_dummy_gochizo",
+        "title": " ",
+        "text": "ドロップするmob:$(li)$(l:gavv/mobs/bocca_jaldak)ボッカ・ジャルダック$(/l)"
+      },
+      {
+        "type": "patchouli:text",
+        "anchor": "ple_dummy_gochizo",
+        "title": "ダミーゴチゾウ:PLE",
+        "text": "登場作品:$(li)仮面ライダーガヴ (2024年TV放送)"
+      },
+      {
+        "type": "patchouli:spotlight",
+        "link_recipe": true,
+        "item": "kamenridercraft:ple_dummy_gochizo",
+        "title": " ",
+        "text": "ドロップするmob:$(li)$(l:gavv/mobs/bocca_jaldak)ボッカ・ジャルダック$(/l)"
+      },
+      {
+        "type": "patchouli:text",
+        "anchor": "poppingummy_gochizo_halloween",
+        "title": "いたずらポッピングミゴチゾウ",
+        "text": "登場作品:$(li)ゴチゾウパーティー (2025年配信開始)"
+      },
+      {
+        "type": "patchouli:spotlight",
+        "link_recipe": true,
+        "item": "kamenridercraft:poppingummy_gochizo_halloween",
+        "title": " ",
+        "text": "$(l:misc/items/gashapon_capsules#halloween_gashapon_capsule)ハロウィーンガシャポンカプセル$(/l)を開封することで入手可能。"
+      },
+      {
+        "type": "patchouli:text",
+        "anchor": "chocozon_gochizo",
+        "title": "チョコゾンゴチゾウ",
+        "text": "登場作品:$(li)ゴチゾウパーティー (2025年配信開始)"
+      },
+      {
+        "type": "patchouli:spotlight",
+        "link_recipe": true,
+        "item": "kamenridercraft:chocozon_gochizo",
+        "title": " ",
+        "text": "$(l:misc/items/gashapon_capsules#halloween_gashapon_capsule)ハロウィーンガシャポンカプセル$(/l)を開封することで入手可能。"
+      },
+      {
+        "type": "patchouli:text",
+        "anchor": "doracan_gochizo",
+        "title": "ドラキャンゴチゾウ",
+        "text": "登場作品:$(li)ゴチゾウパーティー (2025年配信開始)"
+      },
+      {
+        "type": "patchouli:spotlight",
+        "link_recipe": true,
+        "item": "kamenridercraft:doracan_gochizo",
+        "title": " ",
+        "text": "$(l:misc/items/gashapon_capsules#halloween_gashapon_capsule)ハロウィーンガシャポンカプセル$(/l)を開封することで入手可能。"
+      },
+      {
+        "type": "patchouli:text",
+        "anchor": "pumpkin_gochizo",
+        "title": "パンプキーマカロンゴチゾウ",
+        "text": "登場作品:$(li)ゴチゾウパーティー (2025年配信開始)"
+      },
+      {
+        "type": "patchouli:spotlight",
+        "link_recipe": true,
+        "item": "kamenridercraft:pumpkin_gochizo",
+        "title": " ",
+        "text": "$(l:misc/items/gashapon_capsules#halloween_gashapon_capsule)ハロウィーンガシャポンカプセル$(/l)を開封することで入手可能。"
+      },
+		{
+			"type": "patchouli:text",
+			"anchor": "poppingummy_gochizo_charadeco",
+			"title": "ポッピングミゴチゾウ(キャラデコver.)",
+			"text": "登場作品:$(li)キャラデコお祝いケーキ 仮面ライダーガヴ (2024年発売)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:poppingummy_gochizo_charadeco_ver",
+			"title": " ",
+			"text": "$(l:misc/items/gift)プレゼント$(/l)を開封することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "merrychristmas_gochizo",
+			"title": "メリクリゴチゾウ",
+			"text": "登場作品:$(li)DXメリクリゴチゾウ＆おしるこゴチゾウ (2024年玩具収録)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:merrychristmas_gochizo",
+			"title": " ",
+			"text": "$(l:misc/items/gift)プレゼント$(/l)を開封することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "kamenridergummy_gochizo",
+			"title": "仮面ライダーグミゴチゾウ",
+			"text": "登場作品:$(li)仮面ライダーグミ (2024年発売)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:kamenridergummy_gochizo",
+			"title": " ",
+			"text": "$(l:gavv/items/blank_gochizo)ブランクゴチゾウ$(/l)を所持した状態で$(l:misc/items/foods#gummi_candy)グミキャンディ$(/l)を食べることで入手可能。"
+		},
+      {
+        "type": "patchouli:text",
+        "anchor": "zeztz_gochizo",
+        "title": "ゼッツゴチゾウ",
+        "text": "登場作品:$(li)ゴチゾウパーティー (2025年配信開始)"
+      },
+      {
+        "type": "patchouli:spotlight",
+        "link_recipe": true,
+        "item": "kamenridercraft:zeztz_gochizo",
+        "title": " ",
+        "text": "Cityディメンション内で$(l:gavv/items/blank_gochizo)ブランクゴチゾウ$(/l)を所持した状態でお菓子を食べることで入手可能。"
+      },
+      {
+        "type": "patchouli:text",
+        "anchor": "gavv_gochizo",
+        "title": "ガヴゴチゾウ",
+        "text": "登場作品:$(li)ゴチゾウパーティー (2025年配信開始)"
+      },
+      {
+        "type": "patchouli:spotlight",
+        "link_recipe": true,
+        "item": "kamenridercraft:gavv_gochizo",
+        "title": " ",
+        "text": "Cityディメンション内で$(l:gavv/items/blank_gochizo)ブランクゴチゾウ$(/l)を所持した状態でお菓子を食べることで入手可能。"
+      },
+      {
+        "type": "patchouli:text",
+        "anchor": "valen_gochizo",
+        "title": "ヴァレンゴチゾウ",
+        "text": "登場作品:$(li)ゴチゾウパーティー (2025年配信開始)"
+      },
+      {
+        "type": "patchouli:spotlight",
+        "link_recipe": true,
+        "item": "kamenridercraft:valen_gochizo",
+        "title": " ",
+        "text": "Cityディメンション内で$(l:gavv/items/blank_gochizo)ブランクゴチゾウ$(/l)を所持した状態でお菓子を食べることで入手可能。"
+      },
+      {
+        "type": "patchouli:text",
+        "anchor": "vram_gochizo",
+        "title": "ヴラムゴチゾウ",
+        "text": "登場作品:$(li)ゴチゾウパーティー (2025年配信開始)"
+      },
+      {
+        "type": "patchouli:spotlight",
+        "link_recipe": true,
+        "item": "kamenridercraft:vram_gochizo",
+        "title": " ",
+        "text": "Cityディメンション内で$(l:gavv/items/blank_gochizo)ブランクゴチゾウ$(/l)を所持した状態でお菓子を食べることで入手可能。"
+      },
+      {
+        "type": "patchouli:text",
+        "anchor": "gotchard_gochizo",
+        "title": "ガッチャードゴチゾウ",
+        "text": "登場作品:$(li)仮面ライダーガヴ 変身講座 (2024年配信開始)"
+      },
+      {
+        "type": "patchouli:spotlight",
+        "link_recipe": true,
+        "item": "kamenridercraft:gotchard_gochizo",
+        "title": " ",
+        "text": "Cityディメンション内で$(l:gavv/items/blank_gochizo)ブランクゴチゾウ$(/l)を所持した状態でお菓子を食べることで入手可能。"
+      },
+      {
+        "type": "patchouli:text",
+        "anchor": "geats_gochizo",
+        "title": "ギーツゴチゾウ",
+        "text": "登場作品:$(li)仮面ライダーガヴ 変身講座 (2024年配信開始)"
+      },
+      {
+        "type": "patchouli:spotlight",
+        "link_recipe": true,
+        "item": "kamenridercraft:geats_gochizo",
+        "title": " ",
+        "text": "Cityディメンション内で$(l:gavv/items/blank_gochizo)ブランクゴチゾウ$(/l)を所持した状態でお菓子を食べることで入手可能。"
+      },
+      {
+        "type": "patchouli:text",
+        "anchor": "revi_gochizo",
+        "title": "リバイゴチゾウ",
+        "text": "登場作品:$(li)仮面ライダーガヴ 変身講座 (2024年配信開始)"
+      },
+      {
+        "type": "patchouli:spotlight",
+        "link_recipe": true,
+        "item": "kamenridercraft:revi_gochizo",
+        "title": " ",
+        "text": "Cityディメンション内で$(l:gavv/items/blank_gochizo)ブランクゴチゾウ$(/l)を所持した状態でお菓子を食べることで入手可能。"
+      },
+      {
+        "type": "patchouli:text",
+        "anchor": "vice_gochizo",
+        "title": "バイスゴチゾウ",
+        "text": "登場作品:$(li)仮面ライダーガヴ 変身講座 (2024年配信開始)"
+      },
+      {
+        "type": "patchouli:spotlight",
+        "link_recipe": true,
+        "item": "kamenridercraft:vice_gochizo",
+        "title": " ",
+        "text": "Cityディメンション内で$(l:gavv/items/blank_gochizo)ブランクゴチゾウ$(/l)を所持した状態でお菓子を食べることで入手可能。"
+      },
+      {
+        "type": "patchouli:text",
+        "anchor": "saber_gochizo",
+        "title": "セイバーゴチゾウ",
+        "text": "登場作品:$(li)仮面ライダーガヴ 変身講座 (2024年配信開始)"
+      },
+      {
+        "type": "patchouli:spotlight",
+        "link_recipe": true,
+        "item": "kamenridercraft:saber_gochizo",
+        "title": " ",
+        "text": "Cityディメンション内で$(l:gavv/items/blank_gochizo)ブランクゴチゾウ$(/l)を所持した状態でお菓子を食べることで入手可能。"
+      },
+      {
+        "type": "patchouli:text",
+        "anchor": "zero_one_gochizo",
+        "title": "ゼロワンゴチゾウ",
+        "text": "登場作品:$(li)仮面ライダーガヴ 変身講座 (2024年配信開始)"
+      },
+      {
+        "type": "patchouli:spotlight",
+        "link_recipe": true,
+        "item": "kamenridercraft:zero_one_gochizo",
+        "title": " ",
+        "text": "Cityディメンション内で$(l:gavv/items/blank_gochizo)ブランクゴチゾウ$(/l)を所持した状態でお菓子を食べることで入手可能。"
+      },
+      {
+        "type": "patchouli:text",
+        "anchor": "zi_o_gochizo",
+        "title": "ジオウゴチゾウ",
+        "text": "登場作品:$(li)DXレジェンドライダーゴチゾウセット02 (2024年玩具収録)"
+      },
+      {
+        "type": "patchouli:spotlight",
+        "link_recipe": true,
+        "item": "kamenridercraft:zi_o_gochizo",
+        "title": " ",
+        "text": "Cityディメンション内で$(l:gavv/items/blank_gochizo)ブランクゴチゾウ$(/l)を所持した状態でお菓子を食べることで入手可能。"
+      },
+      {
+        "type": "patchouli:text",
+        "anchor": "build_gochizo",
+        "title": "ビルドゴチゾウ",
+        "text": "登場作品:$(li)DXレジェンドライダーゴチゾウセット02 (2024年玩具収録)"
+      },
+      {
+        "type": "patchouli:spotlight",
+        "link_recipe": true,
+        "item": "kamenridercraft:build_gochizo",
+        "title": " ",
+        "text": "Cityディメンション内で$(l:gavv/items/blank_gochizo)ブランクゴチゾウ$(/l)を所持した状態でお菓子を食べることで入手可能。"
+      },
+      {
+        "type": "patchouli:text",
+        "anchor": "ex_aid_gochizo",
+        "title": "エグゼイドゴチゾウ",
+        "text": "登場作品:$(li)DXレジェンドライダーゴチゾウセット03 (2024年玩具収録)"
+      },
+      {
+        "type": "patchouli:spotlight",
+        "link_recipe": true,
+        "item": "kamenridercraft:ex_aid_gochizo",
+        "title": " ",
+        "text": "Cityディメンション内で$(l:gavv/items/blank_gochizo)ブランクゴチゾウ$(/l)を所持した状態でお菓子を食べることで入手可能。"
+      },
+      {
+        "type": "patchouli:text",
+        "anchor": "ghost_gochizo",
+        "title": "ゴーストゴチゾウ",
+        "text": "登場作品:$(li)GPライダーゴチゾウ 03 (2024年玩具収録)"
+      },
+      {
+        "type": "patchouli:spotlight",
+        "link_recipe": true,
+        "item": "kamenridercraft:ghost_gochizo",
+        "title": " ",
+        "text": "Cityディメンション内で$(l:gavv/items/blank_gochizo)ブランクゴチゾウ$(/l)を所持した状態でお菓子を食べることで入手可能。"
+      },
+      {
+        "type": "patchouli:text",
+        "anchor": "drive_gochizo",
+        "title": "ドライブゴチゾウ",
+        "text": "登場作品:$(li)ドライブゴチゾウ (2025年玩具収録)"
+      },
+      {
+        "type": "patchouli:spotlight",
+        "link_recipe": true,
+        "item": "kamenridercraft:drive_gochizo",
+        "title": " ",
+        "text": "Cityディメンション内で$(l:gavv/items/blank_gochizo)ブランクゴチゾウ$(/l)を所持した状態でお菓子を食べることで入手可能。"
+      },
+      {
+        "type": "patchouli:text",
+        "anchor": "gaim_gochizo",
+        "title": "鎧武ゴチゾウ",
+        "text": "登場作品:$(li)DXレジェンドライダーゴチゾウセット03 (2024年玩具収録)"
+      },
+      {
+        "type": "patchouli:spotlight",
+        "link_recipe": true,
+        "item": "kamenridercraft:gaim_gochizo",
+        "title": " ",
+        "text": "Cityディメンション内で$(l:gavv/items/blank_gochizo)ブランクゴチゾウ$(/l)を所持した状態でお菓子を食べることで入手可能。"
+      },
+      {
+        "type": "patchouli:text",
+        "anchor": "wizard_gochizo",
+        "title": "ウィザードゴチゾウ",
+        "text": "登場作品:$(li)SGライダーゴチゾウ 02 (2024年玩具収録)"
+      },
+      {
+        "type": "patchouli:spotlight",
+        "link_recipe": true,
+        "item": "kamenridercraft:wizard_gochizo",
+        "title": " ",
+        "text": "Cityディメンション内で$(l:gavv/items/blank_gochizo)ブランクゴチゾウ$(/l)を所持した状態でお菓子を食べることで入手可能。"
+      },
+      {
+        "type": "patchouli:text",
+        "anchor": "fourze_gochizo",
+        "title": "フォーゼゴチゾウ",
+        "text": "登場作品:$(li)GPライダーゴチゾウ 02 (2024年玩具収録)"
+      },
+      {
+        "type": "patchouli:spotlight",
+        "link_recipe": true,
+        "item": "kamenridercraft:fourze_gochizo",
+        "title": " ",
+        "text": "Cityディメンション内で$(l:gavv/items/blank_gochizo)ブランクゴチゾウ$(/l)を所持した状態でお菓子を食べることで入手可能。"
+      },
+      {
+        "type": "patchouli:text",
+        "anchor": "ooo_gochizo",
+        "title": "オーズゴチゾウ",
+        "text": "登場作品:$(li)DXレジェンドライダーゴチゾウセット03 (2024年玩具収録)"
+      },
+      {
+        "type": "patchouli:spotlight",
+        "link_recipe": true,
+        "item": "kamenridercraft:ooo_gochizo",
+        "title": " ",
+        "text": "Cityディメンション内で$(l:gavv/items/blank_gochizo)ブランクゴチゾウ$(/l)を所持した状態でお菓子を食べることで入手可能。"
+      },
+      {
+        "type": "patchouli:text",
+        "anchor": "w_gochizo",
+        "title": "Wゴチゾウ",
+        "text": "登場作品:$(li)DXレジェンドライダーゴチゾウセット01 (2024年玩具収録)"
+      },
+      {
+        "type": "patchouli:spotlight",
+        "link_recipe": true,
+        "item": "kamenridercraft:w_gochizo",
+        "title": " ",
+        "text": "Cityディメンション内で$(l:gavv/items/blank_gochizo)ブランクゴチゾウ$(/l)を所持した状態でお菓子を食べることで入手可能。"
+      },
+      {
+        "type": "patchouli:text",
+        "anchor": "decade_gochizo",
+        "title": "ディケイドゴチゾウ",
+        "text": "登場作品:$(li)DXレジェンドライダーゴチゾウセット02 (2024年玩具収録)"
+      },
+      {
+        "type": "patchouli:spotlight",
+        "link_recipe": true,
+        "item": "kamenridercraft:decade_gochizo",
+        "title": " ",
+        "text": "Cityディメンション内で$(l:gavv/items/blank_gochizo)ブランクゴチゾウ$(/l)を所持した状態でお菓子を食べることで入手可能。"
+      },
+      {
+        "type": "patchouli:text",
+        "anchor": "kiva_gochizo",
+        "title": "キバゴチゾウ",
+        "text": "登場作品:$(li)GPライダーゴチゾウ 02 (2024年玩具収録)"
+      },
+      {
+        "type": "patchouli:spotlight",
+        "link_recipe": true,
+        "item": "kamenridercraft:kiva_gochizo",
+        "title": " ",
+        "text": "Cityディメンション内で$(l:gavv/items/blank_gochizo)ブランクゴチゾウ$(/l)を所持した状態でお菓子を食べることで入手可能。"
+      },
+      {
+        "type": "patchouli:text",
+        "anchor": "den_o_gochizo",
+        "title": "電王ゴチゾウ",
+        "text": "登場作品:$(li)DXレジェンドライダーゴチゾウセット01 (2024年玩具収録)"
+      },
+      {
+        "type": "patchouli:spotlight",
+        "link_recipe": true,
+        "item": "kamenridercraft:den_o_gochizo",
+        "title": " ",
+        "text": "Cityディメンション内で$(l:gavv/items/blank_gochizo)ブランクゴチゾウ$(/l)を所持した状態でお菓子を食べることで入手可能。"
+      },
+      {
+        "type": "patchouli:text",
+        "anchor": "kabuto_gochizo",
+        "title": "カブトゴチゾウ",
+        "text": "登場作品:$(li)SGライダーゴチゾウ 01 (2024年玩具収録)"
+      },
+      {
+        "type": "patchouli:spotlight",
+        "link_recipe": true,
+        "item": "kamenridercraft:kabuto_gochizo",
+        "title": " ",
+        "text": "Cityディメンション内で$(l:gavv/items/blank_gochizo)ブランクゴチゾウ$(/l)を所持した状態でお菓子を食べることで入手可能。"
+      },
+      {
+        "type": "patchouli:text",
+        "anchor": "hibiki_gochizo",
+        "title": "響鬼ゴチゾウ",
+        "text": "登場作品:$(li)GPライダーゴチゾウ 03 (2024年玩具収録)"
+      },
+      {
+        "type": "patchouli:spotlight",
+        "link_recipe": true,
+        "item": "kamenridercraft:hibiki_gochizo",
+        "title": " ",
+        "text": "Cityディメンション内で$(l:gavv/items/blank_gochizo)ブランクゴチゾウ$(/l)を所持した状態でお菓子を食べることで入手可能。"
+      },
+      {
+        "type": "patchouli:text",
+        "anchor": "blade_gochizo",
+        "title": "ブレイドゴチゾウ",
+        "text": "登場作品:$(li)GPライダーゴチゾウ 01 (2024年玩具収録)"
+      },
+      {
+        "type": "patchouli:spotlight",
+        "link_recipe": true,
+        "item": "kamenridercraft:blade_gochizo",
+        "title": " ",
+        "text": "Cityディメンション内で$(l:gavv/items/blank_gochizo)ブランクゴチゾウ$(/l)を所持した状態でお菓子を食べることで入手可能。"
+      },
+      {
+        "type": "patchouli:text",
+        "anchor": "faiz_gochizo",
+        "title": "ファイズゴチゾウ",
+        "text": "登場作品:$(li)DXガヴフォン (2024年玩具収録)"
+      },
+      {
+        "type": "patchouli:spotlight",
+        "link_recipe": true,
+        "item": "kamenridercraft:faiz_gochizo",
+        "title": " ",
+        "text": "Cityディメンション内で$(l:gavv/items/blank_gochizo)ブランクゴチゾウ$(/l)を所持した状態でお菓子を食べることで入手可能。"
+      },
+      {
+        "type": "patchouli:text",
+        "anchor": "ryuki_gochizo",
+        "title": "龍騎ゴチゾウ",
+        "text": "登場作品:$(li)SGライダーゴチゾウ 02 (2024年玩具収録)"
+      },
+      {
+        "type": "patchouli:spotlight",
+        "link_recipe": true,
+        "item": "kamenridercraft:ryuki_gochizo",
+        "title": " ",
+        "text": "Cityディメンション内で$(l:gavv/items/blank_gochizo)ブランクゴチゾウ$(/l)を所持した状態でお菓子を食べることで入手可能。"
+      },
+      {
+        "type": "patchouli:text",
+        "anchor": "agito_gochizo",
+        "title": "アギトゴチゾウ",
+        "text": "登場作品:$(li)SGライダーゴチゾウ 01 (2024年玩具収録)"
+      },
+      {
+        "type": "patchouli:spotlight",
+        "link_recipe": true,
+        "item": "kamenridercraft:agito_gochizo",
+        "title": " ",
+        "text": "Cityディメンション内で$(l:gavv/items/blank_gochizo)ブランクゴチゾウ$(/l)を所持した状態でお菓子を食べることで入手可能。"
+      },
+      {
+        "type": "patchouli:text",
+        "anchor": "kuuga_gochizo",
+        "title": "クウガゴチゾウ",
+        "text": "登場作品:$(li)仮面ライダーガヴ 変身講座 (2024年配信開始)"
+      },
+      {
+        "type": "patchouli:spotlight",
+        "link_recipe": true,
+        "item": "kamenridercraft:kuuga_gochizo",
+        "title": " ",
+        "text": "Cityディメンション内で$(l:gavv/items/blank_gochizo)ブランクゴチゾウ$(/l)を所持した状態でお菓子を食べることで入手可能。"
+      },
+      {
+        "type": "patchouli:text",
+        "anchor": "j_gochizo",
+        "title": "Jゴチゾウ",
+        "text": "登場作品:$(li)DXレジェンドライダーゴチゾウスペシャルセット-昭和ライダー02- (2025年玩具収録)"
+      },
+      {
+        "type": "patchouli:spotlight",
+        "link_recipe": true,
+        "item": "kamenridercraft:j_gochizo",
+        "title": " ",
+        "text": "サバイバルでの入手は現時点で不可能です。"
+      },
+      {
+        "type": "patchouli:text",
+        "anchor": "zo_gochizo",
+        "title": "ZOゴチゾウ",
+        "text": "登場作品:$(li)DXレジェンドライダーゴチゾウスペシャルセット-昭和ライダー02- (2025年玩具収録)"
+      },
+      {
+        "type": "patchouli:spotlight",
+        "link_recipe": true,
+        "item": "kamenridercraft:zo_gochizo",
+        "title": " ",
+        "text": "サバイバルでの入手は現時点で不可能です。"
+      },
+      {
+        "type": "patchouli:text",
+        "anchor": "shin_gochizo",
+        "title": "シンゴチゾウ",
+        "text": "登場作品:$(li)DXレジェンドライダーゴチゾウスペシャルセット-昭和ライダー02- (2025年玩具収録)"
+      },
+      {
+        "type": "patchouli:spotlight",
+        "link_recipe": true,
+        "item": "kamenridercraft:shin_gochizo",
+        "title": " ",
+        "text": "サバイバルでの入手は現時点で不可能です。"
+      },
+      {
+        "type": "patchouli:text",
+        "anchor": "black_rx_gochizo",
+        "title": "BLACK RXゴチゾウ",
+        "text": "登場作品:$(li)DXレジェンドライダーゴチゾウスペシャルセット-昭和ライダー02- (2025年玩具収録)"
+      },
+      {
+        "type": "patchouli:spotlight",
+        "link_recipe": true,
+        "item": "kamenridercraft:black_rx_gochizo",
+        "title": " ",
+        "text": "サバイバルでの入手は現時点で不可能です。"
+      },
+      {
+        "type": "patchouli:text",
+        "anchor": "shadowmoon_gochizo",
+        "title": "シャドームーンゴチゾウ",
+        "text": "登場作品:$(li)DXレジェンドライダーゴチゾウスペシャルセット-昭和ライダー02- (2025年玩具収録)"
+      },
+      {
+        "type": "patchouli:spotlight",
+        "link_recipe": true,
+        "item": "kamenridercraft:shadowmoon_gochizo",
+        "title": " ",
+        "text": "サバイバルでの入手は現時点で不可能です。"
+      },
+      {
+        "type": "patchouli:text",
+        "anchor": "black_gochizo",
+        "title": "BLACKゴチゾウ",
+        "text": "登場作品:$(li)DXレジェンドライダーゴチゾウスペシャルセット-昭和ライダー02- (2025年玩具収録)"
+      },
+      {
+        "type": "patchouli:spotlight",
+        "link_recipe": true,
+        "item": "kamenridercraft:black_gochizo",
+        "title": " ",
+        "text": "サバイバルでの入手は現時点で不可能です。"
+      },
+      {
+        "type": "patchouli:text",
+        "anchor": "zx_gochizo",
+        "title": "ZXゴチゾウ",
+        "text": "登場作品:$(li)DXレジェンドライダーゴチゾウスペシャルセット-昭和ライダー01- (2025年玩具収録)"
+      },
+      {
+        "type": "patchouli:spotlight",
+        "link_recipe": true,
+        "item": "kamenridercraft:zx_gochizo",
+        "title": " ",
+        "text": "サバイバルでの入手は現時点で不可能です。"
+      },
+      {
+        "type": "patchouli:text",
+        "anchor": "super_1_gochizo",
+        "title": "スーパー-1ゴチゾウ",
+        "text": "登場作品:$(li)DXレジェンドライダーゴチゾウスペシャルセット-昭和ライダー01- (2025年玩具収録)"
+      },
+      {
+        "type": "patchouli:spotlight",
+        "link_recipe": true,
+        "item": "kamenridercraft:super_1_gochizo",
+        "title": " ",
+        "text": "サバイバルでの入手は現時点で不可能です。"
+      },
+      {
+        "type": "patchouli:text",
+        "anchor": "skyrider_gochizo",
+        "title": "スカイライダーゴチゾウ",
+        "text": "登場作品:$(li)DXレジェンドライダーゴチゾウスペシャルセット-昭和ライダー01- (2025年玩具収録)"
+      },
+      {
+        "type": "patchouli:spotlight",
+        "link_recipe": true,
+        "item": "kamenridercraft:skyrider_gochizo",
+        "title": " ",
+        "text": "サバイバルでの入手は現時点で不可能です。"
+      },
+      {
+        "type": "patchouli:text",
+        "anchor": "stronger_gochizo",
+        "title": "ストロンガーゴチゾウ",
+        "text": "登場作品:$(li)DXレジェンドライダーゴチゾウスペシャルセット-昭和ライダー01- (2025年玩具収録)"
+      },
+      {
+        "type": "patchouli:spotlight",
+        "link_recipe": true,
+        "item": "kamenridercraft:stronger_gochizo",
+        "title": " ",
+        "text": "サバイバルでの入手は現時点で不可能です。"
+      },
+      {
+        "type": "patchouli:text",
+        "anchor": "amazon_gochizo",
+        "title": "アマゾンゴチゾウ",
+        "text": "登場作品:$(li)DXレジェンドライダーゴチゾウスペシャルセット-昭和ライダー01- (2025年玩具収録)"
+      },
+      {
+        "type": "patchouli:spotlight",
+        "link_recipe": true,
+        "item": "kamenridercraft:amazon_gochizo",
+        "title": " ",
+        "text": "サバイバルでの入手は現時点で不可能です。"
+      },
+      {
+        "type": "patchouli:text",
+        "anchor": "x_gochizo",
+        "title": "Xゴチゾウ",
+        "text": "登場作品:$(li)DXレジェンドライダーゴチゾウスペシャルセット-昭和ライダー01- (2025年玩具収録)"
+      },
+      {
+        "type": "patchouli:spotlight",
+        "link_recipe": true,
+        "item": "kamenridercraft:x_gochizo",
+        "title": " ",
+        "text": "サバイバルでの入手は現時点で不可能です。"
+      },
+      {
+        "type": "patchouli:text",
+        "anchor": "riderman_gochizo",
+        "title": "ライダーマンゴチゾウ",
+        "text": "登場作品:$(li)DXレジェンドライダーゴチゾウスペシャルセット-昭和ライダー01- (2025年玩具収録)"
+      },
+      {
+        "type": "patchouli:spotlight",
+        "link_recipe": true,
+        "item": "kamenridercraft:riderman_gochizo",
+        "title": " ",
+        "text": "サバイバルでの入手は現時点で不可能です。"
+      },
+      {
+        "type": "patchouli:text",
+        "anchor": "v3_gochizo",
+        "title": "V3ゴチゾウ",
+        "text": "登場作品:$(li)DXレジェンドライダーゴチゾウスペシャルセット-昭和ライダー01- (2025年玩具収録)"
+      },
+      {
+        "type": "patchouli:spotlight",
+        "link_recipe": true,
+        "item": "kamenridercraft:v3_gochizo",
+        "title": " ",
+        "text": "サバイバルでの入手は現時点で不可能です。"
+      },
+      {
+        "type": "patchouli:text",
+        "anchor": "nigo_gochizo",
+        "title": "2号ゴチゾウ",
+        "text": "登場作品:$(li)DXレジェンドライダーゴチゾウスペシャルセット-昭和ライダー01- (2025年玩具収録)"
+      },
+      {
+        "type": "patchouli:spotlight",
+        "link_recipe": true,
+        "item": "kamenridercraft:nigo_gochizo",
+        "title": " ",
+        "text": "サバイバルでの入手は現時点で不可能です。"
+      },
+      {
+        "type": "patchouli:text",
+        "anchor": "ichigo_gochizo",
+        "title": "1号ゴチゾウ",
+        "text": "登場作品:$(li)DXレジェンドライダーゴチゾウスペシャルセット-昭和ライダー01- (2025年玩具収録)"
+      },
+      {
+        "type": "patchouli:spotlight",
+        "link_recipe": true,
+        "item": "kamenridercraft:ichigo_gochizo",
+        "title": " ",
+        "text": "サバイバルでの入手は現時点で不可能です。"
+      },
+		{
+			"type": "patchouli:text",
+			"anchor": "boonboomger_gochizo",
+			"title": "ブンブンジャーゴチゾウ",
+			"text": "登場作品:$(li)てれびくん (2024年11月号収録)$(br2)$(l:gavv/devices/henshin_belt_gavv)ガヴ$(/l)装備時に使用すると$(l:gavv/riders/gavv#boonboomger)ブンブンジャーアシスト$(/l)に変身できます。"
+		},
+		{
+          "type": "patchouli:crafting",
+          "title": " ",
+          "recipe": "kamenridercraft:gavv/boonboomger_gochizo",
+          "text": "$(l:gavv/items/blank_gochizo)ブランクゴチゾウ$(/l)を所持した状態で、スーパー戦隊トピア内でお菓子を食べることで入手できます。$(br2)レシピが表示されない場合は、「スーパー戦隊クラフト」Modを導入する必要があります。"
+		}
+	]
+}

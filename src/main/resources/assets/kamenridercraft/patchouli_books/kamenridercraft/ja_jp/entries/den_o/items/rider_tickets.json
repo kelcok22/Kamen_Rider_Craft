@@ -1,0 +1,162 @@
+{
+	"name": "ライダーチケット",
+	"icon": "kamenridercraft:rider_ticket",
+	"category": "kamenridercraft:den_o/items",
+	"sortnum": 1,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"anchor": "rider_ticket",
+			"text": "登場作品:$(li)仮面ライダー電王 (2007年TV放送)$(br2)$(l:den_o/devices/den_o_belt#den_o_belt)デンオウベルト$(/l)の作成に使用されます。$(br2)$(l:den_o/devices/den_o_belt#den_o_belt)デンオウベルト$(/l)装備時に使用することで$(l:den_o/riders/den_o#plat)プラットフォーム$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:rider_ticket",
+			"text": "ドロップするmob:$(li)$(l:den_o/mobs/new_mole_imagin)NEWモールイマジン$(/l)$(li)$(l:den_o/mobs/new_mole_imagin_sand)NEWモールイマジン(砂バージョン)$(/l)$(li)$(l:den_o/mobs/gaoh)仮面ライダーガオウ$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "rider_ticket_sword",
+			"title": "ライダーチケット モモタロス",
+			"text": "登場作品:$(li)仮面ライダー電王 (2007年TV放送)$(br2)$(l:den_o/devices/den_o_belt#den_o_belt)デンオウベルト$(/l)装備時に使用することで$(l:den_o/riders/den_o#sword)ソードフォーム$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:rider_ticket_sword",
+			"title": " ",
+			"text": "$(l:den_o/structures/denliner_gouka)デンライナーゴウカ$(/l)内部にて入手可能。$(br2)ドロップするmob:$(li)$(l:den_o/mobs/momotaros)モモタロス$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "rider_ticket_rod",
+			"title": "ライダーチケット ウラタロス",
+			"text": "登場作品:$(li)仮面ライダー電王 (2007年TV放送)$(br2)$(l:den_o/devices/den_o_belt#den_o_belt)デンオウベルト$(/l)装備時に使用することで$(l:den_o/riders/den_o#rod)ロッドフォーム$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:rider_ticket_rod",
+			"title": " ",
+			"text": "$(l:den_o/structures/denliner_isurugi)デンライナーイルスギ$(/l)内部にて入手可能。$(br2)ドロップするmob:$(li)$(l:den_o/mobs/urataros)ウラタロス$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "rider_ticket_ax",
+			"title": "ライダーチケット キンタロス",
+			"text": "登場作品:$(li)仮面ライダー電王 (2007年TV放送)$(br2)$(l:den_o/devices/den_o_belt#den_o_belt)デンオウベルト$(/l)装備時に使用することで$(l:den_o/riders/den_o#ax)アックスフォーム$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:rider_ticket_ax",
+			"title": " ",
+			"text": "$(l:den_o/structures/denliner_rekkou)デンライナーレッコウ$(/l)内部にて入手可能。$(br2)ドロップするmob:$(li)$(l:den_o/mobs/kintaros)キンタロス$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "rider_ticket_gun",
+			"title": "ライダーチケット リュウタロス",
+			"text": "登場作品:$(li)仮面ライダー電王 (2007年TV放送)$(br2)$(l:den_o/devices/den_o_belt#den_o_belt)デンオウベルト$(/l)装備時に使用することで$(l:den_o/riders/den_o#gun)ガンフォーム$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:rider_ticket_gun",
+			"title": " ",
+			"text": "$(l:den_o/structures/denliner_ikazuchi)デンライナーイカヅチ$(/l)内部にて入手可能。$(br2)ドロップするmob:$(li)$(l:den_o/mobs/ryutaros)リュウタロス$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "rider_ticket_wing",
+			"title": "ライダーチケット ジーク",
+			"text": "登場作品:$(li)仮面ライダー電王 (2007年TV放送)$(br2)$(l:den_o/devices/den_o_belt#den_o_belt)デンオウベルト$(/l)装備時に使用することで$(l:den_o/riders/den_o#wing)ウイングフォーム$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:rider_ticket_wing",
+			"title": " ",
+			"text": "デンライナーゴウカ内部にある$(l:den_o/structures/denliner_gouka#sieg_carriage)ジークの車両$(/l)にて入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "rider_ticket_nega",
+			"title": "ライダーチケット ネガタロス",
+			"text": "登場作品:$(li)劇場版 仮面ライダー電王&キバ クライマックス刑事 (2008年劇場公開)$(br2)$(l:den_o/devices/den_o_belt#nega_den_o_belt)デンオウベルト(ネガ電王)$(/l)の作成に使用されます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:rider_ticket_nega",
+			"title": " ",
+			"text": "$(l:den_o/structures/nega_denliner)ネガデンライナー$(/l)内部にて入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "rider_ticket_yuuki",
+			"title": "ライダーチケット ゴーストイマジン",
+			"text": "登場作品:$(li)劇場版 さらば仮面ライダー電王 ファイナル・カウントダウン (2008年劇場公開)$(br2)$(l:den_o/devices/yuuki_belt)ユウキベルト$(/l)の作成に使用されます。$(br2)$(l:den_o/devices/yuuki_belt)ユウキベルト$(/l)装備時に使用することで$(l:den_o/riders/yuuki#skull)スカルフォーム$(/l)と$(l:den_o/riders/yuuki#hijack)ハイジャックフォーム$(/l)に変身できます。s"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:rider_ticket_yuuki",
+			"title": " ",
+			"text": "$(l:den_o/structures/ghostliner)幽霊列車$(/l)内部にて入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "rider_ticket_g",
+			"title": "ライダーチケット イーブ",
+			"text": "登場作品:$(li)仮面ライダー×仮面ライダー×仮面ライダー THE MOVIE 超・電王トリロジー EPISODE YELLOW お宝DEエンド・パイレーツ (2010年劇場公開)$(br2)$(l:den_o/devices/g_den_o_belt)Gデンオウベルト$(/l)の作成に使用されます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:rider_ticket_g",
+			"title": " ",
+			"text": "デンライナーゴウカ内部にある$(l:den_o/structures/denliner_gouka#g_den_o_carriage)時間警察の護送車両$(/l)にて入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "rider_ticket_gaoh",
+			"title": "ライダーチケット ガオウ",
+			"text": "登場作品:$(li)劇場版 仮面ライダー電王 俺、誕生! (2007年劇場公開)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:rider_ticket_gaoh",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:den_o/mobs/gaoh)仮面ライダーガオウ$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "rider_ticket_strike",
+			"title": "ライダーチケット テディー",
+			"text": "登場作品:$(li)劇場版 さらば仮面ライダー電王 ファイナル・カウントダウン (2008年劇場公開)$(br2)$(l:den_o/devices/new_den_o_belt)NEWデンオウベルト$(/l)の作成に使用されます。$(br2)$(l:den_o/devices/new_den_o_belt)NEWデンオウベルト$(/l)装備時に使用することで$(l:den_o/riders/new_den_o#strike)ストライクフォーム$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:rider_ticket_strike",
+			"title": " ",
+			"text": "$(l:den_o/structures/new_denliner)NEWデンライナー$(/l)内部にて入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "rider_ticket_pudding",
+			"title": "ライダーチケット プリン",
+			"text": "登場作品:$(li)イマジンあにめ3 (2010年OVA発売)$(br2)$(l:den_o/devices/den_o_belt#den_o_belt)デンオウベルト$(/l)装備時に使用することで$(l:den_o/riders/den_o#pudding)プリンフォーム$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:rider_ticket_pudding",
+			"title": " ",
+			"text": "$(l:den_o/structures/denliner_isurugi)デンライナーイルスギ$(/l)内部にて入手可能。"
+		}
+	]
+}

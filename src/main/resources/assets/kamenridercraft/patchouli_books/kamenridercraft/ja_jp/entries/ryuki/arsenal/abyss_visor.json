@@ -1,0 +1,16 @@
+{
+	"name": "アビスバイザー",
+	"icon": "kamenridercraft:abyss_visor",
+	"category": "kamenridercraft:ryuki/arsenal",
+	"sortnum": 47,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダーディケイド (2009年TV放送)$(br2)$(l:ryuki/riders/abyss)仮面ライダーアビス$(/l)の使用する武器として登場しました。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:ryuki/abyss_visor"
+		}
+	]
+}

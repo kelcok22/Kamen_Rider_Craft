@@ -1,0 +1,7 @@
+{
+	"parent": "kamenridercraft:gorider/main",
+    "name": "ライダー",
+    "description": "仮面戦隊ゴライダーに関連するプレイヤーが変身可能な擬似ライダー一覧です。",
+    "icon": "kamenridercraft:akariderhead",
+    "sortnum": 0
+}

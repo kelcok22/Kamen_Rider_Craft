@@ -1,0 +1,36 @@
+{
+	"name": "仮面ライダー迅",
+	"icon": "kamenridercraft:forceriser_jin",
+	"category": "kamenridercraft:zero_one/riders",
+	"sortnum": 9,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"anchor": "flying_falcon",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:forceriser_jin\",Count:1b},{id:\"kamenridercraft:zero_onelegs\",Count:1b},{id:\"kamenridercraft:zero_onetroso\",Count:1b},{id:\"kamenridercraft:zero_onehead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "フライングファルコン",
+			"text": ""
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダー迅",
+			"text": "登場作品:$(li)仮面ライダーゼロワン (2019年TV放送)$(br2)$(l:zero_one/devices/metsuboujinrai_forceriser#forceriser_jin)滅亡迅雷フォースライザー(迅)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)飛行"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "burning_falcon",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:zaia_slashriser\",Count:1b},{id:\"kamenridercraft:zero_onelegs\",Count:1b},{id:\"kamenridercraft:zero_onetroso\",Count:1b},{id:\"kamenridercraft:zero_onehead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "バーニングファルコン",
+			"text": ""
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダー迅",
+			"text": "登場作品:$(li)仮面ライダーゼロワン (2019年TV放送)$(br2)$(l:zero_one/devices/zaia_slashriser)ザイアスラッシュライザー$(/l)$を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 III$(li)耐性 III$(li)跳躍力上昇 IV$(li)攻撃力上昇 III$(li)飛行"
+		}
+	]
+}

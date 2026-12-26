@@ -1,0 +1,21 @@
+{
+	"name": "ランゴ・ストマック",
+	"icon": "kamenridercraft:lango_mimic_key",
+	"category": "kamenridercraft:gavv/riders",
+	"sortnum": 10,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:lango_mimicdeviser\",Count:1b},{id:\"kamenridercraft:gavv_legs\",Count:1b},{id:\"kamenridercraft:gavv_troso\",Count:1b},{id:\"kamenridercraft:gavv_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": " ",
+			"text": ""
+		},
+		{
+			"type": "patchouli:text",
+			"title": "ランゴ・ストマック",
+			"text": "登場作品:$(li)仮面ライダーガヴ (2024年TV放送)$(br2)$(l:gavv/devices/mimicdeviser#lango_mimicdeviser)ミミックデバイザー(ランゴ)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)耐性 III$(li)爆スラッシュ II$(li)攻撃力上昇 III"
+		}
+	]
+}

@@ -1,0 +1,16 @@
+{
+	"name": "バースコア",
+	"icon": "kamenridercraft:birth_core",
+	"category": "kamenridercraft:ooo/items",
+	"sortnum": 5,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダーオーズ (2010年TV放送)$(br2)$(l:ooo/devices/birth_driver#birth_driver)バースドライバー$(/l)の作成に使用されます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:ooo/birth_core"
+		}
+	]
+}

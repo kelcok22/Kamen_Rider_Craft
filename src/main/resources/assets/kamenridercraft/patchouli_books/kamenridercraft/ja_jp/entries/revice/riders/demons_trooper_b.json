@@ -1,0 +1,21 @@
+{
+	"name": "デモンズトルーパーß",
+	"icon": "kamenridercraft:demons_driver_demons_trooper_b",
+	"category": "kamenridercraft:revice/riders",
+	"sortnum": 10,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:demons_driver_demons_trooper_b\",Count:1b},{id:\"kamenridercraft:revice_legs\",Count:1b},{id:\"kamenridercraft:revice_troso\",Count:1b},{id:\"kamenridercraft:revice_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": " ",
+			"text": ""
+		},
+		{
+			"type": "patchouli:text",
+			"title": "デモンズトルーパーß",
+			"text": "登場作品:$(li)仮面ライダーリバイス (2021年TV放送)$(br2)$(l:revice/devices/demons_driver#demons_driver_demons_trooper_b)デモンズドライバー(デモンズトルーパーβ)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)耐性$(li)攻撃力上昇"
+		}
+	]
+}

@@ -1,0 +1,21 @@
+{
+	"name": "アーマードライダープロトブラーボ",
+	"icon": "kamenridercraft:sengoku_driver_proto_bravo",
+	"category": "kamenridercraft:gaim/riders",
+	"sortnum": 24,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:sengoku_driver_proto_bravo\",components:{custom_data:{slot_tex1:\"kamenridercraft:proto_durian_lockseed\",slot_tex2:\"kamenridercraft:basic_proto_bravo_core\"}},Count:1b},{id:\"kamenridercraft:gaimlegs\",Count:1b},{id:\"kamenridercraft:gaimtroso\",Count:1b},{id:\"kamenridercraft:gaimhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ドリアンアームズ",
+			"text": "$(l:gaim/items/lockseeds#proto_durian_lockseed)プロトドリアンロックシード$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "アーマードライダープロトブラーボ",
+			"text": "登場作品:$(li)『仮面ライダー斬月』 -鎧武外伝- (2019年上演)$(br2)$(l:gaim/devices/sengoku_driver#sengoku_driver_proto_bravo)戦極ドライバー(プロトブラーボ)$(/l)を装備することで変身可能。$(br2)このフォームはすべての戦極ドライバー使用者が変身できます。$(br2)ステータス効果:$(li)採掘速度上昇$(li)満腹度回復$(li)攻撃力上昇 II"
+		}
+	]
+}

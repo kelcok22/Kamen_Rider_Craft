@@ -1,0 +1,33 @@
+{
+	"name": "トルネードコア",
+	"icon": "kamenridercraft:tornado_core",
+	"category": "kamenridercraft:skyrider/items",
+	"sortnum": 0,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"anchor": "tornado_core",
+			"text": "登場作品:$(li)仮面ライダー(新) (1979年TV放送)$(br2)$(l:skyrider/devices/tornado#tornado)トルネード$(/l)の作成に使用されます。$(br2)$(l:skyrider/devices/tornado#tornado)トルネード$(/l)装備時に使用すると$(l:skyrider/riders/skyrider#power_up)強化(スカイライダー)$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:tornado_core",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:skyrider/mobs/ari_commando)アリコマンド$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "original_tornado_core",
+			"title": "トルネードコア(初期)",
+			"text": "登場作品:$(li)仮面ライダー(新) (1979年TV放送)$(br2)$(l:skyrider/devices/tornado#tornado)トルネード$(/l)装備時に使用すると$(l:skyrider/riders/skyrider#original)初期(スカイライダー)$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:original_tornado_core",
+			"title": " ",
+			"text": "サバイバルでの入手は現時点で不可能です。"
+		}
+	]
+}

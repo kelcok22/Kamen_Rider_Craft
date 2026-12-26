@@ -1,0 +1,778 @@
+{
+	"name": "仮面ライダーダークディケイド",
+	"icon": "kamenridercraft:dark_decade_card",
+	"category": "kamenridercraft:decade/riders",
+	"sortnum": 2,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"anchor": "dark_decade",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:dark_decadriver\",components:{custom_data:{slot_tex1:\"kamenridercraft:dark_decade_card\"}},Count:1b},{id:\"kamenridercraft:decadelegs\",Count:1b},{id:\"kamenridercraft:decadetroso\",Count:1b},{id:\"kamenridercraft:decadehead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": " ",
+			"text": "$(l:decade/items/kamenride_cards#dark_decade_card)カメンライド ダークディケイド$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーダークディケイド",
+			"text": "登場作品:$(li)仮面ライダー クライマックスヒーローズ (2009年発売)$(br2)$(l:decade/devices/dark_decadriver)ダークディケイドライバー$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)採掘速度上昇 III$(li)攻撃力上昇"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "kuuga_growing",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:dark_decadriver\",components:{custom_data:{slot_tex1:\"kamenridercraft:kuuga_growing_card\"}},Count:1b},{id:\"kamenridercraft:decadelegs\",Count:1b},{id:\"kamenridercraft:decadetroso\",Count:1b},{id:\"kamenridercraft:decadehead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "クウガ グローイングフォーム",
+			"text": "$(l:decade/items/formride_cards#kuuga_growing_card)フォームライド クウガ グローイングフォーム$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーダークディケイド",
+			"text": "登場作品:$(li)CSMライダーカードセット EXTRA (2022年玩具収録)$(br2)$(l:decade/devices/dark_decadriver)ダークディケイドライバー$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)弱体化 III"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "kuuga",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:dark_decadriver\",components:{custom_data:{slot_tex1:\"kamenridercraft:kuuga_mighty_card\"}},Count:1b},{id:\"kamenridercraft:decadelegs\",Count:1b},{id:\"kamenridercraft:decadetroso\",Count:1b},{id:\"kamenridercraft:decadehead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "クウガ",
+			"text": "$(l:decade/items/kamenride_cards#kuuga_card)カメンライド クウガ$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーダークディケイド",
+			"text": "登場作品:$(li)仮面ライダー クライマックスヒーローズ (2009年発売)$(br2)$(l:decade/devices/dark_decadriver)ダークディケイドライバー$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)パンチ III$(li)攻撃力上昇 VI (素手状態のみ)"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "kuuga_dragon",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:dark_decadriver\",components:{custom_data:{slot_tex1:\"kamenridercraft:kuuga_dragon_card\"}},Count:1b},{id:\"kamenridercraft:decadelegs\",Count:1b},{id:\"kamenridercraft:decadetroso\",Count:1b},{id:\"kamenridercraft:decadehead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "クウガ ドラゴンフォーム",
+			"text": "$(l:decade/items/formride_cards#kuuga_dragon_card)フォームライド クウガ ドラゴンフォーム$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーダークディケイド",
+			"text": "登場作品:$(li)仮面ライダー クライマックスヒーローズ (2009年発売)$(br2)$(l:decade/devices/dark_decadriver)ダークディケイドライバー$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇$(li)採掘速度上昇"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "kuuga_pegasus",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:dark_decadriver\",components:{custom_data:{slot_tex1:\"kamenridercraft:kuuga_pegasus_card\"}},Count:1b},{id:\"kamenridercraft:decadelegs\",Count:1b},{id:\"kamenridercraft:decadetroso\",Count:1b},{id:\"kamenridercraft:decadehead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "クウガ ペガサスフォーム",
+			"text": "$(l:decade/items/formride_cards#kuuga_pegasus_card)フォームライド クウガ ペガサスフォーム$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーダークディケイド",
+			"text": "登場作品:$(li)仮面ライダー クライマックスヒーローズ (2009年発売)$(br2)$(l:decade/devices/dark_decadriver)ダークディケイドライバー$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)暗視$(li)跳躍力上昇 III"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "kuuga_titan",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:dark_decadriver\",components:{custom_data:{slot_tex1:\"kamenridercraft:kuuga_titan_card\"}},Count:1b},{id:\"kamenridercraft:decadelegs\",Count:1b},{id:\"kamenridercraft:decadetroso\",Count:1b},{id:\"kamenridercraft:decadehead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "クウガ タイタンフォーム",
+			"text": "$(l:decade/items/formride_cards#kuuga_titan_card)フォームライド クウガ タイタンフォーム$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーダークディケイド",
+			"text": "登場作品:$(li)仮面ライダー クライマックスヒーローズ (2009年発売)$(br2)$(l:decade/devices/dark_decadriver)ダークディケイドライバー$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度低下$(li)耐性$(li)攻撃力上昇"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "kuuga_rising_mighty",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:dark_decadriver\",components:{custom_data:{slot_tex1:\"kamenridercraft:kuuga_rising_mighty_card\"}},Count:1b},{id:\"kamenridercraft:decadelegs\",Count:1b},{id:\"kamenridercraft:decadetroso\",Count:1b},{id:\"kamenridercraft:decadehead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "クウガ ライジングマイティフォーム",
+			"text": "$(l:decade/items/formride_cards#kuuga_rising_mighty_card)フォームライド クウガ ライジングマイティフォーム$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーダークディケイド",
+			"text": "登場作品:$(li)CSMライダーカードセット EXTRA (2022年玩具収録)$(br2)$(l:decade/devices/dark_decadriver)ダークディケイドライバー$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)パンチ IV$(li)移動速度上昇$(li)耐性$(li)攻撃力上昇 VII (素手状態のみ)"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "kuuga_rising_dragon",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:dark_decadriver\",components:{custom_data:{slot_tex1:\"kamenridercraft:kuuga_rising_dragon_card\"}},Count:1b},{id:\"kamenridercraft:decadelegs\",Count:1b},{id:\"kamenridercraft:decadetroso\",Count:1b},{id:\"kamenridercraft:decadehead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "クウガ ライジングドラゴンフォーム",
+			"text": "$(l:decade/items/formride_cards#kuuga_rising_dragon_card)フォームライド クウガ ライジングドラゴンフォーム$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーダークディケイド",
+			"text": "登場作品:$(li)CSMライダーカードセット EXTRA (2022年玩具収録)$(br2)$(l:decade/devices/dark_decadriver)ダークディケイドライバー$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 II$(li)採掘速度上昇 III$(li)攻撃力上昇"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "kuuga_rising_pegasus",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:dark_decadriver\",components:{custom_data:{slot_tex1:\"kamenridercraft:kuuga_rising_pegasus_card\"}},Count:1b},{id:\"kamenridercraft:decadelegs\",Count:1b},{id:\"kamenridercraft:decadetroso\",Count:1b},{id:\"kamenridercraft:decadehead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "クウガ ライジングペガサスフォーム",
+			"text": "$(l:decade/items/formride_cards#kuuga_rising_pegasus_card)フォームライド クウガ ライジングペガサスフォーム$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーダークディケイド",
+			"text": "登場作品:$(li)CSMライダーカードセット EXTRA (2022年玩具収録)$(br2)$(l:decade/devices/dark_decadriver)ダークディケイドライバー$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 II$(li)暗視$(li)跳躍力上昇 V$(li)攻撃力上昇"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "kuuga_rising_titan",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:dark_decadriver\",components:{custom_data:{slot_tex1:\"kamenridercraft:kuuga_rising_titan_card\"}},Count:1b},{id:\"kamenridercraft:decadelegs\",Count:1b},{id:\"kamenridercraft:decadetroso\",Count:1b},{id:\"kamenridercraft:decadehead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "クウガ ライジングタイタンフォーム",
+			"text": "$(l:decade/items/formride_cards#kuuga_rising_titan_card)フォームライド クウガ ライジングタイタンフォーム$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーダークディケイド",
+			"text": "登場作品:$(li)CSMライダーカードセット EXTRA (2022年玩具収録)$(br2)$(l:decade/devices/dark_decadriver)ダークディケイドライバー$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度低下$(li)耐性 III$(li)攻撃力上昇 III"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "kuuga_amazing_mighty",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:dark_decadriver\",components:{custom_data:{slot_tex1:\"kamenridercraft:kuuga_amazing_mighty_card\"}},Count:1b},{id:\"kamenridercraft:decadelegs\",Count:1b},{id:\"kamenridercraft:decadetroso\",Count:1b},{id:\"kamenridercraft:decadehead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "クウガ アメイジングマイティフォーム",
+			"text": "$(l:decade/items/formride_cards#kuuga_amazing_mighty_card)フォームライド クウガ アメイジングマイティフォーム$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーダークディケイド",
+			"text": "登場作品:$(li)CSMライダーカードセット EXTRA (2022年玩具収録)$(br2)$(l:decade/devices/dark_decadriver)ダークディケイドライバー$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)パンチ V$(li)移動速度上昇 III$(li)耐性 III$(li)跳躍力上昇 II$(li)攻撃力上昇 VIII (素手状態のみ)$(li)攻撃力上昇 III (武器装備時)"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "agito",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:dark_decadriver\",components:{custom_data:{slot_tex1:\"kamenridercraft:agito_ground_card\"}},Count:1b},{id:\"kamenridercraft:decadelegs\",Count:1b},{id:\"kamenridercraft:decadetroso\",Count:1b},{id:\"kamenridercraft:decadehead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "アギト",
+			"text": "$(l:decade/items/kamenride_cards#agito_card)カメンライド アギト$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーダークディケイド",
+			"text": "登場作品:$(li)仮面ライダー クライマックスヒーローズ (2009年発売)$(br2)$(l:decade/devices/dark_decadriver)ダークディケイドライバー$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇$(li)攻撃力上昇"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "agito_storm",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:dark_decadriver\",components:{custom_data:{slot_tex1:\"kamenridercraft:agito_storm_card\"}},Count:1b},{id:\"kamenridercraft:decadelegs\",Count:1b},{id:\"kamenridercraft:decadetroso\",Count:1b},{id:\"kamenridercraft:decadehead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "アギト ストームフォーム",
+			"text": "$(l:decade/items/formride_cards#agito_storm_card)フォームライド アギト ストームフォーム$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーダークディケイド",
+			"text": "登場作品:$(li)仮面ライダー クライマックスヒーローズ (2009年発売)$(br2)$(l:decade/devices/dark_decadriver)ダークディケイドライバー$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 II$(li)跳躍力上昇"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "agito_flame",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:dark_decadriver\",components:{custom_data:{slot_tex1:\"kamenridercraft:agito_flame_card\"}},Count:1b},{id:\"kamenridercraft:decadelegs\",Count:1b},{id:\"kamenridercraft:decadetroso\",Count:1b},{id:\"kamenridercraft:decadehead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "アギト フレイムフォーム",
+			"text": "$(l:decade/items/formride_cards#agito_flame_card)フォームライド アギト フレイムフォーム$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーダークディケイド",
+			"text": "登場作品:$(li)仮面ライダー クライマックスヒーローズ (2009年発売)$(br2)$(l:decade/devices/dark_decadriver)ダークディケイドライバー$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇$(li)火炎耐性"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "agito_trinity",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:dark_decadriver\",components:{custom_data:{slot_tex1:\"kamenridercraft:agito_trinity_card\"}},Count:1b},{id:\"kamenridercraft:decadelegs\",Count:1b},{id:\"kamenridercraft:decadetroso\",Count:1b},{id:\"kamenridercraft:decadehead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "アギト トリニティフォーム",
+			"text": "$(l:decade/items/formride_cards#agito_trinity_card)フォームライド アギト トリニティフォーム$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーダークディケイド",
+			"text": "登場作品:$(li)CSMライダーカードセット EXTRA (2022年玩具収録)$(br2)$(l:decade/devices/dark_decadriver)ダークディケイドライバー$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 II$(li)跳躍力上昇$(li)攻撃力上昇$(li)火炎耐性"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "agito_burning",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:dark_decadriver\",components:{custom_data:{slot_tex1:\"kamenridercraft:agito_burning_card\"}},Count:1b},{id:\"kamenridercraft:decadelegs\",Count:1b},{id:\"kamenridercraft:decadetroso\",Count:1b},{id:\"kamenridercraft:decadehead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "アギト バーニングフォーム",
+			"text": "$(l:decade/items/formride_cards#agito_burning_card)フォームライド アギト バーニングフォーム$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーダークディケイド",
+			"text": "登場作品:$(li)CSMライダーカードセット EXTRA (2022年玩具収録)$(br2)$(l:decade/devices/dark_decadriver)ダークディケイドライバー$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 II$(li)耐性 III$(li)跳躍力上昇 III$(li)火炎耐性$(li)攻撃力上昇 III"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "ryuki_blank",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:dark_decadriver\",components:{custom_data:{slot_tex1:\"kamenridercraft:ryuki_blank_card\"}},Count:1b},{id:\"kamenridercraft:decadelegs\",Count:1b},{id:\"kamenridercraft:decadetroso\",Count:1b},{id:\"kamenridercraft:decadehead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "龍騎ブランク体",
+			"text": "$(l:decade/items/formride_cards#ryuki_blank_card)フォームライド 龍騎ブランク体$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーダークディケイド",
+			"text": "登場作品:$(li)CSMライダーカードセット EXTRA (2022年玩具収録)$(br2)$(l:decade/devices/dark_decadriver)ダークディケイドライバー$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)弱体化"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "ryuki",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:dark_decadriver\",components:{custom_data:{slot_tex1:\"kamenridercraft:ryuki_card\"}},Count:1b},{id:\"kamenridercraft:decadelegs\",Count:1b},{id:\"kamenridercraft:decadetroso\",Count:1b},{id:\"kamenridercraft:decadehead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "龍騎",
+			"text": "$(l:decade/items/kamenride_cards#ryuki_card)カメンライド 龍騎$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーダークディケイド",
+			"text": "登場作品:$(li)仮面ライダー クライマックスヒーローズ (2009年発売)$(br2)$(l:decade/devices/dark_decadriver)ダークディケイドライバー$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇$(li)採掘速度上昇$(li)火炎耐性"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "faiz",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:dark_decadriver\",components:{custom_data:{slot_tex1:\"kamenridercraft:faiz_card\"}},Count:1b},{id:\"kamenridercraft:decadelegs\",Count:1b},{id:\"kamenridercraft:decadetroso\",Count:1b},{id:\"kamenridercraft:decadehead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ファイズ",
+			"text": "$(l:decade/items/kamenride_cards#faiz_card)カメンライド ファイズ$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーダークディケイド",
+			"text": "登場作品:$(li)仮面ライダー クライマックスヒーローズ (2009年発売)$(br2)$(l:decade/devices/dark_decadriver)ダークディケイドライバー$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)耐性$(li)暗視$(li)攻撃力上昇 III"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "faiz_axel",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:dark_decadriver\",components:{custom_data:{slot_tex1:\"kamenridercraft:faiz_axel_card\"}},Count:1b},{id:\"kamenridercraft:decadelegs\",Count:1b},{id:\"kamenridercraft:decadetroso\",Count:1b},{id:\"kamenridercraft:decadehead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ファイズ アクセル",
+			"text": "$(l:decade/items/formride_cards#faiz_axel_card)フォームライド ファイズ アクセルフォーム$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーダークディケイド",
+			"text": "登場作品:$(li)仮面ライダー クライマックスヒーローズ (2009年発売)$(br2)$(l:decade/devices/dark_decadriver)ダークディケイドライバー$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 VI$(li)耐性 III$(li)暗視$(li)採掘速度上昇 V$(li)攻撃力上昇 III"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "blade",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:dark_decadriver\",components:{custom_data:{slot_tex1:\"kamenridercraft:blade_ace_card\"}},Count:1b},{id:\"kamenridercraft:decadelegs\",Count:1b},{id:\"kamenridercraft:decadetroso\",Count:1b},{id:\"kamenridercraft:decadehead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ブレイド",
+			"text": "$(l:decade/items/kamenride_cards#blade_ace_card)カメンライド ブレイド$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーダークディケイド",
+			"text": "登場作品:$(li)仮面ライダー クライマックスヒーローズ (2009年発売)$(br2)$(l:decade/devices/dark_decadriver)ダークディケイドライバー$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)採掘速度上昇 II$(li)攻撃力上昇 II"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "blade_jack",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:dark_decadriver\",components:{custom_data:{slot_tex1:\"kamenridercraft:blade_jack_card\"}},Count:1b},{id:\"kamenridercraft:decadelegs\",Count:1b},{id:\"kamenridercraft:decadetroso\",Count:1b},{id:\"kamenridercraft:decadehead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ブレイド ジャックフォーム",
+			"text": "$(l:decade/items/formride_cards#blade_jack_card)フォームライド ブレイド ジャックフォーム$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーダークディケイド",
+			"text": "登場作品:$(li)CSMライダーカードセット EXTRA (2022年玩具収録)$(br2)$(l:decade/devices/dark_decadriver)ダークディケイドライバー$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)飛行$(li)移動速度上昇 II$(li)耐性$(li)採掘速度上昇$(li)攻撃力上昇 III"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "hibiki",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:dark_decadriver\",components:{custom_data:{slot_tex1:\"kamenridercraft:hibiki_card\"}},Count:1b},{id:\"kamenridercraft:decadelegs\",Count:1b},{id:\"kamenridercraft:decadetroso\",Count:1b},{id:\"kamenridercraft:decadehead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "響鬼",
+			"text": "$(l:decade/items/kamenride_cards#hibiki_card)カメンライド 響鬼$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーダークディケイド",
+			"text": "登場作品:$(li)仮面ライダー クライマックスヒーローズ (2009年発売)$(br2)$(l:decade/devices/dark_decadriver)ダークディケイドライバー$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇$(li)採掘速度上昇 II$(li)攻撃力上昇"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "hibiki_kurenai",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:dark_decadriver\",components:{custom_data:{slot_tex1:\"kamenridercraft:hibiki_kurenai_card\"}},Count:1b},{id:\"kamenridercraft:decadelegs\",Count:1b},{id:\"kamenridercraft:decadetroso\",Count:1b},{id:\"kamenridercraft:decadehead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "響鬼紅",
+			"text": "$(l:decade/items/formride_cards#hibiki_kurenai_card)フォームライド 響鬼紅$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーダークディケイド",
+			"text": "登場作品:$(li)CSMライダーカードセット EXTRA (2022年玩具収録)$(br2)$(l:decade/devices/dark_decadriver)ダークディケイドライバー$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 II$(li)耐性$(li)採掘速度上昇 IV$(li)攻撃力上昇 II"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "kabuto_masked",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:dark_decadriver\",components:{custom_data:{slot_tex1:\"kamenridercraft:kabuto_masked_card\"}},Count:1b},{id:\"kamenridercraft:decadelegs\",Count:1b},{id:\"kamenridercraft:decadetroso\",Count:1b},{id:\"kamenridercraft:decadehead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "カブト マスクドフォーム",
+			"text": "$(l:decade/items/formride_cards#kabuto_masked_card)フォームライド カブト マスクドフォーム$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーダークディケイド",
+			"text": "登場作品:$(li)CSMライダーカードセット EXTRA (2022年玩具収録)$(br2)$(l:decade/devices/dark_decadriver)ダークディケイドライバー$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度低下$(li)耐性 II"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "kabuto",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:dark_decadriver\",components:{custom_data:{slot_tex1:\"kamenridercraft:kabuto_rider_card\"}},Count:1b},{id:\"kamenridercraft:decadelegs\",Count:1b},{id:\"kamenridercraft:decadetroso\",Count:1b},{id:\"kamenridercraft:decadehead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "カブト",
+			"text": "$(l:decade/items/kamenride_cards#kabuto_rider_card)カメンライド カブト$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーダークディケイド",
+			"text": "登場作品:$(li)仮面ライダー クライマックスヒーローズ (2009年発売)$(br2)$(l:decade/devices/dark_decadriver)ダークディケイドライバー$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 IV$(li)採掘速度上昇 IV"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "den_o_plat",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:dark_decadriver\",components:{custom_data:{slot_tex1:\"kamenridercraft:den_o_plat_card\"}},Count:1b},{id:\"kamenridercraft:decadelegs\",Count:1b},{id:\"kamenridercraft:decadetroso\",Count:1b},{id:\"kamenridercraft:decadehead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "電王 プラットフォーム",
+			"text": "$(l:decade/items/formride_cards#den_o_plat_card)フォームライド 電王 プラットフォーム$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーダークディケイド",
+			"text": "登場作品:$(li)CSMライダーカードセット EXTRA (2022年玩具収録)$(br2)$(l:decade/devices/dark_decadriver)ダークディケイドライバー$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)弱体化"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "den_o",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:dark_decadriver\",components:{custom_data:{slot_tex1:\"kamenridercraft:den_o_sword_card\"}},Count:1b},{id:\"kamenridercraft:decadelegs\",Count:1b},{id:\"kamenridercraft:decadetroso\",Count:1b},{id:\"kamenridercraft:decadehead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "電王",
+			"text": "$(l:decade/items/kamenride_cards#den_o_sword_card)カメンライド 電王$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーダークディケイド",
+			"text": "登場作品:$(li)CSMライダーカードセット EXTRA (2022年玩具収録)$(br2)$(l:decade/devices/dark_decadriver)ダークディケイドライバー$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)採掘速度上昇$(li)攻撃力上昇 II"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "den_o_rod",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:dark_decadriver\",components:{custom_data:{slot_tex1:\"kamenridercraft:den_o_rod_card\"}},Count:1b},{id:\"kamenridercraft:decadelegs\",Count:1b},{id:\"kamenridercraft:decadetroso\",Count:1b},{id:\"kamenridercraft:decadehead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "電王 ロッドフォーム",
+			"text": "$(l:decade/items/formride_cards#den_o_rod_card)フォームライド 電王 ロッドフォーム$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーダークディケイド",
+			"text": "登場作品:$(li)CSMライダーカードセット EXTRA (2022年玩具収録)$(br2)$(l:decade/devices/dark_decadriver)ダークディケイドライバー$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)採掘速度上昇 III$(li)攻撃力上昇"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "den_o_ax",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:dark_decadriver\",components:{custom_data:{slot_tex1:\"kamenridercraft:den_o_ax_card\"}},Count:1b},{id:\"kamenridercraft:decadelegs\",Count:1b},{id:\"kamenridercraft:decadetroso\",Count:1b},{id:\"kamenridercraft:decadehead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "電王 アックスフォーム",
+			"text": "$(l:decade/items/formride_cards#den_o_ax_card)フォームライド 電王 アックスフォーム$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーダークディケイド",
+			"text": "登場作品:$(li)仮面ライダー クライマックスヒーローズ (2009年発売)$(br2)$(l:decade/devices/dark_decadriver)ダークディケイドライバー$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)耐性 III$(li)攻撃力上昇 II"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "den_o_gun",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:dark_decadriver\",components:{custom_data:{slot_tex1:\"kamenridercraft:den_o_gun_card\"}},Count:1b},{id:\"kamenridercraft:decadelegs\",Count:1b},{id:\"kamenridercraft:decadetroso\",Count:1b},{id:\"kamenridercraft:decadehead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "電王 ガンフォーム",
+			"text": "$(l:decade/items/formride_cards#den_o_gun_card)フォームライド 電王 ガンフォーム$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーダークディケイド",
+			"text": "登場作品:$(li)仮面ライダー クライマックスヒーローズ (2009年発売)$(br2)$(l:decade/devices/dark_decadriver)ダークディケイドライバー$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 II$(li)跳躍力上昇 II$(li)攻撃力上昇"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "den_o_wing",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:dark_decadriver\",components:{custom_data:{slot_tex1:\"kamenridercraft:den_o_wing_card\"}},Count:1b},{id:\"kamenridercraft:decadelegs\",Count:1b},{id:\"kamenridercraft:decadetroso\",Count:1b},{id:\"kamenridercraft:decadehead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "電王 ウィングフォーム",
+			"text": "$(l:decade/items/formride_cards#den_o_wing_card)フォームライド 電王 ウィングフォーム$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーダークディケイド",
+			"text": "登場作品:$(li)CSMライダーカードセット EXTRA (2022年玩具収録)$(br2)$(l:decade/devices/dark_decadriver)ダークディケイドライバー$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)飛行 II$(li)移動速度上昇 III$(li)弱体化$(li)採掘速度上昇 II"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "den_o_climax",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:dark_decadriver\",components:{custom_data:{slot_tex1:\"kamenridercraft:den_o_climax_card\"}},Count:1b},{id:\"kamenridercraft:decadelegs\",Count:1b},{id:\"kamenridercraft:decadetroso\",Count:1b},{id:\"kamenridercraft:decadehead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "電王 クライマックスフォーム",
+			"text": "$(l:decade/items/formride_cards#den_o_climax_card)フォームライド 電王 クライマックスフォーム$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーダークディケイド",
+			"text": "登場作品:$(li)CSMライダーカードセット EXTRA (2022年玩具収録)$(br2)$(l:decade/devices/dark_decadriver)ダークディケイドライバー$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 II$(li)耐性 II$(li)採掘速度上昇 III$(li)跳躍力上昇 II$(li)攻撃力上昇 IV"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "kiva",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:dark_decadriver\",components:{custom_data:{slot_tex1:\"kamenridercraft:kiva_card\"}},Count:1b},{id:\"kamenridercraft:decadelegs\",Count:1b},{id:\"kamenridercraft:decadetroso\",Count:1b},{id:\"kamenridercraft:decadehead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "キバ",
+			"text": "$(l:decade/items/kamenride_cards#kiva_card)カメンライド キバ$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーダークディケイド",
+			"text": "登場作品:$(li)仮面ライダー クライマックスヒーローズ (2009年発売)$(br2)$(l:decade/devices/dark_decadriver)ダークディケイドライバー$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇$(li)耐性$(li)攻撃力上昇"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "kiva_garulu",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:dark_decadriver\",components:{custom_data:{slot_tex1:\"kamenridercraft:kiva_garulu_card\"}},Count:1b},{id:\"kamenridercraft:decadelegs\",Count:1b},{id:\"kamenridercraft:decadetroso\",Count:1b},{id:\"kamenridercraft:decadehead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "キバ ガルルフォーム",
+			"text": "$(l:decade/items/formride_cards#kiva_garulu_card)フォームライド キバ ガルルフォーム$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーダークディケイド",
+			"text": "登場作品:$(li)仮面ライダー クライマックスヒーローズ (2009年発売)$(br2)$(l:decade/devices/dark_decadriver)ダークディケイドライバー$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 II$(li)跳躍力上昇 II$(li)攻撃力上昇"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "kiva_basshaa",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:dark_decadriver\",components:{custom_data:{slot_tex1:\"kamenridercraft:kiva_basshaa_card\"}},Count:1b},{id:\"kamenridercraft:decadelegs\",Count:1b},{id:\"kamenridercraft:decadetroso\",Count:1b},{id:\"kamenridercraft:decadehead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "キバ バッシャーフォーム",
+			"text": "$(l:decade/items/formride_cards#kiva_basshaa_card)フォームライド キバ バッシャーフォーム$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーダークディケイド",
+			"text": "登場作品:$(li)仮面ライダー クライマックスヒーローズ (2009年発売)$(br2)$(l:decade/devices/dark_decadriver)ダークディケイドライバー$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇$(li)耐性$(li)採掘速度上昇 III"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "kiva_dogga",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:dark_decadriver\",components:{custom_data:{slot_tex1:\"kamenridercraft:kiva_dogga_card\"}},Count:1b},{id:\"kamenridercraft:decadelegs\",Count:1b},{id:\"kamenridercraft:decadetroso\",Count:1b},{id:\"kamenridercraft:decadehead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "キバ ドッガフォーム",
+			"text": "$(l:decade/items/formride_cards#kiva_dogga_card)フォームライド キバ ドッガフォーム$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーダークディケイド",
+			"text": "登場作品:$(li)仮面ライダー クライマックスヒーローズ (2009年発売)$(br2)$(l:decade/devices/dark_decadriver)ダークディケイドライバー$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度低下$(li)耐性 II$(li)攻撃力上昇 II"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "kiva_dogabaki",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:dark_decadriver\",components:{custom_data:{slot_tex1:\"kamenridercraft:kiva_dogabaki_card\"}},Count:1b},{id:\"kamenridercraft:decadelegs\",Count:1b},{id:\"kamenridercraft:decadetroso\",Count:1b},{id:\"kamenridercraft:decadehead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "キバ ドガバキフォーム",
+			"text": "$(l:decade/items/formride_cards#kiva_dogabaki_card)フォームライド キバ ドガバキフォーム$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーダークディケイド",
+			"text": "登場作品:$(li)CSMライダーカードセット EXTRA (2022年玩具収録)$(br2)$(l:decade/devices/dark_decadriver)ダークディケイドライバー$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 II$(li)衰弱$(li)耐性 II$(li)採掘速度上昇$(li)跳躍力上昇$(li)攻撃力上昇 II"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "ichigo",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:dark_decadriver\",components:{custom_data:{slot_tex1:\"kamenridercraft:ichigo_card\"}},Count:1b},{id:\"kamenridercraft:decadelegs\",Count:1b},{id:\"kamenridercraft:decadetroso\",Count:1b},{id:\"kamenridercraft:decadehead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "1号",
+			"text": "$(l:decade/items/kamenride_cards#ichigo_card)カメンライド 1号$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーダークディケイド",
+			"text": "登場作品:$(li)CSMライダーカードセット -DECADE- (2022年玩具収録)$(br2)$(l:decade/devices/dark_decadriver)ダークディケイドライバー$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 II$(li)跳躍力上昇 III$(li)攻撃力上昇 II"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "nigo",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:dark_decadriver\",components:{custom_data:{slot_tex1:\"kamenridercraft:nigo_card\"}},Count:1b},{id:\"kamenridercraft:decadelegs\",Count:1b},{id:\"kamenridercraft:decadetroso\",Count:1b},{id:\"kamenridercraft:decadehead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "2号",
+			"text": "$(l:decade/items/kamenride_cards#nigo_card)カメンライド 2号$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーダークディケイド",
+			"text": "登場作品:$(li)CSMライダーカードセット -DECADE- (2022年玩具収録)$(br2)$(l:decade/devices/dark_decadriver)ダークディケイドライバー$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 II$(li)跳躍力上昇 III$(li)攻撃力上昇 II"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "v3",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:dark_decadriver\",components:{custom_data:{slot_tex1:\"kamenridercraft:v3_card\"}},Count:1b},{id:\"kamenridercraft:decadelegs\",Count:1b},{id:\"kamenridercraft:decadetroso\",Count:1b},{id:\"kamenridercraft:decadehead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "V3",
+			"text": "$(l:decade/items/kamenride_cards#v3_card)カメンライド V3$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーダークディケイド",
+			"text": "登場作品:$(li)CSMライダーカードセット -DECADE- (2022年玩具収録)$(br2)$(l:decade/devices/dark_decadriver)ダークディケイドライバー$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 II$(li)耐性 II$(li)跳躍力上昇 III$(li)攻撃力上昇 II"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "riderman",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:dark_decadriver\",components:{custom_data:{slot_tex1:\"kamenridercraft:riderman_card\"}},Count:1b},{id:\"kamenridercraft:decadelegs\",Count:1b},{id:\"kamenridercraft:decadetroso\",Count:1b},{id:\"kamenridercraft:decadehead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ライダーマン",
+			"text": "$(l:decade/items/kamenride_cards#riderman_card)カメンライド ライダーマン$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーダークディケイド",
+			"text": "登場作品:$(li)CSMライダーカードセット -DECADE- (2022年玩具収録)$(br2)$(l:decade/devices/dark_decadriver)ダークディケイドライバー$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)再生能力$(li)採掘速度上昇 III$(li)攻撃力上昇 II"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "x",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:dark_decadriver\",components:{custom_data:{slot_tex1:\"kamenridercraft:x_card\"}},Count:1b},{id:\"kamenridercraft:decadelegs\",Count:1b},{id:\"kamenridercraft:decadetroso\",Count:1b},{id:\"kamenridercraft:decadehead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "X",
+			"text": "$(l:decade/items/kamenride_cards#x_card)カメンライド X$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーダークディケイド",
+			"text": "登場作品:$(li)CSMライダーカードセット -DECADE- (2022年玩具収録)$(br2)$(l:decade/devices/dark_decadriver)ダークディケイドライバー$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 III$(li)再生能力$(li)跳躍力上昇 III$(li)攻撃力上昇 II"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "amazon",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:dark_decadriver\",components:{custom_data:{slot_tex1:\"kamenridercraft:amazon_card\"}},Count:1b},{id:\"kamenridercraft:decadelegs\",Count:1b},{id:\"kamenridercraft:decadetroso\",Count:1b},{id:\"kamenridercraft:decadehead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "アマゾン",
+			"text": "$(l:decade/items/kamenride_cards#amazon_card)カメンライド アマゾン$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーダークディケイド",
+			"text": "登場作品:$(li)CSMライダーカードセット -DECADE- (2022年玩具収録)$(br2)$(l:decade/devices/dark_decadriver)ダークディケイドライバー$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 III$(li)再生能力 II$(li)跳躍力上昇 III$(li)攻撃力上昇 II"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "stronger",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:dark_decadriver\",components:{custom_data:{slot_tex1:\"kamenridercraft:stronger_card\"}},Count:1b},{id:\"kamenridercraft:decadelegs\",Count:1b},{id:\"kamenridercraft:decadetroso\",Count:1b},{id:\"kamenridercraft:decadehead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ストロンガー",
+			"text": "$(l:decade/items/kamenride_cards#stronger_card)カメンライド ストロンガー$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーダークディケイド",
+			"text": "登場作品:$(li)CSMライダーカードセット -DECADE- (2022年玩具収録)$(br2)$(l:decade/devices/dark_decadriver)ダークディケイドライバー$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 III$(li)跳躍力上昇 II$(li)火炎耐性 II$(li)攻撃力上昇 II"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "skyrider",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:dark_decadriver\",components:{custom_data:{slot_tex1:\"kamenridercraft:skyrider_card\"}},Count:1b},{id:\"kamenridercraft:decadelegs\",Count:1b},{id:\"kamenridercraft:decadetroso\",Count:1b},{id:\"kamenridercraft:decadehead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "スカイライダー",
+			"text": "$(l:decade/items/kamenride_cards#skyrider_card)カメンライド スカイライダー$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーダークディケイド",
+			"text": "登場作品:$(li)CSMライダーカードセット -DECADE- (2022年玩具収録)$(br2)$(l:decade/devices/dark_decadriver)ダークディケイドライバー$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)飛行 V$(li)移動速度上昇 II$(li)跳躍力上昇 VI$(li)攻撃力上昇 II"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "super_1",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:dark_decadriver\",components:{custom_data:{slot_tex1:\"kamenridercraft:super_1_card\"}},Count:1b},{id:\"kamenridercraft:decadelegs\",Count:1b},{id:\"kamenridercraft:decadetroso\",Count:1b},{id:\"kamenridercraft:decadehead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "スーパー1",
+			"text": "$(l:decade/items/kamenride_cards#super_1_card)カメンライド スーパー1$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーダークディケイド",
+			"text": "登場作品:$(li)CSMライダーカードセット -DECADE- (2022年玩具収録)$(br2)$(l:decade/devices/dark_decadriver)ダークディケイドライバー$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 III$(li)跳躍力上昇 II$(li)火炎耐性 II$(li)攻撃力上昇 II"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "zx",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:dark_decadriver\",components:{custom_data:{slot_tex1:\"kamenridercraft:zx_card\"}},Count:1b},{id:\"kamenridercraft:decadelegs\",Count:1b},{id:\"kamenridercraft:decadetroso\",Count:1b},{id:\"kamenridercraft:decadehead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ZX",
+			"text": "$(l:decade/items/kamenride_cards#zx_card)カメンライド ZX$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーダークディケイド",
+			"text": "登場作品:$(li)CSMライダーカードセット -DECADE- (2022年玩具収録)$(br2)$(l:decade/devices/dark_decadriver)ダークディケイドライバー$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 III$(li)再生能力$(li)跳躍力上昇 II$(li)攻撃力上昇 II"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "black",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:dark_decadriver\",components:{custom_data:{slot_tex1:\"kamenridercraft:black_card\"}},Count:1b},{id:\"kamenridercraft:decadelegs\",Count:1b},{id:\"kamenridercraft:decadetroso\",Count:1b},{id:\"kamenridercraft:decadehead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "BLACK",
+			"text": "$(l:decade/items/kamenride_cards#black_card)カメンライド BLACK$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーダークディケイド",
+			"text": "登場作品:$(li)CSMライダーカードセット -DECADE- (2022年玩具収録)$(br2)$(l:decade/devices/dark_decadriver)ダークディケイドライバー$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)パンチ II$(li)採掘速度上昇$(li)跳躍力上昇 II$(li)攻撃力上昇 V (素手状態のみ)$(li)攻撃力上昇 II (武器装備時)"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "black_rx",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:dark_decadriver\",components:{custom_data:{slot_tex1:\"kamenridercraft:black_rx_card\"}},Count:1b},{id:\"kamenridercraft:decadelegs\",Count:1b},{id:\"kamenridercraft:decadetroso\",Count:1b},{id:\"kamenridercraft:decadehead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "BLACK RX",
+			"text": "$(l:decade/items/kamenride_cards#black_rx_card)カメンライド BLACK RX$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーダークディケイド",
+			"text": "登場作品:$(li)CSMライダーカードセット -DECADE- (2022年玩具収録)$(br2)$(l:decade/devices/dark_decadriver)ダークディケイドライバー$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)パンチ II$(li)採掘速度上昇$(li)跳躍力上昇 II$(li)攻撃力上昇 V (素手状態のみ)$(li)攻撃力上昇 II (武器装備時)"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "black_rx_roborider",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:dark_decadriver\",components:{custom_data:{slot_tex1:\"kamenridercraft:black_rx_roborider_card\"}},Count:1b},{id:\"kamenridercraft:decadelegs\",Count:1b},{id:\"kamenridercraft:decadetroso\",Count:1b},{id:\"kamenridercraft:decadehead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "BLACK RX ロボライダー",
+			"text": "$(l:decade/items/formride_cards#black_rx_roborider_card)フォームライド BLACK RX ロボライダー$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーダークディケイド",
+			"text": "登場作品:$(li)CSMライダーカードセット -DECADE- (2022年玩具収録)$(br2)$(l:decade/devices/dark_decadriver)ダークディケイドライバー$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)耐性 II$(li)採掘速度上昇$(li)跳躍力上昇 II$(li)攻撃力上昇 II"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "black_rx_biorider",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:dark_decadriver\",components:{custom_data:{slot_tex1:\"kamenridercraft:black_rx_biorider_card\"}},Count:1b},{id:\"kamenridercraft:decadelegs\",Count:1b},{id:\"kamenridercraft:decadetroso\",Count:1b},{id:\"kamenridercraft:decadehead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "BLACK RX バイオライダー",
+			"text": "$(l:decade/items/formride_cards#black_rx_biorider_card)フォームライド BLACK RX バイオライダー$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーダークディケイド",
+			"text": "登場作品:$(li)CSMライダーカードセット -DECADE- (2022年玩具収録)$(br2)$(l:decade/devices/dark_decadriver)ダークディケイドライバー$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)パンチ II$(li)イルカの好意 II$(li)水中呼吸$(li)攻撃力上昇 V (素手状態のみ)$(li)攻撃力上昇 II (武器装備時)"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "shin",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:dark_decadriver\",components:{custom_data:{slot_tex1:\"kamenridercraft:shin_card\"}},Count:1b},{id:\"kamenridercraft:decadelegs\",Count:1b},{id:\"kamenridercraft:decadetroso\",Count:1b},{id:\"kamenridercraft:decadehead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "真",
+			"text": "$(l:decade/items/kamenride_cards#shin_card)カメンライド 真$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーダークディケイド",
+			"text": "登場作品:$(li)CSMライダーカードセット -DECADE- (2022年玩具収録)$(br2)$(l:decade/devices/dark_decadriver)ダークディケイドライバー$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)パンチ II$(li)採掘速度上昇$(li)跳躍力上昇 II$(li)攻撃力上昇 V (素手状態のみ)$(li)攻撃力上昇 II (武器装備時)"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "zo",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:dark_decadriver\",components:{custom_data:{slot_tex1:\"kamenridercraft:zo_card\"}},Count:1b},{id:\"kamenridercraft:decadelegs\",Count:1b},{id:\"kamenridercraft:decadetroso\",Count:1b},{id:\"kamenridercraft:decadehead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ZO",
+			"text": "$(l:decade/items/kamenride_cards#zo_card)カメンライド ZO$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーダークディケイド",
+			"text": "登場作品:$(li)CSMライダーカードセット -DECADE- (2022年玩具収録)$(br2)$(l:decade/devices/dark_decadriver)ダークディケイドライバー$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)パンチ II$(li)採掘速度上昇$(li)跳躍力上昇 II$(li)攻撃力上昇 V (素手状態のみ)$(li)攻撃力上昇 II (武器装備時)"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "j",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:dark_decadriver\",components:{custom_data:{slot_tex1:\"kamenridercraft:j_card\"}},Count:1b},{id:\"kamenridercraft:decadelegs\",Count:1b},{id:\"kamenridercraft:decadetroso\",Count:1b},{id:\"kamenridercraft:decadehead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "J",
+			"text": "$(l:decade/items/kamenride_cards#j_card)カメンライド J$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーダークディケイド",
+			"text": "登場作品:$(li)CSMライダーカードセット -DECADE- (2022年玩具収録)$(br2)$(l:decade/devices/dark_decadriver)ダークディケイドライバー$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)パンチ II$(li)採掘速度上昇$(li)跳躍力上昇 II$(li)攻撃力上昇 V (素手状態のみ)$(li)攻撃力上昇 II (武器装備時)"
+		}
+	]
+}

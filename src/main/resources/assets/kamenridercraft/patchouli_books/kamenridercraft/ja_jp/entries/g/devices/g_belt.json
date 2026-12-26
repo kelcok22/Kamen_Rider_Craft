@@ -1,0 +1,16 @@
+{
+	"name": "Gベルト",
+	"icon": "kamenridercraft:g_belt",
+	"category": "kamenridercraft:g/devices",
+	"sortnum": 1,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダーG (2009年TV放送)$(br2)$(l:g/devices/armor)G装備一式$(/l)と共に装備すると$(l:g/riders/g)仮面ライダーG$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:g/g_belt"
+		}
+	]
+}

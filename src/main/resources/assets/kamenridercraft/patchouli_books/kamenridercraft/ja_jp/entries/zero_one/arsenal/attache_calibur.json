@@ -1,0 +1,17 @@
+{
+	"name": "アタッシュカリバー",
+	"icon": "kamenridercraft:attache_calibur",
+	"category": "kamenridercraft:zero_one/arsenal",
+	"sortnum": 0,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダーゼロワン (2019年TV放送)$(br2)$(l:zero_one/riders/zero_one)仮面ライダーゼロワン$(/l)の使用する武器として登場しました。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:zero_one/attache_calibur",
+          "text": "ドロップするmob:$(li)$(l:zero_one/mobs/ark_zero)仮面ライダーアークゼロ$(/l)"
+		}
+	]
+}

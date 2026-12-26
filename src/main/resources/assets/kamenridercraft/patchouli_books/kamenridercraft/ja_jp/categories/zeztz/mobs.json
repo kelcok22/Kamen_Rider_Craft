@@ -1,0 +1,7 @@
+{
+	"parent": "kamenridercraft:zeztz/main",
+    "name": "モブ",
+    "description": "仮面ライダーゼッツに関連するすべてのモブの一覧です。",
+    "icon": "kamenridercraft:zeztz_logo",
+    "sortnum": 5
+}

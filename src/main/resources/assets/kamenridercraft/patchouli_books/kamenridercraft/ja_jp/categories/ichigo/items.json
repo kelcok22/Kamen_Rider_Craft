@@ -1,0 +1,7 @@
+{
+	"parent": "kamenridercraft:ichigo/main",
+    "name": "アイテム",
+    "description": "装備以外の仮面ライダー(1971年放送)に関連するアイテムの一覧です。",
+    "icon": "kamenridercraft:typhoon_core",
+    "sortnum": 2
+}

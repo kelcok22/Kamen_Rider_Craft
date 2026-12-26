@@ -1,0 +1,17 @@
+{
+	"name": "アーマードライダー斬月・真",
+	"icon": "kamenridercraft:gaim_logo",
+	"category": "kamenridercraft:gaim/mobs",
+	"sortnum": 2,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"entity": "kamenridercraft:zangetsu_shin",
+			"text": "登場作品:$(li)仮面ライダー鎧武 (2013年TV放送)$(br)体力: 60"
+		},
+		{
+			"type": "patchouli:text",
+			"text": "$(l:gaim/mobs/kurokage_trooper)黒影トルーパー$(/l)を撃破した際に2.5％の確率で出現します。$(br2)ドロップ品$(li)4-6 $(l:gaim/items/himawari_lockseed)ヒマワリロックシード$(/l)$(li)1 $(l:gaim/items/energy_lockseeds#melon_energy_lockseed)メロンエナジーロックシード$(/l)$(li)1 $(l:gaim/items/lockseeds#watermelon_lockseed)ウォーターメロンロックシード$(/l) (25%)"
+		}
+	]
+}

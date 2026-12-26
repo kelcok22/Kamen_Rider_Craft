@@ -1,0 +1,19 @@
+{
+	"name": "ダークパチンコボール",
+	"icon": "kamenridercraft:sinister_pachinko_ball",
+	"category": "kamenridercraft:misc/items",
+	"sortnum": 7,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "闇のライダーのベルトの作成に使用されます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:sinister_pachinko_ball",
+			"title": " ",
+			"text": "$(l:misc/villagers#shocker_villager)ショッカー(村人)$(/l)との取引で入手可能。"
+		}
+	]
+}

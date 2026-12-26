@@ -1,0 +1,19 @@
+{
+	"name": "ゼッツダークネスベルト",
+	"icon": "kamenridercraft:zeztz_darkness_belt",
+	"category": "kamenridercraft:zeztz/devices",
+	"sortnum": 8,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダーゼッツ (2025年TV放送)$(br2)$(l:zeztz/devices/armor)ゼッツ装備一式$(/l)と共に装備するとthe $(l:zeztz/riders/zeztz_darkness)ゼッツダークネスナイトメア$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:zeztz_darkness_belt",
+			"title": " ",
+			"text": "サバイバルでの入手は現時点で不可能です。"
+		}
+	]
+}

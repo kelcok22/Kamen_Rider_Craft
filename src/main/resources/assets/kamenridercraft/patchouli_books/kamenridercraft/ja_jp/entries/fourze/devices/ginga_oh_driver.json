@@ -1,0 +1,19 @@
+{
+	"name": "ギンガオードライバー",
+	"icon": "kamenridercraft:ginga_oh_driver",
+	"category": "kamenridercraft:fourze/devices",
+	"sortnum": 5,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダー×仮面ライダー フォーゼ&オーズ MOVIE大戦MEGA MAX (2011年劇場公開)$(br2)$(l:fourze/devices/armor)フォーゼ装備一式$(/l)と共に装備すると$(l:fourze/riders/super_gingaoh)超銀河王$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:ginga_oh_driver",
+			"title": " ",
+            "text": "ドロップするmob:$(li)$(l:fourze/mobs/super_gingaoh)超銀河王$(/l)"
+		}
+	]
+}

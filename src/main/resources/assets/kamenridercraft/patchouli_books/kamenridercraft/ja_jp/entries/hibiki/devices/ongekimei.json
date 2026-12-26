@@ -1,0 +1,83 @@
+{
+	"name": "音撃鳴",
+	"icon": "kamenridercraft:ibukidriver",
+	"category": "kamenridercraft:hibiki/devices",
+	"sortnum": 2,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"anchor": "ibukidriver",
+			"text": "登場作品:$(li)仮面ライダー響鬼 (2005年TV放送)$(br2)$(l:hibiki/devices/armor)響鬼装備一式$(/l)と共に装備すると$(l:hibiki/riders/ibuki)仮面ライダー伊吹鬼$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:hibiki/ibukidriver"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "tokidriver",
+			"title": "音撃鳴(闘鬼)",
+			"text": "登場作品:$(li)仮面ライダー響鬼 (2005年TV放送)$(br2)$(l:hibiki/devices/armor)響鬼装備一式$(/l)と共に装備すると$(l:hibiki/riders/toki)仮面ライダー闘鬼$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:hibiki/tokidriver"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "shoukidriver",
+			"title": "音撃鳴・風束",
+			"text": "登場作品:$(li)仮面ライダー響鬼 (2005年TV放送)$(br2)$(l:hibiki/devices/armor)響鬼装備一式$(/l)と共に装備すると$(l:hibiki/riders/shouki)仮面ライダー勝鬼$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:hibiki/shoukidriver"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "amakidriver",
+			"title": "音撃鳴(天鬼)",
+			"text": "登場作品:$(li)仮面ライダーディケイド (2009年TV放送)$(br2)$(l:hibiki/devices/armor)響鬼装備一式$(/l)と共に装備すると$(l:hibiki/riders/amaki)仮面ライダー天鬼$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:hibiki/amakidriver"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "kiramekidriver",
+			"title": "音撃鳴(煌鬼)",
+			"text": "登場作品:$(li)劇場版 仮面ライダー響鬼と7人の戦鬼 (2005年劇場公開)$(br2)$(l:hibiki/devices/armor)響鬼装備一式$(/l)と共に装備すると$(l:hibiki/riders/kirameki)仮面ライダー煌鬼$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:hibiki/kiramekidriver"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "habatakidriver",
+			"title": "音撃鳴(羽撃鬼)",
+			"text": "登場作品:$(li)劇場版 仮面ライダー響鬼と7人の戦鬼 (2005年劇場公開)$(br2)$(l:hibiki/devices/armor)響鬼装備一式$(/l)と共に装備すると$(l:hibiki/riders/habataki)仮面ライダー羽撃鬼$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:hibiki/habatakidriver"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "fubukidriver",
+			"title": "音撃鳴(吹雪鬼)",
+			"text": "登場作品:$(li)Super Imaginative Chogokin (2005年玩具収録)$(br2)$(l:hibiki/devices/armor)響鬼装備一式$(/l)と共に装備すると$(l:hibiki/riders/fubuki)仮面ライダー吹雪鬼$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:hibiki/fubukidriver"
+		}
+	]
+}

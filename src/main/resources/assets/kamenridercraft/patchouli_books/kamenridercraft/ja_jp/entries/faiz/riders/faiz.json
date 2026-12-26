@@ -1,0 +1,92 @@
+{
+	"name": "仮面ライダーファイズ",
+	"icon": "kamenridercraft:faiz_mission_memory",
+	"category": "kamenridercraft:faiz/riders",
+	"sortnum": 0,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"anchor": "faiz",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:faiz_driver\",components:{custom_data:{slot_tex1:\"kamenridercraft:faiz_mission_memory\"}},Count:1b},{id:\"kamenridercraft:faizlegs\",Count:1b},{id:\"kamenridercraft:faiztroso\",Count:1b},{id:\"kamenridercraft:faizhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": " ",
+			"text": "$(l:faiz/items/mission_memories#faiz_mission_memory)ファイズミッションメモリー$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーファイズ",
+			"text": "登場作品:$(li)仮面ライダー555 (2003年TV放送)$(br2)$(l:faiz/devices/faiz_driver)ファイズドライバー$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)耐性$(li)暗視$(li)攻撃力上昇 III"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "axel",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:faiz_driver\",components:{custom_data:{slot_tex1:\"kamenridercraft:faiz_axel_form\"}},Count:1b},{id:\"kamenridercraft:faizlegs\",Count:1b},{id:\"kamenridercraft:faiztroso\",Count:1b},{id:\"kamenridercraft:faizhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "アクセルフォーム",
+			"text": "$(l:faiz/arsenal/faiz_axel)ファイズアクセル$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーファイズ",
+			"text": "登場作品:$(li)仮面ライダー555 (2003年TV放送)$(br2)$(l:faiz/devices/faiz_driver)ファイズドライバー$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)フォームタイムアウト (10秒間)$(li)移動速度上昇 VI$(li)耐性 III$(li)暗視$(li)採掘速度上昇 V$(li)攻撃力上昇 III"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "blaster",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:faiz_driver\",components:{custom_data:{slot_tex1:\"kamenridercraft:faiz_blaster_mission_memory\"}},Count:1b},{id:\"kamenridercraft:faizlegs\",Count:1b},{id:\"kamenridercraft:faiztroso\",Count:1b},{id:\"kamenridercraft:faizhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ブラスターフォーム",
+			"text": "$(l:faiz/items/mission_memories#faiz_blaster_mission_memory)ファイズブラスターミッションメモリー$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーファイズ",
+			"text": "登場作品:$(li)仮面ライダー555 (2003年TV放送)$(br2)$(l:faiz/devices/faiz_driver)ファイズドライバー$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)飛行 II$(li)移動速度上昇 IV$(li)耐性 III$(li)暗視$(li)採掘速度上昇 IV$(li)跳躍力上昇 IV$(li)攻撃力上昇 V"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "gold_blaster",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:faiz_driver\",components:{custom_data:{slot_tex1:\"kamenridercraft:faiz_gold_blaster_mission_memory\"}},Count:1b},{id:\"kamenridercraft:faizlegs\",Count:1b},{id:\"kamenridercraft:faiztroso\",Count:1b},{id:\"kamenridercraft:faizhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ブラスターフォームゴールドバージョン",
+			"text": "$(l:faiz/items/mission_memories#faiz_gold_blaster_mission_memory)ファイズブラスターゴールドバージョンミッションメモリー$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーファイズ",
+			"text": "登場作品:$(li)ライダーヒーローシリーズ(てれびくん応募企画限定) (2003年玩具収録)$(br2)$(l:faiz/devices/faiz_driver)ファイズドライバー$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)飛行 II$(li)移動速度上昇 IV$(li)耐性 III$(li)暗視$(li)採掘速度上昇 IV$(li)跳躍力上昇 IV$(li)攻撃力上昇 V"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "super_mode",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:faiz_driver\",components:{custom_data:{slot_tex1:\"kamenridercraft:greywolch\"}},Count:1b},{id:\"kamenridercraft:faizlegs\",Count:1b},{id:\"kamenridercraft:faiztroso\",Count:1b},{id:\"kamenridercraft:faizhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "スーパーモード",
+			"text": "$(l:misc/items/ride_monster_cards#greywolch)グレイウォルクライドモンスターカード$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーファイズ",
+			"text": "登場作品:$(li)駈斗戦士 仮面ライダーズ (2009年漫画連載、玩具収録)$(br2)$(l:faiz/devices/faiz_driver)ファイズドライバー$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)飛行 II$(li)移動速度上昇 IV$(li)耐性 III$(li)暗視$(li)採掘速度上昇 IV$(li)跳躍力上昇 IV$(li)攻撃力上昇 V"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "bakuen_no_warrior",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:faiz_driver\",components:{custom_data:{slot_tex1:\"kamenridercraft:bakuen_no_senshi\"}},Count:1b},{id:\"kamenridercraft:faizlegs\",Count:1b},{id:\"kamenridercraft:faiztroso\",Count:1b},{id:\"kamenridercraft:faizhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "爆炎のウォーリアー",
+			"text": "$(l:misc/items/ride_monster_cards#bakuen_no_senshi)爆炎のサバイブカード$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーファイズ",
+			"text": "登場作品:$(li)駈斗戦士 仮面ライダーズ (2009年漫画連載、玩具収録)$(br2)$(l:faiz/devices/faiz_driver)ファイズドライバー$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)飛行 II$(li)移動速度上昇 IV$(li)耐性 III$(li)暗視$(li)採掘速度上昇 IV$(li)跳躍力上昇 IV$(li)攻撃力上昇 V"
+		}
+	]
+}

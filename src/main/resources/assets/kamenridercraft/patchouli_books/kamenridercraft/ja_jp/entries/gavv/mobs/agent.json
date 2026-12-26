@@ -1,0 +1,21 @@
+{
+	"name": "エージェント",
+	"icon": "kamenridercraft:gavv_logo",
+	"category": "kamenridercraft:gavv/mobs",
+	"sortnum": 0,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"entity": "kamenridercraft:agent",
+			"text": "登場作品:$(li)仮面ライダーガヴ (2024年TV放送)$(br)体力: 45"
+		},
+		{
+			"type": "patchouli:text",
+			"text": "出現場所:サクラの林、砂漠、草木、草原、サバンナ、雪原、タイガ$(br2)白・青・オレンジ・ピンクの縞模様の4種類が存在します。$(br2)ドロップ品$(li)1 $(l:gavv/items/heatpress)ヒトプレス$(/l) (10%)$(li)1 $(l:misc/items/candy_wrapper)包装紙$(/l) (50%)$(li)1 $(l:gavv/items/gochizo#poppingummy_gochizo)ポッピングミゴチゾウ$(/l) (40%)$(br)$(li)2-4 $(l:misc/items/candy_wrapper)包装紙$(/l) (50%)$(li)1-3 $(l:gavv/items/blank_gochizo)ブランクゴチゾウ$(/l) (50%)$(br2)撃破時に出現するmobは次のページに記載"
+		},
+		{
+			"type": "patchouli:text",
+			"text": "撃破時に出現:$(li)$(l:gavv/mobs/bitter_gavv)仮面ライダーガヴ$(/l) (5%)$(li)$(l:gavv/mobs/jeeb_stomach)ジープ・ストマック$(/l) (5%青いエージェント限定)$(li)$(l:gavv/mobs/shiita_stomach)シータ・ストマック$(/l) (5%白いエージェント限定)$(li)$(l:gavv/mobs/nyelv_stomach)ニェルブ・ストマック$(/l) (5%オレンジのエージェント限定)$(li)$(l:gavv/mobs/glotta_stomach)グロッタ・ストマック$(/l) (5%ピンクのエージェント限定)$(li)$(l:gavv/mobs/lango_stomach)ランゴ・ストマック$(/l) (5%赤いエージェント限定)"
+		}
+	]
+}

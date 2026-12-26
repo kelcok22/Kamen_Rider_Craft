@@ -1,0 +1,19 @@
+{
+	"name": "シザースピンチ",
+	"icon": "kamenridercraft:scissors_pinch",
+	"category": "kamenridercraft:ryuki/arsenal",
+	"sortnum": 14,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダー龍騎 (2002年TV放送)$(br2)$(l:ryuki/riders/scissors)仮面ライダーシザース$(/l)の使用する武器として登場しました。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:scissors_pinch",
+			"title": " ",
+			"text": "$(l:ryuki/arsenal/strike_vent_card#scissors_pinch_vent)ストライクベント(シザース)$(/l)を使用することで入手可能。"
+		}
+	]
+}

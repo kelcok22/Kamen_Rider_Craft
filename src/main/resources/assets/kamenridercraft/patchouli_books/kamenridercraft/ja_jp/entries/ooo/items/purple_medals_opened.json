@@ -1,0 +1,16 @@
+{
+	"name": "開いたメダルコンテイナー",
+	"icon": "kamenridercraft:purple_medals_opened",
+	"category": "kamenridercraft:ooo/items",
+	"sortnum": 11,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダーオーズ (2010年TV放送)$(br2)インベントリに入れると紫色のメダルを出取り出した後空になります。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:ooo/purple_medals_crafted"
+		}
+	]
+}

@@ -1,0 +1,19 @@
+{
+	"name": "へルター",
+	"icon": "kamenridercraft:giraffa_helltar",
+	"category": "kamenridercraft:blade/arsenal",
+	"sortnum": 14,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダーブレイド (2004年TV放送)$(br2)ギラファアンデッドの使用する武器として登場しました。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:giraffa_helltar",
+			"title": " ",
+			"text": "サバイバルでの入手は現時点で不可能です。"
+		}
+	]
+}

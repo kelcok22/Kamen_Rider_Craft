@@ -1,0 +1,17 @@
+{
+	"name": "ガメル",
+	"icon": "kamenridercraft:ooo_logo",
+	"category": "kamenridercraft:ooo/mobs",
+	"sortnum": 8,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"entity": "kamenridercraft:gamel_mob",
+			"text": "登場作品:$(li)仮面ライダーオーズ (2010年TV放送)$(br)体力: 60"
+		},
+		{
+			"type": "patchouli:text",
+			"text": "$(l:ooo/mobs/yummy_mob)屑ヤミー$(/l)を撃破した際に2％の確率で出現します。$(br2)ドロップ品$(li)3-5 $(l:ooo/items/cellmedal)セルメダル$(/l)$(li)1 $(l:ooo/items/cellmedal)セルメダル$(/l) (90%)$(li)1 $(l:ooo/devices/greeed_belt#greeed_blet_gamel)グリードベルト(ガメル)$(/l) (10%)$(li)1 $(l:ooo/items/core_medals#sai_medal)サイメダル$(/l) (33.3%)$(li)1 $(l:ooo/items/core_medals#gorilla_medal)ゴリラメダル$(/l) (33.3%)$(li)1 $(l:ooo/items/core_medals#zou_medal)ゾウメダル$(/l) (33.3%)"
+		}
+	]
+}

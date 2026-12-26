@@ -1,0 +1,36 @@
+{
+	"name": "仮面ライダーメタルビルド",
+	"icon": "kamenridercraft:build_driver_metal",
+	"category": "kamenridercraft:build/riders",
+	"sortnum": 6,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+            "anchor": "metal",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:build_driver_metal\",Count:1b},{id:\"kamenridercraft:buildlegs\",Count:1b},{id:\"kamenridercraft:buildtroso\",Count:1b},{id:\"kamenridercraft:buildhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": " ",
+			"text": ""
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーメタルビルド",
+			"text": "登場作品:$(li)ビルド NEW WORLD 仮面ライダーグリス (2019年Vシネマ発売)$(br2)$(l:build/devices/build_driver#build_driver_metal)ビルドドライバー(メタルビルド)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 II$(li)耐性 IV$(li)跳躍力上昇$(li)攻撃力上昇 V"
+		},
+		{
+			"type": "patchouli:entity",
+            "anchor": "phantom",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:build_driver_phantom\",Count:1b},{id:\"kamenridercraft:buildlegs\",Count:1b},{id:\"kamenridercraft:buildtroso\",Count:1b},{id:\"kamenridercraft:buildhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": " ",
+			"text": ""
+		},
+		{
+			"type": "patchouli:text",
+			"title": "ファントムビルド",
+			"text": "登場作品:$(li)ビルド NEW WORLD 仮面ライダーグリス (2019年Vシネマ発売)$(br2)$(l:build/devices/build_driver#build_driver_phantom)ビルドドライバー(ファントムビルド)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 IV$(li)耐性 III$(li)跳躍力上昇 II$(li)攻撃力上昇 V$(li)飛行"
+		}
+	]
+}

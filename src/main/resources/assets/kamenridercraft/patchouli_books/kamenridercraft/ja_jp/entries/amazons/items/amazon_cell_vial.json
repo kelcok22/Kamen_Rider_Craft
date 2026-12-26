@@ -1,0 +1,19 @@
+{
+	"name": "アマゾン細胞瓶",
+	"icon": "kamenridercraft:amazon_cell_vial",
+	"category": "kamenridercraft:amazons/items",
+	"sortnum": 0,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "$(li)$(l:amazons/devices/armor)アマゾンズ装備一式$(/l)の作成に使用されます。$(li)$(l:misc/blocks/machine_blocks#amazon_cell_mutator)アマゾン細胞変異機$(/l)に対して使用すると$(l:amazons/items/amazon_cell_vials#omega_amazon_cell_vial)アマゾン細胞瓶(オメガ)$(/l)、$(l:amazons/items/amazon_cell_vials#alpha_amazon_cell_vial)アマゾン細胞瓶(アルファ)$(/l)、$(l:amazons/items/amazon_cell_vials#sigma_amazon_cell_vial)アマゾン細胞瓶(シグマ)$(/l)、$(l:amazons/items/amazon_cell_vials#neo_amazon_cell_vial)アマゾン細胞瓶(ネオ)$(/l)を入手できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:amazon_cell_vial",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#amazon_cell_extractor)アマゾン細胞抽出機$(/l)に対して$(l:misc/items/empty_vial)空の瓶$(/l)を使用することで入手可能。"
+		}
+	]
+}

@@ -1,0 +1,43 @@
+{
+  "name": "ブーストライカー",
+  "icon": "kamenridercraft:boostriker_spawn_egg",
+  "category": "kamenridercraft:geats/arsenal",
+  "sortnum": 99,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "link_recipe": true,
+      "item": "kamenridercraft:boostriker_spawn_egg",
+      "text": "登場作品:$(li)仮面ライダーギーツ (2022年TV放送)$(br2)$(l:geats/riders/geats#magnumboost)ブーストバックル使用者$(/l)の使用するマシンとして登場しました。$(br2)対応するライダーの$(l:geats/items/rider_core_ids)コアID$(/l)を使用するとライダーズクレストが変化し、さらにスニークしながら右クリックすることで対応するモードに変形します。"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "kamenridercraft:boostriker",
+      "text": "ブロックの上で$(l:geats/items/raise_buckles#boost_raise_buckle)ブーストバックル$(/l)を使用することで召喚できます。"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "kamenridercraft:boostriker_geats_mode",
+      "text": "スニークしながらクリックすることでギーツモードと通常モードに変形させられます。"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "kamenridercraft:boostriker_tycoon_mode",
+      "text": "スニークしながらクリックすることでタイクーンモードと通常モードに変形させられます。"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "kamenridercraft:boostriker_na_go_mode",
+      "text": "スニークしながらクリックすることでナーゴモードと通常モードに変形させられます。"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "kamenridercraft:boostriker_buffa_mode",
+      "text": "スニークしながらクリックすることでバッファモードと通常モードに変形させられます。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "リバイまたはバイスのコアID使用後に$(l:revice/items/vistamps#rex_vistamp)レックスバイスタンプ$(/l)を使うと何かが起こるかも..."
+    }
+  ]
+}

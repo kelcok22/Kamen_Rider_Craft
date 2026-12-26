@@ -1,0 +1,21 @@
+{
+	"name": "アナザージオウ",
+	"icon": "kamenridercraft:zi_o_logo",
+	"category": "kamenridercraft:zi_o/mobs",
+	"sortnum": 1,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"entity": "kamenridercraft:another_zi_o",
+			"text": "登場作品:$(li)仮面ライダージオウ (2018年TV放送)$(br)体力: 200"
+		},
+		{
+			"type": "patchouli:text",
+			"text": "$(l:zi_o/mobs/kasshine)カッシーン$(/l)を撃破した際に10％の確率で出現します。$(br2)特殊行動:$(li)$(l:zi_o/items/ridewatches#zi_o_ii_ridewatch)ジオウIIライドウォッチ$(/l)を持っている状態で体力が100を下回ると$(l:zi_o/riders/another_zi_o#zi_o_ii)アナザージオウII$(/l)に変身します。$(br2)ドロップ品は次のページに記載"
+		},
+      {
+        "type": "patchouli:text",
+        "text": "ドロップ品$(li)1 $(l:zi_o/items/anotherwatches#another_zi_o_watch)アナザージオウウォッチ$(/l)$(li)1 $(l:zi_o/items/anotherwatches#another_build_watch)アナザービルドウォッチ$(/l)、$(l:zi_o/items/anotherwatches#another_gaim_watch)アナザー鎧武ウォッチ$(/l)、$(l:zi_o/items/anotherwatches#another_ex_aid_watch)アナザーエグゼイドウォッチ$(/l)、$(l:zi_o/items/anotherwatches#another_ghost_watch)アナザーゴーストウォッチ$(/l) (25%)$(li)3-5 $(l:zi_o/items/blank_watch)ブランクライドウォッチ$(/l)$(li)1 $(l:zi_o/items/anotherwatches#another_zi_o_ii_watch)アナザージオウIIウォッチ$(/l) (アナザージオウII限定)"
+      }
+	]
+}

@@ -1,0 +1,19 @@
+{
+	"name": "ヘルヘイムの葉っぱ",
+	"icon": "kamenridercraft:helheim_leaves",
+	"category": "kamenridercraft:misc/blocks",
+	"sortnum": 45,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "破壊することで$(l:misc/blocks/helheim_sapling)ヘルヘイムの苗木$(/l)を入手できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:helheim_leaves",
+			"title": " ",
+			"text": "ヘルヘイムの木から入手可能。"
+		}
+	]
+}

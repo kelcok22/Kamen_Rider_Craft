@@ -1,0 +1,50 @@
+{
+	"name": "仮面ライダーNEW電王",
+	"icon": "kamenridercraft:rider_ticket_strike",
+	"category": "kamenridercraft:den_o/riders",
+	"sortnum": 3,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"anchor": "plat",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:new_den_o_belt\",components:{custom_data:{slot_tex1:\"kamenridercraft:rider_ticket\"}},Count:1b},{id:\"kamenridercraft:den_olegs\",Count:1b},{id:\"kamenridercraft:den_otroso\",Count:1b},{id:\"kamenridercraft:den_ohead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "プラットフォーム",
+			"text": "$(l:den_o/items/rider_tickets#rider_ticket)ブランクチケット$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーNEW電王",
+			"text": "登場作品:$(li)劇場版 さらば仮面ライダー電王 ファイナル・カウントダウン (2008年劇場公開)$(br2)$(l:den_o/devices/new_den_o_belt)NEWデンオウベルト$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)弱体化"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "strike",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:new_den_o_belt\",components:{custom_data:{slot_tex1:\"kamenridercraft:rider_ticket_strike\"}},Count:1b},{id:\"kamenridercraft:den_olegs\",Count:1b},{id:\"kamenridercraft:den_otroso\",Count:1b},{id:\"kamenridercraft:den_ohead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ストライクフォーム",
+			"text": "$(l:den_o/items/rider_tickets#rider_ticket_strike)ライダーチケット テディー$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーNEW電王",
+			"text": "登場作品:$(li)劇場版 さらば仮面ライダー電王 ファイナル・カウントダウン (2008年劇場公開)$(br2)$(l:den_o/devices/new_den_o_belt)NEWデンオウベルト$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 III$(li)耐性$(li)暗視$(li)再生能力$(li)攻撃力上昇"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "vega",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:new_den_o_belt\",components:{custom_data:{slot_tex1:\"kamenridercraft:new_den_o_vega_card\"}},Count:1b},{id:\"kamenridercraft:den_olegs\",Count:1b},{id:\"kamenridercraft:den_otroso\",Count:1b},{id:\"kamenridercraft:den_ohead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ベガフォーム",
+			"text": "$(l:den_o/items/zeronos_cards#zeronos_vega_card)ゼロノスカード(ベガ)$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーNEW電王",
+			"text": "登場作品:$(li)劇場版 超・仮面ライダー電王&ディケイド NEOジェネレーションズ 鬼ヶ島の戦艦 (2009年劇場公開)$(br2)$(l:den_o/devices/new_den_o_belt)NEWデンオウベルト$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇$(li)耐性 II$(li)火炎耐性$(li)攻撃力上昇 III"
+		}
+	]
+}

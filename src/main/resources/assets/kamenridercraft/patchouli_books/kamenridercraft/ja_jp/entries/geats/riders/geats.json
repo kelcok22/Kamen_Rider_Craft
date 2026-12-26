@@ -1,0 +1,820 @@
+{
+	"name": "仮面ライダーギーツ",
+	"icon": "kamenridercraft:desire_driver_geats",
+	"category": "kamenridercraft:geats/riders",
+	"sortnum": 0,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"anchor": "entry",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:desire_driver_geats\",components:{custom_data:{slot_tex1:\"kamenridercraft:geats_rider_core_id\",slot_tex2:\"kamenridercraft:blank_form\",slot_tex3:\"kamenridercraft:blank_form\"}},Count:1b},{id:\"kamenridercraft:geatslegs\",Count:1b},{id:\"kamenridercraft:geatstroso\",Count:1b},{id:\"kamenridercraft:geatshead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "エントリーフォーム",
+			"text": "$(l:geats/items/rider_core_ids#geats_rider_core_id)仮面ライダーギーツコアID$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーギーツ",
+			"text": "登場作品:$(li)仮面ライダーギーツ (2022年TV放送)$(br2)$(l:geats/devices/desire_driver#desire_driver_geats)デザイアドライバー(ギーツ)$(/l)を装備することで変身可能。$(br2)コアIDのステータス効果:$(li)移動速度上昇"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "magnum",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:desire_driver_geats\",components:{custom_data:{slot_tex1:\"kamenridercraft:geats_rider_core_id\",slot_tex2:\"kamenridercraft:magnum_raise_buckle\",slot_tex3:\"kamenridercraft:blank_form\"}},Count:1b},{id:\"kamenridercraft:geatslegs\",Count:1b},{id:\"kamenridercraft:geatstroso\",Count:1b},{id:\"kamenridercraft:geatshead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "マグナムフォーム",
+			"text": "$(l:geats/items/raise_buckles#magnum_raise_buckle)マグナムバックル$(/l)を使用することで変身可能。 (メインハンドで使用すると右スロットに、オフハンドで使用すると左スロットに装填します)"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーギーツ",
+			"text": "登場作品:$(li)仮面ライダーギーツ (2022年TV放送)$(br2)$(l:geats/devices/desire_driver#desire_driver_geats)デザイアドライバー(ギーツ)$(/l)を装備することで変身可能。$(br2)このフォームは、$(l:geats/riders/xgeats)Xギーツ$(/l)及び$(l:geats/riders/dooms_geats)ドゥームズギーツ$(/l)を除く、すべてのデザイアドライバー使用ライダーが変身できます。$(br2)コアIDのステータス効果:$(li)移動速度上昇$(br2)マグナムバックルのステータス効果:$(li)ファイアショット$(li)攻撃力上昇"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "magnumboost",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:desire_driver_geats\",components:{custom_data:{slot_tex1:\"kamenridercraft:geats_rider_core_id\",slot_tex2:\"kamenridercraft:magnum_raise_buckle\",slot_tex3:\"kamenridercraft:boost_raise_buckle\"}},Count:1b},{id:\"kamenridercraft:geatslegs\",Count:1b},{id:\"kamenridercraft:geatstroso\",Count:1b},{id:\"kamenridercraft:geatshead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "マグナムブーストフォーム",
+			"text": "$(l:geats/items/raise_buckles#magnum_raise_buckle)マグナムバックル$(/l)をメインハンドに、$(l:geats/items/raise_buckles#boost_raise_buckle)ブーストバックル$(/l)をオフハンドに持って使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーギーツ",
+			"text": "登場作品:$(li)仮面ライダーギーツ (2022年TV放送)$(br2)$(l:geats/devices/desire_driver#desire_driver_geats)デザイアドライバー(ギーツ)$(/l)を装備することで変身可能。$(br2)このフォームは、$(l:geats/riders/xgeats)Xギーツ$(/l)及び$(l:geats/riders/dooms_geats)ドゥームズギーツ$(/l)を除く、すべてのデザイアドライバー使用ライダーが変身できます。$(br2)コアIDのステータス効果:$(li)移動速度上昇$(br2)マグナムバックルのステータス効果:$(li)ファイアショット$(li)攻撃力上昇$(br2)ブーストバックルのステータス効果:$(li)ブースト"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "zombie",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:desire_driver_geats\",components:{custom_data:{slot_tex1:\"kamenridercraft:geats_rider_core_id\",slot_tex2:\"kamenridercraft:zombie_raise_buckle\",slot_tex3:\"kamenridercraft:blank_form\"}},Count:1b},{id:\"kamenridercraft:geatslegs\",Count:1b},{id:\"kamenridercraft:geatstroso\",Count:1b},{id:\"kamenridercraft:geatshead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ゾンビフォーム",
+			"text": "$(l:geats/items/raise_buckles#zombie_raise_buckle)ゾンビバックル$(/l)を使用することで変身可能。(メインハンドで使用すると右スロットに、オフハンドで使用すると左スロットに装填します)"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーギーツ",
+			"text": "登場作品:$(li)仮面ライダーギーツ (2022年TV放送)$(br2)$(l:geats/devices/desire_driver#desire_driver_geats)デザイアドライバー(ギーツ)$(/l)を装備することで変身可能。$(br2)このフォームは、$(l:geats/riders/xgeats)Xギーツ$(/l)及び$(l:geats/riders/dooms_geats)ドゥームズギーツ$(/l)を除く、すべてのデザイアドライバー使用ライダーが変身できます。$(br2)コアIDのステータス効果:$(li)移動速度上昇$(br2)ゾンビバックルのステータス効果:$(li)アンチ毒$(li)攻撃力上昇 II"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "ninja",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:desire_driver_geats\",components:{custom_data:{slot_tex1:\"kamenridercraft:geats_rider_core_id\",slot_tex2:\"kamenridercraft:ninja_raise_buckle\",slot_tex3:\"kamenridercraft:blank_form\"}},Count:1b},{id:\"kamenridercraft:geatslegs\",Count:1b},{id:\"kamenridercraft:geatstroso\",Count:1b},{id:\"kamenridercraft:geatshead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ニンジャフォーム",
+			"text": "$(l:geats/items/raise_buckles#ninja_raise_buckle)ニンジャバックル$(/l)を使用することで変身可能。 (メインハンドで使用すると右スロットに、オフハンドで使用すると左スロットに装填します)"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーギーツ",
+			"text": "登場作品:$(li)仮面ライダーギーツ (2022年TV放送)$(br2)$(l:geats/devices/desire_driver#desire_driver_geats)デザイアドライバー(ギーツ)$(/l)を装備することで変身可能。$(br2)このフォームは、$(l:geats/riders/xgeats)Xギーツ$(/l)及び$(l:geats/riders/dooms_geats)ドゥームズギーツ$(/l)を除く、すべてのデザイアドライバー使用ライダーが変身できます。$(br2)コアIDのステータス効果:$(li)移動速度上昇$(br2)ニンジャバックルのステータス効果:$(li)移動速度上昇 III$(li)採掘速度上昇 II$(li)跳躍力上昇 V"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "beat",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:desire_driver_geats\",components:{custom_data:{slot_tex1:\"kamenridercraft:geats_rider_core_id\",slot_tex2:\"kamenridercraft:beat_raise_buckle\",slot_tex3:\"kamenridercraft:blank_form\"}},Count:1b},{id:\"kamenridercraft:geatslegs\",Count:1b},{id:\"kamenridercraft:geatstroso\",Count:1b},{id:\"kamenridercraft:geatshead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ビートフォーム",
+			"text": "$(l:geats/items/raise_buckles#beat_raise_buckle)ビートバックル$(/l)を使用することで変身可能。 (メインハンドで使用すると右スロットに、オフハンドで使用すると左スロットに装填します)"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーギーツ",
+			"text": "登場作品:$(li)DXビートレイズバックル (2022年玩具収録)$(br2)$(l:geats/devices/desire_driver#desire_driver_geats)デザイアドライバー(ギーツ)$(/l)を装備することで変身可能。$(br2)このフォームは、$(l:geats/riders/xgeats)Xギーツ$(/l)及び$(l:geats/riders/dooms_geats)ドゥームズギーツ$(/l)を除く、すべてのデザイアドライバー使用ライダーが変身できます。$(br2)コアIDのステータス効果:$(li)移動速度上昇$(br2)ビートバックルのステータス効果:$(li)移動速度上昇 II$(li)採掘速度上昇 II$(li)跳躍力上昇 II"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "powered_builder",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:desire_driver_geats\",components:{custom_data:{slot_tex1:\"kamenridercraft:geats_rider_core_id\",slot_tex2:\"kamenridercraft:powered_builder_raise_buckle\",slot_tex3:\"kamenridercraft:blank_form\"}},Count:1b},{id:\"kamenridercraft:geatslegs\",Count:1b},{id:\"kamenridercraft:geatstroso\",Count:1b},{id:\"kamenridercraft:geatshead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "パワードビルダーフォーム",
+			"text": "$(l:geats/items/raise_buckles#powered_builder_raise_buckle)パワードビルダーバックル$(/l)を使用することで変身可能。 (メインハンドで使用すると右スロットに、オフハンドで使用すると左スロットに装填します)"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーギーツ",
+			"text": "登場作品:$(li)仮面ライダーギーツ (2022年TV放送)$(br2)$(l:geats/devices/desire_driver#desire_driver_geats)デザイアドライバー(ギーツ)$(/l)を装備することで変身可能。$(br2)このフォームは、$(l:geats/riders/xgeats)Xギーツ$(/l)及び$(l:geats/riders/dooms_geats)ドゥームズギーツ$(/l)を除く、すべてのデザイアドライバー使用ライダーが変身できます。$(br2)コアIDのステータス効果:$(li)移動速度上昇$(br2)パワードビルダーバックルのステータス効果:$(li)スラッシュ II$(li)攻撃力上昇 II (武器装備時)$(li)耐性 II$(li)爆ショット$(li)ファイアパンチ II"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "arrow",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:desire_driver_geats\",components:{custom_data:{slot_tex1:\"kamenridercraft:geats_rider_core_id\",slot_tex2:\"kamenridercraft:arrow_raise_buckle\",slot_tex3:\"kamenridercraft:blank_form\"}},Count:1b},{id:\"kamenridercraft:geatslegs\",Count:1b},{id:\"kamenridercraft:geatstroso\",Count:1b},{id:\"kamenridercraft:geatshead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "アームドアロー",
+			"text": "$(l:geats/items/raise_buckles#arrow_raise_buckle)アローバックル$(/l)を使用することで変身可能。 (メインハンドで使用すると右スロットに、オフハンドで使用すると左スロットに装填します)"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーギーツ",
+			"text": "登場作品:$(li)仮面ライダーギーツ (2022年TV放送)$(br2)$(l:geats/devices/desire_driver#desire_driver_geats)デザイアドライバー(ギーツ)$(/l)を装備することで変身可能。$(br2)このフォームは、$(l:geats/riders/xgeats)Xギーツ$(/l)及び$(l:geats/riders/dooms_geats)ドゥームズギーツ$(/l)を除く、すべてのデザイアドライバー使用ライダーが変身できます。$(br2)コアIDのステータス効果:$(li)移動速度上昇$(br2)アローバックルのステータス効果:$(li)爆ショット"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "water",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:desire_driver_geats\",components:{custom_data:{slot_tex1:\"kamenridercraft:geats_rider_core_id\",slot_tex2:\"kamenridercraft:water_raise_buckle\",slot_tex3:\"kamenridercraft:blank_form\"}},Count:1b},{id:\"kamenridercraft:geatslegs\",Count:1b},{id:\"kamenridercraft:geatstroso\",Count:1b},{id:\"kamenridercraft:geatshead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "アームドウォーター",
+			"text": "$(l:geats/items/raise_buckles#water_raise_buckle)ウォーターバックル$(/l)を使用することで変身可能。 (メインハンドで使用すると右スロットに、オフハンドで使用すると左スロットに装填します)"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーギーツ",
+			"text": "登場作品:$(li)仮面ライダーギーツ (2022年TV放送)$(br2)$(l:geats/devices/desire_driver#desire_driver_geats)デザイアドライバー(ギーツ)$(/l)を装備することで変身可能。$(br2)このフォームは、$(l:geats/riders/xgeats)Xギーツ$(/l)及び$(l:geats/riders/dooms_geats)ドゥームズギーツ$(/l)を除く、すべてのデザイアドライバー使用ライダーが変身できます。$(br2)コアIDのステータス効果:$(li)移動速度上昇$(br2)ウォーターバックルのステータス効果:$(li)水中呼吸"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "hammer",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:desire_driver_geats\",components:{custom_data:{slot_tex1:\"kamenridercraft:geats_rider_core_id\",slot_tex2:\"kamenridercraft:hammer_raise_buckle\",slot_tex3:\"kamenridercraft:blank_form\"}},Count:1b},{id:\"kamenridercraft:geatslegs\",Count:1b},{id:\"kamenridercraft:geatstroso\",Count:1b},{id:\"kamenridercraft:geatshead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "アームドハンマー",
+			"text": "$(l:geats/items/raise_buckles#hammer_raise_buckle)ハンマーバックル$(/l)を使用することで変身可能。(メインハンドで使用すると右スロットに、オフハンドで使用すると左スロットに装填します)"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーギーツ",
+			"text": "登場作品:$(li)仮面ライダーギーツ (2022年TV放送)$(br2)$(l:geats/devices/desire_driver#desire_driver_geats)デザイアドライバー(ギーツ)$(/l)を装備することで変身可能。$(br2)このフォームは、$(l:geats/riders/xgeats)Xギーツ$(/l)及び$(l:geats/riders/dooms_geats)ドゥームズギーツ$(/l)を除く、すべてのデザイアドライバー使用ライダーが変身できます。$(br2)コアIDのステータス効果:$(li)移動速度上昇$(br2)ハンマーバックルのステータス効果:$(li)攻撃力上昇 II"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "shield",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:desire_driver_geats\",components:{custom_data:{slot_tex1:\"kamenridercraft:geats_rider_core_id\",slot_tex2:\"kamenridercraft:shield_raise_buckle\",slot_tex3:\"kamenridercraft:blank_form\"}},Count:1b},{id:\"kamenridercraft:geatslegs\",Count:1b},{id:\"kamenridercraft:geatstroso\",Count:1b},{id:\"kamenridercraft:geatshead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "アームドシールド",
+			"text": "$(l:geats/items/raise_buckles#shield_raise_buckle)シールドバックル$(/l)を使用することで変身可能。 (メインハンドで使用すると右スロットに、オフハンドで使用すると左スロットに装填します)"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーギーツ",
+			"text": "登場作品:$(li)仮面ライダーギーツ (2022年TV放送)$(br2)$(l:geats/devices/desire_driver#desire_driver_geats)デザイアドライバー(ギーツ)$(/l)を装備することで変身可能。$(br2)このフォームは、$(l:geats/riders/xgeats)Xギーツ$(/l)及び$(l:geats/riders/dooms_geats)ドゥームズギーツ$(/l)を除く、すべてのデザイアドライバー使用ライダーが変身できます。$(br2)コアIDのステータス効果:$(li)移動速度上昇$(br2)シールドバックルのステータス効果:$(li)耐性"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "claw",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:desire_driver_geats\",components:{custom_data:{slot_tex1:\"kamenridercraft:geats_rider_core_id\",slot_tex2:\"kamenridercraft:claw_raise_buckle\",slot_tex3:\"kamenridercraft:blank_form\"}},Count:1b},{id:\"kamenridercraft:geatslegs\",Count:1b},{id:\"kamenridercraft:geatstroso\",Count:1b},{id:\"kamenridercraft:geatshead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "アームドクロー",
+			"text": "$(l:geats/items/raise_buckles#claw_raise_buckle)クローバックル$(/l)を使用することで変身可能。 (メインハンドで使用すると右スロットに、オフハンドで使用すると左スロットに装填します)"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーギーツ",
+			"text": "登場作品:$(li)DXチェーンアレイ＆クローレイズバックルセット (2022年玩具収録)$(br2)$(l:geats/devices/desire_driver#desire_driver_geats)デザイアドライバー(ギーツ)$(/l)を装備することで変身可能。$(br2)このフォームは、$(l:geats/riders/xgeats)Xギーツ$(/l)及び$(l:geats/riders/dooms_geats)ドゥームズギーツ$(/l)を除く、すべてのデザイアドライバー使用ライダーが変身できます。$(br2)コアIDのステータス効果:$(li)移動速度上昇$(br2)クローバックルのステータス効果:$(li)スラッシュ$(li)攻撃力上昇 (武器装備時)"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "drill",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:desire_driver_geats\",components:{custom_data:{slot_tex1:\"kamenridercraft:geats_rider_core_id\",slot_tex2:\"kamenridercraft:drill_raise_buckle\",slot_tex3:\"kamenridercraft:blank_form\"}},Count:1b},{id:\"kamenridercraft:geatslegs\",Count:1b},{id:\"kamenridercraft:geatstroso\",Count:1b},{id:\"kamenridercraft:geatshead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "アームドドリル",
+			"text": "$(l:geats/items/raise_buckles#drill_raise_buckle)ドリルバックル$(/l)を使用することで変身可能。 (メインハンドで使用すると右スロットに、オフハンドで使用すると左スロットに装填します)"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーギーツ",
+			"text": "登場作品:$(li)仮面ライダーギーツ (2022年TV放送)$(br2)$(l:geats/devices/desire_driver#desire_driver_geats)デザイアドライバー(ギーツ)$(/l)を装備することで変身可能。$(br2)このフォームは、$(l:geats/riders/xgeats)Xギーツ$(/l)及び$(l:geats/riders/dooms_geats)ドゥームズギーツ$(/l)を除く、すべてのデザイアドライバー使用ライダーが変身できます。$(br2)コアIDのステータス効果:$(li)移動速度上昇$(br2)ドリルバックルのステータス効果:$(li)ドリル"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "propeller",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:desire_driver_geats\",components:{custom_data:{slot_tex1:\"kamenridercraft:geats_rider_core_id\",slot_tex2:\"kamenridercraft:propeller_raise_buckle\",slot_tex3:\"kamenridercraft:blank_form\"}},Count:1b},{id:\"kamenridercraft:geatslegs\",Count:1b},{id:\"kamenridercraft:geatstroso\",Count:1b},{id:\"kamenridercraft:geatshead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "アームドプロペラ",
+			"text": "$(l:geats/items/raise_buckles#propeller_raise_buckle)プロペラバックル$(/l)を使用することで変身可能。 (メインハンドで使用すると右スロットに、オフハンドで使用すると左スロットに装填します)"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーギーツ",
+			"text": "登場作品:$(li)仮面ライダーギーツ (2022年TV放送)$(br2)$(l:geats/devices/desire_driver#desire_driver_geats)デザイアドライバー(ギーツ)$(/l)を装備することで変身可能。$(br2)このフォームは、$(l:geats/riders/xgeats)Xギーツ$(/l)及び$(l:geats/riders/dooms_geats)ドゥームズギーツ$(/l)を除く、すべてのデザイアドライバー使用ライダーが変身できます。$(br2)コアIDのステータス効果:$(li)移動速度上昇$(br2)プロペラバックルのステータス効果:$(li)低速落下 VII$(li)跳躍力上昇 VII"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "fever_boost",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:desire_driver_geats\",components:{custom_data:{slot_tex1:\"kamenridercraft:geats_rider_core_id\",slot_tex2:\"kamenridercraft:boost_raise_buckle_fever\",slot_tex3:\"kamenridercraft:boost_raise_buckle\"}},Count:1b},{id:\"kamenridercraft:geatslegs\",Count:1b},{id:\"kamenridercraft:geatstroso\",Count:1b},{id:\"kamenridercraft:geatshead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "フィーバーブーストフォーム",
+			"text": "$(l:geats/items/raise_buckles#fever_slot_raise_buckle)フィーバースロットバックル$(/l)をメインハンドに、$(l:geats/items/raise_buckles#boost_raise_buckle)ブーストバックル$(/l)をオフハンドに持って使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーギーツ",
+			"text": "登場作品:$(li)仮面ライダーギーツ (2022年TV放送)$(br2)$(l:geats/devices/desire_driver#desire_driver_geats)デザイアドライバー(ギーツ)$(/l)を装備することで変身可能。$(br2)このフォームは、$(l:geats/riders/xgeats)Xギーツ$(/l)及び$(l:geats/riders/dooms_geats)ドゥームズギーツ$(/l)を除く、すべてのデザイアドライバー使用ライダーが変身できます。$(br2)コアIDのステータス効果:$(li)移動速度上昇$(br2)ブーストフォームのステータス効果:$(li)移動速度上昇 III$(li)ブースト III"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "fever_magnum",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:desire_driver_geats\",components:{custom_data:{slot_tex1:\"kamenridercraft:geats_rider_core_id\",slot_tex2:\"kamenridercraft:magnum_raise_buckle_fever\",slot_tex3:\"kamenridercraft:magnum_raise_buckle\"}},Count:1b},{id:\"kamenridercraft:geatslegs\",Count:1b},{id:\"kamenridercraft:geatstroso\",Count:1b},{id:\"kamenridercraft:geatshead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "フィーバーマグナムフォーム",
+			"text": "$(l:geats/items/raise_buckles#fever_slot_raise_buckle)フィーバースロットバックル$(/l)をメインハンドに、$(l:geats/items/raise_buckles#magnum_raise_buckle)マグナムバックル$(/l)をオフハンドに持って使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーギーツ",
+			"text": "登場作品:$(li)仮面ライダーギーツ (2022年TV放送)$(br2)$(l:geats/devices/desire_driver#desire_driver_geats)デザイアドライバー(ギーツ)$(/l)を装備することで変身可能。$(br2)このフォームは、$(l:geats/riders/xgeats)Xギーツ$(/l)及び$(l:geats/riders/dooms_geats)ドゥームズギーツ$(/l)を除く、すべてのデザイアドライバー使用ライダーが変身できます。$(br2)コアIDのステータス効果:$(li)移動速度上昇$(br2)マグナムフォームのステータス効果:$(li)移動速度上昇 III$(li)ファイアショット III$(li)攻撃力上昇 III"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "raising",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:desire_driver_geats\",components:{custom_data:{slot_tex1:\"kamenridercraft:geats_rider_core_id\",slot_tex2:\"kamenridercraft:command_twin_buckle_jet\",slot_tex3:\"kamenridercraft:blank_form\"}},Count:1b},{id:\"kamenridercraft:geatslegs\",Count:1b},{id:\"kamenridercraft:geatstroso\",Count:1b},{id:\"kamenridercraft:geatshead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "レイジングフォーム",
+			"text": "$(l:geats/items/raise_buckles#command_twin_buckle_jet)コマンドジェットバックル$(/l)を使用することで変身可能。 (メインハンドで使用すると右スロットに、オフハンドで使用すると左スロットに装填します)"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーギーツ",
+			"text": "登場作品:$(li)仮面ライダーギーツ (2022年TV放送)$(br2)$(l:geats/devices/desire_driver#desire_driver_geats)デザイアドライバー(ギーツ)$(/l)を装備することで変身可能。$(br2)コアIDのステータス効果:$(li)移動速度上昇$(br2)コマンドジェットバックルのステータス効果:$(li)スラッシュ III$(li)攻撃力上昇 III (武器装備時)"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "command_cannon",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:desire_driver_geats\",components:{custom_data:{slot_tex1:\"kamenridercraft:geats_rider_core_id\",slot_tex2:\"kamenridercraft:command_twin_buckle_cannon\",slot_tex3:\"kamenridercraft:command_twin_buckle_jet\"}},Count:1b},{id:\"kamenridercraft:geatslegs\",Count:1b},{id:\"kamenridercraft:geatstroso\",Count:1b},{id:\"kamenridercraft:geatshead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "コマンドフォームキャノンモード",
+			"text": "$(l:geats/items/raise_buckles#command_twin_buckle_cannon)コマンドキャノンバックル$(/l)をメインハンドに、$(l:geats/items/raise_buckles#command_twin_buckle_jet)コマンドジェットバックル$(/l)をオフハンドに持って使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーギーツ",
+			"text": "登場作品:$(li)仮面ライダーギーツ (2022年TV放送)$(br2)$(l:geats/devices/desire_driver#desire_driver_geats)デザイアドライバー(ギーツ)$(/l)を装備することで変身可能。$(br2)コアIDのステータス効果:$(li)移動速度上昇$(br2)コマンドフォームのステータス効果:$(li)スラッシュ III$(li)攻撃力上昇 III$(li)移動速度上昇 IV$(li)耐性 IV$(li)採掘速度上昇 III$(li)跳躍力上昇 IV"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "command_jet",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:desire_driver_geats\",components:{custom_data:{slot_tex1:\"kamenridercraft:geats_rider_core_id\",slot_tex2:\"kamenridercraft:command_twin_buckle_jet\",slot_tex3:\"kamenridercraft:command_twin_buckle_cannon_l\"}},Count:1b},{id:\"kamenridercraft:geatslegs\",Count:1b},{id:\"kamenridercraft:geatstroso\",Count:1b},{id:\"kamenridercraft:geatshead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "コマンドフォームジェットモード",
+			"text": "$(l:geats/items/raise_buckles#command_twin_buckle_jet)コマンドジェットバックル$(/l)をメインハンドに、$(l:geats/items/raise_buckles#command_twin_buckle_cannon)コマンドキャノンバックル$(/l)をオフハンドに持って使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーギーツ",
+			"text": "登場作品:$(li)仮面ライダーギーツ (2022年TV放送)$(br2)$(l:geats/devices/desire_driver#desire_driver_geats)デザイアドライバー(ギーツ)$(/l)を装備することで変身可能。$(br2)コアIDのステータス効果:$(li)移動速度上昇$(br2)コマンドフォームのステータス効果:$(li)スラッシュ III$(li)攻撃力上昇 II$(li)攻撃力上昇 III (武器装備時)$(li)移動速度上昇 IV$(li)耐性 III$(li)採掘速度上昇 III$(li)跳躍力上昇 IV$(li)飛行"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "boost_mkii",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:desire_driver_geats\",components:{custom_data:{slot_tex1:\"kamenridercraft:geats_rider_core_id\",slot_tex2:\"kamenridercraft:boost_mkii_raise_buckle\",slot_tex3:\"kamenridercraft:blank_form\"}},Count:1b},{id:\"kamenridercraft:geatslegs\",Count:1b},{id:\"kamenridercraft:geatstroso\",Count:1b},{id:\"kamenridercraft:geatshead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ブーストフォームマークII",
+			"text": "$(l:geats/items/raise_buckles#boost_mkii_raise_buckle)ブーストマークIIバックル$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーギーツ",
+			"text": "登場作品:$(li)仮面ライダーギーツ (2022年TV放送)$(br2)$(l:geats/devices/desire_driver#desire_driver_geats)デザイアドライバー(ギーツ)$(/l)を装備することで変身可能。$(br2)コアIDのステータス効果:$(li)移動速度上昇$(br2)ブーストマークIIバックルのステータス効果:$(li)移動速度上昇 V$(li)空腹 III$(li)耐性 IV$(li)採掘速度上昇 III$(li)ファイアパンチ IV$(li)跳躍力上昇 IV$(li)ブースト III$(li)火炎耐性$(li)攻撃力上昇 IV"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "laserboost",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:desire_driver_geats\",components:{custom_data:{slot_tex1:\"kamenridercraft:geats_rider_core_id\",slot_tex2:\"kamenridercraft:unite_grip\",slot_tex3:\"kamenridercraft:boost_mkii_raise_buckle\"}},Count:1b},{id:\"kamenridercraft:geatslegs\",Count:1b},{id:\"kamenridercraft:geatstroso\",Count:1b},{id:\"kamenridercraft:geatshead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "レーザーブーストフォーム",
+			"text": "$(l:geats/items/raise_buckles#boost_mkii_raise_buckle)ブーストマークIIバックル$(/l)使用後に$(l:geats/items/unite_grip)ユナイトグリップ$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーギーツ",
+			"text": "登場作品:$(li)仮面ライダーギーツ (2022年TV放送)$(br2)$(l:geats/devices/desire_driver#desire_driver_geats)デザイアドライバー(ギーツ)$(/l)を装備することで変身可能。$(br2)コアIDのステータス効果:$(li)移動速度上昇$(br2)レーザーブーストフォームのステータス効果:$(li)移動速度上昇 V$(li)耐性 IV$(li)採掘速度上昇 III$(li)ファイアパンチ IV$(li)ファイアショット IV$(li)跳躍力上昇 IV$(li)ブースト III$(li)火炎耐性$(li)攻撃力上昇 V$(li)飛行 IV"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "boost_mkiii",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:desire_driver_geats\",components:{custom_data:{slot_tex1:\"kamenridercraft:geats_rider_core_id\",slot_tex2:\"kamenridercraft:boost_mkiii_raise_buckle\",slot_tex3:\"kamenridercraft:blank_form\"}},Count:1b},{id:\"kamenridercraft:geatslegs\",Count:1b},{id:\"kamenridercraft:geatstroso\",Count:1b},{id:\"kamenridercraft:geatshead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ブーストフォームマークIII",
+			"text": "$(l:geats/items/raise_buckles#boost_mkiii_raise_buckle)ブーストマークIIIバックル$(/l)を使用することで変身可能。 (メインハンドで使用すると右スロットに、オフハンドで使用すると左スロットに装填します)"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーギーツ",
+			"text": "登場作品:$(li)仮面ライダーギーツ (2022年TV放送)$(br2)$(l:geats/devices/desire_driver#desire_driver_geats)デザイアドライバー(ギーツ)$(/l)を装備することで変身可能。$(br2)コアIDのステータス効果:$(li)移動速度上昇$(br2)ブーストマークIIIバックルのステータス効果:$(li)移動速度上昇 V$(li)耐性 III$(li)暗視$(li)採掘速度上昇 IV$(li)ファイアパンチ V$(li)跳躍力上昇 VI$(li)ブースト V$(li)火炎耐性$(li)攻撃力上昇 V"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "geatsix",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:desire_driver_geats\",components:{custom_data:{slot_tex1:\"kamenridercraft:geats_rider_core_id\",slot_tex2:\"kamenridercraft:boost_mkiii_raise_buckle\",slot_tex3:\"kamenridercraft:boost_mkiii_raise_buckle\"}},Count:1b},{id:\"kamenridercraft:geatslegs\",Count:1b},{id:\"kamenridercraft:geatstroso\",Count:1b},{id:\"kamenridercraft:geatshead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ギーツIX",
+			"text": "$(l:geats/items/raise_buckles#boost_mkiii_raise_buckle)ブーストマークIIIバックル$(/l)を両方のハンドに持って使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーギーツ",
+			"text": "登場作品:$(li)仮面ライダーギーツ (2022年TV放送)$(br2)$(l:geats/devices/desire_driver#desire_driver_geats)デザイアドライバー(ギーツ)$(/l)を装備することで変身可能。$(br2)コアIDのステータス効果:$(li)移動速度上昇$(br2)ギーツIXのステータス効果:$(li)移動速度上昇 VII$(li)耐性 V$(li)暗視$(li)採掘速度上昇 VI$(li)ファイアパンチ VII$(li)跳躍力上昇 VIII$(li)ブースト VII$(li)火炎耐性 III$(li)攻撃力上昇 VII"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "oneness",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:desire_driver_geats\",components:{custom_data:{slot_tex1:\"kamenridercraft:geats_rider_core_id\",slot_tex2:\"kamenridercraft:oneness_raise_buckle\",slot_tex3:\"kamenridercraft:boost_mkiii_raise_buckle\"}},Count:1b},{id:\"kamenridercraft:geatslegs\",Count:1b},{id:\"kamenridercraft:geatstroso\",Count:1b},{id:\"kamenridercraft:geatshead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ギーツワンネス",
+			"text": "$(l:geats/items/rider_core_ids#geats_oneness_rider_core_id)仮面ライダーギーツワンネスコアID$(/l)を所持した状態で$(l:geats/items/raise_buckles#oneness_raise_buckle)ワンネスバックル$(/l)をメインハンドに、$(l:geats/items/raise_buckles#boost_mkiii_raise_buckle)ブーストマークIIIバックル$(/l)をオフハンドに持って使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーギーツ",
+			"text": "登場作品:$(li)映画 仮面ライダーギーツ 4人のエースと黒狐 (2023年劇場公開)$(br2)$(l:geats/devices/desire_driver#desire_driver_geats)デザイアドライバー(ギーツ)$(/l)を装備することで変身可能。$(br2)コアIDのステータス効果:$(li)移動速度上昇$(br2)ワンネスバックルのステータス効果:$(li)移動速度上昇 VIII$(li)幸運 II$(li)アンチ毒$(li)耐性 IV$(li)暗視$(li)採掘速度上昇 V$(li)低速落下$(li)ファイアパンチ V$(li)跳躍力上昇 VI$(li)ブースト V$(li)火炎耐性$(li)攻撃力上昇 VII"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "shark",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:desire_driver_geats\",components:{custom_data:{slot_tex1:\"kamenridercraft:geats_rider_core_id\",slot_tex2:\"kamenridercraft:shark_raise_buckle\",slot_tex3:\"kamenridercraft:blank_form\"}},Count:1b},{id:\"kamenridercraft:geatslegs\",Count:1b},{id:\"kamenridercraft:geatstroso\",Count:1b},{id:\"kamenridercraft:geatshead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "シャークフォーム",
+			"text": "$(l:geats/items/raise_buckles#shark_raise_buckle)シャークバックル$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーギーツ",
+			"text": "登場作品:$(li)テレビマガジン (2023年3月号掲載)$(br2)$(l:geats/devices/desire_driver#desire_driver_geats)デザイアドライバー(ギーツ)$(/l)を装備することで変身可能。$(br2)コアIDのステータス効果:$(li)移動速度上昇$(br2)シャークバックルのステータス効果:$(li)魚! V$(li)耐性 II"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "osaka",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:desire_driver_geats\",components:{custom_data:{slot_tex1:\"kamenridercraft:geats_rider_core_id_osaka\",slot_tex2:\"kamenridercraft:magnum_raise_buckle\",slot_tex3:\"kamenridercraft:boost_raise_buckle\"}},Count:1b},{id:\"kamenridercraft:geatslegs\",Count:1b},{id:\"kamenridercraft:geatstroso\",Count:1b},{id:\"kamenridercraft:geatshead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "マグナムブーストフォーム",
+			"text": "$(l:geats/items/rider_core_ids#geats_rider_core_id_osaka)仮面ライダー大阪ギーツコアID$(/l)を所持した状態で$(l:geats/items/raise_buckles#magnum_raise_buckle)マグナムバックル$(/l)をメインハンドに、$(l:geats/items/raise_buckles#boost_raise_buckle)ブーストバックル$(/l)をオフハンドに持って使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダー大阪ギーツ",
+			"text": "登場作品:$(li)仮面ライダーギーツ ファイナルステージ (2023年上演)$(br2)$(l:geats/devices/desire_driver#desire_driver_geats)デザイアドライバー(ギーツ)$(/l)を装備することで変身可能。$(br2)コアIDのステータス効果:$(li)移動速度上昇$(li)満腹度回復$(br2)マグナムバックルのステータス効果:$(li)ファイアショット$(li)攻撃力上昇$(br2)ブーストバックルのステータス効果:$(li)ブースト"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "fukuoka",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:desire_driver_geats\",components:{custom_data:{slot_tex1:\"kamenridercraft:geats_rider_core_id_fukuoka\",slot_tex2:\"kamenridercraft:magnum_raise_buckle\",slot_tex3:\"kamenridercraft:boost_raise_buckle\"}},Count:1b},{id:\"kamenridercraft:geatslegs\",Count:1b},{id:\"kamenridercraft:geatstroso\",Count:1b},{id:\"kamenridercraft:geatshead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "マグナムブーストフォーム",
+			"text": "$(l:geats/items/rider_core_ids#geats_rider_core_id_fukuoka)仮面ライダー福岡ギーツコアID$(/l)を所持した状態で$(l:geats/items/raise_buckles#magnum_raise_buckle)マグナムバックル$(/l)をメインハンドに、$(l:geats/items/raise_buckles#boost_raise_buckle)ブーストバックル$(/l)をオフハンドに持って使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダー福岡ギーツ",
+			"text": "登場作品:$(li)仮面ライダーギーツ ファイナルステージ (2023年上演)$(br2)$(l:geats/devices/desire_driver#desire_driver_geats)デザイアドライバー(ギーツ)$(/l)を装備することで変身可能。$(br2)コアIDのステータス効果:$(li)移動速度上昇$(li)満腹度回復$(br2)マグナムバックルのステータス効果:$(li)ファイアショット$(li)攻撃力上昇$(br2)ブーストバックルのステータス効果:$(li)ブースト"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "nagoya",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:desire_driver_geats\",components:{custom_data:{slot_tex1:\"kamenridercraft:geats_rider_core_id_nagoya\",slot_tex2:\"kamenridercraft:magnum_raise_buckle\",slot_tex3:\"kamenridercraft:boost_raise_buckle\"}},Count:1b},{id:\"kamenridercraft:geatslegs\",Count:1b},{id:\"kamenridercraft:geatstroso\",Count:1b},{id:\"kamenridercraft:geatshead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "マグナムブーストフォーム",
+			"text": "$(l:geats/items/rider_core_ids#geats_rider_core_id_nagoya)仮面ライダー名古屋ギーツコアID$(/l)を所持した状態で$(l:geats/items/raise_buckles#magnum_raise_buckle)マグナムバックル$(/l)をメインハンドに、$(l:geats/items/raise_buckles#boost_raise_buckle)ブーストバックル$(/l)をオフハンドに持って使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダー名古屋ギーツ",
+			"text": "登場作品:$(li)仮面ライダーギーツ ファイナルステージ (2023年上演)$(br2)$(l:geats/devices/desire_driver#desire_driver_geats)デザイアドライバー(ギーツ)$(/l)を装備することで変身可能。$(br2)コアIDのステータス効果:$(li)移動速度上昇$(li)満腹度回復$(br2)マグナムバックルのステータス効果:$(li)ファイアショット$(li)攻撃力上昇$(br2)ブーストバックルのステータス効果:$(li)ブースト"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "tokyo",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:desire_driver_geats\",components:{custom_data:{slot_tex1:\"kamenridercraft:geats_rider_core_id_tokyo\",slot_tex2:\"kamenridercraft:magnum_raise_buckle\",slot_tex3:\"kamenridercraft:boost_raise_buckle\"}},Count:1b},{id:\"kamenridercraft:geatslegs\",Count:1b},{id:\"kamenridercraft:geatstroso\",Count:1b},{id:\"kamenridercraft:geatshead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "マグナムブーストフォーム",
+			"text": "$(l:geats/items/rider_core_ids#geats_rider_core_id_tokyo)仮面ライダー東京ギーツコアID$(/l)を所持した状態で$(l:geats/items/raise_buckles#magnum_raise_buckle)マグナムバックル$(/l)をメインハンドに、$(l:geats/items/raise_buckles#boost_raise_buckle)ブーストバックル$(/l)をオフハンドに持って使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダー東京ギーツ",
+			"text": "登場作品:$(li)仮面ライダーギーツ ファイナルステージ (2023年上演)$(br2)$(l:geats/devices/desire_driver#desire_driver_geats)デザイアドライバー(ギーツ)$(/l)を装備することで変身可能。$(br2)コアIDのステータス効果:$(li)移動速度上昇$(li)満腹度回復$(br2)マグナムバックルのステータス効果:$(li)ファイアショット$(li)攻撃力上昇$(br2)ブーストバックルのステータス効果:$(li)ブースト"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "boostrevice",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:desire_driver_geats\",components:{custom_data:{slot_tex1:\"kamenridercraft:geats_rider_core_id\",slot_tex2:\"kamenridercraft:boost_raise_buckle\",slot_tex3:\"kamenridercraft:revice_driver_raise_buckle_geats\"}},Count:1b},{id:\"kamenridercraft:geatslegs\",Count:1b},{id:\"kamenridercraft:geatstroso\",Count:1b},{id:\"kamenridercraft:geatshead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ブーストリバイスフォーム",
+			"text": "$(l:geats/items/raise_buckles#boost_raise_buckle)ブーストバックル$(/l)をメインハンドに、$(l:geats/items/raise_buckles#revice_driver_raise_buckle)リバイスドライバーバックル$(/l)をオフハンドに持って使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーギーツ",
+			"text": "登場作品:$(li)仮面ライダーリバイス (2021年TV放送)$(br2)$(l:geats/devices/desire_driver#desire_driver_geats)デザイアドライバー(ギーツ)$(/l)を装備することで変身可能。$(br2)このフォームは、$(l:geats/riders/xgeats)Xギーツ$(/l)及び$(l:geats/riders/dooms_geats)ドゥームズギーツ$(/l)を除く、すべてのデザイアドライバー使用ライダーが変身できます。$(br2)コアIDのステータス効果:$(li)移動速度上昇$(br2)ブーストバックルのステータス効果:$(li)ブースト$(br2)リバイスドライバーバックルのステータス効果:$(li)移動速度上昇$(li)跳躍力上昇"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "typhoon",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:desire_driver_geats\",components:{custom_data:{slot_tex1:\"kamenridercraft:geats_rider_core_id\",slot_tex2:\"kamenridercraft:typhoon_raise_buckle\",slot_tex3:\"kamenridercraft:blank_form\"}},Count:1b},{id:\"kamenridercraft:geatslegs\",Count:1b},{id:\"kamenridercraft:geatstroso\",Count:1b},{id:\"kamenridercraft:geatshead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "1号フォーム",
+			"text": "$(l:geats/items/raise_buckles#typhoon_raise_buckle)タイフーンバックル$(/l)を使用することで変身可能。 (メインハンドで使用すると右スロットに、オフハンドで使用すると左スロットに装填します)"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーギーツ",
+			"text": "登場作品:$(li)DXタイフーン＆ダブルタイフーン＆キングストーンレイズバックルセット (2022年玩具収録)$(br2)$(l:geats/devices/desire_driver#desire_driver_geats)デザイアドライバー(ギーツ)$(/l)を装備することで変身可能。$(br2)このフォームは、$(l:geats/riders/xgeats)Xギーツ$(/l)及び$(l:geats/riders/dooms_geats)ドゥームズギーツ$(/l)を除く、すべてのデザイアドライバー使用ライダーが変身できます。$(br2)コアIDのステータス効果:$(li)移動速度上昇$(br2)タイフーンバックルのステータス効果:$(li)パンチ V$(li)攻撃力上昇 VIII (素手状態のみ)$(li)攻撃力上昇 II (武器装備時)$(li)移動速度上昇 II$(li)跳躍力上昇 III"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "double_typhoon",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:desire_driver_geats\",components:{custom_data:{slot_tex1:\"kamenridercraft:geats_rider_core_id\",slot_tex2:\"kamenridercraft:double_typhoon_raise_buckle\",slot_tex3:\"kamenridercraft:blank_form\"}},Count:1b},{id:\"kamenridercraft:geatslegs\",Count:1b},{id:\"kamenridercraft:geatstroso\",Count:1b},{id:\"kamenridercraft:geatshead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "V3フォーム",
+			"text": "$(l:geats/items/raise_buckles#double_typhoon_raise_buckle)ダブルタイフーンバックル$(/l)を使用することで変身可能。 (メインハンドで使用すると右スロットに、オフハンドで使用すると左スロットに装填します)"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーギーツ",
+			"text": "登場作品:$(li)DXタイフーン＆ダブルタイフーン＆キングストーンレイズバックルセット (2022年玩具収録)$(br2)$(l:geats/devices/desire_driver#desire_driver_geats)デザイアドライバー(ギーツ)$(/l)を装備することで変身可能。$(br2)このフォームは、$(l:geats/riders/xgeats)Xギーツ$(/l)及び$(l:geats/riders/dooms_geats)ドゥームズギーツ$(/l)を除く、すべてのデザイアドライバー使用ライダーが変身できます。$(br2)コアIDのステータス効果:$(li)移動速度上昇$(br2)ダブルタイフーンバックルのステータス効果:$(li)パンチ V$(li)攻撃力上昇 VIII (素手状態のみ)$(li)攻撃力上昇 II (武器装備時)$(li)耐性 II$(li)移動速度上昇 II$(li)跳躍力上昇 III"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "king_stone",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:desire_driver_geats\",components:{custom_data:{slot_tex1:\"kamenridercraft:geats_rider_core_id\",slot_tex2:\"kamenridercraft:king_stone_raise_buckle\",slot_tex3:\"kamenridercraft:blank_form\"}},Count:1b},{id:\"kamenridercraft:geatslegs\",Count:1b},{id:\"kamenridercraft:geatstroso\",Count:1b},{id:\"kamenridercraft:geatshead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "BLACKフォーム",
+			"text": "$(l:geats/items/raise_buckles#king_stone_raise_buckle)キングストーンバックル$(/l)を使用することで変身可能。 (メインハンドで使用すると右スロットに、オフハンドで使用すると左スロットに装填します)"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーギーツ",
+			"text": "登場作品:$(li)DXタイフーン＆ダブルタイフーン＆キングストーンレイズバックルセット (2022年玩具収録)$(br2)$(l:geats/devices/desire_driver#desire_driver_geats)デザイアドライバー(ギーツ)$(/l)を装備することで変身可能。$(br2)このフォームは、$(l:geats/riders/xgeats)Xギーツ$(/l)及び$(l:geats/riders/dooms_geats)ドゥームズギーツ$(/l)を除く、すべてのデザイアドライバー使用ライダーが変身できます。$(br2)コアIDのステータス効果:$(li)移動速度上昇$(br2)キングストーンバックルのステータス効果:$(li)パンチ V$(li)攻撃力上昇 VIII (素手状態のみ)$(li)攻撃力上昇 II (武器装備時)$(li)採掘速度上昇 II"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "arcle",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:desire_driver_geats\",components:{custom_data:{slot_tex1:\"kamenridercraft:geats_rider_core_id\",slot_tex2:\"kamenridercraft:arcle_raise_buckle\",slot_tex3:\"kamenridercraft:blank_form\"}},Count:1b},{id:\"kamenridercraft:geatslegs\",Count:1b},{id:\"kamenridercraft:geatstroso\",Count:1b},{id:\"kamenridercraft:geatshead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "クウガフォーム",
+			"text": "$(l:geats/items/raise_buckles#arcle_raise_buckle)アークルバックル$(/l)を使用することで変身可能。 (メインハンドで使用すると右スロットに、オフハンドで使用すると左スロットに装填します)"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーギーツ",
+			"text": "登場作品:$(li)DXアークルレイズバックル (2022年玩具収録)$(br2)$(l:geats/devices/desire_driver#desire_driver_geats)デザイアドライバー(ギーツ)$(/l)を装備することで変身可能。$(br2)このフォームは、$(l:geats/riders/xgeats)Xギーツ$(/l)及び$(l:geats/riders/dooms_geats)ドゥームズギーツ$(/l)を除く、すべてのデザイアドライバー使用ライダーが変身できます。$(br2)コアIDのステータス効果:$(li)移動速度上昇$(br2)アークルバックルのステータス効果:$(li)パンチ V$(li)攻撃力上昇 VIII (素手状態のみ)"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "altering",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:desire_driver_geats\",components:{custom_data:{slot_tex1:\"kamenridercraft:geats_rider_core_id\",slot_tex2:\"kamenridercraft:alter_ring_raise_buckle\",slot_tex3:\"kamenridercraft:blank_form\"}},Count:1b},{id:\"kamenridercraft:geatslegs\",Count:1b},{id:\"kamenridercraft:geatstroso\",Count:1b},{id:\"kamenridercraft:geatshead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "アギトフォーム",
+			"text": "$(l:geats/items/raise_buckles#alter_ring_raise_buckle)オルタリングバックル$(/l)を使用することで変身可能。 (メインハンドで使用すると右スロットに、オフハンドで使用すると左スロットに装填します)"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーギーツ",
+			"text": "登場作品:$(li)仮面ライダーギーツ バックル・シミュレーター (2022年公開)$(br2)$(l:geats/devices/desire_driver#desire_driver_geats)デザイアドライバー(ギーツ)$(/l)を装備することで変身可能。$(br2)このフォームは、$(l:geats/riders/xgeats)Xギーツ$(/l)及び$(l:geats/riders/dooms_geats)ドゥームズギーツ$(/l)を除く、すべてのデザイアドライバー使用ライダーが変身できます。$(br2)コアIDのステータス効果:$(li)移動速度上昇$(br2)オルタリングバックルのステータス効果:$(li)移動速度上昇$(li)攻撃力上昇"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "v_buckle",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:desire_driver_geats\",components:{custom_data:{slot_tex1:\"kamenridercraft:geats_rider_core_id\",slot_tex2:\"kamenridercraft:v_buckle_raise_buckle\",slot_tex3:\"kamenridercraft:blank_form\"}},Count:1b},{id:\"kamenridercraft:geatslegs\",Count:1b},{id:\"kamenridercraft:geatstroso\",Count:1b},{id:\"kamenridercraft:geatshead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "龍騎フォーム",
+			"text": "$(l:geats/items/raise_buckles#v_buckle_raise_buckle)Vバックルバックル$(/l)を使用することで変身可能。 (メインハンドで使用すると右スロットに、オフハンドで使用すると左スロットに装填します)"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーギーツ",
+			"text": "登場作品:$(li)仮面ライダーギーツ どやさ!? 男だらけのデザイアグランプリ 王蛇はオレだー!! (2023年OV発売)$(br2)$(l:geats/devices/desire_driver#desire_driver_geats)デザイアドライバー(ギーツ)$(/l)を装備することで変身可能。$(br2)このフォームは、$(l:geats/riders/xgeats)Xギーツ$(/l)及び$(l:geats/riders/dooms_geats)ドゥームズギーツ$(/l)を除く、すべてのデザイアドライバー使用ライダーが変身できます。$(br2)コアIDのステータス効果:$(li)移動速度上昇$(br2)Vバックルバックルのステータス効果:$(li)移動速度上昇$(li)火炎耐性$(li)採掘速度上昇"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "faiz_driver",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:desire_driver_geats\",components:{custom_data:{slot_tex1:\"kamenridercraft:geats_rider_core_id\",slot_tex2:\"kamenridercraft:faiz_driver_raise_buckle\",slot_tex3:\"kamenridercraft:blank_form\"}},Count:1b},{id:\"kamenridercraft:geatslegs\",Count:1b},{id:\"kamenridercraft:geatstroso\",Count:1b},{id:\"kamenridercraft:geatshead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ファイズフォーム",
+			"text": "$(l:geats/items/raise_buckles#faiz_driver_raise_buckle)ファイズドライバーバックル$(/l)を使用することで変身可能。 (メインハンドで使用すると右スロットに、オフハンドで使用すると左スロットに装填します)"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーギーツ",
+			"text": "登場作品:$(li)仮面ライダーギーツ バックル・シミュレーター (2022年公開)$(br2)$(l:geats/devices/desire_driver#desire_driver_geats)デザイアドライバー(ギーツ)$(/l)を装備することで変身可能。$(br2)このフォームは、$(l:geats/riders/xgeats)Xギーツ$(/l)及び$(l:geats/riders/dooms_geats)ドゥームズギーツ$(/l)を除く、すべてのデザイアドライバー使用ライダーが変身できます。$(br2)コアIDのステータス効果:$(li)移動速度上昇$(br2)ファイズドライバーバックルのステータス効果:$(li)攻撃力上昇 II$(li)耐性$(li)暗視"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "blay_buckle",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:desire_driver_geats\",components:{custom_data:{slot_tex1:\"kamenridercraft:geats_rider_core_id\",slot_tex2:\"kamenridercraft:blay_buckle_raise_buckle\",slot_tex3:\"kamenridercraft:blank_form\"}},Count:1b},{id:\"kamenridercraft:geatslegs\",Count:1b},{id:\"kamenridercraft:geatstroso\",Count:1b},{id:\"kamenridercraft:geatshead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ブレイドフォーム",
+			"text": "$(l:geats/items/raise_buckles#blay_buckle_raise_buckle)ブレイバックルバックル$(/l)を使用することで変身可能。 (メインハンドで使用すると右スロットに、オフハンドで使用すると左スロットに装填します)"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーギーツ",
+			"text": "登場作品:$(li)仮面ライダーギーツ バックル・シミュレーター (2022年公開)$(br2)$(l:geats/devices/desire_driver#desire_driver_geats)デザイアドライバー(ギーツ)$(/l)を装備することで変身可能。$(br2)このフォームは、$(l:geats/riders/xgeats)Xギーツ$(/l)及び$(l:geats/riders/dooms_geats)ドゥームズギーツ$(/l)を除く、すべてのデザイアドライバー使用ライダーが変身できます。$(br2)コアIDのステータス効果:$(li)移動速度上昇$(br2)ブレイバックルバックルのステータス効果:$(li)攻撃力上昇 II$(li)採掘速度上昇"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "ongekiko_kaentsuzumi",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:desire_driver_geats\",components:{custom_data:{slot_tex1:\"kamenridercraft:geats_rider_core_id\",slot_tex2:\"kamenridercraft:ongekiko_kaentsuzumi_raise_buckle\",slot_tex3:\"kamenridercraft:blank_form\"}},Count:1b},{id:\"kamenridercraft:geatslegs\",Count:1b},{id:\"kamenridercraft:geatstroso\",Count:1b},{id:\"kamenridercraft:geatshead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "響鬼フォーム",
+			"text": "$(l:geats/items/raise_buckles#ongekiko_kaentsuzumi_raise_buckle)音撃鼓・火炎鼓バックル$(/l)を装備することで変身可能。 (メインハンドで使用すると右スロットに、オフハンドで使用すると左スロットに装填します)"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーギーツ",
+			"text": "登場作品:$(li)仮面ライダーギーツ バックル・シミュレーター (2022年公開)$(br2)$(l:geats/devices/desire_driver#desire_driver_geats)デザイアドライバー(ギーツ)$(/l)を装備することで変身可能。$(br2)このフォームは、$(l:geats/riders/xgeats)Xギーツ$(/l)及び$(l:geats/riders/dooms_geats)ドゥームズギーツ$(/l)を除く、すべてのデザイアドライバー使用ライダーが変身できます。$(br2)コアIDのステータス効果:$(li)移動速度上昇$(br2)音撃鼓・火炎鼓バックルのステータス効果:$(li)攻撃力上昇$(li)採掘速度上昇 II$(li)移動速度上昇"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "kabuto_zecter",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:desire_driver_geats\",components:{custom_data:{slot_tex1:\"kamenridercraft:geats_rider_core_id\",slot_tex2:\"kamenridercraft:kabuto_zector_raise_buckle\",slot_tex3:\"kamenridercraft:blank_form\"}},Count:1b},{id:\"kamenridercraft:geatslegs\",Count:1b},{id:\"kamenridercraft:geatstroso\",Count:1b},{id:\"kamenridercraft:geatshead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "カブトフォーム",
+			"text": "$(l:geats/items/raise_buckles#kabuto_zector_raise_buckle)カブトゼクターバックル$(/l)を使用することで変身可能。 (メインハンドで使用すると右スロットに、オフハンドで使用すると左スロットに装填します)"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーギーツ",
+			"text": "登場作品:$(li)仮面ライダーギーツ バックル・シミュレーター (2022年公開)$(br2)$(l:geats/devices/desire_driver#desire_driver_geats)デザイアドライバー(ギーツ)$(/l)を装備することで変身可能。$(br2)このフォームは、$(l:geats/riders/xgeats)Xギーツ$(/l)及び$(l:geats/riders/dooms_geats)ドゥームズギーツ$(/l)を除く、すべてのデザイアドライバー使用ライダーが変身できます。$(br2)コアIDのステータス効果:$(li)移動速度上昇$(br2)カブトゼクターバックルのステータス効果:$(li)移動速度上昇 IV$(li)採掘速度上昇 IV"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "den_o_belt",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:desire_driver_geats\",components:{custom_data:{slot_tex1:\"kamenridercraft:geats_rider_core_id\",slot_tex2:\"kamenridercraft:den_o_belt_raise_buckle\",slot_tex3:\"kamenridercraft:blank_form\"}},Count:1b},{id:\"kamenridercraft:geatslegs\",Count:1b},{id:\"kamenridercraft:geatstroso\",Count:1b},{id:\"kamenridercraft:geatshead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "電王フォーム",
+			"text": "$(l:geats/items/raise_buckles#den_o_belt_raise_buckle)デンオウベルトバックル$(/l)を使用することで変身可能。 (メインハンドで使用すると右スロットに、オフハンドで使用すると左スロットに装填します)"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーギーツ",
+			"text": "登場作品:$(li)DXデンオウベルトバックル (2023年玩具収録)$(br2)$(l:geats/devices/desire_driver#desire_driver_geats)デザイアドライバー(ギーツ)$(/l)を装備することで変身可能。$(br2)このフォームは、$(l:geats/riders/xgeats)Xギーツ$(/l)及び$(l:geats/riders/dooms_geats)ドゥームズギーツ$(/l)を除く、すべてのデザイアドライバー使用ライダーが変身できます。$(br2)コアIDのステータス効果:$(li)移動速度上昇$(br2)デンオウベルトバックルのステータス効果:$(li)攻撃力上昇 II$(li)採掘速度上昇"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "kivat_belt",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:desire_driver_geats\",components:{custom_data:{slot_tex1:\"kamenridercraft:geats_rider_core_id\",slot_tex2:\"kamenridercraft:kivat_belt_raise_buckle\",slot_tex3:\"kamenridercraft:blank_form\"}},Count:1b},{id:\"kamenridercraft:geatslegs\",Count:1b},{id:\"kamenridercraft:geatstroso\",Count:1b},{id:\"kamenridercraft:geatshead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "キバフォーム",
+			"text": "$(l:geats/items/raise_buckles#kivat_belt_raise_buckle)キバットベルトバックル$(/l)を使用することで変身可能。 (メインハンドで使用すると右スロットに、オフハンドで使用すると左スロットに装填します)"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーギーツ",
+			"text": "登場作品:$(li)仮面ライダーギーツ バックル・シミュレーター (2022年公開)$(br2)$(l:geats/devices/desire_driver#desire_driver_geats)デザイアドライバー(ギーツ)$(/l)を装備することで変身可能。$(br2)このフォームは、$(l:geats/riders/xgeats)Xギーツ$(/l)及び$(l:geats/riders/dooms_geats)ドゥームズギーツ$(/l)を除く、すべてのデザイアドライバー使用ライダーが変身できます。$(br2)コアIDのステータス効果:$(li)移動速度上昇$(br2)キバットベルトバックルのステータス効果:$(li)移動速度上昇$(li)攻撃力上昇$(li)耐性"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "decadriver",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:desire_driver_geats\",components:{custom_data:{slot_tex1:\"kamenridercraft:geats_rider_core_id\",slot_tex2:\"kamenridercraft:deca_driver_raise_buckle\",slot_tex3:\"kamenridercraft:blank_form\"}},Count:1b},{id:\"kamenridercraft:geatslegs\",Count:1b},{id:\"kamenridercraft:geatstroso\",Count:1b},{id:\"kamenridercraft:geatshead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ディケイドフォーム",
+			"text": "$(l:geats/items/raise_buckles#deca_driver_raise_buckle)ディケイドライバーバックル$(/l)を使用することで変身可能。 (メインハンドで使用すると右スロットに、オフハンドで使用すると左スロットに装填します)"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーギーツ",
+			"text": "登場作品:$(li)仮面ライダーギーツ バックル・シミュレーター (2022年公開)$(br2)$(l:geats/devices/desire_driver#desire_driver_geats)デザイアドライバー(ギーツ)$(/l)を装備することで変身可能。$(br2)このフォームは、$(l:geats/riders/xgeats)Xギーツ$(/l)及び$(l:geats/riders/dooms_geats)ドゥームズギーツ$(/l)を除く、すべてのデザイアドライバー使用ライダーが変身できます。$(br2)コアIDのステータス効果:$(li)移動速度上昇$(br2)ディケイドライバーバックルのステータス効果:$(li)攻撃力上昇 II$(li)耐性$(li)採掘速度上昇"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "doubledriver",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:desire_driver_geats\",components:{custom_data:{slot_tex1:\"kamenridercraft:geats_rider_core_id\",slot_tex2:\"kamenridercraft:double_driver_raise_buckle\",slot_tex3:\"kamenridercraft:blank_form\"}},Count:1b},{id:\"kamenridercraft:geatslegs\",Count:1b},{id:\"kamenridercraft:geatstroso\",Count:1b},{id:\"kamenridercraft:geatshead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "Wフォーム",
+			"text": "$(l:geats/items/raise_buckles#double_driver_raise_buckle)ダブルドライバーバックル$(/l)を使用することで変身可能。 (メインハンドで使用すると右スロットに、オフハンドで使用すると左スロットに装填します)"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーギーツ",
+			"text": "登場作品:$(li)仮面ライダーギーツ バックル・シミュレーター (2022年公開)$(br2)$(l:geats/devices/desire_driver#desire_driver_geats)デザイアドライバー(ギーツ)$(/l)を装備することで変身可能。$(br2)このフォームは、$(l:geats/riders/xgeats)Xギーツ$(/l)及び$(l:geats/riders/dooms_geats)ドゥームズギーツ$(/l)を除く、すべてのデザイアドライバー使用ライダーが変身できます。$(br2)コアIDのステータス効果:$(li)移動速度上昇$(br2)ダブルドライバーバックルのステータス効果:$(li)移動速度上昇 II$(li)跳躍力上昇$(li)攻撃力上昇 II"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "ooo_driver",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:desire_driver_geats\",components:{custom_data:{slot_tex1:\"kamenridercraft:geats_rider_core_id\",slot_tex2:\"kamenridercraft:ooo_driver_raise_buckle\",slot_tex3:\"kamenridercraft:blank_form\"}},Count:1b},{id:\"kamenridercraft:geatslegs\",Count:1b},{id:\"kamenridercraft:geatstroso\",Count:1b},{id:\"kamenridercraft:geatshead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "オーズフォーム",
+			"text": "$(l:geats/items/raise_buckles#ooo_driver_raise_buckle)オーズドライバーバックル$(/l)を使用することで変身可能。 (メインハンドで使用すると右スロットに、オフハンドで使用すると左スロットに装填します)"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーギーツ",
+			"text": "登場作品:$(li)仮面ライダーギーツ バックル・シミュレーター (2022年公開)$(br2)$(l:geats/devices/desire_driver#desire_driver_geats)デザイアドライバー(ギーツ)$(/l)を装備することで変身可能。$(br2)このフォームは、$(l:geats/riders/xgeats)Xギーツ$(/l)及び$(l:geats/riders/dooms_geats)ドゥームズギーツ$(/l)を除く、すべてのデザイアドライバー使用ライダーが変身できます。$(br2)コアIDのステータス効果:$(li)移動速度上昇$(br2)オーズドライバーバックルのステータス効果:$(li)暗視$(li)採掘速度上昇 II$(li)跳躍力上昇 III"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "fourze_driver",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:desire_driver_geats\",components:{custom_data:{slot_tex1:\"kamenridercraft:geats_rider_core_id\",slot_tex2:\"kamenridercraft:fourze_driver_raise_buckle\",slot_tex3:\"kamenridercraft:blank_form\"}},Count:1b},{id:\"kamenridercraft:geatslegs\",Count:1b},{id:\"kamenridercraft:geatstroso\",Count:1b},{id:\"kamenridercraft:geatshead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "フォーゼフォーム",
+			"text": "$(l:geats/items/raise_buckles#fourze_driver_raise_buckle)フォーゼドライバーバックル$(/l)を使用することで変身可能。 (メインハンドで使用すると右スロットに、オフハンドで使用すると左スロットに装填します)"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーギーツ",
+			"text": "登場作品:$(li)仮面ライダーギーツ バックル・シミュレーター (2022年公開)$(br2)$(l:geats/devices/desire_driver#desire_driver_geats)デザイアドライバー(ギーツ)$(/l)を装備することで変身可能。$(br2)このフォームは、$(l:geats/riders/xgeats)Xギーツ$(/l)及び$(l:geats/riders/dooms_geats)ドゥームズギーツ$(/l)を除く、すべてのデザイアドライバー使用ライダーが変身できます。$(br2)コアIDのステータス効果:$(li)移動速度上昇$(br2)フォーゼドライバーバックルのステータス効果:$(li)攻撃力上昇$(li)跳躍力上昇 II$(li)ブースト"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "wizardriver",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:desire_driver_geats\",components:{custom_data:{slot_tex1:\"kamenridercraft:geats_rider_core_id\",slot_tex2:\"kamenridercraft:wizardriver_raise_buckle\",slot_tex3:\"kamenridercraft:blank_form\"}},Count:1b},{id:\"kamenridercraft:geatslegs\",Count:1b},{id:\"kamenridercraft:geatstroso\",Count:1b},{id:\"kamenridercraft:geatshead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ウィザードフォーム",
+			"text": "$(l:geats/items/raise_buckles#wizardriver_raise_buckle)ウィザードライバーバックル$(/l)を使用することで変身可能。 (メインハンドで使用すると右スロットに、オフハンドで使用すると左スロットに装填します)"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーギーツ",
+			"text": "登場作品:$(li)仮面ライダーギーツ バックル・シミュレーター (2022年公開)$(br2)$(l:geats/devices/desire_driver#desire_driver_geats)デザイアドライバー(ギーツ)$(/l)を装備することで変身可能。$(br2)このフォームは、$(l:geats/riders/xgeats)Xギーツ$(/l)及び$(l:geats/riders/dooms_geats)ドゥームズギーツ$(/l)を除く、すべてのデザイアドライバー使用ライダーが変身できます。$(br2)コアIDのステータス効果:$(li)移動速度上昇$(br2)ウィザードライバーバックルのステータス効果:$(li)移動速度上昇$(li)火炎耐性"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "sengoku_driver",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:desire_driver_geats\",components:{custom_data:{slot_tex1:\"kamenridercraft:geats_rider_core_id\",slot_tex2:\"kamenridercraft:sengoku_driver_raise_buckle\",slot_tex3:\"kamenridercraft:blank_form\"}},Count:1b},{id:\"kamenridercraft:geatslegs\",Count:1b},{id:\"kamenridercraft:geatstroso\",Count:1b},{id:\"kamenridercraft:geatshead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "鎧武フォーム",
+			"text": "$(l:geats/items/raise_buckles#sengoku_driver_raise_buckle)戦極ドライバーバックル$(/l)を使用することで変身可能。 (メインハンドで使用すると右スロットに、オフハンドで使用すると左スロットに装填します)"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーギーツ",
+			"text": "登場作品:$(li)GPレイズバックル 3 (2022年玩具収録)$(br2)$(l:geats/devices/desire_driver#desire_driver_geats)デザイアドライバー(ギーツ)$(/l)を装備することで変身可能。$(br2)このフォームは、$(l:geats/riders/xgeats)Xギーツ$(/l)及び$(l:geats/riders/dooms_geats)ドゥームズギーツ$(/l)を除く、すべてのデザイアドライバー使用ライダーが変身できます。$(br2)コアIDのステータス効果:$(li)移動速度上昇$(br2)戦極ドライバーバックルのステータス効果:$(li)移動速度上昇$(li)採掘速度上昇"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "drive_driver",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:desire_driver_geats\",components:{custom_data:{slot_tex1:\"kamenridercraft:geats_rider_core_id\",slot_tex2:\"kamenridercraft:drive_driver_raise_buckle\",slot_tex3:\"kamenridercraft:blank_form\"}},Count:1b},{id:\"kamenridercraft:geatslegs\",Count:1b},{id:\"kamenridercraft:geatstroso\",Count:1b},{id:\"kamenridercraft:geatshead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ドライブフォーム",
+			"text": "$(l:geats/items/raise_buckles#drive_driver_raise_buckle)ドライブドライバーバックル$(/l)を使用することで変身可能。 (メインハンドで使用すると右スロットに、オフハンドで使用すると左スロットに装填します)"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーギーツ",
+			"text": "登場作品:$(li)仮面ライダーギーツ バックル・シミュレーター (2022年公開)$(br2)$(l:geats/devices/desire_driver#desire_driver_geats)デザイアドライバー(ギーツ)$(/l)を装備することで変身可能。$(br2)このフォームは、$(l:geats/riders/xgeats)Xギーツ$(/l)及び$(l:geats/riders/dooms_geats)ドゥームズギーツ$(/l)を除く、すべてのデザイアドライバー使用ライダーが変身できます。$(br2)コアIDのステータス効果:$(li)移動速度上昇$(br2)ドライブドライバーバックルのステータス効果:$(li)移動速度上昇 II$(li)採掘速度上昇 II$(li)攻撃力上昇"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "ghost_driver",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:desire_driver_geats\",components:{custom_data:{slot_tex1:\"kamenridercraft:geats_rider_core_id\",slot_tex2:\"kamenridercraft:ghost_driver_raise_buckle\",slot_tex3:\"kamenridercraft:blank_form\"}},Count:1b},{id:\"kamenridercraft:geatslegs\",Count:1b},{id:\"kamenridercraft:geatstroso\",Count:1b},{id:\"kamenridercraft:geatshead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ゴーストフォーム",
+			"text": "$(l:geats/items/raise_buckles#ghost_driver_raise_buckle)ゴーストドライバーバックル$(/l)を使用することで変身可能。 (メインハンドで使用すると右スロットに、オフハンドで使用すると左スロットに装填します)"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーギーツ",
+			"text": "登場作品:$(li)仮面ライダーギーツ バックル・シミュレーター (2022年公開)$(br2)$(l:geats/devices/desire_driver#desire_driver_geats)デザイアドライバー(ギーツ)$(/l)を装備することで変身可能。$(br2)このフォームは、$(l:geats/riders/xgeats)Xギーツ$(/l)及び$(l:geats/riders/dooms_geats)ドゥームズギーツ$(/l)を除く、すべてのデザイアドライバー使用ライダーが変身できます。$(br2)コアIDのステータス効果:$(li)移動速度上昇$(br2)ゴーストドライバーバックルのステータス効果:$(li)移動速度上昇"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "gamer_driver",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:desire_driver_geats\",components:{custom_data:{slot_tex1:\"kamenridercraft:geats_rider_core_id\",slot_tex2:\"kamenridercraft:gamer_driver_raise_buckle\",slot_tex3:\"kamenridercraft:blank_form\"}},Count:1b},{id:\"kamenridercraft:geatslegs\",Count:1b},{id:\"kamenridercraft:geatstroso\",Count:1b},{id:\"kamenridercraft:geatshead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "エグゼイドフォーム",
+			"text": "$(l:geats/items/raise_buckles#gamer_driver_raise_buckle)ゲーマドライバーバックル$(/l)を使用することで変身可能。 (メインハンドで使用すると右スロットに、オフハンドで使用すると左スロットに装填します)"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーギーツ",
+			"text": "登場作品:$(li)仮面ライダーギーツ バックル・シミュレーター (2022年公開)$(br2)$(l:geats/devices/desire_driver#desire_driver_geats)デザイアドライバー(ギーツ)$(/l)を装備することで変身可能。$(br2)このフォームは、$(l:geats/riders/xgeats)Xギーツ$(/l)及び$(l:geats/riders/dooms_geats)ドゥームズギーツ$(/l)を除く、すべてのデザイアドライバー使用ライダーが変身できます。$(br2)コアIDのステータス効果:$(li)移動速度上昇$(br2)ゲーマドライバーバックルのステータス効果:$(li)移動速度上昇$(li)採掘速度上昇"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "build_driver",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:desire_driver_geats\",components:{custom_data:{slot_tex1:\"kamenridercraft:geats_rider_core_id\",slot_tex2:\"kamenridercraft:build_driver_raise_buckle\",slot_tex3:\"kamenridercraft:blank_form\"}},Count:1b},{id:\"kamenridercraft:geatslegs\",Count:1b},{id:\"kamenridercraft:geatstroso\",Count:1b},{id:\"kamenridercraft:geatshead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ビルドフォーム",
+			"text": "$(l:geats/items/raise_buckles#build_driver_raise_buckle)ビルドドライバーバックル$(/l)を使用することで変身可能。 (メインハンドで使用すると右スロットに、オフハンドで使用すると左スロットに装填します)"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーギーツ",
+			"text": "登場作品:$(li)DXビルドドライバーレイズバックル (2023年玩具収録)$(br2)$(l:geats/devices/desire_driver#desire_driver_geats)デザイアドライバー(ギーツ)$(/l)を装備することで変身可能。$(br2)このフォームは、$(l:geats/riders/xgeats)Xギーツ$(/l)及び$(l:geats/riders/dooms_geats)ドゥームズギーツ$(/l)を除く、すべてのデザイアドライバー使用ライダーが変身できます。$(br2)コアIDのステータス効果:$(li)移動速度上昇$(br2)ビルドドライバーバックルのステータス効果:$(li)跳躍力上昇 III$(li)移動速度上昇$(li)耐性"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "ziku_driver",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:desire_driver_geats\",components:{custom_data:{slot_tex1:\"kamenridercraft:geats_rider_core_id\",slot_tex2:\"kamenridercraft:zikuu_driver_raise_buckle\",slot_tex3:\"kamenridercraft:blank_form\"}},Count:1b},{id:\"kamenridercraft:geatslegs\",Count:1b},{id:\"kamenridercraft:geatstroso\",Count:1b},{id:\"kamenridercraft:geatshead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ジオウフォーム",
+			"text": "$(l:geats/items/raise_buckles#zikuu_driver_raise_buckle)ジクウドライバーバックル$(/l)を使用することで変身可能。 (メインハンドで使用すると右スロットに、オフハンドで使用すると左スロットに装填します)"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーギーツ",
+			"text": "登場作品:$(li)GPレイズバックル 2 (2022年玩具収録)$(br2)$(l:geats/devices/desire_driver#desire_driver_geats)デザイアドライバー(ギーツ)$(/l)を装備することで変身可能。$(br2)このフォームは、$(l:geats/riders/xgeats)Xギーツ$(/l)及び$(l:geats/riders/dooms_geats)ドゥームズギーツ$(/l)を除く、すべてのデザイアドライバー使用ライダーが変身できます。$(br2)コアIDのステータス効果:$(li)移動速度上昇$(br2)ジクウドライバーバックルのステータス効果:$(li)移動速度上昇 II$(li)採掘速度上昇$(li)攻撃力上昇"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "zero_one_driver",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:desire_driver_geats\",components:{custom_data:{slot_tex1:\"kamenridercraft:geats_rider_core_id\",slot_tex2:\"kamenridercraft:zero_one_driver_raise_buckle\",slot_tex3:\"kamenridercraft:blank_form\"}},Count:1b},{id:\"kamenridercraft:geatslegs\",Count:1b},{id:\"kamenridercraft:geatstroso\",Count:1b},{id:\"kamenridercraft:geatshead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ゼロワンフォーム",
+			"text": "$(l:geats/items/raise_buckles#zero_one_driver_raise_buckle)ゼロワンドライバーバックル$(/l)を使用することで変身可能。 (メインハンドで使用すると右スロットに、オフハンドで使用すると左スロットに装填します)"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーギーツ",
+			"text": "登場作品:$(li)仮面ライダーギーツ バックル・シミュレーター (2022年公開)$(br2)$(l:geats/devices/desire_driver#desire_driver_geats)デザイアドライバー(ギーツ)$(/l)を装備することで変身可能。$(br2)このフォームは、$(l:geats/riders/xgeats)Xギーツ$(/l)及び$(l:geats/riders/dooms_geats)ドゥームズギーツ$(/l)を除く、すべてのデザイアドライバー使用ライダーが変身できます。$(br2)コアIDのステータス効果:$(li)移動速度上昇$(br2)ゼロワンドライバーバックルのステータス効果:$(li)跳躍力上昇 IV"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "seiken_swordriver",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:desire_driver_geats\",components:{custom_data:{slot_tex1:\"kamenridercraft:geats_rider_core_id\",slot_tex2:\"kamenridercraft:seiken_swordriver_raise_buckle\",slot_tex3:\"kamenridercraft:blank_form\"}},Count:1b},{id:\"kamenridercraft:geatslegs\",Count:1b},{id:\"kamenridercraft:geatstroso\",Count:1b},{id:\"kamenridercraft:geatshead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "セイバーフォーム",
+			"text": "$(l:geats/items/raise_buckles#seiken_swordriver_raise_buckle)聖剣ソードライバーバックル$(/l)を使用することで変身可能。 (メインハンドで使用すると右スロットに、オフハンドで使用すると左スロットに装填します)"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーギーツ",
+			"text": "登場作品:$(li)仮面ライダーギーツ バックル・シミュレーター (2022年公開)$(br2)$(l:geats/devices/desire_driver#desire_driver_geats)デザイアドライバー(ギーツ)$(/l)を装備することで変身可能。$(br2)このフォームは、$(l:geats/riders/xgeats)Xギーツ$(/l)及び$(l:geats/riders/dooms_geats)ドゥームズギーツ$(/l)を除く、すべてのデザイアドライバー使用ライダーが変身できます。$(br2)コアIDのステータス効果:$(li)移動速度上昇$(br2)聖剣ソードライバーバックルのステータス効果:$(li)火炎耐性$(li)採掘速度上昇"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "two_sidriver",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:desire_driver_geats\",components:{custom_data:{slot_tex1:\"kamenridercraft:geats_rider_core_id\",slot_tex2:\"kamenridercraft:two_si_driver_raise_buckle\",slot_tex3:\"kamenridercraft:blank_form\"}},Count:1b},{id:\"kamenridercraft:geatslegs\",Count:1b},{id:\"kamenridercraft:geatstroso\",Count:1b},{id:\"kamenridercraft:geatshead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ライブフォーム",
+			"text": "$(l:geats/items/raise_buckles#two_si_driver_raise_buckle)ツーサイドライバーバックル$(/l)を使用することで変身可能。 (メインハンドで使用すると右スロットに、オフハンドで使用すると左スロットに装填します)"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーギーツ",
+			"text": "登場作品:$(li)仮面ライダーギーツ バックル・シミュレーター (2022年公開)$(br2)$(l:geats/devices/desire_driver#desire_driver_geats)デザイアドライバー(ギーツ)$(/l)を装備することで変身可能。$(br2)このフォームは、$(l:geats/riders/xgeats)Xギーツ$(/l)及び$(l:geats/riders/dooms_geats)ドゥームズギーツ$(/l)を除く、すべてのデザイアドライバー使用ライダーが変身できます。$(br2)コアIDのステータス効果:$(li)移動速度上昇$(br2)ツーサイドライバーバックルのステータス効果:$(li)攻撃力上昇$(li)移動速度上昇$(li)耐性"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "libera_driver",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:desire_driver_geats\",components:{custom_data:{slot_tex1:\"kamenridercraft:geats_rider_core_id\",slot_tex2:\"kamenridercraft:libera_driver_raise_buckle\",slot_tex3:\"kamenridercraft:blank_form\"}},Count:1b},{id:\"kamenridercraft:geatslegs\",Count:1b},{id:\"kamenridercraft:geatstroso\",Count:1b},{id:\"kamenridercraft:geatshead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ジャンヌフォーム",
+			"text": "$(l:geats/items/raise_buckles#libera_driver_raise_buckle)リベラドライバーバックル$(/l)を使用することで変身可能。 (メインハンドで使用すると右スロットに、オフハンドで使用すると左スロットに装填します)"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーギーツ",
+			"text": "登場作品:$(li)仮面ライダーギーツ バックル・シミュレーター (2022年公開)$(br2)$(l:geats/devices/desire_driver#desire_driver_geats)デザイアドライバー(ギーツ)$(/l)を装備することで変身可能。$(br2)このフォームは、$(l:geats/riders/xgeats)Xギーツ$(/l)及び$(l:geats/riders/dooms_geats)ドゥームズギーツ$(/l)を除く、すべてのデザイアドライバー使用ライダーが変身できます。$(br2)コアIDのステータス効果:$(li)移動速度上昇$(br2)リベラドライバーバックルのステータス効果:$(li)パンチ VI$(li)攻撃力上昇 IX (素手状態のみ)$(li)採掘速度上昇 II$(li)移動速度上昇 II$(li)アンチ毒"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "demons_driver",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:desire_driver_geats\",components:{custom_data:{slot_tex1:\"kamenridercraft:geats_rider_core_id\",slot_tex2:\"kamenridercraft:demons_driver_raise_buckle\",slot_tex3:\"kamenridercraft:blank_form\"}},Count:1b},{id:\"kamenridercraft:geatslegs\",Count:1b},{id:\"kamenridercraft:geatstroso\",Count:1b},{id:\"kamenridercraft:geatshead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "デモンズフォーム",
+			"text": "$(l:geats/items/raise_buckles#demons_driver_raise_buckle)デモンズドライバーバックル$(/l)を使用することで変身可能。 (メインハンドで使用すると右スロットに、オフハンドで使用すると左スロットに装填します)"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーギーツ",
+			"text": "登場作品:$(li)GPレイズバックル 1 (2022年玩具収録)$(br2)$(l:geats/devices/desire_driver#desire_driver_geats)デザイアドライバー(ギーツ)$(/l)を装備することで変身可能。$(br2)このフォームは、$(l:geats/riders/xgeats)Xギーツ$(/l)及び$(l:geats/riders/dooms_geats)ドゥームズギーツ$(/l)を除く、すべてのデザイアドライバー使用ライダーが変身できます。$(br2)コアIDのステータス効果:$(li)移動速度上昇$(br2)デモンズドライバーバックルのステータス効果:$(li)毒$(li)移動速度上昇 II$(li)攻撃力上昇 III$(li)耐性 II"
+		}
+	]
+}

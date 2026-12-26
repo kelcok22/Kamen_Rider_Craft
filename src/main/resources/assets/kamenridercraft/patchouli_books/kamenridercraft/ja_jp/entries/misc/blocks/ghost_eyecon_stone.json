@@ -1,0 +1,27 @@
+{
+	"name": "ゴースト眼魂鉱石",
+	"icon": "kamenridercraft:ghost_eyecon_stone",
+	"category": "kamenridercraft:misc/blocks",
+	"sortnum": 22,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "採掘することで$(l:ghost/items/ghost_eyecons#ore_ghost_eyecon)ゴースト眼魂$(/l)を入手できます。$(br2)鉄のツルハシかそれ以上のグレードのツルハシで採掘可能。$(br2)ドロップ品:$(li)$(l:ghost/items/blank_ghost_eyecon)ブランクゴースト眼魂$(/l) (47.5%)$(li)$(l:ghost/items/ghost_eyecons#ore_ghost_eyecon)オレゴースト眼魂$(/l) (9.5%)$(li)$(l:ghost/items/ghost_eyecons#musashi_ghost_eyecon)ムサシゴースト眼魂$(/l) (3.2%)$(li)$(l:ghost/items/ghost_eyecons#edison_ghost_eyecon)エジソンゴースト眼魂$(/l) (3.2%)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:ghost_eyecon_stone",
+			"title": " ",
+			"text": "$(li)$(l:ghost/items/ghost_eyecons#robin_ghost_eyecon)ロビンゴースト眼魂$(/l) (2.8%)$(li)$(l:ghost/items/ghost_eyecons#newton_ghost_eyecon)ニュートンゴースト眼魂$(/l) (2.5%)$(li)$(l:ghost/items/ghost_eyecons#billy_the_kid_ghost_eyecon)ビリー・ザ・キッドゴースト眼魂$(/l) (2.2%)$(li)$(l:ghost/items/ghost_eyecons#beethoven_ghost_eyecon)ベートーベンゴースト眼魂$(/l) (2.5%)$(li)$(l:ghost/items/ghost_eyecons#benkei_ghost_eyecon)ベンケイゴースト眼魂$(/l) (1.9%)$(li)$(l:ghost/items/ghost_eyecons#goemon_ghost_eyecon)ゴエモンゴースト眼魂$(/l) (1.9%)$(li)$(l:ghost/items/ghost_eyecons#ryoma_ghost_eyecon)リョウマゴースト眼魂$(/l) (1.9%)$(li)$(l:ghost/items/ghost_eyecons#himiko_ghost_eyecon)ヒミコゴースト眼魂$(/l) (0.9%)"
+		},
+		{
+			"type": "patchouli:text",
+			"text": "$(li)$(l:ghost/items/ghost_eyecons#tutankhamun_ghost_eyecon)ツタンカーメンゴースト眼魂$(/l) (1.9%)$(li)$(l:ghost/items/ghost_eyecons#nobunaga_ghost_eyecon)ノブナガゴースト眼魂$(/l) (1.9%)$(li)$(l:ghost/items/ghost_eyecons#houdini_ghost_eyecon)フーディーニゴースト眼魂$(/l) (1.9%)$(li)$(l:ghost/items/ghost_eyecons#grimm_ghost_eyecon)グリムゴースト眼魂$(/l) (0.9%)$(li)$(l:ghost/items/ghost_eyecons#sanzo_ghost_eyecon)サンゾウゴースト眼魂$(/l) (0.9%)$(li)$(l:ghost/items/ghost_eyecons#napoleon_ghost_eyecon)ナポレオンゴースト眼魂$(/l) (0.9%)$(li)$(l:ghost/items/ghost_eyecons#darwin_ghost_eyecon)ダーウィンゴースト眼魂$(/l) (0.6%)$(li)$(l:ghost/items/ghost_eyecons#ikkyu_ghost_eyecon)一休ゴースト眼魂$(/l) (0.6%)$(li)$(l:ghost/items/ghost_eyecons#pythagoras_ghost_eyecon)ピタゴラスゴースト眼魂$(/l) (0.6%)$(li)$(l:ghost/items/ghost_eyecons#nightingale_ghost_eyecon)ナイチンゲールゴースト眼魂$(/l) (0.6%)$(li)$(l:ghost/items/ghost_eyecons#columbus_ghost_eyecon)コロンブスゴースト眼魂$(/l) (0.6%)"
+		},
+		{
+			"type": "patchouli:text",
+			"text": "$(li)$(l:ghost/items/ghost_eyecons#shakespeare_ghost_eyecon)シェイクスピアゴースト眼魂$(/l) (0.6%)$(li)$(l:ghost/items/ghost_eyecons#kamehameha_ghost_eyecon)カメハメハゴースト眼魂$(/l) (0.6%)$(li)$(l:ghost/items/ghost_eyecons#galileo_ghost_eyecon)ガリレオゴースト眼魂$(/l) (0.6%)$(li)$(l:ghost/items/ghost_eyecons#da_vinci_ghost_eyecon)ダヴィンチゴースト眼魂$(/l) (0.6%)$(li)$(l:ghost/items/ghost_eyecons#boost_ghost_eyecon)闘魂ゴースト眼魂$(/l) (1.9%)$(li)$(l:ghost/items/ghost_eyecons#mugen_ghost_eyecon)ムゲンゴースト眼魂$(/l) (0.3%)$(li)$(l:ghost/items/ghost_eyecons#specter_ghost_eyecon)スペクターゴースト眼魂$(/l) (2.2%)$(li)$(l:ghost/items/ghost_eyecons#deep_specter_ghost_eyecon)ディープスペクターゴースト眼魂$(/l) (0.9%)$(li)$(l:ghost/items/ghost_eyecons#sin_specter_ghost_eyecon)シンスペクターゴースト眼魂$(/l) (0.3%)"
+		}
+	]
+}

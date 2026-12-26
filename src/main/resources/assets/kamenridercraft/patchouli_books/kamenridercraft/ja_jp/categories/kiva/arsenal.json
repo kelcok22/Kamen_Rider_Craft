@@ -1,0 +1,7 @@
+{
+	"parent": "kamenridercraft:kiva/main",
+    "name": "武器と道具",
+    "description": "仮面ライダーキバに関連するすべての武器と道具の一覧です。また、このカテゴリ内の武器は$(l:kiva/items/fuestle)フエッスル$(/l)を使い金床で修理することが可能です。",
+    "icon": "kamenridercraft:garulu_saber",
+    "sortnum": 3
+}

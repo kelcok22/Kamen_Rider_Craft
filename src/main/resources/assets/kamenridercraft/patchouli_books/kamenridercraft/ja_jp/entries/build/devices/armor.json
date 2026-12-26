@@ -1,0 +1,25 @@
+{
+	"name": "ビルド装備一式",
+	"icon": "kamenridercraft:buildhead",
+	"category": "kamenridercraft:build/devices",
+	"sortnum": 0,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "ビルド系ライダーのベルトと共に装備することで、該当するライダーや擬似ライダー、怪人に変身することができます。$(br2)ドロップするmob:$(li)$(l:build/mobs/blood_stalk)ブラッドスターク$(/l)$(li)$(l:build/mobs/night_rogue)ナイトローグ$(/l)$(li)$(l:build/mobs/grease)仮面ライダーグリス$(/l)$(li)$(l:build/mobs/build)仮面ライダービルド(葛城忍ver)$(/l)$(li)$(l:build/mobs/evol)仮面ライダーエボル$(/l)$(li)$(l:build/mobs/killbus)仮面ライダーキルバス$(/l)"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:build/buildhead",
+          "text": "$(li)$(l:build/mobs/engine_bros)エンジンブロス$(/l)$(li)$(l:build/mobs/remocon_bros)リモコンブロス$(/l)$(li)$(l:build/mobs/mad_rogue)仮面ライダーマッドローグ$(/l)$(li)$(l:build/mobs/kaiser)カイザー$(/l)$(li)$(l:build/mobs/kaiser_reverse)カイザーリバース$(/l)$(li)$(l:build/mobs/bikaiser)バイカイザー$(/l)"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:build/buildtroso"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:build/buildlegs"
+		}
+	]
+}

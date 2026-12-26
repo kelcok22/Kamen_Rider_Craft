@@ -1,0 +1,17 @@
+{
+	"name": "ヒトプレス細胞抽出機",
+	"icon": "kamenridercraft:heatpress_extractor",
+	"category": "kamenridercraft:misc/blocks",
+	"sortnum": 42,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "$(l:misc/villagers#agent_villager)ストマック社エージェント$(/l)が職業ブロックとして使用します。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:gavv/heatpress_extractor"
+		}
+	]
+}

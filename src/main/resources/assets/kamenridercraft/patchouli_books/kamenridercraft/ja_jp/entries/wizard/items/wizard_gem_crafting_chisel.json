@@ -1,0 +1,16 @@
+{
+	"name": "魔法石彫刻刀",
+	"icon": "kamenridercraft:wizard_gem_crafting_chisel",
+	"category": "kamenridercraft:wizard/items",
+	"sortnum": 5,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダーウィザード (2012年TV放送)$(br2)$(l:wizard/items/unknown_wizard_rings#unknown_amber_ring)不明ウィザードリング$(/l)の作成に使用されます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:wizard/wizard_gem_crafting_chisel"
+		}
+	]
+}

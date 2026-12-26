@@ -1,0 +1,106 @@
+{
+	"name": "仮面ライダーバルカン",
+	"icon": "kamenridercraft:shotriser_vulcan",
+	"category": "kamenridercraft:zero_one/riders",
+	"sortnum": 3,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"anchor": "shooting_wolf",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:shotriser_vulcan\",components:{custom_data:{slot_tex1:\"kamenridercraft:shooting_wolf_progrisekey\"}},Count:1b},{id:\"kamenridercraft:zero_onelegs\",Count:1b},{id:\"kamenridercraft:zero_onetroso\",Count:1b},{id:\"kamenridercraft:zero_onehead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "シューティングウルフ",
+			"text": "$(l:zero_one/items/progrisekeys#shooting_wolf_progrisekey)シューティングウルフプログライズキー$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーバルカン",
+			"text": "登場作品:$(li)仮面ライダーゼロワン (2019年TV放送)$(br2)$(l:zero_one/devices/aims_shotriser#shotriser_vulcan)エイムズショットライザー(バルカン)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇$(li)暗視"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "punching_kong",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:shotriser_vulcan\",components:{custom_data:{slot_tex1:\"kamenridercraft:punching_kong_progrisekey\"}},Count:1b},{id:\"kamenridercraft:zero_onelegs\",Count:1b},{id:\"kamenridercraft:zero_onetroso\",Count:1b},{id:\"kamenridercraft:zero_onehead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "パンチングコング",
+			"text": "$(l:zero_one/items/progrisekeys#punching_kong_progrisekey)パンチングコングプログライズキー$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーバルカン",
+			"text": "登場作品:$(li)仮面ライダーゼロワン (2019年TV放送)$(br2)$(l:zero_one/devices/aims_shotriser#shotriser_vulcan)エイムズショットライザー(バルカン)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)パンチ V$(li)攻撃力上昇 VIII (素手状態のみ)$(li)攻撃力上昇 II (武器装備時)"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "rising_hopper",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:shotriser_vulcan\",components:{custom_data:{slot_tex1:\"kamenridercraft:rising_hopper_progrisekey_vulcan\"}},Count:1b},{id:\"kamenridercraft:zero_onelegs\",Count:1b},{id:\"kamenridercraft:zero_onetroso\",Count:1b},{id:\"kamenridercraft:zero_onehead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ライジングホッパー",
+			"text": "$(l:zero_one/items/progrisekeys#rising_hopper_progrisekey)ライジングホッパー$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーバルカン",
+			"text": "登場作品:$(li)仮面ライダーゼロワン 研究データ (2019年公開)$(br2)$(l:zero_one/devices/aims_shotriser#shotriser_vulcan)エイムズショットライザー(バルカン)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)跳躍力上昇 IV"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "assault_wolf",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:shotriser_vulcan\",components:{custom_data:{slot_tex1:\"kamenridercraft:assault_wolf_progrisekey\"}},Count:1b},{id:\"kamenridercraft:zero_onelegs\",Count:1b},{id:\"kamenridercraft:zero_onetroso\",Count:1b},{id:\"kamenridercraft:zero_onehead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "アサルトウルフ",
+			"text": "$(l:zero_one/items/progrisekeys#assault_wolf_progrisekey)アサルトウルフプログライズキー$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーバルカン",
+			"text": "登場作品:$(li)仮面ライダーゼロワン (2019年TV放送)$(br2)$(l:zero_one/devices/aims_shotriser#shotriser_vulcan)エイムズショットライザー(バルカン)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 V$(li)耐性 II$(li)暗視$(li)採掘速度上昇$(li)跳躍力上昇 VII$(li)攻撃力上昇 III"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "rampage_gatling",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:shotriser_vulcan\",components:{custom_data:{slot_tex1:\"kamenridercraft:rampage_gatling_progrisekey\"}},Count:1b},{id:\"kamenridercraft:zero_onelegs\",Count:1b},{id:\"kamenridercraft:zero_onetroso\",Count:1b},{id:\"kamenridercraft:zero_onehead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ランペイジバルカン",
+			"text": "$(l:zero_one/items/progrisekeys#rampage_gatling_progrisekey)ランペイジガトリングプログライズキー$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーバルカン",
+			"text": "登場作品:$(li)仮面ライダーゼロワン (2019年TV放送)$(br2)$(l:zero_one/devices/aims_shotriser#shotriser_vulcan)エイムズショットライザー(バルカン)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 V$(li)耐性 IV$(li)水中呼吸$(li)暗視$(li)採掘速度上昇 III$(li)跳躍力上昇 V$(li)火炎耐性$(li)攻撃力上昇 V"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "orthros",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:shotriser_vulcan\",components:{custom_data:{slot_tex1:\"kamenridercraft:japanese_wolf_zetsumerisekey_vulcan\"}},Count:1b},{id:\"kamenridercraft:zero_onelegs\",Count:1b},{id:\"kamenridercraft:zero_onetroso\",Count:1b},{id:\"kamenridercraft:zero_onehead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "オルトロスバルカン",
+			"text": "$(l:zero_one/items/zetsumerisekeys#japanese_wolf_zetsumerisekey)ジャパニーズウルフゼツメライズキー$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーバルカン",
+			"text": "登場作品:$(li)仮面ライダーゼロワン (2019年TV放送)$(br2)$(l:zero_one/devices/aims_shotriser#shotriser_vulcan)エイムズショットライザー(バルカン)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 V$(li)耐性 III$(li)暗視$(li)採掘速度上昇 IV$(li)跳躍力上昇 VII$(li)攻撃力上昇 IV"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "lone_wolf",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:hiden_zero_one_driver_vulcan\",Count:1b},{id:\"kamenridercraft:zero_onelegs\",Count:1b},{id:\"kamenridercraft:zero_onetroso\",Count:1b},{id:\"kamenridercraft:zero_onehead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ローンウルフ",
+			"text": ""
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーバルカン",
+			"text": "登場作品:$(li)ゼロワン Others 仮面ライダーバルカン & バルキリー (2021年Vシネマ発売)$(br2)$(l:zero_one/devices/hiden_zero_one_driver#hiden_zero_one_driver_vulcan)飛電ゼロワンドライバー(バルカン)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 V$(li)耐性 III$(li)暗視$(li)採掘速度上昇 IV$(li)跳躍力上昇 VII$(li)攻撃力上昇 V"
+		}
+	]
+}

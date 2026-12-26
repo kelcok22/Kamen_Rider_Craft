@@ -1,0 +1,17 @@
+{
+	"name": "グレーチャップ",
+	"icon": "kamenridercraft:black_rx_logo",
+	"category": "kamenridercraft:black_rx/mobs",
+	"sortnum": 0,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"entity": "kamenridercraft:chap_grey",
+			"text": "登場作品:$(li)仮面ライダーBLACK RX (1988年TV放送)$(br2)体力: 30"
+		},
+		{
+			"type": "patchouli:text",
+			"text": "出現場所:平原、ヒマワリ平原、森林、タイガ、沼地、マングローブの沼地、凍った海、凍った深海、凍った川、海岸、砂漠、吹きさらしの丘、シラカバの森、暗い森、雪のタイガ、サバンナ、サバンナの高原、吹きさらしのサバンナ、荒野、侵食された荒野、森のある荒野$(br2)ドロップ品$(li)2-4 $(l:misc/items/rider_circuit)ライダーサーキット$(/l)$(li)1 $(l:misc/items/rider_circuit)ライダーサーキット$(/l) (38%)$(li)1 $(l:black_rx/items/split_king_stone)割れたキングストーン$(/l) (38%)$(li)1 $(l:black_rx/items/rx_core)RXコア$(/l) (8%)$(li)1 $(l:black_rx/items/robo_core)ロボライダーコア$(/l) (8%)$(li)1 $(l:black_rx/items/bio_core)バイオライダーコア$(/l) (8%)"
+		}
+	]
+}

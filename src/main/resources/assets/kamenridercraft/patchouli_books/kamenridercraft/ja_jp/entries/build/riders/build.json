@@ -1,0 +1,722 @@
+{
+	"name": "仮面ライダービルド",
+	"icon": "kamenridercraft:build_driver",
+	"category": "kamenridercraft:build/riders",
+	"sortnum": 0,
+	"pages": [
+        {
+            "type": "patchouli:entity",
+            "anchor": "rabbittank",
+            "entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:build_driver\",components:{custom_data:{slot_tex1:\"kamenridercraft:rabbit_full_bottle\",slot_tex2:\"kamenridercraft:tank_full_bottle\",slot_tex3:\"kamenridercraft:full_bottle\"}},Count:1b},{id:\"kamenridercraft:buildlegs\",Count:1b},{id:\"kamenridercraft:buildtroso\",Count:1b},{id:\"kamenridercraft:buildhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+            "name": "ラビットタンク",
+            "text": "$(l:build/items/fullbottles#rabbit_full_bottle)ラビットフルボトル$(/l)と$(l:build/items/fullbottles#tank_full_bottle)タンクフルボトル$(/l)を使用することで変身可能。"
+        },
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダービルド",
+			"text": "登場作品:$(li)仮面ライダービルド (2017年TV放送)$(br2)$(l:build/devices/build_driver#build_driver)ビルドドライバー(ビルド)$(/l)を装備することで変身可能。$(br2)ラビットフルボトルのステータス効果:$(li)移動速度上昇 II$(li)跳躍力上昇$(br2)タンクフルボトルのステータス効果:$(li)パンチ$(li)攻撃力上昇 IV (素手状態のみ)$(li)攻撃力上昇 II (武器装備時)"
+		},
+        {
+            "type": "patchouli:entity",
+            "anchor": "sparkling",
+            "entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:build_driver\",components:{custom_data:{slot_tex1:\"kamenridercraft:rabbit_full_bottle\",slot_tex2:\"kamenridercraft:tank_full_bottle\",slot_tex3:\"kamenridercraft:rabbittank_sparkling_full_bottle\"}},Count:1b},{id:\"kamenridercraft:buildlegs\",Count:1b},{id:\"kamenridercraft:buildtroso\",Count:1b},{id:\"kamenridercraft:buildhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+            "name": "ラビットタンクスパークリング",
+            "text": "$(l:build/items/fullbottles#rabbittank_sparkling_full_bottle)ラビットタンクスパークリングフルボトル$(/l)を使用することで変身可能。"
+        },
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダービルド",
+			"text": "登場作品:$(li)仮面ライダービルド (2017年TV放送)$(br2)$(l:build/devices/build_driver#build_driver)ビルドドライバー(ビルド)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)パンチ$(li)攻撃力上昇 IV (素手状態のみ)$(li)攻撃力上昇 II (武器装備時)$(li)移動速度上昇 II$(li)耐性 II$(li)跳躍力上昇 III"
+		},
+        {
+            "type": "patchouli:entity",
+            "anchor": "rabbittank_hazard",
+            "entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:build_driver\",components:{custom_data:{slot_tex1:\"kamenridercraft:rabbit_full_bottle\",slot_tex2:\"kamenridercraft:tank_full_bottle\",slot_tex3:\"kamenridercraft:hazard_trigger\"}},Count:1b},{id:\"kamenridercraft:buildlegs\",Count:1b},{id:\"kamenridercraft:buildtroso\",Count:1b},{id:\"kamenridercraft:buildhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+            "name": "ラビットタンクハザードフォーム",
+            "text": "$(l:build/riders/build#rabbittank)ラビットタンク$(/l)変身後に$(l:build/items/hazard_trigger)ハザードトリガー$(/l)を使用することで変身可能。"
+        },
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダービルド",
+			"text": "登場作品:$(li)仮面ライダービルド (2017年TV放送)$(br2)$(l:build/devices/build_driver#build_driver)ビルドドライバー(ビルド)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)パンチ$(li)攻撃力上昇 V$(li)移動速度上昇 III$(li)空腹 II$(li)耐性 II$(li)跳躍力上昇 III"
+		},
+        {
+            "type": "patchouli:entity",
+            "anchor": "smaphowolf_hazard",
+            "entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:build_driver\",components:{custom_data:{slot_tex1:\"kamenridercraft:wolf_full_bottle\",slot_tex2:\"kamenridercraft:smapho_full_bottle\",slot_tex3:\"kamenridercraft:hazard_trigger\"}},Count:1b},{id:\"kamenridercraft:buildlegs\",Count:1b},{id:\"kamenridercraft:buildtroso\",Count:1b},{id:\"kamenridercraft:buildhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+            "name": "スマホウルフハザードフォーム",
+            "text": "$(l:build/riders/build#smaphowolf)スマホウルフ$(/l)変身後に$(l:build/items/hazard_trigger)ハザードトリガー$(/l)を使用することで変身可能。"
+        },
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダービルド",
+			"text": "登場作品:$(li)仮面ライダービルド 〜ハザードレベルを上げる7つのベストマッチ〜 (2018年配信開始)$(br2)$(l:build/devices/build_driver#build_driver)ビルドドライバー(ビルド)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 III$(li)空腹 II$(li)耐性 II$(li)暗視$(li)跳躍力上昇 III$(li)攻撃力上昇 V"
+		},
+        {
+            "type": "patchouli:entity",
+            "anchor": "hawkgatling_hazard",
+            "entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:build_driver\",components:{custom_data:{slot_tex1:\"kamenridercraft:taka_full_bottle\",slot_tex2:\"kamenridercraft:gatling_full_bottle\",slot_tex3:\"kamenridercraft:hazard_trigger\"}},Count:1b},{id:\"kamenridercraft:buildlegs\",Count:1b},{id:\"kamenridercraft:buildtroso\",Count:1b},{id:\"kamenridercraft:buildhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+            "name": "ホークガトリングハザードフォーム",
+            "text": "$(l:build/riders/build#hawkgatling)ホークガトリング$(/l)変身後に$(l:build/items/hazard_trigger)ハザードトリガー$(/l)を使用することで変身可能。"
+        },
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダービルド",
+			"text": "登場作品:$(li)仮面ライダービルド (2017年TV放送)$(br2)$(l:build/devices/build_driver#build_driver)ビルドドライバー(ビルド)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 III$(li)空腹 II$(li)耐性 II$(li)暗視$(li)跳躍力上昇 III$(li)攻撃力上昇 V$(li)飛行"
+		},
+        {
+            "type": "patchouli:entity",
+            "anchor": "kaizokuressya_hazard",
+            "entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:build_driver\",components:{custom_data:{slot_tex1:\"kamenridercraft:kaizoku_full_bottle\",slot_tex2:\"kamenridercraft:densha_full_bottle\",slot_tex3:\"kamenridercraft:hazard_trigger\"}},Count:1b},{id:\"kamenridercraft:buildlegs\",Count:1b},{id:\"kamenridercraft:buildtroso\",Count:1b},{id:\"kamenridercraft:buildhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+            "name": "海賊レッシャーハザードフォーム",
+            "text": "$(l:build/riders/build#kaizokuressya)海賊レッシャー$(/l)変身後に$(l:build/items/hazard_trigger)ハザードトリガー$(/l)を使用することで変身可能。"
+        },
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダービルド",
+			"text": "登場作品:$(li)仮面ライダービルド (2017年TV放送)$(br2)$(l:build/devices/build_driver#build_driver)ビルドドライバー(ビルド)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 VI$(li)空腹 II$(li)耐性 II$(li)採掘速度上昇 IV$(li)跳躍力上昇 III$(li)攻撃力上昇 V"
+		},
+        {
+            "type": "patchouli:entity",
+            "anchor": "keydragon_hazard",
+            "entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:build_driver\",components:{custom_data:{slot_tex1:\"kamenridercraft:dragon_full_bottle_build\",slot_tex2:\"kamenridercraft:lock_full_bottle\",slot_tex3:\"kamenridercraft:hazard_trigger\"}},Count:1b},{id:\"kamenridercraft:buildlegs\",Count:1b},{id:\"kamenridercraft:buildtroso\",Count:1b},{id:\"kamenridercraft:buildhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+            "name": "キードラゴンハザードフォーム",
+            "text": "$(l:build/riders/build#keydragon)キードラゴン$(/l)変身後に$(l:build/items/hazard_trigger)ハザードトリガー$(/l)を使用することで変身可能。"
+        },
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダービルド",
+			"text": "登場作品:$(li)仮面ライダービルド (2017年TV放送)$(br2)$(l:build/devices/build_driver#build_driver)ビルドドライバー(ビルド)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 III$(li)空腹 II$(li)空腹$(li)耐性 II$(li)採掘速度上昇 IV$(li)跳躍力上昇 III$(li)攻撃力上昇 V"
+		},
+        {
+            "type": "patchouli:entity",
+            "anchor": "rabbitrabbit",
+            "entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:build_driver\",components:{custom_data:{slot_tex1:\"kamenridercraft:rabbit_full_bottle\",slot_tex2:\"kamenridercraft:tank_full_bottle\",slot_tex3:\"kamenridercraft:fullfull_rabbit_tank_bottle\"}},Count:1b},{id:\"kamenridercraft:buildlegs\",Count:1b},{id:\"kamenridercraft:buildtroso\",Count:1b},{id:\"kamenridercraft:buildhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+            "name": "ラビットラビットフォーム",
+            "text": "$(l:build/items/hazard_trigger)ハザードトリガー$(/l)を所持した状態で$(l:build/items/fullbottles#fullfull_rabbit_tank_bottle)フルフルラビットタンクボトル$(/l)を使用することで変身可能。"
+        },
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダービルド",
+			"text": "登場作品:$(li)仮面ライダービルド (2017年TV放送)$(br2)$(l:build/devices/build_driver#build_driver)ビルドドライバー(ビルド)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)パンチ$(li)攻撃力上昇 IV (素手状態のみ)$(li)攻撃力上昇 III (武器装備時)$(li)移動速度上昇 IV$(li)耐性 II$(li)再生能力 II$(li)跳躍力上昇 IV$(li)攻撃力上昇 III"
+		},
+        {
+            "type": "patchouli:entity",
+            "anchor": "tanktank",
+            "entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:build_driver\",components:{custom_data:{slot_tex1:\"kamenridercraft:rabbit_full_bottle\",slot_tex2:\"kamenridercraft:tank_full_bottle\",slot_tex3:\"kamenridercraft:fullfull_tank_bottle\"}},Count:1b},{id:\"kamenridercraft:buildlegs\",Count:1b},{id:\"kamenridercraft:buildtroso\",Count:1b},{id:\"kamenridercraft:buildhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+            "name": "タンクタンクフォーム",
+            "text": "$(l:build/items/hazard_trigger)ハザードトリガー$(/l)を所持した状態で$(l:build/items/fullbottles#fullfull_rabbit_tank_bottle)フルフルラビットタンクボトル$(/l)を使用することで変身可能。"
+        },
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダービルド",
+			"text": "登場作品:$(li)仮面ライダービルド (2017年TV放送)$(br2)$(l:build/devices/build_driver#build_driver)ビルドドライバー(ビルド)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)パンチ$(li)攻撃力上昇 V$(li)移動速度上昇 II$(li)耐性 IV$(li)再生能力$(li)跳躍力上昇"
+		},
+        {
+            "type": "patchouli:entity",
+            "anchor": "genius",
+            "entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:build_driver\",components:{custom_data:{slot_tex1:\"kamenridercraft:rabbit_full_bottle\",slot_tex2:\"kamenridercraft:tank_full_bottle\",slot_tex3:\"kamenridercraft:genius_full_bottle\"}},Count:1b},{id:\"kamenridercraft:buildlegs\",Count:1b},{id:\"kamenridercraft:buildtroso\",Count:1b},{id:\"kamenridercraft:buildhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+            "name": "ジーニアスフォーム",
+            "text": "$(l:build/items/fullbottles#genius_full_bottle)Genius Fullbottle$(/l)を使用することで変身可能。"
+        },
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダービルド",
+			"text": "登場作品:$(li)仮面ライダービルド (2017年TV放送)$(br2)$(l:build/devices/build_driver#build_driver)ビルドドライバー(ビルド)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)パンチ$(li)攻撃力上昇 IV$(li)移動速度上昇 IV$(li)耐性 IV$(li)水中呼吸$(li)暗視$(li)再生能力 II$(li)採掘速度上昇 IV$(li)満腹度回復$(li)跳躍力上昇 V$(li)火炎耐性$(li)飛行"
+		},
+        {
+            "type": "patchouli:entity",
+            "anchor": "rabbitdragon",
+            "entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:build_driver\",components:{custom_data:{slot_tex1:\"kamenridercraft:gold_rabbit_full_bottle\",slot_tex2:\"kamenridercraft:silver_dragon_full_bottle\",slot_tex3:\"kamenridercraft:full_bottle\"}},Count:1b},{id:\"kamenridercraft:buildlegs\",Count:1b},{id:\"kamenridercraft:buildtroso\",Count:1b},{id:\"kamenridercraft:buildhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+            "name": "ラビットドラゴンフォーム",
+            "text": "$(l:build/items/fullbottles#gold_rabbit_full_bottle)ゴールドラビットフルボトル$(/l)と$(l:build/items/fullbottles#silver_dragon_full_bottle)シルバードラゴンフルボトル$(/l)を使用することで変身可能。"
+        },
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダービルド",
+			"text": "登場作品:$(li)仮面ライダービルド (2017年TV放送)$(br2)$(l:build/devices/build_driver#build_driver)ビルドドライバー(ビルド)$(/l)を装備することで変身可能。$(br2)ゴールドラビットフルボトルのステータス効果:$(li)跳躍力上昇 IV$(br2)シルバードラゴンフルボトルのステータス効果:$(li)攻撃力上昇 IV$(li)採掘速度上昇 IV"
+		},
+        {
+            "type": "patchouli:entity",
+            "anchor": "cross_zbuild",
+            "entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:build_driver\",components:{custom_data:{slot_tex1:\"kamenridercraft:rabbit_full_bottle\",slot_tex2:\"kamenridercraft:tank_full_bottle\",slot_tex3:\"kamenridercraft:cross_z_build_can\"}},Count:1b},{id:\"kamenridercraft:buildlegs\",Count:1b},{id:\"kamenridercraft:buildtroso\",Count:1b},{id:\"kamenridercraft:buildhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+            "name": "クローズビルドフォーム",
+            "text": "$(l:build/items/cross_z_build_can)クローズビルド缶$(/l)を使用することで変身可能。"
+        },
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダービルド",
+			"text": "登場作品:$(li)劇場版 仮面ライダービルド Be The One (2018年劇場公開)$(br2)$(l:build/devices/build_driver#build_driver)ビルドドライバー(ビルド)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)パンチ$(li)攻撃力上昇 V$(li)移動速度上昇 V$(li)耐性 III$(li)水中呼吸$(li)暗視$(li)再生能力 III$(li)採掘速度上昇 IV$(li)満腹度回復 II$(li)跳躍力上昇 VI$(li)火炎耐性$(li)飛行"
+		},
+        {
+            "type": "patchouli:entity",
+            "anchor": "gorillamond",
+            "entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:build_driver\",components:{custom_data:{slot_tex1:\"kamenridercraft:gorilla_full_bottle\",slot_tex2:\"kamenridercraft:diamond_full_bottle\",slot_tex3:\"kamenridercraft:full_bottle\"}},Count:1b},{id:\"kamenridercraft:buildlegs\",Count:1b},{id:\"kamenridercraft:buildtroso\",Count:1b},{id:\"kamenridercraft:buildhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+            "name": "ゴリラモンドフォーム",
+            "text": "$(l:build/items/fullbottles#gorilla_full_bottle)ゴリラフルボトル$(/l)と$(l:build/items/fullbottles#diamond_full_bottle)ダイヤモンドフルボトル$(/l)を使用することで変身可能。"
+        },
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダービルド",
+			"text": "登場作品:$(li)仮面ライダービルド (2017年TV放送)$(br2)$(l:build/devices/build_driver#build_driver)ビルドドライバー(ビルド)$(/l)を装備することで変身可能。$(br2)ゴリラフルボトルのステータス効果:$(li)パンチ VI$(li)攻撃力上昇 IX (素手状態のみ)$(li)攻撃力上昇 II (武器装備時)$(br2)ダイヤモンドフルボトルのステータス効果:$(li)耐性 II"
+		},
+        {
+            "type": "patchouli:entity",
+            "anchor": "hawkgatling",
+            "entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:build_driver\",components:{custom_data:{slot_tex1:\"kamenridercraft:taka_full_bottle\",slot_tex2:\"kamenridercraft:gatling_full_bottle\",slot_tex3:\"kamenridercraft:full_bottle\"}},Count:1b},{id:\"kamenridercraft:buildlegs\",Count:1b},{id:\"kamenridercraft:buildtroso\",Count:1b},{id:\"kamenridercraft:buildhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+            "name": "ホークガトリングフォーム",
+            "text": "$(l:build/items/fullbottles#taka_full_bottle)タカフルボトル$(/l)と$(l:build/items/fullbottles#gatling_full_bottle)ガトリングフォーム$(/l)を使用することで変身可能。"
+        },
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダービルド",
+			"text": "登場作品:$(li)仮面ライダービルド (2017年TV放送)$(br2)$(l:build/devices/build_driver#build_driver)ビルドドライバー(ビルド)$(/l)を装備することで変身可能。$(br2)タカフルボトルのステータス効果:$(li)跳躍力上昇 III$(li)移動速度上昇 III$(li)暗視$(li)飛行$(br2)ガトリングフルボトルのステータス効果:$(li)攻撃力上昇 II"
+		},
+        {
+            "type": "patchouli:entity",
+            "anchor": "ninnincomic",
+            "entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:build_driver\",components:{custom_data:{slot_tex1:\"kamenridercraft:ninja_full_bottle\",slot_tex2:\"kamenridercraft:comic_full_bottle\",slot_tex3:\"kamenridercraft:full_bottle\"}},Count:1b},{id:\"kamenridercraft:buildlegs\",Count:1b},{id:\"kamenridercraft:buildtroso\",Count:1b},{id:\"kamenridercraft:buildhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+            "name": "ニンニンコミックフォーム",
+            "text": "$(l:build/items/fullbottles#ninja_full_bottle)忍者フルボトル$(/l)と$(l:build/items/fullbottles#comic_full_bottle)コミックフルボトル$(/l)を使用することで変身可能。"
+        },
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダービルド",
+			"text": "登場作品:$(li)仮面ライダービルド (2017年TV放送)$(br2)$(l:build/devices/build_driver#build_driver)ビルドドライバー(ビルド)$(/l)を装備することで変身可能。$(br2)忍者フルボトルのステータス効果:$(li)ステルス II$(li)移動速度上昇 IV$(br2)コミックフルボトルのステータス効果:$(li)跳躍力上昇 III"
+		},
+        {
+            "type": "patchouli:entity",
+            "anchor": "rocketpanda",
+            "entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:build_driver\",components:{custom_data:{slot_tex1:\"kamenridercraft:panda_full_bottle\",slot_tex2:\"kamenridercraft:rocket_full_bottle\",slot_tex3:\"kamenridercraft:full_bottle\"}},Count:1b},{id:\"kamenridercraft:buildlegs\",Count:1b},{id:\"kamenridercraft:buildtroso\",Count:1b},{id:\"kamenridercraft:buildhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+            "name": "ロケットパンダフォーム",
+            "text": "$(l:build/items/fullbottles#panda_full_bottle)パンダフルボトル$(/l)と$(l:build/items/fullbottles#rocket_full_bottle)ロケットフルボトル$(/l)を使用することで変身可能。"
+        },
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダービルド",
+			"text": "登場作品:$(li)仮面ライダービルド (2017年TV放送)$(br2)$(l:build/devices/build_driver#build_driver)ビルドドライバー(ビルド)$(/l)を装備することで変身可能。$(br2)パンダフルボトルのステータス効果:$(li)攻撃力上昇$(li)採掘速度上昇 II$(br2)ロケットフルボトルのステータス効果:$(li)ブースト"
+		},
+        {
+            "type": "patchouli:entity",
+            "anchor": "firehedgehog",
+            "entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:build_driver\",components:{custom_data:{slot_tex1:\"kamenridercraft:harinezumi_full_bottle\",slot_tex2:\"kamenridercraft:shoubousha_full_bottle\",slot_tex3:\"kamenridercraft:full_bottle\"}},Count:1b},{id:\"kamenridercraft:buildlegs\",Count:1b},{id:\"kamenridercraft:buildtroso\",Count:1b},{id:\"kamenridercraft:buildhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+            "name": "ファイヤーヘッジホッグフォーム",
+            "text": "$(l:build/items/fullbottles#harinezumi_full_bottle)ハリネズミフルボトル$(/l)と$(l:build/items/fullbottles#shoubousha_full_bottle)消防車フルボトル$(/l)を使用することで変身可能。"
+        },
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダービルド",
+			"text": "登場作品:$(li)仮面ライダービルド (2017年TV放送)$(br2)$(l:build/devices/build_driver#build_driver)ビルドドライバー(ビルド)$(/l)を装備することで変身可能。$(br2)ハリネズミフルボトルのステータス効果:$(li)攻撃力上昇 II$(li)採掘速度上昇 II$(br2)消防車フルボトルのステータス効果:$(li)火炎耐性"
+		},
+        {
+            "type": "patchouli:entity",
+            "anchor": "lioncleaner",
+            "entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:build_driver\",components:{custom_data:{slot_tex1:\"kamenridercraft:lion_full_bottle\",slot_tex2:\"kamenridercraft:soujiki_full_bottle\",slot_tex3:\"kamenridercraft:full_bottle\"}},Count:1b},{id:\"kamenridercraft:buildlegs\",Count:1b},{id:\"kamenridercraft:buildtroso\",Count:1b},{id:\"kamenridercraft:buildhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+            "name": "ライオンクリーナーフォーム",
+            "text": "$(l:build/items/fullbottles#lion_full_bottle)ライオンフルボトル$(/l)と$(l:build/items/fullbottles#soujiki_full_bottle)掃除機フルボトル$(/l)を使用することで変身可能。"
+        },
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダービルド",
+			"text": "登場作品:$(li)仮面ライダービルド (2017年TV放送)$(br2)$(l:build/devices/build_driver#build_driver)ビルドドライバー(ビルド)$(/l)を装備することで変身可能。$(br2)ライオンフルボトルのステータス効果:$(li)攻撃力上昇 IV$(li)採掘速度上昇 II$(li)暗視$(br2)掃除機フルボトルのステータス効果:$(li)火炎耐性"
+		},
+        {
+            "type": "patchouli:entity",
+            "anchor": "keydragon",
+            "entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:build_driver\",components:{custom_data:{slot_tex1:\"kamenridercraft:dragon_full_bottle_build\",slot_tex2:\"kamenridercraft:lock_full_bottle\",slot_tex3:\"kamenridercraft:full_bottle\"}},Count:1b},{id:\"kamenridercraft:buildlegs\",Count:1b},{id:\"kamenridercraft:buildtroso\",Count:1b},{id:\"kamenridercraft:buildhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+            "name": "キードラゴンフォーム",
+            "text": "$(l:build/items/fullbottles#dragon_full_bottle)ドラゴンフルボトル$(/l)と$(l:build/items/fullbottles#lock_full_bottle)ロックフルボトル$(/l)を使用することで変身可能。"
+        },
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダービルド",
+			"text": "登場作品:$(li)仮面ライダービルド (2017年TV放送)$(br2)$(l:build/devices/build_driver#build_driver)ビルドドライバー(ビルド)$(/l)を装備することで変身可能。$(br2)ドラゴンフルボトルのステータス効果:$(li)攻撃力上昇 IV$(li)採掘速度上昇 IV$(li)衰弱$(li)移動速度上昇 III"
+		},
+        {
+            "type": "patchouli:entity",
+            "anchor": "kaizokuressya",
+            "entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:build_driver\",components:{custom_data:{slot_tex1:\"kamenridercraft:kaizoku_full_bottle\",slot_tex2:\"kamenridercraft:densha_full_bottle\",slot_tex3:\"kamenridercraft:full_bottle\"}},Count:1b},{id:\"kamenridercraft:buildlegs\",Count:1b},{id:\"kamenridercraft:buildtroso\",Count:1b},{id:\"kamenridercraft:buildhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+            "name": "海賊レッシャーフォーム",
+            "text": "$(l:build/items/fullbottles#kaizoku_full_bottle)海賊フルボトル$(/l)と$(l:build/items/fullbottles#densha_full_bottle)電車フルボトル$(/l)を使用することで変身可能。"
+        },
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダービルド",
+			"text": "登場作品:$(li)仮面ライダービルド (2017年TV放送)$(br2)$(l:build/devices/build_driver#build_driver)ビルドドライバー(ビルド)$(/l)を装備することで変身可能。$(br2)海賊フルボトルのステータス効果:$(li)攻撃力上昇 II$(li)採掘速度上昇 IV$(li)移動速度上昇 VI$(br2)電車フルボトルのステータス効果:$(li)移動速度上昇 IV"
+		},
+        {
+            "type": "patchouli:entity",
+            "anchor": "octopuslight",
+            "entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:build_driver\",components:{custom_data:{slot_tex1:\"kamenridercraft:octopus_full_bottle\",slot_tex2:\"kamenridercraft:light_full_bottle\",slot_tex3:\"kamenridercraft:full_bottle\"}},Count:1b},{id:\"kamenridercraft:buildlegs\",Count:1b},{id:\"kamenridercraft:buildtroso\",Count:1b},{id:\"kamenridercraft:buildhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+            "name": "オクトパスライトフォーム",
+            "text": "$(l:build/items/fullbottles#octopus_full_bottle)オクトパスフルボトル$(/l)と$(l:build/items/fullbottles#light_full_bottle)ライトフルボトル$(/l)を使用することで変身可能。"
+        },
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダービルド",
+			"text": "登場作品:$(li)仮面ライダービルド (2017年TV放送)$(br2)$(l:build/devices/build_driver#build_driver)ビルドドライバー(ビルド)$(/l)を装備することで変身可能。$(br2)オクトパスフルボトルのステータス効果:$(li)水中呼吸$(li)移動速度上昇 II$(br2)ライトフルボトルのステータス効果:$(li)暗視"
+		},
+        {
+            "type": "patchouli:entity",
+            "anchor": "phoenixrobo",
+            "entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:build_driver\",components:{custom_data:{slot_tex1:\"kamenridercraft:phoenix_full_bottle\",slot_tex2:\"kamenridercraft:robot_full_bottle\",slot_tex3:\"kamenridercraft:full_bottle\"}},Count:1b},{id:\"kamenridercraft:buildlegs\",Count:1b},{id:\"kamenridercraft:buildtroso\",Count:1b},{id:\"kamenridercraft:buildhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+            "name": "フェニックスロボフォーム",
+            "text": "$(l:build/items/fullbottles#phoenix_full_bottle)フェニックスフルボトル$(/l)と$(l:build/items/fullbottles#robot_full_bottle)ロボットフルボトル$(/l)を使用することで変身可能。"
+        },
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダービルド",
+			"text": "登場作品:$(li)仮面ライダービルド (2017年TV放送)$(br2)$(l:build/devices/build_driver#build_driver)ビルドドライバー(ビルド)$(/l)を装備することで変身可能。$(br2)フェニックスフルボトルのステータス効果:$(li)火炎耐性$(li)攻撃力上昇 II$(li)耐性 II$(br2)ロボットフルボトルのステータス効果:$(li)パンチ III$(li)攻撃力上昇 VI (素手状態のみ)"
+		},
+        {
+            "type": "patchouli:entity",
+            "anchor": "smaphowolf",
+            "entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:build_driver\",components:{custom_data:{slot_tex1:\"kamenridercraft:wolf_full_bottle\",slot_tex2:\"kamenridercraft:smapho_full_bottle\",slot_tex3:\"kamenridercraft:full_bottle\"}},Count:1b},{id:\"kamenridercraft:buildlegs\",Count:1b},{id:\"kamenridercraft:buildtroso\",Count:1b},{id:\"kamenridercraft:buildhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+            "name": "スマホウルフフォーム",
+            "text": "$(l:build/items/fullbottles#wolf_full_bottle)ウルフフルボトル$(/l)と$(l:build/items/fullbottles#smapho_full_bottle)スマホフルボトル$(/l)を使用することで変身可能。"
+        },
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダービルド",
+			"text": "登場作品:$(li)仮面ライダービルド (2017年TV放送)$(br2)$(l:build/devices/build_driver#build_driver)ビルドドライバー(ビルド)$(/l)を装備することで変身可能。$(br2)ウルフフルボトルのステータス効果:$(li)移動速度上昇 III$(li)暗視$(br2)スマホフルボトルのステータス効果:$(li)耐性 II"
+		},
+        {
+            "type": "patchouli:entity",
+            "anchor": "uniraser",
+            "entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:build_driver\",components:{custom_data:{slot_tex1:\"kamenridercraft:unicorn_full_bottle\",slot_tex2:\"kamenridercraft:keshigomu_full_bottle\",slot_tex3:\"kamenridercraft:full_bottle\"}},Count:1b},{id:\"kamenridercraft:buildlegs\",Count:1b},{id:\"kamenridercraft:buildtroso\",Count:1b},{id:\"kamenridercraft:buildhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+            "name": "ユニレイサーフォーム",
+            "text": "$(l:build/items/fullbottles#unicorn_full_bottle)ユニコーンフルボトル$(/l)と$(l:build/items/fullbottles#keshigomu_full_bottle)消しゴムフルボトル$(/l)を使用することで変身可能。"
+        },
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダービルド",
+			"text": "登場作品:$(li)仮面ライダーバトル ガンバライジング (2013年アーケード初登場)$(br2)$(l:build/devices/build_driver#build_driver)ビルドドライバー(ビルド)$(/l)を装備することで変身可能。$(br2)ユニコーンフルボトルのステータス効果:$(li)攻撃力上昇 III$(li)移動速度上昇 IV$(li)採掘速度上昇 IV$(li)跳躍力上昇 III$(br2)消しゴムフルボトルのステータス効果:$(li)採掘速度上昇 II"
+		},
+        {
+            "type": "patchouli:entity",
+            "anchor": "rosecopter",
+            "entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:build_driver\",components:{custom_data:{slot_tex1:\"kamenridercraft:rose_full_bottle\",slot_tex2:\"kamenridercraft:helicopter_full_bottle\",slot_tex3:\"kamenridercraft:full_bottle\"}},Count:1b},{id:\"kamenridercraft:buildlegs\",Count:1b},{id:\"kamenridercraft:buildtroso\",Count:1b},{id:\"kamenridercraft:buildhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+            "name": "ローズコプターフォーム",
+            "text": "$(l:build/items/fullbottles#rose_full_bottle)ローズフルボトル$(/l)と$(l:build/items/fullbottles#helicopter_full_bottle)ヘリコプターフルボトル$(/l)を使用することで変身可能。"
+        },
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダービルド",
+			"text": "登場作品:$(li)仮面ライダービルド (2017年TV放送)$(br2)$(l:build/devices/build_driver#build_driver)ビルドドライバー(ビルド)$(/l)を装備することで変身可能。$(br2)ローズフルボトルのステータス効果:$(li)攻撃力上昇 III$(li)移動速度上昇 III$(br2)ヘリコプターフルボトルのステータス効果:$(li)移動速度上昇 II$(li)飛行"
+		},
+        {
+            "type": "patchouli:entity",
+            "anchor": "turtlewatch",
+            "entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:build_driver\",components:{custom_data:{slot_tex1:\"kamenridercraft:turtle_full_bottle\",slot_tex2:\"kamenridercraft:watch_full_bottle\",slot_tex3:\"kamenridercraft:full_bottle\"}},Count:1b},{id:\"kamenridercraft:buildlegs\",Count:1b},{id:\"kamenridercraft:buildtroso\",Count:1b},{id:\"kamenridercraft:buildhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+            "name": "タートルウォッチフォーム",
+            "text": "$(l:build/items/fullbottles#turtle_full_bottle)タートルフルボトル$(/l)と$(l:build/items/fullbottles#watch_full_bottle)ウォッチフルボトル$(/l)を使用することで変身可能。"
+        },
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダービルド",
+			"text": "登場作品:$(li)仮面ライダーバトル ガンバライジング (2013年アーケード初登場)$(br2)$(l:build/devices/build_driver#build_driver)ビルドドライバー(ビルド)$(/l)を装備することで変身可能。$(br2)タートルフルボトルのステータス効果:$(li)攻撃力上昇 IV$(li)水中呼吸$(li)移動速度低下 II$(br2)ウォッチフルボトルのステータス効果:$(li)採掘速度上昇 IV"
+		},
+        {
+            "type": "patchouli:entity",
+            "anchor": "kumatv",
+            "entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:build_driver\",components:{custom_data:{slot_tex1:\"kamenridercraft:kuma_full_bottle\",slot_tex2:\"kamenridercraft:televi_full_bottle\",slot_tex3:\"kamenridercraft:full_bottle\"}},Count:1b},{id:\"kamenridercraft:buildlegs\",Count:1b},{id:\"kamenridercraft:buildtroso\",Count:1b},{id:\"kamenridercraft:buildhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+            "name": "クマテレビフォーム",
+            "text": "$(l:build/items/fullbottles#kuma_full_bottle)クマフルボトル$(/l)と$(l:build/items/fullbottles#televi_full_bottle)テレビフルボトル$(/l)を使用することで変身可能。"
+        },
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダービルド",
+			"text": "登場作品:$(li)仮面ライダービルド 誕生！クマテレビ！！ VS仮面ライダーグリス (2017年OV発売)$(br2)$(l:build/devices/build_driver#build_driver)ビルドドライバー(ビルド)$(/l)を装備することで変身可能。$(br2)クマフルボトルのステータス効果:$(li)採掘速度上昇 III$(li)攻撃力上昇 III$(br2)テレビフルボトルのステータス効果:$(li)暗視"
+		},
+        {
+            "type": "patchouli:entity",
+            "anchor": "beetlecamera",
+            "entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:build_driver\",components:{custom_data:{slot_tex1:\"kamenridercraft:kabutomushi_full_bottle\",slot_tex2:\"kamenridercraft:camera_full_bottle\",slot_tex3:\"kamenridercraft:full_bottle\"}},Count:1b},{id:\"kamenridercraft:buildlegs\",Count:1b},{id:\"kamenridercraft:buildtroso\",Count:1b},{id:\"kamenridercraft:buildhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+            "name": "ビートルカメラフォーム",
+            "text": "$(l:build/items/fullbottles#kabutomushi_full_bottle)カブトムシフルボトル$(/l)と$(l:build/items/fullbottles#camera_full_bottle)カメラフルボトル$(/l)を使用することで変身可能。"
+        },
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダービルド",
+			"text": "登場作品:$(li)仮面ライダーバトル ガンバライジング (2013年アーケード初登場)$(br2)$(l:build/devices/build_driver#build_driver)ビルドドライバー(ビルド)$(/l)を装備することで変身可能。$(br2)カブトムシフルボトルのステータス効果:$(li)攻撃力上昇 III$(li)耐性 II$(br2)カメラフルボトルのステータス効果:$(li)暗視"
+		},
+        {
+            "type": "patchouli:entity",
+            "anchor": "spidercooler",
+            "entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:build_driver\",components:{custom_data:{slot_tex1:\"kamenridercraft:spider_full_bottle\",slot_tex2:\"kamenridercraft:reizouko_full_bottle\",slot_tex3:\"kamenridercraft:full_bottle\"}},Count:1b},{id:\"kamenridercraft:buildlegs\",Count:1b},{id:\"kamenridercraft:buildtroso\",Count:1b},{id:\"kamenridercraft:buildhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+            "name": "スパイダークーラーフォーム",
+            "text": "$(l:build/items/fullbottles#spider_full_bottle)スパイダーフルボトル$(/l)と$(l:build/items/fullbottles#reizouko_full_bottle)冷蔵庫フルボトル$(/l)を使用することで変身可能。"
+        },
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダービルド",
+			"text": "登場作品:$(li)DXパンドラパネルブルー (2018年玩具収録)$(li)DXパンドラパネルレッド (2018年玩具収録)$(br2)$(l:build/devices/build_driver#build_driver)ビルドドライバー(ビルド)$(/l)を装備することで変身可能。$(br2)スパイダーフルボトルのステータス効果:$(li)跳躍力上昇 II$(li)採掘速度上昇 II$(br2)冷蔵庫フルボトルのステータス効果:$(li)耐性 II"
+		},
+        {
+            "type": "patchouli:entity",
+            "anchor": "dogmic",
+            "entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:build_driver\",components:{custom_data:{slot_tex1:\"kamenridercraft:dog_full_bottle\",slot_tex2:\"kamenridercraft:mic_full_bottle\",slot_tex3:\"kamenridercraft:full_bottle\"}},Count:1b},{id:\"kamenridercraft:buildlegs\",Count:1b},{id:\"kamenridercraft:buildtroso\",Count:1b},{id:\"kamenridercraft:buildhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+            "name": "ドッグマイクフォーム",
+            "text": "$(l:build/items/fullbottles#dog_full_bottle)ドッグフルボトル$(/l)と$(l:build/items/fullbottles#mic_full_bottle)マイクフルボトル$(/l)を使用することで変身可能。"
+        },
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダービルド",
+			"text": "登場作品:$(li)仮面ライダーバトル ガンバライジング (2013年アーケード初登場)$(br2)$(l:build/devices/build_driver#build_driver)ビルドドライバー(ビルド)$(/l)を装備することで変身可能。$(br2)ドッグフルボトルのステータス効果:$(li)移動速度上昇 III$(li)採掘速度上昇 IV$(li)攻撃力上昇 II$(br2)マイクフルボトルのステータス効果:$(li)パンチ II$(li)攻撃力上昇 V (素手状態のみ)"
+		},
+        {
+            "type": "patchouli:entity",
+            "anchor": "merrychristmas",
+            "entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:build_driver\",components:{custom_data:{slot_tex1:\"kamenridercraft:santa_claus_full_bottle\",slot_tex2:\"kamenridercraft:cake_full_bottle\",slot_tex3:\"kamenridercraft:full_bottle\"}},Count:1b},{id:\"kamenridercraft:buildlegs\",Count:1b},{id:\"kamenridercraft:buildtroso\",Count:1b},{id:\"kamenridercraft:buildhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+            "name": "メリークリスマスフォーム",
+            "text": "$(l:build/items/fullbottles#santa_claus_full_bottle)サンタクロースフルボトル$(/l)と$(l:build/items/fullbottles#cake_full_bottle)ケーキフルボトル$(/l)を使用することで変身可能。"
+        },
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダービルド",
+			"text": "登場作品:$(li)仮面ライダーバトル ガンバライジング (2013年アーケード初登場)$(br2)$(l:build/devices/build_driver#build_driver)ビルドドライバー(ビルド)$(/l)を装備することで変身可能。$(br2)サンタクロースフルボトルのステータス効果:$(li)跳躍力上昇 III$(li)移動速度上昇 III$(br2)ケーキフルボトルのステータス効果:$(li)満腹度回復 II"
+		},
+        {
+            "type": "patchouli:entity",
+            "anchor": "toraufo",
+            "entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:build_driver\",components:{custom_data:{slot_tex1:\"kamenridercraft:tora_full_bottle\",slot_tex2:\"kamenridercraft:ufo_full_bottle\",slot_tex3:\"kamenridercraft:full_bottle\"}},Count:1b},{id:\"kamenridercraft:buildlegs\",Count:1b},{id:\"kamenridercraft:buildtroso\",Count:1b},{id:\"kamenridercraft:buildhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+            "name": "トラユーフォーフォーム",
+            "text": "$(l:build/items/fullbottles#tora_full_bottle)トラフルボトル$(/l)と$(l:build/items/fullbottles#ufo_full_bottle)UFOフルボトル$(/l)を使用することで変身可能。"
+        },
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダービルド",
+			"text": "登場作品:$(li)仮面ライダービルド (2017年TV放送)$(br2)$(l:build/devices/build_driver#build_driver)ビルドドライバー(ビルド)$(/l)を装備することで変身可能。$(br2)トラフルボトルのステータス効果:$(li)移動速度上昇 IV$(li)攻撃力上昇 III$(br2)UFOフルボトルのステータス効果:$(li)跳躍力上昇 III"
+		},
+        {
+            "type": "patchouli:entity",
+            "anchor": "kujirajet",
+            "entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:build_driver\",components:{custom_data:{slot_tex1:\"kamenridercraft:kujira_full_bottle\",slot_tex2:\"kamenridercraft:jet_full_bottle\",slot_tex3:\"kamenridercraft:full_bottle\"}},Count:1b},{id:\"kamenridercraft:buildlegs\",Count:1b},{id:\"kamenridercraft:buildtroso\",Count:1b},{id:\"kamenridercraft:buildhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+            "name": "クジラジェットフォーム",
+            "text": "$(l:build/items/fullbottles#kujira_full_bottle)クジラフルボトル$(/l)と$(l:build/items/fullbottles#jet_full_bottle)ジェットフルボトル$(/l)を使用することで変身可能。"
+        },
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダービルド",
+			"text": "登場作品:$(li)仮面ライダービルド (2017年TV放送)$(br2)$(l:build/devices/build_driver#build_driver)ビルドドライバー(ビルド)$(/l)を装備することで変身可能。$(br2)クジラフルボトルのステータス効果:$(li)水中呼吸$(li)イルカの好意$(br2)ジェットフルボトルのステータス効果:$(li)飛行"
+		},
+        {
+            "type": "patchouli:entity",
+            "anchor": "shikamid",
+            "entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:build_driver\",components:{custom_data:{slot_tex1:\"kamenridercraft:shika_full_bottle\",slot_tex2:\"kamenridercraft:pyramid_full_bottle\",slot_tex3:\"kamenridercraft:full_bottle\"}},Count:1b},{id:\"kamenridercraft:buildlegs\",Count:1b},{id:\"kamenridercraft:buildtroso\",Count:1b},{id:\"kamenridercraft:buildhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+            "name": "シカミッドフォーム",
+            "text": "$(l:build/items/fullbottles#shika_full_bottle)シカフルボトル$(/l)と$(l:build/items/fullbottles#pyramid_full_bottle)ピラミッドフルボトル$(/l)を使用することで変身可能。"
+        },
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダービルド",
+			"text": "登場作品:$(li)仮面ライダーバトル ガンバライジング (2013年アーケード初登場)$(br2)$(l:build/devices/build_driver#build_driver)ビルドドライバー(ビルド)$(/l)を装備することで変身可能。$(br2)シカフルボトルのステータス効果:$(li)移動速度上昇 III$(li)跳躍力上昇 II$(br2)ピラミッドフルボトルのステータス効果:$(li)耐性 II"
+		},
+        {
+            "type": "patchouli:entity",
+            "anchor": "kirincyclone",
+            "entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:build_driver\",components:{custom_data:{slot_tex1:\"kamenridercraft:kirin_full_bottle\",slot_tex2:\"kamenridercraft:senpuuki_full_bottle\",slot_tex3:\"kamenridercraft:full_bottle\"}},Count:1b},{id:\"kamenridercraft:buildlegs\",Count:1b},{id:\"kamenridercraft:buildtroso\",Count:1b},{id:\"kamenridercraft:buildhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+            "name": "キリンサイクロンフォーム",
+            "text": "$(l:build/items/fullbottles#kirin_full_bottle)キリンフルボトル$(/l)と$(l:build/items/fullbottles#senpuuki_full_bottle)扇風機フルボトル$(/l)を使用することで変身可能。"
+        },
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダービルド",
+			"text": "登場作品:$(li)仮面ライダービルド (2017年TV放送)$(br2)$(l:build/devices/build_driver#build_driver)ビルドドライバー(ビルド)$(/l)を装備することで変身可能。$(br2)キリンフルボトルのステータス効果:$(li)攻撃力上昇 III$(br2)扇風機フルボトルのステータス効果:$(li)移動速度上昇 III$(li)跳躍力上昇 III"
+		},
+        {
+            "type": "patchouli:entity",
+            "anchor": "penguinskater",
+            "entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:build_driver\",components:{custom_data:{slot_tex1:\"kamenridercraft:penguin_full_bottle\",slot_tex2:\"kamenridercraft:skebo_full_bottle\",slot_tex3:\"kamenridercraft:full_bottle\"}},Count:1b},{id:\"kamenridercraft:buildlegs\",Count:1b},{id:\"kamenridercraft:buildtroso\",Count:1b},{id:\"kamenridercraft:buildhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+            "name": "ペンギンスケーターフォーム",
+            "text": "$(l:build/items/fullbottles#penguin_full_bottle)ペンギンフルボトル$(/l)と$(l:build/items/fullbottles#skebo_full_bottle)スケボーフルボトル$(/l)を使用することで変身可能。"
+        },
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダービルド",
+			"text": "登場作品:$(li)仮面ライダーバトル ガンバライジング (2013年アーケード初登場)$(br2)$(l:build/devices/build_driver#build_driver)ビルドドライバー(ビルド)$(/l)を装備することで変身可能。$(br2)ペンギンフルボトルのステータス効果:$(li)水中呼吸$(li)イルカの好意$(br2)スケボーフルボトルのステータス効果:$(li)移動速度上昇 III"
+		},
+        {
+            "type": "patchouli:entity",
+            "anchor": "samebike",
+            "entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:build_driver\",components:{custom_data:{slot_tex1:\"kamenridercraft:same_full_bottle\",slot_tex2:\"kamenridercraft:bike_full_bottle\",slot_tex3:\"kamenridercraft:full_bottle\"}},Count:1b},{id:\"kamenridercraft:buildlegs\",Count:1b},{id:\"kamenridercraft:buildtroso\",Count:1b},{id:\"kamenridercraft:buildhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+            "name": "サメバイクフォーム",
+            "text": "$(l:build/items/fullbottles#same_full_bottle)サメフルボトル$(/l)と$(l:build/items/fullbottles#bike_full_bottle)バイクフルボトル$(/l)を使用することで変身可能。"
+        },
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダービルド",
+			"text": "登場作品:$(li)仮面ライダービルド 〜ハザードレベルを上げる7つのベストマッチ〜 (2018年配信開始)$(br2)$(l:build/devices/build_driver#build_driver)ビルドドライバー(ビルド)$(/l)を装備することで変身可能。$(br2)サメフルボトルのステータス効果:$(li)水中呼吸$(li)イルカの好意$(br2)バイクフルボトルのステータス効果:$(li)移動速度上昇 III"
+		},
+        {
+            "type": "patchouli:entity",
+            "anchor": "hachimarine",
+            "entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:build_driver\",components:{custom_data:{slot_tex1:\"kamenridercraft:hachi_full_bottle\",slot_tex2:\"kamenridercraft:sensuikan_full_bottle\",slot_tex3:\"kamenridercraft:full_bottle\"}},Count:1b},{id:\"kamenridercraft:buildlegs\",Count:1b},{id:\"kamenridercraft:buildtroso\",Count:1b},{id:\"kamenridercraft:buildhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+            "name": "ハチマリンフォーム",
+            "text": "$(l:build/items/fullbottles#hachi_full_bottle)ハチフルボトル$(/l)と$(l:build/items/fullbottles#sensuikan_full_bottle)潜水艦フルボトル$(/l)を使用することで変身可能。"
+        },
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダービルド",
+			"text": "登場作品:$(li)DXハチマリンフルボトルセット (2018年玩具収録)$(br2)$(l:build/devices/build_driver#build_driver)ビルドドライバー(ビルド)$(/l)を装備することで変身可能。$(br2)ハチフルボトルのステータス効果:$(li)移動速度上昇 III$(li)跳躍力上昇 II$(br2)潜水艦フルボトルのステータス効果:$(li)水中呼吸$(li)イルカの好意"
+		},
+        {
+            "type": "patchouli:entity",
+            "anchor": "saidryer",
+            "entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:build_driver\",components:{custom_data:{slot_tex1:\"kamenridercraft:sai_full_bottle\",slot_tex2:\"kamenridercraft:dryer_full_bottle\",slot_tex3:\"kamenridercraft:full_bottle\"}},Count:1b},{id:\"kamenridercraft:buildlegs\",Count:1b},{id:\"kamenridercraft:buildtroso\",Count:1b},{id:\"kamenridercraft:buildhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+            "name": "サイドライヤーフォーム",
+            "text": "$(l:build/items/fullbottles#sai_full_bottle)サイフルボトル$(/l)と$(l:build/items/fullbottles#dryer_full_bottle)ドライヤーフルボトル$(/l)を使用することで変身可能。"
+        },
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダービルド",
+			"text": "登場作品:$(li)DXサイドライヤーフルボトルセット (2018年玩具収録)$(br2)$(l:build/devices/build_driver#build_driver)ビルドドライバー(ビルド)$(/l)を装備することで変身可能。$(br2)サイフルボトルのステータス効果:$(li)攻撃力上昇 III$(li)耐性 II$(br2)ドライヤーフルボトルのステータス効果:$(li)火炎耐性"
+		},
+        {
+            "type": "patchouli:entity",
+            "anchor": "batengine",
+            "entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:build_driver\",components:{custom_data:{slot_tex1:\"kamenridercraft:bat_full_bottle\",slot_tex2:\"kamenridercraft:engine_full_bottle\",slot_tex3:\"kamenridercraft:full_bottle\"}},Count:1b},{id:\"kamenridercraft:buildlegs\",Count:1b},{id:\"kamenridercraft:buildtroso\",Count:1b},{id:\"kamenridercraft:buildhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+            "name": "バットエンジンフォーム",
+            "text": "$(l:build/items/fullbottles#bat_full_bottle)バットフルボトル$(/l)と$(l:build/items/fullbottles#engine_full_bottle)エンジンフルボトル$(/l)を使用することで変身可能。"
+        },
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダービルド",
+			"text": "登場作品:$(li)DXバットエンジンフルボトルセット (2018年玩具収録)$(br2)$(l:build/devices/build_driver#build_driver)ビルドドライバー(ビルド)$(/l)を装備することで変身可能。$(br2)バットフルボトルのステータス効果:$(li)移動速度上昇 II$(li)跳躍力上昇 III$(br2)エンジンフルボトルのステータス効果:$(li)攻撃力上昇 II"
+		},
+        {
+            "type": "patchouli:entity",
+            "anchor": "magghost",
+            "entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:build_driver\",components:{custom_data:{slot_tex1:\"kamenridercraft:obake_full_bottle\",slot_tex2:\"kamenridercraft:magnet_full_bottle\",slot_tex3:\"kamenridercraft:full_bottle\"}},Count:1b},{id:\"kamenridercraft:buildlegs\",Count:1b},{id:\"kamenridercraft:buildtroso\",Count:1b},{id:\"kamenridercraft:buildhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+            "name": "マグゴーストフォーム",
+            "text": "$(l:build/items/fullbottles#obake_full_bottle)おばけフルボトル$(/l)と$(l:build/items/fullbottles#magnet_full_bottle)マグネットフルボトル$(/l)を使用することで変身可能。"
+        },
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダービルド",
+			"text": "登場作品:$(li)仮面ライダーバトル ガンバライジング (2013年アーケード初登場)$(br2)$(l:build/devices/build_driver#build_driver)ビルドドライバー(ビルド)$(/l)を装備することで変身可能。$(br2)おばけフルボトルのステータス効果:$(li)ゴースト$(li)ステルス$(br2)マグネットフルボトルのステータス効果:$(li)攻撃力上昇 II"
+		},
+        {
+            "type": "patchouli:entity",
+            "anchor": "goldscorpion",
+            "entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:build_driver\",components:{custom_data:{slot_tex1:\"kamenridercraft:scorpion_full_bottle\",slot_tex2:\"kamenridercraft:gold_full_bottle\",slot_tex3:\"kamenridercraft:full_bottle\"}},Count:1b},{id:\"kamenridercraft:buildlegs\",Count:1b},{id:\"kamenridercraft:buildtroso\",Count:1b},{id:\"kamenridercraft:buildhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+            "name": "ゴールドスコーピオンフォーム",
+            "text": "$(l:build/items/fullbottles#scorpion_full_bottle)スコーピオンフルボトル$(/l)と$(l:build/items/fullbottles#gold_full_bottle)ゴールドフルボトル$(/l)を使用することで変身可能。"
+        },
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダービルド",
+			"text": "登場作品:$(li)DXゴールドスコーピオンフルボトルセット(※未発売) (2018年玩具収録)$(br2)$(l:build/devices/build_driver#build_driver)ビルドドライバー(ビルド)$(/l)を装備することで変身可能。$(br2)スコーピオンフルボトルのステータス効果:$(li)アンチ毒$(li)採掘速度上昇 II$(br2)ゴールドフルボトルのステータス効果:$(li)耐性 II$(li)攻撃力上昇 II"
+		},
+        {
+            "type": "patchouli:entity",
+            "anchor": "den_o",
+            "entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:build_driver\",components:{custom_data:{slot_tex1:\"kamenridercraft:momotaros_full_bottle\",slot_tex2:\"kamenridercraft:densha_full_bottle\",slot_tex3:\"kamenridercraft:full_bottle\"}},Count:1b},{id:\"kamenridercraft:buildlegs\",Count:1b},{id:\"kamenridercraft:buildtroso\",Count:1b},{id:\"kamenridercraft:buildhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+            "name": "電王フォーム",
+            "text": "$(l:build/items/fullbottles#momotaros_full_bottle)モモタロスフルボトル$(/l)と$(l:build/items/fullbottles#densha_full_bottle)電車フルボトル$(/l)を使用することで変身可能。"
+        },
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダービルド",
+			"text": "登場作品:$(li)仮面ライダーバトル ガンバライジング (2013年アーケード初登場)$(br2)$(l:build/devices/build_driver#build_driver)ビルドドライバー(ビルド)$(/l)を装備することで変身可能。$(br2)モモタロスフルボトルのステータス効果:$(li)攻撃力上昇 II$(li)採掘速度上昇$(br2)電車フルボトルのステータス効果:$(li)移動速度上昇 IV"
+		},
+        {
+            "type": "patchouli:entity",
+            "anchor": "decade",
+            "entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:build_driver\",components:{custom_data:{slot_tex1:\"kamenridercraft:rider_card_full_bottle\",slot_tex2:\"kamenridercraft:camera_full_bottle\",slot_tex3:\"kamenridercraft:full_bottle\"}},Count:1b},{id:\"kamenridercraft:buildlegs\",Count:1b},{id:\"kamenridercraft:buildtroso\",Count:1b},{id:\"kamenridercraft:buildhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+            "name": "ディケイドフォーム",
+            "text": "$(l:build/items/fullbottles#rider_card_full_bottle)ライダーカードフルボトル$(/l)と$(l:build/items/fullbottles#camera_full_bottle)カメラフルボトル$(/l)を使用することで変身可能。"
+        },
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダービルド",
+			"text": "登場作品:$(li)仮面ライダーバトル ガンバライジング (2013年アーケード初登場)$(br2)$(l:build/devices/build_driver#build_driver)ビルドドライバー(ビルド)$(/l)を装備することで変身可能。$(br2)ライダーカードフルボトルのステータス効果:$(li)攻撃力上昇$(li)採掘速度上昇 III$(br2)カメラフルボトルのステータス効果:$(li)暗視"
+		},
+        {
+            "type": "patchouli:entity",
+            "anchor": "double",
+            "entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:build_driver\",components:{custom_data:{slot_tex1:\"kamenridercraft:tantei_full_bottle\",slot_tex2:\"kamenridercraft:usb_memory_full_bottle\",slot_tex3:\"kamenridercraft:full_bottle\"}},Count:1b},{id:\"kamenridercraft:buildlegs\",Count:1b},{id:\"kamenridercraft:buildtroso\",Count:1b},{id:\"kamenridercraft:buildhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+            "name": "Wフォーム",
+            "text": "$(l:build/items/fullbottles#tantei_full_bottle)探偵フルボトル$(/l)と$(l:build/items/fullbottles#usb_memory_full_bottle)USBメモリフルボトルe$(/l)を使用することで変身可能。"
+        },
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダービルド",
+			"text": "登場作品:$(li)仮面ライダーバトル ガンバライジング (2013年アーケード初登場)$(br2)$(l:build/devices/build_driver#build_driver)ビルドドライバー(ビルド)$(/l)を装備することで変身可能。$(br2)探偵フルボトルのステータス効果:$(li)パンチ$(li)攻撃力上昇 IV (素手状態のみ)$(li)攻撃力上昇 II (武器装備時)$(br2)USBメモリフルボトルのステータス効果:$(li)移動速度上昇 II$(li)跳躍力上昇"
+		},
+        {
+            "type": "patchouli:entity",
+            "anchor": "ooo",
+            "entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:build_driver\",components:{custom_data:{slot_tex1:\"kamenridercraft:taka_full_bottle\",slot_tex2:\"kamenridercraft:medal_full_bottle\",slot_tex3:\"kamenridercraft:full_bottle\"}},Count:1b},{id:\"kamenridercraft:buildlegs\",Count:1b},{id:\"kamenridercraft:buildtroso\",Count:1b},{id:\"kamenridercraft:buildhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+            "name": "オーズフォーム",
+            "text": "$(l:build/items/fullbottles#taka_full_bottle)タカフルボトル$(/l)と$(l:build/items/fullbottles#medal_full_bottle)メダルフルボトル$(/l)を使用することで変身可能。"
+        },
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダービルド",
+			"text": "登場作品:$(li)仮面ライダーバトル ガンバライジング (2013年アーケード初登場)$(br2)$(l:build/devices/build_driver#build_driver)ビルドドライバー(ビルド)$(/l)を装備することで変身可能。$(br2)タカフルボトルのステータス効果:$(li)跳躍力上昇 III$(li)移動速度上昇 III$(li)暗視$(li)飛行$(br2)メダルフルボトルのステータス効果:$(li)移動速度低下 II$(li)パンチ II$(li)攻撃力上昇 V (素手状態のみ)$(li)攻撃力上昇 II (武器装備時)"
+		},
+        {
+            "type": "patchouli:entity",
+            "anchor": "fourze",
+            "entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:build_driver\",components:{custom_data:{slot_tex1:\"kamenridercraft:yuujou_full_bottle\",slot_tex2:\"kamenridercraft:rocket_full_bottle\",slot_tex3:\"kamenridercraft:full_bottle\"}},Count:1b},{id:\"kamenridercraft:buildlegs\",Count:1b},{id:\"kamenridercraft:buildtroso\",Count:1b},{id:\"kamenridercraft:buildhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+            "name": "フォーゼフルボトル",
+            "text": "$(l:build/items/fullbottles#yuujou_full_bottle)友情フルボトル$(/l)と$(l:build/items/fullbottles#rocket_full_bottle)ロケットフルボトル$(/l)を使用することで変身可能。"
+        },
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダービルド",
+			"text": "登場作品:$(li)仮面ライダーバトル ガンバライジング (2013年アーケード初登場)$(br2)$(l:build/devices/build_driver#build_driver)ビルドドライバー(ビルド)$(/l)を装備することで変身可能。$(br2)友情フルボトルのステータス効果:$(li)移動速度上昇$(li)跳躍力上昇 II$(br2)ロケットフルボトルのステータス効果:$(li)ブースト"
+		},
+        {
+            "type": "patchouli:entity",
+            "anchor": "wizard",
+            "entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:build_driver\",components:{custom_data:{slot_tex1:\"kamenridercraft:mahoutsukai_full_bottle\",slot_tex2:\"kamenridercraft:diamond_full_bottle\",slot_tex3:\"kamenridercraft:full_bottle\"}},Count:1b},{id:\"kamenridercraft:buildlegs\",Count:1b},{id:\"kamenridercraft:buildtroso\",Count:1b},{id:\"kamenridercraft:buildhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+            "name": "ウィザードフルボトル",
+            "text": "$(l:build/items/fullbottles#mahoutsukai_full_bottle)魔法使いフルボトル$(/l)と$(l:build/items/fullbottles#diamond_full_bottle)ダイヤモンドフルボトル$(/l)を使用することで変身可能。"
+        },
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダービルド",
+			"text": "登場作品:$(li)仮面ライダーバトル ガンバライジング (2013年アーケード初登場)$(br2)$(l:build/devices/build_driver#build_driver)ビルドドライバー(ビルド)$(/l)を装備することで変身可能。$(br2)魔法使いフルボトルのステータス効果:$(li)移動速度上昇$(li)火炎耐性$(br2)ダイヤモンドフルボトルのステータス効果:$(li)耐性 II"
+		},
+        {
+            "type": "patchouli:entity",
+            "anchor": "gaim",
+            "entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:build_driver\",components:{custom_data:{slot_tex1:\"kamenridercraft:orange_full_bottle\",slot_tex2:\"kamenridercraft:lock_full_bottle\",slot_tex3:\"kamenridercraft:full_bottle\"}},Count:1b},{id:\"kamenridercraft:buildlegs\",Count:1b},{id:\"kamenridercraft:buildtroso\",Count:1b},{id:\"kamenridercraft:buildhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+            "name": "鎧武フォーム",
+            "text": "$(l:build/items/fullbottles#orange_full_bottle)オレンジフルボトル$(/l)と$(l:build/items/fullbottles#lock_full_bottle)ロックフルボトル$(/l)を使用することで変身可能。"
+        },
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダービルド",
+			"text": "登場作品:$(li)仮面ライダーバトル ガンバライジング (2013年アーケード初登場)$(br2)$(l:build/devices/build_driver#build_driver)ビルドドライバー(ビルド)$(/l)を装備することで変身可能。$(br2)オレンジフルボトルのステータス効果:$(li)移動速度上昇$(li)満腹度回復"
+		},
+        {
+            "type": "patchouli:entity",
+            "anchor": "ghost",
+            "entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:build_driver\",components:{custom_data:{slot_tex1:\"kamenridercraft:obake_full_bottle\",slot_tex2:\"kamenridercraft:parka_full_bottle\",slot_tex3:\"kamenridercraft:full_bottle\"}},Count:1b},{id:\"kamenridercraft:buildlegs\",Count:1b},{id:\"kamenridercraft:buildtroso\",Count:1b},{id:\"kamenridercraft:buildhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+            "name": "ゴーストフォーム",
+            "text": "$(l:build/items/fullbottles#obake_full_bottle)おばけフルボトル$(/l)と$(l:build/items/fullbottles#parka_full_bottle)パーカーフルボトル$(/l)を使用することで変身可能。"
+        },
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダービルド",
+			"text": "登場作品:$(li)仮面ライダーバトル ガンバライジング (2013年アーケード初登場)$(br2)$(l:build/devices/build_driver#build_driver)ビルドドライバー(ビルド)$(/l)を装備することで変身可能。$(br2)おばけフルボトルのステータス効果:$(li)ゴースト$(li)ステルス$(br2)パーカーフルボトルのステータス効果:$(li)移動速度上昇"
+		},
+        {
+            "type": "patchouli:entity",
+            "anchor": "ex_aid",
+            "entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:build_driver\",components:{custom_data:{slot_tex1:\"kamenridercraft:doctor_full_bottle\",slot_tex2:\"kamenridercraft:game_full_bottle\",slot_tex3:\"kamenridercraft:full_bottle\"}},Count:1b},{id:\"kamenridercraft:buildlegs\",Count:1b},{id:\"kamenridercraft:buildtroso\",Count:1b},{id:\"kamenridercraft:buildhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+            "name": "エグゼイドフォーム",
+            "text": "$(l:build/items/fullbottles#doctor_full_bottle)ドクターフルボトル$(/l)と$(l:build/items/fullbottles#game_full_bottle)ゲームフルボトル$(/l)を使用することで変身可能。"
+        },
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダービルド",
+			"text": "登場作品:$(li)仮面ライダー平成ジェネレーションズ FINAL ビルド&エグゼイドwithレジェンドライダー (2017年劇場公開)$(br2)$(l:build/devices/build_driver#build_driver)ビルドドライバー(ビルド)$(/l)を装備することで変身可能。$(br2)ドクターフルボトルのステータス効果:$(li)満腹度回復$(br2)ゲームフルボトルのステータス効果:$(li)移動速度上昇$(li)採掘速度上昇"
+		}
+	]
+}

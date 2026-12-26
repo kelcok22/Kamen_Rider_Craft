@@ -1,0 +1,17 @@
+{
+	"name": "仮面ライダーカリエス",
+	"icon": "kamenridercraft:gavv_logo",
+	"category": "kamenridercraft:gavv/mobs",
+	"sortnum": 1,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"entity": "kamenridercraft:caries",
+			"text": "登場作品:仮面ライダーガヴ お菓子の家の侵略者 (2025年劇場公開)$(br)体力: 200"
+		},
+		{
+			"type": "patchouli:text",
+			"text": "$(l:misc/blocks/boss_blocks#caries_boss_block)仮面ライダーカリエスボスブロック$(/l)を破壊することで召喚可能。$(br2)特殊行動:$(li)体力が100以下になると$(l:gavv/riders/caries#c3)C3$(/l)フォームに変身します。$(br2)ドロップ品$(li)4-7 $(l:gavv/items/blank_gochizo)ブランクゴチゾウ$(/l)$(li)1 $(l:gavv/items/gochizo#terror_gochizo)テラーゴチゾウ$(/l)$(li)1 $(l:gavv/items/gochizo#hexenheim_gochizo)ヘクセンハイムゴチゾウ$(/l)"
+		}
+	]
+}

@@ -1,0 +1,17 @@
+{
+	"name": "ショッカーグリード",
+	"icon": "kamenridercraft:ooo_logo",
+	"category": "kamenridercraft:ooo/mobs",
+	"sortnum": 11,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"entity": "kamenridercraft:shocker_greeed_mob",
+			"text": "登場作品:$(li)オーズ・電王・オールライダー レッツゴー仮面ライダー (2011年劇場公開)$(br)体力: 60"
+		},
+		{
+			"type": "patchouli:text",
+			"text": "$(l:den_o/dimensions/sands_of_time)時の砂漠$(/l)内部で$(l:ooo/mobs/yummy_mob)屑ヤミー$(/l)を撃破した際に10％の確率で出現します。$(br2)特殊行動:$(li)飛行することができます。$(br2)ドロップ品$(li)3-5 $(l:ooo/items/cellmedal)セルメダル$(/l)$(li)1 $(l:ooo/items/cellmedal)セルメダル$(/l) (90%)$(li)1 $(l:ooo/items/core_medals#shocker_medal)ショッカーメダル$(/l)$(li)1 $(l:ooo/devices/greeed_belt#greeed_blet_shocker)グリードベルト(ショッカー)$(/l) (10%)$(li)1 $(l:ooo/items/core_medals#gel_shocker_medal)ゲルショッカーメダル$(/l) (20%)$(li)1 $(l:ooo/items/core_medals#destron_medal)デストロンメダル$(/l) (10%)$(li)1 $(l:ooo/items/core_medals#god_medal)GODメダル$(/l) (10%)$(li)1 $(l:ooo/items/core_medals#garanda_medal)ガランダーメダル$(/l) (10%)$(li)1 $(l:ooo/items/core_medals#delza_medal)デルザメダル$(/l) (10%)$(li)1 $(l:ooo/items/core_medals#neo_shocker_medal)ネオショッカーメダル$(/l) (10%)$(li)1 $(l:ooo/items/core_medals#jin_dogma_medal)ジンドグマメダル$(/l) (10%)$(li)1 $(l:ooo/items/core_medals#badan_medal)バダンメダル$(/l) (10%)"
+		}
+	]
+}

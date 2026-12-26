@@ -1,0 +1,21 @@
+{
+	"name": "テラー・ドーパント",
+	"icon": "kamenridercraft:terror_memory",
+	"category": "kamenridercraft:w/riders",
+	"sortnum": 6,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:gaia_driver_terror\",Count:1b},{id:\"kamenridercraft:wlegs\",Count:1b},{id:\"kamenridercraft:wtroso\",Count:1b},{id:\"kamenridercraft:whead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": " ",
+			"text": ""
+		},
+		{
+			"type": "patchouli:text",
+			"title": "テラー・ドーパント",
+			"text": "登場作品:$(li)仮面ライダーW (2009年TV放送)$(br2)$(l:w/devices/gaia_driver#gaia_driver_terror)ガイアドライバー(テラー・ドーパント)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇$(li)耐性 III$(li)攻撃力上昇 III"
+		}
+	]
+}

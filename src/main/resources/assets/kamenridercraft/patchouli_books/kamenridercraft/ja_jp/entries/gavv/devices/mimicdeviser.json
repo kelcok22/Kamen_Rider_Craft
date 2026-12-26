@@ -1,0 +1,73 @@
+{
+	"name": "ミミックデバイザー",
+	"icon": "kamenridercraft:nyelv_mimicdeviser",
+	"category": "kamenridercraft:gavv/devices",
+	"sortnum": 6,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"anchor": "jeeb_mimicdeviser",
+			"text": "登場作品:$(li)仮面ライダーガヴ (2024年TV放送)$(br2)$(l:gavv/devices/armor)ガヴ装備一式$(/l)と共に装備すると$(l:gavv/riders/jeeb_stomach)ジープ・ストマック$(/l)に変身できます。"
+		},
+      {
+        "type": "patchouli:crafting",
+        "recipe": "kamenridercraft:gavv/jeeb_mimicdeviser",
+          "text": "ドロップするmob:$(li)$(l:gavv/mobs/jeeb_stomach)ジープ・ストマック$(/l)"
+      },
+      {
+        "type": "patchouli:text",
+        "anchor": "shiita_mimicdeviser",
+        "title": "ミミックデバイザー",
+        "text": "登場作品:$(li)仮面ライダーガヴ (2024年TV放送)$(br2)$(l:gavv/devices/armor)ガヴ装備一式$(/l)と共に装備すると$(l:gavv/riders/shiita_stomach)シータ・ストマック$(/l)に変身できます。"
+      },
+      {
+        "type": "patchouli:crafting",
+        "recipe": "kamenridercraft:gavv/shiita_mimicdeviser",
+          "text": "ドロップするmob:$(li)$(l:gavv/mobs/shiita_stomach)シータ・ストマック$(/l)"
+      },
+      {
+        "type": "patchouli:text",
+        "anchor": "nyelv_mimicdeviser",
+        "title": "ミミックデバイザー",
+        "text": "登場作品:$(li)仮面ライダーガヴ (2024年TV放送)$(br2)$(l:gavv/devices/armor)ガヴ装備一式$(/l)と共に装備すると$(l:gavv/riders/nyelv_stomach)ニェルブ・ストマック$(/l)に変身できます。"
+      },
+      {
+        "type": "patchouli:crafting",
+        "recipe": "kamenridercraft:gavv/nyelv_mimicdeviser",
+          "text": "ドロップするmob:$(li)$(l:gavv/mobs/nyelv_stomach)ニェルブ・ストマック$(/l)"
+      },
+		{
+			"type": "patchouli:text",
+			"anchor": "glotta_mimicdeviser",
+			"title": "ミミックデバイザー",
+			"text": "登場作品:$(li)仮面ライダーガヴ (2024年TV放送)$(br2)$(l:gavv/devices/armor)ガヴ装備一式$(/l)と共に装備すると$(l:gavv/riders/glotta_stomach)グロッタ・ストマック$(/l)に変身できます。"
+		},
+      {
+        "type": "patchouli:crafting",
+        "recipe": "kamenridercraft:gavv/glotta_mimicdeviser",
+          "text": "ドロップするmob:$(li)$(l:gavv/mobs/glotta_stomach)グロッタ・ストマック$(/l)"
+      },
+      {
+        "type": "patchouli:text",
+        "anchor": "lango_mimicdeviser",
+        "title": "ミミックデバイザー",
+        "text": "登場作品:$(li)仮面ライダーガヴ (2024年TV放送)$(br2)$(l:gavv/devices/armor)ガヴ装備一式$(/l)と共に装備すると$(l:gavv/riders/lango_stomach)ランゴ・ストマック$(/l)に変身できます。"
+      },
+      {
+        "type": "patchouli:crafting",
+        "recipe": "kamenridercraft:gavv/lango_mimicdeviser",
+        "text": "ドロップするmob:$(li)$(l:gavv/mobs/lango_stomach)ランゴ・ストマック$(/l)"
+      },
+      {
+        "type": "patchouli:text",
+        "anchor": "bocca_mimicdeviser",
+        "title": "ミミックデバイザー",
+        "text": "登場作品:$(li)仮面ライダーガヴ (2024年TV放送)$(br2)$(l:gavv/devices/armor)ガヴ装備一式$(/l)と共に装備すると$(l:gavv/riders/bocca_jaldak)ボッカ・ジャルダック$(/l)に変身できます。"
+      },
+      {
+        "type": "patchouli:crafting",
+        "recipe": "kamenridercraft:gavv/bocca_mimicdeviser",
+        "text": "ドロップするmob:$(li)$(l:gavv/mobs/bocca_jaldak)ボッカ・ジャルダック$(/l)"
+      }
+    ]
+}

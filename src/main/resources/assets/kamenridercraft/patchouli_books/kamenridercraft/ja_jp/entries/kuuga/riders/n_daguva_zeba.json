@@ -1,0 +1,20 @@
+{
+	"name": "ン・ダグバ・ゼバ",
+	"icon": "kamenridercraft:n_daguva_zeba_ultimate",
+	"category": "kamenridercraft:kuuga/riders",
+	"sortnum": 2,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:n_daguva_zeba_belt\",Count:1b},{id:\"kamenridercraft:kuugalegs\",Count:1b},{id:\"kamenridercraft:kuugatroso\",Count:1b},{id:\"kamenridercraft:kuugahead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ン・ダグバ・ゼバ"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "ン・ダグバ・ゼバ",
+			"text": "登場作品:$(li)仮面ライダークウガ (2000年TV放送)$(br2)$(l:kuuga/devices/n_daguva_zeba_belt)ゲドルード$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)パンチ VI$(li)攻撃力上昇 IX (素手状態のみ)$(li)攻撃力上昇 V (武器装備時)$(li)移動速度上昇 IV$(li)耐性 IV$(li)ファイアボディー VI$(li)跳躍力上昇 IV$(li)火炎耐性"
+		}
+	]
+}

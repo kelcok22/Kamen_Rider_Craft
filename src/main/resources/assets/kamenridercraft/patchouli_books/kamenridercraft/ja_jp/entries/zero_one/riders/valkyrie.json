@@ -1,0 +1,50 @@
+{
+	"name": "仮面ライダーバルキリー",
+	"icon": "kamenridercraft:shotriser_valkyrie",
+	"category": "kamenridercraft:zero_one/riders",
+	"sortnum": 4,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"anchor": "rushing_cheetah",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:shotriser_valkyrie\",components:{custom_data:{slot_tex1:\"kamenridercraft:rushing_cheetah_progrisekey\"}},Count:1b},{id:\"kamenridercraft:zero_onelegs\",Count:1b},{id:\"kamenridercraft:zero_onetroso\",Count:1b},{id:\"kamenridercraft:zero_onehead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ラッシングチーター",
+			"text": "$(l:zero_one/items/progrisekeys#rushing_cheetah_progrisekey)ラッシングチータープログライズキー$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーバルキリー",
+			"text": "登場作品:$(li)仮面ライダーゼロワン (2019年TV放送)$(br2)$(l:zero_one/devices/aims_shotriser#shotriser_valkyrie)エイムズショットライザー(バルキリー)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 III$(li)採掘速度上昇"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "lightning_hornet",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:shotriser_valkyrie\",components:{custom_data:{slot_tex1:\"kamenridercraft:lightning_hornet_progrisekey\"}},Count:1b},{id:\"kamenridercraft:zero_onelegs\",Count:1b},{id:\"kamenridercraft:zero_onetroso\",Count:1b},{id:\"kamenridercraft:zero_onehead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ライトニングホーネット",
+			"text": "$(l:zero_one/items/progrisekeys#lightning_hornet_progrisekey)ライトニングホーネットプログライズキー$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーバルキリー",
+			"text": "登場作品:$(li)仮面ライダーゼロワン (2019年TV放送)$(br2)$(l:zero_one/devices/aims_shotriser#shotriser_valkyrie)エイムズショットライザー(バルキリー)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 III$(li)採掘速度上昇$(li)飛行"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "justice_serval",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:shotriser_valkyrie\",components:{custom_data:{slot_tex1:\"kamenridercraft:serval_tiger_zetsumerisekey\"}},Count:1b},{id:\"kamenridercraft:zero_onelegs\",Count:1b},{id:\"kamenridercraft:zero_onetroso\",Count:1b},{id:\"kamenridercraft:zero_onehead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ジャスティスサーバル",
+			"text": "$(l:zero_one/items/zetsumerisekeys#serval_tiger_zetsumerisekey)サーバルタイガーゼツメライズキー$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーバルキリー",
+			"text": "登場作品:$(li)ゼロワン Others 仮面ライダーバルカン＆バルキリー (2021年Vシネマ発売)$(br2)$(l:zero_one/devices/aims_shotriser#shotriser_valkyrie)エイムズショットライザー(バルキリー)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 VI$(li)耐性 III$(li)暗視$(li)採掘速度上昇 IV$(li)跳躍力上昇 VII$(li)攻撃力上昇 IV"
+		}
+	]
+}

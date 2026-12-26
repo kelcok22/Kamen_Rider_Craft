@@ -1,0 +1,84 @@
+{
+	"name": "ジクウドライバー",
+	"icon": "kamenridercraft:ziku_driver_zi_o",
+	"category": "kamenridercraft:zi_o/devices",
+	"sortnum": 1,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"anchor": "ziku_driver_zi_o",
+			"text": "登場作品:$(li)仮面ライダージオウ (2018年TV放送)$(br2)$(l:zi_o/devices/armor)ジオウ装備一式$(/l)と共に装備すると$(l:zi_o/riders/zi_o)仮面ライダージオウ$(/l)に変身できます。$(br2)ライドウォッチを4スタックまで収納できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:zi_o/ziku_driver_zi_o"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "ziku_driver_geiz",
+			"title": "ジクウドライバー(ゲイツ)",
+			"text": "登場作品:$(li)仮面ライダージオウ (2018年TV放送)$(br2)$(l:zi_o/devices/armor)ジオウ装備一式$(/l)と共に装備すると$(l:zi_o/riders/geiz)仮面ライダーゲイツ$(/l)に変身できます。$(br2)ライドウォッチを4スタックまで収納できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:zi_o/ziku_driver_geiz"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "ziku_driver_tsukuyomi",
+			"title": "ジクウドライバー(ツクヨミ)",
+			"text": "登場作品:$(li)仮面ライダージオウ (2018年TV放送)$(br2)$(l:zi_o/devices/armor)ジオウ装備一式$(/l)と共に装備すると$(l:zi_o/riders/tsukuyomi)仮面ライダーツクヨミ$(/l)に変身できます。$(br2)ライドウォッチを4スタックまで収納できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:zi_o/ziku_driver_tsukuyomi"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "ziku_driver_zi_o_mirror",
+			"title": "ジクウドライバー(ミラーワールドバージョン)",
+			"text": "登場作品:$(li)仮面ライダージオウ (2018年TV放送)$(br2)$(l:zi_o/devices/armor)ジオウ装備一式$(/l)と共に装備すると$(l:zi_o/riders/mirror_zi_o)仮面ライダージオウ(ミラーワールドバージョン)$(/l)に変身できます。$(br2)ライドウォッチを4スタックまで収納できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:zi_o/ziku_driver_zi_o_mirror"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "ziku_driver_barlckxs",
+			"title": "ジクウドライバー(バールクス)",
+			"text": "登場作品:$(li)劇場版 仮面ライダージオウ Over Quartzer (2019年劇場公開)$(br2)$(l:zi_o/devices/armor)ジオウ装備一式$(/l)と共に装備すると$(l:zi_o/riders/barlckxs)仮面ライダーバールクス$(/l)に変身できます。$(br2)ライドウォッチを4スタックまで収納できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:zi_o/ziku_driver_barlckxs"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "ziku_driver_zonjis",
+			"title": "ジクウドライバー(ゾンジス)",
+			"text": "登場作品:$(li)劇場版 仮面ライダージオウ Over Quartzer (2019年劇場公開)$(br2)$(l:zi_o/devices/armor)ジオウ装備一式$(/l)と共に装備すると$(l:zi_o/riders/zonjis)仮面ライダーゾンジス$(/l)に変身できます。$(br2)ライドウォッチを4スタックまで収納できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:zi_o/ziku_driver_zonjis"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "ziku_driver_zamonas",
+			"title": "ジクウドライバー(ザモナス)",
+			"text": "登場作品:$(li)劇場版 仮面ライダージオウ Over Quartzer (2019年劇場公開)$(br2)$(l:zi_o/devices/armor)ジオウ装備一式$(/l)と共に装備すると$(l:zi_o/riders/zamonas)仮面ライダーザモナス$(/l)に変身できます。$(br2)ライドウォッチを4スタックまで収納できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:zi_o/ziku_driver_zamonas"
+		}
+	]
+}

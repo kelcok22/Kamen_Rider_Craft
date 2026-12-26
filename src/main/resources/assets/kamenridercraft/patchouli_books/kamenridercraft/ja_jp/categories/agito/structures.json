@@ -1,0 +1,7 @@
+{
+	"parent": "kamenridercraft:agito/main",
+    "name": "オーバーロードのオーパーツ",
+    "description": "",
+    "icon": "kamenridercraft:overlord_oopart2",
+    "sortnum": 5
+}

@@ -1,0 +1,17 @@
+{
+	"name": "ネオトルーパー",
+	"icon": "kamenridercraft:kabuto_logo",
+	"category": "kamenridercraft:kabuto/mobs",
+	"sortnum": 2,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"entity": "kamenridercraft:neotrooper",
+			"text": "登場作品:$(li)劇場版 仮面ライダーカブト GOD SPEED LOVE (2006年劇場公開)$(br)体力: 30"
+		},
+		{
+			"type": "patchouli:text",
+			"text": "出現場所: ソウルサンドの谷、$(l:kabuto/structures/god_speed_love)GOD SPEED LOVE$(/l)$(br2)ドロップ品$(li)2-4 $(l:kabuto/items/unfinished_kabutick_zecter)未完成のカブティックゼクター$(/l)$(li)1 $(l:kabuto/items/zecters#dark_kabuto_zecter)ダークカブトゼクター$(/l) (25%)$(li)1 $(l:kabuto/items/zecters#perfectthebee_zecter)パーフェクトザビーゼクター$(/l) (10%)$(li)1 $(l:kabuto/items/zecters#perfectdrake_zecter)パーフェクトドレイクゼクター$(/l) (10%)$(li)1 $(l:kabuto/items/zecters#perfectsasword_zecter)パーフェクトサソードゼクター$(/l) (10%)$(br2)撃破時に出現$(li)$(l:kabuto/mobs/caucasus)仮面ライダーコーカサス$(/l) (10%)"
+		}
+	]
+}

@@ -1,0 +1,19 @@
+{
+	"name": "マイザーボマー",
+	"icon": "kamenridercraft:mini_zecter",
+	"category": "kamenridercraft:kabuto/items",
+	"sortnum": 0,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダーカブト (2006年TV放送)$(br2)仮面ライダーカブトに関連するほとんどの武器と装備の作成、修理に使われます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:mini_zecter",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:kabuto/mobs/zectrooper)ゼクトルーパー$(/l)$(li)$(l:kabuto/mobs/shadow_trooper)ゼクトルーパー(シャドウ隊員)$(/l)$(li)$(l:kabuto/mobs/caucasus)仮面ライダーコーカサス$(/l)"
+		}
+	]
+}

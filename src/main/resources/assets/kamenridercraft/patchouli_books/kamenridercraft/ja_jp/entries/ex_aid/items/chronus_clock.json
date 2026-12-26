@@ -1,0 +1,16 @@
+{
+	"name": "クロノスの時計",
+	"icon": "kamenridercraft:chronus_clock",
+	"category": "kamenridercraft:ex_aid/items",
+	"sortnum": 4,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダーエグゼイド (2016年TV放送)$(br2)$(l:misc/blocks/boss_blocks#cronus_boss_block)仮面ライダークロノスボスブロック$(/l)の作成に使用されます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:exaid/chronus_clock"
+		}
+	]
+}

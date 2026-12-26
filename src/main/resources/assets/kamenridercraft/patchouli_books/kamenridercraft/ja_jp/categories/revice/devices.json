@@ -1,0 +1,7 @@
+{
+	"parent": "kamenridercraft:revice/main",
+    "name": "変身ベルト",
+    "description": "仮面ライダーリバイスに関連するライダーと悪魔の変身ベルト及び防具一覧です。また、このカテゴリ内のベルト、防具は$(l:revice/items/proto_vistamp)ブランクバイスタンプ$(/l)を使い金床で修理することが可能です。",
+    "icon": "kamenridercraft:revice_driver",
+    "sortnum": 1
+}

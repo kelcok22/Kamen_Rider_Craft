@@ -1,0 +1,176 @@
+{
+	"name": "マギア",
+	"icon": "kamenridercraft:zetsumeriser_berotha",
+	"category": "kamenridercraft:zero_one/riders",
+	"sortnum": 22,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"anchor": "berotha",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:zetsumeriser_berotha\",Count:1b},{id:\"kamenridercraft:zero_onelegs\",Count:1b},{id:\"kamenridercraft:zero_onetroso\",Count:1b},{id:\"kamenridercraft:zero_onehead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": " ",
+			"text": ""
+		},
+		{
+			"type": "patchouli:text",
+			"title": "ベローサマギア",
+			"text": "登場作品:$(li)仮面ライダーゼロワン (2019年TV放送)$(br2)$(l:zero_one/devices/zetsumeriser#zetsumeriser_berotha)ゼツメライザー(ベローサマギア)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 III"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "kuehne",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:zetsumeriser_kuehne\",Count:1b},{id:\"kamenridercraft:zero_onelegs\",Count:1b},{id:\"kamenridercraft:zero_onetroso\",Count:1b},{id:\"kamenridercraft:zero_onehead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": " ",
+			"text": ""
+		},
+		{
+			"type": "patchouli:text",
+			"title": "クエネマギア",
+			"text": "登場作品:$(li)仮面ライダーゼロワン (2019年TV放送)$(br2)$(l:zero_one/devices/zetsumeriser#zetsumeriser_kuehne)ゼツメライザー(クエネマギア)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)跳躍力上昇 III"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "ekal",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:zetsumeriser_ekal\",Count:1b},{id:\"kamenridercraft:zero_onelegs\",Count:1b},{id:\"kamenridercraft:zero_onetroso\",Count:1b},{id:\"kamenridercraft:zero_onehead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": " ",
+			"text": ""
+		},
+		{
+			"type": "patchouli:text",
+			"title": "エカルマギア",
+			"text": "登場作品:$(li)仮面ライダーゼロワン (2019年TV放送)$(br2)$(l:zero_one/devices/zetsumeriser#zetsumeriser_ekal)ゼツメライザー(エカルマギア)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)耐性 III"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "neohi",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:zetsumeriser_neohi\",Count:1b},{id:\"kamenridercraft:zero_onelegs\",Count:1b},{id:\"kamenridercraft:zero_onetroso\",Count:1b},{id:\"kamenridercraft:zero_onehead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": " ",
+			"text": ""
+		},
+		{
+			"type": "patchouli:text",
+			"title": "ネオヒマギア",
+			"text": "登場作品:$(li)仮面ライダーゼロワン (2019年TV放送)$(br2)$(l:zero_one/devices/zetsumeriser#zetsumeriser_neohi)ゼツメライザー(ネオヒマギア)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)水中呼吸 III"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "onycho",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:zetsumeriser_onycho\",Count:1b},{id:\"kamenridercraft:zero_onelegs\",Count:1b},{id:\"kamenridercraft:zero_onetroso\",Count:1b},{id:\"kamenridercraft:zero_onehead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": " ",
+			"text": ""
+		},
+		{
+			"type": "patchouli:text",
+			"title": "オニコマギア",
+			"text": "登場作品:$(li)仮面ライダーゼロワン (2019年TV放送)$(br2)$(l:zero_one/devices/zetsumeriser#zetsumeriser_onycho)ゼツメライザー(オニコマギア)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)耐性 III"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "vicarya",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:zetsumeriser_vicarya\",Count:1b},{id:\"kamenridercraft:zero_onelegs\",Count:1b},{id:\"kamenridercraft:zero_onetroso\",Count:1b},{id:\"kamenridercraft:zero_onehead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": " ",
+			"text": ""
+		},
+		{
+			"type": "patchouli:text",
+			"title": "ビカリアマギア",
+			"text": "登場作品:$(li)仮面ライダーゼロワン (2019年TV放送)$(br2)$(l:zero_one/devices/zetsumeriser#zetsumeriser_vicarya)ゼツメライザー(ビカリアマギア)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)耐性 II$(li)採掘速度上昇 II"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "gaeru",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:zetsumeriser_gaeru\",Count:1b},{id:\"kamenridercraft:zero_onelegs\",Count:1b},{id:\"kamenridercraft:zero_onetroso\",Count:1b},{id:\"kamenridercraft:zero_onehead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": " ",
+			"text": ""
+		},
+		{
+			"type": "patchouli:text",
+			"title": "ガエルマギア",
+			"text": "登場作品:$(li)仮面ライダーゼロワン (2019年TV放送)$(br2)$(l:zero_one/devices/zetsumeriser#zetsumeriser_gaeru)ゼツメライザー(ガエルマギア)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)イルカの好意 II$(li)跳躍力上昇 II"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "mammoth",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:zetsumeriser_mammoth\",Count:1b},{id:\"kamenridercraft:zero_onelegs\",Count:1b},{id:\"kamenridercraft:zero_onetroso\",Count:1b},{id:\"kamenridercraft:zero_onehead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": " ",
+			"text": ""
+		},
+		{
+			"type": "patchouli:text",
+			"title": "マンモスマギア",
+			"text": "登場作品:$(li)仮面ライダーゼロワン (2019年TV放送)$(br2)$(l:zero_one/devices/zetsumeriser#zetsumeriser_mammoth)ゼツメライザー(マンモスマギア)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)耐性 III$(li)攻撃力上昇 III"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "dodo",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:zetsumeriser_dodo\",Count:1b},{id:\"kamenridercraft:zero_onelegs\",Count:1b},{id:\"kamenridercraft:zero_onetroso\",Count:1b},{id:\"kamenridercraft:zero_onehead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": " ",
+			"text": ""
+		},
+		{
+			"type": "patchouli:text",
+			"title": "ドードーマギア",
+			"text": "登場作品:$(li)仮面ライダーゼロワン (2019年TV放送)$(br2)$(l:zero_one/devices/zetsumeriser#zetsumeriser_dodo)ゼツメライザー(ドードーマギア)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)耐性 II"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "dodo_custom",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:zetsumeriser_dodo_custom\",Count:1b},{id:\"kamenridercraft:zero_onelegs\",Count:1b},{id:\"kamenridercraft:zero_onetroso\",Count:1b},{id:\"kamenridercraft:zero_onehead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": " ",
+			"text": ""
+		},
+		{
+			"type": "patchouli:text",
+			"title": "ドードーマギア改",
+			"text": "登場作品:$(li)仮面ライダーゼロワン (2019年TV放送)$(br2)$(l:zero_one/devices/zetsumeriser#zetsumeriser_dodo_custom)ゼツメライザー(ドードーマギア改)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)耐性 III"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "dodo_custom_two",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:zetsumeriser_dodo_custom_two\",Count:1b},{id:\"kamenridercraft:zero_onelegs\",Count:1b},{id:\"kamenridercraft:zero_onetroso\",Count:1b},{id:\"kamenridercraft:zero_onehead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": " ",
+			"text": ""
+		},
+		{
+			"type": "patchouli:text",
+			"title": "ドードーマギア改[#12~]",
+			"text": "登場作品:$(li)仮面ライダーゼロワン (2019年TV放送)$(br2)$(l:zero_one/devices/zetsumeriser#zetsumeriser_dodo_custom_two)ゼツメライザー(ドードーマギア改[#12~])$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)耐性 IV$(li)攻撃力上昇 III"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "arsino",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:zetsumeriser_arsino\",Count:1b},{id:\"kamenridercraft:zero_onelegs\",Count:1b},{id:\"kamenridercraft:zero_onetroso\",Count:1b},{id:\"kamenridercraft:zero_onehead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": " ",
+			"text": ""
+		},
+		{
+			"type": "patchouli:text",
+			"title": "アルシノマギア",
+			"text": "登場作品:$(li)仮面ライダーゼロワン (2019年TV放送)$(br2)$(l:zero_one/devices/zetsumeriser#zetsumeriser_arsino)ゼツメライザー(アルシノマギア)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)耐性 III$(li)攻撃力上昇 III"
+		}
+	]
+}

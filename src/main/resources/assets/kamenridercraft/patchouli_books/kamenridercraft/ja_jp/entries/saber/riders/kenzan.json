@@ -1,0 +1,50 @@
+{
+	"name": "仮面ライダー剣斬",
+	"icon": "kamenridercraft:sword_of_logos_buckle_kenzan",
+	"category": "kamenridercraft:saber/riders",
+	"sortnum": 4,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"anchor": "sarutobi_ninjaden",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:sword_of_logos_buckle_kenzan\",components:{custom_data:{slot_tex1:\"kamenridercraft:sarutobi_ninjaden_wonder_ride_book_kenzan\"}},Count:1b},{id:\"kamenridercraft:saberlegs\",Count:1b},{id:\"kamenridercraft:sabertroso\",Count:1b},{id:\"kamenridercraft:saberhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "猿飛忍者伝",
+			"text": "$(l:saber/items/wonder_ride_books#sarutobi_ninjaden_wonder_ride_book)猿飛忍者伝$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダー剣斬",
+			"text": "登場作品:$(li)仮面ライダーセイバー (2020年TV放送)$(br2)$(l:saber/devices/sword_of_logos_buckle#sword_of_logos_buckle_kenzan)ソードオブロゴスバックル(剣斬)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)スラッシュ$(li)攻撃力上昇 (武器装備時)$(li)移動速度上昇 III$(li)跳躍力上昇 VII"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "kobuta_3_kyoudai",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:sword_of_logos_buckle_kenzan\",components:{custom_data:{slot_tex1:\"kamenridercraft:kobuta_3_kyoudai_wonder_ride_book_kenzan\"}},Count:1b},{id:\"kamenridercraft:saberlegs\",Count:1b},{id:\"kamenridercraft:sabertroso\",Count:1b},{id:\"kamenridercraft:saberhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "こぶた3兄弟",
+			"text": "$(l:saber/items/wonder_ride_books#kobuta_3_kyoudai_wonder_ride_book)こぶた3兄弟$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダー剣斬",
+			"text": "登場作品:$(li)仮面ライダーセイバー (2020年TV放送)$(br2)$(l:saber/devices/sword_of_logos_buckle#sword_of_logos_buckle_kenzan)ソードオブロゴスバックル(剣斬)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)スラッシュ$(li)攻撃力上昇 (武器装備時)$(li)移動速度上昇 III$(li)耐性 II$(li)跳躍力上昇 VII"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "jackun_to_domamenoki",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:sword_of_logos_buckle_kenzan\",components:{custom_data:{slot_tex1:\"kamenridercraft:jackun_to_domamenoki_wonder_ride_book_kenzan\"}},Count:1b},{id:\"kamenridercraft:saberlegs\",Count:1b},{id:\"kamenridercraft:sabertroso\",Count:1b},{id:\"kamenridercraft:saberhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ジャッ君と土豆の木",
+			"text": "$(l:saber/items/wonder_ride_books#jackun_to_domamenoki_wonder_ride_book)ジャッ君と土豆の木$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダー剣斬",
+			"text": "登場作品:$(li)仮面ライダーセイバー (2020年TV放送)$(br2)$(l:saber/devices/sword_of_logos_buckle#sword_of_logos_buckle_kenzan)ソードオブロゴスバックル(剣斬)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)スラッシュ$(li)攻撃力上昇 (武器装備時)$(li)移動速度上昇 III$(li)採掘速度上昇$(li)満腹度回復$(li)跳躍力上昇 VII"
+		}
+	]
+}

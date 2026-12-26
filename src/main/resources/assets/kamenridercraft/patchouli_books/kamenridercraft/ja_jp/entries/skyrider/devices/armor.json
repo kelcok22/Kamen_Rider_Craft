@@ -1,0 +1,24 @@
+{
+	"name": "スカイライダー装備一式",
+	"icon": "kamenridercraft:skyriderhead",
+	"category": "kamenridercraft:skyrider/devices",
+	"sortnum": 0,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "$(l:skyrider/devices/tornado#tornado)トルネード$(/l)と共に装備すると$(l:skyrider/riders/skyrider)スカイライダー$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:skyrider/skyriderhead"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:skyrider/skyridertroso"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:skyrider/skyriderlegs"
+		}
+	]
+}

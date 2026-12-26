@@ -1,0 +1,19 @@
+{
+	"name": "エンプティボトル",
+	"icon": "kamenridercraft:full_bottle",
+	"category": "kamenridercraft:build/items",
+	"sortnum": 1,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダービルド (2017年TV放送)$(br2)仮面ライダービルドに関連するほとんどの武器と装備の作成、修理に使われます。$(br2)$(l:build/structures/pandora_tower)パンドラタワー$(/l)内部の試練のスポナーから入手できます。$(br2)ドロップするmob:$(li)$(l:build/mobs/touto_guardian)ガーディアン(東都ver.)$(/l)$(li)$(l:build/mobs/hokuto_guardian)ガーディアン(北都ver.)$(/l)$(li)$(l:build/mobs/seito_guardian)ガーディアン(西都ver.)$(/l)$(li)$(l:build/mobs/hard_guardian)ハードガーディアン$(/l)$(li)$(l:build/mobs/blood_stalk)ブラッドスターク$(/l)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:full_bottle",
+			"title": " ",
+			"text": "ドロップするmob: $(li)$(l:build/mobs/night_rogue)ナイトローグ$(/l)$(li)$(l:build/mobs/needle_smash)ニードルスマッシュ$(/l)$(li)$(l:build/mobs/grease)仮面ライダーグリス$(/l)$(li)$(l:build/mobs/build)仮面ライダービルド(葛城忍ver)$(/l)$(li)$(l:build/mobs/evol)仮面ライダーエボル$(/l)$(li)$(l:build/mobs/killbus)仮面ライダーキルバス$(/l)$(li)$(l:build/mobs/downfall_guardian)ガーディアン(ダウンフォールver.)$(/l)$(li)$(l:build/mobs/phantom_crusher)ファントムクラッシャー$(/l)$(li)$(l:build/mobs/engine_bros)エンジンブロス$(/l)$(li)$(l:build/mobs/remocon_bros)リモコンブロス$(/l)$(li)$(l:build/mobs/mad_rogue)仮面ライダーマッドローグ$(/l)$(li)$(l:ex_aid/mobs/nebula_bugstervirus_mob)ネビュラバグスター$(/l)$(li)$(l:build/mobs/kaiser)カイザー$(/l)$(li)$(l:build/mobs/kaiser_reverse)カイザーリバース$(/l)$(li)$(l:build/mobs/bikaiser)バイカイザー$(/l)"
+		}
+	]
+}

@@ -1,0 +1,19 @@
+{
+	"name": "多いなる本の一部",
+	"icon": "kamenridercraft:great_book_fragment",
+	"category": "kamenridercraft:saber/items",
+	"sortnum": 8,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダーセイバー (2020年TV放送)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:great_book_fragment",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:saber/mobs/zooous)ズオス$(/l)"
+		}
+	]
+}

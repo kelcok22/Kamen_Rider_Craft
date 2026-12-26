@@ -1,0 +1,19 @@
+{
+	"name": "ゼッツエクスドリームドライバー",
+	"icon": "kamenridercraft:zeztz_exdream_driver",
+	"category": "kamenridercraft:zeztz/devices",
+	"sortnum": 1,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダーゼッツ (2025年TV放送)$(br2)$(l:zeztz/devices/armor)ゼッツ装備一式$(/l)と共に装備すると$(l:zeztz/riders/zeztz_exdream)仮面ライダーゼッツエクスドリーム$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:zeztz_exdream_driver",
+			"title": " ",
+			"text": "鍛冶台で$(l:zeztz/devices/zeztz_driver)ゼッツドライバー$(/l)を$(l:zeztz/items/zeztz_exdream_driver_buckle)ゼッツエクスドリームドライバーバックル$(/l)と$(l:zeztz/items/capsems#exdreamrise_capsem)エクスドリームライズカプセム$(/l)を使用し強化することで入手可能。"
+		}
+	]
+}

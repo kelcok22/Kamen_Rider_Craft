@@ -1,0 +1,17 @@
+{
+	"name": "ライダーサーキット",
+	"icon": "kamenridercraft:rider_circuit",
+	"category": "kamenridercraft:misc/items",
+	"sortnum": 1,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "様々な武器や装備、アイテムの作成に使われます。$(br2)昭和ライダーやその他シリーズのライダーに関連する武器や装備の修理に使われます。$(br2)$(l:fourze/structures/m_bus)M-BUS$(/l)内部にて入手可能。$(br)ドロップするmob:$(li)$(l:ichigo/mobs/shocker_combatman)ショッカー戦闘員$(/l)$(li)$(l:ichigo/mobs/shocker_riders)ショッカーライダー$(/l)$(li)$(l:v3/mobs/destron_combatman)デストロン戦闘員$(/l)$(li)$(l:x/mobs/god_warfare_agent)GOD戦闘工作員$(/l)$(li)$(l:amazon/mobs/red_follower)赤ジューシャ$(/l)"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:misc/rider_circuit",
+          "text": "$(li)$(l:stronger/mobs/black_satan_soldier)ブラックサタン戦闘員$(/l)$(li)$(l:skyrider/mobs/ari_commando)アリコマンド$(/l)$(li)$(l:super_1/mobs/dogma_fighter)ドグマファイター$(/l)$(li)$(l:zx/mobs/combat_roid)コンバットロイド$(/l)$(li)$(l:black/mobs/shadow_moon)シャドームーン$(/l)$(li)$(l:black_rx/mobs/chap)チャップ$(/l)$(li)$(l:black_rx/mobs/grey_chap)グレーチャップ$(/l)$(li)$(l:faiz/mobs/faiz)仮面ライダーファイズ$(/l)$(li)$(l:decade/mobs/decade_violent)仮面ライダーディケイド激情態$(/l)"
+		}
+	]
+}

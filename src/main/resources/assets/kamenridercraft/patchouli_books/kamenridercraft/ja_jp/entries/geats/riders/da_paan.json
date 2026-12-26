@@ -1,0 +1,50 @@
+{
+	"name": "仮面ライダーダパーン",
+	"icon": "kamenridercraft:desire_driver_da_paan",
+	"category": "kamenridercraft:geats/riders",
+	"sortnum": 9,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"anchor": "entry",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:desire_driver_da_paan\",components:{custom_data:{slot_tex1:\"kamenridercraft:da_paan_rider_core_id\",slot_tex2:\"kamenridercraft:blank_form\",slot_tex3:\"kamenridercraft:blank_form\"}},Count:1b},{id:\"kamenridercraft:geatslegs\",Count:1b},{id:\"kamenridercraft:geatstroso\",Count:1b},{id:\"kamenridercraft:geatshead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "エントリーフォーム",
+			"text": "$(l:geats/items/rider_core_ids#da_paan_rider_core_id)仮面ライダーダパーンID$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーダパーン",
+			"text": "登場作品:$(li)仮面ライダーギーツ (2022年TV放送)$(br2)$(l:geats/devices/desire_driver#desire_driver_da_paan)デザイアドライバー(ダパーン)$(/l)を装備することで変身可能。$(br2)コアIDのステータス効果:$(li)暗視"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "magnum",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:desire_driver_da_paan\",components:{custom_data:{slot_tex1:\"kamenridercraft:da_paan_rider_core_id\",slot_tex2:\"kamenridercraft:magnum_raise_buckle\",slot_tex3:\"kamenridercraft:blank_form\"}},Count:1b},{id:\"kamenridercraft:geatslegs\",Count:1b},{id:\"kamenridercraft:geatstroso\",Count:1b},{id:\"kamenridercraft:geatshead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "マグナムフォーム",
+			"text": "$(l:geats/items/raise_buckles#magnum_raise_buckle)マグナムバックル$(/l)を使用することで変身可能。 (メインハンドで使用すると右スロットに、オフハンドで使用すると左スロットに装填します)"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーダパーン",
+			"text": "登場作品:$(li)仮面ライダーギーツ (2022年TV放送)$(br2)$(l:geats/devices/desire_driver#desire_driver_da_paan)デザイアドライバー(ダパーン)$(/l)を装備することで変身可能。$(br2)このフォームは、$(l:geats/riders/xgeats)Xギーツ$(/l)及び$(l:geats/riders/dooms_geats)ドゥームズギーツ$(/l)を除く、すべてのデザイアドライバー使用ライダーが変身できます。$(br2)コアIDのステータス効果:$(li)暗視$(br2)マグナムバックルのステータス効果:$(li)ファイアショット$(li)攻撃力上昇"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "magnumbeat",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:desire_driver_da_paan\",components:{custom_data:{slot_tex1:\"kamenridercraft:da_paan_rider_core_id\",slot_tex2:\"kamenridercraft:magnum_raise_buckle\",slot_tex3:\"kamenridercraft:beat_raise_buckle\"}},Count:1b},{id:\"kamenridercraft:geatslegs\",Count:1b},{id:\"kamenridercraft:geatstroso\",Count:1b},{id:\"kamenridercraft:geatshead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "マグナムビートフォーム",
+			"text": "$(l:geats/items/raise_buckles#magnum_raise_buckle)マグナムバックル$(/l)をメインハンドに、$(l:geats/items/raise_buckles#beat_raise_buckle)ビートバックル$(/l)をオフハンドに持って使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーダパーン",
+			"text": "登場作品:$(li)仮面ライダーギーツ (2022年TV放送)$(br2)$(l:geats/devices/desire_driver#desire_driver_da_paan)デザイアドライバー(ダパーン)$(/l)を装備することで変身可能。$(br2)このフォームは、$(l:geats/riders/xgeats)Xギーツ$(/l)及び$(l:geats/riders/dooms_geats)ドゥームズギーツ$(/l)を除く、すべてのデザイアドライバー使用ライダーが変身できます。$(br2)コアIDのステータス効果:$(li)暗視$(br2)マグナムバックルのステータス効果:$(li)ファイアショット$(li)攻撃力上昇$(br2)ビートバックルのステータス効果:$(li)移動速度上昇 II$(li)採掘速度上昇 II$(li)跳躍力上昇 II"
+		}
+	]
+}

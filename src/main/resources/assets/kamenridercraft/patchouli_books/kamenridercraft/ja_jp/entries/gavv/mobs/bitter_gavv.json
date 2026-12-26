@@ -1,0 +1,17 @@
+{
+	"name": "仮面ライダービターガヴ",
+	"icon": "kamenridercraft:gavv_logo",
+	"category": "kamenridercraft:gavv/mobs",
+	"sortnum": 1,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"entity": "kamenridercraft:bitter_gavv",
+			"text": "登場作品:$(li)仮面ライダーガヴ (2024年TV放送)$(br)体力: 100"
+		},
+		{
+			"type": "patchouli:text",
+			"text": "$(l:gavv/mobs/agent)エージェント$(/l)を撃破した際に5％の確率で出現します。$(br2)特殊行動:$(li)$(l:gavv/items/mimic_keys#nyelv_mimic_key)ニェルブのミミックキー$(/l)を所持した状態で体力が75を下回ると$(l:gavv/riders/bitter_gavv#marble_breacookie)マーブルブレイクッキーフォーム$(/l)に変身します。$(br2)ドロップ品$(li)3-5 $(l:gavv/items/blank_gochizo)ブランクゴチゾウ$(/l)$(li)1 $(l:gavv/items/gochizo#sparkingummy_gochizo)スパーキングミゴチゾウ$(/l)$(li)1 $(l:gavv/items/gochizo#breacookie_gochizo)ブレイクッキーゴチゾウ$(/l) (16.7%)$(li)1 $(l:gavv/items/gochizo#vrocanspicy_gochizo)ブルキャンスパイシー$(/l) (16.7%)$(li)1 $(l:gavv/items/gochizo#bakibakistick_gochizo)バキバキスティックゴチゾウ$(/l) (8.3%)$(li)1 $(l:gavv/items/gochizo#chocold_gochizo)チョコルドゴチゾウ$(/l) (8.3%)$(li)1 $(l:gavv/items/gochizo#marble_breacookie_gochizo)マーブルブレイクッキーゴチゾウ$(/l) ($(l:gavv/items/mimic_keys#nyelv_mimic_key)ニェルブのミミックキー$(/l)を所持している状態のみ)"
+		}
+	]
+}

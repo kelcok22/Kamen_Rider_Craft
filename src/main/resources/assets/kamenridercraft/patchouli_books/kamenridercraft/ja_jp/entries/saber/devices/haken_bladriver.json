@@ -1,0 +1,30 @@
+{
+	"name": "覇剣ブレードライバー",
+	"icon": "kamenridercraft:haken_bladriver_falchion",
+	"category": "kamenridercraft:saber/devices",
+	"sortnum": 6,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"anchor": "haken_bladriver_falchion",
+			"text": "登場作品:$(li)劇場短編 仮面ライダーセイバー 不死鳥の剣士と破滅の本 (2020年劇場公開)$(br2)$(l:saber/devices/armor)セイバー装備一式$(/l)と共に装備すると$(l:saber/riders/falchion)仮面ライダーファルシオン$(/l)に変身できます。$(br2)聖剣を1スタック、ワンダーライドブックを3スタック分まで収納できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:saber/haken_bladriver_falchion",
+          "text": "ドロップするmob:$(li)$(l:saber/mobs/falchion)仮面ライダーファルシオン$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "haken_bladriver_tassel",
+			"title": "覇剣ブレードライバー(タッセル)",
+			"text": "登場作品:$(li)仮面ライダーセイバー ファイナルステージ＆番組キャストトークショー (2021年上演)$(br2)$(l:saber/devices/armor)セイバー装備一式$(/l)と共に装備すると$(l:saber/riders/tassel)仮面ライダータッセル$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:saber/haken_bladriver_tassel"
+		}
+	]
+}

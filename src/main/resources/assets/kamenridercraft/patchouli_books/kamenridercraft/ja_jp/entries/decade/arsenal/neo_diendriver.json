@@ -1,0 +1,16 @@
+{
+	"name": "ネオディエンドライバー",
+	"icon": "kamenridercraft:neo_diendriver",
+	"category": "kamenridercraft:decade/arsenal",
+	"sortnum": 2,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダージオウ (2018年TV放送)$(br2)$(l:decade/riders/diend#diend)仮面ライダーディエンド$(/l)の使用する武器として登場しました。$(br2)$(l:decade/devices/diend_belt)ディエンドベルト$(/l)の入手に使用されます。$(br2)3枚まで$(l:decade/items/kamenride_cards)カメンライドカード$(/l)や$(l:decade/arsenal/attackride_cards)アタックライドカード$(/l)を装填でき、発射することでライダーの召喚やアビリティの発動ができます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:zi_o/neo_diendriver"
+		}
+	]
+}

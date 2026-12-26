@@ -1,0 +1,552 @@
+{
+	"name": "ウィザードリング",
+	"icon": "kamenridercraft:light_ring",
+	"category": "kamenridercraft:wizard/arsenal",
+	"sortnum": 7,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"anchor": "light_ring",
+			"text": "登場作品:$(li)仮面ライダーウィザード (2012年TV放送)$(br2)使用すると暗視の効果を得られます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:light_ring",
+			"text": "ドロップするアイテム:$(li)$(l:wizard/items/unknown_wizard_rings#unknown_amber_ring)不明ウィザードリング(オレンジ)$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "excite_ring",
+			"title": "エキサイトウィザードリング",
+			"text": "登場作品:$(li)仮面ライダーウィザード (2012年TV放送)$(br2)使用すると攻撃力上昇 IIの効果を得られます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:excite_ring",
+			"title": " ",
+			"text": "ドロップするアイテム:$(li)$(l:wizard/items/unknown_wizard_rings#unknown_amber_ring)不明ウィザードリング(オレンジ)$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "defend_ring",
+			"title": "ディフェンドウィザードリング",
+			"text": "登場作品:$(li)仮面ライダーウィザード (2012年TV放送)$(br2)使用すると耐性 IIIの効果を得られます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:defend_ring",
+			"title": " ",
+			"text": "ドロップするアイテム:$(li)$(l:wizard/items/unknown_wizard_rings#unknown_amber_ring)不明ウィザードリング(オレンジ)$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "blizzard_ring",
+			"title": "ブリザードウィザードリング",
+			"text": "登場作品:$(li)仮面ライダーウィザード (2012年TV放送)$(br2)使用するとブリザードの効果を得られます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:blizzard_ring",
+			"title": " ",
+			"text": "ドロップするアイテム:$(li)$(l:wizard/items/unknown_wizard_rings#unknown_blue_ring)不明ウィザードリング(青)$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "gravity_ring",
+			"title": "グラビティウィザードリング",
+			"text": "登場作品:$(li)仮面ライダーウィザード (2012年TV放送)$(br2)使用すると重力 IIIの効果を得られます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:gravity_ring",
+			"title": " ",
+			"text": "ドロップするアイテム:$(li)$(l:wizard/items/unknown_wizard_rings#unknown_yellow_ring)不明ウィザードリング(黄)$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "thunder_ring",
+			"title": "サンダーウィザードリング",
+			"text": "登場作品:$(li)仮面ライダーウィザード (2012年TV放送)$(br2)使用すると向いている方向に雷を落とします。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:thunder_ring",
+			"title": " ",
+			"text": "ドロップするアイテム:$(li)$(l:wizard/items/unknown_wizard_rings#unknown_green_ring)不明ウィザードリング(緑)$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "explosion_ring",
+			"title": "エクスプロージョンウィザードリング",
+			"text": "登場作品:$(li)仮面ライダーウィザード (2012年TV放送)$(br2)使用すると向いている方向に爆発を起こします。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:explosion_ring",
+			"title": " ",
+			"text": "ドロップするアイテム:$(li)$(l:wizard/items/unknown_wizard_rings#unknown_violet_ring)不明ウィザードリング(紫)$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "teleport_ring",
+			"title": "テレポートウィザードリング",
+			"text": "登場作品:$(li)仮面ライダーウィザード (2012年TV放送)$(br2)使用すると最後に登録したスポーン地点にワープします。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:teleport_ring",
+			"title": " ",
+			"text": "ドロップするアイテム:$(li)$(l:wizard/items/unknown_wizard_rings#unknown_violet_ring)不明ウィザードリング(紫)$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "connect_ring",
+			"title": "コネクトウィザードリング",
+			"text": "登場作品:$(li)仮面ライダーウィザード (2012年TV放送)$(br2)使用すると遠隔でエンダーチェスを使用することができます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:connect_ring",
+			"title": " ",
+			"text": "ドロップするアイテム:$(li)$(l:wizard/items/unknown_wizard_rings#unknown_amber_ring)不明ウィザードリング(オレンジ)$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "sleep_ring",
+			"title": "スリープウィザードリング",
+			"text": "登場作品:$(li)仮面ライダーウィザード (2012年TV放送)$(br2)使用すると夜をスキップ出来ます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:sleep_ring",
+			"title": " ",
+			"text": "ドロップするアイテム:$(li)$(l:wizard/items/unknown_wizard_rings#unknown_amber_ring)不明ウィザードリング(オレンジ)$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "bind_ring",
+			"title": "バインドウィザードリング",
+			"text": "登場作品:$(li)仮面ライダーウィザード (2012年TV放送)$(br2)使用すると向いている方向にクモの巣を生成できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:bind_ring",
+			"title": " ",
+			"text": "ドロップするアイテム:$(li)$(l:wizard/items/unknown_wizard_rings#unknown_amber_ring)不明ウィザードリング(オレンジ)$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "fall_ring",
+			"title": "フォールウィザードリング",
+			"text": "登場作品:$(li)仮面ライダーウィザード (2012年TV放送)$(br2)使用すると足元に穴が開き、落ちてしまいます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:fall_ring",
+			"title": " ",
+			"text": "ドロップするアイテム:$(li)$(l:wizard/items/unknown_wizard_rings#unknown_cyan_ring)不明ウィザードリング(青緑)$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "kick_strike_ring",
+			"title": "キックストライクウィザードリング",
+			"text": "登場作品:$(li)仮面ライダーウィザード (2012年TV放送)$(br2)使用すると攻撃力上昇 IIIと跳躍力上昇 Xの効果を得られます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:kick_strike_ring",
+			"title": " ",
+			"text": "ドロップするアイテム:$(li)$(l:wizard/items/unknown_wizard_rings#unknown_amber_ring)不明ウィザードリング(オレンジ)$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "eclipse_ring",
+			"title": "エクリプスウィザードリング",
+			"text": "登場作品:$(li)仮面ライダーウィザード (2012年TV放送)$(br2)使用すると時間を夜にできます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:eclipse_ring",
+			"title": " ",
+			"text": "ドロップするアイテム:$(li)$(l:wizard/items/unknown_wizard_rings#unknown_violet_ring)不明ウィザードリング(紫)$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "liquid_ring",
+			"title": "リキッドウィザードリング",
+			"text": "登場作品:$(li)仮面ライダーウィザード (2012年TV放送)$(br2)使用するとイルカの好意 Xと水中呼吸の効果を得られます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:liquid_ring",
+			"title": " ",
+			"text": "ドロップするアイテム:$(li)$(l:wizard/items/unknown_wizard_rings#unknown_amber_ring)不明ウィザードリング(オレンジ)$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "drill_ring",
+			"title": "ドリルウィザードリング",
+			"text": "登場作品:$(li)仮面ライダーウィザード (2012年TV放送)$(br2)使用すると採掘速度上昇 IVの効果を得られます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:drill_ring",
+			"title": " ",
+			"text": "ドロップするアイテム:$(li)$(l:wizard/items/unknown_wizard_rings#unknown_amber_ring)不明ウィザードリング(オレンジ)$(/l)"
+		},
+      {
+        "type": "patchouli:text",
+        "anchor": "big_ring",
+        "title": "ビッグウィザードリング",
+        "text": "登場作品:$(li)仮面ライダーウィザード (2012年TV放送)$(br2)使用するとジャイアント IIIの効果を得られます。"
+      },
+      {
+        "type": "patchouli:spotlight",
+        "link_recipe": true,
+        "item": "kamenridercraft:big_ring",
+        "title": " ",
+        "text": "ドロップするアイテム:$(li)$(l:wizard/items/unknown_wizard_rings#unknown_amber_ring)不明ウィザードリング(オレンジ)$(/l)"
+      },
+      {
+        "type": "patchouli:text",
+        "anchor": "big_ring_color_ver",
+        "title": "ビッグウィザードリング(オリジナルカラーver.)",
+        "text": "登場作品:$(li)ビッグウィザードリング テレマガオリジナルカラーVer. (2012年玩具収録)$(br2)使用するとジャイアント Vの効果を得られます。"
+      },
+      {
+        "type": "patchouli:spotlight",
+        "link_recipe": true,
+        "item": "kamenridercraft:big_ring_color_ver",
+        "title": " ",
+        "text": "ドロップするアイテム:$(li)$(l:wizard/items/unknown_wizard_rings#unknown_amber_ring)不明ウィザードリング(オレンジ)$(/l)"
+      },
+		{
+			"type": "patchouli:text",
+			"anchor": "small_ring",
+			"title": "スモールウィザードリング",
+			"text": "登場作品:$(li)仮面ライダーウィザード (2012年TV放送)$(br2)使用するとシュリンク XXIの効果を得られます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:small_ring",
+			"title": " ",
+			"text": "ドロップするアイテム:$(li)$(l:wizard/items/unknown_wizard_rings#unknown_amber_ring)不明ウィザードリング(オレンジ)$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "flower_ring",
+			"title": "フラワーウィザードリング",
+			"text": "登場作品:$(li)劇場版 仮面ライダーウィザード IN MAGIC LAND (2013年劇場公開)$(br2)使用するとポピーを入手できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:flower_ring",
+			"title": " ",
+			"text": "ドロップするアイテム:$(li)$(l:wizard/items/unknown_wizard_rings#unknown_amber_ring)不明ウィザードリング(オレンジ)$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "extend_ring",
+			"title": "エクステンドウィザードリング",
+			"text": "登場作品:$(li)仮面ライダーウィザード (2012年TV放送)$(br2)使用すると長腕 Vの効果を得られます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:extend_ring",
+			"title": " ",
+			"text": "ドロップするアイテム:$(li)$(l:wizard/items/unknown_wizard_rings#unknown_amber_ring)不明ウィザードリング(オレンジ)$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "smell_ring",
+			"title": "スメルウィザードリング",
+			"text": "登場作品:$(li)仮面ライダーウィザード (2012年TV放送)$(br2)使用すると臭いの効果を得られます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:smell_ring",
+			"title": " ",
+			"text": "ドロップするアイテム:$(li)$(l:wizard/items/unknown_wizard_rings#unknown_amber_ring)不明ウィザードリング(オレンジ)$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "merry_christmas_ring",
+			"title": "メリークリスマスウィザードリング",
+			"text": "登場作品:$(li)仮面ライダーウィザード (2012年TV放送)$(br2)使用するとメリークリスマスの効果を得られます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:merry_christmas_ring",
+			"title": " ",
+			"text": "ドロップするアイテム:$(li)$(l:wizard/items/unknown_wizard_rings#unknown_amber_ring)不明ウィザードリング(オレンジ)$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "time_ring",
+			"title": "タイムウィザードリング",
+			"text": "登場作品:$(li)仮面ライダーウィザード (2012年TV放送)$(br2)使用するとタイムの効果を得られます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:time_ring",
+			"title": " ",
+			"text": "ドロップするアイテム:$(li)$(l:wizard/items/unknown_wizard_rings#unknown_cyan_ring)不明ウィザードリング(青緑)$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "copy_ring",
+			"title": "コピーウィザードリング",
+			"text": "登場作品:$(li)仮面ライダーウィザード (2012年TV放送)$(br2)使用すると自身のコピーを召喚できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:copy_ring",
+			"title": " ",
+			"text": "ドロップするアイテム:$(li)$(l:wizard/items/unknown_wizard_rings#unknown_amber_ring)不明ウィザードリング(オレンジ)$(/l)"
+		},
+      {
+        "type": "patchouli:text",
+        "anchor": "flame_ring_color_ver",
+        "title": "フレイムウィザードリング(オリジナルカラーver.)",
+        "text": "登場作品:$(li)フレイムウィザードリング ナムコオリジナルカラーver (2012年玩具収録)$(br2)使用すると火炎耐性の効果を得られます。"
+      },
+      {
+        "type": "patchouli:spotlight",
+        "link_recipe": true,
+        "item": "kamenridercraft:flame_ring_color_ver",
+        "title": " ",
+        "text": "ドロップするアイテム:$(li)$(l:wizard/items/unknown_wizard_rings#unknown_red_ring)不明ウィザードリング(赤)$(/l)"
+      },
+      {
+        "type": "patchouli:text",
+        "anchor": "water_ring_color_ver",
+        "title": "ウォーターウィザードリング(オリジナルカラーver.)",
+        "text": "登場作品:$(li)ウォーターウィザードリング ナムコオリジナルカラーver (2012年玩具収録)$(br2)使用すると水中呼吸の効果を得られます。"
+      },
+      {
+        "type": "patchouli:spotlight",
+        "link_recipe": true,
+        "item": "kamenridercraft:water_ring_color_ver",
+        "title": " ",
+        "text": "ドロップするアイテム:$(li)$(l:wizard/items/unknown_wizard_rings#unknown_blue_ring)不明ウィザードリング(青)$(/l)"
+      },
+      {
+        "type": "patchouli:text",
+        "anchor": "kuuga_ring",
+        "title": "クウガウィザードリング",
+        "text": "登場作品:$(li)仮面ライダーウィザード (2012年TV放送)$(br2)$(l:kuuga/riders/kuuga)仮面ライダークウガ$(/l)を召喚できます。"
+      },
+      {
+        "type": "patchouli:spotlight",
+        "link_recipe": true,
+        "item": "kamenridercraft:kuuga_ring",
+        "title": " ",
+        "text": "サバイバルでの入手は現時点で不可能です。"
+      },
+      {
+        "type": "patchouli:text",
+        "anchor": "agito_ring",
+        "title": "アギトウィザードリング",
+        "text": "登場作品:$(li)仮面ライダーウィザード (2012年TV放送)$(br2)$(l:agito/riders/agito)仮面ライダーアギト$(/l)を召喚できます。"
+      },
+      {
+        "type": "patchouli:spotlight",
+        "link_recipe": true,
+        "item": "kamenridercraft:agito_ring",
+        "title": " ",
+        "text": "サバイバルでの入手は現時点で不可能です。"
+      },
+      {
+        "type": "patchouli:text",
+        "anchor": "ryuki_ring",
+        "title": "龍騎ウィザードリング",
+        "text": "登場作品:$(li)仮面ライダーウィザード (2012年TV放送)$(br2)$(l:ryuki/riders/ryuki)仮面ライダー龍騎$(/l)を召喚できます。"
+      },
+      {
+        "type": "patchouli:spotlight",
+        "link_recipe": true,
+        "item": "kamenridercraft:ryuki_ring",
+        "title": " ",
+        "text": "サバイバルでの入手は現時点で不可能です。"
+      },
+      {
+        "type": "patchouli:text",
+        "anchor": "faiz_ring",
+        "title": "ファイズウィザードリング",
+        "text": "登場作品:$(li)仮面ライダーウィザード (2012年TV放送)$(br2)$(l:faiz/riders/faiz)仮面ライダーファイズ$(/l)を召喚できます。"
+      },
+      {
+        "type": "patchouli:spotlight",
+        "link_recipe": true,
+        "item": "kamenridercraft:faiz_ring",
+        "title": " ",
+        "text": "サバイバルでの入手は現時点で不可能です。"
+      },
+      {
+        "type": "patchouli:text",
+        "anchor": "blade_ring",
+        "title": "ブレイドウィザードリング",
+        "text": "登場作品:$(li)仮面ライダーウィザード (2012年TV放送)$(br2)$(l:blade/riders/blade)仮面ライダーブレイド$(/l)を召喚できます。"
+      },
+      {
+        "type": "patchouli:spotlight",
+        "link_recipe": true,
+        "item": "kamenridercraft:blade_ring",
+        "title": " ",
+        "text": "サバイバルでの入手は現時点で不可能です。"
+      },
+      {
+        "type": "patchouli:text",
+        "anchor": "hibiki_ring",
+        "title": "響鬼ウィザードリング",
+        "text": "登場作品:$(li)仮面ライダーウィザード (2012年TV放送)$(br2)$(l:hibiki/riders/hibiki)仮面ライダー響鬼$(/l)を召喚できます。"
+      },
+      {
+        "type": "patchouli:spotlight",
+        "link_recipe": true,
+        "item": "kamenridercraft:hibiki_ring",
+        "title": " ",
+        "text": "サバイバルでの入手は現時点で不可能です。"
+      },
+      {
+        "type": "patchouli:text",
+        "anchor": "kabuto_ring",
+        "title": "カブトウィザードリング",
+        "text": "登場作品:$(li)仮面ライダーウィザード (2012年TV放送)$(br2)$(l:kabuto/riders/kabuto)仮面ライダーカブト$(/l)を召喚できます。"
+      },
+      {
+        "type": "patchouli:spotlight",
+        "link_recipe": true,
+        "item": "kamenridercraft:kabuto_ring",
+        "title": " ",
+        "text": "サバイバルでの入手は現時点で不可能です。"
+      },
+      {
+        "type": "patchouli:text",
+        "anchor": "den_o_ring",
+        "title": "電王ウィザードリング",
+        "text": "登場作品:$(li)仮面ライダーウィザード (2012年TV放送)$(br2)$(l:den_o/riders/den_o)仮面ライダー電王$(/l)を召喚できます。"
+      },
+      {
+        "type": "patchouli:spotlight",
+        "link_recipe": true,
+        "item": "kamenridercraft:den_o_ring",
+        "title": " ",
+        "text": "サバイバルでの入手は現時点で不可能です。"
+      },
+      {
+        "type": "patchouli:text",
+        "anchor": "kiva_ring",
+        "title": "キバウィザードリング",
+        "text": "登場作品:$(li)仮面ライダーウィザード (2012年TV放送)$(br2)$(l:kiva/riders/kiva)仮面ライダーキバ$(/l)を召喚できます。"
+      },
+      {
+        "type": "patchouli:spotlight",
+        "link_recipe": true,
+        "item": "kamenridercraft:kiva_ring",
+        "title": " ",
+        "text": "サバイバルでの入手は現時点で不可能です。"
+      },
+      {
+        "type": "patchouli:text",
+        "anchor": "decade_ring",
+        "title": "ディケイドウィザードリング",
+        "text": "登場作品:$(li)仮面ライダーウィザード (2012年TV放送)$(br2)$(l:decade/riders/decade)仮面ライダーディケイド$(/l)を召喚できます。"
+      },
+      {
+        "type": "patchouli:spotlight",
+        "link_recipe": true,
+        "item": "kamenridercraft:decade_ring",
+        "title": " ",
+        "text": "サバイバルでの入手は現時点で不可能です。"
+      },
+      {
+        "type": "patchouli:text",
+        "anchor": "double_ring",
+        "title": "Wウィザードリング",
+        "text": "登場作品:$(li)仮面ライダーウィザード (2012年TV放送)$(br2)$(l:w/riders/double)仮面ライダーW$(/l)を召喚できます。"
+      },
+      {
+        "type": "patchouli:spotlight",
+        "link_recipe": true,
+        "item": "kamenridercraft:double_ring",
+        "title": " ",
+        "text": "サバイバルでの入手は現時点で不可能です。"
+      },
+      {
+        "type": "patchouli:text",
+        "anchor": "accel_ring",
+        "title": "アクセルウィザードリング",
+        "text": "登場作品:$(li)仮面ライダー×仮面ライダー ウィザード&フォーゼ MOVIE大戦アルティメイタム (2012年劇場公開)$(br2)$(l:w/riders/accel)仮面ライダーアクセル$(/l)を召喚できます。"
+      },
+      {
+        "type": "patchouli:spotlight",
+        "link_recipe": true,
+        "item": "kamenridercraft:accel_ring",
+        "title": " ",
+        "text": "サバイバルでの入手は現時点で不可能です。"
+      },
+      {
+        "type": "patchouli:text",
+        "anchor": "ooo_ring",
+        "title": "オーズウィザードリング",
+        "text": "登場作品:$(li)仮面ライダーウィザード (2012年TV放送)$(br2)$(l:ooo/riders/ooo)仮面ライダーオーズ$(/l)を召喚できます。"
+      },
+      {
+        "type": "patchouli:spotlight",
+        "link_recipe": true,
+        "item": "kamenridercraft:ooo_ring",
+        "title": " ",
+        "text": "サバイバルでの入手は現時点で不可能です。"
+      },
+      {
+        "type": "patchouli:text",
+        "anchor": "birth_ring",
+        "title": "バースウィザードリング",
+        "text": "登場作品:$(li)仮面ライダー×仮面ライダー ウィザード&フォーゼ MOVIE大戦アルティメイタム (2012年劇場公開)$(br2)$(l:ooo/riders/birth)仮面ライダーバース$(/l)を召喚できます。"
+      },
+      {
+        "type": "patchouli:spotlight",
+        "link_recipe": true,
+        "item": "kamenridercraft:birth_ring",
+        "title": " ",
+        "text": "サバイバルでの入手は現時点で不可能です。"
+      },
+      {
+        "type": "patchouli:text",
+        "anchor": "fourze_ring",
+        "title": "フォーゼウィザードリング",
+        "text": "登場作品:$(li)仮面ライダーウィザード (2012年TV放送)$(br2)$(l:fourze/riders/fourze)仮面ライダーフォーゼ$(/l)を召喚できます。"
+      },
+      {
+        "type": "patchouli:spotlight",
+        "link_recipe": true,
+        "item": "kamenridercraft:fourze_ring",
+        "title": " ",
+        "text": "サバイバルでの入手は現時点で不可能です。"
+      }
+	]
+}

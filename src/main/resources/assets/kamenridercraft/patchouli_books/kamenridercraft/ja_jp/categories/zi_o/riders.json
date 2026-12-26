@@ -1,0 +1,7 @@
+{
+	"parent": "kamenridercraft:zi_o/main",
+    "name": "ライダー",
+    "description": "仮面ライダージオウに関連するプレイヤーが変身可能なライダーと怪人一覧です。",
+    "icon": "kamenridercraft:zi_o_head",
+    "sortnum": 0
+}

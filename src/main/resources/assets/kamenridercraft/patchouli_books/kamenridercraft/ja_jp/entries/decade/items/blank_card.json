@@ -1,0 +1,17 @@
+{
+	"name": "ブランク(カード)",
+	"icon": "kamenridercraft:blank_card",
+	"category": "kamenridercraft:decade/items",
+	"sortnum": 1,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダーディケイド (2009年TV放送)$(br2)仮面ライダーディケイドに関連するほとんどの武器と装備の作成、修理に使われます。$(br2)右クリックすることで様々なライダーカードを入手できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:decade/blank_card",
+			"text": "ドロップするmob: $(l:decade/mobs/decade_violent)仮面ライダーディケイド激情態$(/l)$(br2)ドロップ品:$(li)$(l:decade/items/kamenride_cards#decade_card)カメンライド ディケイド$(/l) (58.8%)$(li)$(l:decade/items/kamenride_cards#diend_card)カメンライド ディエンド$(/l) (29.4%)$(li)$(l:decade/items/kamenride_cards#dark_decade_card)カメンライド ダークディケイド$(/l) (5.9%)$(li)$(l:decade/items/gackt_card)カメンライド ガクト$(/l) (5.9%)"
+		}
+	]
+}

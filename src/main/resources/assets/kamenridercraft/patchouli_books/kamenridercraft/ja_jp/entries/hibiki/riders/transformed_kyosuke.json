@@ -1,0 +1,21 @@
+{
+	"name": "京介変身態(仮面ライダー強鬼)",
+	"icon": "kamenridercraft:henshin_onsa_kyoki",
+	"category": "kamenridercraft:hibiki/riders",
+	"sortnum": 13,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:kyosukedriver\",Count:1b},{id:\"kamenridercraft:hibikilegs\",Count:1b},{id:\"kamenridercraft:hibikitroso\",Count:1b},{id:\"kamenridercraft:hibikihead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": " ",
+			"text": ""
+		},
+		{
+			"type": "patchouli:text",
+			"title": "京介変身態",
+			"text": "登場作品:$(li)仮面ライダー響鬼 (2005年TV放送)$(br2)$(l:hibiki/devices/ongekiko#kyosukedriver)音撃鼓(強鬼)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇$(li)採掘速度上昇 II$(li)攻撃力上昇"
+		}
+	]
+}

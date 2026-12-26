@@ -1,0 +1,31 @@
+{
+	"name": "エボルドライバー",
+	"icon": "kamenridercraft:evol_driver",
+	"category": "kamenridercraft:build/devices",
+	"sortnum": 3,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"anchor": "evol_driver",
+			"text": "登場作品:$(li)仮面ライダービルド (2017年TV放送)$(br2)$(l:build/devices/armor)ビルド装備一式$(/l)と共に装備すると$(l:build/riders/evol)仮面ライダーエボル$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:build/evol_driver",
+          "text": "ドロップするmob:$(li)$(l:build/mobs/evol)仮面ライダーエボル$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "evol_driver_mad_rogue",
+			"title": "エボルドライバー(マッドローグ)",
+			"text": "登場作品:$(li)仮面ライダービルド (2017年TV放送)$(br2)$(l:build/devices/armor)ビルド装備一式$(/l)と共に装備すると$(l:build/riders/madrogue)仮面ライダーマッドローグ$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:build/evol_driver_mad_rogue",
+          "text": "ドロップするmob:$(li)$(l:build/mobs/mad_rogue)仮面ライダーマッドローグ$(/l)"
+		}
+	]
+}

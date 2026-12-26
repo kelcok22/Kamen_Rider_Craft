@@ -1,0 +1,24 @@
+{
+	"name": "THE FIRST&NEXT装備一式",
+	"icon": "kamenridercraft:the_ichigo_head",
+	"category": "kamenridercraft:the_series/devices",
+	"sortnum": 0,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "THE FIRST&NEXT系ライダーのベルトと共に装備することで、該当するライダーに変身することができます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:the_series/the_ichigo_head"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:the_series/the_ichigo_troso"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:the_series/the_ichigo_legs"
+		}
+	]
+}

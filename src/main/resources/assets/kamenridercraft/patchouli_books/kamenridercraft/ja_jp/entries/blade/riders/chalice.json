@@ -1,0 +1,64 @@
+{
+	"name": "仮面ライダーカリス",
+	"icon": "kamenridercraft:change_mantis",
+	"category": "kamenridercraft:blade/riders",
+	"sortnum": 2,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"anchor": "chalice",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:chalice_rouzer\",components:{custom_data:{slot_tex1:\"kamenridercraft:change_mantis\"}},Count:1b},{id:\"kamenridercraft:bladelegs\",Count:1b},{id:\"kamenridercraft:bladetroso\",Count:1b},{id:\"kamenridercraft:bladehead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": " ",
+			"text": "$(l:blade/items/rouze_cards#change_mantis)チェンジマンティス$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーカリス",
+			"text": "登場作品:$(li)仮面ライダーブレイド (2004年TV放送)$(br2)$(l:blade/devices/chalice_rouzer)カリスラウザー$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 II$(li)耐性 II$(li)攻撃力上昇 III"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "wild",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:chalice_rouzer\",components:{custom_data:{slot_tex1:\"kamenridercraft:evolution_paradoxa\"}},Count:1b},{id:\"kamenridercraft:bladelegs\",Count:1b},{id:\"kamenridercraft:bladetroso\",Count:1b},{id:\"kamenridercraft:bladehead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ワイルドカリス",
+			"text": "$(l:blade/items/rouze_cards#evolution_paradoxa)エボリューションパラドキサ$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーカリス",
+			"text": "登場作品:$(li)仮面ライダーブレイド (2004年TV放送)$(br2)$(l:blade/devices/chalice_rouzer)カリスラウザー$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)耐性 IV$(li)採掘速度上昇$(li)跳躍力上昇$(li)攻撃力上昇 IV"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "super_mode",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:chalice_rouzer\",components:{custom_data:{slot_tex1:\"kamenridercraft:shadowmantis\"}},Count:1b},{id:\"kamenridercraft:bladelegs\",Count:1b},{id:\"kamenridercraft:bladetroso\",Count:1b},{id:\"kamenridercraft:bladehead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "スーパーモード",
+			"text": "$(l:misc/items/ride_monster_cards#shadowmantis)シャドーマンティスライドモンスターカード$(/l)を所持した状態で変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーカリス",
+			"text": "登場作品:$(li)駈斗戦士 仮面ライダーズ (2009年漫画連載、玩具収録)$(br2)$(l:blade/devices/chalice_rouzer)カリスラウザー$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)飛行 II$(li)移動速度上昇 II$(li)耐性 II$(li)攻撃力上昇 III"
+		},
+      {
+        "type": "patchouli:entity",
+        "anchor": "chalice_choco",
+        "entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:chalice_rouzer\",components:{custom_data:{slot_tex1:\"kamenridercraft:final_form_ride_chalice_choco\"}},Count:1b},{id:\"kamenridercraft:bladelegs\",Count:1b},{id:\"kamenridercraft:bladetroso\",Count:1b},{id:\"kamenridercraft:bladehead\",Count:1b}]}",
+        "scale": -1,
+        "offset": 0.1,
+        "name": "カリスチョコ",
+        "text": "$(l:decade/items/final_formride_cards#chalice_choco)ファイナルフォームライド カリスチョコ$(/l)を使用することで変身可能。"
+      },
+      {
+        "type": "patchouli:text",
+        "title": "仮面ライダーカリス",
+        "text": "登場作品:$(li)ネット版 オーズ・電王・オールライダー レッツゴー仮面ライダー ～ガチで探せ！君だけのライダー48～ (2011年配信開始)$(br2)$(l:blade/devices/chalice_rouzer)カリスラウザー$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)シュリンク VI$(li)移動速度低下 III$(li)満腹度回復"
+      }
+	]
+}

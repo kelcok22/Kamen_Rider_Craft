@@ -1,0 +1,17 @@
+{
+	"name": "大量発生型相変異バッタオーグ",
+	"icon": "kamenridercraft:prana_infused_rider_circuit",
+	"category": "kamenridercraft:shin_kamen_rider/mobs",
+	"sortnum": 0,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"entity": "kamenridercraft:batta_augment",
+			"text": "登場作品:$(li)シン・仮面ライダー (2023年劇場公開)$(br)体力: 45"
+		},
+		{
+			"type": "patchouli:text",
+			"text": "出現場所:未定$(br2)ドロップ品$(li)4-6 $(l:shin_kamen_rider/items/prana_infused_rider_circuit)プラーナ注入ライダーサーキット$(/l)$(li)1 $(l:shin_kamen_rider/items/typhoon_energy_converters#shin_typhoon_core)タイフーンコア(第1号)$(/l) (20%)$(li)1 $(l:shin_kamen_rider/items/typhoon_energy_converters#shin_typhoon_core2)タイフーンコア(第2号)$(/l) (20%)$(li)1 $(l:shin_kamen_rider/items/prana_infused_rider_circuit)プラーナ注入ライダーサーキット$(/l) (60%)$(br2)撃破時に出現$(li)$(l:shin_kamen_rider/mobs/shin_no_0)仮面ライダー第0号$(/l) (10%)"
+		}
+	]
+}

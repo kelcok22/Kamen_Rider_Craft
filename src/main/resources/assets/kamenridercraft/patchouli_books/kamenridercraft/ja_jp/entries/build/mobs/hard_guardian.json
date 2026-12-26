@@ -1,0 +1,21 @@
+{
+	"name": "ハードガーディアン",
+	"icon": "kamenridercraft:build_logo",
+	"category": "kamenridercraft:build/mobs",
+	"sortnum": 3,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"entity": "kamenridercraft:hard_guardian",
+			"text": "登場作品:$(li)仮面ライダービルド (2017年TV放送)$(br)体力: 30"
+		},
+		{
+			"type": "patchouli:text",
+			"text": "出現場所: 歪んだ森、$(l:build/structures/pandora_tower)パンドラタワー$(/l)$(br2)ドロップ品$(li)2-4 $(l:build/items/full_bottle)エンプティボトル$(/l)$(li)1 $(l:build/items/full_bottle)エンプティボトル$(/l) (47.1%)$(li)1 $(l:build/items/fullbottles#black_lost_bat_full_bottle)バットロストフルボトル$(/l) (5.9%)$(li)1 $(l:build/items/fullbottles#black_lost_cd_full_bottle)CDロストフルボトル$(/l) (5.9%)$(li)1 $(l:build/items/fullbottles#black_lost_castle_full_bottle)キャッスルロストフルボトル$(/l) (5.9%)$(li)1 $(l:build/items/fullbottles#black_lost_fukurou_full_bottle)フクロウロストフルボトル$(/l) (5.9%)$(li)1 $(l:build/items/fullbottles#black_lost_kuwagata_full_bottle)クワガタロストフルボトル$(/l) (5.9%)$(li)1 $(l:build/items/fullbottles#black_lost_shimauma_full_bottle)シマウマロストフルボトル$(/l) (5.9%)"
+		},
+		{
+			"type": "patchouli:text",
+			"text": "$(li)1 $(l:build/items/fullbottles#black_lost_hammer_full_bottle)ハンマーロストフルボトル$(/l) (5.9%)$(li)1 $(l:build/items/fullbottles#black_lost_spanner_full_bottle)スパナロストフルボトル$(/l) (5.9%)$(li)1 $(l:build/items/fullbottles#black_lost_hasami_full_bottle)ハサミロストフルボトル$(/l) (5.9%)"
+		}
+	]
+}

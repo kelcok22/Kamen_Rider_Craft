@@ -1,0 +1,16 @@
+{
+	"name": "クローズマグマナックル",
+	"icon": "kamenridercraft:magma_knuckle",
+	"category": "kamenridercraft:build/arsenal",
+	"sortnum": 7,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダービルド (2017年TV放送)$(br2)$(l:build/riders/cross-z#magma)クローズマグマ$(/l)の使用する武器として登場しました。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:build/magma_knuckle"
+		}
+	]
+}

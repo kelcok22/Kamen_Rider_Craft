@@ -1,0 +1,106 @@
+{
+	"name": "仮面ライダーパンクジャック",
+	"icon": "kamenridercraft:desire_driver_punkjack",
+	"category": "kamenridercraft:geats/riders",
+	"sortnum": 4,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"anchor": "entry",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:desire_driver_punkjack\",components:{custom_data:{slot_tex1:\"kamenridercraft:punkjack_rider_core_id\",slot_tex2:\"kamenridercraft:blank_form\",slot_tex3:\"kamenridercraft:blank_form\"}},Count:1b},{id:\"kamenridercraft:geatslegs\",Count:1b},{id:\"kamenridercraft:geatstroso\",Count:1b},{id:\"kamenridercraft:geatshead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "エントリーフォーム",
+			"text": "$(l:geats/items/rider_core_ids#punkjack_rider_core_id)仮面ライダーパンクジャックコアID$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーパンクジャック",
+			"text": "登場作品:$(li)仮面ライダーギーツ (2022年TV放送)$(br2)$(l:geats/devices/desire_driver#desire_driver_punkjack)デザイアドライバー(パンクジャック)$(/l)を装備することで変身可能。$(br2)コアIDのステータス効果:$(li)移動速度上昇 II$(li)跳躍力上昇"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "monster",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:desire_driver_punkjack\",components:{custom_data:{slot_tex1:\"kamenridercraft:punkjack_rider_core_id\",slot_tex2:\"kamenridercraft:monster_raise_buckle\",slot_tex3:\"kamenridercraft:blank_form\"}},Count:1b},{id:\"kamenridercraft:geatslegs\",Count:1b},{id:\"kamenridercraft:geatstroso\",Count:1b},{id:\"kamenridercraft:geatshead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "モンスターフォーム",
+			"text": "$(l:geats/items/raise_buckles#monster_raise_buckle)モンスターバックル$(/l)を使用することで変身可能。 (メインハンドで使用すると右スロットに、オフハンドで使用すると左スロットに装填します)"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーパンクジャック",
+			"text": "登場作品:$(li)仮面ライダーギーツ (2022年TV放送)$(br2)$(l:geats/devices/desire_driver#desire_driver_punkjack)デザイアドライバー(パンクジャック)$(/l)を装備することで変身可能。$(br2)このフォームは、$(l:geats/riders/xgeats)Xギーツ$(/l)及び$(l:geats/riders/dooms_geats)ドゥームズギーツ$(/l)を除く、すべてのデザイアドライバー使用ライダーが変身できます。$(br2)コアIDのステータス効果:$(li)移動速度上昇 II$(li)跳躍力上昇$(br2)モンスターバックルのステータス効果:$(li)パンチ V$(li)攻撃力上昇 VIII (素手状態のみ)$(li)耐性 II"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "shield",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:desire_driver_punkjack\",components:{custom_data:{slot_tex1:\"kamenridercraft:punkjack_rider_core_id\",slot_tex2:\"kamenridercraft:shield_raise_buckle\",slot_tex3:\"kamenridercraft:blank_form\"}},Count:1b},{id:\"kamenridercraft:geatslegs\",Count:1b},{id:\"kamenridercraft:geatstroso\",Count:1b},{id:\"kamenridercraft:geatshead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "アームドシールド",
+			"text": "$(l:geats/items/raise_buckles#shield_raise_buckle)シールドバックル$(/l)を使用することで変身可能。 (メインハンドで使用すると右スロットに、オフハンドで使用すると左スロットに装填します)"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーパンクジャック",
+			"text": "登場作品:$(li)仮面ライダーギーツ (2022年TV放送)$(br2)$(l:geats/devices/desire_driver#desire_driver_punkjack)デザイアドライバー(パンクジャック)$(/l)を装備することで変身可能。$(br2)このフォームは、$(l:geats/riders/xgeats)Xギーツ$(/l)及び$(l:geats/riders/dooms_geats)ドゥームズギーツ$(/l)を除く、すべてのデザイアドライバー使用ライダーが変身できます。$(br2)コアIDのステータス効果:$(li)移動速度上昇 II$(li)跳躍力上昇$(br2)シールドバックルのステータス効果:$(li)耐性"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "ninjamonster",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:desire_driver_punkjack\",components:{custom_data:{slot_tex1:\"kamenridercraft:punkjack_rider_core_id\",slot_tex2:\"kamenridercraft:ninja_raise_buckle_fever\",slot_tex3:\"kamenridercraft:monster_raise_buckle\"}},Count:1b},{id:\"kamenridercraft:geatslegs\",Count:1b},{id:\"kamenridercraft:geatstroso\",Count:1b},{id:\"kamenridercraft:geatshead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ニンジャモンスターフォーム",
+			"text": "$(l:geats/items/raise_buckles#fever_slot_raise_buckle)フィーバースロットバックル$(/l)をメインハンドに、$(l:geats/items/raise_buckles#monster_raise_buckle)モンスターバックル$(/l)をオフハンドに持って使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーパンクジャック",
+			"text": "登場作品:$(li)仮面ライダーギーツ (2022年TV放送)$(br2)$(l:geats/devices/desire_driver#desire_driver_punkjack)デザイアドライバー(パンクジャック)$(/l)を装備することで変身可能。$(br2)このフォームは、$(l:geats/riders/xgeats)Xギーツ$(/l)及び$(l:geats/riders/dooms_geats)ドゥームズギーツ$(/l)を除く、すべてのデザイアドライバー使用ライダーが変身できます。$(br2)コアIDのステータス効果:$(li)移動速度上昇 II$(li)跳躍力上昇$(br2)ニンジャバックルのステータス効果:$(li)移動速度上昇 III$(li)採掘速度上昇 II$(li)跳躍力上昇 V$(br2)モンスターバックルのステータス効果:$(li)パンチ V$(li)攻撃力上昇 VIII (素手状態のみ)$(li)耐性 II"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "fever_monster",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:desire_driver_punkjack\",components:{custom_data:{slot_tex1:\"kamenridercraft:punkjack_rider_core_id\",slot_tex2:\"kamenridercraft:monster_raise_buckle_fever\",slot_tex3:\"kamenridercraft:monster_raise_buckle\"}},Count:1b},{id:\"kamenridercraft:geatslegs\",Count:1b},{id:\"kamenridercraft:geatstroso\",Count:1b},{id:\"kamenridercraft:geatshead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "フィーバーモンスターフォーム",
+			"text": "$(l:geats/items/raise_buckles#fever_slot_raise_buckle)フィーバースロットバックル$(/l)をメインハンドに、$(l:geats/items/raise_buckles#monster_raise_buckle)モンスターバックル$(/l)をオフハンドに持って使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーパンクジャック",
+			"text": "登場作品:$(li)仮面ライダーギーツ (2022年TV放送)$(br2)$(l:geats/devices/desire_driver#desire_driver_punkjack)デザイアドライバー(パンクジャック)$(/l)を装備することで変身可能。$(br2)このフォームは、$(l:geats/riders/xgeats)Xギーツ$(/l)及び$(l:geats/riders/dooms_geats)ドゥームズギーツ$(/l)を除く、すべてのデザイアドライバー使用ライダーが変身できます。$(br2)コアIDのステータス効果:$(li)移動速度上昇 II$(li)跳躍力上昇$(br2)モンスターバックルのステータス効果:$(li)パンチ VII$(li)攻撃力上昇 X (素手状態のみ)$(li)移動速度上昇 IV$(li)耐性 IV$(li)跳躍力上昇 III"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "beat",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:desire_driver_punkjack\",components:{custom_data:{slot_tex1:\"kamenridercraft:punkjack_rider_core_id\",slot_tex2:\"kamenridercraft:beat_raise_buckle\",slot_tex3:\"kamenridercraft:blank_form\"}},Count:1b},{id:\"kamenridercraft:geatslegs\",Count:1b},{id:\"kamenridercraft:geatstroso\",Count:1b},{id:\"kamenridercraft:geatshead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ビートフォーム",
+			"text": "$(l:geats/items/raise_buckles#beat_raise_buckle)ビートバックル$(/l)を使用することで変身可能。 (メインハンドで使用すると右スロットに、オフハンドで使用すると左スロットに装填します)"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーパンクジャック",
+			"text": "登場作品:$(li)ギーツエクストラ 仮面ライダーパンクジャック (2023年配信開始)$(br2)$(l:geats/devices/desire_driver#desire_driver_punkjack)デザイアドライバー(パンクジャック)$(/l)を装備することで変身可能。$(br2)このフォームは、$(l:geats/riders/xgeats)Xギーツ$(/l)及び$(l:geats/riders/dooms_geats)ドゥームズギーツ$(/l)を除く、すべてのデザイアドライバー使用ライダーが変身できます。$(br2)コアIDのステータス効果:$(li)移動速度上昇 II$(li)跳躍力上昇$(br2)ビートバックルのステータス効果:$(li)移動速度上昇 II$(li)採掘速度上昇 II$(li)跳躍力上昇 II"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "chain_array",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:desire_driver_punkjack\",components:{custom_data:{slot_tex1:\"kamenridercraft:punkjack_rider_core_id\",slot_tex2:\"kamenridercraft:chain_array_raise_buckle\",slot_tex3:\"kamenridercraft:blank_form\"}},Count:1b},{id:\"kamenridercraft:geatslegs\",Count:1b},{id:\"kamenridercraft:geatstroso\",Count:1b},{id:\"kamenridercraft:geatshead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "アームドチェーンアレイ",
+			"text": "$(l:geats/items/raise_buckles#chain_array_raise_buckle)チェーンアレイバックル$(/l)を使用することで変身可能。 (メインハンドで使用すると右スロットに、オフハンドで使用すると左スロットに装填します)"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーパンクジャック",
+			"text": "登場作品:$(li)創世: 仮面ライダーギーツ特写写真集 (2024年刊行)$(br2)$(l:geats/devices/desire_driver#desire_driver_punkjack)デザイアドライバー(パンクジャック)$(/l)を装備することで変身可能。$(br2)このフォームは、$(l:geats/riders/xgeats)Xギーツ$(/l)及び$(l:geats/riders/dooms_geats)ドゥームズギーツ$(/l)を除く、すべてのデザイアドライバー使用ライダーが変身できます。$(br2)コアIDのステータス効果:$(li)移動速度上昇 II$(li)跳躍力上昇$(br2)チェーンアレイバックルのステータス効果:$(li)スラッシュ II$(li)攻撃力上昇 II (武器装備時)$(li)採掘速度低下"
+		}
+	]
+}

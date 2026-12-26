@@ -1,0 +1,7 @@
+{
+	"parent": "kamenridercraft:ghost/main",
+    "name": "ライダー",
+    "description": "仮面ライダーゴーストに関連するプレイヤーが変身可能なライダーと怪人一覧です。",
+    "icon": "kamenridercraft:ghost_head",
+    "sortnum": 0
+}

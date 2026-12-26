@@ -1,0 +1,16 @@
+{
+	"name": "シャイニングカリバー (シングル)",
+	"icon": "kamenridercraft:shining_caliber_summoned",
+	"category": "kamenridercraft:agito/arsenal",
+	"sortnum": 2,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダーアギト (2001年TV放送)$(br2)$(l:agito/riders/agito#burning)アギトバーニングフォーム$(/l)の使用する武器として登場しました。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:agito/shining_caliber_summoned"
+		}
+	]
+}

@@ -1,0 +1,16 @@
+{
+	"name": "ケータロス",
+	"icon": "kamenridercraft:ktaros",
+	"category": "kamenridercraft:den_o/items",
+	"sortnum": 2,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダー電王 (2007年TV放送)$(br2)$(l:den_o/devices/den_o_belt#den_o_belt)デンオウベルト$(/l)装備時に使用することで$(l:den_o/riders/den_o#climax)クライマックスフォーム$(/l)、$(l:den_o/riders/den_o#climax_punch)クライマックスフォーム(パンチモード)$(/l)、$(l:den_o/riders/den_o#climax_kick)クライマックスフォーム(キックモード)$(/l)、$(l:den_o/riders/den_o#super_climax)超クライマックスフォーム$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:den_o/ktaros"
+		}
+	]
+}

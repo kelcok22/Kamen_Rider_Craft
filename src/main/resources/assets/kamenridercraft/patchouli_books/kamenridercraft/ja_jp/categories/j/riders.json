@@ -1,0 +1,7 @@
+{
+	"parent": "kamenridercraft:j/main",
+    "name": "仮面ライダーJ",
+    "description": "",
+    "icon": "kamenridercraft:jhead",
+    "sortnum": 0
+}

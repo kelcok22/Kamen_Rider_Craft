@@ -1,0 +1,78 @@
+{
+	"name": "仮面ライダーディエンド",
+	"icon": "kamenridercraft:diend_card",
+	"category": "kamenridercraft:decade/riders",
+	"sortnum": 1,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"anchor": "diend",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:diend_belt\",components:{custom_data:{slot_tex1:\"kamenridercraft:diend_card\"}},Count:1b},{id:\"kamenridercraft:decadelegs\",Count:1b},{id:\"kamenridercraft:decadetroso\",Count:1b},{id:\"kamenridercraft:decadehead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": " ",
+			"text": "$(l:decade/items/kamenride_cards#diend_card)カメンライド ディエンド$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーディエンド",
+			"text": "登場作品:$(li)仮面ライダーディケイド (2009年TV放送)$(br2)$(l:decade/arsenal/diendriver)ディエンドライバー$(/l)と$(l:decade/devices/diend_belt)ディエンドベルト$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 II$(li)耐性 II$(li)採掘速度上昇 II$(li)攻撃力上昇"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "power_up",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:diend_belt\",components:{custom_data:{slot_tex1:\"kamenridercraft:diend_power_up_card\"}},Count:1b},{id:\"kamenridercraft:decadelegs\",Count:1b},{id:\"kamenridercraft:decadetroso\",Count:1b},{id:\"kamenridercraft:decadehead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "パワーアップフォーム",
+			"text": "$(l:decade/items/kamenride_cards#diend_power_up_card)カメンライド ディエンド(パワーアップ)$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーディエンド",
+			"text": "登場作品:$(li)仮面ライダーディケイド (2009年TV放送)$(br2)$(l:decade/arsenal/diendriver)ディエンドライバー$(/l)と$(l:decade/devices/diend_belt)ディエンドベルト$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 III$(li)耐性 II$(li)採掘速度上昇 II$(li)攻撃力上昇 III"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "complete",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:diend_belt\",components:{custom_data:{slot_tex1:\"kamenridercraft:k_touch_diend\"}},Count:1b},{id:\"kamenridercraft:decadelegs\",Count:1b},{id:\"kamenridercraft:decadetroso\",Count:1b},{id:\"kamenridercraft:decadehead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "コンプリートフォーム",
+			"text": "$(l:decade/items/k_touch_diend)ファイナルカメン端末 ケータッチ(ディエンド)$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーディエンド",
+			"text": "登場作品:$(li)仮面ライダー×仮面ライダー×仮面ライダー THE MOVIE 超・電王トリロジー EPISODE YELLOW お宝DEエンド・パイレーツ (2010年劇場公開)$(br2)$(l:decade/arsenal/diendriver)ディエンドライバー$(/l)と$(l:decade/devices/diend_belt)ディエンドベルト$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 III$(li)耐性 II$(li)暗視$(li)採掘速度上昇 III$(li)攻撃力上昇 IV"
+		},
+      {
+        "type": "patchouli:entity",
+        "anchor": "chinomanako",
+        "entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:diend_belt\",components:{custom_data:{slot_tex1:\"kamenridercraft:diend_chinomanako_card\"}},Count:1b},{id:\"kamenridercraft:decadelegs\",Count:1b},{id:\"kamenridercraft:decadetroso\",Count:1b},{id:\"kamenridercraft:decadehead\",Count:1b}]}",
+        "scale": -1,
+        "offset": 0.1,
+        "name": "チノマナコディエンド変身態",
+        "text": "$(l:decade/items/kamenride_cards#diend_chinomanako_card)カメンライド ディエンド (チノマナコディエンド変身態)$(/l)を使用することで変身可能。"
+      },
+      {
+        "type": "patchouli:text",
+        "title": "チノマナコ",
+        "text": "登場作品:$(li)仮面ライダーディケイド (2009年TV放送)$(br2)$(l:decade/arsenal/diendriver)ディエンドライバー$(/l)と$(l:decade/devices/diend_belt)ディエンドベルト$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 II$(li)耐性 II$(li)採掘速度上昇 II$(li)攻撃力上昇"
+      },
+		{
+			"type": "patchouli:entity",
+			"anchor": "green",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:diend_belt\",components:{custom_data:{slot_tex1:\"kamenridercraft:diend_green_card\"}},Count:1b},{id:\"kamenridercraft:decadelegs\",Count:1b},{id:\"kamenridercraft:decadetroso\",Count:1b},{id:\"kamenridercraft:decadehead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ネットムービーフォーム",
+			"text": "$(l:decade/items/kamenride_cards#decade_card)カメンライド ディケイド$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーディエンド",
+			"text": "登場作品:$(li)ネット版仮面ライダーディケイド オールライダー超スピンオフ (2009年配信開始)$(br2)$(l:decade/arsenal/diendriver)ディエンドライバー$(/l)と$(l:decade/devices/diend_belt)ディエンドベルト$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 II$(li)耐性 II$(li)採掘速度上昇 II$(li)攻撃力上昇"
+		}
+	]
+}

@@ -1,0 +1,21 @@
+{
+	"name": "仮面ライダールパン",
+	"icon": "kamenridercraft:lupin_belt",
+	"category": "kamenridercraft:drive/riders",
+	"sortnum": 5,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:lupin_belt\",Count:1b},{id:\"kamenridercraft:drive_legs\",Count:1b},{id:\"kamenridercraft:drive_troso\",Count:1b},{id:\"kamenridercraft:drive_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": " ",
+			"text": ""
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダールパン",
+			"text": "登場作品:$(li)仮面ライダー×仮面ライダー ドライブ&鎧武 MOVIE大戦フルスロットル (2014年劇場公開)$(br2)$(l:drive/arsenal/lupin_gunner)ルパンガンナー$(/l)と$(l:drive/devices/lupin_belt)ルパンベルト$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇$(li)跳躍力上昇 II$(li)攻撃力上昇"
+		}
+	]
+}

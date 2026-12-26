@@ -1,0 +1,17 @@
+{
+	"name": "仮面ライダーゼイン",
+	"icon": "kamenridercraft:zero_one_logo",
+	"category": "kamenridercraft:zero_one/mobs",
+	"sortnum": 18,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"entity": "kamenridercraft:zein",
+			"text": "登場作品:$(li)仮面ライダーアウトサイダーズ (2022年配信開始)$(br)体力: 200"
+		},
+		{
+			"type": "patchouli:text",
+			"text": "$(l:misc/blocks/boss_blocks#zein_boss_block)仮面ライダーゼインボスブロック$(/l)を破壊することで召喚可能。$(br2)特殊行動:$(li)体力が100を下回ると様々な最終フォームの武器を召喚します。 (93.3%) $(li)体力が100を下回るとハイパークロックアップを発動します。 (7.69%)$(br2)ドロップ品$(li)5-10 $(l:zero_one/items/hiden_metal)Hiden Metal(飛電メタル)$(/l)$(li)1-3 $(l:decade/items/blank_card)ブランク(カード)$(/l)$(li)1 $(l:zero_one/items/progrisekeys#zein_progrisekey)ゼインプログライズキー$(/l)"
+		}
+	]
+}

@@ -1,0 +1,21 @@
+{
+	"name": "仮面ライダーエデン",
+	"icon": "kamenridercraft:eden_driver",
+	"category": "kamenridercraft:zero_one/riders",
+	"sortnum": 17,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:eden_driver\",Count:1b},{id:\"kamenridercraft:zero_onelegs\",Count:1b},{id:\"kamenridercraft:zero_onetroso\",Count:1b},{id:\"kamenridercraft:zero_onehead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": " ",
+			"text": ""
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーエデン",
+			"text": "登場作品:$(li)劇場版 仮面ライダーゼロワン REAL×TIME (2020年劇場公開)$(br2)$(l:zero_one/devices/eden_driver#eden_driver)エデンドライバー(エデン)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 V$(li)耐性 III$(li)暗視$(li)再生能力 III$(li)採掘速度上昇 III$(li)跳躍力上昇 IV$(li)攻撃力上昇 IV"
+		}
+	]
+}

@@ -1,0 +1,7 @@
+{ 
+    "parent": "kamenridercraft:main/heisei",
+    "name": "仮面ライダージオウ",
+    "description": "仮面ライダージオウに関連するカテゴリー一覧です。",
+    "icon": "kamenridercraft:zi_o_logo",
+    "sortnum": 34
+}

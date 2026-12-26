@@ -1,0 +1,24 @@
+{
+	"name": "ZX装備一式",
+	"icon": "kamenridercraft:zxhead",
+	"category": "kamenridercraft:zx/devices",
+	"sortnum": 0,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "ZX系ライダーのベルトと共に装備することで、該当するライダーや擬似ライダーに変身することができます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:zx/zx_head"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:zx/zx_troso"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:zx/zx_legs"
+		}
+	]
+}

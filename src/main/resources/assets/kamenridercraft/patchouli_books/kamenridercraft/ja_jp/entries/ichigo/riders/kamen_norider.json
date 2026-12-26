@@ -1,0 +1,20 @@
+{
+	"name": "仮面ノリダー",
+	"icon": "kamenridercraft:nophoon_core",
+	"category": "kamenridercraft:ichigo/riders",
+	"sortnum": 5,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:nophoon_kamen_norider\",Count:1b},{id:\"kamenridercraft:ichigolegs\",Count:1b},{id:\"kamenridercraft:ichigotroso\",Count:1b},{id:\"kamenridercraft:ichigohead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": " "
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ノリダー",
+			"text": "登場作品:$(li)とんねるずのみなさんのおかげです「仮面ノリダー」 (1988年TV放送)$(br2)$(l:ichigo/devices/nophoon_kamen_norider)ノーフーン$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 II$(li)跳躍力上昇 III$(li)攻撃力上昇 II"
+		}
+	]
+}

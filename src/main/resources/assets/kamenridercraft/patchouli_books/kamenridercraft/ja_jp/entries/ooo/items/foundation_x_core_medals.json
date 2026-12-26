@@ -1,0 +1,201 @@
+{
+	"name": "コアメダル(財団X製)",
+	"icon": "kamenridercraft:foundation_x_taka_medal",
+	"category": "kamenridercraft:ooo/items",
+	"sortnum": 3,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"anchor": "foundation_x_taka_medal",
+			"text": "登場作品:$(li)仮面ライダー平成ジェネレーションズ FINAL ビルド＆エグゼイドwithレジェンドライダー (2017年劇場公開)$(br2)$(l:ooo/devices/ooo_driver#ooodriver)オーズドライバー(オーズ)$(/l)装備時に使用すると$(l:ooo/riders/ooo#tatoba)タカ$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:foundation_x_taka_medal",
+			"text": "ドロップするmob:$(li)$(l:build/mobs/kaiser)カイザー$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "foundation_x_kujaku_medal",
+			"title": "クジャクメダル(財団X製)",
+			"text": "登場作品:$(li)仮面ライダー平成ジェネレーションズ FINAL ビルド＆エグゼイドwithレジェンドライダー (2017年劇場公開)$(br2)$(l:ooo/devices/ooo_driver#ooodriver)オーズドライバー(オーズ)$(/l)装備時に使用すると$(l:ooo/riders/ooo#tajadol)クジャク$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:foundation_x_kujaku_medal",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:build/mobs/bikaiser)バイカイザー$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "foundation_x_condor_medal",
+			"title": "コンドルメダル(財団X製)",
+			"text": "登場作品:$(li)仮面ライダー平成ジェネレーションズ FINAL ビルド＆エグゼイドwithレジェンドライダー (2017年劇場公開)$(br2)$(l:ooo/devices/ooo_driver#ooodriver)オーズドライバー(オーズ)$(/l)装備時に使用すると$(l:ooo/riders/ooo#tajadol)コンドル$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:foundation_x_condor_medal",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:build/mobs/kaiser_reverse)カイザーリバース$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "foundation_x_lion_medal",
+			"title": "ライオンメダル(財団X製)",
+			"text": "登場作品:$(li)仮面ライダー平成ジェネレーションズ FINAL ビルド＆エグゼイドwithレジェンドライダー (2017年劇場公開)$(br2)$(l:ooo/devices/ooo_driver#ooodriver)オーズドライバー(オーズ)$(/l)装備時に使用すると$(l:ooo/riders/ooo#latorartar)ライオン$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:foundation_x_lion_medal",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:build/mobs/kaiser)カイザー$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "foundation_x_tora_medal",
+			"title": "トラメダル(財団X製)",
+			"text": "登場作品:$(li)仮面ライダー平成ジェネレーションズ FINAL ビルド＆エグゼイドwithレジェンドライダー (2017年劇場公開)$(br2)$(l:ooo/devices/ooo_driver#ooodriver)オーズドライバー(オーズ)$(/l)装備時に使用すると$(l:ooo/riders/ooo#tatoba)トラ$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:foundation_x_tora_medal",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:build/mobs/bikaiser)バイカイザー$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "foundation_x_cheetah_medal",
+			"title": "チーターメダル(財団X製)",
+			"text": "登場作品:$(li)仮面ライダー平成ジェネレーションズ FINAL ビルド＆エグゼイドwithレジェンドライダー (2017年劇場公開)$(br2)$(l:ooo/devices/ooo_driver#ooodriver)オーズドライバー(オーズ)$(/l)装備時に使用すると$(l:ooo/riders/ooo#latorartar)チーター$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:foundation_x_cheetah_medal",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:build/mobs/kaiser_reverse)カイザーリバース$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "foundation_x_kuwagata_medal",
+			"title": "クワガタメダル(財団X製)",
+			"text": "登場作品:$(li)仮面ライダー平成ジェネレーションズ FINAL ビルド＆エグゼイドwithレジェンドライダー (2017年劇場公開)$(br2)$(l:ooo/devices/ooo_driver#ooodriver)オーズドライバー(オーズ)$(/l)装備時に使用すると$(l:ooo/riders/ooo#gatakiriba)クワガタ$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:foundation_x_kuwagata_medal",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:build/mobs/kaiser)カイザー$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "foundation_x_kamakiri_medal",
+			"title": "カマキリメダル(財団X製)",
+			"text": "登場作品:$(li)仮面ライダー平成ジェネレーションズ FINAL ビルド＆エグゼイドwithレジェンドライダー (2017年劇場公開)$(br2)$(l:ooo/devices/ooo_driver#ooodriver)オーズドライバー(オーズ)$(/l)装備時に使用すると$(l:ooo/riders/ooo#gatakiriba)カマキリ$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:foundation_x_kamakiri_medal",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:build/mobs/bikaiser)バイカイザー$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "foundation_x_batta_medal",
+			"title": "バッタメダル(財団X製)",
+			"text": "登場作品:$(li)仮面ライダー平成ジェネレーションズ FINAL ビルド＆エグゼイドwithレジェンドライダー (2017年劇場公開)$(br2)$(l:ooo/devices/ooo_driver#ooodriver)オーズドライバー(オーズ)$(/l)装備時に使用すると$(l:ooo/riders/ooo#tatoba)バッタ$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:foundation_x_batta_medal",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:build/mobs/kaiser_reverse)カイザーリバース$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "foundation_x_sai_medal",
+			"title": "サイメダル(財団X製)",
+			"text": "登場作品:$(li)仮面ライダー平成ジェネレーションズ FINAL ビルド＆エグゼイドwithレジェンドライダー (2017年劇場公開)$(br2)$(l:ooo/devices/ooo_driver#ooodriver)オーズドライバー(オーズ)$(/l)装備時に使用すると$(l:ooo/riders/ooo#sagohzo)サイ$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:foundation_x_sai_medal",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:build/mobs/kaiser)カイザー$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "foundation_x_gorilla_medal",
+			"title": "ゴリラメダル(財団X製)",
+			"text": "登場作品:$(li)仮面ライダー平成ジェネレーションズ FINAL ビルド＆エグゼイドwithレジェンドライダー (2017年劇場公開)$(br2)$(l:ooo/devices/ooo_driver#ooodriver)オーズドライバー(オーズ)$(/l)装備時に使用すると$(l:ooo/riders/ooo#sagohzo)ゴリラ$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:foundation_x_gorilla_medal",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:build/mobs/bikaiser)バイカイザー$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "foundation_x_zou_medal",
+			"title": "ゾウメダル(財団X製)",
+			"text": "登場作品:$(li)仮面ライダー平成ジェネレーションズ FINAL ビルド＆エグゼイドwithレジェンドライダー (2017年劇場公開)$(br2)$(l:ooo/devices/ooo_driver#ooodriver)オーズドライバー(オーズ)$(/l)装備時に使用すると$(l:ooo/riders/ooo#sagohzo)ゾウ$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:foundation_x_zou_medal",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:build/mobs/kaiser_reverse)カイザーリバース$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "foundation_x_shachi_medal",
+			"title": "シャチメダル(財団X製)",
+			"text": "登場作品:$(li)仮面ライダー平成ジェネレーションズ FINAL ビルド＆エグゼイドwithレジェンドライダー (2017年劇場公開)$(br2)$(l:ooo/devices/ooo_driver#ooodriver)オーズドライバー(オーズ)$(/l)装備時に使用すると$(l:ooo/riders/ooo#shauta)シャチ$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:foundation_x_shachi_medal",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:build/mobs/kaiser)カイザー$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "foundation_x_unagi_medal",
+			"title": "ウナギメダル(財団X製)",
+			"text": "登場作品:$(li)仮面ライダー平成ジェネレーションズ FINAL ビルド＆エグゼイドwithレジェンドライダー (2017年劇場公開)$(br2)$(l:ooo/devices/ooo_driver#ooodriver)オーズドライバー(オーズ)$(/l)装備時に使用すると$(l:ooo/riders/ooo#shauta)ウナギ$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:foundation_x_unagi_medal",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:build/mobs/bikaiser)バイカイザー$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "foundation_x_tako_medal",
+			"title": "タコメダル(財団X製)",
+			"text": "登場作品:$(li)仮面ライダー平成ジェネレーションズ FINAL ビルド＆エグゼイドwithレジェンドライダー (2017年劇場公開)$(br2)$(l:ooo/devices/ooo_driver#ooodriver)オーズドライバー(オーズ)$(/l)装備時に使用すると$(l:ooo/riders/ooo#shauta)タコ$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:foundation_x_tako_medal",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:build/mobs/kaiser_reverse)カイザーリバース$(/l)"
+		}
+	]
+}

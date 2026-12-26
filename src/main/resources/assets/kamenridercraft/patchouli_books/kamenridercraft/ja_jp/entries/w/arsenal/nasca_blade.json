@@ -1,0 +1,19 @@
+{
+	"name": "ナスカブレード",
+	"icon": "kamenridercraft:nasca_blade",
+	"category": "kamenridercraft:w/arsenal",
+	"sortnum": 8,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダーW (2009年TV放送)$(br2)$(l:w/mobs/nazca_dopant)ナスカ・ドーパント$(/l)の使用する武器として登場しました。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:nasca_blade",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:w/mobs/nazca_dopant)ナスカ・ドーパント$(/l)"
+		}
+	]
+}

@@ -1,0 +1,7 @@
+{
+	"parent": "kamenridercraft:kabuto/main",
+    "name": "アイテム",
+    "description": "武器や装備、道具以外の仮面ライダーカブトに関連するアイテム一覧です。",
+    "icon": "kamenridercraft:kabuto_zecter",
+    "sortnum": 2
+}

@@ -1,0 +1,17 @@
+{
+	"name": "ニードルスマッシュ",
+	"icon": "kamenridercraft:build_logo",
+	"category": "kamenridercraft:build/mobs",
+	"sortnum": 6,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"entity": "kamenridercraft:needle_smash",
+			"text": "登場作品:$(li)仮面ライダービルド (2017年TV放送)$(br)体力: 35"
+		},
+		{
+			"type": "patchouli:text",
+			"text": "$(l:build/mobs/touto_guardian)ガーディアン(東都ver.)$(/l)、$(l:build/mobs/hokuto_guardian)ガーディアン(北都ver.)$(/l)、$(l:build/mobs/seito_guardian)ガーディアン(西都ver.)$(/l)のいずれかを撃破した際に5％の確率で出現します。$(br2)ドロップ品$(li)2-4 $(l:build/items/full_bottle)エンプティボトル$(/l)$(li)3 $(l:build/items/smash_bottle)スマッシュボトル$(/l) (80%)$(li)1 $(l:build/items/fullbottles#rabbit_full_bottle)ラビットフルボトル$(/l) (10%)$(li)1 $(l:build/items/fullbottles#tank_full_bottle)タンクフルボトル$(/l) (10%)"
+		}
+	]
+}

@@ -1,0 +1,17 @@
+{
+	"name": "ロイミュード",
+	"icon": "kamenridercraft:drive_logo",
+	"category": "kamenridercraft:drive/mobs",
+	"sortnum": 0,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"entity": "kamenridercraft:roidmude",
+			"text": "登場作品:$(li)仮面ライダードライブ (2014年TV放送)$(br)体力: 30"
+		},
+		{
+			"type": "patchouli:text",
+			"text": "出現場所: 冷たい海、冷たい深海、凍った深海、凍った海、凍った山頂、凍った川、林、樹氷、尖った山頂、タイガの原生林、トウヒの原生林、雪の砂浜、雪原、雪の斜面、雪のタイガ、石だらけの海岸、タイガ、吹きさらしの森、吹きさらしの砂利の丘、吹きさらしの丘$(br2)ドロップ品$(li)3 $(l:drive/items/shift_alloy)シフト合金$(/l) (50%)$(li)1 $(l:drive/items/shift_cars#speedshift)シフトスピード$(/l) (50%)$(li)1 $(l:drive/items/viral_cores#viral_core_cobara)コブラバイラルコア$(/l) (33.3%)$(li)1 $(l:drive/items/viral_cores#viral_core_spider)スパイダーバイラルコア$(/l) (33.3%)$(li)1 $(l:drive/items/viral_cores#viral_core_bat)バットバイラルコア$(/l) (33.3%)$(br2)撃破時に出現$(li)$(l:drive/mobs/mashin_chaser)魔進チェイサー$(/l) (3.3%)$(li)$(l:drive/mobs/heart_roidmude)ハートロイミュード$(/l) (3.3%)$(li)$(l:drive/mobs/brain_roidmude)ブレンロイミュード$(/l) (3.3%)"
+		}
+	]
+}

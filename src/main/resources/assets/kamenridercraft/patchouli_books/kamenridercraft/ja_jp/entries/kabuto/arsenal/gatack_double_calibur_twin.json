@@ -1,0 +1,16 @@
+{
+	"name": "ガタックダブルカリバー",
+	"icon": "kamenridercraft:gatack_double_calibur_twin",
+	"category": "kamenridercraft:kabuto/arsenal",
+	"sortnum": 9,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダーカブト (2006年TV放送)$(br2)$(l:kabuto/riders/gatack)仮面ライダーガタック$(/l)の使用する武器として登場しました。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:kabuto/gatack_double_calibur_twin"
+		}
+	]
+}

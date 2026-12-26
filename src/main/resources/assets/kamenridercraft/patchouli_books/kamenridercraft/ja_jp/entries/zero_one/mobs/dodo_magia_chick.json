@@ -1,0 +1,17 @@
+{
+	"name": "ドードーマギア・ヒナ",
+	"icon": "kamenridercraft:zero_one_logo",
+	"category": "kamenridercraft:zero_one/mobs",
+	"sortnum": 1,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"entity": "kamenridercraft:dodo_magia_chick",
+			"text": "登場作品:$(li)仮面ライダーゼロワン (2019年TV放送)$(br)体力: 30"
+		},
+		{
+			"type": "patchouli:text",
+			"text": "出現場所: 玄武岩の三角州$(br2)ドロップ品$(li)1-3 $(l:zero_one/items/hiden_metal)Hiden Metal(飛電メタル)$(/l)$(li)1-3 $(l:zero_one/items/blank_progrisekey)ブランクプログライズキー$(/l)$(li)1 $(l:zero_one/items/progrisekeys#punching_kong_progrisekey)パンチングコングプログライズキー$(/l) (5%)$(li)1 $(l:zero_one/items/progrisekeys#lightning_hornet_progrisekey)ライトニングホーネットプログライズキー$(/l) (5%)$(li)1 $(l:zero_one/items/zetsumerisekeys#rocking_hopper_zetsumerisekey)ロッキングホッパーゼツメライズキー$(/l) (5%)$(li)1 $(l:zero_one/items/humagear_progrisekey)ブランクヒューマギアプログライズキー$(/l) (5%)$(br2)撃破時に出現$(li)$(l:zero_one/mobs/dodo_magia)ドードーマギア$(/l) (10%)"
+		}
+	]
+}

@@ -1,0 +1,36 @@
+{
+	"name": "仮面ライダーアマゾン",
+	"icon": "kamenridercraft:condorer_wheel",
+	"category": "kamenridercraft:amazon/riders",
+	"sortnum": 0,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"anchor": "amazon",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:condorer\",components:{custom_data:{slot_tex1:\"kamenridercraft:condorer_wheel\"}},Count:1b},{id:\"kamenridercraft:amazonlegs\",Count:1b},{id:\"kamenridercraft:amazontroso\",Count:1b},{id:\"kamenridercraft:amazonhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": " ",
+			"text": "$(l:amazon/items/condorer_wheel)コンドラーホイール$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーアマゾン",
+			"text": "登場作品:$(li)仮面ライダーアマゾン (1974年TV放送)$(br2)$(l:amazon/devices/condorer#condorer)コンドラー$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 III$(li)再生能力 II$(li)跳躍力上昇 III$(li)攻撃力上昇 II"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "pre_amazon",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:condorer\",components:{custom_data:{slot_tex1:\"kamenridercraft:condorer_wheel_pre_amazon\"}},Count:1b},{id:\"kamenridercraft:amazonlegs\",Count:1b},{id:\"kamenridercraft:amazontroso\",Count:1b},{id:\"kamenridercraft:amazonhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "プレ・アマゾン",
+			"text": "$(l:misc/items/kuuga_amazing_mighty_artist)S.I.C.ヒーローサーガ$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "プレ・アマゾン",
+			"text": "登場作品:$(li)S.I.C. HERO SAGA MASKED RIDER AMAZON EDITION -PRE-STAGE- (2004年小説刊行)$(br2)$(l:amazon/devices/condorer#condorer)コンドラー$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 II$(li)弱体化"
+		}
+	]
+}

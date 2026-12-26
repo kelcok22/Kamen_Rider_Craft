@@ -1,0 +1,939 @@
+{
+	"name": "カメンライドカード",
+	"icon": "kamenridercraft:decade_card",
+	"category": "kamenridercraft:decade/items",
+	"sortnum": 2,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"anchor": "decade_card",
+			"text": "登場作品:$(li)仮面ライダーディケイド (2009年TV放送)$(br2)$(l:decade/devices/decadriver)ディケイドライバー$(/l)の作成に使用されます。$(br2)$(l:decade/devices/decadriver)ディケイドライバー$(/l)装備時に使用すると$(l:decade/riders/decade#decade)基本フォーム$(/l)に変身できます。$(br2)$(l:decade/devices/diend_belt)ディエンドベルト$(/l)装備時に使用すると$(l:decade/riders/diend#green)ネットムービーフォーム$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:decade_card",
+			"text": "ドロップするアイテム:$(li)$(l:decade/items/blank_card)カード(ブランク)$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "decade_violent_emotion_card",
+			"title": "カメンライド ディケイド(激情態)",
+			"text": "登場作品:$(li)仮面ライダー×仮面ライダー W&ディケイド MOVIE大戦2010 (2009年劇場公開)$(br2)$(l:decade/devices/decadriver)ディケイドライバー$(/l)装備時に使用すると$(l:decade/riders/decade#violent_emotion)激情態$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:decade/decade_violent_emotion_card",
+          "text": "ドロップするmob:$(li)$(l:decade/mobs/decade_violent)仮面ライダーディケイド激情態$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "diend_card",
+			"title": "カメンライド ディエンド",
+			"text": "登場作品:$(li)仮面ライダーディケイド (2009年TV放送)$(br2)$(l:decade/arsenal/diendriver)ディエンドライバー$(/l)の作成に使用されます。$(br2)$(l:decade/devices/diend_belt)ディエンドベルト$(/l)装備時に使用すると$(l:decade/riders/diend#diend)基本フォーム$(/l)に変身できます。$(br2)$(l:decade/devices/decadriver)ディケイドライバー$(/l)装備時に使用すると$(l:decade/riders/decade#cyan)ネットムービーフォーム$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:diend_card",
+			"title": " ",
+			"text": "ドロップするアイテム:$(li)$(l:decade/items/blank_card)カード(ブランク)$(/l)"
+		},
+      {
+        "type": "patchouli:text",
+        "anchor": "diend_chinomanako_card",
+        "title": "カメンライド ディエンド(チノマナコディエンド変身態)",
+        "text": "登場作品:$(li)仮面ライダーディケイド (2009年TV放送)$(br2)$(l:decade/devices/diend_belt)ディエンドベルト$(/l)装備時に使用すると$(l:decade/riders/diend#chinomanako)チノマナコディエンド変身態$(/l)に変身できます。"
+      },
+      {
+        "type": "patchouli:spotlight",
+        "link_recipe": true,
+        "item": "kamenridercraft:diend_chinomanako_card",
+        "title": " ",
+        "text": "サバイバルでの入手は現時点で不可能です。"
+      },
+		{
+			"type": "patchouli:text",
+			"anchor": "diend_power_up_card",
+			"title": "カメンライド ディエンド(パワーアップ)",
+			"text": "登場作品:$(li)仮面ライダーディケイド (2009年TV放送)$(br2)$(l:decade/devices/diend_belt)ディエンドベルト$(/l)装備時に使用すると$(l:decade/riders/diend#power_up)パワーアップフォーム$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:decade/diend_power_up_card"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "dark_decade_card",
+			"title": "カメンライド ダークディケイド",
+			"text": "登場作品:$(li)仮面ライダー クライマックスヒーローズ (2009年発売)$(br2)$(l:decade/devices/dark_decadriver)ダークディケイドライバー$(/l)の作成に使用されます。$(br2)$(l:decade/devices/dark_decadriver)ダークディケイドライバー$(/l)装備時に使用すると$(l:decade/riders/dark_decade#dark_decade)基本フォーム$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:dark_decade_card",
+			"title": " ",
+			"text": "ドロップするアイテム:$(li)$(l:decade/items/blank_card)カード(ブランク)$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "kuuga_card",
+			"title": "カメンライド クウガ",
+			"text": "登場作品:$(li)仮面ライダーディケイド (2009年TV放送)$(br2)$(l:decade/devices/decadriver)ディケイドライバー$(/l)および$(l:decade/devices/dark_decadriver)ダークディケイドライバー$(/l)装備時に使用すると$(l:decade/riders/decade#kuuga)クウガ$(/l)に変身できます。$(br2)$(l:decade/riders/diend#diend)仮面ライダーディエンド$(/l)変身時に$(l:decade/arsenal/diendriver)ディエンドライバー$(/l)または$(l:decade/arsenal/neo_diendriver)ネオディエンドライバー$(/l)に装填し、発射することで$(l:kuuga/riders/kuuga)仮面ライダークウガ$(/l)を召喚できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:decade/kuuga_mighty_card"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "agito_card",
+			"title": "カメンライド アギト",
+			"text": "登場作品:$(li)仮面ライダーディケイド (2009年TV放送)$(br2)$(l:decade/devices/decadriver)ディケイドライバー$(/l)および$(l:decade/devices/dark_decadriver)ダークディケイドライバー$(/l)装備時に使用すると$(l:decade/riders/decade#agito)アギト$(/l)に変身できます。$(br2)$(l:decade/riders/diend#diend)仮面ライダーディエンド$(/l)変身時に$(l:decade/arsenal/diendriver)ディエンドライバー$(/l)または$(l:decade/arsenal/neo_diendriver)ネオディエンドライバー$(/l)に装填し、発射することで$(l:agito/riders/agito)仮面ライダーアギト$(/l)を召喚できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:decade/agito_ground_card"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "ryuki_card",
+			"title": "カメンライド 龍騎",
+			"text": "登場作品:$(li)仮面ライダーディケイド (2009年TV放送)$(br2)$(l:decade/devices/decadriver)ディケイドライバー$(/l)および$(l:decade/devices/dark_decadriver)ダークディケイドライバー$(/l)装備時に使用すると$(l:decade/riders/decade#ryuki)龍騎$(/l)に変身できます。$(br2)$(l:decade/riders/diend#diend)仮面ライダーディエンド$(/l)変身時に$(l:decade/arsenal/diendriver)ディエンドライバー$(/l)または$(l:decade/arsenal/neo_diendriver)ネオディエンドライバー$(/l)に装填し、発射することで$(l:ryuki/riders/ryuki)仮面ライダー龍騎$(/l)を召喚できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:decade/ryuki_card"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "faiz_card",
+			"title": "カメンライド ファイズ",
+			"text": "登場作品:$(li)仮面ライダーディケイド (2009年TV放送)$(br2)$(l:decade/devices/decadriver)ディケイドライバー$(/l)および$(l:decade/devices/dark_decadriver)ダークディケイドライバー$(/l)装備時に使用すると$(l:decade/riders/decade#faiz)ファイズ$(/l)に変身できます。$(br2)$(l:decade/riders/diend#diend)仮面ライダーディエンド$(/l)変身時に$(l:decade/arsenal/diendriver)ディエンドライバー$(/l)または$(l:decade/arsenal/neo_diendriver)ネオディエンドライバー$(/l)に装填し、発射することで$(l:faiz/riders/faiz)仮面ライダーファイズ$(/l)を召喚できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:decade/faiz_card"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "blade_ace_card",
+			"title": "カメンライド ブレイド",
+			"text": "登場作品:$(li)仮面ライダーディケイド (2009年TV放送)$(br2)$(l:decade/devices/decadriver)ディケイドライバー$(/l)および$(l:decade/devices/dark_decadriver)ダークディケイドライバー$(/l)装備時に使用すると$(l:decade/riders/decade#blade)ブレイド$(/l)に変身できます。$(br2)$(l:decade/riders/diend#diend)仮面ライダーディエンド$(/l)変身時に$(l:decade/arsenal/diendriver)ディエンドライバー$(/l)または$(l:decade/arsenal/neo_diendriver)ネオディエンドライバー$(/l)に装填し、発射することで$(l:blade/riders/blade)仮面ライダーブレイド$(/l)を召喚できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:decade/blade_ace_card"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "hibiki_card",
+			"title": "カメンライド 響鬼",
+			"text": "登場作品:$(li)仮面ライダーディケイド (2009年TV放送)$(br2)$(l:decade/devices/decadriver)ディケイドライバー$(/l)および$(l:decade/devices/dark_decadriver)ダークディケイドライバー$(/l)装備時に使用すると$(l:decade/riders/decade#hibiki)響鬼$(/l)に変身できます。$(br2)$(l:decade/riders/diend#diend)仮面ライダーディエンド$(/l)変身時に$(l:decade/arsenal/diendriver)ディエンドライバー$(/l)または$(l:decade/arsenal/neo_diendriver)ネオディエンドライバー$(/l)に装填し、発射することで$(l:hibiki/riders/hibiki)仮面ライダー響鬼$(/l)を召喚できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:decade/hibiki_card"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "kabuto_rider_card",
+			"title": "カメンライド カブト",
+			"text": "登場作品:$(li)仮面ライダーディケイド (2009年TV放送)$(br2)$(l:decade/devices/decadriver)ディケイドライバー$(/l)および$(l:decade/devices/dark_decadriver)ダークディケイドライバー$(/l)装備時に使用すると$(l:decade/riders/decade#kabuto)カブト$(/l)に変身できます。$(br2)$(l:decade/riders/diend#diend)仮面ライダーディエンド$(/l)変身時に$(l:decade/arsenal/diendriver)ディエンドライバー$(/l)または$(l:decade/arsenal/neo_diendriver)ネオディエンドライバー$(/l)に装填し、発射することで$(l:kabuto/riders/kabuto)仮面ライダーカブト$(/l)を召喚できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:decade/kabuto_rider_card"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "den_o_sword_card",
+			"title": "カメンライド 電王",
+			"text": "登場作品:$(li)仮面ライダーディケイド (2009年TV放送)$(br2)$(l:decade/devices/decadriver)ディケイドライバー$(/l)および$(l:decade/devices/dark_decadriver)ダークディケイドライバー$(/l)装備時に使用すると$(l:decade/riders/decade#den_o)電王$(/l)に変身できます。$(br2)$(l:decade/riders/diend#diend)仮面ライダーディエンド$(/l)変身時に$(l:decade/arsenal/diendriver)ディエンドライバー$(/l)または$(l:decade/arsenal/neo_diendriver)ネオディエンドライバー$(/l)に装填し、発射することで$(l:den_o/riders/den_o)仮面ライダー電王$(/l)を召喚できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:decade/den_o_sword_card"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "kiva_card",
+			"title": "カメンライド キバ",
+			"text": "登場作品:$(li)仮面ライダーディケイド (2009年TV放送)$(br2)$(l:decade/devices/decadriver)ディケイドライバー$(/l)および$(l:decade/devices/dark_decadriver)ダークディケイドライバー$(/l)装備時に使用すると$(l:decade/riders/decade#kiva)キバ$(/l)に変身できます。$(br2)$(l:decade/riders/diend#diend)仮面ライダーディエンド$(/l)変身時に$(l:decade/arsenal/diendriver)ディエンドライバー$(/l)または$(l:decade/arsenal/neo_diendriver)ネオディエンドライバー$(/l)に装填し、発射することで$(l:kiva/riders/kiva)仮面ライダーキバ$(/l)を召喚できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:decade/kiva_card"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "w_card",
+			"title": "カメンライド W",
+			"text": "登場作品:$(li)仮面ライダーバトル ガンバライジング (2013年アーケード初登場)$(br2)$(l:decade/devices/neo_decadriver)ネオディケイドライバー$(/l)装備時に使用すると$(l:decade/riders/decade#w)W$(/l)に変身できます。$(br2))$(l:decade/riders/diend#diend)仮面ライダーディエンド$(/l)変身時に$(l:decade/arsenal/neo_diendriver)ネオディエンドライバー$(/l)に装填し、発射することで$(l:w/riders/double)仮面ライダーW$(/l)を召喚できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:decade/w_card"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "ooo_card",
+			"title": "カメンライド オーズ",
+			"text": "登場作品:$(li)仮面ライダーバトル ガンバライジング (2013年アーケード初登場)$(br2)$(l:decade/devices/neo_decadriver)ネオディケイドライバー$(/l)装備時に使用すると$(l:decade/riders/decade#ooo)オーズ$(/l)に変身できます。$(br2)$(l:decade/riders/diend#diend)仮面ライダーディエンド$(/l)変身時に$(l:decade/arsenal/neo_diendriver)ネオディエンドライバー$(/l)に装填し、発射することで$(l:ooo/riders/ooo)仮面ライダーオーズ$(/l)を召喚できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:decade/ooo_card"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "fourze_card",
+			"title": "カメンライド フォーゼ",
+			"text": "登場作品:$(li)仮面ライダーバトル ガンバライジング (2013年アーケード初登場)$(br2)$(l:decade/devices/neo_decadriver)ネオディケイドライバー$(/l)装備時に使用すると$(l:decade/riders/decade#fourze)フォーゼ$(/l)に変身できます。$(br2)$(l:decade/riders/diend#diend)仮面ライダーディエンド$(/l)変身時に$(l:decade/arsenal/neo_diendriver)ネオディエンドライバー$(/l)に装填し、発射することで$(l:fourze/riders/fourze)仮面ライダーフォーゼ$(/l)を召喚できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:decade/fourze_card"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "wizard_card",
+			"title": "カメンライド ウィザード",
+			"text": "登場作品:$(li)仮面ライダージオウ (2018年TV放送)$(br2)$(l:decade/devices/neo_decadriver)ネオディケイドライバー$(/l)装備時に使用すると$(l:decade/riders/decade#wizard)ウィザード$(/l)に変身できます。$(br2)$(l:decade/riders/diend#diend)仮面ライダーディエンド$(/l)変身時に$(l:decade/arsenal/neo_diendriver)ネオディエンドライバー$(/l)に装填し、発射することで$(l:wizard/riders/wizard)仮面ライダーウィザード$(/l)を召喚できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:decade/wizard_card"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "gaim_card",
+			"title": "カメンライド 鎧武",
+			"text": "登場作品:$(li)仮面ライダーバトル ガンバライジング (2013年アーケード初登場)$(br2)$(l:decade/devices/neo_decadriver)ネオディケイドライバー$(/l)装備時に使用すると$(l:decade/riders/decade#gaim)鎧武$(/l)に変身できます。$(br2)$(l:decade/riders/diend#diend)仮面ライダーディエンド$(/l)変身時に$(l:decade/arsenal/neo_diendriver)ネオディエンドライバー$(/l)に装填し、発射することで$(l:gaim/riders/gaim)仮面ライダー鎧武$(/l)を召喚できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:decade/gaim_card"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "drive_card",
+			"title": "カメンライド ドライブ",
+			"text": "登場作品:$(li)仮面ライダーバトル ガンバライジング (2013年アーケード初登場)$(br2)$(l:decade/devices/neo_decadriver)ネオディケイドライバー$(/l)装備時に使用すると$(l:decade/riders/decade#drive)ドライブ$(/l)に変身できます。$(br2)$(l:decade/riders/diend#diend)仮面ライダーディエンド$(/l)変身時に$(l:decade/arsenal/neo_diendriver)ネオディエンドライバー$(/l)に装填し、発射することで$(l:drive/riders/drive)仮面ライダードライブ$(/l)を召喚できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:decade/drive_card"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "ghost_card",
+			"title": "カメンライド ゴースト",
+			"text": "登場作品:$(li)仮面ライダージオウ (2018年TV放送)$(br2)$(l:decade/devices/neo_decadriver)ネオディケイドライバー$(/l)装備時に使用すると$(l:decade/riders/decade#ghost)ゴースト$(/l)に変身できます。$(br2)$(l:decade/riders/diend#diend)仮面ライダーディエンド$(/l)変身時に$(l:decade/arsenal/neo_diendriver)ネオディエンドライバー$(/l)に装填し、発射することで$(l:ghost/riders/ghost)仮面ライダーゴースト$(/l)を召喚できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:decade/ghost_card"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "ex_aid_card",
+			"title": "カメンライド エグゼイド",
+			"text": "登場作品:$(li)仮面ライダーバトル ガンバライジング (2013年アーケード初登場)$(br2)$(l:decade/devices/neo_decadriver)ネオディケイドライバー$(/l)装備時に使用すると$(l:decade/riders/decade#ex_aid)エグゼイド$(/l)に変身できます。$(br2)$(l:decade/riders/diend#diend)仮面ライダーディエンド$(/l)変身時に$(l:decade/arsenal/neo_diendriver)ネオディエンドライバー$(/l)に装填し、発射することで$(l:ex_aid/riders/ex_aid#action_2)仮面ライダーエグゼイド$(/l)を召喚できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:decade/ex_aid_card"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "build_card",
+			"title": "カメンライド ビルド",
+			"text": "登場作品:$(li)仮面ライダージオウ (2018年TV放送)$(br2)$(l:decade/devices/neo_decadriver)ネオディケイドライバー$(/l)装備時に使用すると$(l:decade/riders/decade#build)ビルド$(/l)に変身できます。$(br2)$(l:decade/riders/diend#diend)仮面ライダーディエンド$(/l)変身時に$(l:decade/arsenal/neo_diendriver)ネオディエンドライバー$(/l)に装填し、発射することで$(l:build/riders/build)仮面ライダービルド$(/l)を召喚できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:decade/build_card"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "zi_o_card",
+			"title": "カメンライド ジオウ",
+			"text": "登場作品:$(li)仮面ライダージオウ (2018年TV放送)$(br2)$(l:decade/devices/neo_decadriver)ネオディケイドライバー$(/l)装備時に使用すると$(l:decade/riders/decade#zi-o)ジオウ$(/l)に変身できます。$(br2)$(l:decade/riders/diend#diend)仮面ライダーディエンド$(/l)変身時に$(l:decade/arsenal/neo_diendriver)ネオディエンドライバー$(/l)に装填し、発射することで$(l:zi_o/riders/zi_o)仮面ライダージオウ$(/l)を召喚できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:decade/zi_o_card"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "zero_one_card",
+			"title": "カメンライド ゼロワン",
+			"text": "登場作品:$(li)DX ケータッチ21 (2021年玩具収録)"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:decade/zero_one_card"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "g3_card",
+			"title": "カメンライド G3",
+			"text": "登場作品:$(li)劇場版 超・仮面ライダー電王&ディケイド NEOジェネレーションズ 鬼ヶ島の戦艦 (2009年劇場公開)$(br2)$(l:decade/riders/diend#diend)仮面ライダーディエンド$(/l)変身時に$(l:decade/arsenal/diendriver)ディエンドライバー$(/l)または$(l:decade/arsenal/neo_diendriver)ネオディエンドライバー$(/l)に装填し、発射することで$(l:agito/riders/g3)仮面ライダーG3$(/l)を召喚できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:decade/g3_card"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "knight_card",
+			"title": "カメンライド ナイト",
+			"text": "登場作品:$(li)仮面ライダージオウ NEXT TIME ゲイツ、マジェスティ (2020年Vシネマ発売)$(br2)$(l:decade/riders/diend#diend)仮面ライダーディエンド$(/l)変身時に$(l:decade/arsenal/diendriver)ディエンドライバー$(/l)または$(l:decade/arsenal/neo_diendriver)ネオディエンドライバー$(/l)に装填し、発射することで$(l:ryuki/riders/knight)仮面ライダーナイト$(/l)を召喚できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:decade/knight_card"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "scissors_card",
+			"title": "カメンライド シザース",
+			"text": "登場作品:$(li)仮面ライダーディケイド (2009年TV放送)$(br2)$(l:decade/riders/diend#diend)仮面ライダーディエンド$(/l)変身時に$(l:decade/arsenal/diendriver)ディエンドライバー$(/l)または$(l:decade/arsenal/neo_diendriver)ネオディエンドライバー$(/l)に装填し、発射することで$(l:ryuki/riders/scissors)仮面ライダーシザース$(/l)を召喚できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:decade/scissors_card"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "raia_card",
+			"title": "カメンライド ライア",
+			"text": "登場作品:$(li)仮面ライダーディケイド (2009年TV放送)$(br2)$(l:decade/riders/diend#diend)仮面ライダーディエンド$(/l)変身時に$(l:decade/arsenal/diendriver)ディエンドライバー$(/l)または$(l:decade/arsenal/neo_diendriver)ネオディエンドライバー$(/l)に装填し、発射することで$(l:ryuki/riders/raia)仮面ライダーライア$(/l)を召喚できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:decade/raia_card"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "gai_card",
+			"title": "カメンライド ガイ",
+			"text": "登場作品:$(li)劇場版 仮面ライダーディケイド オールライダー対大ショッカー (2009年劇場公開)$(br2)$(l:decade/riders/diend#diend)仮面ライダーディエンド$(/l)変身時に$(l:decade/arsenal/diendriver)ディエンドライバー$(/l)または$(l:decade/arsenal/neo_diendriver)ネオディエンドライバー$(/l)に装填し、発射することで$(l:ryuki/riders/gai)仮面ライダーガイ$(/l)を召喚できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:decade/gai_card"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "ouja_card",
+			"title": "カメンライド 王蛇",
+			"text": "登場作品:$(li)劇場版 超・仮面ライダー電王&ディケイド NEOジェネレーションズ 鬼ヶ島の戦艦 (2009年劇場公開)$(br2)$(l:decade/riders/diend#diend)仮面ライダーディエンド$(/l)変身時に$(l:decade/arsenal/diendriver)ディエンドライバー$(/l)または$(l:decade/arsenal/neo_diendriver)ネオディエンドライバー$(/l)に装填し、発射することで$(l:ryuki/riders/ouja)仮面ライダー王蛇$(/l)を召喚できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:decade/ouja_card"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "femme_card",
+			"title": "カメンライド ファム",
+			"text": "登場作品:$(li)仮面ライダーディケイド (2009年TV放送)$(br2)$(l:decade/riders/diend#diend)仮面ライダーディエンド$(/l)変身時に$(l:decade/arsenal/diendriver)ディエンドライバー$(/l)または$(l:decade/arsenal/neo_diendriver)ネオディエンドライバー$(/l)に装填し、発射することで$(l:ryuki/riders/femme)仮面ライダーファム$(/l)を召喚できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:decade/femme_card"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "kaixa_card",
+			"title": "カメンライド カイザ",
+			"text": "登場作品:$(li)仮面ライダージオウ NEXT TIME ゲイツ、マジェスティ (2020年Vシネマ発売)$(br2)$(l:decade/riders/diend#diend)仮面ライダーディエンド$(/l)変身時に$(l:decade/arsenal/diendriver)ディエンドライバー$(/l)または$(l:decade/arsenal/neo_diendriver)ネオディエンドライバー$(/l)に装填し、発射することで$(l:faiz/riders/kaixa)仮面ライダーカイザ$(/l)を召喚できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:decade/kaixa_card"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "delta_card",
+			"title": "カメンライド デルタ",
+			"text": "登場作品:$(li)仮面ライダーディケイド (2009年TV放送)$(br2)$(l:decade/riders/diend#diend)仮面ライダーディエンド$(/l)変身時に$(l:decade/arsenal/diendriver)ディエンドライバー$(/l)または$(l:decade/arsenal/neo_diendriver)ネオディエンドライバー$(/l)に装填し、発射することで$(l:faiz/riders/delta)仮面ライダーデルタ$(/l)を召喚できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:decade/delta_card"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "psyga_card",
+			"title": "カメンライド サイガ",
+			"text": "登場作品:$(li)仮面ライダーディケイド (2009年TV放送)$(br2)$(l:decade/riders/diend#diend)仮面ライダーディエンド$(/l)変身時に$(l:decade/arsenal/diendriver)ディエンドライバー$(/l)または$(l:decade/arsenal/neo_diendriver)ネオディエンドライバー$(/l)に装填し、発射することで$(l:faiz/riders/psyga)仮面ライダーサイガ$(/l)を召喚できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:decade/psyga_card"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "riotrooper_card",
+			"title": "カメンライド ライオトルーパー",
+			"text": "登場作品:$(li)仮面ライダーディケイド (2009年TV放送)$(br2)$(l:decade/riders/diend#diend)仮面ライダーディエンド$(/l)変身時に$(l:decade/arsenal/diendriver)ディエンドライバー$(/l)または$(l:decade/arsenal/neo_diendriver)ネオディエンドライバー$(/l)に装填し、発射することで3 $(l:faiz/riders/riotrooper)ライオトルーパー$(/l)を召喚できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:decade/riotrooper_card"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "garren_card",
+			"title": "カメンライド ギャレン",
+			"text": "登場作品:$(li)仮面ライダージオウ NEXT TIME ゲイツ、マジェスティ (2020年Vシネマ発売)$(br2)$(l:decade/riders/diend#diend)仮面ライダーディエンド$(/l)変身時に$(l:decade/arsenal/diendriver)ディエンドライバー$(/l)または$(l:decade/arsenal/neo_diendriver)ネオディエンドライバー$(/l)に装填し、発射することで$(l:blade/riders/garren)仮面ライダーギャレン$(/l)を召喚できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:decade/garren_card"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "ibuki_card",
+			"title": "カメンライド 威吹鬼",
+			"text": "登場作品:$(li)仮面ライダーディケイド (2009年TV放送)$(br2)$(l:decade/riders/diend#diend)仮面ライダーディエンド$(/l)変身時に$(l:decade/arsenal/diendriver)ディエンドライバー$(/l)または$(l:decade/arsenal/neo_diendriver)ネオディエンドライバー$(/l)に装填し、発射することで$(l:hibiki/riders/ibuki)仮面ライダー威吹鬼$(/l)を召喚できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:decade/ibuki_card"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "todoroki_card",
+			"title": "カメンライド 轟鬼",
+			"text": "登場作品:$(li)仮面ライダーディケイド (2009年TV放送)$(br2)$(l:decade/riders/diend#diend)仮面ライダーディエンド$(/l)変身時に$(l:decade/arsenal/diendriver)ディエンドライバー$(/l)または$(l:decade/arsenal/neo_diendriver)ネオディエンドライバー$(/l)に装填し、発射することで$(l:hibiki/riders/todoroki)仮面ライダー轟鬼$(/l)を召喚できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:decade/todoroki_card"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "zanki_card",
+			"title": "カメンライド 斬鬼",
+			"text": "登場作品:$(li)仮面ライダーディケイド (2009年TV放送)$(br2)$(l:decade/riders/diend#diend)仮面ライダーディエンド$(/l)変身時に$(l:decade/arsenal/diendriver)ディエンドライバー$(/l)または$(l:decade/arsenal/neo_diendriver)ネオディエンドライバー$(/l)に装填し、発射することで$(l:hibiki/riders/zanki)仮面ライダー斬鬼$(/l)を召喚できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:decade/zanki_card"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "gatack_card",
+			"title": "カメンライド ガタック",
+			"text": "登場作品:$(li)仮面ライダージオウ NEXT TIME ゲイツ、マジェスティ (2020年Vシネマ発売)$(br2)$(l:decade/riders/diend#diend)仮面ライダーディエンド$(/l)変身時に$(l:decade/arsenal/diendriver)ディエンドライバー$(/l)または$(l:decade/arsenal/neo_diendriver)ネオディエンドライバー$(/l)に装填し、発射することで$(l:kabuto/riders/gatack)仮面ライダーガタック$(/l)を召喚できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:decade/gatack_card"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "drake_card",
+			"title": "カメンライド ドレイク",
+			"text": "登場作品:$(li)仮面ライダーディケイド (2009年TV放送)$(br2)$(l:decade/riders/diend#diend)仮面ライダーディエンド$(/l)変身時に$(l:decade/arsenal/diendriver)ディエンドライバー$(/l)または$(l:decade/arsenal/neo_diendriver)ネオディエンドライバー$(/l)に装填し、発射することで$(l:kabuto/riders/drake)仮面ライダードレイク$(/l)を召喚できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:decade/drake_card"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "sasword_card",
+			"title": "カメンライド サソード",
+			"text": "登場作品:$(li)仮面ライダーディケイド (2009年TV放送)$(br2)$(l:decade/riders/diend#diend)仮面ライダーディエンド$(/l)変身時に$(l:decade/arsenal/diendriver)ディエンドライバー$(/l)または$(l:decade/arsenal/neo_diendriver)ネオディエンドライバー$(/l)に装填し、発射することで$(l:kabuto/riders/sasword)仮面ライダーサソード$(/l)を召喚できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:decade/sasword_card"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "punchhopper_card",
+			"title": "カメンライド パンチホッパー",
+			"text": "登場作品:$(li)劇場版 仮面ライダーディケイド オールライダー対大ショッカー (2009年劇場公開)$(br2)$(l:decade/riders/diend#diend)仮面ライダーディエンド$(/l)変身時に$(l:decade/arsenal/diendriver)ディエンドライバー$(/l)または$(l:decade/arsenal/neo_diendriver)ネオディエンドライバー$(/l)に装填し、発射することで$(l:kabuto/riders/punchhopper)仮面ライダーパンチホッパー$(/l)を召喚できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:decade/punchhopper_card"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "hercus_card",
+			"title": "カメンライド ヘラクス",
+			"text": "登場作品:$(li)仮面ライダーディケイド (2009年TV放送)$(br2)$(l:decade/riders/diend#diend)仮面ライダーディエンド$(/l)変身時に$(l:decade/arsenal/diendriver)ディエンドライバー$(/l)または$(l:decade/arsenal/neo_diendriver)ネオディエンドライバー$(/l)に装填し、発射することで$(l:kabuto/riders/hercus)仮面ライダーヘラクス$(/l)を召喚できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:decade/hercus_card"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "ketaros_card",
+			"title": "カメンライド ケタロス",
+			"text": "登場作品:$(li)仮面ライダーディケイド (2009年TV放送)$(br2)$(l:decade/riders/diend#diend)仮面ライダーディエンド$(/l)変身時に$(l:decade/arsenal/diendriver)ディエンドライバー$(/l)または$(l:decade/arsenal/neo_diendriver)ネオディエンドライバー$(/l)に装填し、発射することで$(l:kabuto/riders/ketaros)仮面ライダーケタロス$(/l)を召喚できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:decade/ketaros_card"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "zeronos_card",
+			"title": "カメンライド ゼロノス",
+			"text": "登場作品:$(li)仮面ライダージオウ NEXT TIME ゲイツ、マジェスティ (2020年Vシネマ発売)$(br2)$(l:decade/riders/diend#diend)仮面ライダーディエンド$(/l)変身時に$(l:decade/arsenal/diendriver)ディエンドライバー$(/l)または$(l:decade/arsenal/neo_diendriver)ネオディエンドライバー$(/l)に装填し、発射することで$(l:den_o/riders/zeronos)仮面ライダーゼロノス$(/l)を召喚できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:decade/zeronos_card"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "ixa_card",
+			"title": "カメンライド イクサ",
+			"text": "登場作品:$(li)仮面ライダーディケイド (2009年TV放送)$(br2)$(l:decade/riders/diend#diend)仮面ライダーディエンド$(/l)変身時に$(l:decade/arsenal/diendriver)ディエンドライバー$(/l)または$(l:decade/arsenal/neo_diendriver)ネオディエンドライバー$(/l)に装填し、発射することで$(l:kiva/riders/ixa)仮面ライダーイクサ$(/l)を召喚できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:decade/ixa_card"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "saga_card",
+			"title": "カメンライド サガ",
+			"text": "登場作品:$(li)仮面ライダーディケイド (2009年TV放送)$(br2)$(l:decade/riders/diend#diend)仮面ライダーディエンド$(/l)変身時に$(l:decade/arsenal/diendriver)ディエンドライバー$(/l)または$(l:decade/arsenal/neo_diendriver)ネオディエンドライバー$(/l)に装填し、発射することで$(l:kiva/riders/saga)仮面ライダーサガ$(/l)を召喚できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:decade/saga_card"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "rey_card",
+			"title": "カメンライド レイ",
+			"text": "登場作品:$(li)仮面ライダーディケイド (2009年TV放送)$(br2)$(l:decade/riders/diend#diend)仮面ライダーディエンド$(/l)変身時に$(l:decade/arsenal/diendriver)ディエンドライバー$(/l)または$(l:decade/arsenal/neo_diendriver)ネオディエンドライバー$(/l)に装填し、発射することで$(l:kiva/riders/rey)仮面ライダーレイ$(/l)を召喚できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:decade/rey_card"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "accel_card",
+			"title": "カメンライド アクセル",
+			"text": "登場作品:$(li)仮面ライダージオウ (2018年TV放送)$(br2)$(l:decade/riders/diend#diend)仮面ライダーディエンド$(/l)変身時に$(l:decade/arsenal/neo_diendriver)ネオディエンドライバー$(/l)に装填し、発射することで$(l:w/riders/accel)仮面ライダーアクセル$(/l)を召喚できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:decade/accel_card"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "birth_card",
+			"title": "カメンライド バース",
+			"text": "登場作品:$(li)仮面ライダージオウ (2018年TV放送)$(br2)$(l:decade/riders/diend#diend)仮面ライダーディエンド$(/l)変身時に$(l:decade/arsenal/neo_diendriver)ネオディエンドライバー$(/l)に装填し、発射することで$(l:ooo/riders/birth)仮面ライダーバース$(/l)を召喚できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:decade/birth_card"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "meteor_card",
+			"title": "カメンライド メテオ",
+			"text": "登場作品:$(li)仮面ライダージオウ NEXT TIME ゲイツ、マジェスティ (2020年Vシネマ発売)$(br2)$(l:decade/riders/diend#diend)仮面ライダーディエンド$(/l)変身時に$(l:decade/arsenal/neo_diendriver)ネオディエンドライバー$(/l)に装填し、発射することで$(l:fourze/riders/meteor)仮面ライダーメテオ$(/l)を召喚できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:decade/meteor_card"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "beast_card",
+			"title": "カメンライド ビースト",
+			"text": "登場作品:$(li)仮面ライダージオウ NEXT TIME ゲイツ、マジェスティ (2020年Vシネマ発売)$(br2)$(l:decade/riders/diend#diend)仮面ライダーディエンド$(/l)変身時に$(l:decade/arsenal/neo_diendriver)ネオディエンドライバー$(/l)に装填し、発射することで$(l:wizard/riders/beast)仮面ライダービースト$(/l)を召喚できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:decade/beast_card"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "baron_card",
+			"title": "カメンライド バロン",
+			"text": "登場作品:$(li)仮面ライダージオウ (2018年TV放送)$(br2)$(l:decade/riders/diend#diend)仮面ライダーディエンド$(/l)変身時に$(l:decade/arsenal/neo_diendriver)ネオディエンドライバー$(/l)に装填し、発射することで$(l:gaim/riders/baron)仮面ライダーバロン$(/l)を召喚できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:decade/baron_card"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "mach_card",
+			"title": "カメンライド マッハ",
+			"text": "登場作品:$(li)仮面ライダージオウ NEXT TIME ゲイツ、マジェスティ (2020年Vシネマ発売)$(br2)$(l:decade/riders/diend#diend)仮面ライダーディエンド$(/l)変身時に$(l:decade/arsenal/neo_diendriver)ネオディエンドライバー$(/l)に装填し、発射することで$(l:drive/riders/mach)仮面ライダーマッハ$(/l)を召喚できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:decade/mach_card"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "specter_card",
+			"title": "カメンライド スペクター",
+			"text": "登場作品:$(li)仮面ライダージオウ (2018年TV放送)$(br2)$(l:decade/riders/diend#diend)仮面ライダーディエンド$(/l)変身時に$(l:decade/arsenal/neo_diendriver)ネオディエンドライバー$(/l)に装填し、発射することで$(l:ghost/riders/specter)仮面ライダースペクター$(/l)を召喚できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:decade/specter_card"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "brave_card",
+			"title": "カメンライド ブレイブ",
+			"text": "登場作品:$(li)仮面ライダージオウ (2018年TV放送)$(br2)$(l:decade/riders/diend#diend)仮面ライダーディエンド$(/l)変身時に$(l:decade/arsenal/neo_diendriver)ネオディエンドライバー$(/l)に装填し、発射することで$(l:ex_aid/riders/brave)仮面ライダーブレイブ$(/l)を召喚できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:decade/brave_card"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "cross_z_card",
+			"title": "カメンライド クローズ",
+			"text": "登場作品:$(li)仮面ライダージオウ NEXT TIME ゲイツ、マジェスティ (2020年Vシネマ発売)$(br2)$(l:decade/riders/diend#diend)仮面ライダーディエンド$(/l)変身時に$(l:decade/arsenal/neo_diendriver)ネオディエンドライバー$(/l)に装填し、発射することで$(l:build/riders/cross-z)仮面ライダークローズ$(/l)を召喚できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:decade/cross_z_card"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "geiz_card",
+			"title": "カメンライド ゲイツ",
+			"text": "登場作品:$(li)仮面ライダージオウ NEXT TIME ゲイツ、マジェスティ (2020年Vシネマ発売)$(br2)$(l:decade/riders/diend#diend)仮面ライダーディエンド$(/l)変身時に$(l:decade/arsenal/neo_diendriver)ネオディエンドライバー$(/l)に装填し、発射することで$(l:zi_o/riders/geiz)仮面ライダーゲイツ$(/l)を召喚できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:decade/geiz_card"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "ichigo_card",
+			"title": "カメンライド 1号",
+			"text": "登場作品:$(li)仮面ライダー×スーパー戦隊 スーパーヒーロー大戦 (2012年劇場公開)$(br2)$(l:decade/devices/decadriver)ディケイドライバー$(/l)および$(l:decade/devices/dark_decadriver)ダークディケイドライバー$(/l)装備時に使用すると$(l:decade/riders/decade#ichigo)1号$(/l)に変身できます。$(br2)$(l:decade/riders/diend#diend)仮面ライダーディエンド$(/l)変身時に$(l:decade/arsenal/diendriver)ディエンドライバー$(/l)または$(l:decade/arsenal/neo_diendriver)ネオディエンドライバー$(/l)に装填し、発射することで$(l:ichigo/riders/ichigo)仮面ライダー2号$(/l)を召喚できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:decade/ichigo_card"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "nigo_card",
+			"title": "カメンライド 2号",
+			"text": "登場作品:$(li)劇場版 仮面ライダーディケイド オールライダー対大ショッカー (2009年劇場公開)$(br2)$(l:decade/devices/decadriver)ディケイドライバー$(/l)および$(l:decade/devices/dark_decadriver)ダークディケイドライバー$(/l)装備時に使用すると$(l:decade/riders/decade#nigo)2号$(/l)に変身できます。$(br2)$(l:decade/riders/diend#diend)仮面ライダーディエンド$(/l)変身時に$(l:decade/arsenal/diendriver)ディエンドライバー$(/l)または$(l:decade/arsenal/neo_diendriver)ネオディエンドライバー$(/l)に装填し、発射することで$(l:ichigo/riders/nigo)仮面ライダー2号$(/l)を召喚できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:decade/nigo_card"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "v3_card",
+			"title": "カメンライド V3",
+			"text": "登場作品:$(li)劇場版 仮面ライダーディケイド オールライダー対大ショッカー (2009年劇場公開)$(br2)$(l:decade/devices/decadriver)ディケイドライバー$(/l)および$(l:decade/devices/dark_decadriver)ダークディケイドライバー$(/l)装備時に使用すると$(l:decade/riders/decade#v3)V3$(/l)に変身できます。$(br2)$(l:decade/riders/diend#diend)仮面ライダーディエンド$(/l)変身時に$(l:decade/arsenal/diendriver)ディエンドライバー$(/l)または$(l:decade/arsenal/neo_diendriver)ネオディエンドライバー$(/l)に装填し、発射することで$(l:v3/riders/v3)仮面ライダーV3$(/l)を召喚できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:decade/v3_card"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "riderman_card",
+			"title": "カメンライド ライダーマン",
+			"text": "登場作品:$(li)劇場版 仮面ライダーディケイド オールライダー対大ショッカー (2009年劇場公開)$(br2)$(l:decade/devices/decadriver)ディケイドライバー$(/l)および$(l:decade/devices/dark_decadriver)ダークディケイドライバー$(/l)装備時に使用すると$(l:decade/riders/decade#riderman)ライダーマン$(/l)に変身できます。$(br2)$(l:decade/riders/diend#diend)仮面ライダーディエンド$(/l)変身時に$(l:decade/arsenal/diendriver)ディエンドライバー$(/l)または$(l:decade/arsenal/neo_diendriver)ネオディエンドライバー$(/l)に装填し、発射することで$(l:v3/riders/riderman)ライダーマン$(/l)を召喚できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:decade/riderman_card"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "x_card",
+			"title": "カメンライド X",
+			"text": "登場作品:$(li)劇場版 仮面ライダーディケイド オールライダー対大ショッカー (2009年劇場公開)$(br2)$(l:decade/devices/decadriver)ディケイドライバー$(/l)および$(l:decade/devices/dark_decadriver)ダークディケイドライバー$(/l)装備時に使用すると$(l:decade/riders/decade#x)X$(/l)に変身できます。$(br2)$(l:decade/riders/diend#diend)仮面ライダーディエンド$(/l)変身時に$(l:decade/arsenal/diendriver)ディエンドライバー$(/l)または$(l:decade/arsenal/neo_diendriver)ネオディエンドライバー$(/l)に装填し、発射することで$(l:x/riders/x)仮面ライダーX$(/l)を召喚できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:decade/x_card"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "amazon_card",
+			"title": "カメンライド アマゾン",
+			"text": "登場作品:$(li)劇場版 仮面ライダーディケイド オールライダー対大ショッカー (2009年劇場公開)$(br2)$(l:decade/devices/decadriver)ディケイドライバー$(/l)および$(l:decade/devices/dark_decadriver)ダークディケイドライバー$(/l)装備時に使用すると$(l:decade/riders/decade#amazon)アマゾン$(/l)に変身できます。$(br2)$(l:decade/riders/diend#diend)仮面ライダーディエンド$(/l)変身時に$(l:decade/arsenal/diendriver)ディエンドライバー$(/l)または$(l:decade/arsenal/neo_diendriver)ネオディエンドライバー$(/l)に装填し、発射することで$(l:amazon/riders/amazon)仮面ライダーアマゾン$(/l)を召喚できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:decade/amazon_card"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "stronger_card",
+			"title": "カメンライド ストロンガー",
+			"text": "登場作品:$(li)劇場版 仮面ライダーディケイド オールライダー対大ショッカー (2009年劇場公開)$(br2)$(l:decade/devices/decadriver)ディケイドライバー$(/l)および$(l:decade/devices/dark_decadriver)ダークディケイドライバー$(/l)装備時に使用すると$(l:decade/riders/decade#stronger)ストロンガー$(/l)に変身できます。$(br2)$(l:decade/riders/diend#diend)仮面ライダーディエンド$(/l)変身時に$(l:decade/arsenal/diendriver)ディエンドライバー$(/l)または$(l:decade/arsenal/neo_diendriver)ネオディエンドライバー$(/l)に装填し、発射することで$(l:stronger/riders/stronger)仮面ライダーストロンガー$(/l)を召喚できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:decade/stronger_card"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "skyrider_card",
+			"title": "カメンライド スカイライダー",
+			"text": "登場作品:$(li)劇場版 仮面ライダーディケイド オールライダー対大ショッカー (2009年劇場公開)$(br2)$(l:decade/devices/decadriver)ディケイドライバー$(/l)および$(l:decade/devices/dark_decadriver)ダークディケイドライバー$(/l)装備時に使用すると$(l:decade/riders/decade#skyrider)スカイライダー$(/l)に変身できます。$(br2)$(l:decade/riders/diend#diend)仮面ライダーディエンド$(/l)変身時に$(l:decade/arsenal/diendriver)ディエンドライバー$(/l)または$(l:decade/arsenal/neo_diendriver)ネオディエンドライバー$(/l)に装填し、発射することで$(l:skyrider/riders/skyrider)スカイライダー$(/l)を召喚できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:decade/skyrider_card"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "super_1_card",
+			"title": "カメンライド スーパー1",
+			"text": "登場作品:$(li)劇場版 仮面ライダーディケイド オールライダー対大ショッカー (2009年劇場公開)$(br2)$(l:decade/devices/decadriver)ディケイドライバー$(/l)および$(l:decade/devices/dark_decadriver)ダークディケイドライバー$(/l)装備時に使用すると$(l:decade/riders/decade#super_1)スーパー1$(/l)に変身できます。$(br2)$(l:decade/riders/diend#diend)仮面ライダーディエンド$(/l)変身時に$(l:decade/arsenal/diendriver)ディエンドライバー$(/l)または$(l:decade/arsenal/neo_diendriver)ネオディエンドライバー$(/l)に装填し、発射することで$(l:super_1/riders/super_1)仮面ライダースーパー1$(/l)を召喚できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:decade/super_1_card"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "zx_card",
+			"title": "カメンライド ZX",
+			"text": "登場作品:$(li)劇場版 仮面ライダーディケイド オールライダー対大ショッカー (2009年劇場公開)$(br2)$(l:decade/devices/decadriver)ディケイドライバー$(/l)および$(l:decade/devices/dark_decadriver)ダークディケイドライバー$(/l)装備時に使用すると$(l:decade/riders/decade#zx)ZX$(/l)に変身できます。$(br2)$(l:decade/riders/diend#diend)仮面ライダーディエンド$(/l)変身時に$(l:decade/arsenal/diendriver)ディエンドライバー$(/l)または$(l:decade/arsenal/neo_diendriver)ネオディエンドライバー$(/l)に装填し、発射することで$(l:zx/riders/zx)仮面ライダーZX$(/l)を召喚できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:decade/zx_card"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "black_card",
+			"title": "カメンライド BLACK",
+			"text": "登場作品:$(li)仮面ライダーディケイド (2009年TV放送)$(br2)$(l:decade/devices/decadriver)ディケイドライバー$(/l)および$(l:decade/devices/dark_decadriver)ダークディケイドライバー$(/l)装備時に使用すると$(l:decade/riders/decade#black)BLACK$(/l)に変身できます。$(br2)$(l:decade/riders/diend#diend)仮面ライダーディエンド$(/l)変身時に$(l:decade/arsenal/diendriver)ディエンドライバー$(/l)または$(l:decade/arsenal/neo_diendriver)ネオディエンドライバー$(/l)に装填し、発射することで$(l:black/riders/black)仮面ライダーBLACK$(/l)を召喚できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:decade/black_card"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "black_rx_card",
+			"title": "カメンライド BLACK RX",
+			"text": "登場作品:$(li)劇場版 仮面ライダーディケイド オールライダー対大ショッカー (2009年劇場公開)$(br2)$(l:decade/devices/decadriver)ディケイドライバー$(/l)および$(l:decade/devices/dark_decadriver)ダークディケイドライバー$(/l)装備時に使用すると$(l:decade/riders/decade#black_rx)BLACK RX$(/l)に変身できます。$(br2)$(l:decade/riders/diend#diend)仮面ライダーディエンド$(/l)変身時に$(l:decade/arsenal/diendriver)ディエンドライバー$(/l)または$(l:decade/arsenal/neo_diendriver)ネオディエンドライバー$(/l)に装填し、発射することで$(l:black_rx/riders/black_rx)仮面ライダーBLACK RX$(/l)を召喚できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:decade/black_rx_card"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "shin_card",
+			"title": "カメンライド 真",
+			"text": "登場作品:$(li)劇場版 仮面ライダーディケイド オールライダー対大ショッカー (2009年劇場公開)$(br2)$(l:decade/devices/decadriver)ディケイドライバー$(/l)および$(l:decade/devices/dark_decadriver)ダークディケイドライバー$(/l)装備時に使用すると$(l:decade/riders/decade#shin)真$(/l)に変身できます。$(br2)$(l:decade/riders/diend#diend)仮面ライダーディエンド$(/l)変身時に$(l:decade/arsenal/diendriver)ディエンドライバー$(/l)または$(l:decade/arsenal/neo_diendriver)ネオディエンドライバー$(/l)に装填し、発射することで$(l:shin/riders/shin)仮面ライダー真$(/l)を召喚できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:decade/shin_card"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "zo_card",
+			"title": "カメンライド ZO",
+			"text": "登場作品:$(li)劇場版 仮面ライダーディケイド オールライダー対大ショッカー (2009年劇場公開)$(br2)$(l:decade/devices/decadriver)ディケイドライバー$(/l)および$(l:decade/devices/dark_decadriver)ダークディケイドライバー$(/l)装備時に使用すると$(l:decade/riders/decade#zo)ZO$(/l)に変身できます。$(br2)$(l:decade/riders/diend#diend)仮面ライダーディエンド$(/l)変身時に$(l:decade/arsenal/diendriver)ディエンドライバー$(/l)または$(l:decade/arsenal/neo_diendriver)ネオディエンドライバー$(/l)に装填し、発射することで$(l:zo/riders/zo)仮面ライダーZO$(/l)を召喚できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:decade/zo_card"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "j_card",
+			"title": "カメンライド J",
+			"text": "登場作品:$(li)劇場版 仮面ライダーディケイド オールライダー対大ショッカー (2009年劇場公開)$(br2)$(l:decade/devices/decadriver)ディケイドライバー$(/l)および$(l:decade/devices/dark_decadriver)ダークディケイドライバー$(/l)装備時に使用すると$(l:decade/riders/decade#j)J$(/l)に変身できます。$(br2)$(l:decade/riders/diend#diend)仮面ライダーディエンド$(/l)変身時に$(l:decade/arsenal/diendriver)ディエンドライバー$(/l)または$(l:decade/arsenal/neo_diendriver)ネオディエンドライバー$(/l)に装填し、発射することで$(l:j/riders/j)仮面ライダーJ$(/l)を召喚できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:decade/j_card"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "g4_card",
+			"title": "カメンライド G4",
+			"text": "登場作品:$(li)仮面ライダー×仮面ライダー×仮面ライダー THE MOVIE 超・電王トリロジー EPISODE YELLOW お宝DEエンド・パイレーツ (2010年劇場公開)$(br2)$(l:decade/items/k_touch_diend)ファイナルカメン端末ケータッチ(ディエンド)$(/l)の作成に使用されます。$(br2)$(l:decade/riders/diend#diend)仮面ライダーディエンド$(/l)変身時に$(l:decade/arsenal/diendriver)ディエンドライバー$(/l)または$(l:decade/arsenal/neo_diendriver)ネオディエンドライバー$(/l)に装填し、発射することで$(l:agito/riders/g4)仮面ライダーG4$(/l)を召喚できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:decade/g4_card"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "ryuga_card",
+			"title": "カメンライド リュウガ",
+			"text": "登場作品:$(li)仮面ライダー×仮面ライダー×仮面ライダー THE MOVIE 超・電王トリロジー EPISODE YELLOW お宝DEエンド・パイレーツ (2010年劇場公開)$(br2)$(l:decade/items/k_touch_diend)ファイナルカメン端末ケータッチ(ディエンド)$(/l)の作成に使用されます。$(br2)$(l:decade/riders/diend#diend)仮面ライダーディエンド$(/l)変身時に$(l:decade/arsenal/diendriver)ディエンドライバー$(/l)または$(l:decade/arsenal/neo_diendriver)ネオディエンドライバー$(/l)に装填し、発射することで$(l:ryuki/riders/ryuga)仮面ライダーリュウガ$(/l)を召喚できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:decade/ryuga_card"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "orga_card",
+			"title": "カメンライド オーガ",
+			"text": "登場作品:$(li)仮面ライダー×仮面ライダー×仮面ライダー THE MOVIE 超・電王トリロジー EPISODE YELLOW お宝DEエンド・パイレーツ (2010年劇場公開)$(br2)$(l:decade/items/k_touch_diend)ファイナルカメン端末ケータッチ(ディエンド)$(/l)の作成に使用されます。$(br2)$(l:decade/riders/diend#diend)仮面ライダーディエンド$(/l)変身時に$(l:decade/arsenal/diendriver)ディエンドライバー$(/l)または$(l:decade/arsenal/neo_diendriver)ネオディエンドライバー$(/l)に装填し、発射することで$(l:faiz/riders/orga)仮面ライダーオーガ$(/l)を召喚できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:decade/orga_card"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "glaive_card",
+			"title": "カメンライド グレイブ",
+			"text": "登場作品:$(li)仮面ライダー×仮面ライダー×仮面ライダー THE MOVIE 超・電王トリロジー EPISODE YELLOW お宝DEエンド・パイレーツ (2010年劇場公開)$(br2)$(l:decade/items/k_touch_diend)ファイナルカメン端末ケータッチ(ディエンド)$(/l)の作成に使用されます。$(br2)$(l:decade/riders/diend#diend)仮面ライダーディエンド$(/l)変身時に$(l:decade/arsenal/diendriver)ディエンドライバー$(/l)または$(l:decade/arsenal/neo_diendriver)ネオディエンドライバー$(/l)に装填し、発射することで$(l:blade/riders/glaive)仮面ライダーグレイブ$(/l)を召喚できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:decade/glaive_card"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "kabuki_card",
+			"title": "カメンライド 歌舞鬼",
+			"text": "登場作品:$(li)仮面ライダーディケイド (2009年TV放送)$(br2)$(l:decade/items/k_touch_diend)ファイナルカメン端末ケータッチ(ディエンド)$(/l)の作成に使用されます。$(br2)$(l:decade/riders/diend#diend)仮面ライダーディエンド$(/l)変身時に$(l:decade/arsenal/diendriver)ディエンドライバー$(/l)または$(l:decade/arsenal/neo_diendriver)ネオディエンドライバー$(/l)に装填し、発射することで$(l:hibiki/riders/kabuki)仮面ライダー歌舞鬼$(/l)を召喚できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:decade/kabuki_card"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "caucasus_card",
+			"title": "カメンライド コーカサス",
+			"text": "登場作品:$(li)劇場版 超・仮面ライダー電王&ディケイド NEOジェネレーションズ 鬼ヶ島の戦艦 (2009年劇場公開)$(br2)$(l:decade/items/k_touch_diend)ファイナルカメン端末ケータッチ(ディエンド)$(/l)の作成に使用されます。$(br2)$(l:decade/riders/diend#diend)仮面ライダーディエンド$(/l)変身時に$(l:decade/arsenal/diendriver)ディエンドライバー$(/l)または$(l:decade/arsenal/neo_diendriver)ネオディエンドライバー$(/l)に装填し、発射することで$(l:kabuto/riders/caucasus)仮面ライダーコーカサス$(/l)を召喚できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:decade/caucasus_card"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "arc_card",
+			"title": "カメンライド アーク",
+			"text": "登場作品:$(li)仮面ライダー×仮面ライダー×仮面ライダー THE MOVIE 超・電王トリロジー EPISODE YELLOW お宝DEエンド・パイレーツ (2010年劇場公開)$(br2)$(l:decade/items/k_touch_diend)ファイナルカメン端末ケータッチ(ディエンド)$(/l)の作成に使用されます。$(br2)$(l:decade/riders/diend#diend)仮面ライダーディエンド$(/l)変身時に$(l:decade/arsenal/diendriver)ディエンドライバー$(/l)または$(l:decade/arsenal/neo_diendriver)ネオディエンドライバー$(/l)に装填し、発射することで$(l:kiva/riders/arc)仮面ライダーアーク$(/l)を召喚できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:decade/arc_card"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "skull_card",
+			"title": "カメンライド スカル",
+			"text": "登場作品:$(li)仮面ライダー×仮面ライダー W&ディケイド MOVIE大戦2010 (2009年劇場公開)$(br2)$(l:decade/items/k_touch_diend)ファイナルカメン端末ケータッチ(ディエンド)$(/l)の作成に使用されます。$(br2)$(l:decade/riders/diend#diend)仮面ライダーディエンド$(/l)変身時に$(l:decade/arsenal/neo_diendriver)ネオディエンドライバー$(/l)に装填し、発射することで$(l:w/riders/skull)仮面ライダースカル$(/l)を召喚できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:decade/skull_card"
+		}
+	]
+}

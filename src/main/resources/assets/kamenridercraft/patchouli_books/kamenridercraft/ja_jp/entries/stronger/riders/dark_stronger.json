@@ -1,0 +1,20 @@
+{
+	"name": "闇のストロンガー",
+	"icon": "kamenridercraft:sinister_pachinko_ball",
+	"category": "kamenridercraft:stronger/riders",
+	"sortnum": 2,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:dark_electrer\",Count:1b},{id:\"kamenridercraft:strongerlegs\",Count:1b},{id:\"kamenridercraft:strongertroso\",Count:1b},{id:\"kamenridercraft:strongerhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": " "
+		},
+		{
+			"type": "patchouli:text",
+			"title": "闇のストロンガー",
+			"text": "登場作品:$(li)CRぱちんこ仮面ライダー フルスロットル (2015年導入)$(br2)$(l:stronger/devices/electrer#dark_electrer)エレクタラー(闇のストロンガー)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 III$(li)跳躍力上昇 II$(li)火炎耐性 II$(li)攻撃力上昇 II"
+		}
+	]
+}

@@ -1,0 +1,16 @@
+{
+	"name": "ファイズフォン20 Plus ナックルモード",
+	"icon": "kamenridercraft:faiz_phone_20_plus_knuckle",
+	"category": "kamenridercraft:faiz/arsenal",
+	"sortnum": 16,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダー555 20th パラダイス・リゲインド (2024年劇場公開)$(br2)$(l:faiz/riders/next_faiz)仮面ライダーネクストファイズ$(/l)の使用する武器として登場しました。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:faiz/faiz_phone_20_plus_knuckle"
+		}
+	]
+}

@@ -1,0 +1,62 @@
+{
+	"name": "ガイアドライバー",
+	"icon": "kamenridercraft:gaia_driver_terror",
+	"category": "kamenridercraft:w/devices",
+	"sortnum": 4,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"anchor": "gaia_driver_terror",
+			"text": "登場作品:$(li)仮面ライダーW (2009年TV放送)$(br2)$(l:w/devices/armor)W装備一式$(/l)と共に装備すると$(l:w/riders/terror_dopant)テラー・ドーパント$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:w/gaia_driver_terror"
+        },
+		{
+			"type": "patchouli:text",
+			"anchor": "gaia_driver_taboo",
+			"title": "ガイアドライバー(タブー・ドーパント)",
+			"text": "登場作品:$(li)仮面ライダーW (2009年TV放送)$(br2)$(l:w/devices/armor)W装備一式$(/l)と共に装備すると$(l:w/riders/taboo_dopant)タブー・ドーパント$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:w/gaia_driver_taboo"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "gaia_driver_claydoll",
+			"title": "ガイアドライバー(クレイドール・ドーパント)",
+			"text": "登場作品:$(li)仮面ライダーW (2009年TV放送)$(br2)$(l:w/devices/armor)W装備一式$(/l)と共に装備すると$(l:w/riders/claydoll_dopant)クレイドール・ドーパント$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:w/gaia_driver_claydoll"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "gaia_driver_smilodon",
+			"title": "ガイアドライバー(スミドロン・ドーパント)",
+			"text": "登場作品:$(li)仮面ライダーW (2009年TV放送)$(br2)$(l:w/devices/armor)W装備一式$(/l)と共に装備すると$(l:w/riders/smilodon_dopant)スミドロン・ドーパント$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:w/gaia_driver_smilodon"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "gaia_driver_nasca",
+			"title": "ガイアドライバー(ナスカ・ドーパント)",
+			"text": "登場作品:$(li)仮面ライダーW (2009年TV放送)$(br2)$(l:w/devices/armor)W装備一式$(/l)と共に装備すると$(l:w/riders/nasca_dopant)ナスカ・ドーパント$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:w/gaia_driver_nasca"
+		}
+	]
+}

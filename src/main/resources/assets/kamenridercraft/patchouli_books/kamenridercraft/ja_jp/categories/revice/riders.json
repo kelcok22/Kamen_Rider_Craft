@@ -1,0 +1,7 @@
+{
+	"parent": "kamenridercraft:revice/main",
+    "name": "ライダー",
+    "description": "仮面ライダーリバイスに関連するプレイヤーが変身可能なライダーと悪魔一覧です。",
+    "icon": "kamenridercraft:revice_head",
+    "sortnum": 0
+}

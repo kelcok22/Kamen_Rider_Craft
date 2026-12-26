@@ -1,0 +1,17 @@
+{
+	"name": "ガシャコンバグヴァイザーII",
+	"icon": "kamenridercraft:gashacon_bugvisor_ii",
+	"category": "kamenridercraft:ex_aid/arsenal",
+	"sortnum": 8,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダーエグゼイド (2016年TV放送)$(br2)$(l:ex_aid/riders/poppy)仮面ライダーポッピー$(/l)と$(l:ex_aid/riders/cronus)仮面ライダークロノス$(/l)の使用する武器として登場しました。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:exaid/gashacon_bugvisor_ii",
+          "text": "ドロップするmob:$(li)$(l:ex_aid/mobs/cronus)仮面ライダークロノス$(/l)"
+		}
+	]
+}

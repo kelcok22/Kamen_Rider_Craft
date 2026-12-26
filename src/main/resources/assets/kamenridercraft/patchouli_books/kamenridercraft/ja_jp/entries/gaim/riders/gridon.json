@@ -1,0 +1,92 @@
+{
+	"name": "アーマードライダーグリドン",
+	"icon": "kamenridercraft:sengoku_driver_gridon",
+	"category": "kamenridercraft:gaim/riders",
+	"sortnum": 4,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"anchor": "donguri",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:sengoku_driver_gridon\",components:{custom_data:{slot_tex1:\"kamenridercraft:donguri_lockseed\",slot_tex2:\"kamenridercraft:basic_gridon_core\"}},Count:1b},{id:\"kamenridercraft:gaimlegs\",Count:1b},{id:\"kamenridercraft:gaimtroso\",Count:1b},{id:\"kamenridercraft:gaimhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ドングリアームズ",
+			"text": "$(l:gaim/items/lockseeds#donguri_lockseed)ドングリロックシード$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "アーマードライダーグリドン",
+			"text": "登場作品:$(li)仮面ライダー鎧武 (2013年TV放送)$(br2)$(l:gaim/devices/sengoku_driver#sengoku_driver_gridon)戦極ドライバー(グリドン)$(/l)を装備することで変身可能。$(br2)このフォームはすべての戦極ドライバー使用者が変身できます。$(br2)ステータス効果:$(li)耐性$(li)満腹度回復"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "suika",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:sengoku_driver_gridon\",components:{custom_data:{slot_tex1:\"kamenridercraft:suika_lockseed\",slot_tex2:\"kamenridercraft:basic_gridon_core\"}},Count:1b},{id:\"kamenridercraft:gaimlegs\",Count:1b},{id:\"kamenridercraft:gaimtroso\",Count:1b},{id:\"kamenridercraft:gaimhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "スイカアームズ",
+			"text": "$(l:gaim/items/lockseeds#suika_lockseed)スイカロックシード$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "アーマードライダーグリドン",
+			"text": "登場作品:$(li)仮面ライダー鎧武 (2013年TV放送)$(br2)$(l:gaim/devices/sengoku_driver#sengoku_driver_gridon)戦極ドライバー(グリドン)$(/l)を装備することで変身可能。$(br2)このフォームはすべての戦極ドライバー使用者が変身できます。$(br2)ステータス効果:$(li)ジャイアント II$(li)採掘速度低下 II$(li)耐性 III$(li)満腹度回復$(li)跳躍力上昇 IV$(li)攻撃力上昇 II"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "matsubokkuri",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:sengoku_driver_gridon\",components:{custom_data:{slot_tex1:\"kamenridercraft:matsubokkuri_lockseed\",slot_tex2:\"kamenridercraft:basic_gridon_core\"}},Count:1b},{id:\"kamenridercraft:gaimlegs\",Count:1b},{id:\"kamenridercraft:gaimtroso\",Count:1b},{id:\"kamenridercraft:gaimhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "マツボックリアームズ",
+			"text": "$(l:gaim/items/lockseeds#matsubokkuri_lockseed)マツボックリロックシード$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "アーマードライダーグリドン",
+			"text": "登場作品:$(li)仮面ライダーバトル ガンバライジング (2013年アーケード初登場)$(br2)$(l:gaim/devices/sengoku_driver#sengoku_driver_gridon)戦極ドライバー(グリドン)$(/l)を装備することで変身可能。$(br2)このフォームはすべての戦極ドライバー使用者が変身できます。$(br2)ステータス効果:$(li)採掘速度上昇$(li)満腹度回復"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "kurumi",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:sengoku_driver_gridon\",components:{custom_data:{slot_tex1:\"kamenridercraft:kurumi_lockseed\",slot_tex2:\"kamenridercraft:basic_gridon_core\"}},Count:1b},{id:\"kamenridercraft:gaimlegs\",Count:1b},{id:\"kamenridercraft:gaimtroso\",Count:1b},{id:\"kamenridercraft:gaimhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "クルミアームズ",
+			"text": "$(l:gaim/items/lockseeds#kurumi_lockseed)クルミロックシード$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "アーマードライダーグリドン",
+			"text": "登場作品:$(li)仮面ライダーバトル ガンバライジング (2013年アーケード初登場)$(br2)$(l:gaim/devices/sengoku_driver#sengoku_driver_gridon)戦極ドライバー(グリドン)$(/l)を装備することで変身可能。$(br2)このフォームはすべての戦極ドライバー使用者が変身できます。$(br2)ステータス効果:$(li)パンチ II$(li)攻撃力上昇 V (素手状態のみ)$(li)満腹度回復"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "lychee",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:sengoku_driver_gridon\",components:{custom_data:{slot_tex1:\"kamenridercraft:lychee_lockseed\",slot_tex2:\"kamenridercraft:basic_gridon_core\"}},Count:1b},{id:\"kamenridercraft:gaimlegs\",Count:1b},{id:\"kamenridercraft:gaimtroso\",Count:1b},{id:\"kamenridercraft:gaimhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ライチアームズ",
+			"text": "$(l:gaim/items/lockseeds#lychee_lockseed)ライチロックシード$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "アーマードライダーグリドン",
+			"text": "登場作品:$(li)鎧武外伝 仮面ライダーグリドンVS仮面ライダーブラーボ (2020年公開)$(br2)$(l:gaim/devices/sengoku_driver#sengoku_driver_gridon)戦極ドライバー(グリドン)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)耐性 II$(li)満腹度回復$(li)攻撃力上昇 II"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "w",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:sengoku_driver_gridon\",components:{custom_data:{slot_tex1:\"kamenridercraft:w_lockseed\",slot_tex2:\"kamenridercraft:basic_gridon_core\"}},Count:1b},{id:\"kamenridercraft:gaimlegs\",Count:1b},{id:\"kamenridercraft:gaimtroso\",Count:1b},{id:\"kamenridercraft:gaimhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "Wアームズ",
+			"text": "$(l:gaim/items/lockseeds#w_lockseed)Wロックシード$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "アーマードライダーグリドン",
+			"text": "登場作品:$(li)仮面ライダーバトル ガンバライジング (2013年アーケード初登場)$(br2)$(l:gaim/devices/sengoku_driver#sengoku_driver_gridon)戦極ドライバー(グリドン)$(/l)を装備することで変身可能。$(br2)このフォームはすべてのアーマードライダーが変身できます。$(br2)ステータス効果:$(li)パンチ$(li)攻撃力上昇 IV (素手状態のみ)$(li)攻撃力上昇 II (武器装備時)$(li)移動速度上昇 II$(li)満腹度回復$(li)跳躍力上昇"
+		}
+	]
+}

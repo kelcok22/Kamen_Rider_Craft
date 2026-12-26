@@ -1,0 +1,428 @@
+{
+	"name": "仮面ライダーブレイズ",
+	"icon": "kamenridercraft:seiken_swordriver_blades",
+	"category": "kamenridercraft:saber/riders",
+	"sortnum": 1,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"anchor": "lion_senki",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:seiken_swordriver_blades\",components:{custom_data:{slot_tex1:\"kamenridercraft:saber_blank_1\",slot_tex2:\"kamenridercraft:lion_senki_wonder_ride_book\",slot_tex3:\"kamenridercraft:saber_blank_3\"}},Count:1b},{id:\"kamenridercraft:saberlegs\",Count:1b},{id:\"kamenridercraft:sabertroso\",Count:1b},{id:\"kamenridercraft:saberhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ライオン戦記",
+			"text": "$(l:saber/items/wonder_ride_books#lion_senki_wonder_ride_book)ライオン戦記$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーブレイズ",
+			"text": "登場作品:$(li)仮面ライダーセイバー (2020年TV放送)$(br2)$(l:saber/devices/seiken_swordriver#seiken_swordriver_blades)聖剣ソードライバー(ブレイズ)$(/l)を装備することで変身可能。$(br2)ライオン戦記のステータス効果:$(li)スラッシュ$(li)攻撃力上昇 (武器装備時)$(li)水中呼吸$(li)採掘速度上昇"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "peter_fantasista",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:seiken_swordriver_blades\",components:{custom_data:{slot_tex1:\"kamenridercraft:saber_blank_1\",slot_tex2:\"kamenridercraft:lion_senki_wonder_ride_book\",slot_tex3:\"kamenridercraft:peter_fantasista_wonder_ride_book\"}},Count:1b},{id:\"kamenridercraft:saberlegs\",Count:1b},{id:\"kamenridercraft:sabertroso\",Count:1b},{id:\"kamenridercraft:saberhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ライオンファンタシスタ",
+			"text": "$(l:saber/items/wonder_ride_books#peter_fantasista_wonder_ride_book)ピーターファンタシスタ$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーブレイズ",
+			"text": "登場作品:$(li)仮面ライダーセイバー (2020年TV放送)$(br2)$(l:saber/devices/seiken_swordriver#seiken_swordriver_blades)聖剣ソードライバー(ブレイズ)$(/l)を装備することで変身可能。$(br2)ライオン戦記のステータス効果:$(li)スラッシュ$(li)攻撃力上昇 (武器装備時)$(li)水中呼吸$(li)採掘速度上昇$(br2)ピーターファンタシスタのステータス効果:$(li)移動速度上昇 III"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "tenkuu_no_pegasus",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:seiken_swordriver_blades\",components:{custom_data:{slot_tex1:\"kamenridercraft:tenkuu_no_pegasus_wonder_ride_book\",slot_tex2:\"kamenridercraft:lion_senki_wonder_ride_book\",slot_tex3:\"kamenridercraft:saber_blank_3\"}},Count:1b},{id:\"kamenridercraft:saberlegs\",Count:1b},{id:\"kamenridercraft:sabertroso\",Count:1b},{id:\"kamenridercraft:saberhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ライオンペガサス",
+			"text": "$(l:saber/items/wonder_ride_books#tenkuu_no_pegasus_wonder_ride_book)天空のペガサス$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーブレイズ",
+			"text": "登場作品:$(li)抜刀！聖剣ソードライバー大図鑑 (2020年公開)$(br2)$(l:saber/devices/seiken_swordriver#seiken_swordriver_blades)聖剣ソードライバー(ブレイズ)$(/l)を装備することで変身可能。$(br2)天空のペガサスのステータス効果:$(li)採掘速度上昇 III$(li)跳躍力上昇 V$(br2)ライオン戦記のステータス効果:$(li)スラッシュ$(li)攻撃力上昇 (武器装備時)$(li)水中呼吸$(li)採掘速度上昇"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "fantastic_lion",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:seiken_swordriver_blades\",components:{custom_data:{slot_tex1:\"kamenridercraft:tenkuu_no_pegasus_wonder_ride_book\",slot_tex2:\"kamenridercraft:lion_senki_wonder_ride_book\",slot_tex3:\"kamenridercraft:peter_fantasista_wonder_ride_book\"}},Count:1b},{id:\"kamenridercraft:saberlegs\",Count:1b},{id:\"kamenridercraft:sabertroso\",Count:1b},{id:\"kamenridercraft:saberhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ファンタスティック",
+			"text": "$(l:saber/items/wonder_ride_books#tenkuu_no_pegasus_wonder_ride_book)天空のペガサス$(/l)と$(l:saber/items/wonder_ride_books#peter_fantasista_wonder_ride_book)ピーターファンタシスタ$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーブレイズ",
+			"text": "登場作品:$(li)仮面ライダーセイバー (2020年TV放送)$(br2)$(l:saber/devices/seiken_swordriver#seiken_swordriver_blades)聖剣ソードライバー(ブレイズ)$(/l)を装備することで変身可能。$(br2)天空のペガサスのステータス効果:$(li)採掘速度上昇 III$(li)跳躍力上昇 V$(br2)ライオン戦記のステータス効果:$(li)スラッシュ$(li)攻撃力上昇 (武器装備時)$(li)水中呼吸$(li)採掘速度上昇$(br2)ピーターファンタシスタのステータス効果:$(li)移動速度上昇 III"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "king_lion_daisenki",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:seiken_swordriver_blades\",components:{custom_data:{slot_tex1:\"kamenridercraft:saber_blank_1\",slot_tex2:\"kamenridercraft:king_lion_daisenki_wonder_ride_book\",slot_tex3:\"kamenridercraft:saber_blank_3\"}},Count:1b},{id:\"kamenridercraft:saberlegs\",Count:1b},{id:\"kamenridercraft:sabertroso\",Count:1b},{id:\"kamenridercraft:saberhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "キングライオン大戦記",
+			"text": "$(l:saber/items/wonder_ride_books#king_lion_daisenki_wonder_ride_book)キングライオン大戦記$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーブレイズ",
+			"text": "登場作品:$(li)仮面ライダーセイバー (2020年TV放送)$(br2)$(l:saber/devices/seiken_swordriver#seiken_swordriver_blades)聖剣ソードライバー(ブレイズ)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)スラッシュ$(li)移動速度上昇 IV$(li)水中呼吸$(li)採掘速度上昇 II$(li)跳躍力上昇 III$(li)攻撃力上昇 IV"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "tategami_hyoujuusenki",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:seiken_swordriver_blades\",components:{custom_data:{slot_tex1:\"kamenridercraft:saber_blank_1\",slot_tex2:\"kamenridercraft:tategami_hyoujuu_senki_wonder_ride_book\",slot_tex3:\"kamenridercraft:saber_blank_3\"}},Count:1b},{id:\"kamenridercraft:saberlegs\",Count:1b},{id:\"kamenridercraft:sabertroso\",Count:1b},{id:\"kamenridercraft:saberhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "タテガミ氷獣戦記",
+			"text": "$(l:saber/items/wonder_ride_books#tategami_hyoujuu_senki_wonder_ride_book)タテガミ氷獣戦記$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーブレイズ",
+			"text": "登場作品:$(li)仮面ライダーセイバー (2020年TV放送)$(br2)$(l:saber/devices/seiken_swordriver#seiken_swordriver_blades)聖剣ソードライバー(ブレイズ)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)スラッシュ$(li)移動速度上昇 V$(li)耐性 IV$(li)水中呼吸$(li)採掘速度上昇 IV$(li)跳躍力上昇 V$(li)攻撃力上昇 IV$(li)飛行"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "specter_gekikou_senki",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:seiken_swordriver_blades\",components:{custom_data:{slot_tex1:\"kamenridercraft:saber_blank_1\",slot_tex2:\"kamenridercraft:specter_gekikou_senki_wonder_ride_book\",slot_tex3:\"kamenridercraft:saber_blank_3\"}},Count:1b},{id:\"kamenridercraft:saberlegs\",Count:1b},{id:\"kamenridercraft:sabertroso\",Count:1b},{id:\"kamenridercraft:saberhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "スペクター激昂戦記",
+			"text": "$(l:saber/items/wonder_ride_books#specter_gekikou_senki_wonder_ride_book)スペクター激昂戦記$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーブレイズ",
+			"text": "登場作品:$(li)仮面ライダースペクター×ブレイズ (2021年配信開始)$(br2)$(l:saber/devices/seiken_swordriver#seiken_swordriver_blades)聖剣ソードライバー(ブレイズ)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)スラッシュ$(li)移動速度上昇$(li)耐性 III$(li)攻撃力上昇 IV"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "brave_dragon",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:seiken_swordriver_blades\",components:{custom_data:{slot_tex1:\"kamenridercraft:brave_dragon_wonder_ride_book\",slot_tex2:\"kamenridercraft:lion_senki_wonder_ride_book\",slot_tex3:\"kamenridercraft:saber_blank_3\"}},Count:1b},{id:\"kamenridercraft:saberlegs\",Count:1b},{id:\"kamenridercraft:sabertroso\",Count:1b},{id:\"kamenridercraft:saberhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ドラゴンライオン",
+			"text": "$(l:saber/items/wonder_ride_books#brave_dragon_wonder_ride_book)ブレイブドラゴン$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーブレイズ",
+			"text": "登場作品:$(li)抜刀！聖剣ソードライバー大図鑑 (2020年公開)$(br2)$(l:saber/devices/seiken_swordriver#seiken_swordriver_blades)聖剣ソードライバー(ブレイズ)$(/l)を装備することで変身可能。$(br2)ブレイブドラゴンのステータス効果:$(li)スラッシュ$(li)攻撃力上昇 (武器装備時)$(li)採掘速度上昇$(li)火炎耐性$(br2)ライオン戦記のステータス効果:$(li)スラッシュ$(li)攻撃力上昇 (武器装備時)$(li)水中呼吸$(li)採掘速度上昇"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "tri_cerberus",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:seiken_swordriver_blades\",components:{custom_data:{slot_tex1:\"kamenridercraft:tri_cerberus_wonder_ride_book\",slot_tex2:\"kamenridercraft:lion_senki_wonder_ride_book\",slot_tex3:\"kamenridercraft:saber_blank_3\"}},Count:1b},{id:\"kamenridercraft:saberlegs\",Count:1b},{id:\"kamenridercraft:sabertroso\",Count:1b},{id:\"kamenridercraft:saberhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ケルベロスライオン",
+			"text": "$(l:saber/items/wonder_ride_books#tri_cerberus_wonder_ride_book)トライケルベロス$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーブレイズ",
+			"text": "登場作品:$(li)抜刀！聖剣ソードライバー大図鑑 (2020年公開)$(br2)$(l:saber/devices/seiken_swordriver#seiken_swordriver_blades)聖剣ソードライバー(ブレイズ)$(/l)を装備することで変身可能。$(br2)トライケルベロスのステータス効果:$(li)採掘速度上昇 III$(li)攻撃力上昇$(br2)ライオン戦記のステータス効果:$(li)スラッシュ$(li)攻撃力上昇 (武器装備時)$(li)水中呼吸$(li)採掘速度上昇"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "genbu_shinwa",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:seiken_swordriver_blades\",components:{custom_data:{slot_tex1:\"kamenridercraft:genbu_shinwa_wonder_ride_book\",slot_tex2:\"kamenridercraft:lion_senki_wonder_ride_book\",slot_tex3:\"kamenridercraft:saber_blank_3\"}},Count:1b},{id:\"kamenridercraft:saberlegs\",Count:1b},{id:\"kamenridercraft:sabertroso\",Count:1b},{id:\"kamenridercraft:saberhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "玄武ライオン",
+			"text": "$(l:saber/items/wonder_ride_books#genbu_shinwa_wonder_ride_book)玄武神話$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーブレイズ",
+			"text": "登場作品:$(li)抜刀！聖剣ソードライバー大図鑑 (2020年公開)$(br2)$(l:saber/devices/seiken_swordriver#seiken_swordriver_blades)聖剣ソードライバー(ブレイズ)$(/l)を装備することで変身可能。$(br2)玄武神話のステータス効果:$(li)耐性 II$(li)攻撃力上昇$(br2)ライオン戦記のステータス効果:$(li)スラッシュ$(li)攻撃力上昇 (武器装備時)$(li)水中呼吸$(li)採掘速度上昇"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "jaaku_dragon",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:seiken_swordriver_blades\",components:{custom_data:{slot_tex1:\"kamenridercraft:jaaku_dragon_wonder_ride_book\",slot_tex2:\"kamenridercraft:lion_senki_wonder_ride_book\",slot_tex3:\"kamenridercraft:saber_blank_3\"}},Count:1b},{id:\"kamenridercraft:saberlegs\",Count:1b},{id:\"kamenridercraft:sabertroso\",Count:1b},{id:\"kamenridercraft:saberhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ジャアクドラゴンライオン",
+			"text": "$(l:saber/items/wonder_ride_books#jaaku_dragon_wonder_ride_book)ジャアクドラゴン$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーブレイズ",
+			"text": "登場作品:$(li)抜刀！聖剣ソードライバー大図鑑 (2020年公開)$(br2)$(l:saber/devices/seiken_swordriver#seiken_swordriver_blades)聖剣ソードライバー(ブレイズ)$(/l)を装備することで変身可能。$(br2)ジャアクドラゴンのステータス効果:$(li)スラッシュ$(li)攻撃力上昇 (武器装備時)$(li)採掘速度上昇$(li)火炎耐性$(br2)ライオン戦記のステータス効果:$(li)スラッシュ$(li)攻撃力上昇 (武器装備時)$(li)水中呼吸$(li)採掘速度上昇"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "eternal_phoenix",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:seiken_swordriver_blades\",components:{custom_data:{slot_tex1:\"kamenridercraft:eternal_phoenix_wonder_ride_book\",slot_tex2:\"kamenridercraft:lion_senki_wonder_ride_book\",slot_tex3:\"kamenridercraft:saber_blank_3\"}},Count:1b},{id:\"kamenridercraft:saberlegs\",Count:1b},{id:\"kamenridercraft:sabertroso\",Count:1b},{id:\"kamenridercraft:saberhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "フェニックスライオン",
+			"text": "$(l:saber/items/wonder_ride_books#eternal_phoenix_wonder_ride_book)エターナルフェニックス$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーブレイズ",
+			"text": "登場作品:$(li)抜刀！聖剣ソードライバー大図鑑 (2020年公開)$(br2)$(l:saber/devices/seiken_swordriver#seiken_swordriver_blades)聖剣ソードライバー(ブレイズ)$(/l)を装備することで変身可能。$(br2)エターナルフェニックスのステータス効果:$(li)スラッシュ$(li)攻撃力上昇 (武器装備時)$(li)再生能力$(li)採掘速度上昇$(li)飛行$(br2)ライオン戦記のステータス効果:$(li)スラッシュ$(li)攻撃力上昇 (武器装備時)$(li)水中呼吸$(li)採掘速度上昇"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "saiyuu_journey",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:seiken_swordriver_blades\",components:{custom_data:{slot_tex1:\"kamenridercraft:saber_blank_1\",slot_tex2:\"kamenridercraft:lion_senki_wonder_ride_book\",slot_tex3:\"kamenridercraft:saiyuu_journey_wonder_ride_book\"}},Count:1b},{id:\"kamenridercraft:saberlegs\",Count:1b},{id:\"kamenridercraft:sabertroso\",Count:1b},{id:\"kamenridercraft:saberhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ライオン西遊",
+			"text": "$(l:saber/items/wonder_ride_books#saiyuu_journey_wonder_ride_book)西遊ジャーニー$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーブレイズ",
+			"text": "登場作品:$(li)抜刀！聖剣ソードライバー大図鑑 (2020年公開)$(br2)$(l:saber/devices/seiken_swordriver#seiken_swordriver_blades)聖剣ソードライバー(ブレイズ)$(/l)を装備することで変身可能。$(br2)ライオン戦記のステータス効果:$(li)スラッシュ$(li)攻撃力上昇 (武器装備時)$(li)水中呼吸$(li)採掘速度上昇$(br2)西遊ジャーニーのステータス効果:$(li)跳躍力上昇 III$(li)攻撃力上昇 II"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "lamp_do_alangina",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:seiken_swordriver_blades\",components:{custom_data:{slot_tex1:\"kamenridercraft:saber_blank_1\",slot_tex2:\"kamenridercraft:lion_senki_wonder_ride_book\",slot_tex3:\"kamenridercraft:lamp_do_alngina_wonder_ride_book\"}},Count:1b},{id:\"kamenridercraft:saberlegs\",Count:1b},{id:\"kamenridercraft:sabertroso\",Count:1b},{id:\"kamenridercraft:saberhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ライオンアランジーナ",
+			"text": "$(l:saber/items/wonder_ride_books#lamp_do_alngina_wonder_ride_book)ランプドアランジーナ$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーブレイズ",
+			"text": "登場作品:$(li)抜刀！聖剣ソードライバー大図鑑 (2020年公開)$(br2)$(l:saber/devices/seiken_swordriver#seiken_swordriver_blades)聖剣ソードライバー(ブレイズ)$(/l)を装備することで変身可能。$(br2)ライオン戦記のステータス効果:$(li)スラッシュ$(li)攻撃力上昇 (武器装備時)$(li)水中呼吸$(li)採掘速度上昇$(br2)ランプドアランジーナのステータス効果:$(li)スラッシュ$(li)攻撃力上昇 (武器装備時)$(li)暗視$(li)採掘速度上昇 II"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "king_of_arthur",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:seiken_swordriver_blades\",components:{custom_data:{slot_tex1:\"kamenridercraft:saber_blank_1\",slot_tex2:\"kamenridercraft:lion_senki_wonder_ride_book\",slot_tex3:\"kamenridercraft:king_of_arthur_wonder_ride_book\"}},Count:1b},{id:\"kamenridercraft:saberlegs\",Count:1b},{id:\"kamenridercraft:sabertroso\",Count:1b},{id:\"kamenridercraft:saberhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ライオンアーサー",
+			"text": "$(l:saber/items/wonder_ride_books#king_of_arthur_wonder_ride_book)キングオブアーサー$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーブレイズ",
+			"text": "登場作品:$(li)抜刀！聖剣ソードライバー大図鑑 (2020年公開)$(br2)$(l:saber/devices/seiken_swordriver#seiken_swordriver_blades)聖剣ソードライバー(ブレイズ)$(/l)を装備することで変身可能。$(br2)ライオン戦記のステータス効果:$(li)スラッシュ$(li)攻撃力上昇 (武器装備時)$(li)水中呼吸$(li)採掘速度上昇$(br2)キングオブアーサーのステータス効果:$(li)移動速度上昇 III$(li)攻撃力上昇 II"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "jackun_to_domamenoki",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:seiken_swordriver_blades\",components:{custom_data:{slot_tex1:\"kamenridercraft:saber_blank_1\",slot_tex2:\"kamenridercraft:lion_senki_wonder_ride_book\",slot_tex3:\"kamenridercraft:jackun_to_domamenoki_wonder_ride_book\"}},Count:1b},{id:\"kamenridercraft:saberlegs\",Count:1b},{id:\"kamenridercraft:sabertroso\",Count:1b},{id:\"kamenridercraft:saberhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ライオンジャッ君",
+			"text": "$(l:saber/items/wonder_ride_books#jackun_to_domamenoki_wonder_ride_book)ジャッ君と土豆の木$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーブレイズ",
+			"text": "登場作品:$(li)抜刀！聖剣ソードライバー大図鑑 (2020年公開)$(br2)$(l:saber/devices/seiken_swordriver#seiken_swordriver_blades)聖剣ソードライバー(ブレイズ)$(/l)を装備することで変身可能。$(br2)ライオン戦記のステータス効果:$(li)スラッシュ$(li)攻撃力上昇 (武器装備時)$(li)水中呼吸$(li)採掘速度上昇$(br2)ジャッ君と土豆の木のステータス効果:$(li)採掘速度上昇$(li)満腹度回復"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "sarutobi_ninjaden",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:seiken_swordriver_blades\",components:{custom_data:{slot_tex1:\"kamenridercraft:saber_blank_1\",slot_tex2:\"kamenridercraft:lion_senki_wonder_ride_book\",slot_tex3:\"kamenridercraft:sarutobi_ninjaden_wonder_ride_book\"}},Count:1b},{id:\"kamenridercraft:saberlegs\",Count:1b},{id:\"kamenridercraft:sabertroso\",Count:1b},{id:\"kamenridercraft:saberhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ライオン忍者",
+			"text": "$(l:saber/items/wonder_ride_books#sarutobi_ninjaden_wonder_ride_book)猿飛忍者伝$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーブレイズ",
+			"text": "登場作品:$(li)抜刀！聖剣ソードライバー大図鑑 (2020年公開)$(br2)$(l:saber/devices/seiken_swordriver#seiken_swordriver_blades)聖剣ソードライバー(ブレイズ)$(/l)を装備することで変身可能。$(br2)ライオン戦記のステータス効果:$(li)スラッシュ$(li)攻撃力上昇 (武器装備時)$(li)水中呼吸$(li)採掘速度上昇$(br2)猿飛忍者伝のステータス効果:$(li)移動速度上昇 III$(li)跳躍力上昇 VII"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "kobuta_3_kyoudai",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:seiken_swordriver_blades\",components:{custom_data:{slot_tex1:\"kamenridercraft:saber_blank_1\",slot_tex2:\"kamenridercraft:lion_senki_wonder_ride_book\",slot_tex3:\"kamenridercraft:kobuta_3_kyoudai_wonder_ride_book\"}},Count:1b},{id:\"kamenridercraft:saberlegs\",Count:1b},{id:\"kamenridercraft:sabertroso\",Count:1b},{id:\"kamenridercraft:saberhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ライオンぶた3",
+			"text": "$(l:saber/items/wonder_ride_books#kobuta_3_kyoudai_wonder_ride_book)こぶた3兄弟$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーブレイズ",
+			"text": "登場作品:$(li)抜刀！聖剣ソードライバー大図鑑 (2020年公開)$(br2)$(l:saber/devices/seiken_swordriver#seiken_swordriver_blades)聖剣ソードライバー(ブレイズ)$(/l)を装備することで変身可能。$(br2)ライオン戦記のステータス効果:$(li)スラッシュ$(li)攻撃力上昇 (武器装備時)$(li)水中呼吸$(li)採掘速度上昇$(br2)こぶた3兄弟のステータス効果:$(li)耐性 II"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "hanselnuts_to_gretel",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:seiken_swordriver_blades\",components:{custom_data:{slot_tex1:\"kamenridercraft:saber_blank_1\",slot_tex2:\"kamenridercraft:lion_senki_wonder_ride_book\",slot_tex3:\"kamenridercraft:hanselnuts_to_gretel_wonder_ride_book\"}},Count:1b},{id:\"kamenridercraft:saberlegs\",Count:1b},{id:\"kamenridercraft:sabertroso\",Count:1b},{id:\"kamenridercraft:saberhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ライオンヘンゼル",
+			"text": "$(l:saber/items/wonder_ride_books#hanselnuts_to_gretel_wonder_ride_book)ヘンゼルナッツとグレーテル$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーブレイズ",
+			"text": "登場作品:$(li)抜刀！聖剣ソードライバー大図鑑 (2020年公開)$(br2)$(l:saber/devices/seiken_swordriver#seiken_swordriver_blades)聖剣ソードライバー(ブレイズ)$(/l)を装備することで変身可能。$(br2)ライオン戦記のステータス効果:$(li)スラッシュ$(li)攻撃力上昇 (武器装備時)$(li)水中呼吸$(li)採掘速度上昇$(br2)ヘンゼルナッツとグレーテルのステータス効果:$(li)移動速度上昇 II$(li)採掘速度上昇 III$(li)満腹度回復"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "bremen_no_rock_band",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:seiken_swordriver_blades\",components:{custom_data:{slot_tex1:\"kamenridercraft:saber_blank_1\",slot_tex2:\"kamenridercraft:lion_senki_wonder_ride_book\",slot_tex3:\"kamenridercraft:bremen_no_rock_band_wonder_ride_book\"}},Count:1b},{id:\"kamenridercraft:saberlegs\",Count:1b},{id:\"kamenridercraft:sabertroso\",Count:1b},{id:\"kamenridercraft:saberhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ライオンブレーメン",
+			"text": "$(l:saber/items/wonder_ride_books#bremen_no_rock_band_wonder_ride_book)ブレーメンのロックバンド$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーブレイズ",
+			"text": "登場作品:$(li)抜刀！聖剣ソードライバー大図鑑 (2020年公開)$(br2)$(l:saber/devices/seiken_swordriver#seiken_swordriver_blades)聖剣ソードライバー(ブレイズ)$(/l)を装備することで変身可能。$(br2)ライオン戦記のステータス効果:$(li)スラッシュ$(li)攻撃力上昇 (武器装備時)$(li)水中呼吸$(li)採掘速度上昇$(br2)ブレーメンのロックバンド:$(li)移動速度上昇 V$(li)採掘速度上昇 V"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "kirin_no_ongaeshi",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:seiken_swordriver_blades\",components:{custom_data:{slot_tex1:\"kamenridercraft:saber_blank_1\",slot_tex2:\"kamenridercraft:lion_senki_wonder_ride_book\",slot_tex3:\"kamenridercraft:kirin_no_ongaeshi_wonder_ride_book\"}},Count:1b},{id:\"kamenridercraft:saberlegs\",Count:1b},{id:\"kamenridercraft:sabertroso\",Count:1b},{id:\"kamenridercraft:saberhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ライオンキリン",
+			"text": "$(l:saber/items/wonder_ride_books#kirin_no_ongaeshi_wonder_ride_book)キリンの恩返し$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーブレイズ",
+			"text": "登場作品:$(li)抜刀！聖剣ソードライバー大図鑑 (2020年公開)$(br2)$(l:saber/devices/seiken_swordriver#seiken_swordriver_blades)聖剣ソードライバー(ブレイズ)$(/l)を装備することで変身可能。$(br2)ライオン戦記のステータス効果:$(li)スラッシュ$(li)攻撃力上昇 (武器装備時)$(li)水中呼吸$(li)採掘速度上昇$(br2)キリンの恩返しのステータス効果:$(li)移動速度上昇 III$(li)採掘速度上昇 III"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "sarukani_wars",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:seiken_swordriver_blades\",components:{custom_data:{slot_tex1:\"kamenridercraft:saber_blank_1\",slot_tex2:\"kamenridercraft:lion_senki_wonder_ride_book\",slot_tex3:\"kamenridercraft:sarukani_wars_wonder_ride_book\"}},Count:1b},{id:\"kamenridercraft:saberlegs\",Count:1b},{id:\"kamenridercraft:sabertroso\",Count:1b},{id:\"kamenridercraft:saberhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ライオンさるかに",
+			"text": "$(l:saber/items/wonder_ride_books#sarukani_wars_wonder_ride_book)さるかにウォーズ$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーブレイズ",
+			"text": "登場作品:$(li)抜刀！聖剣ソードライバー大図鑑 (2020年公開)$(br2)$(l:saber/devices/seiken_swordriver#seiken_swordriver_blades)聖剣ソードライバー(ブレイズ)$(/l)を装備することで変身可能。$(br2)ライオン戦記のステータス効果:$(li)スラッシュ$(li)攻撃力上昇 (武器装備時)$(li)水中呼吸$(li)採掘速度上昇$(br2)さるかにウォーズのステータス効果:$(li)耐性 II$(li)攻撃力上昇 II"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "bakusou_usagi_to_kame",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:seiken_swordriver_blades\",components:{custom_data:{slot_tex1:\"kamenridercraft:saber_blank_1\",slot_tex2:\"kamenridercraft:lion_senki_wonder_ride_book\",slot_tex3:\"kamenridercraft:bakusou_usagi_to_kame_wonder_ride_book\"}},Count:1b},{id:\"kamenridercraft:saberlegs\",Count:1b},{id:\"kamenridercraft:sabertroso\",Count:1b},{id:\"kamenridercraft:saberhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ライオンうさかめ",
+			"text": "$(l:saber/items/wonder_ride_books#bakusou_usagi_to_kame_wonder_ride_book)爆走うさぎとかめ$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーブレイズ",
+			"text": "登場作品:$(li)抜刀！聖剣ソードライバー大図鑑 (2020年公開)$(br2)$(l:saber/devices/seiken_swordriver#seiken_swordriver_blades)聖剣ソードライバー(ブレイズ)$(/l)を装備することで変身可能。$(br2)ライオン戦記のステータス効果:$(li)スラッシュ$(li)攻撃力上昇 (武器装備時)$(li)水中呼吸$(li)採掘速度上昇$(br2)爆走うさぎとかめのステータス効果:$(li)移動速度上昇 VI"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "houshin_kamen_engi",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:seiken_swordriver_blades\",components:{custom_data:{slot_tex1:\"kamenridercraft:saber_blank_1\",slot_tex2:\"kamenridercraft:lion_senki_wonder_ride_book\",slot_tex3:\"kamenridercraft:houshin_kamen_engi_wonder_ride_book\"}},Count:1b},{id:\"kamenridercraft:saberlegs\",Count:1b},{id:\"kamenridercraft:sabertroso\",Count:1b},{id:\"kamenridercraft:saberhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ライオン封神演技",
+			"text": "$(l:saber/items/wonder_ride_books#houshin_kamen_engi_wonder_ride_book)封神仮面演技$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーブレイズ",
+			"text": "登場作品:$(li)抜刀！聖剣ソードライバー大図鑑 (2020年公開)$(br2)$(l:saber/devices/seiken_swordriver#seiken_swordriver_blades)聖剣ソードライバー(ブレイズ)$(/l)を装備することで変身可能。$(br2)ライオン戦記のステータス効果:$(li)スラッシュ$(li)攻撃力上昇 (武器装備時)$(li)水中呼吸$(li)採掘速度上昇$(br2)封神仮面演技のステータス効果:$(li)移動速度上昇 II$(li)跳躍力上昇 IV"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "tsuki_no_hime_kaguyan",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:seiken_swordriver_blades\",components:{custom_data:{slot_tex1:\"kamenridercraft:saber_blank_1\",slot_tex2:\"kamenridercraft:lion_senki_wonder_ride_book\",slot_tex3:\"kamenridercraft:tsuki_no_hime_kaguyan_wonder_ride_book\"}},Count:1b},{id:\"kamenridercraft:saberlegs\",Count:1b},{id:\"kamenridercraft:sabertroso\",Count:1b},{id:\"kamenridercraft:saberhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ライオンかぐやん",
+			"text": "$(l:saber/items/wonder_ride_books#tsuki_no_hime_kaguyan_wonder_ride_book)月の姫かぐやん$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーブレイズ",
+			"text": "登場作品:$(li)抜刀！聖剣ソードライバー大図鑑 (2020年公開)$(br2)$(l:saber/devices/seiken_swordriver#seiken_swordriver_blades)聖剣ソードライバー(ブレイズ)$(/l)を装備することで変身可能。$(br2)ライオン戦記のステータス効果:$(li)スラッシュ$(li)攻撃力上昇 (武器装備時)$(li)水中呼吸$(li)採掘速度上昇$(br2)月の姫かぐやんのステータス効果:$(li)暗視 II$(li)採掘速度上昇 III$(li)移動速度上昇 II"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "osha_jizou_san",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:seiken_swordriver_blades\",components:{custom_data:{slot_tex1:\"kamenridercraft:saber_blank_1\",slot_tex2:\"kamenridercraft:lion_senki_wonder_ride_book\",slot_tex3:\"kamenridercraft:osha_jizou_san_wonder_ride_book\"}},Count:1b},{id:\"kamenridercraft:saberlegs\",Count:1b},{id:\"kamenridercraft:sabertroso\",Count:1b},{id:\"kamenridercraft:saberhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ライオンじぞう",
+			"text": "$(l:saber/items/wonder_ride_books#osha_jizou_san_wonder_ride_book)おしゃじぞうさん$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーブレイズ",
+			"text": "登場作品:$(li)抜刀！聖剣ソードライバー大図鑑 (2020年公開)$(br2)$(l:saber/devices/seiken_swordriver#seiken_swordriver_blades)聖剣ソードライバー(ブレイズ)$(/l)を装備することで変身可能。$(br2)ライオン戦記のステータス効果:$(li)スラッシュ$(li)攻撃力上昇 (武器装備時)$(li)水中呼吸$(li)採掘速度上昇$(br2)おしゃじぞうさんのステータス効果:$(li)満腹度回復 II$(li)幸運 III"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "issun_bushi",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:seiken_swordriver_blades\",components:{custom_data:{slot_tex1:\"kamenridercraft:saber_blank_1\",slot_tex2:\"kamenridercraft:lion_senki_wonder_ride_book\",slot_tex3:\"kamenridercraft:issun_bushi_wonder_ride_book\"}},Count:1b},{id:\"kamenridercraft:saberlegs\",Count:1b},{id:\"kamenridercraft:sabertroso\",Count:1b},{id:\"kamenridercraft:saberhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ライオン一寸",
+			"text": "$(l:saber/items/wonder_ride_books#issun_bushi_wonder_ride_book)一寸武士$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーブレイズ",
+			"text": "登場作品:$(li)抜刀！聖剣ソードライバー大図鑑 (2020年公開)$(br2)$(l:saber/devices/seiken_swordriver#seiken_swordriver_blades)聖剣ソードライバー(ブレイズ)$(/l)を装備することで変身可能。$(br2)ライオン戦記のステータス効果:$(li)スラッシュ$(li)攻撃力上昇 (武器装備時)$(li)水中呼吸$(li)採掘速度上昇$(br2)一寸武士のステータス効果:$(li)採掘速度上昇 V$(li)移動速度上昇 V"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "daishougun_momoichirou",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:seiken_swordriver_blades\",components:{custom_data:{slot_tex1:\"kamenridercraft:saber_blank_1\",slot_tex2:\"kamenridercraft:lion_senki_wonder_ride_book\",slot_tex3:\"kamenridercraft:daishougun_momoichirou_wonder_ride_book\"}},Count:1b},{id:\"kamenridercraft:saberlegs\",Count:1b},{id:\"kamenridercraft:sabertroso\",Count:1b},{id:\"kamenridercraft:saberhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ライオン桃一郎",
+			"text": "$(l:saber/items/wonder_ride_books#daishougun_momoichirou_wonder_ride_book)大将軍桃一郎$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーブレイズ",
+			"text": "登場作品:$(li)抜刀！聖剣ソードライバー大図鑑 (2020年公開)$(br2)$(l:saber/devices/seiken_swordriver#seiken_swordriver_blades)聖剣ソードライバー(ブレイズ)$(/l)を装備することで変身可能。$(br2)ライオン戦記のステータス効果:$(li)スラッシュ$(li)攻撃力上昇 (武器装備時)$(li)水中呼吸$(li)採掘速度上昇$(br2)大将軍桃一郎のステータス効果:$(li)満腹度回復 III$(li)採掘速度上昇 II$(li)移動速度上昇 II"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "daikengou_urashimajirou",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:seiken_swordriver_blades\",components:{custom_data:{slot_tex1:\"kamenridercraft:saber_blank_1\",slot_tex2:\"kamenridercraft:lion_senki_wonder_ride_book\",slot_tex3:\"kamenridercraft:daikengou_urashimajirou_wonder_ride_book\"}},Count:1b},{id:\"kamenridercraft:saberlegs\",Count:1b},{id:\"kamenridercraft:sabertroso\",Count:1b},{id:\"kamenridercraft:saberhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ライオン浦島二郎",
+			"text": "$(l:saber/items/wonder_ride_books#daikengou_urashimajirou_wonder_ride_book)大剣豪浦島二郎$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーブレイズ",
+			"text": "登場作品:$(li)抜刀！聖剣ソードライバー大図鑑 (2020年公開)$(br2)$(l:saber/devices/seiken_swordriver#seiken_swordriver_blades)聖剣ソードライバー(ブレイズ)$(/l)を装備することで変身可能。$(br2)ライオン戦記のステータス効果:$(li)スラッシュ$(li)攻撃力上昇 (武器装備時)$(li)水中呼吸$(li)採掘速度上昇$(br2)大剣豪浦島二郎のステータス効果:$(li)満腹度回復 III$(li)耐性 II$(li)移動速度上昇 II"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "daiyokozuna_kinzaburou",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:seiken_swordriver_blades\",components:{custom_data:{slot_tex1:\"kamenridercraft:saber_blank_1\",slot_tex2:\"kamenridercraft:lion_senki_wonder_ride_book\",slot_tex3:\"kamenridercraft:daiyokozuna_kinzaburou_wonder_ride_book\"}},Count:1b},{id:\"kamenridercraft:saberlegs\",Count:1b},{id:\"kamenridercraft:sabertroso\",Count:1b},{id:\"kamenridercraft:saberhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ライオン金三郎",
+			"text": "$(l:saber/items/wonder_ride_books#daiyokozuna_kinzaburou_wonder_ride_book)大横綱金三郎$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーブレイズ",
+			"text": "登場作品:$(li)SG08 大横綱金三郎ワンダーライドブック (2021年玩具収録)$(br2)$(l:saber/devices/seiken_swordriver#seiken_swordriver_blades)聖剣ソードライバー(ブレイズ)$(/l)を装備することで変身可能。$(br2)ライオン戦記のステータス効果:$(li)スラッシュ$(li)攻撃力上昇 (武器装備時)$(li)水中呼吸$(li)採掘速度上昇$(br2)大横綱金三郎のステータス効果:$(li)採掘速度上昇 II$(li)攻撃力上昇 II"
+		}
+	]
+}

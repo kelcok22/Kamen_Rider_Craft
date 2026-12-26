@@ -1,0 +1,58 @@
+{
+	"name": "タイフーンコア(シン・仮面ライダー)",
+	"icon": "kamenridercraft:shin_typhoon_core",
+	"category": "kamenridercraft:shin_kamen_rider/items",
+	"sortnum": 1,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"anchor": "shin_typhoon_core",
+			"text": "登場作品:$(li)シン・仮面ライダー (2023年劇場公開)$(br2)$(l:shin_kamen_rider/devices/shin_typhoon#shin_typhoon_ichigo)タイフーン(第1号)$(/l)の作成に使用されます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:shin_typhoon_core",
+			"text": "サバイバルでの入手は現時点で不可能です。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "shin_typhoon_core2",
+			"title": "タイフーンコア(第2号)",
+			"text": "登場作品:$(li)シン・仮面ライダー (2023年劇場公開)$(br2)$(l:shin_kamen_rider/devices/shin_typhoon#shin_typhoon_nigo)タイフーン(第2号)$(/l)の作成に使用されます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:shin_typhoon_core2",
+			"title": " ",
+			"text": "サバイバルでの入手は現時点で不可能です。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "shin_typhoon_core_2_1",
+			"title": "タイフーンコア(第2+1号)",
+			"text": "登場作品:$(li)シン・仮面ライダー (2023年劇場公開)$(br2)$(l:shin_kamen_rider/devices/shin_typhoon#shin_typhoon_2_1)タイフーン(第2+1号)$(/l)の作成に使用されます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:shin_typhoon_core_2_1",
+			"title": " ",
+			"text": "サバイバルでの入手は現時点で不可能です。"
+		},
+      {
+        "type": "patchouli:text",
+        "anchor": "ultimate_half_typhoon_core",
+        "title": "アルティメットハーフタイフーンコア",
+        "text": "登場作品:$(li)シン・仮面ライダー (2023年劇場公開)$(br2)$(l:shin_kamen_rider/devices/ultimate_half_typhoon)アルティメットハーフタイフーン$(/l)の作成に使用されます。"
+      },
+      {
+        "type": "patchouli:spotlight",
+        "link_recipe": true,
+        "item": "kamenridercraft:ultimate_half_typhoon_core",
+        "title": " ",
+        "text": "サバイバルでの入手は現時点で不可能です。"
+      }
+	]
+}

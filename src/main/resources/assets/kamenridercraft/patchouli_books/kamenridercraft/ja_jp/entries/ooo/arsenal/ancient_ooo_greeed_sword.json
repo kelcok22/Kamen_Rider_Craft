@@ -1,0 +1,19 @@
+{
+	"name": "古代オーズのグリードソード",
+	"icon": "kamenridercraft:ancient_ooo_greeed_sword",
+	"category": "kamenridercraft:ooo/arsenal",
+	"sortnum": 6,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダーオーズ 10th 復活のコアメダル (2022年Vシネマ発売)$(br2)$(l:ooo/riders/ancient_ooo#greeed_absorption)古代王仮面ライダーオーズグリード吸収態$(/l)の使用する武器として登場しました。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:ancient_ooo_greeed_sword",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:ooo/mobs/ancient_ooo)古代王仮面ライダーオーズ$(/l)"
+		}
+	]
+}

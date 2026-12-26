@@ -1,0 +1,7 @@
+{
+	"parent": "kamenridercraft:drive/main",
+    "name": "モブ",
+    "description": "仮面ライダードライブに関連するすべてのモブの一覧です。",
+    "icon": "kamenridercraft:drive_logo",
+    "sortnum": 4
+}

@@ -1,0 +1,19 @@
+{
+	"name": "ガガの腕輪",
+	"icon": "kamenridercraft:gaga_armlet",
+	"category": "kamenridercraft:amazon/items",
+	"sortnum": 3,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダーアマゾン (1974年TV放送)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:gaga_armlet",
+			"title": " ",
+			"text": "サバイバルでの入手は現時点で不可能です。"
+		}
+	]
+}

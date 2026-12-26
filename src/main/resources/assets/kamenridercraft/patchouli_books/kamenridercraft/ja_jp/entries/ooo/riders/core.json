@@ -1,0 +1,21 @@
+{
+	"name": "仮面ライダーコア",
+	"icon": "kamenridercraft:core_driver",
+	"category": "kamenridercraft:ooo/riders",
+	"sortnum": 11,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:core_driver\",Count:1b},{id:\"kamenridercraft:ooolegs\",Count:1b},{id:\"kamenridercraft:oootroso\",Count:1b},{id:\"kamenridercraft:ooohead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": " ",
+			"text": ""
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーコア",
+			"text": "登場作品:$(li)仮面ライダー×仮面ライダー オーズ&ダブル feat.スカル MOVIE大戦CORE (2010年劇場公開)$(br2)$(l:ooo/devices/gaia_core_typhoon#core_driver)ガイアコアタイフーン$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)暗視$(li)火炎耐性 III$(li)攻撃力上昇$(br2)$(l:w/items/dopant_memories#memory_memory)メモリメモリ$(/l)を使用することで巨大化できます。(ジャイアント III)"
+		}
+	]
+}

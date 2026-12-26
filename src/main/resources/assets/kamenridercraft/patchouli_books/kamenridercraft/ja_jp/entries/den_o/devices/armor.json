@@ -1,0 +1,24 @@
+{
+	"name": "電王装備一式",
+	"icon": "kamenridercraft:den_ohead",
+	"category": "kamenridercraft:den_o/devices",
+	"sortnum": 0,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "電王系ライダーのベルトと共に装備することで、該当するライダーに変身することができます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:den_o/den_ohead"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:den_o/den_otroso"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:den_o/den_olegs"
+		}
+	]
+}

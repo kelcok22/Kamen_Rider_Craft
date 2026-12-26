@@ -1,0 +1,17 @@
+{
+	"name": "魔進チェイサー",
+	"icon": "kamenridercraft:drive_logo",
+	"category": "kamenridercraft:drive/mobs",
+	"sortnum": 1,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"entity": "kamenridercraft:mashin_chaser",
+			"text": "登場作品:$(li)仮面ライダードライブ (2014年TV放送)$(br)体力: 100"
+		},
+		{
+			"type": "patchouli:text",
+			"text": "$(l:drive/mobs/roidmude)ロイミュード$(/l)を撃破した際に3.3％の確率で出現します。$(br2)ドロップ品$(li)3-5 $(l:drive/items/shift_alloy)シフト合金$(/l)$(li)1 $(l:drive/items/viral_cores#viral_core_chaser_cobara)チェイサーコブラバイラルコア$(/l) (20%)$(li)1 $(l:drive/items/viral_cores#viral_core_chaser_spider)チェイサースパイダーバイラルコア$(/l) (20%)$(li)1 $(l:drive/items/viral_cores#viral_core_chaser_bat)チェイサーバットバイラルコア$(/l) (20%)$(li)1 $(l:drive/items/roidmude_cores#protozero_core)ロイミュードコア000$(/l) (10%)$(li)1 $(l:drive/items/shift_cars#proto_speedshift)シフトプロトスピード$(/l) (30%)"
+		}
+	]
+}

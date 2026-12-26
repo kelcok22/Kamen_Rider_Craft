@@ -1,0 +1,19 @@
+{
+	"name": "パニッシュメンター",
+	"icon": "kamenridercraft:dawn_belt",
+	"category": "kamenridercraft:zeztz/devices",
+	"sortnum": 4,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダーゼッツ (2025年TV放送)$(br2)$(l:zeztz/devices/armor)ゼッツ装備一式$(/l)と共に装備すると$(l:zeztz/riders/dawn)仮面ライダードォーン$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:dawn_belt",
+			"title": " ",
+			"text": "足に何も装備していない状態で$(l:zeztz/arsenal/breakam_dawn_taiken)ブレイカムドォーン〈大剣モード〉$(/l)を持って右クリックすることで入手可能。"
+		}
+	]
+}

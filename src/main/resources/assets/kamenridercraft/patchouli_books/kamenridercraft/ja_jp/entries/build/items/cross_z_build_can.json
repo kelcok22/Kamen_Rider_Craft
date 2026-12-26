@@ -1,0 +1,16 @@
+{
+	"name": "クローズビルド缶",
+	"icon": "kamenridercraft:cross_z_build_can",
+	"category": "kamenridercraft:build/items",
+	"sortnum": 8,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)劇場版 仮面ライダービルド Be The One (2018年劇場公開)$(br2)$(l:build/devices/build_driver#build_driver)ビルドドライバー(ビルド)$(/l)装備時に使用すると$(l:build/riders/build#cross_zbuild)クローズビルド$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:build/cross_z_build_can"
+		}
+	]
+}

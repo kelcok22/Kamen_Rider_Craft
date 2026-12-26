@@ -1,0 +1,17 @@
+{
+	"name": "未精製メモリ(金)",
+	"icon": "kamenridercraft:unrefined_memory_g",
+	"category": "kamenridercraft:w/items",
+	"sortnum": 1,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダーW (2009年TV放送)$(br2)$(l:misc/blocks/machine_blocks#gaia_memory_refiner)ガイアメモリ精製器$(/l)に対して使用すると金端子のガイアメモリを入手できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:w/unrefined_memory_g",
+			"text": "ドロップするmob:$(li)$(l:w/mobs/commander_dopant)コマンダー・ドーパント$(/l)$(li)$(l:w/mobs/claydoll_dopant)クレイドール・ドーパント$(/l)$(li)$(l:w/mobs/taboo_dopant)タブー・ドーパント$(/l)$(li)$(l:w/mobs/nazca_dopant)ナスカ・ドーパント$(/l)$(li)$(l:w/mobs/smilodon_dopant)スミドロン・ドーパント$(/l)$(li)$(l:w/mobs/weather_dopant)ウェザー・ドーパント$(/l)"
+		}
+	]
+}

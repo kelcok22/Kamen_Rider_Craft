@@ -1,0 +1,19 @@
+{
+	"name": "一条の携帯",
+	"icon": "kamenridercraft:kuuga_phone",
+	"category": "kamenridercraft:kuuga/arsenal",
+	"sortnum": 5,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダークウガ (2000年TV放送)$(br2)$(l:kuuga/mobs/zu_gumun_ba)ズ・グムン・バ$(/l)が１５ブロック以内にいると点灯します。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:kuuga_phone",
+			"title": " ",
+			"text": "$(l:misc/items/gashapon_capsules)ガシャポンカプセル$(/l)を開封することで入手可能。"
+		}
+	]
+}

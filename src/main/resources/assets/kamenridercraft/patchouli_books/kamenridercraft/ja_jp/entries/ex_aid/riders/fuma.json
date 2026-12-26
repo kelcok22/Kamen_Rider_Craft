@@ -1,0 +1,21 @@
+{
+	"name": "仮面ライダー風魔",
+	"icon": "kamenridercraft:gamer_driver_fuuma",
+	"category": "kamenridercraft:ex_aid/riders",
+	"sortnum": 7,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:gamer_driver_fuuma\",Count:1b},{id:\"kamenridercraft:ex_aidlegs\",Count:1b},{id:\"kamenridercraft:ex_aidtroso\",Count:1b},{id:\"kamenridercraft:ex_aidhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ニンジャゲーマー",
+			"text": ""
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダー風魔",
+			"text": "登場作品:$(li)劇場版 仮面ライダーエグゼイド トゥルー・エンディング (2017年劇場公開)$(br2)$(l:ex_aid/devices/gamer_driver#gamer_driver_fuuma)ゲーマドライバー(風魔)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 III$(li)採掘速度上昇 III$(li)跳躍力上昇 III$(li)攻撃力上昇 IV"
+		}
+	]
+}

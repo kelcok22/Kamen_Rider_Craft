@@ -1,0 +1,19 @@
+{
+	"name": "『3号ライダーたいブラックしょうぐんのまき』漫画",
+	"icon": "kamenridercraft:rider3_vs_the_demon_of_general_black",
+	"category": "kamenridercraft:ichigo/items",
+	"sortnum": 2,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)3ごうライダーたいブラックしょうぐんのまき (1972年漫画掲載)$(br2)$(l:ichigo/devices/typhoon#typhoon_sango)タイフーン(3号)$(/l)装備時に使用すると$(l:ichigo/riders/sango#manga_sango)基本フォーム(漫画)$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:rider3_vs_the_demon_of_general_black",
+			"title": " ",
+			"text": "$(l:misc/villagers#librarian)司書$(/l)との取引で入手可能。"
+		}
+	]
+}

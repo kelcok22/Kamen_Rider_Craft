@@ -1,0 +1,16 @@
+{
+	"name": "アークトライデント",
+	"icon": "kamenridercraft:arc_trident",
+	"category": "kamenridercraft:kiva/arsenal",
+	"sortnum": 12,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)劇場版 仮面ライダーキバ 魔界城の王 (2008年劇場公開)$(br2)$(l:kiva/riders/arc)仮面ライダーアーク$(/l)の使用する武器として登場しました。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:kiva/arc_trident"
+		}
+	]
+}

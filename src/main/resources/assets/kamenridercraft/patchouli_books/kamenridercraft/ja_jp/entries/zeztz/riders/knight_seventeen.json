@@ -1,0 +1,21 @@
+{
+	"name": "ナイトセブンティーン",
+	"icon": "kamenridercraft:code_capsem",
+	"category": "kamenridercraft:zeztz/riders",
+	"sortnum": 10,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:knight_invoker_seventeen\",Count:1b},{id:\"kamenridercraft:zeztz_legs\",Count:1b},{id:\"kamenridercraft:zeztz_troso\",Count:1b},{id:\"kamenridercraft:zeztz_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": " ",
+			"text": ""
+		},
+		{
+			"type": "patchouli:text",
+			"title": "ナイトセブンティーン",
+			"text": "登場作品:$(li)仮面ライダーゼッツ SERIES OF SISTER'S SUBSTORY エージェント美浪 (2025年配信開始)$(br2)$(l:zeztz/devices/knight_invoker#knight_invoker_seventeen)ナイトインヴォーカー(ナイトセブンティーン)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)パンチ III$(li)攻撃力上昇 VI (素手状態のみ)$(li)攻撃力上昇 (武器装備時)"
+		}
+	]
+}

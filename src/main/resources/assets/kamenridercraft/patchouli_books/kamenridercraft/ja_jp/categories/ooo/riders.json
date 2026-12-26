@@ -1,0 +1,7 @@
+{
+	"parent": "kamenridercraft:ooo/main",
+    "name": "ライダー",
+    "description": "仮面ライダーオーズに関連するプレイヤーが変身可能なライダーと擬似ライダー、怪人一覧です。",
+    "icon": "kamenridercraft:ooohead",
+    "sortnum": 0
+}

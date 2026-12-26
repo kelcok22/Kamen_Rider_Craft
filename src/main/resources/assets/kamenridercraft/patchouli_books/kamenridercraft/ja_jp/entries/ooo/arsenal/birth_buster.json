@@ -1,0 +1,16 @@
+{
+	"name": "バースバスター",
+	"icon": "kamenridercraft:birth_buster",
+	"category": "kamenridercraft:ooo/arsenal",
+	"sortnum": 7,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダーオーズ (2010年TV放送)$(br2)$(l:ooo/riders/birth)仮面ライダーバース$(/l)および$(l:ooo/riders/birth_proto_type)仮面ライダーバース・プロトタイプ$(/l)の使用する武器として登場しました。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:ooo/birth_buster"
+		}
+	]
+}

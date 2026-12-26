@@ -1,0 +1,17 @@
+{
+	"name": "魔化魍忍群",
+	"icon": "kamenridercraft:hibiki_logo",
+	"category": "kamenridercraft:hibiki/mobs",
+	"sortnum": 2,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"entity": "kamenridercraft:makamou_ninja_group",
+			"text": "登場作品:$(li)劇場版 仮面ライダー響鬼と7人の戦鬼 (2005年劇場公開)$(br)体力: 45"
+		},
+		{
+			"type": "patchouli:text",
+			"text": "出現場所: 深紅の森$(br2)ドロップ品$(li)1-3 $(l:hibiki/items/oni_orehell)緑の鬼石$(/l)$(li)1 氷、羽、グロウストーンダスト、生の牛肉 (33%)$(br2)撃破時に出現$(li)$(l:hibiki/mobs/kabuki)仮面ライダー歌舞鬼$(/l) (10%)"
+		}
+	]
+}

@@ -1,0 +1,21 @@
+{
+	"name": "仮面ライダーニコスナイプ",
+	"icon": "kamenridercraft:gamer_driver_nico_snipe",
+	"category": "kamenridercraft:ex_aid/riders",
+	"sortnum": 9,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:gamer_driver_nico_snipe\",Count:1b},{id:\"kamenridercraft:ex_aidlegs\",Count:1b},{id:\"kamenridercraft:ex_aidtroso\",Count:1b},{id:\"kamenridercraft:ex_aidhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": " ",
+			"text": ""
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーニコスナイプ",
+			"text": "登場作品:$(li)仮面ライダーエグゼイド ファイナルステージ～約束のドレミファビート～ (2017年上演)$(br2)$(l:ex_aid/devices/gamer_driver#gamer_driver_nico_snipe)ゲーマドライバー(ニコスナイプ)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇$(li)暗視"
+		}
+	]
+}

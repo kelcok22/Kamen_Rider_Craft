@@ -1,0 +1,16 @@
+{
+	"name": "オーマジオウドライバー",
+	"icon": "kamenridercraft:ohma_zi_o_driver",
+	"category": "kamenridercraft:zi_o/devices",
+	"sortnum": 2,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダージオウ (2018年TV放送)$(br2)$(l:zi_o/devices/armor)ジオウ装備一式$(/l)と共に装備すると$(l:zi_o/riders/ohma_zi_o)仮面ライダーオーマジオウ$(/l)に変身できます。$(br2)ライドウォッチを4スタックまで収納できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:zi_o/ohma_zi_o_driver"
+		}
+	]
+}

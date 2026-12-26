@@ -1,0 +1,17 @@
+{
+	"name": "仮面ライダーポッピー",
+	"icon": "kamenridercraft:ex_aid_logo",
+	"category": "kamenridercraft:ex_aid/mobs",
+	"sortnum": 4,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"entity": "kamenridercraft:poppy_red_mob",
+			"text": "登場作品:$(li)仮面ライダーエグゼイド (2016年TV放送)$(br)体力: 45"
+		},
+		{
+			"type": "patchouli:text",
+			"text": "$(l:ex_aid/mobs/rideplayer)ライドプレイヤー$(/l)を撃破した際に5％の確率で出現します。$(br2)ドロップ品$(li)2-4 $(l:ex_aid/items/blank_gashat)未完成のガシャット$(/l)$(li)1-2 $(l:ex_aid/items/rider_gashats#mighty_brothers_xx_unfinished_gashat)未完成のXXガシャット未完成の$(/l)$(li)1 $(l:ex_aid/items/gashatrophies#doremifa_beat_gasha_trophy)ガシャットロフィー(ドレミファビート)$(/l) (30.8%)$(li)1 $(l:ex_aid/items/gashatrophies#toki_meki_crisis_gasha_trophy)ガシャットロフィー(ときめきクライシス)y$(/l) (30.8%)$(li)1 $(l:ex_aid/items/rider_gashats#toki_meki_crisis_gashat)ときめきクライシスガシャット$(/l) (30.8%)$(li)1 $(l:ex_aid/items/rider_gashats#poppy_doremifa_beat_gashat)ドレミファビートガシャット(ポッピーVer.)$(/l) (7.7%)"
+		}
+	]
+}

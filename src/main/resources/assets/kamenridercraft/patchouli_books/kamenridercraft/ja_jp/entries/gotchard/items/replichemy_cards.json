@@ -1,0 +1,120 @@
+{
+	"name": "レプリケミーカード",
+	"icon": "kamenridercraft:steamliner_repli_chemy_card",
+	"category": "kamenridercraft:gotchard/items",
+	"sortnum": 2,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"anchor": "steamliner_repli_chemy_card",
+			"text": "登場作品:$(li)仮面ライダーガッチャード (2023年TV放送)$(br2)$(l:gotchard/devices/dreadriver)ドレッドライバー$(/l)の作成に使用されます。$(br2)$(l:gotchard/devices/dreadriver)ドレッドライバー$(/l)装備時に使用すると$(l:gotchard/riders/dread#type_zero)零式$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:steamliner_repli_chemy_card",
+			"text": "ドロップするmob:$(li)$(l:gotchard/mobs/dread)仮面ライダードレッド$(/l) $(li)$(l:gotchard/mobs/dreatrooper_commander)ドレットルーパー軍式(コマンダー)$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "unicon_repli_chemy_card",
+			"title": "レプリユニコン",
+			"text": "登場作品:$(li)仮面ライダーガッチャード (2023年TV放送)$(br2)$(l:gotchard/devices/dreadriver)ドレッドライバー$(/l)装備時に使用すると$(l:gotchard/riders/dread#type_one)壱式$(/l)または$(l:gotchard/riders/dread#type_three)参式$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:unicon_repli_chemy_card",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:gotchard/mobs/dread)仮面ライダードレッド$(/l) $(li)$(l:gotchard/mobs/dreatrooper_commander)ドレットルーパー軍式(コマンダー)$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "daiohni_repli_chemy_card",
+			"title": "レプリダイオーニ",
+			"text": "登場作品:$(li)仮面ライダーガッチャード (2023年TV放送)$(br2)$(l:gotchard/devices/dreadriver)ドレッドライバー$(/l)装備時に使用すると$(l:gotchard/riders/dread#type_two)弐式$(/l)または$(l:gotchard/riders/dread#type_three)参式$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:daiohni_repli_chemy_card",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:gotchard/mobs/dread)仮面ライダードレッド$(/l) $(li)$(l:gotchard/mobs/dreatrooper_commander)ドレットルーパー軍式(コマンダー)$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "madwheel_repli_chemy_card",
+			"title": "レプリマッドウィール",
+			"text": "登場作品:$(li)仮面ライダーガッチャード (2023年TV放送)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:madwheel_repli_chemy_card",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:gotchard/mobs/dread)仮面ライダードレッド$(/l) $(li)$(l:gotchard/mobs/dreatrooper_commander)ドレットルーパー軍式(コマンダー)$(/l)"
+		},
+      {
+        "type": "patchouli:text",
+        "anchor": "antrooper_repli_chemy_card",
+        "title": "レプリアントルーパー",
+        "text": "登場作品:$(li)仮面ライダーガッチャード (2023年TV放送)"
+      },
+      {
+        "type": "patchouli:spotlight",
+        "link_recipe": true,
+        "item": "kamenridercraft:antrooper_repli_chemy_card",
+        "title": " ",
+        "text": "ドロップするmob:$(li)$(l:gotchard/mobs/dreatrooper)ドレットルーパー$(/l)"
+      },
+      {
+        "type": "patchouli:text",
+        "anchor": "gigantliner_repli_chemy_card",
+        "title": "レプリギガントライナー",
+        "text": "登場作品:$(li)仮面ライダーガッチャード ファイナルステージ (2024年上演)$(br2)$(l:gotchard/devices/dreadriver)ドレッドライバー$(/l)装備時に使用すると$(l:gotchard/riders/dread#type_final)終式$(/l)に変身できます。"
+      },
+      {
+        "type": "patchouli:crafting",
+        "recipe": "kamenridercraft:gotchard/gigantliner_repli_chemy_card"
+      },
+      {
+        "type": "patchouli:text",
+        "anchor": "apparebushido_repli_chemy_card",
+        "title": "レプリアッパレブシドー",
+        "text": "登場作品:$(li)仮面ライダーガッチャード (2023年TV放送)"
+      },
+      {
+        "type": "patchouli:spotlight",
+        "link_recipe": true,
+        "item": "kamenridercraft:apparebushido_repli_chemy_card",
+        "title": " ",
+        "text": "ドロップするmob:$(li)$(l:gotchard/mobs/dread)仮面ライダードレッド$(/l) $(li)$(l:gotchard/mobs/dreatrooper_commander)ドレットルーパー軍式(コマンダー)$(/l)"
+      },
+      {
+        "type": "patchouli:text",
+        "anchor": "bulletbaang_repli_chemy_card",
+        "title": "レプリバレットバーン",
+        "text": "登場作品:$(li)仮面ライダーガッチャード (2023年TV放送)"
+      },
+      {
+        "type": "patchouli:spotlight",
+        "link_recipe": true,
+        "item": "kamenridercraft:bulletbaang_repli_chemy_card",
+        "title": " ",
+        "text": "ドロップするmob:$(li)$(l:gotchard/mobs/dread)仮面ライダードレッド$(/l) $(li)$(l:gotchard/mobs/dreatrooper_commander)ドレットルーパー軍式(コマンダー)$(/l)"
+      },
+      {
+        "type": "patchouli:text",
+        "anchor": "kamantis_repli_chemy_card",
+        "title": "レプリカマンティス",
+        "text": "登場作品:$(li)仮面ライダーガッチャード (2023年TV放送)"
+      },
+      {
+        "type": "patchouli:spotlight",
+        "link_recipe": true,
+        "item": "kamenridercraft:kamantis_repli_chemy_card",
+        "title": " ",
+        "text": "ドロップするmob:$(li)$(l:gotchard/mobs/dread)仮面ライダードレッド$(/l) $(li)$(l:gotchard/mobs/dreatrooper_commander)ドレットルーパー軍式(コマンダー)$(/l)"
+      }
+    ]
+}

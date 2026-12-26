@@ -1,0 +1,17 @@
+{
+	"name": "テラードーパント",
+	"icon": "kamenridercraft:w_logo",
+	"category": "kamenridercraft:w/mobs",
+	"sortnum": 2,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"entity": "kamenridercraft:terror_dopant",
+			"text": "登場作品:$(li)仮面ライダーW (2009年TV放送)$(br)体力: 250"
+		},
+      {
+        "type": "patchouli:text",
+        "text": "$(l:misc/blocks/boss_blocks#terror_boss_block)テラー・ドーパントボスブロック$(/l)を破壊することで召喚可能。"
+      }
+	]
+}

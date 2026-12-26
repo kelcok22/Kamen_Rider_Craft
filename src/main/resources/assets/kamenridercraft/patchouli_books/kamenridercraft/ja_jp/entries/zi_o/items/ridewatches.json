@@ -1,0 +1,1039 @@
+{
+	"name": "ライドウォッチ",
+	"icon": "kamenridercraft:zi_o_ridewatch",
+	"category": "kamenridercraft:zi_o/items",
+	"sortnum": 1,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"anchor": "zi_o_ridewatch",
+			"text": "登場作品:$(li)仮面ライダージオウ (2018年TV放送)$(br2)$(l:zi_o/devices/ziku_driver#ziku_driver_zi_o)ジクウドライバー(ジオウ)$(/l)の作成に使用されます。$(br2)$(l:zi_o/devices/ziku_driver#ziku_driver_zi_o)ジクウドライバー(ジオウ)$(/l)装備時に使用すると$(l:zi_o/riders/zi_o#zi_o)基本フォーム$(/l)に変身できます。$(br2)$(l:zi_o/riders/ohma_zi_o)オーマジオウ$(/l)または$(l:zi_o/riders/zi_o#ohmaform)オーマフォーム$(/l)に変身した状態でスニークしながら使用すると$(l:zi_o/riders/zi_o)仮面ライダージオウ$(/l)を召喚できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:zi_o_ridewatch",
+			"text": "$(l:zi_o/items/blank_watch)ブランクライドウォッチ$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "decade_ridewatch",
+			"title": "ディケイドライドウォッチ",
+			"text": "登場作品:$(li)仮面ライダージオウ (2018年TV放送)$(br2)$(l:decade/devices/neo_decadriver)ネオディケイドライバー$(/l)の作成に使用されます。$(br2)$(l:zi_o/devices/ziku_driver#ziku_driver_zi_o)ジクウドライバー(ジオウ)$(/l)装備時に使用すると$(l:zi_o/riders/zi_o#decade)ディケイドアーマー$(/l)に変身できます。$(br2)$(l:zi_o/riders/zi_o#grandzi_o)グランドジオウ$(/l)または$(l:zi_o/riders/ohma_zi_o)オーマジオウ$(/l)または$(l:zi_o/riders/zi_o#ohmaform)オーマフォーム$(/l)に変身した状態でスニークしながら使用すると$(l:decade/riders/decade)仮面ライダーディケイド$(/l)を召喚できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:zi_o/decade_ridewatch"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "zi_o_ii_ridewatch",
+			"title": "ジオウIIライドウォッチ",
+			"text": "登場作品:$(li)仮面ライダージオウ (2018年TV放送)$(br2)$(l:zi_o/devices/ziku_driver#ziku_driver_zi_o)ジクウドライバー(ジオウ)$(/l)装備時に使用すると$(l:zi_o/riders/zi_o#ii)ジオウII$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:zi_o/zi_o_ii_ridewatch"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "zi_o_trinity_ridewatch",
+			"title": "ジオウトリニティライドウォッチ",
+			"text": "登場作品:$(li)仮面ライダージオウ (2018年TV放送)$(br2)$(l:zi_o/devices/ziku_driver#ziku_driver_zi_o)ジクウドライバー(ジオウ)$(/l)装備時に使用すると$(l:zi_o/riders/zi_o#trinity)ジオウトリニティ$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:zi_o/zi_o_trinity_ridewatch"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "grand_zi_o_ridewatch",
+			"title": "グランドジオウライドウォッチ",
+			"text": "登場作品:$(li)仮面ライダージオウ (2018年TV放送)$(br2)$(l:zi_o/devices/ziku_driver#ziku_driver_zi_o)ジクウドライバー(ジオウ)$(/l)装備時に使用すると$(l:zi_o/riders/zi_o#grandzi_o)グランドジオウ$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:zi_o/grand_zi_o_ridewatch"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "ohma_zi_o_ridewatch",
+			"title": "オーマジオウライドウォッチ",
+			"text": "登場作品:$(li)劇場版 仮面ライダージオウ Over Quartzer (2019年劇場公開)$(br2)$(l:zi_o/devices/ziku_driver#ziku_driver_zi_o)ジクウドライバー(ジオウ)$(/l)装備時に使用すると$(l:zi_o/riders/zi_o#ohmaform)オーマフォーム$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:ohma_zi_o_ridewatch",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:zi_o/mobs/barlckxs)仮面ライダーバールクス$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "geiz_ridewatch",
+			"title": "ゲイツライドウォッチ",
+			"text": "登場作品:$(li)仮面ライダージオウ (2018年TV放送)$(br2)$(l:zi_o/devices/ziku_driver#ziku_driver_geiz)ジクウドライバー(ゲイツ)$(/l)の作成に使用されます。$(br2)$(l:zi_o/devices/ziku_driver#ziku_driver_geiz)ジクウドライバー(ゲイツ)$(/l)装備時に使用すると$(l:zi_o/riders/geiz#geiz)基本フォーム$(/l)に変身できます。$(br2)$(l:zi_o/riders/geiz#majesty)ゲイツマジェスティ$(/l)に変身した状態でスニークしながら使用するとゲイツの武器を召喚できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:geiz_ridewatch",
+			"title": " ",
+			"text": "$(l:zi_o/items/blank_watch)ブランクライドウォッチ$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "geiz_revive_ridewatch",
+			"title": "ゲイツリバイブライドウォッチ",
+			"text": "登場作品:$(li)仮面ライダージオウ (2018年TV放送)$(br2)$(l:zi_o/devices/ziku_driver#ziku_driver_geiz)ジクウドライバー(ゲイツ)$(/l)装備時に使用すると$(l:zi_o/riders/geiz#revive_goretsu)リバイブ剛烈$(/l)と$(l:zi_o/riders/geiz#revive_shippu)リバイブ疾風$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:zi_o/geizrevive_ridewatch"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "geiz_majesty_ridewatch",
+			"title": "ゲイツマジェスティライドウォッチ",
+			"text": "登場作品:$(li)仮面ライダージオウ NEXT TIME ゲイツ、マジェスティ (2020年Vシネマ発売)$(br2)$(l:zi_o/devices/ziku_driver#ziku_driver_geiz)ジクウドライバー(ゲイツ)$(/l)装備時に使用すると$(l:zi_o/riders/geiz#majesty)ゲイツマジェスティ$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:zi_o/geiz_majesty_ridewatch"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "tsukuyomi_ridewatch",
+			"title": "ツクヨミライドウォッチ",
+			"text": "登場作品:$(li)仮面ライダージオウ (2018年TV放送)$(br2)$(l:zi_o/devices/ziku_driver#ziku_driver_tsukuyomi)ジクウドライバー(ツクヨミ)$(/l)の作成に使用されます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:tsukuyomi_ridewatch",
+			"title": " ",
+			"text": "$(l:zi_o/items/blank_watch)ブランクライドウォッチ$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "zi_o_mirror_ridewatch",
+			"title": "ジオウライドウォッチ(ミラーワールドバージョン)",
+			"text": "登場作品:$(li)仮面ライダージオウ (2018年TV放送)$(br2)$(l:zi_o/devices/ziku_driver#ziku_driver_zi_o_mirror)ジクウドライバー(ミラーワールドバージョン)$(/l)の作成に使用されます。"
+		},
+		{
+          "type": "patchouli:spotlight",
+          "link_recipe": true,
+          "item": "kamenridercraft:zi_o_mirror_ridewatch",
+          "title": " ",
+          "text": "ドロップするmob$(li)$(l:ryuki/mobs/mirror_rider#mirror_zi_o)仮面ライダージオウ(ミラーワールドバージョン)$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "barlckxs_ridewatch",
+			"title": "バールクスライドウォッチ",
+			"text": "登場作品:$(li)劇場版 仮面ライダージオウ Over Quartzer (2019年劇場公開)$(br2)$(l:zi_o/devices/ziku_driver#ziku_driver_barlckxs)ジクウドライバー(バールクス)$(/l)の作成に使用されます。$(br2)$(l:zi_o/devices/ziku_driver#ziku_driver_barlckxs)ジクウドライバー(バールクス)$(/l)装備時に使用すると$(l:zi_o/riders/barlckxs#barlckxs)基本フォーム$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:barlckxs_ridewatch",
+			"title": " ",
+            "text": "ドロップするmob:$(li)$(l:zi_o/mobs/barlckxs)仮面ライダーバールクス$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "zonjis_ridewatch",
+			"title": "ゾンジスライドウォッチ",
+			"text": "登場作品:$(li)劇場版 仮面ライダージオウ Over Quartzer (2019年劇場公開)$(br2)$(l:zi_o/devices/ziku_driver#ziku_driver_zonjis)ジクウドライバー(ゾンジス)$(/l)の作成に使用されます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:zonjis_ridewatch",
+			"title": " ",
+            "text": "ドロップするmob:$(li)$(l:zi_o/mobs/zonjis)仮面ライダーゾンジス$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "zamonas_ridewatch",
+			"title": "ザモナスライドウォッチ",
+			"text": "登場作品:$(li)劇場版 仮面ライダージオウ Over Quartzer (2019年劇場公開)$(br2)$(l:zi_o/devices/ziku_driver#ziku_driver_zamonas)ジクウドライバー(ザモナス)$(/l)の作成に使用されます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:zamonas_ridewatch",
+			"title": " ",
+            "text": "ドロップするmob:$(li)$(l:zi_o/mobs/zamonas)仮面ライダーザモナス$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "kuuga_ridewatch",
+			"title": "クウガライドウォッチ",
+			"text": "登場作品:$(li)仮面ライダージオウ (2018年TV放送)$(br2)$(l:zi_o/devices/ziku_driver#ziku_driver_zi_o)ジクウドライバー(ジオウ)$(/l)装備時に使用すると$(l:zi_o/riders/zi_o#kuuga)クウガアーマー$(/l)に変身できます。$(br2)$(l:zi_o/riders/zi_o#grandzi_o)グランドジオウ$(/l)または$(l:zi_o/riders/ohma_zi_o)オーマジオウ$(/l)または$(l:zi_o/riders/zi_o#ohmaform)オーマフォーム$(/l)に変身した状態で使用することで$(l:kuuga/riders/kuuga)仮面ライダークウガ$(/l)を召喚できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:zi_o/kuuga_ridewatch"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "agito_ridewatch",
+			"title": "アギトライドウォッチ",
+			"text": "登場作品:$(li)仮面ライダージオウ (2018年TV放送)$(br2)$(l:zi_o/devices/ziku_driver#ziku_driver_zi_o)ジクウドライバー(ジオウ)$(/l)装備時に使用すると$(l:zi_o/riders/zi_o#agito)アギトアーマー$(/l)に変身できます。$(br2)$(l:zi_o/riders/zi_o#grandzi_o)グランドジオウ$(/l)または$(l:zi_o/riders/ohma_zi_o)オーマジオウ$(/l)または$(l:zi_o/riders/zi_o#ohmaform)オーマフォーム$(/l)に変身した状態で使用することで$(l:agito/riders/agito)仮面ライダーアギト$(/l)を召喚できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:zi_o/agito_ridewatch"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "ryuki_ridewatch",
+			"title": "龍騎ライドウォッチ",
+			"text": "登場作品:$(li)仮面ライダージオウ (2018年TV放送)$(br2)$(l:zi_o/devices/ziku_driver#ziku_driver_zi_o)ジクウドライバー(ジオウ)$(/l)装備時に使用すると$(l:zi_o/riders/zi_o#ryuki)龍騎アーマー$(/l)に変身できます。$(br2)$(l:zi_o/riders/zi_o#grandzi_o)グランドジオウ$(/l)または$(l:zi_o/riders/ohma_zi_o)オーマジオウ$(/l)または$(l:zi_o/riders/zi_o#ohmaform)オーマフォーム$(/l)に変身した状態で使用することで$(l:ryuki/riders/ryuki)仮面ライダー龍騎$(/l)を召喚できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:zi_o/ryuki_ridewatch"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "faiz_ridewatch",
+			"title": "ファイズライドウォッチ",
+			"text": "登場作品:$(li)仮面ライダージオウ (2018年TV放送)$(br2)$(l:zi_o/devices/ziku_driver#ziku_driver_geiz)ジクウドライバー(ゲイツ)$(/l)装備時に使用すると$(l:zi_o/riders/geiz#faiz)ファイズアーマー$(/l)に変身できます。$(br2)$(l:zi_o/riders/zi_o#grandzi_o)グランドジオウ$(/l)または$(l:zi_o/riders/ohma_zi_o)オーマジオウ$(/l)または$(l:zi_o/riders/zi_o#ohmaform)オーマフォーム$(/l)に変身した状態で使用することで$(l:faiz/riders/faiz)仮面ライダーファイズ$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:zi_o/faiz_ridewatch"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "blade_ridewatch",
+			"title": "ブレイドライドウォッチ",
+			"text": "登場作品:$(li)仮面ライダージオウ (2018年TV放送)$(br2)$(l:zi_o/devices/ziku_driver#ziku_driver_zi_o)ジクウドライバー(ジオウ)$(/l)装備時に使用すると$(l:zi_o/riders/zi_o#blade)ブレイドアーマー$(/l)に変身できます。$(br2)$(l:zi_o/riders/zi_o#grandzi_o)グランドジオウ$(/l)または$(l:zi_o/riders/ohma_zi_o)オーマジオウ$(/l)または$(l:zi_o/riders/zi_o#ohmaform)オーマフォーム$(/l)に変身した状態で使用することで$(l:blade/riders/blade)仮面ライダーブレイド$(/l)を召喚できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:zi_o/blade_ridewatch"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "hibiki_ridewatch",
+			"title": "響鬼ライドウォッチ",
+			"text": "登場作品:$(li)仮面ライダージオウ (2018年TV放送)$(br2)$(l:zi_o/devices/ziku_driver#ziku_driver_zi_o)ジクウドライバー(ジオウ)$(/l)装備時に使用すると$(l:zi_o/riders/zi_o#hibiki)響鬼アーマー$(/l)に変身できます。$(br2)$(l:zi_o/riders/zi_o#grandzi_o)グランドジオウ$(/l)または$(l:zi_o/riders/ohma_zi_o)オーマジオウ$(/l)または$(l:zi_o/riders/zi_o#ohmaform)オーマフォーム$(/l)に変身した状態で使用することで$(l:hibiki/riders/hibiki)仮面ライダー響鬼$(/l)を召喚できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:zi_o/hibiki_ridewatch"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "kabuto_ridewatch",
+			"title": "カブトライドウォッチ",
+			"text": "登場作品:$(li)仮面ライダージオウ (2018年TV放送)$(br2)$(l:zi_o/devices/ziku_driver#ziku_driver_zi_o)ジクウドライバー(ジオウ)$(/l)装備時に使用すると$(l:zi_o/riders/zi_o#kabuto)カブトアーマー$(/l)に変身できます。$(br2)$(l:zi_o/riders/zi_o#grandzi_o)グランドジオウ$(/l)または$(l:zi_o/riders/ohma_zi_o)オーマジオウ$(/l)または$(l:zi_o/riders/zi_o#ohmaform)オーマフォーム$(/l)に変身した状態で使用することで$(l:kabuto/riders/kabuto)仮面ライダーカブト$(/l)を召喚できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:zi_o/kabuto_ridewatch"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "den_o_ridewatch",
+			"title": "電王ライドウォッチ",
+			"text": "登場作品:$(li)仮面ライダージオウ (2018年TV放送)$(br2)$(l:zi_o/devices/ziku_driver#ziku_driver_zi_o)ジクウドライバー(ジオウ)$(/l)装備時に使用すると$(l:zi_o/riders/zi_o#den_o)電王アーマー$(/l)に変身できます。$(br2)$(l:zi_o/riders/zi_o#grandzi_o)グランドジオウ$(/l)または$(l:zi_o/riders/ohma_zi_o)オーマジオウ$(/l)または$(l:zi_o/riders/zi_o#ohmaform)オーマフォーム$(/l)に変身した状態で使用することで$(l:den_o/riders/den_o)仮面ライダー電王$(/l)を召喚できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:zi_o/den_o_ridewatch"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "kiva_ridewatch",
+			"title": "キバライドウォッチ",
+			"text": "登場作品:$(li)仮面ライダージオウ (2018年TV放送)$(br2)$(l:zi_o/devices/ziku_driver#ziku_driver_zi_o)ジクウドライバー(ジオウ)$(/l)装備時に使用すると$(l:zi_o/riders/zi_o#kiva)キバアーマー$(/l)に変身できます。$(br2)$(l:zi_o/riders/zi_o#grandzi_o)グランドジオウ$(/l)または$(l:zi_o/riders/ohma_zi_o)オーマジオウ$(/l)または$(l:zi_o/riders/zi_o#ohmaform)オーマフォーム$(/l)に変身した状態で使用することで$(l:kiva/riders/kiva)仮面ライダーキバ$(/l)を召喚できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:zi_o/kiva_ridewatch"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "w_ridewatch",
+			"title": "Wライドウォッチ",
+			"text": "登場作品:$(li)仮面ライダージオウ (2018年TV放送)$(br2)$(l:zi_o/devices/ziku_driver#ziku_driver_zi_o)ジクウドライバー(ジオウ)$(/l)装備時に使用すると$(l:zi_o/riders/zi_o#w)Wアーマー$(/l)に変身できます。$(br2)$(l:zi_o/riders/zi_o#grandzi_o)グランドジオウ$(/l)または$(l:zi_o/riders/ohma_zi_o)オーマジオウ$(/l)または$(l:zi_o/riders/zi_o#ohmaform)オーマフォーム$(/l)に変身した状態で使用することで$(l:w/riders/double)仮面ライダーW$(/l)を召喚できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:zi_o/w_ridewatch"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "ooo_ridewatch",
+			"title": "オーズライドウォッチ",
+			"text": "登場作品:$(li)仮面ライダージオウ (2018年TV放送)$(br2)$(l:zi_o/devices/ziku_driver#ziku_driver_zi_o)ジクウドライバー(ジオウ)$(/l)装備時に使用すると$(l:zi_o/riders/zi_o#ooo)オーズアーマー$(/l)に変身できます。$(br2)$(l:zi_o/riders/zi_o#grandzi_o)グランドジオウ$(/l)または$(l:zi_o/riders/ohma_zi_o)オーマジオウ$(/l)または$(l:zi_o/riders/zi_o#ohmaform)オーマフォーム$(/l)に変身した状態で使用することで$(l:ooo/riders/ooo)仮面ライダーオーズ$(/l)を召喚できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:zi_o/ooo_ridewatch"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "fourze_ridewatch",
+			"title": "フォーゼライドウォッチ",
+			"text": "登場作品:$(li)仮面ライダージオウ (2018年TV放送)$(br2)$(l:zi_o/devices/ziku_driver#ziku_driver_zi_o)ジクウドライバー(ジオウ)$(/l)装備時に使用すると$(l:zi_o/riders/zi_o#fourze)フォーゼアーマー$(/l)に変身できます。$(br2)$(l:zi_o/riders/zi_o#grandzi_o)グランドジオウ$(/l)または$(l:zi_o/riders/ohma_zi_o)オーマジオウ$(/l)または$(l:zi_o/riders/zi_o#ohmaform)オーマフォーム$(/l)に変身した状態で使用することで$(l:fourze/riders/fourze)仮面ライダーフォーゼ$(/l)を召喚できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:zi_o/fourze_ridewatch"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "wizard_ridewatch",
+			"title": "ウィザードライドウォッチ",
+			"text": "登場作品:$(li)仮面ライダージオウ (2018年TV放送)$(br2)$(l:zi_o/devices/ziku_driver#ziku_driver_geiz)ジクウドライバー(ゲイツ)$(/l)装備時に使用すると$(l:zi_o/riders/geiz#wizard)ウィザードアーマー$(/l)に変身できます。$(br2)$(l:zi_o/riders/zi_o#grandzi_o)グランドジオウ$(/l)または$(l:zi_o/riders/ohma_zi_o)オーマジオウ$(/l)または$(l:zi_o/riders/zi_o#ohmaform)オーマフォーム$(/l)に変身した状態で使用することで$(l:wizard/riders/wizard)仮面ライダーウィザード$(/l)を召喚できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:zi_o/wizard_ridewatch"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "gaim_ridewatch",
+			"title": "鎧武ライドウォッチ",
+			"text": "登場作品:$(li)仮面ライダージオウ (2018年TV放送)$(br2)$(l:zi_o/devices/ziku_driver#ziku_driver_zi_o)ジクウドライバー(ジオウ)$(/l)装備時に使用すると$(l:zi_o/riders/zi_o#gaim)鎧武アーマー$(/l)に変身できます。$(br2)$(l:zi_o/riders/zi_o#grandzi_o)グランドジオウ$(/l)または$(l:zi_o/riders/ohma_zi_o)オーマジオウ$(/l)または$(l:zi_o/riders/zi_o#ohmaform)オーマフォーム$(/l)に変身した状態で使用することで$(l:gaim/riders/gaim)仮面ライダー鎧武$(/l)を召喚できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:zi_o/gaim_ridewatch"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "drive_ridewatch",
+			"title": "ドライブライドウォッチ",
+			"text": "登場作品:$(li)仮面ライダージオウ (2018年TV放送)$(br2)$(l:zi_o/devices/ziku_driver#ziku_driver_geiz)ジクウドライバー(ゲイツ)$(/l)装備時に使用すると$(l:zi_o/riders/geiz#drive)ドライブアーマー$(/l)に変身できます。$(br2)$(l:zi_o/riders/zi_o#grandzi_o)グランドジオウ$(/l)または$(l:zi_o/riders/ohma_zi_o)オーマジオウ$(/l)または$(l:zi_o/riders/zi_o#ohmaform)オーマフォーム$(/l)に変身した状態で使用することで$(l:drive/riders/drive)仮面ライダードライブ$(/l)を召喚できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:zi_o/drive_ridewatch"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "ghost_ridewatch",
+			"title": "ゴーストライドウォッチ",
+			"text": "登場作品:$(li)仮面ライダージオウ (2018年TV放送)$(br2)$(l:zi_o/devices/ziku_driver#ziku_driver_zi_o)ジクウドライバー(ジオウ)$(/l)装備時に使用すると$(l:zi_o/riders/zi_o#ghost)ゴーストアーマー$(/l)に変身できます。$(br2)$(l:zi_o/riders/zi_o#grandzi_o)グランドジオウ$(/l)または$(l:zi_o/riders/ohma_zi_o)オーマジオウ$(/l)または$(l:zi_o/riders/zi_o#ohmaform)オーマフォーム$(/l)に変身した状態で使用することで$(l:ghost/riders/ghost)仮面ライダーゴースト$(/l)を召喚できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:zi_o/ghost_ridewatch"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "ex_aid_ridewatch",
+			"title": "エグゼイドライドウォッチ",
+			"text": "登場作品:$(li)仮面ライダージオウ (2018年TV放送)$(br2)$(l:zi_o/devices/ziku_driver#ziku_driver_zi_o)ジクウドライバー(ジオウ)$(/l)装備時に使用すると$(l:zi_o/riders/zi_o#ex_aid)エグゼイドアーマー$(/l)に変身できます。$(br2)$(l:zi_o/riders/zi_o#grandzi_o)グランドジオウ$(/l)または$(l:zi_o/riders/ohma_zi_o)オーマジオウ$(/l)または$(l:zi_o/riders/zi_o#ohmaform)オーマフォーム$(/l)に変身した状態で使用することで$(l:ex_aid/riders/ex_aid)仮面ライダーエグゼイド$(/l)を召喚できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:zi_o/ex_aid_ridewatch"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "build_ridewatch",
+			"title": "ビルドライドウォッチ",
+			"text": "登場作品:$(li)仮面ライダージオウ (2018年TV放送)$(br2)$(l:zi_o/devices/ziku_driver#ziku_driver_zi_o)ジクウドライバー(ジオウ)$(/l)装備時に使用すると$(l:zi_o/riders/zi_o#build)ビルドアーマー$(/l)に変身できます。$(br2)$(l:zi_o/riders/zi_o#grandzi_o)グランドジオウ$(/l)または$(l:zi_o/riders/ohma_zi_o)オーマジオウ$(/l)または$(l:zi_o/riders/zi_o#ohmaform)オーマフォーム$(/l)に変身した状態で使用することで$(l:build/riders/build)仮面ライダービルド$(/l)を召喚できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:zi_o/build_ridewatch"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "zero_one_ridewatch",
+			"title": "ゼロワンライドウォッチ",
+			"text": "登場作品:$(li)仮面ライダージオウ (2018年TV放送)$(br2)$(l:zi_o/riders/ohma_zi_o)オーマジオウ$(/l)または$(l:zi_o/riders/zi_o#ohmaform)オーマフォーム$(/l)に変身した状態で使用することで$(l:zero_one/riders/zero_one)仮面ライダーゼロワン$(/l)を召喚できます。※設定から令和ライドウォッチを有効にする必要があります。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:zi_o/zero_one_ridewatch"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "saber_ridewatch",
+			"title": "セイバーライドウォッチ",
+			"text": "登場作品:$(li)RIDER TIME 仮面ライダージオウ VS ディケイド／7人のジオウ！ $(br2)$(l:zi_o/devices/ziku_driver#ziku_driver_zi_o)ジクウドライバー(ジオウ)$(/l)装備時にディケイドライドウォッチ使用後に使用すると$(l:zi_o/riders/zi_o#decade_saber)ディケイドアーマー セイバーフォーム$(/l)に変身できます。$(br2)$(l:zi_o/riders/ohma_zi_o)オーマジオウ$(/l)または$(l:zi_o/riders/zi_o#ohmaform)オーマフォーム$(/l)に変身した状態で使用することで$(l:saber/riders/saber)仮面ライダーセイバー$(/l)を召喚できます。※設定から令和ライドウォッチを有効にする必要があります。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:zi_o/saber_ridewatch"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "revi_ridewatch",
+			"title": "リバイライドウォッチ",
+			"text": "登場作品:$(li)DXガッチャード＆ギーツ＆リバイスライドウォッチ (2023年玩具収録)$(br2)$(l:zi_o/riders/ohma_zi_o)オーマジオウ$(/l)または$(l:zi_o/riders/zi_o#ohmaform)オーマフォーム$(/l)に変身した状態で使用することで$(l:revice/riders/revi)仮面ライダーリバイ$(/l)を召喚できます。※設定から令和ライドウォッチを有効にする必要があります。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:zi_o/revi_ridewatch"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "vice_ridewatch",
+			"title": "バイスライドウォッチ",
+			"text": "登場作品:$(li)DXガッチャード＆ギーツ＆リバイスライドウォッチ (2023年玩具収録)$(br2)$(l:zi_o/riders/ohma_zi_o)オーマジオウ$(/l)または$(l:zi_o/riders/zi_o#ohmaform)オーマフォーム$(/l)に変身した状態で使用することで$(l:revice/riders/vice)仮面ライダーバイス$(/l)を召喚できます。※設定から令和ライドウォッチを有効にする必要があります。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:zi_o/vice_ridewatch"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "geats_ridewatch",
+			"title": "ギーツライドウォッチ",
+			"text": "登場作品:$(li)DXガッチャード＆ギーツ＆リバイスライドウォッチ (2023年玩具収録)$(br2)$(l:zi_o/riders/ohma_zi_o)オーマジオウ$(/l)または$(l:zi_o/riders/zi_o#ohmaform)オーマフォーム$(/l)に変身した状態で使用することで$(l:geats/riders/geats)仮面ライダーギーツ$(/l)を召喚できます。※設定から令和ライドウォッチを有効にする必要があります。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:zi_o/geats_ridewatch"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "gotchard_ridewatch",
+			"title": "ガッチャードライドウォッチ",
+			"text": "登場作品:$(li)DXガッチャード＆ギーツ＆リバイスライドウォッチ (2023年玩具収録)$(br2)$(l:zi_o/riders/ohma_zi_o)オーマジオウ$(/l)または$(l:zi_o/riders/zi_o#ohmaform)オーマフォーム$(/l)に変身した状態で使用することで$(l:gotchard/riders/gotchard)仮面ライダーガッチャード$(/l)を召喚できます。※設定から令和ライドウォッチを有効にする必要があります。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:zi_o/gotchard_ridewatch"
+		},
+      {
+        "type": "patchouli:text",
+        "anchor": "gavv_ridewatch",
+        "title": "ガヴライドウォッチ",
+        "text": "登場作品:$(li)DXゼッツ＆ガヴ＆ゼロワンライドウォッチ (2025年玩具収録)$(br2)$(l:zi_o/riders/ohma_zi_o)オーマジオウ$(/l)または$(l:zi_o/riders/zi_o#ohmaform)オーマフォーム$(/l)に変身した状態で使用することで$(l:gavv/riders/gavv)仮面ライダーガヴ$(/l)を召喚できます。※設定から令和ライドウォッチを有効にする必要があります。"
+      },
+      {
+        "type": "patchouli:crafting",
+        "title": " ",
+        "recipe": "kamenridercraft:zi_o/gavv_ridewatch"
+      },
+      {
+        "type": "patchouli:text",
+        "anchor": "zeztz_ridewatch",
+        "title": "ゼッツライドウォッチ",
+        "text": "登場作品:$(li)DXゼッツ＆ガヴ＆ゼロワンライドウォッチ (2025年玩具収録)$(br2)$(l:zi_o/riders/ohma_zi_o)オーマジオウ$(/l)または$(l:zi_o/riders/zi_o#ohmaform)オーマフォーム$(/l)に変身した状態で使用することで$(l:zeztz/riders/zeztz)仮面ライダーゼッツ$(/l)を召喚できます。※設定から令和ライドウォッチを有効にする必要があります。"
+      },
+      {
+        "type": "patchouli:crafting",
+        "title": " ",
+        "recipe": "kamenridercraft:zi_o/zeztz_ridewatch"
+      },
+		{
+			"type": "patchouli:text",
+			"anchor": "amazon_alpha_ridewatch",
+			"title": "アマゾンアルファライドウォッチ",
+			"text": "登場作品:$(li)劇場版 仮面ライダージオウ Over Quartzer (2019年劇場公開)$(br2)$(l:zi_o/riders/ohma_zi_o)オーマジオウ$(/l)または$(l:zi_o/riders/zi_o#ohmaform)オーマフォーム$(/l)に変身した状態で使用することで$(l:amazons/riders/amazon_alpha)仮面ライダーアマゾンアルファ$(/l)を召喚できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:zi_o/amazon_alpha_ridewatch",
+            "text": "ドロップするmob:$(li)$(l:zi_o/mobs/zamonas)仮面ライダーザモナス$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "amazon_omega_ridewatch",
+			"title": "アマゾンオメガライドウォッチ",
+			"text": "登場作品:$(li)劇場版 仮面ライダージオウ Over Quartzer (2019年劇場公開)$(br2)$(l:zi_o/riders/ohma_zi_o)オーマジオウ$(/l)または$(l:zi_o/riders/zi_o#ohmaform)オーマフォーム$(/l)に変身した状態で使用することで$(l:amazons/riders/amazon_omega)仮面ライダーアマゾンオメガ$(/l)を召喚できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:zi_o/amazon_omega_ridewatch",
+            "text": "ドロップするmob:$(li)$(l:zi_o/mobs/zamonas)仮面ライダーザモナス$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "amazon_neo_ridewatch",
+			"title": "アマゾンネオライドウォッチ",
+			"text": "登場作品:$(li)劇場版 仮面ライダージオウ Over Quartzer (2019年劇場公開)$(br2)$(l:zi_o/riders/ohma_zi_o)オーマジオウ$(/l)または$(l:zi_o/riders/zi_o#ohmaform)オーマフォーム$(/l)に変身した状態で使用することで$(l:amazons/riders/amazon_neo)仮面ライダーアマゾンネオ$(/l)を召喚できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:zi_o/amazon_neo_ridewatch",
+            "text": "ドロップするmob:$(li)$(l:zi_o/mobs/zamonas)仮面ライダーザモナス$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "genm_ridewatch",
+			"title": "ゲンムライドウォッチ",
+			"text": "登場作品:$(li)仮面ライダージオウ (2018年TV放送)$(br2)$(l:zi_o/devices/ziku_driver#ziku_driver_geiz)ジクウドライバー(ゲイツ)$(/l)装備時に使用すると$(l:zi_o/riders/geiz#genm)ゲンムアーマー$(/l)に変身できます。$(br2)$(l:zi_o/riders/ohma_zi_o)オーマジオウ$(/l)または$(l:zi_o/riders/zi_o#ohmaform)オーマフォーム$(/l)に変身した状態で使用することで$(l:ex_aid/riders/genm)仮面ライダーゲンム$(/l)を召喚できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:zi_o/genm_ridewatch"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "woz_ridewatch",
+			"title": "ウォズライドウォッチ",
+			"text": "登場作品:$(li)仮面ライダージオウ ファイナルステージ＆番組キャストトークショー (2020年上演)$(br2)$(l:zi_o/devices/ziku_driver#ziku_driver_zi_o)ジクウドライバー(ジオウ)$(/l)装備時に使用すると$(l:zi_o/riders/zi_o#woz)ウォズアーマー$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:zi_o/woz_ridewatch"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "bibiru_geiz_ridewatch",
+			"title": "ビビルライドウォッチ",
+			"text": "登場作品:$(li)仮面ライダービビビのビビルゲイツ (2019年OV発売)$(br2)$(l:zi_o/devices/ziku_driver#ziku_driver_geiz)ジクウドライバー(ゲイツ)$(/l)装備時に使用すると$(l:zi_o/riders/geiz#bibill)ビビルアーマー$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:bibiru_geiz_ridewatch",
+			"title": " ",
+			"text": "$(l:misc/items/gashapon_capsules#halloween_gashapon_capsule)ハロウィーンガシャポンカプセル$(/l)を開封することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "kuuga_ultimate_ridewatch",
+			"title": "クウガアルティメットフォームライドウォッチ",
+			"text": "登場作品:$(li)DXライドウォッチセットVOL. 1 (2019年玩具収録)"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:zi_o/kuuga_ultimate_ridewatch"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "agito_shining_ridewatch",
+			"title": "アギトシャイニングフォームライドウォッチ",
+			"text": "登場作品:$(li)DXライドウォッチセットVOL. 1 (2019年玩具収録)"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:zi_o/agito_shining_ridewatch"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "ryuki_survive_ridewatch",
+			"title": "龍騎サバイブライドウォッチ",
+			"text": "登場作品:$(li)DXライドウォッチセットVOL. 1 (2019年玩具収録)"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:zi_o/ryuki_survive_ridewatch"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "faiz_blaster_ridewatch",
+			"title": "ファイズブラスターフォームライドウォッチ",
+			"text": "登場作品:$(li)DXライドウォッチセットVOL. 2 (2019年玩具収録)"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:zi_o/faiz_blaster_ridewatch"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "blade_king_ridewatch",
+			"title": "ブレイドキングフォームライドウォッチ",
+			"text": "登場作品:$(li)DXライドウォッチセットVOL. 2 (2019年玩具収録)"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:zi_o/blade_king_ridewatch"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "hibiki_armed_ridewatch",
+			"title": "装甲響鬼ライドウォッチ",
+			"text": "登場作品:$(li)DXライドウォッチセットVOL. 2 (2019年玩具収録)"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:zi_o/hibiki_armed_ridewatch"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "kabuto_hyper_ridewatch",
+			"title": "カブトハイパーフォームライドウォッチ",
+			"text": "登場作品:$(li)DXカブトハイパーフォームライドウォッチ (2019年玩具収録)"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:zi_o/kabuto_hyper_ridewatch"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "den_o_liner_ridewatch",
+			"title": "電王ライナーフォームライドウォッチ",
+			"text": "登場作品:$(li)DX電王ライナーフォームライドウォッチ (2019年玩具収録)"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:zi_o/den_o_liner_ridewatch"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "kiva_emperor_ridewatch",
+			"title": "キバエンペラーフォームライドウォッチ",
+			"text": "登場作品:$(li)DXキバエンペラーフォームライドウォッチ (2019年玩具収録)"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:zi_o/kiva_emperor_ridewatch"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "decade_complete_ridewatch",
+			"title": "ディケイドコンプリートフォームライドウォッチ",
+			"text": "登場作品:$(li)DXディケイドコンプリートフォームライドウォッチ (2019年玩具収録)"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:zi_o/decade_complete_ridewatch"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "w_xtreme_ridewatch",
+			"title": "Wサイクロンジョーカーエクストリームライドウォッチ",
+			"text": "登場作品:$(li)DXダブルサイクロンジョーカーエクストリームライドウォッチ (2019年玩具収録)"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:zi_o/w_xtreme_ridewatch"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "ooo_putotyra_ridewatch",
+			"title": "オーズプトティラコンボライドウォッチ",
+			"text": "登場作品:$(li)DXオーズプトティラコンボライドウォッチ (2019年玩具収録)"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:zi_o/ooo_putotyra_ridewatch"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "fourze_cosmic_ridewatch",
+			"title": "フォーゼコズミックステイツライドウォッチ",
+			"text": "登場作品:$(li)DXフォーゼコズミックステイツライドウォッチ (2019年玩具収録)"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:zi_o/fourze_cosmic_ridewatch"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "wizard_infinity_ridewatch",
+			"title": "ウィザードインフィニティスタイルライドウォッチ",
+			"text": "登場作品:$(li)DXウィザードインフィニティスタイルライドウォッチ (2019年玩具収録)"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:zi_o/wizard_infinity_ridewatch"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "gaim_kiwami_ridewatch",
+			"title": "鎧武極アームズライドウォッチ",
+			"text": "登場作品:$(li)DX鎧武極アームズライドウォッチ (2019年玩具収録)"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:zi_o/gaim_kiwami_ridewatch"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "drive_tridoron_ridewatch",
+			"title": "ドライブタイプトライドロンライドウォッチ",
+			"text": "登場作品:$(li)DXドライブタイプトライドロンライドウォッチ (2019年玩具収録)"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:zi_o/drive_tridoron_ridewatch"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "ghost_mugen_ridewatch",
+			"title": "ゴーストムゲン魂ライドウォッチ",
+			"text": "登場作品:$(li)DXゴーストムゲン魂ライドウォッチ (2019年玩具収録)"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:zi_o/ghost_mugen_ridewatch"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "ex_aid_muteki_ridewatch",
+			"title": "エグゼイドムテキゲーマーライドウォッチ",
+			"text": "登場作品:$(li)DXエグゼイドムテキゲーマーライドウォッチ (2019年玩具収録)"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:zi_o/ex_aid_muteki_ridewatch"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "build_genius_ridewatch",
+			"title": "ビルドジーニアスフォームライドウォッチ",
+			"text": "登場作品:$(li)DXビルドジーニアスフォームライドウォッチ (2019年玩具収録)"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:zi_o/build_genius_ridewatch"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "ryusoulger_ridewatch",
+			"title": "リュウソウジャーライドウォッチ",
+			"text": "登場作品:$(li)BOYS 仮面ライダージオウ UT（グラフィックTシャツ・半袖） (2019年アパレルキャンペーン)$(br2)$(l:zi_o/riders/ohma_zi_o)オーマジオウ$(/l)または$(l:zi_o/riders/zi_o#ohmaform)オーマフォーム$(/l)に変身した状態で使用することでリュウソウレッドを召喚できます。 ※スーパー戦隊クラフトをDLする必要があります。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:ryusoulger_ridewatch",
+			"title": " ",
+			"text": "サバイバルでの入手は現時点で不可能です。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "ichigo_ridewatch",
+			"title": "1号ライドウォッチ",
+			"text": "登場作品:$(li)仮面ライダージオウ ファイナルステージ＆番組キャストトークショー (2020年上演)$(br2)$(l:zi_o/riders/ohma_zi_o)オーマジオウ$(/l)または$(l:zi_o/riders/zi_o#ohmaform)オーマフォーム$(/l)に変身した状態で使用することで$(l:ichigo/riders/ichigo)仮面ライダー1号$(/l)を召喚できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:zi_o/ichigo_ridewatch"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "nigo_ridewatch",
+			"title": "2号ライドウォッチ",
+			"text": "登場作品:$(li)仮面ライダージオウ ファイナルステージ＆番組キャストトークショー (2020年上演)$(br2)$(l:zi_o/riders/ohma_zi_o)オーマジオウ$(/l)または$(l:zi_o/riders/zi_o#ohmaform)オーマフォーム$(/l)に変身した状態で使用することで$(l:ichigo/riders/nigo)仮面ライダー2号$(/l)を召喚できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:zi_o/nigo_ridewatch"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "v3_ridewatch",
+			"title": "V3ライドウォッチ",
+			"text": "登場作品:$(li)仮面ライダージオウ ファイナルステージ＆番組キャストトークショー (2020年上演)$(br2)$(l:zi_o/riders/ohma_zi_o)オーマジオウ$(/l)または$(l:zi_o/riders/zi_o#ohmaform)オーマフォーム$(/l)に変身した状態で使用することで$(l:v3/riders/v3)仮面ライダーV3$(/l)を召喚できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:zi_o/v3_ridewatch"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "riderman_ridewatch",
+			"title": "ライダーマンライドウォッチ",
+			"text": "登場作品:$(li)仮面ライダージオウ ファイナルステージ＆番組キャストトークショー (2020年上演)$(br2)$(l:zi_o/riders/ohma_zi_o)オーマジオウ$(/l)または$(l:zi_o/riders/zi_o#ohmaform)オーマフォーム$(/l)に変身した状態で使用することで$(l:v3/riders/riderman)ライダーマン$(/l)を召喚できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:zi_o/riderman_ridewatch"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "x_ridewatch",
+			"title": "Xライドウォッチ",
+			"text": "登場作品:$(li)仮面ライダージオウ ファイナルステージ＆番組キャストトークショー (2020年上演)$(br2)$(l:zi_o/riders/ohma_zi_o)オーマジオウ$(/l)または$(l:zi_o/riders/zi_o#ohmaform)オーマフォーム$(/l)に変身した状態で使用することで$(l:x/riders/x)仮面ライダーX$(/l)を召喚できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:zi_o/x_ridewatch"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "amazon_ridewatch",
+			"title": "アマゾンライドウォッチ",
+			"text": "登場作品:$(li)仮面ライダージオウ ファイナルステージ＆番組キャストトークショー (2020年上演)$(br2)$(l:zi_o/riders/ohma_zi_o)オーマジオウ$(/l)または$(l:zi_o/riders/zi_o#ohmaform)オーマフォーム$(/l)に変身した状態で使用することで$(l:amazon/riders/amazon)仮面ライダーアマゾン$(/l)を召喚できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:zi_o/amazon_ridewatch"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "stronger_ridewatch",
+			"title": "ストロンガーライドウォッチ",
+			"text": "登場作品:$(li)仮面ライダージオウ ファイナルステージ＆番組キャストトークショー (2020年上演)$(br2)$(l:zi_o/riders/ohma_zi_o)オーマジオウ$(/l)または$(l:zi_o/riders/zi_o#ohmaform)オーマフォーム$(/l)に変身した状態で使用することで$(l:stronger/riders/stronger)仮面ライダーストロンガー$(/l)を召喚できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:zi_o/stronger_ridewatch"
+		},
+      {
+        "type": "patchouli:text",
+        "anchor": "skyrider_ridewatch",
+        "title": "スカイライダーライドウォッチ",
+        "text": "登場作品:$(li)DX昭和ライダーライドウォッチセット2 (2025年玩具収録)$(br2)$(l:zi_o/riders/ohma_zi_o)オーマジオウ$(/l)または$(l:zi_o/riders/zi_o#ohmaform)オーマフォーム$(/l)に変身した状態で使用することで$(l:skyrider/riders/skyrider)スカイライダー$(/l)を召喚できます。"
+      },
+      {
+        "type": "patchouli:crafting",
+        "title": " ",
+        "recipe": "kamenridercraft:zi_o/skyrider_ridewatch"
+      },
+      {
+        "type": "patchouli:text",
+        "anchor": "super_1_ridewatch",
+        "title": "スーパー1ライドウォッチ",
+        "text": "登場作品:$(li)DX昭和ライダーライドウォッチセット2 (2025年玩具収録)$(br2)$(l:zi_o/riders/ohma_zi_o)オーマジオウ$(/l)または$(l:zi_o/riders/zi_o#ohmaform)オーマフォーム$(/l)に変身した状態で使用することで$(l:super_1/riders/super_1)仮面ライダースーパー1$(/l)を召喚できます。"
+      },
+      {
+        "type": "patchouli:crafting",
+        "title": " ",
+        "recipe": "kamenridercraft:zi_o/super_1_ridewatch"
+      },
+      {
+        "type": "patchouli:text",
+        "anchor": "zx_ridewatch",
+        "title": "ZXライドウォッチ",
+        "text": "登場作品:$(li)DX昭和ライダーライドウォッチセット2 (2025年玩具収録)$(br2)$(l:zi_o/riders/ohma_zi_o)オーマジオウ$(/l)または$(l:zi_o/riders/zi_o#ohmaform)オーマフォーム$(/l)に変身した状態で使用することで$(l:zx/riders/zx)仮面ライダーZX$(/l)を召喚できます。"
+      },
+      {
+        "type": "patchouli:crafting",
+        "title": " ",
+        "recipe": "kamenridercraft:zi_o/zx_ridewatch"
+      },
+      {
+        "type": "patchouli:text",
+        "anchor": "black_ridewatch",
+        "title": "BLACKライドウォッチ",
+        "text": "登場作品:$(li)DX昭和ライダーライドウォッチセット2 (2025年玩具収録)$(br2)$(l:zi_o/riders/ohma_zi_o)オーマジオウ$(/l)または$(l:zi_o/riders/zi_o#ohmaform)オーマフォーム$(/l)に変身した状態で使用することで$(l:black/riders/black)仮面ライダーBLACK$(/l)を召喚できます。"
+      },
+      {
+        "type": "patchouli:crafting",
+        "title": " ",
+        "recipe": "kamenridercraft:zi_o/black_ridewatch",
+        "text": "ドロップするmob:$(li)$(l:zi_o/mobs/barlckxs)仮面ライダーバールクス$(/l)"
+      },
+      {
+        "type": "patchouli:text",
+        "anchor": "shadow_moon_ridewatch",
+        "title": "シャドームーンライドウォッチ",
+        "text": "登場作品:$(li)DX昭和ライダーライドウォッチセット2 (2025年玩具収録)$(br2)$(l:zi_o/riders/ohma_zi_o)オーマジオウ$(/l)または$(l:zi_o/riders/zi_o#ohmaform)オーマフォーム$(/l)に変身した状態で使用することで$(l:black/riders/shadow_moon)シャドームーン$(/l)を召喚できます。"
+      },
+      {
+        "type": "patchouli:crafting",
+        "title": " ",
+        "recipe": "kamenridercraft:zi_o/shadow_moon_ridewatch"
+      },
+		{
+			"type": "patchouli:text",
+			"anchor": "black_rx_ridewatch",
+			"title": "BLACK RXライドウォッチ",
+			"text": "登場作品:$(li)劇場版 仮面ライダージオウ Over Quartzer (2019年劇場公開)$(br2)$(l:zi_o/riders/ohma_zi_o)オーマジオウ$(/l)または$(l:zi_o/riders/zi_o#ohmaform)オーマフォーム$(/l)に変身した状態で使用することで$(l:black_rx/riders/black_rx)仮面ライダーBLACK RX$(/l)を召喚できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:zi_o/black_rx_ridewatch",
+             "text": "ドロップするmob:$(li)$(l:zi_o/mobs/barlckxs)仮面ライダーバールクス$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "robo_rider_ridewatch",
+			"title": "ロボライダーライドウォッチ",
+			"text": "登場作品:$(li)劇場版 仮面ライダージオウ Over Quartzer (2019年劇場公開)$(br2)$(l:zi_o/riders/ohma_zi_o)オーマジオウ$(/l)または$(l:zi_o/riders/zi_o#ohmaform)オーマフォーム$(/l)に変身した状態で使用することで$(l:black_rx/riders/black_rx#roborider)ロボライダー$(/l)を召喚できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:zi_o/robo_rider_ridewatch",
+             "text": "ドロップするmob:$(li)$(l:zi_o/mobs/barlckxs)仮面ライダーバールクス$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "bio_rider_ridewatch",
+			"title": "バイオライダーライドウォッチ",
+			"text": "登場作品:$(li)劇場版 仮面ライダージオウ Over Quartzer (2019年劇場公開)$(br2)$(l:zi_o/devices/ziku_driver#ziku_driver_barlckxs)ジクウドライバー(バールクス)$(/l)装備時に使用すると$(l:zi_o/riders/barlckxs#giant)巨大化状態$(/l)に変身できます。$(br2)$(l:zi_o/riders/ohma_zi_o)オーマジオウ$(/l)または$(l:zi_o/riders/zi_o#ohmaform)オーマフォーム$(/l)に変身した状態で使用することで$(l:black_rx/riders/black_rx#biorider)バイオライダー$(/l)を召喚できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:zi_o/bio_rider_ridewatch",
+            "text": "ドロップするmob:$(li)$(l:zi_o/mobs/barlckxs)仮面ライダーバールクス$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "shin_ridewatch",
+			"title": "シンライドウォッチ",
+			"text": "登場作品:$(li)劇場版 仮面ライダージオウ Over Quartzer (2019年劇場公開)$(br2)$(l:zi_o/riders/ohma_zi_o)オーマジオウ$(/l)または$(l:zi_o/riders/zi_o#ohmaform)オーマフォーム$(/l)に変身した状態で使用することで$(l:shin/riders/shin)仮面ライダー真$(/l)を召喚できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:zi_o/shin_ridewatch",
+            "text": "ドロップするmob:$(li)$(l:zi_o/mobs/zonjis)仮面ライダーゾンジス$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "zo_ridewatch",
+			"title": "ZOライドウォッチ",
+			"text": "登場作品:$(li)劇場版 仮面ライダージオウ Over Quartzer (2019年劇場公開)$(br2)$(l:zi_o/riders/ohma_zi_o)オーマジオウ$(/l)または$(l:zi_o/riders/zi_o#ohmaform)オーマフォーム$(/l)に変身した状態で使用することで$(l:zo/riders/zo)仮面ライダーZO$(/l)を召喚できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:zi_o/zo_ridewatch",
+            "text": "ドロップするmob:$(li)$(l:zi_o/mobs/zonjis)仮面ライダーゾンジス$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "j_ridewatch",
+			"title": "Jライドウォッチ",
+			"text": "登場作品:$(li)劇場版 仮面ライダージオウ Over Quartzer (2019年劇場公開)$(br2)$(l:zi_o/riders/ohma_zi_o)オーマジオウ$(/l)または$(l:zi_o/riders/zi_o#ohmaform)オーマフォーム$(/l)に変身した状態で使用することで$(l:j/riders/j)仮面ライダーJ$(/l)を召喚できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:zi_o/j_ridewatch",
+            "text": "ドロップするmob:$(li)$(l:zi_o/mobs/zonjis)仮面ライダーゾンジス$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "knight_ridewatch",
+			"title": "ナイトライドウォッチ",
+			"text": "登場作品:$(li)RIDER TIME 仮面ライダー龍騎 (2019年配信開始)$(br2)$(l:zi_o/riders/ohma_zi_o)オーマジオウ$(/l)または$(l:zi_o/riders/zi_o#ohmaform)オーマフォーム$(/l)に変身した状態でスニークしながら使用すると$(l:ryuki/riders/knight)仮面ライダーナイト$(/l)を召喚できます。$(br2)$(l:zi_o/riders/geiz#majesty)ゲイツマジェスティ$(/l)に変身した状態でスニークしながら使用するとナイトの武器を召喚できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:zi_o/knight_ridewatch"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "chalice_ridewatch",
+			"title": "カリスライドウォッチ",
+			"text": "登場作品:$(li)仮面ライダージオウ (2018年TV放送)$(br2)$(l:zi_o/riders/ohma_zi_o)オーマジオウ$(/l)または$(l:zi_o/riders/zi_o#ohmaform)オーマフォーム$(/l)に変身した状態で使用することで$(l:blade/riders/chalice)仮面ライダーカリス$(/l)を召喚できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:zi_o/chalice_ridewatch"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "diend_ridewatch",
+			"title": "ディエンドライドウォッチ",
+			"text": "登場作品:$(li)仮面ライダージオウ NEXT TIME ゲイツ、マジェスティ (2020年Vシネマ発売)$(br2)$(l:decade/arsenal/neo_diendriver)ネオディエンドライバー$(/l)の作成に使用されます。$(br2)$(l:zi_o/riders/ohma_zi_o)オーマジオウ$(/l)または$(l:zi_o/riders/zi_o#ohmaform)オーマフォーム$(/l)に変身した状態でスニークしながら使用すると$(l:decade/riders/diend)仮面ライダーディエンド$(/l)を召喚できます。$(br2)$(l:zi_o/riders/geiz#majesty)ゲイツマジェスティ$(/l)に変身した状態でスニークしながら使用するとディエンドの武器を召喚できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:zi_o/diend_ridewatch"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "beast_ridewatch",
+			"title": "ビーストライドウォッチ",
+			"text": "登場作品:$(li)仮面ライダージオウ (2018年TV放送)$(br2)$(l:zi_o/riders/ohma_zi_o)オーマジオウ$(/l)または$(l:zi_o/riders/zi_o#ohmaform)オーマフォーム$(/l)に変身した状態でスニークしながら使用すると$(l:wizard/riders/beast)仮面ライダービースト$(/l)を召喚できます。$(br2)$(l:zi_o/riders/geiz#majesty)ゲイツマジェスティ$(/l)に変身した状態でスニークしながら使用するとビーストの武器を召喚できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:zi_o/beast_ridewatch"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "mach_ridewatch",
+			"title": "マッハライドウォッチ",
+			"text": "登場作品:$(li)仮面ライダージオウ (2018年TV放送)$(br2)$(l:zi_o/riders/ohma_zi_o)オーマジオウ$(/l)または$(l:zi_o/riders/zi_o#ohmaform)オーマフォーム$(/l)に変身した状態でスニークしながら使用すると$(l:drive/riders/mach)仮面ライダーマッハ$(/l)を召喚できます。$(br2)$(l:zi_o/riders/geiz#majesty)ゲイツマジェスティ$(/l)に変身した状態でスニークしながら使用するとマッハの武器を召喚できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:zi_o/mach_ridewatch"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "cross_z_ridewatch",
+			"title": "クローズライドウォッチ",
+			"text": "登場作品:$(li)仮面ライダージオウ (2018年TV放送)$(br2)$(l:zi_o/riders/ohma_zi_o)オーマジオウ$(/l)または$(l:zi_o/riders/zi_o#ohmaform)オーマフォーム$(/l)に変身した状態でスニークしながら使用すると$(l:build/riders/cross-z)仮面ライダークローズ$(/l)を召喚できます。$(br2)$(l:zi_o/riders/geiz#majesty)ゲイツマジェスティ$(/l)に変身した状態でスニークしながら使用するとクローズの武器を召喚できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:zi_o/cross_z_ridewatch"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "christmas_ridewatch",
+			"title": "ジオウライドウォッチ(クリスマスver.)",
+			"text": "登場作品:$(li)キャラデコクリスマス 仮面ライダージオウ (2018年発売)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:christmas_ridewatch",
+			"title": " ",
+			"text": "$(l:misc/items/gift)プレゼント$(/l)を開封することで入手可能。"
+		}
+	]
+}

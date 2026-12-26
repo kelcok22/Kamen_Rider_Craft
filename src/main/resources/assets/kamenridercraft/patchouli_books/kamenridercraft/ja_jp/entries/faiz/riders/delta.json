@@ -1,0 +1,21 @@
+{
+	"name": "仮面ライダーデルタ",
+	"icon": "kamenridercraft:delta_mission_memory",
+	"category": "kamenridercraft:faiz/riders",
+	"sortnum": 2,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:delta_driver\",Count:1b},{id:\"kamenridercraft:faizlegs\",Count:1b},{id:\"kamenridercraft:faiztroso\",Count:1b},{id:\"kamenridercraft:faizhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": " ",
+			"text": ""
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーデルタ",
+			"text": "登場作品:$(li)仮面ライダー555 (2003年TV放送)$(br2)$(l:faiz/devices/delta_driver)デルタドライバー$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)耐性 IV$(li)暗視$(li)跳躍力上昇 II$(li)攻撃力上昇 III"
+		}
+	]
+}

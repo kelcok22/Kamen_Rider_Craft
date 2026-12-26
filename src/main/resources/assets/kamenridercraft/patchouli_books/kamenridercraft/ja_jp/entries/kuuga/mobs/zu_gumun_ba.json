@@ -1,0 +1,17 @@
+{
+	"name": "ズ・グムン・バ",
+	"icon": "kamenridercraft:kuuga_logo",
+	"category": "kamenridercraft:kuuga/mobs",
+	"sortnum": 0,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"entity": "kamenridercraft:zu_gumun_ba",
+			"text": "登場作品:$(li)仮面ライダークウガ (2000年TV放送)$(br)体力: 30"
+		},
+		{
+			"type": "patchouli:text",
+			"text": "出現場所: 平原、ヒマワリ平原、シラカバの森、吹きさらしの森$(br2)ドロップ品$(li)2-4 $(l:kuuga/items/kuuga_growing)クウガグローイングアマダム$(/l)$(li)1 $(l:kuuga/items/kuuga_growing)クウガグローイングアマダム$(/l) (20%)$(li)1 $(l:kuuga/items/amadam_stones#kuuga_mighty)クウガマイティーアマダム$(/l) (20%)$(li)1 $(l:kuuga/items/amadam_stones#kuuga_dragon)クウガドラゴンアマダム$(/l) (20%)$(li)1 $(l:kuuga/items/amadam_stones#kuuga_pegasus)クウガペガサスアマダム$(/l) (20%)$(li)1 $(l:kuuga/items/amadam_stones#kuuga_titan)クウガタイタンアマダム$(/l) (20%)"
+		}
+	]
+}

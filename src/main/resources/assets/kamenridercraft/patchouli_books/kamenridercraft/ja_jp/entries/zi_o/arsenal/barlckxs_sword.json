@@ -1,0 +1,16 @@
+{
+	"name": "バールクスの長剣",
+	"icon": "kamenridercraft:barlckxs_sword",
+	"category": "kamenridercraft:zi_o/arsenal",
+	"sortnum": 13,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)劇場版 仮面ライダージオウ Over Quartzer (2019年劇場公開)$(br2)$(l:zi_o/riders/barlckxs)仮面ライダーバールクス$(/l)の使用する武器として登場しました。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:zi_o/barlckxs_sword"
+		}
+	]
+}

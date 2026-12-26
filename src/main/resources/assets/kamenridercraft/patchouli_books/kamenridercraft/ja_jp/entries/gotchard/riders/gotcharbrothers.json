@@ -1,0 +1,386 @@
+{
+	"name": "ガッチャーブラザーズ",
+	"icon": "kamenridercraft:gotchardriver_brother",
+	"category": "kamenridercraft:gotchard/riders",
+	"sortnum": 2,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"anchor": "steamhopper",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:gotchardriver_brother\",components:{custom_data:{slot_tex1:\"kamenridercraft:hopper1_ride_chemy_card\"}},Count:1b},{id:\"kamenridercraft:gotchard_legs\",Count:1b},{id:\"kamenridercraft:gotchard_torso\",Count:1b},{id:\"kamenridercraft:gotchard_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "スチームホッパー",
+			"text": "$(l:gotchard/items/ride_chemy_cards#hopper1_ride_chemy_card)ホッパー1$(/l)と$(l:gotchard/items/ride_chemy_cards#steamliner_ride_chemy_card)スチームライナー$(/l)を所持した状態でどちらか片方を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "ガッチャーブラザーズ",
+			"text": "登場作品:$(li)仮面ライダーガッチャード (2023年TV放送)$(br2)$(l:gotchard/devices/gotchardriver_brother)ブラザーガッチャードライバー$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 II$(li)跳躍力上昇"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "appareskebow",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:gotchardriver_brother\",components:{custom_data:{slot_tex1:\"kamenridercraft:apparebushido_ride_chemy_card\"}},Count:1b},{id:\"kamenridercraft:gotchard_legs\",Count:1b},{id:\"kamenridercraft:gotchard_torso\",Count:1b},{id:\"kamenridercraft:gotchard_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "アッパレスケボー",
+			"text": "$(l:gotchard/items/ride_chemy_cards#skebows_ride_chemy_card)スケボーズ$(/l)と$(l:gotchard/items/ride_chemy_cards#apparebushido_ride_chemy_card)アッパレブシドー$(/l)を所持した状態でどちらか片方を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "ガッチャーブラザーズ",
+			"text": "登場作品:$(li)仮面ライダーガッチャード (2023年TV放送)$(br2)$(l:gotchard/devices/gotchardriver_brother)ブラザーガッチャードライバー$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)スラッシュ II$(li)攻撃力上昇 II (武器装備時)$(li)移動速度上昇 II$(li)跳躍力上昇"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "antwrestler",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:gotchardriver_brother\",components:{custom_data:{slot_tex1:\"kamenridercraft:antrooper_ride_chemy_card\"}},Count:1b},{id:\"kamenridercraft:gotchard_legs\",Count:1b},{id:\"kamenridercraft:gotchard_torso\",Count:1b},{id:\"kamenridercraft:gotchard_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "アントレスラー",
+			"text": "$(l:gotchard/items/ride_chemy_cards#antrooper_ride_chemy_card)アントルーパー$(/l)と$(l:gotchard/items/ride_chemy_cards#wrestler_g_ride_chemy_card)レスラーG$(/l)を所持した状態でどちらか片方を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "ガッチャーブラザーズ",
+			"text": "登場作品:$(li)仮面ライダーガッチャード (2023年TV放送)$(br2)$(l:gotchard/devices/gotchardriver_brother)ブラザーガッチャードライバー$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)パンチ$(li)攻撃力上昇 IV (素手状態のみ)$(li)跳躍力上昇"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "needlehawk",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:gotchardriver_brother\",components:{custom_data:{slot_tex1:\"kamenridercraft:hawkstar_ride_chemy_card\"}},Count:1b},{id:\"kamenridercraft:gotchard_legs\",Count:1b},{id:\"kamenridercraft:gotchard_torso\",Count:1b},{id:\"kamenridercraft:gotchard_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ニードルホーク",
+			"text": "$(l:gotchard/items/ride_chemy_cards#hawkstar_ride_chemy_card)ホークスター$(/l)と$(l:gotchard/items/ride_chemy_cards#saboneedle_ride_chemy_card)サボニードル$(/l)を所持した状態でどちらか片方を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "ガッチャーブラザーズ",
+			"text": "登場作品:$(li)仮面ライダーガッチャード (2023年TV放送)$(br2)$(l:gotchard/devices/gotchardriver_brother)ブラザーガッチャードライバー$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)暗視 II$(li)跳躍力上昇$(li)飛行 II"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "goldmechanichor",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:gotchardriver_brother\",components:{custom_data:{slot_tex1:\"kamenridercraft:golddash_ride_chemy_card\"}},Count:1b},{id:\"kamenridercraft:gotchard_legs\",Count:1b},{id:\"kamenridercraft:gotchard_torso\",Count:1b},{id:\"kamenridercraft:gotchard_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ゴルドメカニッカー",
+			"text": "$(l:gotchard/items/ride_chemy_cards#golddash_ride_chemy_card)ゴルドダッシュ$(/l)と$(l:gotchard/items/ride_chemy_cards#mechanichani_ride_chemy_card)メカニッカニ$(/l)を所持した状態でどちらか片方を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "ガッチャーブラザーズ",
+			"text": "登場作品:$(li)仮面ライダーガッチャード (2023年TV放送)$(br2)$(l:gotchard/devices/gotchardriver_brother)ブラザーガッチャードライバー$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇$(li)耐性 IV$(li)攻撃力上昇"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "lightningjungle",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:gotchardriver_brother\",components:{custom_data:{slot_tex1:\"kamenridercraft:raidenji_ride_chemy_card\"}},Count:1b},{id:\"kamenridercraft:gotchard_legs\",Count:1b},{id:\"kamenridercraft:gotchard_torso\",Count:1b},{id:\"kamenridercraft:gotchard_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ライトニングジャングル",
+			"text": "$(l:gotchard/items/ride_chemy_cards#raidenji_ride_chemy_card)ライデンジ$(/l)と$(l:gotchard/items/ride_chemy_cards#junglejan_ride_chemy_card)ジャングルジャン$(/l)を所持した状態でどちらか片方を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "ガッチャーブラザーズ",
+			"text": "登場作品:$(li)仮面ライダーガッチャード (2023年TV放送)$(br2)$(l:gotchard/devices/gotchardriver_brother)ブラザーガッチャードライバー$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)暗視 II"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "venommariner",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:gotchardriver_brother\",components:{custom_data:{slot_tex1:\"kamenridercraft:deepmariner_ride_chemy_card\"}},Count:1b},{id:\"kamenridercraft:gotchard_legs\",Count:1b},{id:\"kamenridercraft:gotchard_torso\",Count:1b},{id:\"kamenridercraft:gotchard_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ヴェノムマリナー",
+			"text": "$(l:gotchard/items/ride_chemy_cards#deepmariner_ride_chemy_card)ディープマリナー$(/l)と$(l:gotchard/items/ride_chemy_cards#venomdake_ride_chemy_card)ヴェノムダケ$(/l)を所持した状態でどちらか片方を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "ガッチャーブラザーズ",
+			"text": "登場作品:$(li)仮面ライダーガッチャード (2023年TV放送)$(br2)$(l:gotchard/devices/gotchardriver_brother)ブラザーガッチャードライバー$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)アンチ毒 II$(li)水中呼吸 II"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "burninggorilla",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:gotchardriver_brother\",components:{custom_data:{slot_tex1:\"kamenridercraft:gorillasensei_ride_chemy_card\"}},Count:1b},{id:\"kamenridercraft:gotchard_legs\",Count:1b},{id:\"kamenridercraft:gotchard_torso\",Count:1b},{id:\"kamenridercraft:gotchard_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "バーニングゴリラ",
+			"text": "$(l:gotchard/items/ride_chemy_cards#gorillasensei_ride_chemy_card)ゴリラセンセイ$(/l)と$(l:gotchard/items/ride_chemy_cards#burningnero_ride_chemy_card)バーニングネロ$(/l)を所持した状態でどちらか片方を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "ガッチャーブラザーズ",
+			"text": "$(l:gotchard/devices/gotchardriver_brother)ブラザーガッチャードライバー$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)パンチ$(li)攻撃力上昇 IV (素手状態のみ)$(li)攻撃力上昇 (武器装備時)$(li)ファイアパンチ$(li)跳躍力上昇"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "dokkirishovel",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:gotchardriver_brother\",components:{custom_data:{slot_tex1:\"kamenridercraft:dokkirimajin_ride_chemy_card\"}},Count:1b},{id:\"kamenridercraft:gotchard_legs\",Count:1b},{id:\"kamenridercraft:gotchard_torso\",Count:1b},{id:\"kamenridercraft:gotchard_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ドッキリショベル",
+			"text": "$(l:gotchard/items/ride_chemy_cards#dokkirimajin_ride_chemy_card)ドッキリマジーン$(/l)と$(l:gotchard/items/ride_chemy_cards#gutsshovel_ride_chemy_card)ガッツショベル$(/l)を所持した状態でどちらか片方を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "ガッチャーブラザーズ",
+			"text": "$(l:gotchard/devices/gotchardriver_brother)ブラザーガッチャードライバー$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)パンチ$(li)攻撃力上昇 IV (素手状態のみ)$(li)採掘速度上昇 II"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "hiikesurose",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:gotchardriver_brother\",components:{custom_data:{slot_tex1:\"kamenridercraft:hiikescue_ride_chemy_card\"}},Count:1b},{id:\"kamenridercraft:gotchard_legs\",Count:1b},{id:\"kamenridercraft:gotchard_torso\",Count:1b},{id:\"kamenridercraft:gotchard_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ヒーケスローズ",
+			"text": "$(l:gotchard/items/ride_chemy_cards#hiikescue_ride_chemy_card)ヒーケスキュー$(/l)と$(l:gotchard/items/ride_chemy_cards#flayrose_ride_chemy_card)フレイローズ$(/l)を所持した状態でどちらか片方を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "ガッチャーブラザーズ",
+			"text": "$(l:gotchard/devices/gotchardriver_brother)ブラザーガッチャードライバー$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)ミラー II$(li)跳躍力上昇$(li)火炎耐性 II"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "odorimantis",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:gotchardriver_brother\",components:{custom_data:{slot_tex1:\"kamenridercraft:kamantis_ride_chemy_card\"}},Count:1b},{id:\"kamenridercraft:gotchard_legs\",Count:1b},{id:\"kamenridercraft:gotchard_torso\",Count:1b},{id:\"kamenridercraft:gotchard_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "オドリマンティス",
+			"text": "$(l:gotchard/items/ride_chemy_cards#kamantis_ride_chemy_card)カマンティス$(/l)と$(l:gotchard/items/ride_chemy_cards#odorippa_ride_chemy_card)オドリッパ$(/l)を所持した状態でどちらか片方を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "ガッチャーブラザーズ",
+			"text": "$(l:gotchard/devices/gotchardriver_brother)ブラザーガッチャードライバー$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 II$(li)採掘速度上昇 II$(li)跳躍力上昇 II$(li)飛行"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "energymaru",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:gotchardriver_brother\",components:{custom_data:{slot_tex1:\"kamenridercraft:sasukemaru_ride_chemy_card\"}},Count:1b},{id:\"kamenridercraft:gotchard_legs\",Count:1b},{id:\"kamenridercraft:gotchard_torso\",Count:1b},{id:\"kamenridercraft:gotchard_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "エナジーマル",
+			"text": "$(l:gotchard/items/ride_chemy_cards#sasukemaru_ride_chemy_card)サスケマル$(/l)と$(l:gotchard/items/ride_chemy_cards#energyl_ride_chemy_card)エナジール$(/l)を所持した状態でどちらか片方を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "ガッチャーブラザーズ",
+			"text": "$(l:gotchard/devices/gotchardriver_brother)ブラザーガッチャードライバー$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 IV$(li)ステルス$(li)攻撃力上昇 II"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "madpirates",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:gotchardriver_brother\",components:{custom_data:{slot_tex1:\"kamenridercraft:pilets_ride_chemy_card\"}},Count:1b},{id:\"kamenridercraft:gotchard_legs\",Count:1b},{id:\"kamenridercraft:gotchard_torso\",Count:1b},{id:\"kamenridercraft:gotchard_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "マッドパイレーツ",
+			"text": "$(l:gotchard/items/ride_chemy_cards#pilets_ride_chemy_card)パイレッツ$(/l)と$(l:gotchard/items/ride_chemy_cards#madwheel_ride_chemy_card)マッドウィール$(/l)を所持した状態でどちらか片方を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "ガッチャーブラザーズ",
+			"text": "$(l:gotchard/devices/gotchardriver_brother)ブラザーガッチャードライバー$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)キャノン II$(li)移動速度上昇 IV"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "bulletchoucho",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:gotchardriver_brother\",components:{custom_data:{slot_tex1:\"kamenridercraft:gengenchoucho_ride_chemy_card\"}},Count:1b},{id:\"kamenridercraft:gotchard_legs\",Count:1b},{id:\"kamenridercraft:gotchard_torso\",Count:1b},{id:\"kamenridercraft:gotchard_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "バレットチョウチョ",
+			"text": "$(l:gotchard/items/ride_chemy_cards#gengenchoucho_ride_chemy_card)ゲンゲンチョウチョ$(/l)と$(l:gotchard/items/ride_chemy_cards#bulletbaang_ride_chemy_card)バレットバーン$(/l)を所持した状態でどちらか片方を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "ガッチャーブラザーズ",
+			"text": "$(l:gotchard/devices/gotchardriver_brother)ブラザーガッチャードライバー$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)ガトリング$(li)暗視"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "smahotaru",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:gotchardriver_brother\",components:{custom_data:{slot_tex1:\"kamenridercraft:pikahotaru_ride_chemy_card\"}},Count:1b},{id:\"kamenridercraft:gotchard_legs\",Count:1b},{id:\"kamenridercraft:gotchard_torso\",Count:1b},{id:\"kamenridercraft:gotchard_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "スマホタル",
+			"text": "$(l:gotchard/items/ride_chemy_cards#pikahotaru_ride_chemy_card)ピカホタル$(/l)と$(l:gotchard/items/ride_chemy_cards#smaphone_ride_chemy_card)スマホーン$(/l)を所持した状態でどちらか片方を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "ガッチャーブラザーズ",
+			"text": "$(l:gotchard/devices/gotchardriver_brother)ブラザーガッチャードライバー$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)暗視"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "cross_ufo_x",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:gotchardriver_brother\",components:{custom_data:{slot_tex1:\"kamenridercraft:ufo_x_ride_chemy_card\"}},Count:1b},{id:\"kamenridercraft:gotchard_legs\",Count:1b},{id:\"kamenridercraft:gotchard_torso\",Count:1b},{id:\"kamenridercraft:gotchard_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+            "name": "スーパークロスユーフォーエックス",
+			"text": "$(l:gotchard/items/ride_chemy_cards#ufo_x_ride_chemy_card)ユーフォーエックス$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "ガッチャーブラザーズ",
+			"text": "登場作品:$(li)仮面ライダーガッチャード (2023年TV放送)$(br2)$(l:gotchard/devices/gotchardriver_brother)ブラザーガッチャードライバー$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 II$(li)暗視$(li)跳躍力上昇$(li)攻撃力上昇$(li)飛行"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "cross_x_rex",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:gotchardriver_brother\",components:{custom_data:{slot_tex1:\"kamenridercraft:x_rex_ride_chemy_card\"}},Count:1b},{id:\"kamenridercraft:gotchard_legs\",Count:1b},{id:\"kamenridercraft:gotchard_torso\",Count:1b},{id:\"kamenridercraft:gotchard_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+            "name": "スーパークロスエックスレックス",
+			"text": "$(l:gotchard/items/ride_chemy_cards#x_rex_ride_chemy_card)エックスレックス$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "ガッチャーブラザーズ",
+			"text": "$(l:gotchard/devices/gotchardriver_brother)ブラザーガッチャードライバー$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 III$(li)跳躍力上昇$(li)攻撃力上昇"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "platina",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:gotchardriver_brother\",components:{custom_data:{slot_tex1:\"kamenridercraft:crosshopper_ride_chemy_card\"}},Count:1b},{id:\"kamenridercraft:gotchard_legs\",Count:1b},{id:\"kamenridercraft:gotchard_torso\",Count:1b},{id:\"kamenridercraft:gotchard_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "プラチナガッチャーブラザーズ",
+			"text": "$(l:gotchard/items/ride_chemy_cards#crosshopper_ride_chemy_card)クロスホッパー$(/l)と$(l:gotchard/items/ride_chemy_cards#tenliner_ride_chemy_card)テンライナー$(/l)を所持した状態でどちらか片方を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "ガッチャーブラザーズ",
+			"text": "登場作品:$(li)仮面ライダーガッチャード (2023年TV放送)$(br2)$(l:gotchard/devices/gotchardriver_brother)ブラザーガッチャードライバー$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)パンチ VII$(li)攻撃力上昇 X (素手状態のみ)$(li)攻撃力上昇 IV (武器装備時)$(li)移動速度上昇 VI$(li)耐性 IV$(li)暗視$(li)跳躍力上昇 VI$(li)火炎耐性"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "marsphoenix",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:gotchardriver_brother\",components:{custom_data:{slot_tex1:\"kamenridercraft:firemars_ride_chemy_card\"}},Count:1b},{id:\"kamenridercraft:gotchard_legs\",Count:1b},{id:\"kamenridercraft:gotchard_torso\",Count:1b},{id:\"kamenridercraft:gotchard_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "マーズフェニックス",
+			"text": "$(l:gotchard/items/ride_chemy_cards#firemars_ride_chemy_card)ファイアマルス$(/l)と$(l:gotchard/items/ride_chemy_cards#inphoenix_ride_chemy_card)インフェニックス$(/l)を所持した状態でどちらか片方を使用することで変身可能。(てれびくんverも同様に使用できます)"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "ガッチャーブラザーズ",
+			"text": "$(l:gotchard/devices/gotchardriver_brother)ブラザーガッチャードライバー$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇$(li)ファイアパンチ$(li)跳躍力上昇 II$(li)攻撃力上昇 II"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "exceed_mighty",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:gotchardriver_brother\",components:{custom_data:{slot_tex1:\"kamenridercraft:kuuga_ride_chemy_card_gotchard\"}},Count:1b},{id:\"kamenridercraft:gotchard_legs\",Count:1b},{id:\"kamenridercraft:gotchard_torso\",Count:1b},{id:\"kamenridercraft:gotchard_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "エクシードマイティ",
+			"text": "$(l:gotchard/items/ride_chemy_cards#kuuga_ride_chemy_card)仮面ライダークウガ$(/l)と$(l:gotchard/items/ride_chemy_cards#faiz_ride_chemy_card)仮面ライダーファイズ$(/l)を所持した状態でどちらか片方を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "ガッチャーブラザーズ",
+			"text": "$(l:gotchard/devices/gotchardriver_brother)ブラザーガッチャードライバー$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)パンチ III$(li)攻撃力上昇 VI (素手状態のみ)$(li)攻撃力上昇 III (武器装備時)$(li)耐性$(li)暗視"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "cyclone_tatoba",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:gotchardriver_brother\",components:{custom_data:{slot_tex1:\"kamenridercraft:w_ride_chemy_card_gotchard\"}},Count:1b},{id:\"kamenridercraft:gotchard_legs\",Count:1b},{id:\"kamenridercraft:gotchard_torso\",Count:1b},{id:\"kamenridercraft:gotchard_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "サイクロンタトバ",
+			"text": "$(l:gotchard/items/ride_chemy_cards#w_ride_chemy_card)仮面ライダーW$(/l)と$(l:gotchard/items/ride_chemy_cards#ooo_ride_chemy_card)仮面ライダーオーズ$(/l)を所持した状態でどちらか片方を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "ガッチャーブラザーズ",
+			"text": "$(l:gotchard/devices/gotchardriver_brother)ブラザーガッチャードライバー$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)パンチ$(li)攻撃力上昇 IV (素手状態のみ)$(li)攻撃力上昇 II (武器装備時)$(li)移動速度上昇 II$(li)暗視 II$(li)採掘速度上昇 II$(li)跳躍力上昇 III"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "fullfull_rocket",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:gotchardriver_brother\",components:{custom_data:{slot_tex1:\"kamenridercraft:fourze_ride_chemy_card_gotchard\"}},Count:1b},{id:\"kamenridercraft:gotchard_legs\",Count:1b},{id:\"kamenridercraft:gotchard_torso\",Count:1b},{id:\"kamenridercraft:gotchard_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "フルフルロケット",
+			"text": "$(l:gotchard/items/ride_chemy_cards#fourze_ride_chemy_card)仮面ライダーフォーゼ$(/l)と$(l:gotchard/items/ride_chemy_cards#build_ride_chemy_card)仮面ライダービルド$(/l)を所持した状態でどちらか片方を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "ガッチャーブラザーズ",
+			"text": "$(l:gotchard/devices/gotchardriver_brother)ブラザーガッチャードライバー$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇$(li)耐性$(li)跳躍力上昇 III$(li)攻撃力上昇"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "spiclewhale",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:gotchardriver_brother\",components:{custom_data:{slot_tex1:\"kamenridercraft:spicle_ride_chemy_card\"}},Count:1b},{id:\"kamenridercraft:gotchard_legs\",Count:1b},{id:\"kamenridercraft:gotchard_torso\",Count:1b},{id:\"kamenridercraft:gotchard_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "スパイクルホエール",
+			"text": "$(l:gotchard/items/ride_chemy_cards#spicle_ride_chemy_card)スパイクル$(/l)と$(l:gotchard/items/ride_chemy_cards#ganvhale_ride_chemy_card)ギャンボエール$(/l)を所持した状態でどちらか片方を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "ガッチャーブラザーズ",
+			"text": "$(l:gotchard/devices/gotchardriver_brother)ブラザーガッチャードライバー$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 IV$(li)攻撃力上昇 IV$(li)耐性 IV$(li)水中呼吸 IV"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "batkingrobo",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:gotchardriver_brother\",components:{custom_data:{slot_tex1:\"kamenridercraft:yamibat_ride_chemy_card\"}},Count:1b},{id:\"kamenridercraft:gotchard_legs\",Count:1b},{id:\"kamenridercraft:gotchard_torso\",Count:1b},{id:\"kamenridercraft:gotchard_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "バットキングロボ",
+			"text": "$(l:gotchard/items/ride_chemy_cards#yamibat_ride_chemy_card)ヤミバット$(/l)と$(l:gotchard/items/ride_chemy_cards#renkingrobo_ride_chemy_card)レンキングロボ$(/l)を所持した状態でどちらか片方を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "ガッチャーブラザーズ",
+			"text": "$(l:gotchard/devices/gotchardriver_brother)ブラザーガッチャードライバー$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)キャノン$(li)移動速度低下$(li)耐性 IV$(li)攻撃力上昇 V$(li)飛行"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "stagmirror",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:gotchardriver_brother\",components:{custom_data:{slot_tex1:\"kamenridercraft:stagvine_ride_chemy_card\"}},Count:1b},{id:\"kamenridercraft:gotchard_legs\",Count:1b},{id:\"kamenridercraft:gotchard_torso\",Count:1b},{id:\"kamenridercraft:gotchard_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "スタッグミラー",
+			"text": "$(l:gotchard/items/ride_chemy_cards#stagvine_ride_chemy_card)スタッグバイン$(/l)と$(l:gotchard/items/ride_chemy_cards#mitemirror_ride_chemy_card)ミテミラー$(/l)を所持した状態でどちらか片方を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "ガッチャーブラザーズ",
+			"text": "$(l:gotchard/devices/gotchardriver_brother)ブラザーガッチャードライバー$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)ミラー$(li)採掘速度上昇 III$(li)跳躍力上昇 III"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "greatsasorry",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:gotchardriver_brother\",components:{custom_data:{slot_tex1:\"kamenridercraft:greatonbo_ride_chemy_card\"}},Count:1b},{id:\"kamenridercraft:gotchard_legs\",Count:1b},{id:\"kamenridercraft:gotchard_torso\",Count:1b},{id:\"kamenridercraft:gotchard_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "グレイトサソーリー",
+			"text": "$(l:gotchard/items/ride_chemy_cards#greatonbo_ride_chemy_card)グレイトンボ$(/l)と$(l:gotchard/items/ride_chemy_cards#bussasorry_ride_chemy_card)ブッサソーリー$(/l)を所持した状態でどちらか片方を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "ガッチャーブラザーズ",
+			"text": "$(l:gotchard/devices/gotchardriver_brother)ブラザーガッチャードライバー$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)ライダー毒手!$(li)アンチ毒$(li)暗視$(li)採掘速度上昇 III$(li)跳躍力上昇 III$(li)飛行"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "bunnyparka",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:gotchardriver_brother\",components:{custom_data:{slot_tex1:\"kamenridercraft:bountybunny_ride_chemy_card\"}},Count:1b},{id:\"kamenridercraft:gotchard_legs\",Count:1b},{id:\"kamenridercraft:gotchard_torso\",Count:1b},{id:\"kamenridercraft:gotchard_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "バニーパーカー",
+			"text": "$(l:gotchard/items/ride_chemy_cards#bountybunny_ride_chemy_card)バウンティバニー$(/l)と$(l:gotchard/items/ride_chemy_cards#panpakaparka_ride_chemy_card)パンパカパーカー$(/l)を所持した状態でどちらか片方を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "ガッチャーブラザーズ",
+			"text": "$(l:gotchard/devices/gotchardriver_brother)ブラザーガッチャードライバー$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)ゴースト$(li)跳躍力上昇 IV"
+		}
+	]
+}

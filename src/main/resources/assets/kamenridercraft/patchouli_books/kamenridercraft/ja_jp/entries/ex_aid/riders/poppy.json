@@ -1,0 +1,36 @@
+{
+	"name": "仮面ライダーポッピー",
+	"icon": "kamenridercraft:gashacon_bugvisor_ii_poppy",
+	"category": "kamenridercraft:ex_aid/riders",
+	"sortnum": 12,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"anchor": "toki_meki_crisis",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:gashacon_bugvisor_ii_poppy\",components:{custom_data:{slot_tex1:\"kamenridercraft:toki_meki_crisis_gashat\"}},Count:1b},{id:\"kamenridercraft:ex_aidlegs\",Count:1b},{id:\"kamenridercraft:ex_aidtroso\",Count:1b},{id:\"kamenridercraft:ex_aidhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ときめきクライシスゲーマーレベルX",
+			"text": "$(l:ex_aid/items/rider_gashats#toki_meki_crisis_gashat)ときめきクライシスガシャット$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーポッピー",
+			"text": "登場作品:$(li)仮面ライダーエグゼイド (2016年TV放送)$(br2)$(l:ex_aid/devices/gashacon_bugvisor_ii#gashacon_bugvisor_ii_poppy)ガシャコンバグヴァイザーII(ポッピー)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 II$(li)耐性 II$(li)採掘速度上昇 II$(li)跳躍力上昇 III$(li)攻撃力上昇 II"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "toki_meki_crisis_red",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:gashacon_bugvisor_ii_poppy\",components:{custom_data:{slot_tex1:\"kamenridercraft:toki_meki_crisis_gashat_red_eyes\"}},Count:1b},{id:\"kamenridercraft:ex_aidlegs\",Count:1b},{id:\"kamenridercraft:ex_aidtroso\",Count:1b},{id:\"kamenridercraft:ex_aidhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ときめきクライシスゲーマーレベルX(悪玉)",
+			"text": "$(l:ex_aid/items/rider_gashats#toki_meki_crisis_gashat)ときめきクライシスガシャット$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーポッピー",
+			"text": "登場作品:$(li)仮面ライダーエグゼイド (2016年TV放送)$(br2)$(l:ex_aid/devices/gashacon_bugvisor_ii#gashacon_bugvisor_ii_poppy)ガシャコンバグヴァイザーII(ポッピー)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)耐性 III$(li)跳躍力上昇 III$(li)攻撃力上昇 IV"
+		}
+	]
+}

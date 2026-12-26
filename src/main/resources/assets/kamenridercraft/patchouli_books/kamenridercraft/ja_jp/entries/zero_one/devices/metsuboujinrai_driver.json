@@ -1,0 +1,16 @@
+{
+	"name": "滅亡迅雷ドライバー",
+	"icon": "kamenridercraft:metsuboujinrai_driver",
+	"category": "kamenridercraft:zero_one/devices",
+	"sortnum": 7,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)ゼロワン Others 仮面ライダー滅亡迅雷 (2021年Vシネマ発売)$(br2)$(l:zero_one/devices/armor)ゼロワン装備一式$(/l)と共に装備すると$(l:zero_one/riders/metsuboujinrai)仮面ライダー滅亡迅雷$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:zero_one/metsuboujinrai_driver"
+		}
+	]
+}

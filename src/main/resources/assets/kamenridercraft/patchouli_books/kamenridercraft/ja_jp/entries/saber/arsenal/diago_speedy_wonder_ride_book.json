@@ -1,0 +1,18 @@
+{
+  "name": "ディアゴスピーディー(ワンダーライドブック)",
+  "icon": "kamenridercraft:diago_speedy_wonder_ride_book",
+  "category": "kamenridercraft:saber/arsenal",
+  "sortnum": 99,
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "kamenridercraft:saber/diago_speedy_wonder_ride_book",
+      "text": "登場作品:$(li)仮面ライダーセイバー (2020年TV放送)$(br2)ブロックに対して使用するとディアゴスピーディーを召喚出来ます。"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "kamenridercraft:diagospeedy",
+      "text": "$(l:saber/riders/saber)仮面ライダーセイバー$(/l)の使用する武器として登場しました。"
+    }
+  ]
+}

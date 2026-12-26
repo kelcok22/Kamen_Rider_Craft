@@ -1,0 +1,84 @@
+{
+	"name": "眼魔眼魂",
+	"icon": "kamenridercraft:royalty_gamma_eyecon",
+	"category": "kamenridercraft:ghost/items",
+	"sortnum": 2,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"anchor": "royalty_gamma_eyecon",
+			"text": "登場作品:$(li)仮面ライダーゴースト (2015年TV放送)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:royalty_gamma_eyecon",
+			"text": "ドロップするmob:$(li)$(l:ghost/mobs/igor)イゴール$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "transform_gamma_eyecon",
+			"title": "眼魔眼魂(眼魔スペリオル変身用)",
+			"text": "登場作品:$(li)仮面ライダーゴースト (2015年TV放送)$(br2)$(l:ghost/devices/proto_mega_ulorder#proto_mega_ulorder_gamma_superior)プロトメガウルオウダー(眼魔スペリオル)$(/l)装備時に使用すると$(l:ghost/riders/gamma_superior#perfect)パーフェクト$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:transform_gamma_eyecon",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:ghost/mobs/igor)イゴール$(/l)"
+		},
+      {
+        "type": "patchouli:text",
+        "anchor": "transform_gamma_eyecon_camille",
+        "title": "眼魔眼魂(眼魔スペリオル変身用)(カミーユ)",
+        "text": "登場作品:$(li)仮面ライダースペクター×ブレイズ (2022年配信開始)$(br2)$(l:ghost/devices/proto_mega_ulorder#proto_mega_ulorder_gamma_superior)プロトメガウルオウダー(眼魔スペリオル)$(/l)装備時に使用すると$(l:ghost/riders/gamma_superior#perfect_camille)パーフェクト(カミーユ)$(/l)に変身できます。"
+      },
+      {
+        "type": "patchouli:spotlight",
+        "link_recipe": true,
+        "item": "kamenridercraft:transform_gamma_eyecon_camille",
+        "title": " ",
+        "text": "サバイバルでの入手は現時点で不可能です。"
+      },
+		{
+			"type": "patchouli:text",
+			"anchor": "knife_gamma_eyecon",
+			"title": "眼魔眼魂(ナイフ)",
+			"text": "登場作品:$(li)仮面ライダーゴースト (2015年TV放送)$(br2)$(l:ghost/devices/proto_mega_ulorder#proto_mega_ulorder_gamma_superior)プロトメガウルオウダー(眼魔スペリオル)$(/l)装備時に使用すると$(l:ghost/riders/gamma_superior#knife)ナイフ$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:knife_gamma_eyecon",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:ghost/mobs/igor)イゴール$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "yurusen_gamma_eyecon",
+			"title": "眼魔眼魂(ユルセン)",
+			"text": "登場作品:$(li)仮面ライダーゴースト (2015年TV放送)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:yurusen_gamma_eyecon",
+			"title": " ",
+			"text": "$(l:misc/items/gashapon_capsules)ガシャポンカプセル$(/l)を開封することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "sister_gamma_eyecon",
+			"title": "眼魔眼魂(妹)",
+			"text": "登場作品:$(li)仮面ライダーゴースト (2015年TV放送)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:sister_gamma_eyecon",
+			"title": " ",
+			"text": "$(l:misc/items/gashapon_capsules)ガシャポンカプセル$(/l)を開封することで入手可能。"
+		}
+	]
+}

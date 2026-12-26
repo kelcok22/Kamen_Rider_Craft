@@ -1,0 +1,21 @@
+{
+	"name": "仮面ライダーG3",
+	"icon": "kamenridercraft:g3",
+	"category": "kamenridercraft:agito/riders",
+	"sortnum": 1,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:g3_belt\",Count:1b},{id:\"kamenridercraft:agitolegs\",Count:1b},{id:\"kamenridercraft:agitotroso\",Count:1b},{id:\"kamenridercraft:agitohead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": " ",
+			"text": ""
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーG3",
+			"text": "登場作品:$(li)仮面ライダーアギト (2001年TV放送)$(br2)$(l:agito/devices/g_buckle#g3_belt)Gバックル(G3)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇$(li)攻撃力上昇"
+		}
+	]
+}

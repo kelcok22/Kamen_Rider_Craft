@@ -1,0 +1,7 @@
+{
+	"parent": "kamenridercraft:gaim/main",
+    "name": "構造物",
+    "description": "仮面ライダー鎧武に関連するすべての構造物の一覧です。",
+    "icon": "kamenridercraft:helheim_plant_2",
+    "sortnum": 6
+}

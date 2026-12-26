@@ -1,0 +1,24 @@
+{
+	"name": "ゴライダー装備一式",
+	"icon": "kamenridercraft:akariderhead",
+	"category": "kamenridercraft:gorider/devices",
+	"sortnum": 0,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "ゴライダー系ライダーのベルトと共に装備することで、該当する擬似ライダーに変身することができます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:gorider/akariderhead"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:gorider/akaridertroso"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:gorider/akariderlegs"
+		}
+	]
+}

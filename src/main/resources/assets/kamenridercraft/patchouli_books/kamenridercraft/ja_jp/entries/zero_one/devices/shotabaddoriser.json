@@ -1,0 +1,43 @@
+{
+	"name": "ショットアバドライザー",
+	"icon": "kamenridercraft:shot_abaddo_riser",
+	"category": "kamenridercraft:zero_one/devices",
+	"sortnum": 12,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"anchor": "shot_abaddo_riser",
+			"text": "登場作品:$(li)劇場版 仮面ライダーゼロワン REAL×TIME (2020年劇場公開)$(br2)$(l:zero_one/devices/armor)ゼロワン装備一式$(/l)と共に装備すると$(l:zero_one/riders/abaddon#shotabaddoriser)仮面ライダーアバドン$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:zero_one/shot_abaddo_riser",
+          "text": "ドロップするmob:$(li)$(l:zero_one/mobs/abaddon)仮面ライダーアバドン$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "shot_abaddo_riser_g",
+			"title": "ショットアバドライザー (アバドンムーア)",
+			"text": "登場作品:$(li)劇場版 仮面ライダーゼロワン REAL×TIME (2020年劇場公開)$(br2)$(l:zero_one/devices/armor)ゼロワン装備一式$(/l)と共に装備すると$(l:zero_one/riders/abaddon#mua)仮面ライダーアバドンムーア$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:zero_one/shot_abaddo_riser_g",
+          "text": "ドロップするmob:$(li)$(l:zero_one/mobs/abaddon_commander)仮面ライダーアバドン(指揮官仕様)$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "shot_abaddo_riser_b",
+			"title": "ショットアバドライザー (アバドンルーゴ)",
+			"text": "登場作品:$(li)劇場版 仮面ライダーゼロワン REAL×TIME (2020年劇場公開)$(br2)$(l:zero_one/devices/armor)ゼロワン装備一式$(/l)と共に装備すると$(l:zero_one/riders/abaddon#lugo)仮面ライダーアバドンルーゴ$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:zero_one/shot_abaddo_riser_b",
+          "text": "ドロップするmob:$(li)$(l:zero_one/mobs/abaddon_commander)仮面ライダーアバドン(指揮官仕様)$(/l)"
+		}
+	]
+}

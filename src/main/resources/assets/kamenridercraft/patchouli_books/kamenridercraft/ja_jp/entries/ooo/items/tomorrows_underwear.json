@@ -1,0 +1,19 @@
+{
+	"name": "明日のパンツ",
+	"icon": "kamenridercraft:tomorrows_underwear",
+	"category": "kamenridercraft:ooo/items",
+	"sortnum": 13,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダーオーズ (2010年TV放送)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:tomorrows_underwear",
+			"title": " ",
+			"text": "$(l:misc/items/gashapon_capsules)ガシャポンカプセル$(/l)を開封することで入手可能。"
+		}
+	]
+}

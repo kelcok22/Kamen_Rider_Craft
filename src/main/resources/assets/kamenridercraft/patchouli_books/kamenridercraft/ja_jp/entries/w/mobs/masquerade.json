@@ -1,0 +1,17 @@
+{
+	"name": "マスカレイド・ドーパント",
+	"icon": "kamenridercraft:w_logo",
+	"category": "kamenridercraft:w/mobs",
+	"sortnum": 0,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"entity": "kamenridercraft:masquerade",
+			"text": "登場作品:$(li)仮面ライダーW (2009年TV放送)$(br)体力: 30"
+		},
+		{
+			"type": "patchouli:text",
+			"text": "出現場所: 平原、ヒマワリ平原、シラカバの森、暗い森、$(l:misc/city/centers#fuuto_tower)風都タワー$(/l)周辺$(br2)ドロップ品$(li)2-4 $(l:w/items/gaiamemory)ガイアメモリ破片$(/l)$(li)1 $(l:w/items/gaia_memories#cyclone_memory)サイクロンメモリ$(/l) (45%)$(li)1 $(l:w/items/gaia_memories#joker_memory)ジョーカーメモリ$(/l) (45%)$(li)1 $(l:w/items/dopant_memories#masquerade_memory)マスカレイドメモリ$(/l) (10%)$(li)1 $(l:misc/blocks/boss_blocks#taboo_boss_block)タブー・ドーパントボスブロック$(/l) (20%)$(br2)撃破時に出現$(li)$(l:w/mobs/nazca_dopant)ナスカ・ドーパント$(/l) (2.5%)$(li)$(l:w/mobs/claydoll_dopant)クレイドール・ドーパント$(/l) (2.5%)$(li)$(l:w/mobs/smilodon_dopant)スミドロン・ドーパント$(/l) (2.5%)$(li)$(l:w/mobs/weather_dopant)ウェザー・ドーパント$(/l) (2.5%)"
+		}
+	]
+}

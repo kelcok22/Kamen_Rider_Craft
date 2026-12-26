@@ -1,0 +1,16 @@
+{
+	"name": "ライダーケース",
+	"icon": "kamenridercraft:rider_case",
+	"category": "kamenridercraft:misc/items",
+	"sortnum": 6,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "他のシリーズ専用ケースの素材として使用されます。$(br2)ライダーへの変身に必要な装備一式と、アイテムを6スタックまで収納できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:misc/rider_case"
+		}
+	]
+}

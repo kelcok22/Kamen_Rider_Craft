@@ -1,0 +1,456 @@
+{
+	"name": "仮面ライダーゼロワン",
+	"icon": "kamenridercraft:hiden_zero_one_driver",
+	"category": "kamenridercraft:zero_one/riders",
+	"sortnum": 0,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"anchor": "rising_hopper",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:hiden_zero_one_driver\",components:{custom_data:{slot_tex1:\"kamenridercraft:rising_hopper_progrisekey\"}},Count:1b},{id:\"kamenridercraft:zero_onelegs\",Count:1b},{id:\"kamenridercraft:zero_onetroso\",Count:1b},{id:\"kamenridercraft:zero_onehead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ライジングホッパー",
+			"text": "$(l:zero_one/items/progrisekeys#rising_hopper_progrisekey)ライジングホッパープログライズキー$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーゼロワン",
+			"text": "登場作品:$(li)仮面ライダーゼロワン (2019年TV放送)$(br2)$(l:zero_one/devices/hiden_zero_one_driver#hiden_zero_one_driver)飛電ゼロワンドライバー(ゼロワン)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)跳躍力上昇 IV"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "shining_hopper",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:hiden_zero_one_driver\",components:{custom_data:{slot_tex1:\"kamenridercraft:shining_hopper_progrisekey\"}},Count:1b},{id:\"kamenridercraft:zero_onelegs\",Count:1b},{id:\"kamenridercraft:zero_onetroso\",Count:1b},{id:\"kamenridercraft:zero_onehead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "シャイニングホッパー",
+			"text": "$(l:zero_one/items/progrisekeys#shining_hopper_progrisekey)シャイニングホッパープログライズキー$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーゼロワン",
+			"text": "登場作品:$(li)仮面ライダーゼロワン (2019年TV放送)$(br2)$(l:zero_one/devices/hiden_zero_one_driver#hiden_zero_one_driver)飛電ゼロワンドライバー(ゼロワン)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 II$(li)耐性 II$(li)跳躍力上昇 VI$(li)攻撃力上昇 II"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "shining_assault_hopper",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:hiden_zero_one_driver\",components:{custom_data:{slot_tex1:\"kamenridercraft:shining_assault_hopper_progrisekey\"}},Count:1b},{id:\"kamenridercraft:zero_onelegs\",Count:1b},{id:\"kamenridercraft:zero_onetroso\",Count:1b},{id:\"kamenridercraft:zero_onehead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "シャイニングアサルトホッパー",
+			"text": "$(l:zero_one/items/progrisekeys#shining_assault_hopper_progrisekey)シャイニングアサルトホッパープログライズキー$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーゼロワン",
+			"text": "登場作品:$(li)仮面ライダーゼロワン (2019年TV放送)$(br2)$(l:zero_one/devices/hiden_zero_one_driver#hiden_zero_one_driver)飛電ゼロワンドライバー(ゼロワン)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 V$(li)耐性 II$(li)暗視$(li)採掘速度上昇$(li)跳躍力上昇 VII$(li)攻撃力上昇 III"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "metalcluster_hopper",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:hiden_zero_one_driver\",components:{custom_data:{slot_tex1:\"kamenridercraft:metalcluster_hopper_progrisekey\"}},Count:1b},{id:\"kamenridercraft:zero_onelegs\",Count:1b},{id:\"kamenridercraft:zero_onetroso\",Count:1b},{id:\"kamenridercraft:zero_onehead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "メタルクラスタホッパー",
+			"text": "$(l:zero_one/items/progrisekeys#metalcluster_hopper_progrisekey)メタルクラスタホッパープログライズキー$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーゼロワン",
+			"text": "登場作品:$(li)仮面ライダーゼロワン (2019年TV放送)$(br2)$(l:zero_one/devices/hiden_zero_one_driver#hiden_zero_one_driver)飛電ゼロワンドライバー(ゼロワン)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 V$(li)耐性 III$(li)暗視$(li)採掘速度上昇 III$(li)跳躍力上昇 VII$(li)攻撃力上昇 IV"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "realizing_hopper",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:hiden_zero_one_driver\",components:{custom_data:{slot_tex1:\"kamenridercraft:realize_rising_hopper_progrisekey\"}},Count:1b},{id:\"kamenridercraft:zero_onelegs\",Count:1b},{id:\"kamenridercraft:zero_onetroso\",Count:1b},{id:\"kamenridercraft:zero_onehead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "リアライジングホッパー",
+			"text": "$(l:zero_one/items/progrisekeys#realize_rising_hopper_progrisekey)ライジングホッパープログライズキー ゼロワンリアライズVer.$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーゼロワン",
+			"text": "登場作品:$(li)仮面ライダーゼロワン (2019年TV放送)$(br2)$(l:zero_one/devices/hiden_zero_one_driver#hiden_zero_one_driver)飛電ゼロワンドライバー(ゼロワン)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 V$(li)耐性 IV$(li)水中呼吸$(li)暗視$(li)採掘速度上昇 III$(li)跳躍力上昇 V$(li)火炎耐性$(li)攻撃力上昇 V"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "hellrising_hopper",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:hiden_zero_one_driver\",components:{custom_data:{slot_tex1:\"kamenridercraft:hellrise_progrisekey\"}},Count:1b},{id:\"kamenridercraft:zero_onelegs\",Count:1b},{id:\"kamenridercraft:zero_onetroso\",Count:1b},{id:\"kamenridercraft:zero_onehead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ヘルライジングホッパー",
+			"text": "$(l:zero_one/items/progrisekeys#hellrise_progrisekey)ヘルライズプログライズキー$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーゼロワン",
+			"text": "登場作品:$(li)劇場版 仮面ライダーゼロワン REAL×TIME (2020年劇場公開)$(br2)$(l:zero_one/devices/hiden_zero_one_driver#hiden_zero_one_driver)飛電ゼロワンドライバー(ゼロワン)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 V$(li)耐性 IV$(li)水中呼吸$(li)暗視$(li)再生能力 III$(li)採掘速度上昇 III$(li)跳躍力上昇 VI$(li)火炎耐性$(li)攻撃力上昇 V"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "red_rising_hopper",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:hiden_zero_one_driver\",components:{custom_data:{slot_tex1:\"kamenridercraft:red_rising_hopper_progrisekey\"}},Count:1b},{id:\"kamenridercraft:zero_onelegs\",Count:1b},{id:\"kamenridercraft:zero_onetroso\",Count:1b},{id:\"kamenridercraft:zero_onehead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "レッドライジングホッパー",
+			"text": "$(l:zero_one/items/progrisekeys#red_rising_hopper_progrisekey)レッドライジングホッパープログライズキー$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーゼロワン",
+			"text": "登場作品:$(li)DX飛電ゼロワンドライバー LIMITED RED (2020年玩具収録)$(br2)$(l:zero_one/devices/hiden_zero_one_driver#hiden_zero_one_driver)飛電ゼロワンドライバー(ゼロワン)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)跳躍力上昇 IV"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "biting_shark",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:hiden_zero_one_driver\",components:{custom_data:{slot_tex1:\"kamenridercraft:biting_shark_progrisekey\"}},Count:1b},{id:\"kamenridercraft:zero_onelegs\",Count:1b},{id:\"kamenridercraft:zero_onetroso\",Count:1b},{id:\"kamenridercraft:zero_onehead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "バイティングシャーク",
+			"text": "$(l:zero_one/items/progrisekeys#biting_shark_progrisekey)バイティングシャークプログライズキー$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーゼロワン",
+			"text": "登場作品:$(li)仮面ライダーゼロワン (2019年TV放送)$(br2)$(l:zero_one/devices/hiden_zero_one_driver#hiden_zero_one_driver)飛電ゼロワンドライバー(ゼロワン)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)イルカの好意$(li)水中呼吸"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "flying_falcon",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:hiden_zero_one_driver\",components:{custom_data:{slot_tex1:\"kamenridercraft:flying_falcon_progrisekey_zero_one\"}},Count:1b},{id:\"kamenridercraft:zero_onelegs\",Count:1b},{id:\"kamenridercraft:zero_onetroso\",Count:1b},{id:\"kamenridercraft:zero_onehead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "フライングファルコン",
+			"text": "$(l:zero_one/items/progrisekeys#flying_falcon_progrisekey)フライングファルコンプログライズキー$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーゼロワン",
+			"text": "登場作品:$(li)仮面ライダーゼロワン (2019年TV放送)$(br2)$(l:zero_one/devices/hiden_zero_one_driver#hiden_zero_one_driver)飛電ゼロワンドライバー(ゼロワン)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)飛行"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "flaming_tiger",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:hiden_zero_one_driver\",components:{custom_data:{slot_tex1:\"kamenridercraft:flaming_tiger_progrisekey\"}},Count:1b},{id:\"kamenridercraft:zero_onelegs\",Count:1b},{id:\"kamenridercraft:zero_onetroso\",Count:1b},{id:\"kamenridercraft:zero_onehead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "フレイミングタイガー",
+			"text": "$(l:zero_one/items/progrisekeys#flaming_tiger_progrisekey)フレイミングタイガープログライズキー$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーゼロワン",
+			"text": "登場作品:$(li)仮面ライダーゼロワン (2019年TV放送)$(br2)$(l:zero_one/devices/hiden_zero_one_driver#hiden_zero_one_driver)飛電ゼロワンドライバー(ゼロワン)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇$(li)採掘速度上昇$(li)火炎耐性"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "freezing_bear",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:hiden_zero_one_driver\",components:{custom_data:{slot_tex1:\"kamenridercraft:freezing_bear_progrisekey\"}},Count:1b},{id:\"kamenridercraft:zero_onelegs\",Count:1b},{id:\"kamenridercraft:zero_onetroso\",Count:1b},{id:\"kamenridercraft:zero_onehead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "フリージングベアー",
+			"text": "$(l:zero_one/items/progrisekeys#freezing_bear_progrisekey)フリージングベアープログライズキー$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーゼロワン",
+			"text": "登場作品:$(li)仮面ライダーゼロワン (2019年TV放送)$(br2)$(l:zero_one/devices/hiden_zero_one_driver#hiden_zero_one_driver)飛電ゼロワンドライバー(ゼロワン)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)耐性 II$(li)攻撃力上昇"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "breaking_mammoth",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:hiden_zero_one_driver\",components:{custom_data:{slot_tex1:\"kamenridercraft:breaking_mammoth_progrisekey\"}},Count:1b},{id:\"kamenridercraft:zero_onelegs\",Count:1b},{id:\"kamenridercraft:zero_onetroso\",Count:1b},{id:\"kamenridercraft:zero_onehead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ブレイキングマンモス",
+			"text": "$(l:zero_one/items/progrisekeys#breaking_mammoth_progrisekey)ブレイキングマンモスプログライズキー$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーゼロワン",
+			"text": "登場作品:$(li)仮面ライダーゼロワン (2019年TV放送)$(br2)$(l:zero_one/devices/hiden_zero_one_driver#hiden_zero_one_driver)飛電ゼロワンドライバー(ゼロワン)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)ジャイアント III$(li)耐性 III$(li)攻撃力上昇 III"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "hopping_kangaroo",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:hiden_zero_one_driver\",components:{custom_data:{slot_tex1:\"kamenridercraft:hopping_kangaroo_progrisekey\"}},Count:1b},{id:\"kamenridercraft:zero_onelegs\",Count:1b},{id:\"kamenridercraft:zero_onetroso\",Count:1b},{id:\"kamenridercraft:zero_onehead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ホッピングカンガルー",
+			"text": "$(l:zero_one/items/progrisekeys#hopping_kangaroo_progrisekey)ホッピングカンガループログライズキー$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーゼロワン",
+			"text": "登場作品:$(li)仮面ライダーゼロワン カンガルーからナニが飛び出す？ソンナの自分でカンガルー！ はい、或人じゃないと！！ (2019年OV発売)$(br2)$(l:zero_one/devices/hiden_zero_one_driver#hiden_zero_one_driver)飛電ゼロワンドライバー(ゼロワン)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)パンチ VII$(li)攻撃力上昇 X (素手状態のみ)$(li)跳躍力上昇 IV"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "dynamaiting_lion",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:hiden_zero_one_driver\",components:{custom_data:{slot_tex1:\"kamenridercraft:dynamaiting_lion_progrisekey_zero_one\"}},Count:1b},{id:\"kamenridercraft:zero_onelegs\",Count:1b},{id:\"kamenridercraft:zero_onetroso\",Count:1b},{id:\"kamenridercraft:zero_onehead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ダイナマイティングライオン",
+			"text": "$(l:zero_one/items/progrisekeys#dynamaiting_lion_progrisekey)ダイナマイティングライオンプログライズキー$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーゼロワン",
+			"text": "登場作品:$(li)てれびくん特別編集 漫画 仮面ライダーゼロワン (2019年漫画掲載)$(br2)$(l:zero_one/devices/hiden_zero_one_driver#hiden_zero_one_driver)飛電ゼロワンドライバー(ゼロワン)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 III$(li)耐性 III$(li)跳躍力上昇 II"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "shooting_wolf",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:hiden_zero_one_driver\",components:{custom_data:{slot_tex1:\"kamenridercraft:shooting_wolf_progrisekey_zero_one\"}},Count:1b},{id:\"kamenridercraft:zero_onelegs\",Count:1b},{id:\"kamenridercraft:zero_onetroso\",Count:1b},{id:\"kamenridercraft:zero_onehead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "シューティングウルフ",
+			"text": "$(l:zero_one/items/progrisekeys#shooting_wolf_progrisekey)シューティングウルフプログライズキー$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーゼロワン",
+			"text": "登場作品:$(li)仮面ライダーゼロワン 研究データ (2019年公開)$(br2)$(l:zero_one/devices/hiden_zero_one_driver#hiden_zero_one_driver)飛電ゼロワンドライバー(ゼロワン)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇$(li)暗視"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "punching_kong",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:hiden_zero_one_driver\",components:{custom_data:{slot_tex1:\"kamenridercraft:punching_kong_progrisekey_zero_one\"}},Count:1b},{id:\"kamenridercraft:zero_onelegs\",Count:1b},{id:\"kamenridercraft:zero_onetroso\",Count:1b},{id:\"kamenridercraft:zero_onehead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "パンチングコング",
+			"text": "$(l:zero_one/items/progrisekeys#punching_kong_progrisekey)パンチングコングプログライズキー$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーゼロワン",
+			"text": "登場作品:$(li)仮面ライダーゼロワン 研究データ (2019年公開)$(br2)$(l:zero_one/devices/hiden_zero_one_driver#hiden_zero_one_driver)飛電ゼロワンドライバー(ゼロワン)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)パンチ V$(li)攻撃力上昇 VIII (素手状態のみ)$(li)攻撃力上昇 II (武器装備時)"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "rushing_cheetah",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:hiden_zero_one_driver\",components:{custom_data:{slot_tex1:\"kamenridercraft:rushing_cheetah_progrisekey_zero_one\"}},Count:1b},{id:\"kamenridercraft:zero_onelegs\",Count:1b},{id:\"kamenridercraft:zero_onetroso\",Count:1b},{id:\"kamenridercraft:zero_onehead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ラッシングチーター",
+			"text": "$(l:zero_one/items/progrisekeys#rushing_cheetah_progrisekey)ラッシングチータープログライズキー$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーゼロワン",
+			"text": "登場作品:$(li)仮面ライダーゼロワン 研究データ (2019年公開)$(br2)$(l:zero_one/devices/hiden_zero_one_driver#hiden_zero_one_driver)飛電ゼロワンドライバー(ゼロワン)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 III$(li)採掘速度上昇"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "sparking_giraffe",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:hiden_zero_one_driver\",components:{custom_data:{slot_tex1:\"kamenridercraft:sparking_giraffe_progrisekey\"}},Count:1b},{id:\"kamenridercraft:zero_onelegs\",Count:1b},{id:\"kamenridercraft:zero_onetroso\",Count:1b},{id:\"kamenridercraft:zero_onehead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "スパーキングジラフ",
+			"text": "$(l:zero_one/items/progrisekeys#sparking_giraffe_progrisekey)スパーキングジラフプログライズキー$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーゼロワン",
+			"text": "登場作品:$(li)DX スパーキングジラフプログライズキー (2019年玩具収録)$(br2)$(l:zero_one/devices/hiden_zero_one_driver#hiden_zero_one_driver)飛電ゼロワンドライバー(ゼロワン)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 II$(li)暗視$(li)採掘速度上昇 II"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "amazing_hercules",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:hiden_zero_one_driver\",components:{custom_data:{slot_tex1:\"kamenridercraft:amazing_hercules_progrisekey\"}},Count:1b},{id:\"kamenridercraft:zero_onelegs\",Count:1b},{id:\"kamenridercraft:zero_onetroso\",Count:1b},{id:\"kamenridercraft:zero_onehead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "アメイジングヘラクレス",
+			"text": "$(l:zero_one/items/progrisekeys#amazing_hercules_progrisekey)アメイジングヘラクレスプログライズキー$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーゼロワン",
+			"text": "登場作品:$(li)仮面ライダーゼロワン 研究データ (2019年公開)$(br2)$(l:zero_one/devices/hiden_zero_one_driver#hiden_zero_one_driver)飛電ゼロワンドライバー(ゼロワン)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)耐性 II$(li)攻撃力上昇 II"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "sting_scorpion",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:hiden_zero_one_driver\",components:{custom_data:{slot_tex1:\"kamenridercraft:sting_scorpion_progrisekey_zero_one\"}},Count:1b},{id:\"kamenridercraft:zero_onelegs\",Count:1b},{id:\"kamenridercraft:zero_onetroso\",Count:1b},{id:\"kamenridercraft:zero_onehead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "スティングスコーピオン",
+			"text": "$(l:zero_one/items/progrisekeys#sting_scorpion_progrisekey)スティングスコーピオン$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーゼロワン",
+			"text": "登場作品:$(li)仮面ライダーゼロワン 研究データ (2019年公開)$(br2)$(l:zero_one/devices/hiden_zero_one_driver#hiden_zero_one_driver)飛電ゼロワンドライバー(ゼロワン)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)アンチ毒$(li)採掘速度上昇 II"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "lightning_hornet",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:hiden_zero_one_driver\",components:{custom_data:{slot_tex1:\"kamenridercraft:lightning_hornet_progrisekey_zero_one\"}},Count:1b},{id:\"kamenridercraft:zero_onelegs\",Count:1b},{id:\"kamenridercraft:zero_onetroso\",Count:1b},{id:\"kamenridercraft:zero_onehead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ライトニングホーネット",
+			"text": "$(l:zero_one/items/progrisekeys#lightning_hornet_progrisekey)ライトニングホーネットプログライズキー$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーゼロワン",
+			"text": "登場作品:$(li)仮面ライダーゼロワン 研究データ (2019年公開)$(br2)$(l:zero_one/devices/hiden_zero_one_driver#hiden_zero_one_driver)飛電ゼロワンドライバー(ゼロワン)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 III$(li)採掘速度上昇$(li)飛行"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "gatling_hedgehog",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:hiden_zero_one_driver\",components:{custom_data:{slot_tex1:\"kamenridercraft:gatling_hedgehog_progrisekey\"}},Count:1b},{id:\"kamenridercraft:zero_onelegs\",Count:1b},{id:\"kamenridercraft:zero_onetroso\",Count:1b},{id:\"kamenridercraft:zero_onehead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ガトリングヘッジホッグ",
+			"text": "$(l:zero_one/items/progrisekeys#gatling_hedgehog_progrisekey)ガトリングヘッジホッグプログライズキー$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーゼロワン",
+			"text": "登場作品:$(li)仮面ライダーゼロワン 研究データ (2019年公開)$(br2)$(l:zero_one/devices/hiden_zero_one_driver#hiden_zero_one_driver)飛電ゼロワンドライバー(ゼロワン)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)耐性 III"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "exciting_stag",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:hiden_zero_one_driver\",components:{custom_data:{slot_tex1:\"kamenridercraft:exciting_stag_progrisekey\"}},Count:1b},{id:\"kamenridercraft:zero_onelegs\",Count:1b},{id:\"kamenridercraft:zero_onetroso\",Count:1b},{id:\"kamenridercraft:zero_onehead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "エキサイティングスタッグ",
+			"text": "$(l:zero_one/items/progrisekeys#exciting_stag_progrisekey)エキサイティングスタッグプログライズキー$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーゼロワン",
+			"text": "登場作品:$(li)仮面ライダーゼロワン 研究データ (2019年公開)$(br2)$(l:zero_one/devices/hiden_zero_one_driver#hiden_zero_one_driver)飛電ゼロワンドライバー(ゼロワン)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)耐性 II$(li)攻撃力上昇 II"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "crushing_buffalo",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:hiden_zero_one_driver\",components:{custom_data:{slot_tex1:\"kamenridercraft:crushing_buffalo_progrisekey_zero_one\"}},Count:1b},{id:\"kamenridercraft:zero_onelegs\",Count:1b},{id:\"kamenridercraft:zero_onetroso\",Count:1b},{id:\"kamenridercraft:zero_onehead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "クラッシングバッファロー",
+			"text": "$(l:zero_one/items/progrisekeys#crushing_buffalo_progrisekey)クラッシングバッファロープログライズキー$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーゼロワン",
+			"text": "登場作品:$(li)DXクラッシングバッファロー&スプラッシングホエールプログライズキー (2020年玩具収録)$(br2)$(l:zero_one/devices/hiden_zero_one_driver#hiden_zero_one_driver)飛電ゼロワンドライバー(ゼロワン)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)ブースト II$(li)攻撃力上昇 II"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "trapping_spider",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:hiden_zero_one_driver\",components:{custom_data:{slot_tex1:\"kamenridercraft:trapping_spider_progrisekey\"}},Count:1b},{id:\"kamenridercraft:zero_onelegs\",Count:1b},{id:\"kamenridercraft:zero_onetroso\",Count:1b},{id:\"kamenridercraft:zero_onehead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "トラッピングスパイダー",
+			"text": "$(l:zero_one/items/progrisekeys#trapping_spider_progrisekey)トラッピングスパイダープログライズキー$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーゼロワン",
+			"text": "登場作品:$(li)DXプログライズキーセット 03 (2020年玩具収録)$(br2)$(l:zero_one/devices/hiden_zero_one_driver#hiden_zero_one_driver)飛電ゼロワンドライバー(ゼロワン)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)アンチ毒$(li)跳躍力上昇 III"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "storming_penguin",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:hiden_zero_one_driver\",components:{custom_data:{slot_tex1:\"kamenridercraft:storming_penguin_progrisekey_zero_one\"}},Count:1b},{id:\"kamenridercraft:zero_onelegs\",Count:1b},{id:\"kamenridercraft:zero_onetroso\",Count:1b},{id:\"kamenridercraft:zero_onehead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ストーミングペンギン",
+			"text": "$(l:zero_one/items/progrisekeys#storming_penguin_progrisekey)ストーミングペンギンプログライズキー$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーゼロワン",
+			"text": "登場作品:$(li)DXストーミングペンギン&インベンディングホースシュークラブプログライズキー (2020年玩具収録)$(br2)$(l:zero_one/devices/hiden_zero_one_driver#hiden_zero_one_driver)飛電ゼロワンドライバー(ゼロワン)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 II$(li)水中呼吸$(li)採掘速度上昇 II"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "splashing_whale",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:hiden_zero_one_driver\",components:{custom_data:{slot_tex1:\"kamenridercraft:splashing_whale_progrisekey_zero_one\"}},Count:1b},{id:\"kamenridercraft:zero_onelegs\",Count:1b},{id:\"kamenridercraft:zero_onetroso\",Count:1b},{id:\"kamenridercraft:zero_onehead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "スプラッシングホエール",
+			"text": "$(l:zero_one/items/progrisekeys#splashing_whale_progrisekey)スプラッシングホエールプログライズキー$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーゼロワン",
+			"text": "登場作品:$(li)DXクラッシングバッファロー&スプラッシングホエールプログライズキー (2020年玩具収録)$(br2)$(l:zero_one/devices/hiden_zero_one_driver#hiden_zero_one_driver)飛電ゼロワンドライバー(ゼロワン)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)イルカの好意 II$(li)耐性 II$(li)水中呼吸$(li)攻撃力上昇 II"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "amazing_caucasus",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:hiden_zero_one_driver\",components:{custom_data:{slot_tex1:\"kamenridercraft:amazing_caucasus_progrisekey_zero_one\"}},Count:1b},{id:\"kamenridercraft:zero_onelegs\",Count:1b},{id:\"kamenridercraft:zero_onetroso\",Count:1b},{id:\"kamenridercraft:zero_onehead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "アメイジングコーカサス",
+			"text": "$(l:zero_one/items/progrisekeys#amazing_caucasus_progrisekey)アメイジングコーカサスプログライズキー$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーゼロワン",
+			"text": "登場作品:$(li)仮面ライダーゼロワン 研究データ (2019年公開)$(br2)$(l:zero_one/devices/hiden_zero_one_driver#hiden_zero_one_driver)飛電ゼロワンドライバー(ゼロワン)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 II$(li)耐性 II$(li)跳躍力上昇 II$(li)攻撃力上昇 III"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "scouting_panda",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:hiden_zero_one_driver\",components:{custom_data:{slot_tex1:\"kamenridercraft:scouting_panda_progrisekey_zero_one\"}},Count:1b},{id:\"kamenridercraft:zero_onelegs\",Count:1b},{id:\"kamenridercraft:zero_onetroso\",Count:1b},{id:\"kamenridercraft:zero_onehead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "スカウティングパンダ",
+			"text": "$(l:zero_one/items/progrisekeys#scouting_panda_progrisekey)スカウティングパンダプログライズキー$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーゼロワン",
+			"text": "登場作品:$(li)DXスカウティングパンダプログライズキー (2020年玩具収録)$(br2)$(l:zero_one/devices/hiden_zero_one_driver#hiden_zero_one_driver)飛電ゼロワンドライバー(ゼロワン)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)耐性 III$(li)暗視"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "burning_falcon",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:hiden_zero_one_driver\",components:{custom_data:{slot_tex1:\"kamenridercraft:burning_falcon_progrisekey_zero_one\"}},Count:1b},{id:\"kamenridercraft:zero_onelegs\",Count:1b},{id:\"kamenridercraft:zero_onetroso\",Count:1b},{id:\"kamenridercraft:zero_onehead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "バーニングファルコン",
+			"text": "$(l:zero_one/items/progrisekeys#burning_falcon_progrisekey)バーニングファルコンプログライズキー$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーゼロワン",
+			"text": "登場作品:$(li)仮面ライダーゼロワン 研究データ (2019年公開)$(br2)$(l:zero_one/devices/hiden_zero_one_driver#hiden_zero_one_driver)飛電ゼロワンドライバー(ゼロワン)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 III$(li)耐性 III$(li)跳躍力上昇 IV$(li)火炎耐性$(li)攻撃力上昇 III$(li)飛行"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "fighting_jackal",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:hiden_zero_one_driver\",components:{custom_data:{slot_tex1:\"kamenridercraft:fighting_jackal_progrisekey_zero_one\"}},Count:1b},{id:\"kamenridercraft:zero_onelegs\",Count:1b},{id:\"kamenridercraft:zero_onetroso\",Count:1b},{id:\"kamenridercraft:zero_onehead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ファイティングジャッカル",
+			"text": "$(l:zero_one/items/progrisekeys#fighting_jackal_progrisekey)ファイティングジャッカル$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーゼロワン",
+			"text": "登場作品:$(li)仮面ライダーゼロワン 研究データ (2019年公開)$(br2)$(l:zero_one/devices/hiden_zero_one_driver#hiden_zero_one_driver)飛電ゼロワンドライバー(ゼロワン)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 III$(li)跳躍力上昇 IV$(li)攻撃力上昇 III"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "invading_horseshoe_crab",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:hiden_zero_one_driver\",components:{custom_data:{slot_tex1:\"kamenridercraft:invading_horseshoe_crab_progrisekey_zero_one\"}},Count:1b},{id:\"kamenridercraft:zero_onelegs\",Count:1b},{id:\"kamenridercraft:zero_onetroso\",Count:1b},{id:\"kamenridercraft:zero_onehead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "インベンディングホースシュークラブ",
+			"text": "$(l:zero_one/items/progrisekeys#invading_horseshoe_crab_progrisekey)インベンディングホースシュークラブプログライズキー$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーゼロワン",
+			"text": "登場作品:$(li)DXストーミングペンギン&インベンディングホースシュークラブプログライズキー (2020年玩具収録)$(br2)$(l:zero_one/devices/hiden_zero_one_driver#hiden_zero_one_driver)飛電ゼロワンドライバー(ゼロワン)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)耐性 IV$(li)攻撃力上昇 III"
+		}
+	]
+}

@@ -1,0 +1,21 @@
+{
+	"name": "仮面ライダー吹雪鬼",
+	"icon": "kamenridercraft:henshin_onibue_fubuki",
+	"category": "kamenridercraft:hibiki/riders",
+	"sortnum": 19,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:fubukidriver\",Count:1b},{id:\"kamenridercraft:hibikilegs\",Count:1b},{id:\"kamenridercraft:hibikitroso\",Count:1b},{id:\"kamenridercraft:hibikihead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": " ",
+			"text": ""
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダー吹雪鬼",
+			"text": "登場作品:$(li)Super Imaginative Chogokin (2005年玩具収録)$(br2)$(l:hibiki/devices/ongekimei#fubukidriver)音撃鳴(吹雪鬼)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 III$(li)耐性$(li)暗視$(li)採掘速度上昇$(li)火炎耐性$(li)攻撃力上昇 II"
+		}
+	]
+}

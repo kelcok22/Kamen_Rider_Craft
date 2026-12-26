@@ -1,0 +1,7 @@
+{
+	"parent": "kamenridercraft:j/main",
+    "name": "Jの石",
+    "description": "",
+    "icon": "kamenridercraft:j_stone",
+    "sortnum": 2
+}

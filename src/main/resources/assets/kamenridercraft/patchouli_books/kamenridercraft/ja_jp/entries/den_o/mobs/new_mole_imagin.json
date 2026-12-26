@@ -1,0 +1,17 @@
+{
+	"name": "NEWモールイマジン",
+	"icon": "kamenridercraft:den_o_logo",
+	"category": "kamenridercraft:den_o/mobs",
+	"sortnum": 0,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"entity": "kamenridercraft:new_mole_imagin",
+			"text": "登場作品:$(li)仮面ライダー電王 (2007年TV放送)$(br)体力: 30"
+		},
+		{
+			"type": "patchouli:text",
+			"text": "$(l:den_o/mobs/new_mole_imagin_sand)NEWモールイマジン(砂バージョン)$(/l)を撃破した際に10％の確率で出現します。$(br2)ドロップ品$(li)2-4 $(l:den_o/items/imagin_sand)イマジン砂$(/l)$(li)1 $(l:den_o/items/rider_tickets#rider_ticket)ブランクチケット$(/l) (10%)"
+		}
+	]
+}

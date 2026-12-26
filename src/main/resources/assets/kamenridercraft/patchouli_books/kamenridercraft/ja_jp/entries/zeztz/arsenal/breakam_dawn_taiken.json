@@ -1,0 +1,16 @@
+{
+	"name": "ブレイカムドォーン〈大剣モード〉",
+	"icon": "kamenridercraft:breakam_dawn_taiken",
+	"category": "kamenridercraft:zeztz/arsenal",
+	"sortnum": 8,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダーゼッツ (2025年TV放送)$(br2)$(l:zeztz/riders/dawn)仮面ライダードォーン$(/l)の使用する武器として登場しました。$(br2)$(l:zeztz/devices/dawn_belt)パニッシュメンター$(/l)の入手に使用されます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:zeztz/breakam_dawn_taiken"
+		}
+	]
+}

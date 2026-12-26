@@ -1,0 +1,16 @@
+{
+	"name": "フレアカリバー",
+	"icon": "kamenridercraft:flaresalamander_sword",
+	"category": "kamenridercraft:v3/arsenal",
+	"sortnum": 5,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)駈斗戦士 仮面ライダーズ (2009年漫画連載、玩具収録)$(br2)$(l:v3/riders/v3#super_mode)V3スーパーモード$(/l)の使用する武器として登場しました。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:misc/flaresalamander_sword"
+		}
+	]
+}

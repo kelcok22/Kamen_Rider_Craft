@@ -1,0 +1,19 @@
+{
+	"name": "マスターパス",
+	"icon": "kamenridercraft:master_pass",
+	"category": "kamenridercraft:den_o/arsenal",
+	"sortnum": 1,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)劇場版 さらば仮面ライダー電王 ファイナル・カウントダウン (2008年劇場公開)$(br2)$(l:den_o/riders/gaoh)仮面ライダーガオウ$(/l)の使用するアイテムとして登場しました。$(br2)使用すると$(l:den_o/dimensions/sands_of_time)時の砂漠$(/l)に移動できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:master_pass",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:den_o/mobs/gaoh)仮面ライダーガオウ$(/l)"
+		}
+	]
+}

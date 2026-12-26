@@ -1,0 +1,110 @@
+{
+	"name": "ガードベントカード",
+	"icon": "kamenridercraft:drag_shield_vent",
+	"category": "kamenridercraft:ryuki/arsenal",
+	"sortnum": 52,
+	"pages": [
+      {
+        "type": "patchouli:text",
+        "anchor": "drag_shield_vent",
+        "text": "登場作品:$(li)仮面ライダー龍騎 (2002年TV放送)$(br2)$(l:ryuki/riders/ryuki#ryuki)仮面ライダー龍騎$(/l)に変身し、$(l:ryuki/arsenal/drag_visor)ドラグバイザー$(/l)を所持した状態で使用することで$(l:ryuki/arsenal/drag_shield)ドラグシールド$(/l)を入手できます。"
+      },
+      {
+        "type": "patchouli:spotlight",
+        "link_recipe": true,
+        "item": "kamenridercraft:drag_shield_vent",
+        "text": "ドロップするmob$(li)$(l:ryuki/mobs/mirror_rider#ryuki)仮面ライダー龍騎$(/l)"
+      },
+      {
+        "type": "patchouli:text",
+        "anchor": "fire_wall_vent",
+        "title": "ガードベント(龍騎サバイブ)",
+        "text": "登場作品:$(li)仮面ライダー龍騎 (2002年TV放送)$(br2)$(l:ryuki/riders/ryuki#survive)龍騎サバイブ$(/l)に変身し、$(l:ryuki/arsenal/drag_visor)ドラグバイザー$(/l)を所持した状態で使用することで自身にファイアボディー IIIを10秒間付与します。"
+      },
+      {
+        "type": "patchouli:spotlight",
+        "link_recipe": true,
+        "item": "kamenridercraft:fire_wall_vent",
+        "title": " ",
+        "text": "ドロップするmob$(li)$(l:ryuki/mobs/mirror_rider#ryuki_survive)仮面ライダー龍騎サバイブ$(/l)"
+      },
+		{
+			"type": "patchouli:text",
+			"anchor": "dark_visor_zwei_vent",
+			"title": "ガードベント(ナイトサバイブ)",
+			"text": "登場作品:$(li)仮面ライダー龍騎 (2002年TV放送)$(br2)$(l:ryuki/riders/knight#survive)ナイトサバイブ$(/l)に変身し、$(l:ryuki/arsenal/dark_visor)ダークバイザー$(/l)を所持した状態で使用することで$(l:ryuki/arsenal/dark_visor_zwei)ダークバイザーツバイ$(/l)を入手できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:dark_visor_zwei_vent",
+			"title": " ",
+			"text": "ドロップするmob$(li)$(l:ryuki/mobs/mirror_rider#knight_survive)仮面ライダーナイトサバイブ$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "shell_defense_vent",
+			"title": "ガードベント(シザース)",
+			"text": "登場作品:$(li)仮面ライダー龍騎 (2002年TV放送)$(br2)$(l:ryuki/riders/scissors)仮面ライダーシザース$(/l)に変身し、$(l:ryuki/arsenal/scissors_visor)シザースバイザー$(/l)を所持した状態で使用することで$(l:ryuki/arsenal/shell_defense)シェルディフェンス$(/l)を入手できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:shell_defense_vent",
+			"title": " ",
+			"text": "ドロップするmob$(li)$(l:ryuki/mobs/mirror_rider#scissors)仮面ライダーシザース$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "giga_armor_vent",
+			"title": "ガードベント(ゾルダ)",
+			"text": "登場作品:$(li)仮面ライダー龍騎 (2002年TV放送)$(br2)$(l:ryuki/riders/zolda#zolda)仮面ライダーゾルダ$(/l)に変身し、$(l:ryuki/arsenal/magna_visor)マグナバイザー$(/l)を所持した状態で使用することで$(l:ryuki/arsenal/giga_armor)ギガアーマー$(/l)を入手できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:giga_armor_vent",
+			"title": " ",
+			"text": "ドロップするmob$(li)$(l:ryuki/mobs/mirror_rider#zolda)仮面ライダーゾルダ$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "gold_shield_vent",
+			"title": "ガードベント(オーディン)",
+			"text": "登場作品:$(li)仮面ライダー龍騎 (2002年TV放送)$(br2)$(l:ryuki/riders/odin)仮面ライダーオーディン$(/l)に変身し、$(l:ryuki/arsenal/gold_visor)ゴルドバイザー$(/l)を所持した状態で使用することで$(l:ryuki/arsenal/gold_shield)ゴルドシールド$(/l)を入手できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:gold_shield_vent",
+			"title": " ",
+			"text": "ドロップするmob$(li)$(l:ryuki/mobs/odin)仮面ライダーオーディン$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "wing_shield_vent",
+			"title": "ガードベント(ファム)",
+			"text": "登場作品:$(li)劇場版 仮面ライダー龍騎 EPISODE FINAL (2002年劇場公開)$(br2)$(l:ryuki/riders/femme)仮面ライダーファム$(/l)に変身し、 $(l:ryuki/arsenal/blanc_visor)ブランクバイザー$(/l)を所持した状態で使用することで$(l:ryuki/arsenal/wing_shield)ウイングシールド$(/l)を入手できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:wing_shield_vent",
+			"title": " ",
+			"text": "ドロップするmob$(li)$(l:ryuki/mobs/mirror_rider#femme)仮面ライダーファム$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "drag_shield_vent_ryuga",
+			"title": "ガードベント(リュウガ)",
+			"text": "登場作品:$(li)劇場版 仮面ライダー龍騎 EPISODE FINAL (2002年劇場公開)$(br2)$(l:ryuki/riders/ryuga#ryuga)仮面ライダーリュウガ$(/l)に変身し、 $(l:ryuki/arsenal/black_drag_visor)ブラックドラグバイザー$(/l)を所持した状態で使用することで$(l:ryuki/arsenal/drag_shield_ryuga)ドラグシールド(リュウガ)$(/l)を入手できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:drag_shield_vent_ryuga",
+			"title": " ",
+			"text": "ドロップするmob$(li)$(l:ryuki/mobs/mirror_rider#ryuga)仮面ライダーリュウガ$(/l)"
+		}
+	]
+}

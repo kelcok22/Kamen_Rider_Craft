@@ -1,0 +1,84 @@
+{
+	"name": "レイズライザーカード",
+	"icon": "kamenridercraft:ziin_raise_riser_card",
+	"category": "kamenridercraft:geats/items",
+	"sortnum": 7,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"anchor": "ziin_raise_riser_card",
+			"text": "登場作品:$(li)仮面ライダーギーツ (2022年TV放送)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:ziin_raise_riser_card",
+			"text": "$(l:geats/structures/jamar_garden)ジャマーガーデン$(/l)内部にて入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "beroba_raise_riser_card",
+			"title": "レイズライザーカード(ベロバ)",
+			"text": "登場作品:$(li)仮面ライダーギーツ (2022年TV放送)$(br2)$(l:geats/devices/raise_riser_belt#raise_riser_belt_beroba)レイズライザーベルト(ベロバ)$(/l)装備時に使用すると$(l:geats/riders/beroba#beroba)基本フォーム$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:beroba_raise_riser_card",
+			"title": " ",
+			"text": "$(l:geats/structures/jamar_garden)ジャマーガーデン$(/l)内部にて入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "beroba_black_raise_riser_card",
+			"title": "ブラックレイズライザーカード(ベロバ)",
+			"text": "登場作品:$(li)仮面ライダーギーツ (2022年TV放送)$(br2)$(l:geats/devices/raise_riser_belt#raise_riser_belt_beroba)レイズライザーベルト(ベロバ)$(/l)装備時に使用すると$(l:geats/riders/beroba#premium)プレミアムベロバ$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:beroba_black_raise_riser_card",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:geats/mobs/premium_beroba)プレミアムベロバ$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "kekera_raise_riser_card",
+			"title": "レイズライザーベルト(ケケラ)",
+			"text": "登場作品:$(li)仮面ライダーギーツ (2022年TV放送)$(br2)$(l:geats/devices/raise_riser_belt#raise_riser_belt_kekera)レイズライザーベルト(ケケラ)$(/l)装備時に使用すると$(l:geats/riders/kekera#kekera)基本フォーム$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:kekera_raise_riser_card",
+			"title": " ",
+			"text": "$(l:geats/structures/jamar_garden)ジャマーガーデン$(/l)内部にて入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "kyuun_raise_riser_card",
+			"title": "レイズライザーカード(キューン)",
+			"text": "登場作品:$(li)仮面ライダーギーツ (2022年TV放送)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:kyuun_raise_riser_card",
+			"title": " ",
+			"text": "$(l:geats/structures/jamar_garden)ジャマーガーデン$(/l)内部にて入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "kekera_black_raise_riser_card",
+			"title": "ブラックレイズライザーカード(ケケラ)",
+			"text": "登場作品:$(li)仮面ライダーギーツ (2022年TV放送)$(br2)$(l:geats/devices/raise_riser_belt#raise_riser_belt_kekera)レイズライザーベルト(ケケラ)$(/l)装備時に使用すると$(l:geats/riders/kekera#premium)プレミアムケケラ$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:kekera_black_raise_riser_card",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:geats/mobs/premium_kekera)プレミアムケケラ$(/l)"
+		}
+	]
+}

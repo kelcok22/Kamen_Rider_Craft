@@ -1,0 +1,815 @@
+{
+	"name": "ワンダーライドブック",
+	"icon": "kamenridercraft:brave_dragon_wonder_ride_book",
+	"category": "kamenridercraft:saber/items",
+	"sortnum": 2,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"anchor": "brave_dragon_wonder_ride_book",
+			"text": "登場作品:$(li)仮面ライダーセイバー (2020年TV放送)$(br2)$(l:saber/devices/seiken_swordriver#seiken_swordriver_saber)聖剣ソードライバー(セイバー)$(/l)の作成に使用されます。$(br2)$(l:saber/devices/seiken_swordriver#seiken_swordriver_saber)聖剣ソードライバー(セイバー)$(/l)装備時に使用すると$(l:saber/riders/saber#brave_dragon)ブレイブドラゴン$(/l)に変身できます。$(br)$(l:saber/devices/seiken_swordriver#seiken_swordriver_blades)聖剣ソードライバー(ブレイズ)$(/l)装備時に使用すると$(l:saber/riders/blades#brave_dragon)ブレイブドラゴン$(/l)に変身できます。$(br)$(l:saber/devices/seiken_swordriver#seiken_swordriver_espada)聖剣ソードライバー(エスパーダ)$(/l)装備時に使用すると$(l:saber/riders/espada#brave_dragon)ブレイブドラゴン$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:brave_dragon_wonder_ride_book",
+			"text": "$(l:misc/blocks/machine_blocks#sword_of_logos_book_analyzer)ソードオブロゴスブック分析器$(/l)に$(l:saber/items/blank_wonder_ride_book)ブランクワンダーライドブック$(/l)を使用することで入手可能。$(br2)ドロップするmob:$(li)$(l:saber/mobs/shimi)シミー$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "storm_eagle_wonder_ride_book",
+			"title": "ストームイーグル",
+			"text": "登場作品:$(li)仮面ライダーセイバー (2020年TV放送)$(br2)$(l:saber/devices/seiken_swordriver#seiken_swordriver_saber)聖剣ソードライバー(セイバー)$(/l)装備時に使用すると$(l:saber/riders/saber#storm_eagle)ストームイーグル$(/l)に変身できます。$(br)$(l:saber/devices/seiken_swordriver#seiken_swordriver_espada)聖剣ソードライバー(エスパーダ)$(/l)装備時に使用すると$(l:saber/riders/espada#storm_eagle)ストームイーグル$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:storm_eagle_wonder_ride_book",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#sword_of_logos_book_analyzer)ソードオブロゴスブック分析器$(/l)に$(l:saber/items/blank_wonder_ride_book)ブランクワンダーライドブック$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "saiyuu_journey_wonder_ride_book",
+			"title": "西遊ジャーニー",
+			"text": "登場作品:$(li)仮面ライダーセイバー (2020年TV放送)$(br2)$(l:saber/devices/seiken_swordriver#seiken_swordriver_saber)聖剣ソードライバー(セイバー)$(/l)装備時に使用すると$(l:saber/riders/saber#saiyuu_journey)西遊ジャーニー$(/l)に変身できます。$(br)$(l:saber/devices/seiken_swordriver#seiken_swordriver_blades)聖剣ソードライバー(ブレイズ)$(/l)装備時に使用すると$(l:saber/riders/blades#saiyuu_journey)西遊ジャーニー$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:saiyuu_journey_wonder_ride_book",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#sword_of_logos_book_analyzer)ソードオブロゴスブック分析器$(/l)に$(l:saber/items/blank_wonder_ride_book)ブランクワンダーライドブック$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "tenkuu_no_pegasus_wonder_ride_book",
+			"title": "天空のペガサス",
+			"text": "登場作品:$(li)仮面ライダーセイバー (2020年TV放送)$(br2)$(l:saber/devices/seiken_swordriver#seiken_swordriver_blades)聖剣ソードライバー(ブレイズ)$(/l)装備時に使用すると$(l:saber/riders/blades#tenkuu_no_pegasus)天空のペガサス$(/l)に変身できます。$(br)$(l:saber/devices/seiken_swordriver#seiken_swordriver_espada)聖剣ソードライバー(エスパーダ)$(/l)装備時に使用すると$(l:saber/riders/espada#tenkuu_no_pegasus)天空のペガサス$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:tenkuu_no_pegasus_wonder_ride_book",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#sword_of_logos_book_analyzer)ソードオブロゴスブック分析器$(/l)に$(l:saber/items/blank_wonder_ride_book)ブランクワンダーライドブック$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "lion_senki_wonder_ride_book",
+			"title": "ライオン戦記",
+			"text": "登場作品:$(li)仮面ライダーセイバー (2020年TV放送)$(br2)$(l:saber/devices/seiken_swordriver#seiken_swordriver_blades)聖剣ソードライバー(ブレイズ)$(/l)の作成に使用されます。$(br2)$(l:saber/devices/seiken_swordriver#seiken_swordriver_saber)聖剣ソードライバー(セイバー)$(/l)装備時に使用すると$(l:saber/riders/saber#lion_senki)ライオン戦記$(/l)に変身できます。$(br)$(l:saber/devices/seiken_swordriver#seiken_swordriver_blades)聖剣ソードライバー(ブレイズ)$(/l)装備時に使用すると$(l:saber/riders/blades#lion_senki)ライオン戦記$(/l)に変身できます。$(br)$(l:saber/devices/seiken_swordriver#seiken_swordriver_espada)聖剣ソードライバー(エスパーダ)$(/l)装備時に使用すると$(l:saber/riders/espada#lion_senki)ライオン戦記$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:lion_senki_wonder_ride_book",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#sword_of_logos_book_analyzer)ソードオブロゴスブック分析器$(/l)に$(l:saber/items/blank_wonder_ride_book)ブランクワンダーライドブック$(/l)を使用することで入手可能。$(br2)ドロップするmob:$(li)$(l:saber/mobs/shimi)シミー$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "peter_fantasista_wonder_ride_book",
+			"title": "ピーターファンタシスタ",
+			"text": "登場作品:$(li)仮面ライダーセイバー (2020年TV放送)$(br2)$(l:saber/devices/seiken_swordriver#seiken_swordriver_saber)聖剣ソードライバー(セイバー)$(/l)装備時に使用すると$(l:saber/riders/saber#peter_fantasista)ピーターファンタシスタ$(/l)に変身できます。$(br)$(l:saber/devices/seiken_swordriver#seiken_swordriver_blades)聖剣ソードライバー(ブレイズ)$(/l)装備時に使用すると$(l:saber/riders/blades#peter_fantasista)ピーターファンタシスタ$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:peter_fantasista_wonder_ride_book",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#sword_of_logos_book_analyzer)ソードオブロゴスブック分析器$(/l)に$(l:saber/items/blank_wonder_ride_book)ブランクワンダーライドブック$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "tri_cerberus_wonder_ride_book",
+			"title": "トライケルベロス",
+			"text": "登場作品:$(li)仮面ライダーセイバー (2020年TV放送)$(br2)$(l:saber/devices/seiken_swordriver#seiken_swordriver_blades)聖剣ソードライバー(ブレイズ)$(/l)装備時に使用すると$(l:saber/riders/blades#tri_cerberus)トライケルベロス$(/l)に変身できます。$(br)$(l:saber/devices/seiken_swordriver#seiken_swordriver_espada)聖剣ソードライバー(エスパーダ)$(/l)装備時に使用すると$(l:saber/riders/espada#tri_cerberus)トライケルベロス$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:tri_cerberus_wonder_ride_book",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#sword_of_logos_book_analyzer)ソードオブロゴスブック分析器$(/l)に$(l:saber/items/blank_wonder_ride_book)ブランクワンダーライドブック$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "needle_hedgehog_wonder_ride_book",
+			"title": "ニードルヘッジホッグ",
+			"text": "登場作品:$(li)仮面ライダーセイバー (2020年TV放送)$(br2)$(l:saber/devices/seiken_swordriver#seiken_swordriver_saber)聖剣ソードライバー(セイバー)$(/l)装備時に使用すると$(l:saber/riders/saber#needle_hedgehog)ニードルヘッジホッグ$(/l)に変身できます。$(br)$(l:saber/devices/seiken_swordriver#seiken_swordriver_espada)聖剣ソードライバー(エスパーダ)$(/l)装備時に使用すると$(l:saber/riders/espada#needle_hedgehog)ニードルヘッジホッグ$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:needle_hedgehog_wonder_ride_book",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#sword_of_logos_book_analyzer)ソードオブロゴスブック分析器$(/l)に$(l:saber/items/blank_wonder_ride_book)ブランクワンダーライドブック$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "lamp_do_alngina_wonder_ride_book",
+			"title": "ランプドアランジーナ",
+			"text": "登場作品:$(li)仮面ライダーセイバー (2020年TV放送)$(br2)$(l:saber/devices/seiken_swordriver#seiken_swordriver_espada)聖剣ソードライバー(エスパーダ)$(/l)の作成に使用されます。$(br2)$(l:saber/devices/seiken_swordriver#seiken_swordriver_saber)聖剣ソードライバー(セイバー)$(/l)装備時に使用すると$(l:saber/riders/saber#lamp_do_alangina)ランプドアランジーナ$(/l)に変身できます。$(br)$(l:saber/devices/seiken_swordriver#seiken_swordriver_blades)聖剣ソードライバー(ブレイズ)$(/l)装備時に使用すると$(l:saber/riders/blades#lamp_do_alangina)ランプドアランジーナ$(/l)に変身できます。$(br)$(l:saber/devices/seiken_swordriver#seiken_swordriver_espada)聖剣ソードライバー(エスパーダ)$(/l)装備時に使用すると$(l:saber/riders/espada#lamp_do_alangina)ランプドアランジーナ$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:lamp_do_alngina_wonder_ride_book",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#sword_of_logos_book_analyzer)ソードオブロゴスブック分析器$(/l)に$(l:saber/items/blank_wonder_ride_book)ブランクワンダーライドブック$(/l)を使用することで入手可能。$(br2)ドロップするmob:$(li)$(l:saber/mobs/shimi)シミー$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "genbu_shinwa_wonder_ride_book",
+			"title": "玄武神話",
+			"text": "登場作品:$(li)仮面ライダーセイバー (2020年TV放送)$(br2)$(l:saber/devices/sword_of_logos_buckle#sword_of_logos_buckle_buster)ソードオブロゴスバックル(バスター)$(/l)$(l:saber/devices/sword_of_logos_buckle#sword_of_logos_buckle_buster)ソードオブロゴスバックル(バスター)$(/l)の作成に使用されます。$(br2)$(l:saber/devices/seiken_swordriver#seiken_swordriver_blades)聖剣ソードライバー(ブレイズ)$(/l)装備時に使用すると$(l:saber/riders/blades#genbu_shinwa)玄武神話$(/l)に変身できます。$(br)$(l:saber/devices/seiken_swordriver#seiken_swordriver_espada)聖剣ソードライバー(エスパーダ)$(/l)装備時に使用すると$(l:saber/riders/espada#genbu_shinwa)玄武神話$(/l)に変身できます。$(br)$(l:saber/devices/sword_of_logos_buckle#sword_of_logos_buckle_buster)ソードオブロゴスバックル(バスター)$(/l)装備時に使用すると$(l:saber/riders/buster#genbu_shinwa)玄武神話$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:genbu_shinwa_wonder_ride_book",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#sword_of_logos_book_analyzer)ソードオブロゴスブック分析器$(/l)に$(l:saber/items/blank_wonder_ride_book)ブランクワンダーライドブック$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "jackun_to_domamenoki_wonder_ride_book",
+			"title": "ジャッ君と土豆の木",
+			"text": "登場作品:$(li)仮面ライダーセイバー (2020年TV放送)$(br2)$(l:saber/devices/seiken_swordriver#seiken_swordriver_saber)聖剣ソードライバー(セイバー)$(/l)装備時に使用すると$(l:saber/riders/saber#jackun_to_domamenoki)ジャッ君と土豆の木$(/l)に変身できます。$(br)$(l:saber/devices/seiken_swordriver#seiken_swordriver_blades)聖剣ソードライバー(ブレイズ)$(/l)装備時に使用すると$(l:saber/riders/blades#jackun_to_domamenoki)ジャッ君と土豆の木$(/l)に変身できます。$(br)$(l:saber/devices/sword_of_logos_buckle#sword_of_logos_buckle_buster)ソードオブロゴスバックル(バスター)$(/l)装備時に使用すると$(l:saber/riders/buster#jackun_to_domamenoki)ジャッ君と土豆の木$(/l)に変身できます。$(br)$(l:saber/devices/sword_of_logos_buckle#sword_of_logos_buckle_kenzan)ソードオブロゴスバックル(剣斬)$(/l)装備時に使用すると$(l:saber/riders/kenzan#jackun_to_domamenoki)ジャッ君と土豆の木$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:jackun_to_domamenoki_wonder_ride_book",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#sword_of_logos_book_analyzer)ソードオブロゴスブック分析器$(/l)に$(l:saber/items/blank_wonder_ride_book)ブランクワンダーライドブック$(/l)を使用することで入手可能。$(br2)ドロップするmob:$(li)$(l:saber/mobs/shimi)シミー$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "sarutobi_ninjaden_wonder_ride_book",
+			"title": "猿飛忍者伝",
+			"text": "登場作品:$(li)仮面ライダーセイバー (2020年TV放送)$(br2)$(l:saber/devices/sword_of_logos_buckle#sword_of_logos_buckle_kenzan)ソードオブロゴスバックル(剣斬)$(/l)の作成に使用されます。$(br2)$(l:saber/devices/seiken_swordriver#seiken_swordriver_saber)聖剣ソードライバー(セイバー)$(/l)装備時に使用すると$(l:saber/riders/saber#sarutobi_ninjaden)猿飛忍者伝$(/l)に変身できます。$(br)$(l:saber/devices/seiken_swordriver#seiken_swordriver_blades)聖剣ソードライバー(ブレイズ)$(/l)装備時に使用すると$(l:saber/riders/blades#sarutobi_ninjaden)猿飛忍者伝$(/l)に変身できます。$(br)$(l:saber/devices/sword_of_logos_buckle#sword_of_logos_buckle_kenzan)ソードオブロゴスバックル(剣斬)$(/l)装備時に使用すると$(l:saber/riders/kenzan#sarutobi_ninjaden)猿飛忍者伝$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:sarutobi_ninjaden_wonder_ride_book",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#sword_of_logos_book_analyzer)ソードオブロゴスブック分析器$(/l)に$(l:saber/items/blank_wonder_ride_book)ブランクワンダーライドブック$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "kobuta_3_kyoudai_wonder_ride_book",
+			"title": "こぶた3兄弟",
+			"text": "登場作品:$(li)仮面ライダーセイバー (2020年TV放送)$(br2)$(l:saber/devices/seiken_swordriver#seiken_swordriver_saber)聖剣ソードライバー(セイバー)$(/l)装備時に使用すると$(l:saber/riders/saber#kobuta_3_kyoudai)こぶた3兄弟$(/l)に変身できます。$(br)$(l:saber/devices/seiken_swordriver#seiken_swordriver_blades)聖剣ソードライバー(ブレイズ)$(/l)装備時に使用すると$(l:saber/riders/blades#kobuta_3_kyoudai)こぶた3兄弟$(/l)に変身できます。$(br)$(l:saber/devices/sword_of_logos_buckle#sword_of_logos_buckle_kenzan)ソードオブロゴスバックル(剣斬)$(/l)装備時に使用すると$(l:saber/riders/kenzan#kobuta_3_kyoudai)こぶた3兄弟$(/l)に変身できます。$(br)$(l:saber/devices/sword_of_logos_buckle#sword_of_logos_buckle_slash)ソードオブロゴスバックル(スラッシュ)$(/l)装備時に使用すると$(l:saber/riders/slash#kobuta_3_kyoudai)こぶた3兄弟$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:kobuta_3_kyoudai_wonder_ride_book",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#sword_of_logos_book_analyzer)ソードオブロゴスブック分析器$(/l)に$(l:saber/items/blank_wonder_ride_book)ブランクワンダーライドブック$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "hanselnuts_to_gretel_wonder_ride_book",
+			"title": "ヘンゼルナッツとグレーテル",
+			"text": "登場作品:$(li)仮面ライダーセイバー (2020年TV放送)$(br2)$(l:saber/devices/sword_of_logos_buckle#sword_of_logos_buckle_slash)ソードオブロゴスバックル(スラッシュ)$(/l)の作成に使用されます。$(br2)$(l:saber/devices/seiken_swordriver#seiken_swordriver_saber)聖剣ソードライバー(セイバー)$(/l)装備時に使用すると$(l:saber/riders/saber#hanselnuts_to_gretel)ヘンゼルナッツとグレーテル$(/l)に変身できます。$(br)$(l:saber/devices/seiken_swordriver#seiken_swordriver_blades)聖剣ソードライバー(ブレイズ)$(/l)装備時に使用すると$(l:saber/riders/blades#hanselnuts_to_gretel)ヘンゼルナッツとグレーテル$(/l)に変身できます。$(br)$(l:saber/devices/sword_of_logos_buckle#sword_of_logos_buckle_slash)ソードオブロゴスバックル(スラッシュ)$(/l)装備時に使用すると$(l:saber/riders/slash#hanselnuts_to_gretel)ヘンゼルナッツとグレーテル$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:hanselnuts_to_gretel_wonder_ride_book",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#sword_of_logos_book_analyzer)ソードオブロゴスブック分析器$(/l)に$(l:saber/items/blank_wonder_ride_book)ブランクワンダーライドブック$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "bremen_no_rock_band_wonder_ride_book",
+			"title": "ブレーメンのロックバンド",
+			"text": "登場作品:$(li)仮面ライダーセイバー (2020年TV放送)$(br2)$(l:saber/devices/seiken_swordriver#seiken_swordriver_saber)聖剣ソードライバー(セイバー)$(/l)装備時に使用すると$(l:saber/riders/saber#bremen_no_rock_band)ブレーメンのロックバンド$(/l)に変身できます。$(br)$(l:saber/devices/seiken_swordriver#seiken_swordriver_blades)聖剣ソードライバー(ブレイズ)$(/l)装備時に使用すると$(l:saber/riders/blades#bremen_no_rock_band)ブレーメンのロックバンド$(/l)に変身できます。$(br)$(l:saber/devices/sword_of_logos_buckle#sword_of_logos_buckle_buster)ソードオブロゴスバックル(バスター)$(/l)装備時に使用すると$(l:saber/riders/buster#bremen_no_rock_band)ブレーメンのロックバンド$(/l)に変身できます。$(br)$(l:saber/devices/sword_of_logos_buckle#sword_of_logos_buckle_slash)ソードオブロゴスバックル(スラッシュ)$(/l)装備時に使用すると$(l:saber/riders/slash#bremen_no_rock_band)ブレーメンのロックバンド$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:bremen_no_rock_band_wonder_ride_book",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#sword_of_logos_book_analyzer)ソードオブロゴスブック分析器$(/l)に$(l:saber/items/blank_wonder_ride_book)ブランクワンダーライドブック$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "jaaku_dragon_wonder_ride_book",
+			"title": "ジャアクドラゴン",
+			"text": "登場作品:$(li)仮面ライダーセイバー (2020年TV放送)$(br2)$(l:saber/devices/jaken_caliburdriver)邪剣カリバードライバー$(/l)の作成に使用されます。$(br2)$(l:saber/devices/seiken_swordriver#seiken_swordriver_blades)聖剣ソードライバー(ブレイズ)$(/l)装備時に使用すると$(l:saber/riders/blades#jaaku_dragon)ジャアクドラゴン$(/l)に変身できます。$(br)$(l:saber/devices/seiken_swordriver#seiken_swordriver_espada)聖剣ソードライバー(エスパーダ)$(/l)装備時に使用すると$(l:saber/riders/espada#jaaku_dragon)ジャアクドラゴン$(/l)に変身できます。$(br)$(l:saber/devices/jaken_caliburdriver)邪剣カリバードライバー$(/l)装備時に使用すると$(l:saber/riders/calibur#jaaku_dragon)ジャアクドラゴン$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:jaaku_dragon_wonder_ride_book",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:saber/mobs/calibur)仮面ライダーカリバー$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "jaou_dragon_wonder_ride_book",
+			"title": "ジャオウドラゴン",
+			"text": "登場作品:$(li)仮面ライダーセイバー (2020年TV放送)$(br2)$(l:saber/devices/jaken_caliburdriver)邪剣カリバードライバー$(/l)装備時に使用すると$(l:saber/riders/calibur#jaou_dragon)ジャオウドラゴン$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:jaou_dragon_wonder_ride_book",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:saber/mobs/calibur)仮面ライダーカリバー$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "kin_no_buki_gin_no_buki_wonder_ride_book",
+			"title": "金の武器 銀の武器",
+			"text": "登場作品:$(li)仮面ライダーセイバー (2020年TV放送)$(br2)$(l:saber/devices/seiken_saikou_driver)聖剣サイコウドライバー$(/l)の作成に使用されます。$(br2)$(l:saber/devices/seiken_saikou_driver)聖剣サイコウドライバー$(/l)装備時に使用すると$(l:saber/riders/saikou#saikou)基本フォーム$(/l)と$(l:saber/riders/saikou#shadow)最光シャドー$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:kin_no_buki_gin_no_buki_wonder_ride_book",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#sword_of_logos_book_analyzer)ソードオブロゴスブック分析器$(/l)に$(l:saber/items/blank_wonder_ride_book)ブランクワンダーライドブック$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "x_swordman_wonder_ride_book",
+			"title": "エックスソードマン",
+			"text": "登場作品:$(li)仮面ライダーセイバー (2020年TV放送)$(br2)$(l:saber/devices/seiken_saikou_driver)聖剣サイコウドライバー$(/l)装備時に使用すると$(l:saber/riders/saikou#x_swordman)エックスソードマン$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:saber/x_swordman_wonder_ride_book"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "konchuu_daihyakka_wonder_ride_book",
+			"title": "昆虫大百科",
+			"text": "登場作品:$(li)仮面ライダーセイバー (2020年TV放送)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:konchuu_daihyakka_wonder_ride_book",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:saber/mobs/sabela)仮面ライダーサーベラ$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "ocean_history_wonder_ride_book",
+			"title": "オーシャンヒストリー",
+			"text": "登場作品:$(li)仮面ライダーセイバー (2020年TV放送)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:ocean_history_wonder_ride_book",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:saber/mobs/durendal)仮面ライダデュランダル$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "omni_force_wonder_ride_book",
+			"title": "オムニフォース",
+			"text": "登場作品:$(li)仮面ライダーセイバー (2020年TV放送)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:omni_force_wonder_ride_book",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:saber/mobs/solomon)仮面ライダーソロモン$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "grimoire_wonder_ride_book",
+			"title": "グリモワール",
+			"text": "登場作品:$(li)仮面ライダーセイバー (2020年TV放送)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:grimoire_wonder_ride_book",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:saber/mobs/storious_rider)仮面ライダーストリウス$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "tassel_dark_wonder_ride_book",
+			"title": "タッセルダーク",
+			"text": "登場作品:$(li)仮面ライダーセイバー ファイナルステージ＆番組キャストトークショー (2021年上演)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:tassel_dark_wonder_ride_book",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:saber/mobs/solomon)仮面ライダーソロモン$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "eternal_phoenix_wonder_ride_book",
+			"title": "エターナルフェニックス",
+			"text": "登場作品:$(li)劇場短編 仮面ライダーセイバー 不死鳥の剣士と破滅の本 (2020年劇場公開)$(br2)$(l:saber/devices/haken_bladriver#haken_bladriver_falchion)覇剣ブレードライバー(ファルシオン)$(/l)の作成に使用されます。$(br2)$(l:saber/devices/seiken_swordriver#seiken_swordriver_blades)聖剣ソードライバー(ブレイズ)$(/l)装備時に使用すると$(l:saber/riders/blades#eternal_phoenix)エターナルフェニックス$(/l)に変身できます。$(br)$(l:saber/devices/seiken_swordriver#seiken_swordriver_espada)聖剣ソードライバー(エスパーダ)$(/l)装備時に使用すると$(l:saber/riders/espada#eternal_phoenix)エターナルフェニックス$(/l)に変身できます。$(br)$(l:saber/devices/haken_bladriver#haken_bladriver_falchion)覇剣ブレードライバー(ファルシオン)$(/l)装備時に使用すると$(l:saber/riders/falchion#eternal_phoenix)エターナルフェニックス$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:eternal_phoenix_wonder_ride_book",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:saber/mobs/falchion)仮面ライダーファルシオン$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "amazing_siren_wonder_ride_book",
+			"title": "アメイジングセイレーン",
+			"text": "登場作品:$(li)仮面ライダーセイバー 深罪の三重奏 (2022年Vシネマ発売)$(br2)$(l:saber/devices/haken_bladriver#haken_bladriver_falchion)覇剣ブレードライバー(ファルシオン)$(/l)装備時に使用すると$(l:saber/riders/falchion#amazing_siren)アメイジングセイレーン$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:amazing_siren_wonder_ride_book",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:saber/mobs/falchion)仮面ライダーファルシオン$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "kirin_no_ongaeshi_wonder_ride_book",
+			"title": "キリンの恩返し",
+			"text": "登場作品:$(li)仮面ライダーセイバー (2020年TV放送)$(br2)$(l:saber/devices/seiken_swordriver#seiken_swordriver_saber)聖剣ソードライバー(セイバー)$(/l)装備時に使用すると$(l:saber/riders/saber#kirin_no_ongaeshi)キリンの恩返し$(/l)に変身できます。$(br)$(l:saber/devices/seiken_swordriver#seiken_swordriver_blades)聖剣ソードライバー(ブレイズ)$(/l)装備時に使用すると$(l:saber/riders/blades#kirin_no_ongaeshi)キリンの恩返し$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:kirin_no_ongaeshi_wonder_ride_book",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#sword_of_logos_book_analyzer)ソードオブロゴスブック分析器$(/l)に$(l:saber/items/blank_wonder_ride_book)ブランクワンダーライドブック$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "sarukani_wars_wonder_ride_book",
+			"title": "さるかにウォーズ",
+			"text": "登場作品:$(li)仮面ライダーセイバー (2020年TV放送)$(br2)$(l:saber/devices/seiken_swordriver#seiken_swordriver_saber)聖剣ソードライバー(セイバー)$(/l)装備時に使用すると$(l:saber/riders/saber#sarukani_wars)さるかにウォーズ$(/l)に変身できます。$(br)$(l:saber/devices/seiken_swordriver#seiken_swordriver_blades)聖剣ソードライバー(ブレイズ)$(/l)装備時に使用すると$(l:saber/riders/blades#sarukani_wars)さるかにウォーズ$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:sarukani_wars_wonder_ride_book",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#sword_of_logos_book_analyzer)ソードオブロゴスブック分析器$(/l)に$(l:saber/items/blank_wonder_ride_book)ブランクワンダーライドブック$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "bakusou_usagi_to_kame_wonder_ride_book",
+			"title": "爆走うさぎとかめ",
+			"text": "登場作品:$(li)仮面ライダーセイバー (2020年TV放送)$(br2)$(l:saber/devices/seiken_swordriver#seiken_swordriver_saber)聖剣ソードライバー(セイバー)$(/l)装備時に使用すると$(l:saber/riders/saber#bakusou_usagi_to_kame)爆走うさぎとかめ$(/l)に変身できます。$(br)$(l:saber/devices/seiken_swordriver#seiken_swordriver_blades)聖剣ソードライバー(ブレイズ)$(/l)装備時に使用すると$(l:saber/riders/blades#bakusou_usagi_to_kame)爆走うさぎとかめ$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:bakusou_usagi_to_kame_wonder_ride_book",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#sword_of_logos_book_analyzer)ソードオブロゴスブック分析器$(/l)に$(l:saber/items/blank_wonder_ride_book)ブランクワンダーライドブック$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "houshin_kamen_engi_wonder_ride_book",
+			"title": "封神仮面演技",
+			"text": "登場作品:$(li)仮面ライダーセイバー (2020年TV放送)$(br2)$(l:saber/devices/seiken_swordriver#seiken_swordriver_saber)聖剣ソードライバー(セイバー)$(/l)装備時に使用すると$(l:saber/riders/saber#houshin_kamen_engi)封神仮面演技$(/l)に変身できます。$(br)$(l:saber/devices/seiken_swordriver#seiken_swordriver_blades)聖剣ソードライバー(ブレイズ)$(/l)装備時に使用すると$(l:saber/riders/blades#houshin_kamen_engi)封神仮面演技$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:houshin_kamen_engi_wonder_ride_book",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#sword_of_logos_book_analyzer)ソードオブロゴスブック分析器$(/l)に$(l:saber/items/blank_wonder_ride_book)ブランクワンダーライドブック$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "tsuki_no_hime_kaguyan_wonder_ride_book",
+			"title": "月の姫かぐやん",
+			"text": "登場作品:$(li)仮面ライダーセイバー (2020年TV放送)$(br2)$(l:saber/devices/seiken_swordriver#seiken_swordriver_saber)聖剣ソードライバー(セイバー)$(/l)装備時に使用すると$(l:saber/riders/saber#tsuki_no_hime_kaguyan)月の姫かぐやん$(/l)に変身できます。$(br)$(l:saber/devices/seiken_swordriver#seiken_swordriver_blades)聖剣ソードライバー(ブレイズ)$(/l)装備時に使用すると$(l:saber/riders/blades#tsuki_no_hime_kaguyan)月の姫かぐやん$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:tsuki_no_hime_kaguyan_wonder_ride_book",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#sword_of_logos_book_analyzer)ソードオブロゴスブック分析器$(/l)に$(l:saber/items/blank_wonder_ride_book)ブランクワンダーライドブック$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "osha_jizou_san_wonder_ride_book",
+			"title": "おしゃじぞうさん",
+			"text": "登場作品:$(li)仮面ライダーセイバー (2020年TV放送)$(br2)$(l:saber/devices/seiken_swordriver#seiken_swordriver_saber)聖剣ソードライバー(セイバー)$(/l)装備時に使用すると$(l:saber/riders/saber#osha_jizou_san)おしゃじぞうさん$(/l)に変身できます。$(br)$(l:saber/devices/seiken_swordriver#seiken_swordriver_blades)聖剣ソードライバー(ブレイズ)$(/l)装備時に使用すると$(l:saber/riders/blades#osha_jizou_san)おしゃじぞうさん$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:osha_jizou_san_wonder_ride_book",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#sword_of_logos_book_analyzer)ソードオブロゴスブック分析器$(/l)に$(l:saber/items/blank_wonder_ride_book)ブランクワンダーライドブック$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "issun_bushi_wonder_ride_book",
+			"title": "一寸武士",
+			"text": "登場作品:$(li)仮面ライダーセイバー (2020年TV放送)$(br2)$(l:saber/devices/seiken_swordriver#seiken_swordriver_saber)聖剣ソードライバー(セイバー)$(/l)装備時に使用すると$(l:saber/riders/saber#issun_bushi)一寸武士$(/l)に変身できます。$(br)$(l:saber/devices/seiken_swordriver#seiken_swordriver_blades)聖剣ソードライバー(ブレイズ)$(/l)装備時に使用すると$(l:saber/riders/blades#issun_bushi)一寸武士$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:issun_bushi_wonder_ride_book",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#sword_of_logos_book_analyzer)ソードオブロゴスブック分析器$(/l)に$(l:saber/items/blank_wonder_ride_book)ブランクワンダーライドブック$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "daishougun_momoichirou_wonder_ride_book",
+			"title": "大将軍桃一郎",
+			"text": "登場作品:$(li)仮面ライダーセイバー (2020年TV放送)$(br2)$(l:saber/devices/seiken_swordriver#seiken_swordriver_saber)聖剣ソードライバー(セイバー)$(/l)装備時に使用すると$(l:saber/riders/saber#daishougun_momoichirou)大将軍桃一郎$(/l)に変身できます。$(br)$(l:saber/devices/seiken_swordriver#seiken_swordriver_blades)聖剣ソードライバー(ブレイズ)$(/l)装備時に使用すると$(l:saber/riders/blades#daishougun_momoichirou)大将軍桃一郎$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:daishougun_momoichirou_wonder_ride_book",
+			"title": " ",
+			"text": "$(l:saber/structures/northern_base)ノーザンベース$(/l)内部にて入手可能。$(br2)$(l:misc/blocks/machine_blocks#sword_of_logos_book_analyzer)ソードオブロゴスブック分析器$(/l)に$(l:saber/items/blank_wonder_ride_book)ブランクワンダーライドブック$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "daikengou_urashimajirou_wonder_ride_book",
+			"title": "大剣豪浦島二郎",
+			"text": "登場作品:$(li)仮面ライダーセイバー (2020年TV放送)$(br2)$(l:saber/devices/seiken_swordriver#seiken_swordriver_saber)聖剣ソードライバー(セイバー)$(/l)装備時に使用すると$(l:saber/riders/saber#daikengou_urashimajirou)大剣豪浦島二郎$(/l)に変身できます。$(br)$(l:saber/devices/seiken_swordriver#seiken_swordriver_blades)聖剣ソードライバー(ブレイズ)$(/l)装備時に使用すると$(l:saber/riders/blades#daikengou_urashimajirou)大剣豪浦島二郎$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:daikengou_urashimajirou_wonder_ride_book",
+			"title": " ",
+			"text": "$(l:saber/structures/northern_base)ノーザンベース$(/l)内部にて入手可能。$(br2)$(l:misc/blocks/machine_blocks#sword_of_logos_book_analyzer)ソードオブロゴスブック分析器$(/l)に$(l:saber/items/blank_wonder_ride_book)ブランクワンダーライドブック$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "daiyokozuna_kinzaburou_wonder_ride_book",
+			"title": "大横綱金三郎",
+			"text": "登場作品:$(li)仮面ライダーセイバー (2020年TV放送)$(br2)$(l:saber/devices/seiken_swordriver#seiken_swordriver_saber)聖剣ソードライバー(セイバー)$(/l)装備時に使用すると$(l:saber/riders/saber#daiyokozuna_kinzaburou)大横綱金三郎$(/l)に変身できます。$(br)$(l:saber/devices/seiken_swordriver#seiken_swordriver_blades)聖剣ソードライバー(ブレイズ)$(/l)装備時に使用すると$(l:saber/riders/blades#daiyokozuna_kinzaburou)大横綱金三郎$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:daiyokozuna_kinzaburou_wonder_ride_book",
+			"title": " ",
+			"text": "$(l:saber/structures/northern_base)ノーザンベース$(/l)内部にて入手可能。$(br2)$(l:misc/blocks/machine_blocks#sword_of_logos_book_analyzer)ソードオブロゴスブック分析器$(/l)に$(l:saber/items/blank_wonder_ride_book)ブランクワンダーライドブック$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "king_of_arthur_wonder_ride_book",
+			"title": "キングオブアーサー",
+			"text": "登場作品:$(li)仮面ライダーセイバー (2020年TV放送)$(br2)$(l:saber/devices/seiken_swordriver#seiken_swordriver_saber)聖剣ソードライバー(セイバー)$(/l)装備時に使用すると$(l:saber/riders/saber#king_of_arthur)キングオブアーサー$(/l)に変身できます。$(br)$(l:saber/devices/seiken_swordriver#seiken_swordriver_blades)聖剣ソードライバー(ブレイズ)$(/l)装備時に使用すると$(l:saber/riders/blades#king_of_arthur)キングオブアーサー$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:king_of_arthur_wonder_ride_book",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#sword_of_logos_book_analyzer)ソードオブロゴスブック分析器$(/l)に$(l:saber/items/blank_wonder_ride_book)ブランクワンダーライドブック$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "dragonic_knight_wonder_ride_book",
+			"title": "ドラゴニックナイト",
+			"text": "登場作品:$(li)仮面ライダーセイバー (2020年TV放送)$(br2)$(l:saber/devices/seiken_swordriver#seiken_swordriver_saber)聖剣ソードライバー(セイバー)$(/l)装備時に使用すると$(l:saber/riders/saber#dragonic_knight)ドラゴニックナイト$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:dragonic_knight_wonder_ride_book",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:saber/mobs/calibur)仮面ライダーカリバー$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "emotional_dragon_wonder_ride_book",
+			"title": "エモーショナルドラゴン",
+			"text": "登場作品:$(li)劇場短編 仮面ライダーセイバー 不死鳥の剣士と破滅の本 (2020年劇場公開)$(br2)$(l:saber/devices/seiken_swordriver#seiken_swordriver_saber)聖剣ソードライバー(セイバー)$(/l)装備時に使用すると$(l:saber/riders/saber#emotional_dragon)エモーショナルドラゴン$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:emotional_dragon_wonder_ride_book",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:saber/mobs/falchion)仮面ライダーファルシオン$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "primitive_dragon_wonder_ride_book",
+			"title": "プリミティブドラゴン",
+			"text": "登場作品:$(li)仮面ライダーセイバー (2020年TV放送)$(br2)$(l:saber/devices/seiken_swordriver#seiken_swordriver_saber)聖剣ソードライバー(セイバー)$(/l)装備時に使用すると$(l:saber/riders/saber#primitive_dragon)プリミティブドラゴン$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:saber/primitive_dragon_wonder_ride_book"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "elemental_dragon_wonder_ride_book",
+			"title": "エレメンタルドラゴン",
+			"text": "登場作品:$(li)仮面ライダーセイバー (2020年TV放送)$(br2)$(l:saber/devices/seiken_swordriver#seiken_swordriver_saber)聖剣ソードライバー(セイバー)$(/l)装備時に使用すると$(l:saber/riders/saber#elemental_primitive_dragon)エレメンタルドラゴン$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:elemental_dragon_wonder_ride_book",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:saber/mobs/legeiel_forbidden)レジエル・フォビドゥン$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "wonder_almighty_wonder_ride_book",
+			"title": "ワンダーオールマイティ",
+			"text": "登場作品:$(li)仮面ライダーセイバー (2020年TV放送)$(br2)$(l:saber/devices/seiken_swordriver#seiken_swordriver_saber)聖剣ソードライバー(セイバー)$(/l)装備時に使用すると$(l:saber/riders/saber#almighty_saber)ワンダーオールマイティ$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:wonder_almighty_wonder_ride_book",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:saber/mobs/storious_rider)仮面ライダーストリウス$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "super_hero_senki_wonder_ride_book",
+			"title": "スーパーヒーロー戦記",
+			"text": "登場作品:$(li)セイバー+ゼンカイジャー スーパーヒーロー戦記 (2021年劇場公開)$(br2)$(l:saber/devices/seiken_swordriver#seiken_swordriver_saber)聖剣ソードライバー(セイバー)$(/l)装備時に使用すると$(l:saber/riders/saber#super_hero_senki)スーパーヒーロー戦記$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:super_hero_senki_wonder_ride_book",
+			"title": " ",
+			"text": "サバイバルでの入手は現時点で不可能です。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "king_lion_daisenki_wonder_ride_book",
+			"title": "キングライオン大戦記",
+			"text": "登場作品:$(li)仮面ライダーセイバー (2020年TV放送)$(br2)$(l:saber/devices/seiken_swordriver#seiken_swordriver_blades)聖剣ソードライバー(ブレイズ)$(/l)装備時に使用すると$(l:saber/riders/blades#king_lion_daisenki)キングライオン大戦記$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:king_lion_daisenki_wonder_ride_book",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:saber/mobs/zooous)ズオス$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "tategami_hyoujuu_senki_wonder_ride_book",
+			"title": "タテガミ氷獣戦記",
+			"text": "登場作品:$(li)仮面ライダーセイバー (2020年TV放送)$(br2)$(l:saber/devices/seiken_swordriver#seiken_swordriver_blades)聖剣ソードライバー(ブレイズ)$(/l)装備時に使用すると$(l:saber/riders/blades#tategami_hyoujuusenki)タテガミ氷獣戦記$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:saber/tategami_hyoujuu_senki_wonder_ride_book"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "arabiana_night_wonder_ride_book",
+			"title": "アラビアーナナイト",
+			"text": "登場作品:$(li)仮面ライダーセイバー 深罪の三重奏 (2022年Vシネマ発売)$(br2)$(l:saber/devices/seiken_swordriver#seiken_swordriver_espada)聖剣ソードライバー(エスパーダ)$(/l)装備時に使用すると$(l:saber/riders/espada#arabiana_night)アラビアーナナイト$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:arabiana_night_wonder_ride_book",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:saber/mobs/falchion)仮面ライダーファルシオン$(/l) ($(l:saber/items/wonder_ride_books#lamp_do_alngina_wonder_ride_book)ランプドアランジーナ$(/l)と$(l:saber/items/wonder_ride_books#wonder_world_story_of_raimeiken_ikazuchi_wonder_ride_book)ワンダーワールド物語 雷鳴剣黄雷$(/l)を所持している状態でのみ上記2つを消費しドロップ)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "gaikotsu_ninjaden_wonder_ride_book",
+			"title": "骸骨忍者伝",
+			"text": "登場作品:$(li)仮面ライダーアウトサイダーズ (2022年配信開始)$(br2)$(l:saber/devices/seiken_swordriver#seiken_swordriver_desast)聖剣ソードライバー(デザスト)$(/l)の作成に使用されます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:gaikotsu_ninjaden_wonder_ride_book",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:zero_one/mobs/ark_zero)仮面ライダーアークゼロ$(/l) (撃破した際に所持している$(l:saber/items/alter_ride_books#desast_alter_ride_book)デザスト(アルターライドブック)$(/l)が変化します)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "televi_kun_wonder_ride_book",
+			"title": "てれびくん",
+			"text": "登場作品:$(li)仮面ライダーバー集合絵!ヒーロー!!爆誕ドラゴンてれびくん (2021年OV発売)$(br2)$(l:saber/devices/seiken_swordriver#seiken_swordriver_saber)聖剣ソードライバー(セイバー)$(/l)装備時に使用すると$(l:saber/riders/saber#televi_kun)てれびくん$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:televi_kun_wonder_ride_book",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#sword_of_logos_book_analyzer)ソードオブロゴスブック分析器$(/l)に$(l:saber/items/blank_wonder_ride_book)ブランクワンダーライドブック$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "ultimate_bahamut_wonder_ride_book",
+			"title": "アルティメットバハムート",
+			"text": "登場作品:$(li)仮面ライダーセイバー ファイナルステージ＆番組キャストトークショー (2021年上演)$(br2)$(l:saber/devices/seiken_swordriver#seiken_swordriver_saber)聖剣ソードライバー(セイバー)$(/l)装備時に使用すると$(l:saber/riders/saber#ultimate_bahamut)アルティメットバハムート$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:ultimate_bahamut_wonder_ride_book",
+			"title": " ",
+			"text": "$(l:saber/items/wonder_ride_books#tassel_dark_wonder_ride_book)タッセルダーク$(/l)を所持している状態で$(l:misc/blocks/machine_blocks#sword_of_logos_book_analyzer)ソードオブロゴスブック分析器$(/l)に$(l:saber/items/blank_wonder_ride_book)ブランクワンダーライドブック$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "wonder_world_story_of_kaenken_rekka_wonder_ride_book",
+			"title": "ワンダーワールド物語 火炎剣烈火",
+			"text": "登場作品:$(li)仮面ライダーセイバー (2020年TV放送)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:wonder_world_story_of_kaenken_rekka_wonder_ride_book",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#sword_of_logos_book_analyzer)ソードオブロゴスブック分析器$(/l)に$(l:saber/items/blank_wonder_world_story_wonder_ride_book)ブランクワンダーワールド物語ワンダーライドブック$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "wonder_world_story_of_suiseiken_nagare_wonder_ride_book",
+			"title": "ワンダーワールド物語 水勢剣流水",
+			"text": "登場作品:$(li)仮面ライダーセイバー (2020年TV放送)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:wonder_world_story_of_suiseiken_nagare_wonder_ride_book",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#sword_of_logos_book_analyzer)ソードオブロゴスブック分析器$(/l)に$(l:saber/items/blank_wonder_world_story_wonder_ride_book)ブランクワンダーワールド物語ワンダーライドブック$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "wonder_world_story_of_raimeiken_ikazuchi_wonder_ride_book",
+			"title": "ワンダーワールド物語 雷鳴剣黄雷",
+			"text": "登場作品:$(li)仮面ライダーセイバー (2020年TV放送)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:wonder_world_story_of_raimeiken_ikazuchi_wonder_ride_book",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#sword_of_logos_book_analyzer)ソードオブロゴスブック分析器$(/l)に$(l:saber/items/blank_wonder_world_story_wonder_ride_book)ブランクワンダーワールド物語ワンダーライドブック$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "wonder_world_story_of_ankokuken_kurayami_wonder_ride_book",
+			"title": "ワンダーワールド物語 暗黒剣月闇",
+			"text": "登場作品:$(li)仮面ライダーセイバー (2020年TV放送)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:wonder_world_story_of_ankokuken_kurayami_wonder_ride_book",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#sword_of_logos_book_analyzer)ソードオブロゴスブック分析器$(/l)に$(l:saber/items/blank_wonder_world_story_wonder_ride_book)ブランクワンダーワールド物語ワンダーライドブック$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "wonder_world_story_of_dogouken_gekido_wonder_ride_book",
+			"title": "ワンダーワールド物語 土豪剣激土",
+			"text": "登場作品:$(li)仮面ライダーセイバー (2020年TV放送)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:wonder_world_story_of_dogouken_gekido_wonder_ride_book",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#sword_of_logos_book_analyzer)ソードオブロゴスブック分析器$(/l)に$(l:saber/items/blank_wonder_world_story_wonder_ride_book)ブランクワンダーワールド物語ワンダーライドブック$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "wonder_world_story_of_fuusouken_hayate_wonder_ride_book",
+			"title": "ワンダーワールド物語 風双剣翠風",
+			"text": "登場作品:$(li)仮面ライダーセイバー (2020年TV放送)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:wonder_world_story_of_fuusouken_hayate_wonder_ride_book",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#sword_of_logos_book_analyzer)ソードオブロゴスブック分析器$(/l)に$(l:saber/items/blank_wonder_world_story_wonder_ride_book)ブランクワンダーワールド物語ワンダーライドブック$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "wonder_world_story_of_onjuuken_suzune_wonder_ride_book",
+			"title": "ワンダーワールド物語 音銃剣鈴音",
+			"text": "登場作品:$(li)仮面ライダーセイバー (2020年TV放送)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:wonder_world_story_of_onjuuken_suzune_wonder_ride_book",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#sword_of_logos_book_analyzer)ソードオブロゴスブック分析器$(/l)に$(l:saber/items/blank_wonder_world_story_wonder_ride_book)ブランクワンダーワールド物語ワンダーライドブック$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "wonder_world_story_of_kougouken_saikou_wonder_ride_book",
+			"title": "ワンダーワールド物語 光剛剣最光",
+			"text": "登場作品:$(li)仮面ライダーセイバー (2020年TV放送)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:wonder_world_story_of_kougouken_saikou_wonder_ride_book",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#sword_of_logos_book_analyzer)ソードオブロゴスブック分析器$(/l)に$(l:saber/items/blank_wonder_world_story_wonder_ride_book)ブランクワンダーワールド物語ワンダーライドブック$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "wonder_world_story_of_mumeiken_kyomu_wonder_ride_book",
+			"title": "ワンダーワールド物語 無銘剣虚無",
+			"text": "登場作品:$(li)GP12 ワンダーワールド物語無銘剣虚無ワンダーライドブック (2021年玩具収録)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:wonder_world_story_of_mumeiken_kyomu_wonder_ride_book",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#sword_of_logos_book_analyzer)ソードオブロゴスブック分析器$(/l)に$(l:saber/items/blank_wonder_world_story_wonder_ride_book)ブランクワンダーワールド物語ワンダーライドブック$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "wonder_world_story_of_eneiken_noroshi_wonder_ride_book",
+			"title": "ワンダーワールド物語 煙叡剣狼煙",
+			"text": "登場作品:$(li)SG08 ワンダーワルド物語 煙叡剣狼煙ワンダーライドブック (2021年玩具収録)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:wonder_world_story_of_eneiken_noroshi_wonder_ride_book",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#sword_of_logos_book_analyzer)ソードオブロゴスブック分析器$(/l)に$(l:saber/items/blank_wonder_world_story_wonder_ride_book)ブランクワンダーワールド物語ワンダーライドブック$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "wonder_world_story_of_jikokuken_kaiji_wonder_ride_book",
+			"title": "ワンダーワールド物語 時国剣界時",
+			"text": ""
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:wonder_world_story_of_jikokuken_kaiji_wonder_ride_book",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#sword_of_logos_book_analyzer)ソードオブロゴスブック分析器$(/l)に$(l:saber/items/blank_wonder_world_story_wonder_ride_book)ブランクワンダーワールド物語ワンダーライドブック$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "happy_brave_dragon_wonder_ride_book",
+			"title": "ハッピーブレイブドラゴン",
+			"text": "登場作品:$(li)キャラデコクリスマス 仮面ライダーセイバー (2020年発売)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:happy_brave_dragon_wonder_ride_book",
+			"title": " ",
+			"text": "$(l:misc/items/gift)プレゼント$(/l)を開封することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "ghost_ijinroku_wonder_ride_book",
+			"title": "ゴースト偉人録",
+			"text": "登場作品:$(li)仮面ライダーセイバー×ゴースト (2021年配信開始)$(br2)$(l:saber/devices/seiken_swordriver#seiken_swordriver_saber)聖剣ソードライバー(セイバー)$(/l)装備時に使用すると$(l:saber/riders/saber#ghost_ijinroku)ゴースト偉人録$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:saber/ghost_ijinroku_wonder_ride_book"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "specter_gekikou_senki_wonder_ride_book",
+			"title": "スペクター激昂戦記",
+			"text": "登場作品:$(li)仮面ライダースペクター×ブレイズ (2021年配信開始)$(br2)$(l:saber/devices/seiken_swordriver#seiken_swordriver_blades)聖剣ソードライバー(ブレイズ)$(/l)装備時に使用すると$(l:saber/riders/blades#specter_gekikou_senki)スペクター激昂戦記$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:saber/specter_gekikou_senki_wonder_ride_book"
+		}
+	]
+}

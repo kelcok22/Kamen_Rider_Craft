@@ -1,0 +1,134 @@
+{
+	"name": "仮面ライダーキバ",
+	"icon": "kamenridercraft:wakeupfuestle",
+	"category": "kamenridercraft:kiva/riders",
+	"sortnum": 0,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"anchor": "kiva",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:kivadriver\",components:{custom_data:{slot_tex1:\"kamenridercraft:wakeupfuestle\"}},Count:1b},{id:\"kamenridercraft:kivalegs\",Count:1b},{id:\"kamenridercraft:kivatroso\",Count:1b},{id:\"kamenridercraft:kivahead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "キバフォーム",
+			"text": "$(l:kiva/items/fuestles#wakeupfuestle)ウェイクアップフエッスル(キバ)$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーキバ",
+			"text": "登場作品:$(li)仮面ライダーキバ (2008年TV放送)$(br2)$(l:kiva/devices/kivadriver)キバットベルト$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇$(li)耐性$(li)攻撃力上昇"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "garulu",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:kivadriver\",components:{custom_data:{slot_tex1:\"kamenridercraft:garulufuestle\"}},Count:1b},{id:\"kamenridercraft:kivalegs\",Count:1b},{id:\"kamenridercraft:kivatroso\",Count:1b},{id:\"kamenridercraft:kivahead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ガルルフォーム",
+			"text": "$(l:kiva/items/fuestles#garulufuestle)ガルルフエッスル$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーキバ",
+			"text": "登場作品:$(li)仮面ライダーキバ (2008年TV放送)$(br2)$(l:kiva/devices/kivadriver)キバットベルト$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 II$(li)跳躍力上昇 II$(li)攻撃力上昇"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "basshaa",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:kivadriver\",components:{custom_data:{slot_tex1:\"kamenridercraft:basshaafuestle\"}},Count:1b},{id:\"kamenridercraft:kivalegs\",Count:1b},{id:\"kamenridercraft:kivatroso\",Count:1b},{id:\"kamenridercraft:kivahead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "バッシャーフォーム",
+			"text": "$(l:kiva/items/fuestles#basshaafuestle)バッシャーフエッスル$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーキバ",
+			"text": "登場作品:$(li)仮面ライダーキバ (2008年TV放送)$(br2)$(l:kiva/devices/kivadriver)キバットベルト$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇$(li)耐性$(li)採掘速度上昇 III"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "dogga",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:kivadriver\",components:{custom_data:{slot_tex1:\"kamenridercraft:doggafuestle\"}},Count:1b},{id:\"kamenridercraft:kivalegs\",Count:1b},{id:\"kamenridercraft:kivatroso\",Count:1b},{id:\"kamenridercraft:kivahead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ドッガフエッスル",
+			"text": "$(l:kiva/items/fuestles#doggafuestle)ドッガフエッスル$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーキバ",
+			"text": "登場作品:$(li)仮面ライダーキバ (2008年TV放送)$(br2)$(l:kiva/devices/kivadriver)キバットベルト$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度低下$(li)耐性 II$(li)攻撃力上昇 II"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "dogabaki",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:kivadriver\",components:{custom_data:{slot_tex1:\"kamenridercraft:dogabaki\"}},Count:1b},{id:\"kamenridercraft:kivalegs\",Count:1b},{id:\"kamenridercraft:kivatroso\",Count:1b},{id:\"kamenridercraft:kivahead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ドガバキフォーム",
+			"text": "$(l:kiva/items/fuestles#wakeupfuestle)ウェイクアップフエッスル$(/l)、$(l:kiva/items/fuestles#garulufuestle)ガルルフエッスル$(/l)、$(l:kiva/items/fuestles#basshaafuestle)バッシャーフエッスル$(/l)、$(l:kiva/items/fuestles#doggafuestle)ドッガフエッスル$(/l)すべてを所持している状態でどれか一つをスニークしながら使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーキバ",
+			"text": "登場作品:$(li)仮面ライダーキバ (2008年TV放送)$(br2)$(l:kiva/devices/kivadriver)キバットベルト$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 II$(li)衰弱$(li)耐性 II$(li)採掘速度上昇$(li)跳躍力上昇$(li)攻撃力上昇 II"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "emperor",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:kivadriver\",components:{custom_data:{slot_tex1:\"kamenridercraft:tatsulot\"}},Count:1b},{id:\"kamenridercraft:kivalegs\",Count:1b},{id:\"kamenridercraft:kivatroso\",Count:1b},{id:\"kamenridercraft:kivahead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "エンペラーフォーム",
+			"text": "$(l:kiva/items/fuestles#tatsulot)タツロット$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーキバ",
+			"text": "登場作品:$(li)仮面ライダーキバ (2008年TV放送)$(br2)$(l:kiva/devices/kivadriver)キバットベルト$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 III$(li)耐性 III$(li)再生能力 II$(li)採掘速度上昇 II$(li)跳躍力上昇 II$(li)攻撃力上昇 III"
+		},
+      {
+        "type": "patchouli:entity",
+        "anchor": "flight_style",
+        "entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:kivadriver\",components:{custom_data:{slot_tex1:\"kamenridercraft:flight_style_fuestle\"}},Count:1b},{id:\"kamenridercraft:kivalegs\",Count:1b},{id:\"kamenridercraft:kivatroso\",Count:1b},{id:\"kamenridercraft:kivahead\",Count:1b}]}",
+        "scale": -1,
+        "offset": 0.1,
+        "name": "飛翔体",
+        "text": "$(l:kiva/riders/kiva#emperor)エンペラーフォーム$(/l)変身時に$(l:kiva/items/fuestles#keyfuestle)ウェイクアップフエッスル(レイ/アーク)$(/l)を使用することで変身可能。"
+      },
+      {
+        "type": "patchouli:text",
+        "title": "仮面ライダーキバ",
+        "text": "登場作品:$(li)仮面ライダーキバ (2008年TV放送)$(br2)$(l:kiva/devices/kivadriver)キバットベルト$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 III$(li)耐性 III$(li)再生能力 II$(li)採掘速度上昇 II$(li)跳躍力上昇 II$(li)攻撃力上昇 III$(li)飛行"
+      },
+		{
+			"type": "patchouli:entity",
+			"anchor": "dogabaki_emperor",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:kivadriver\",components:{custom_data:{slot_tex1:\"kamenridercraft:dogabaki_emperor\"}},Count:1b},{id:\"kamenridercraft:kivalegs\",Count:1b},{id:\"kamenridercraft:kivatroso\",Count:1b},{id:\"kamenridercraft:kivahead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ドガバキエンペラーフォーム",
+			"text": "$(l:kiva/items/fuestles#wakeupfuestle)ウェイクアップフエッスル$(/l)、$(l:kiva/items/fuestles#garulufuestle)ガルルフエッスル$(/l)、$(l:kiva/items/fuestles#basshaafuestle)バッシャーフエッスル$(/l)、$(l:kiva/items/fuestles#doggafuestle)ドッガフエッスル$(/l)を所持している状態でスニークしながら$(l:kiva/items/fuestles#tatsulot)タツロット$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーキバ",
+			"text": "登場作品:$(li)仮面ライダーキバ アドベンチャーバトルDVD 〜キミもキバになろう〜 (2008年OV発売)$(br2)$(l:kiva/devices/kivadriver)キバットベルト$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 V$(li)衰弱 II$(li)耐性 IV$(li)再生能力$(li)採掘速度上昇 III$(li)跳躍力上昇 II$(li)攻撃力上昇 V"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "red_emperor",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:kivadriver\",components:{custom_data:{slot_tex1:\"kamenridercraft:kiva_says_fuestle\"}},Count:1b},{id:\"kamenridercraft:kivalegs\",Count:1b},{id:\"kamenridercraft:kivatroso\",Count:1b},{id:\"kamenridercraft:kivahead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "エンペラーフォームレッドバージョン",
+			"text": "$(l:kiva/items/fuestles#kiva_says_fuestle)キバッテフエッスル$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーキバ",
+			"text": "登場作品:$(li)ライダーヒーローシリーズ(てれびくん応募企画限定) (2008年玩具収録)$(br2)$(l:kiva/devices/kivadriver)キバットベルト$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 III$(li)耐性 III$(li)再生能力 II$(li)採掘速度上昇 II$(li)跳躍力上昇 II$(li)攻撃力上昇 III"
+		}
+	]
+}

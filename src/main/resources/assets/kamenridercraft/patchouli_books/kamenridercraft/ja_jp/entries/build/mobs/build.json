@@ -1,0 +1,17 @@
+{
+	"name": "仮面ライダービルド(葛城忍Ver.)",
+	"icon": "kamenridercraft:build_logo",
+	"category": "kamenridercraft:build/mobs",
+	"sortnum": 8,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"entity": "kamenridercraft:build",
+			"text": "登場作品:$(li)仮面ライダービルド (2017年TV放送)$(br)体力: 100"
+		},
+		{
+			"type": "patchouli:text",
+			"text": "$(l:build/mobs/seito_guardian)ガーディアン(西都ver.)$(/l)を撃破した際に5％の確率で出現します。$(br2)ドロップ品$(li)2-4 $(l:build/items/full_bottle)エンプティボトル$(/l)$(li)1 $(l:build/items/fullbottles#ninja_full_bottle)忍者フルボトル$(/l) (40%)$(li)1 $(l:build/items/fullbottles#comic_full_bottle)コミックフルボトル$(/l) (40%)$(li)1 $(l:build/arsenal/pandora_panel_seito)パンドラパネル(西都)$(/l) (13.3%)$(li)1 $(l:build/items/fullbottles#unfinished_genius_full_bottle)未完成のジーニアスフルボトル$(/l) (6.7%)"
+		}
+	]
+}

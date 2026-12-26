@@ -1,0 +1,16 @@
+{
+	"name": "トランスチームガン",
+	"icon": "kamenridercraft:transteam_gun",
+	"category": "kamenridercraft:build/arsenal",
+	"sortnum": 9,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダービルド (2017年TV放送)$(br2)$(l:build/riders/blood_stalk)ブラッドスターク$(/l)と$(l:build/riders/night_rogue)ナイトローグ$(/l)と$(l:build/riders/evol)仮面ライダーエボル$(/l)の使用する武器として登場しました。$(br2)$(l:build/devices/transteam_gun#transteam_gun_night_rogue)トランスチームガン(ナイトローグ)$(/l)の入手に使用されます。$(br2)$(l:build/items/fullbottles#lost_cobra_full_bottle)ロストコブラフルボトル$(/l)をオフハンドに持った状態で使用すると$(l:build/devices/transteam_gun#transteam_gun_blood_stalk)トランスチームガン(ブラッドスターク)$(/l)を入手できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:build/transteam_gun"
+		}
+	]
+}

@@ -1,0 +1,20 @@
+{
+	"name": "闇のライダーマン",
+	"icon": "kamenridercraft:sinister_pachinko_ball",
+	"category": "kamenridercraft:v3/riders",
+	"sortnum": 3,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:dark_riderman_belt\",Count:1b},{id:\"kamenridercraft:v3legs\",Count:1b},{id:\"kamenridercraft:v3troso\",Count:1b},{id:\"kamenridercraft:v3head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": " "
+		},
+		{
+			"type": "patchouli:text",
+			"title": "闇のライダーマン",
+			"text": "登場作品:$(li)CRぱちんこ仮面ライダー フルスロットル (2015年導入)$(br2)$(l:v3/devices/rider_buckle#dark_riderman_belt)ライダーバックル(闇のライダーマン)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)再生能力$(li)採掘速度上昇 III$(li)攻撃力上昇 II"
+		}
+	]
+}

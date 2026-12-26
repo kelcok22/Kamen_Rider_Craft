@@ -1,0 +1,293 @@
+{
+	"name": "食べ物",
+	"icon": "kamenridercraft:vienna_coffee",
+	"category": "kamenridercraft:misc/items",
+	"sortnum": 2,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"anchor": "coffee",
+			"text": "飲むと満腹度を2回復させ、移動速度上昇 IIのステータス効果を付与します。$(br2)$(l:gavv/items/prototype_cup_gochizo)人造ゴチゾウ$(/l)を所持した状態で飲むと$(l:gavv/items/gochizo#frappeis_gochizo)フラッペいずゴチゾウ$(/l)を入手できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:coffee",
+			"text": "$(l:misc/city/urban_area#nascita)カフェ Nascita$(/l)内部にて入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "vienna_coffee",
+			"title": "ウイーンコーヒー",
+			"text": "飲むと満腹度を2回復させます。$(br2)$(l:den_o/mobs/momotaros)モモタロス$(/l)、$(l:den_o/mobs/urataros)ウラタロス$(/l)、$(l:den_o/mobs/kintaros)キンタロス$(/l)、$(l:den_o/mobs/ryutaros)リュウタロス$(/l)に与えると仲間にできます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:vienna_coffee",
+			"title": " ",
+			"text": "$(l:den_o/structures/denliner_gouka)デンライナーゴウカ$(/l)と$(l:misc/city/suburban_area)City郊外エリア$(/l)や$(l:misc/city/urban_area)City都会エリア$(/l)の様々な場所にて入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "pudding",
+			"title": "プリン",
+			"text": "食べると満腹度を2回復させます。$(br2)$(l:den_o/mobs/momotaros)モモタロス$(/l)に与えると仲間にできます。$(br2)$(l:gavv/items/blank_gochizo)ブランクゴチゾウ$(/l)を所持した状態で食べると$(l:gavv/items/gochizo#shouma_doppudding_gochizo)どっプリンゴチゾウ(ショウマVer.)$(/l)等を入手できます。$(br2)$(l:gavv/items/prototype_cup_gochizo)人造ゴチゾウ$(/l)を所持した状態で食べると$(l:gavv/items/gochizo#puddinte_gochizo)プリンテゴチゾウ$(/l)を入手できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:pudding",
+			"title": " ",
+			"text": "$(l:den_o/structures/denliner_gouka)デンライナーゴウカ$(/l)にて入手可能。$(br2)$(l:misc/villagers#candyshop_villager)お菓子屋$(/l)との取引でも入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "icepop",
+			"title": "アイス",
+			"text": "食べると満腹度を3回復させます。$(br2)$(l:ooo/mobs/ankh_mob)アンク$(/l)に与えると仲間にできます。$(br2)$(l:gavv/items/prototype_cup_gochizo)人造ゴチゾウ$(/l)を所持した状態で食べると$(l:gavv/items/gochizo#blizzardsorbei_gochizo)ブリザードソルベエゴチゾウ$(/l)を入手できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:misc/icepop1"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:misc/icepop2"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:misc/icepop3"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "transform_one_shot",
+			"title": "変身一発",
+			"text": "登場作品:$(li)劇場版 仮面ライダー555 パラダイス・ロスト (2003年劇場公開)$(br2)飲むと攻撃力上昇 IVを付与します。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:transform_one_shot",
+			"text": "$(l:misc/city/urban_area#kikuchi_cleaners)西洋洗濯舗菊池$(/l)にて入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "milk_bottle",
+			"title": "牛乳瓶",
+			"text": "飲むと採掘速度上昇 Vを付与します。"
+		},
+		{
+			"title": " ",
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:misc/milk_bottle"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "puzzle_piece",
+			"title": "パズルピース",
+			"text": "$(l:blade/riders/garren)仮面ライダーギャレン$(/l)の胃の中から見つかった。食べるとパズルを完成させられなくなる。"
+		},
+		{
+			"title": " ",
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:misc/puzzle_piece"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "taiyaki",
+			"title": "たい焼き",
+			"text": "食べると満腹度を4回復させます。$(br2)$(l:blade/devices/taiyaki_secret_weapon)たい焼き秘密兵器$(/l)の作成に使用されます。"
+		},
+		{
+			"title": " ",
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:misc/taiyaki"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "donut",
+			"title": "ドーナツ",
+			"text": "食べると満腹度を5回復させます。$(br2)プレーンシュガー味……たぶん。$(br2)$(l:gavv/items/blank_gochizo)ブランクゴチゾウ$(/l)を所持した状態で食べると$(l:gavv/items/gochizo#doumaru_gochizo)ドーマルゴチゾウ$(/l)を入手できます。"
+		},
+		{
+			"title": " ",
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:misc/donut"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "mayo",
+			"title": "マヨネーズ",
+			"text": "食べると満腹度を1回復させ、低速落下 IIIのステータス効果を付与します。$(br2)（大体）何でもよく合う。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:mayo",
+			"title": " ",
+			"text": "釣りによって入手可能。$(br2)$(l:misc/villagers#candyshop_villager)お菓子屋$(/l)との取引でも入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "mayo_donut",
+			"title": "マヨドーナツ",
+			"text": "食べると満腹度を3回復させ、低速落下 IIIのステータス効果を付与します。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:misc/mayo_donut"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "gummi_candy",
+			"title": "グミキャンディー",
+			"text": "食べると満腹度を2回復させます。$(br2)$(l:gavv/items/blank_gochizo)ブランクゴチゾウ$(/l)を所持した状態で食べるとグミ系のゴチゾウを入手できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:misc/gummi_candy",
+			"text": "$(l:misc/villagers#candyshop_villager)お菓子屋$(/l)との取引で入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "potato_snacks",
+			"title": "ポテトチップス",
+			"text": "食べると満腹度を1回復させます。$(br2)$(l:gavv/items/blank_gochizo)ブランクゴチゾウ$(/l)を所持した状態で食べるとチップス系ゴチゾウを入手できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:misc/potato_snacks",
+			"text": "$(l:misc/villagers#candyshop_villager)お菓子屋$(/l)との取引で入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "lollipop",
+			"title": "グルキャンディー",
+			"text": "食べると満腹度を2回復させます。$(br2)$(l:gavv/items/blank_gochizo)ブランクゴチゾウ$(/l)を所持した状態で食べるとキャンディー系ゴチゾウを入手できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:misc/lollipop",
+			"text": "$(l:misc/villagers#candyshop_villager)お菓子屋$(/l)との取引で入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "chocolate_bar",
+			"title": "チョコレート",
+			"text": "食べると満腹度を2回復させます。$(br2)$(l:gavv/items/blank_gochizo)ブランクゴチゾウ$(/l)を所持した状態で食べるとチョコレート系ゴチゾウを入手できます。$(br2)$(l:gavv/items/prototype_cup_gochizo)人造ゴチゾウ$(/l)を所持した状態で食べると$(l:gavv/items/gochizo#frappeis_gochizo)フラッペいずゴチゾウ$(/l)を入手できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:misc/chocolate_bar",
+			"text": "$(l:misc/villagers#candyshop_villager)お菓子屋$(/l)との取引で入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "marshmallow",
+			"title": "マシュマロ",
+			"text": "食べると満腹度を2回復させます。$(br2)$(l:gavv/items/blank_gochizo)ブランクゴチゾウ$(/l)を所持した状態で食べるとマシュマロ系ゴチゾウを入手できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:misc/marshmallow",
+			"text": "$(l:misc/villagers#candyshop_villager)お菓子屋$(/l)との取引で入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "pancake",
+			"title": "ホットケーキ",
+			"text": "食べると満腹度を5回復させます。$(br2)$(l:gavv/items/blank_gochizo)ブランクゴチゾウ$(/l)を所持した状態で食べるとホットケーキ系ゴチゾウを入手できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:misc/pancake"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "dango",
+			"title": "団子",
+			"text": "食べると満腹度を2回復させます。$(br2)$(l:gavv/items/blank_gochizo)ブランクゴチゾウ$(/l)を所持した状態で食べるともち系ゴチゾウを入手できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:dango",
+			"title": " ",
+			"text": "$(l:misc/villagers#candyshop_villager)お菓子屋$(/l)との取引で入手可能。"
+		},
+      {
+        "type": "patchouli:text",
+        "anchor": "corn_snack",
+        "title": "コーンスナック",
+        "text": "食べると満腹度を2回復させます。$(br2)$(l:gavv/items/blank_gochizo)ブランクゴチゾウ$(/l)を所持した状態で食べるとコーンスナック系ゴチゾウを入手できます。"
+      },
+      {
+        "type": "patchouli:spotlight",
+        "link_recipe": true,
+        "item": "kamenridercraft:corn_snack",
+        "title": " ",
+        "text": "$(l:misc/villagers#candyshop_villager)お菓子屋$(/l)との取引で入手可能。"
+      },
+		{
+			"type": "patchouli:text",
+			"anchor": "candy",
+			"title": "滋養強壮キャンディーS",
+			"text": "登場作品:$(li)ライドカメンズ (2024年配信開始)$(br2)食べると満腹度を1回復させます。$(br2)また、食べると採掘速度上昇の効果を25秒間付与します。$(br2)$(l:gavv/items/blank_gochizo)ブランクゴチゾウ$(/l)を所持した状態で食べるとキャンディー系ゴチゾウを入手できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:candy",
+			"title": " ",
+			"text": "$(l:misc/villagers#kamen_cafe_butler)仮面カフェ執事$(/l)$(br2)及び$(l:misc/villagers#candyshop_villager)お菓子屋$(/l)との取引で入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "energy_drink",
+			"title": "エナジードリンク",
+			"text": "登場作品:$(li)ライドカメンズ (2024年配信開始)$(br2)飲むと満腹度を1回復させます。$(br2)また、食べると移動速度上昇 IIIを25秒間付与します。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:energy_drink",
+			"title": " ",
+			"text": "$(l:misc/villagers#kamen_cafe_butler)仮面カフェ執事$(/l)との取引で入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "heat_heaven",
+			"title": "ヒートヘブン",
+			"text": "登場作品:$(li)仮面ライダーBLACK SUN (2022年配信開始)$(br2)食べると満腹度を3回復させます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:black_sun/heat_heaven"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "helheim_fruit",
+			"title": "ヘルヘイムの果実",
+			"text": "登場作品:$(li)仮面ライダー鎧武 (2013年TV放送)$(br2)食べると毒 IIIのステータス効果を付与します。$(br2)$(l:gaim/devices/sengoku_driver#sengoku_driver_baron)戦極ドライバー(バロン)$(/l)装備時に食べると$(l:gaim/riders/baron#lord_baron)ロードバロン$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:helheim_fruit",
+			"title": " ",
+			"text": "$(l:gaim/structures/rosyuo_helheim_city)ロシュオの廃都市$(/l)、$(l:gaim/structures/redyue_helheim_city)レデュエの遺跡$(/l)、$(l:gaim/structures/demushu_helheim_city)デェムシュの洞窟$(/l)周辺、及び内部に生成される怪しげな砂利から入手できます。$(br2)ドロップするブロック:$(li)ヘルヘイムのねじれツタ"
+		}
+	]
+}

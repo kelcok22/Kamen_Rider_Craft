@@ -1,0 +1,31 @@
+{
+	"name": "イクサベルト",
+	"icon": "kamenridercraft:ixa_belt",
+	"category": "kamenridercraft:kiva/devices",
+	"sortnum": 2,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"anchor": "ixa_belt",
+			"text": "登場作品:$(li)仮面ライダーキバ (2008年TV放送)$(br2)$(l:kiva/devices/armor)キバ装備一式$(/l)と共に装備すると$(l:kiva/riders/ixa#save)仮面ライダーイクサ$(/l)に変身できます。$(br2)フエッスルを6スタックまで収納できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:kiva/ixa_belt"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "proto_ixa_belt",
+			"title": "イクサベルト(プロトイクサ)",
+			"text": "登場作品:$(li)仮面ライダーキバ (2008年TV放送)$(br2)$(l:kiva/devices/armor)キバ装備一式$(/l)と共に装備すると$(l:kiva/riders/proto_ixa)仮面ライダープロトイクサ$(/l)$(br2)フエッスルを6スタックまで収納できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:proto_ixa_belt",
+			"title": " ",
+			"text": "サバイバルでの入手は現時点で不可能です。"
+		}
+	]
+}

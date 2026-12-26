@@ -1,0 +1,19 @@
+{
+	"name": "グラファイトファング",
+	"icon": "kamenridercraft:graphite_fang",
+	"category": "kamenridercraft:ex_aid/arsenal",
+	"sortnum": 16,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダーエグゼイド (2016年TV放送)$(br2)$(l:ex_aid/mobs/graphite_bugster_mob)グラファイトバグスター$(/l)の使用する武器として登場しました。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:graphite_fang",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:ex_aid/mobs/graphite_bugster_mob)グラファイトバグスター$(/l)"
+		}
+	]
+}

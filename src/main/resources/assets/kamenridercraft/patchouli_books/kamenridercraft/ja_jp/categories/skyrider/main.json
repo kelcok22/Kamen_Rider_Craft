@@ -1,0 +1,7 @@
+{
+    "parent": "kamenridercraft:main/showa",
+    "name": "仮面ライダー(新)",
+    "description": "スカイライダーに関連するカテゴリー一覧です。",
+    "icon": "kamenridercraft:skyrider_logo",
+    "sortnum": 6
+}

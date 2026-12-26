@@ -1,0 +1,16 @@
+{
+	"name": "バッファロー円形の刃",
+	"icon": "kamenridercraft:buffalo_disks",
+	"category": "kamenridercraft:revice/arsenal",
+	"sortnum": 16,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダージャンヌ&仮面ライダーアギレラ withガールズリミックス (2022年配信開始)$(br2)$(l:revice/riders/aguilera)仮面ライダーアギレラ$(/l)の使用する武器として登場しました。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:revice/buffalo_disks"
+		}
+	]
+}

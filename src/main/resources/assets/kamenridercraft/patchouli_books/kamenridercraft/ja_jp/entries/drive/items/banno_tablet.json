@@ -1,0 +1,19 @@
+{
+	"name": "バンノタブレット",
+	"icon": "kamenridercraft:banno_tablet",
+	"category": "kamenridercraft:drive/items",
+	"sortnum": 8,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダードライブ (2014年TV放送)$(br2)$(l:drive/devices/banno_driver#banno_driver_gord_drive)バンノドライバー(ゴルドドライブ)$(/l)の作成に使用されます。$(br2)$(l:drive/devices/banno_driver#banno_driver_bronze_drive)バンノドライバー(ブロンズドライブ)$(/l)の作成に使用されます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:banno_tablet",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:drive/mobs/gord_drive)ゴルドドライブ$(/l)"
+		}
+	]
+}

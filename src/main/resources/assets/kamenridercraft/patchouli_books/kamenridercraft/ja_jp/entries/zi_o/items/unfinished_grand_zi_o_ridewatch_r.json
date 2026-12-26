@@ -1,0 +1,16 @@
+{
+	"name": "未完成のグランドジオウライドウォッチ半分",
+	"icon": "kamenridercraft:unfinished_grand_zi_o_ridewatch_r",
+	"category": "kamenridercraft:zi_o/items",
+	"sortnum": 5,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダージオウ (2018年TV放送)$(br2)$(l:zi_o/items/ridewatches#grand_zi_o_ridewatch)グランドジオウライドウォッチ$(/l)の作成に使用されます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:zi_o/unfinished_grand_zi_o_ridewatch_r"
+		}
+	]
+}

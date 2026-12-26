@@ -1,0 +1,7 @@
+{
+    "parent": "kamenridercraft:main/heisei",
+    "name": "仮面ライダーエグゼイド",
+    "description": "仮面ライダーエグゼイドに関連するカテゴリー一覧です。",
+    "icon": "kamenridercraft:ex_aid_logo",
+    "sortnum": 32
+}

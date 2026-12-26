@@ -1,0 +1,7 @@
+{
+    "parent": "kamenridercraft:main/other",
+    "name": "ライドカメンズ",
+    "description": "ライドカメンズに関連するカテゴリー一覧です。",
+    "icon": "kamenridercraft:ride_kamens_head",
+    "sortnum": 2
+}

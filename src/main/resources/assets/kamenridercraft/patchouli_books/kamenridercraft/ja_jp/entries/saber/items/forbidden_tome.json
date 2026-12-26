@@ -1,0 +1,19 @@
+{
+	"name": "禁断の事",
+	"icon": "kamenridercraft:forbidden_tome",
+	"category": "kamenridercraft:saber/items",
+	"sortnum": 7,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダーセイバー (2020年TV放送)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:forbidden_tome",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:saber/mobs/storious)ストリウス$(/l)"
+		}
+	]
+}

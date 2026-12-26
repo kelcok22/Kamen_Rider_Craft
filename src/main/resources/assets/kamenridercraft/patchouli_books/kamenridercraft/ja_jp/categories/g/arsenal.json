@@ -1,0 +1,7 @@
+{
+	"parent": "kamenridercraft:g/main",
+    "name": "武器",
+    "description": "仮面ライダーGに関連するすべての武器の一覧です。また、このカテゴリ内の武器は$(l:misc/items/rider_circuit)ライダーサーキット$(/l)を使い金床で修理することができます。",
+    "icon": "kamenridercraft:g_sommelier_knife",
+    "sortnum": 4
+}

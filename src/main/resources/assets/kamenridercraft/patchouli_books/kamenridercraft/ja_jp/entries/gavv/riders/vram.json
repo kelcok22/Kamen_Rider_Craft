@@ -1,0 +1,64 @@
+{
+	"name": "仮面ライダーヴラム",
+	"icon": "kamenridercraft:doppudding_gochizo",
+	"category": "kamenridercraft:gavv/riders",
+	"sortnum": 2,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"anchor": "doppudding",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:vrastumgear\",components:{custom_data:{slot_tex1:\"kamenridercraft:doppudding_gochizo\"}},Count:1b},{id:\"kamenridercraft:gavv_legs\",Count:1b},{id:\"kamenridercraft:gavv_troso\",Count:1b},{id:\"kamenridercraft:gavv_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "プリンカスタム",
+			"text": "$(l:gavv/items/gochizo#doppudding_gochizo)どっプリンゴチゾウ$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーヴラム",
+			"text": "登場作品:$(li)仮面ライダーガヴ (2024年TV放送)$(br2)$(l:gavv/devices/vrastumgear)ヴラスタムギア$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇$(li)跳躍力上昇 II"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "purujelly",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:vrastumgear\",components:{custom_data:{slot_tex1:\"kamenridercraft:purujelly_gochizo\"}},Count:1b},{id:\"kamenridercraft:gavv_legs\",Count:1b},{id:\"kamenridercraft:gavv_troso\",Count:1b},{id:\"kamenridercraft:gavv_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ゼリーカスタム",
+			"text": "$(l:gavv/items/gochizo#purujelly_gochizo)ぷるゼリーゴチゾウ$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーヴラム",
+			"text": "登場作品:$(li)仮面ライダーガヴ (2024年TV放送)$(br2)$(l:gavv/devices/vrastumgear)ヴラスタムギア$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇$(li)跳躍力上昇 II$(li)攻撃力上昇 II$(li)ステルス II"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "a_la_mode",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:vrastumgear\",components:{custom_data:{slot_tex1:\"kamenridercraft:puddinte_gochizo\"}},Count:1b},{id:\"kamenridercraft:gavv_legs\",Count:1b},{id:\"kamenridercraft:gavv_troso\",Count:1b},{id:\"kamenridercraft:gavv_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "アラモードモード",
+			"text": "$(l:gavv/items/gochizo#puddinte_gochizo)プリンテゴチゾウ$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーヴラム",
+			"text": "登場作品:$(li)仮面ライダーガヴ (2024年TV放送)$(br2)$(l:gavv/devices/vrastumgear)ヴラスタムギア$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 II$(li)跳躍力上昇 III$(li)攻撃力上昇 III$(li)耐性 IV"
+		},
+      {
+        "type": "patchouli:entity",
+        "anchor": "purujelly_noir",
+        "entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:vrastumgear\",components:{custom_data:{slot_tex1:\"kamenridercraft:purujelly_noir_gochizo\"}},Count:1b},{id:\"kamenridercraft:gavv_legs\",Count:1b},{id:\"kamenridercraft:gavv_troso\",Count:1b},{id:\"kamenridercraft:gavv_head\",Count:1b}]}",
+        "scale": -1,
+        "offset": 0.1,
+        "name": "ゼリーカスタムノアール",
+        "text": "$(l:gavv/items/gochizo#purujelly_noir_gochizo)ぷるゼリーノアールゴチゾウ$(/l)を使用することで変身可能。"
+      },
+      {
+        "type": "patchouli:text",
+        "title": "仮面ライダーヴラム",
+        "text": "登場作品:$(li)仮面ライダーヴラム ルートストマック (2025年配信開始)$(br2)$(l:gavv/devices/vrastumgear)ヴラスタムギア$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇$(li)跳躍力上昇 II$(li)攻撃力上昇 II$(li)ステルス II"
+      }
+	]
+}

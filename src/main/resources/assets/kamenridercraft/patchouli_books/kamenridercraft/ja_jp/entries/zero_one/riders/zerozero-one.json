@@ -1,0 +1,21 @@
+{
+	"name": "仮面ライダー001",
+	"icon": "kamenridercraft:forceriser_001",
+	"category": "kamenridercraft:zero_one/riders",
+	"sortnum": 11,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:forceriser_001\",Count:1b},{id:\"kamenridercraft:zero_onelegs\",Count:1b},{id:\"kamenridercraft:zero_onetroso\",Count:1b},{id:\"kamenridercraft:zero_onehead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": " ",
+			"text": ""
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダー001",
+			"text": "登場作品:$(li)仮面ライダー 令和 ザ・ファースト・ジェネレーション (2019年劇場公開)$(br2)$(l:zero_one/devices/metsuboujinrai_forceriser#forceriser_001)滅亡迅雷フォースライザー(001)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)跳躍力上昇 IV"
+		}
+	]
+}

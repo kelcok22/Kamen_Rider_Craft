@@ -1,0 +1,106 @@
+{
+	"name": "仮面ライダー龍騎",
+	"icon": "kamenridercraft:dragreder_advent",
+	"category": "kamenridercraft:ryuki/riders",
+	"sortnum": 0,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"anchor": "blank",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:v_buckle_ryuki\",components:{custom_data:{slot_tex1:\"kamenridercraft:advent_card\"}},Count:1b},{id:\"kamenridercraft:ryukilegs\",Count:1b},{id:\"kamenridercraft:ryukitroso\",Count:1b},{id:\"kamenridercraft:ryukihead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ブランク体",
+			"text": "$(l:ryuki/items/advent_card)コントラクトカード$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダー龍騎",
+			"text": "登場作品:$(li)仮面ライダー龍騎 (2002年TV放送)$(br2)$(l:ryuki/devices/v_buckle#v_buckle_ryuki)Vバックル(龍騎)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)弱体化"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "ryuki",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:v_buckle_ryuki\",components:{custom_data:{slot_tex1:\"kamenridercraft:dragreder_advent\"}},Count:1b},{id:\"kamenridercraft:ryukilegs\",Count:1b},{id:\"kamenridercraft:ryukitroso\",Count:1b},{id:\"kamenridercraft:ryukihead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": " ",
+			"text": "$(l:ryuki/items/contract_advent_cards#dragreder_advent)アドベント(龍騎)$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダー龍騎",
+			"text": "登場作品:$(li)仮面ライダー龍騎 (2002年TV放送)$(br2)$(l:ryuki/devices/v_buckle#v_buckle_ryuki)Vバックル(龍騎)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇$(li)採掘速度上昇$(li)火炎耐性"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "dragshield",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:v_buckle_ryuki\",components:{custom_data:{slot_tex1:\"kamenridercraft:drag_shield_vent_form\"}},Count:1b},{id:\"kamenridercraft:ryukilegs\",Count:1b},{id:\"kamenridercraft:ryukitroso\",Count:1b},{id:\"kamenridercraft:ryukihead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ガードベント状態",
+			"text": "$(l:ryuki/items/other_form_advent_cards#drag_shield_vent_form)ガードベント(龍騎)$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダー龍騎",
+			"text": "登場作品:$(li)仮面ライダー龍騎 (2002年TV放送)$(br2)$(l:ryuki/devices/v_buckle#v_buckle_ryuki)Vバックル(龍騎)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇$(li)耐性$(li)採掘速度上昇$(li)火炎耐性"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "survive",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:v_buckle_ryuki\",components:{custom_data:{slot_tex1:\"kamenridercraft:survive_rekka\"}},Count:1b},{id:\"kamenridercraft:ryukilegs\",Count:1b},{id:\"kamenridercraft:ryukitroso\",Count:1b},{id:\"kamenridercraft:ryukihead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "龍騎サバイブ",
+			"text": "$(l:ryuki/items/survive_cards#survive_rekka)サバイブカード(烈火)$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダー龍騎",
+			"text": "登場作品:$(li)仮面ライダー龍騎 (2002年TV放送)$(br2)$(l:ryuki/devices/v_buckle#v_buckle_ryuki)Vバックル(龍騎)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 II$(li)耐性 III$(li)採掘速度 II$(li)火炎耐性$(li)攻撃力上昇 V"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "survive_black",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:v_buckle_ryuki\",components:{custom_data:{slot_tex1:\"kamenridercraft:survive_black\"}},Count:1b},{id:\"kamenridercraft:ryukilegs\",Count:1b},{id:\"kamenridercraft:ryukitroso\",Count:1b},{id:\"kamenridercraft:ryukihead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ブラックサバイブ",
+			"text": "$(l:ryuki/items/survive_cards#survive_black)サバイブカード(ブラック)$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダー龍騎",
+			"text": "登場作品:$(li)ライダーヒーローシリーズ(てれびくん応募企画限定) (2003年玩具収録)$(br2)$(l:ryuki/devices/v_buckle#v_buckle_ryuki)Vバックル(龍騎)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 II$(li)耐性 III$(li)採掘速度上昇 II$(li)火炎耐性$(li)攻撃力上昇 V"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "super_mode",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:v_buckle_ryuki\",components:{custom_data:{slot_tex1:\"kamenridercraft:dragreder\"}},Count:1b},{id:\"kamenridercraft:ryukilegs\",Count:1b},{id:\"kamenridercraft:ryukitroso\",Count:1b},{id:\"kamenridercraft:ryukihead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "スーパーモード",
+			"text": "$(l:misc/items/ride_monster_cards#dragreder)ドラグレッダーライドモンスターカード$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダー龍騎",
+			"text": "登場作品:$(li)駈斗戦士 仮面ライダーズ (2009年漫画連載、玩具収録)$(br2)$(l:ryuki/devices/v_buckle#v_buckle_ryuki)Vバックル(龍騎)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)飛行 II$(li)移動速度上昇$(li)採掘速度上昇$(li)火炎耐性"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "super_mode_survive",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:v_buckle_ryuki\",components:{custom_data:{slot_tex1:\"kamenridercraft:dragranzer\"}},Count:1b},{id:\"kamenridercraft:ryukilegs\",Count:1b},{id:\"kamenridercraft:ryukitroso\",Count:1b},{id:\"kamenridercraft:ryukihead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "スーパーモード(サバイブ)",
+			"text": "$(l:misc/items/ride_monster_cards#dragranzer)ドラグランザーライドモンスターカード$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダー龍騎",
+			"text": "登場作品:$(li)駈斗戦士 仮面ライダーズ (2009年漫画連載、玩具収録)$(br2)$(l:ryuki/devices/v_buckle#v_buckle_ryuki)Vバックル(龍騎)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)飛行 II$(li)移動速度上昇 II$(li)耐性 III$(li)採掘速度上昇 II$(li)火炎耐性$(li)攻撃力上昇 V"
+		}
+	]
+}

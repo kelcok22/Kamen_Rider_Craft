@@ -1,0 +1,64 @@
+{
+	"name": "仮面ライダーV3",
+	"icon": "kamenridercraft:double_typhoon_core",
+	"category": "kamenridercraft:v3/riders",
+	"sortnum": 0,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"anchor": "v3",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:double_typhoon\",components:{custom_data:{slot_tex1:\"kamenridercraft:double_typhoon_core\"}},Count:1b},{id:\"kamenridercraft:v3legs\",Count:1b},{id:\"kamenridercraft:v3troso\",Count:1b},{id:\"kamenridercraft:v3head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": " ",
+			"text": "$(l:v3/items/double_typhoon_cores#double_typhoon_core)ダブルタイフーンコア$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーV3",
+			"text": "登場作品:$(li)仮面ライダーV3 (1973年TV放送)$(br2)$(l:v3/devices/double_typhoon#double_typhoon)ダブルタイフーン$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 II$(li)耐性 II$(li)跳躍力上昇 III$(li)攻撃力上昇 II"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "blue_version",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:double_typhoon\",components:{custom_data:{slot_tex1:\"kamenridercraft:blue_double_typhoon_core\"}},Count:1b},{id:\"kamenridercraft:v3legs\",Count:1b},{id:\"kamenridercraft:v3troso\",Count:1b},{id:\"kamenridercraft:v3head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "バーサーカー状態",
+			"text": "$(l:v3/items/double_typhoon_cores#blue_double_typhoon_core)ブルーダブルタイフーンコア$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーV3",
+			"text": "登場作品:$(li)仮面ライダーSPIRITS (2001年漫画連載)$(br2)$(l:v3/devices/double_typhoon#double_typhoon)ダブルタイフーン$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 III$(li)耐性 III$(li)跳躍力上昇 III$(li)攻撃力上昇 II"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "blue_metallic_color",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:double_typhoon\",components:{custom_data:{slot_tex1:\"kamenridercraft:double_typhoon_core_artist\"}},Count:1b},{id:\"kamenridercraft:v3legs\",Count:1b},{id:\"kamenridercraft:v3troso\",Count:1b},{id:\"kamenridercraft:v3head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "基本フォーム(S.I.C.アーティストシリーズ)",
+			"text": "$(l:misc/items/kuuga_amazing_mighty_artist)S.I.C.ヒーローサーガ$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーV3",
+			"text": "登場作品:$(li)S.I.C. 匠魂VOL.3 (2004年玩具収録)$(br2)$(l:v3/devices/double_typhoon#double_typhoon)ダブルタイフーン$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 II$(li)耐性 II$(li)跳躍力上昇 III$(li)攻撃力上昇 II"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "super_mode",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:double_typhoon\",components:{custom_data:{slot_tex1:\"kamenridercraft:flaresalamander\"}},Count:1b},{id:\"kamenridercraft:v3legs\",Count:1b},{id:\"kamenridercraft:v3troso\",Count:1b},{id:\"kamenridercraft:v3head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "スーパーモード",
+			"text": "$(l:misc/items/ride_monster_cards#flaresalamander)フレアサラマンダーライドモンスターカード$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーV3",
+			"text": "登場作品:$(li)駈斗戦士 仮面ライダーズ (2009年漫画連載、玩具収録)$(br2)$(l:v3/devices/double_typhoon#double_typhoon)ダブルタイフーン$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)飛行 II$(li)パンチ V$(li)移動速度上昇 IV$(li)耐性 IV$(li)跳躍力上昇 V$(li)攻撃力上昇 VIII (素手状態のみ)$(li)攻撃力上昇 IV (武器装備時)"
+		}
+	]
+}

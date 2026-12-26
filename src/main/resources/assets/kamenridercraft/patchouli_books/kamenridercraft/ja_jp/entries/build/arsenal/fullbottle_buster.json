@@ -1,0 +1,16 @@
+{
+	"name": "フルボトルバスター",
+	"icon": "kamenridercraft:fullbottle_buster",
+	"category": "kamenridercraft:build/arsenal",
+	"sortnum": 6,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダービルド (2017年TV放送)$(br2)$(l:build/riders/build#rabbitrabbit)ラビットラビットフォーム$(/l)と$(l:build/riders/build#tanktank)タンクタンクフォーム$(/l)の使用する武器として登場しました。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:build/fullbottle_buster"
+		}
+	]
+}

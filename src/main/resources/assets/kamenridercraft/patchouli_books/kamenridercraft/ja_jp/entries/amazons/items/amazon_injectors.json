@@ -1,0 +1,39 @@
+{
+	"name": "アマゾンズインジェクター",
+	"icon": "kamenridercraft:amazon_injector_neo",
+	"category": "kamenridercraft:amazons/items",
+	"sortnum": 3,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"anchor": "amazon_injector_neo",
+			"text": "登場作品:$(li)仮面ライダーアマゾンズ シーズン2 (2017年配信開始)$(br2)$(l:amazons/devices/neo_amazons_driver#neo_amazons_driver_neo)ネオアマゾンズドライバー(ネオ)$(/l)の作成に使用されます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:amazons/amazon_injector_neo"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "amazon_injector_new_omega",
+			"title": "アマゾンズインジェクター(ニューオメガ)",
+			"text": "登場作品:$(li)仮面ライダーアマゾンズ シーズン2 (2017年配信開始)$(br2)$(l:amazons/devices/neo_amazons_driver#neo_amazons_driver_omega)ネオアマゾンズドライバー(ニューオメガ)$(/l)の作成に使用されます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:amazons/amazon_injector_new_omega"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "amazon_injector_neo_alpha",
+			"title": "アマゾンズインジェクター(ネオアルファ)",
+			"text": "登場作品:$(li)仮面ライダーアマゾンズ THE MOVIE 最後ノ審判 (2018年劇場公開)$(br2)$(l:amazons/devices/neo_amazons_driver#neo_amazons_driver_neo_alpha)ネオアマゾンズドライバー(ネオアルファ)$(/l)の作成に使用されます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:amazons/amazon_injector_neo_alpha"
+		}
+	]
+}

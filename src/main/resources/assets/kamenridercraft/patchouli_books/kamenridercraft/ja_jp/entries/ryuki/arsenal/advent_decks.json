@@ -1,0 +1,261 @@
+{
+	"name": "カードデッキ",
+	"icon": "kamenridercraft:advent_deck_blank",
+	"category": "kamenridercraft:ryuki/arsenal",
+	"sortnum": 64,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"anchor": "advent_deck_blank",
+			"text": "登場作品:$(li)仮面ライダー龍騎 (2002年TV放送)$(br2)最大で6枚のアドベントカードを収納することができます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"anchor": "advent_deck_blank",
+			"recipe": "kamenridercraft:ryuki/advent_deck_blank",
+          "text": "ダンジョン内部や荒廃したネザーポータルに生成されるチェストにて入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "advent_deck_ryuki",
+			"title": "カードデッキ(龍騎)",
+			"text": "登場作品:$(li)仮面ライダー龍騎 (2002年TV放送)$(br2)最大で6枚のアドベントカードを収納することができます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:ryuki/advent_deck_ryuki"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "advent_deck_knight",
+			"title": "カードデッキ(ナイト)",
+			"text": "登場作品:$(li)仮面ライダー龍騎 (2002年TV放送)$(br2)最大で6枚のアドベントカードを収納することができます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:ryuki/advent_deck_knight"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "advent_deck_zolda",
+			"title": "カードデッキ(ゾルダ)",
+			"text": "登場作品:$(li)仮面ライダー龍騎 (2002年TV放送)$(br2)最大で6枚のアドベントカードを収納することができます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:ryuki/advent_deck_zolda"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "advent_deck_ouja",
+			"title": "カードデッキ(王蛇)",
+			"text": "登場作品:$(li)仮面ライダー龍騎 (2002年TV放送)$(br2)最大で6枚のアドベントカードを収納することができます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:ryuki/advent_deck_ouja"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "advent_deck_scissors",
+			"title": "カードデッキ(シザース)",
+			"text": "登場作品:$(li)仮面ライダー龍騎 (2002年TV放送)$(br2)最大で6枚のアドベントカードを収納することができます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:ryuki/advent_deck_scissors"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "advent_deck_raia",
+			"title": "カードデッキ(ライア)",
+			"text": "登場作品:$(li)仮面ライダー龍騎 (2002年TV放送)$(br2)最大で6枚のアドベントカードを収納することができます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:ryuki/advent_deck_raia"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "advent_deck_gai",
+			"title": "カードデッキ(ガイ)",
+			"text": "登場作品:$(li)仮面ライダー龍騎 (2002年TV放送)$(br2)最大で6枚のアドベントカードを収納することができます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:ryuki/advent_deck_gai"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "advent_deck_tiger",
+			"title": "カードデッキ(タイガ)",
+			"text": "登場作品:$(li)仮面ライダー龍騎 (2002年TV放送)$(br2)最大で6枚のアドベントカードを収納することができます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:ryuki/advent_deck_tiger"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "advent_deck_imperer",
+			"title": "カードデッキ(インペラー)",
+			"text": "登場作品:$(li)仮面ライダー龍騎 (2002年TV放送)$(br2)最大で6枚のアドベントカードを収納することができます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:ryuki/advent_deck_imperer"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "advent_deck_verde",
+			"title": "カードデッキ(ベルデ)",
+			"text": "登場作品:$(li)仮面ライダー龍騎スペシャル 13RIDERS (2002年TV放送)$(br2)最大で6枚のアドベントカードを収納することができます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:ryuki/advent_deck_verde"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "advent_deck_femme",
+			"title": "カードデッキ(ファム)",
+			"text": "登場作品:$(li)劇場版 仮面ライダー龍騎 EPISODE FINAL (2002年劇場公開)$(br2)最大で6枚のアドベントカードを収納することができます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:ryuki/advent_deck_femme"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "advent_deck_ryuga",
+			"title": "カードデッキ(リュウガ)",
+			"text": "登場作品:$(li)劇場版 仮面ライダー龍騎 EPISODE FINAL (2002年劇場公開)$(br2)最大で6枚のアドベントカードを収納することができます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:ryuki/advent_deck_ryuga"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "advent_deck_odin",
+			"title": "カードデッキ(オーディン)",
+			"text": "登場作品:$(li)仮面ライダー龍騎 (2002年TV放送)$(br2)最大で6枚のアドベントカードを収納することができます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:ryuki/advent_deck_odin"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "advent_deck_abyss",
+			"title": "カードデッキ(アビス)",
+			"text": "登場作品:$(li)仮面ライダーディケイド (2009年TV放送)$(br2)最大で6枚のアドベントカードを収納することができます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:ryuki/advent_deck_abyss"
+		},
+      {
+        "type": "patchouli:text",
+        "anchor": "advent_deck_fatale",
+        "title": "カードデッキ(ファタル)",
+        "text": "登場作品:$(li)仮面ライダーアインズwithガールズリミックス (2025年配信開始)$(br2)最大で6枚のアドベントカードを収納することができます。"
+      },
+      {
+        "type": "patchouli:crafting",
+        "title": " ",
+        "recipe": "kamenridercraft:ryuki/advent_deck_fatale"
+      },
+		{
+			"type": "patchouli:text",
+			"anchor": "advent_deck_alternative",
+			"title": "カードデッキ(オルタナティブ)",
+			"text": "登場作品:$(li)仮面ライダー龍騎 (2002年TV放送)$(br2)最大で6枚のアドベントカードを収納することができます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:ryuki/advent_deck_alternative"
+		},
+      {
+        "type": "patchouli:text",
+        "anchor": "advent_deck_blade",
+        "title": "カードデッキ(ブレイド)",
+        "text": "登場作品:$(li)ICON（イコン）篠原保画集 (2006年刊行)$(br2)最大で6枚のアドベントカードを収納することができます。"
+      },
+      {
+        "type": "patchouli:crafting",
+        "title": " ",
+        "recipe": "kamenridercraft:ryuki/advent_deck_blade"
+      },
+		{
+			"type": "patchouli:text",
+			"anchor": "advent_deck_ryuki_survive",
+			"title": "カードデッキ(龍騎サバイブ)",
+			"text": "登場作品:$(li)仮面ライダー龍騎 (2002年TV放送)$(br2)最大で6枚のアドベントカードを収納することができます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:ryuki/advent_deck_ryuki_survive"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "advent_deck_knight_survive",
+			"title": "カードデッキ(ナイトサバイブ)",
+			"text": "登場作品:$(li)仮面ライダー龍騎 (2002年TV放送)$(br2)最大で6枚のアドベントカードを収納することができます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:ryuki/advent_deck_knight_survive"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "advent_deck_ouja_survive",
+			"title": "カードデッキ(王蛇サバイブ)",
+			"text": "登場作品:$(li)仮面ライダーアウトサイダーズ (2022年配信開始)$(br2)最大で6枚のアドベントカードを収納することができます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:ryuki/advent_deck_ouja_survive"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "advent_deck_raia_survive",
+			"title": "カードデッキ(ライアサバイブ)",
+			"text": "登場作品:$(li)宇宙船 Vol.104 (2003年刊行)$(br2)最大で6枚のアドベントカードを収納することができます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:ryuki/advent_deck_raia_survive"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "advent_deck_ryuga_survive",
+			"title": "カードデッキ(リュウガサバイブ)",
+			"text": "登場作品:$(li)S.I.C. HERO SAGA MASKED RIDER RYUKI EDITION -IFの世界- (2005年小説刊行)$(br2)最大で6枚のアドベントカードを収納することができます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:ryuki/advent_deck_ryuga_survive"
+		}
+	]
+}

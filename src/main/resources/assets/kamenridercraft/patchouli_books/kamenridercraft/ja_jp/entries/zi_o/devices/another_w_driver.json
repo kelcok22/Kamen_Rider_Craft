@@ -1,0 +1,16 @@
+{
+	"name": "アナザーダブルドライバー",
+	"icon": "kamenridercraft:another_w_driver",
+	"category": "kamenridercraft:zi_o/devices",
+	"sortnum": 14,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)平成仮面ライダー20作記念 仮面ライダー平成ジェネレーションズ FOREVER (2018年劇場公開)$(br2)$(l:zi_o/devices/armor)ジオウ装備一式$(/l)と共に装備すると$(l:zi_o/riders/another_w)アナザーW$(/l)に変身できます。"
+		},
+		{
+          "type": "patchouli:crafting",
+          "recipe": "kamenridercraft:zi_o/another_w_driver"
+		}
+	]
+}

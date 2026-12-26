@@ -1,0 +1,7 @@
+{
+	"parent": "kamenridercraft:gavv/main",
+    "name": "ライダー",
+    "description": "仮面ライダーガヴに関連するプレイヤーが変身可能なライダーと怪人一覧です。",
+    "icon": "kamenridercraft:gavv_head",
+    "sortnum": 0
+}

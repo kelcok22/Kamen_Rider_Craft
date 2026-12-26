@@ -1,0 +1,7 @@
+{
+	"parent": "kamenridercraft:build/main",
+    "name": "アイテム",
+    "description": "武器や装備、道具やマシン以外の仮面ライダービルドに関連するアイテム一覧です。",
+    "icon": "kamenridercraft:rabbit_full_bottle",
+    "sortnum": 2
+}

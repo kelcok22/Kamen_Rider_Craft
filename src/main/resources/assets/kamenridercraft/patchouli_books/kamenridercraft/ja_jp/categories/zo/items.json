@@ -1,0 +1,7 @@
+{
+	"parent": "kamenridercraft:zo/main",
+    "name": "アイテム",
+    "description": "装備以外の仮面ライダーZOに関連するアイテムの一覧です。",
+    "icon": "kamenridercraft:zo_stone",
+    "sortnum": 2
+}

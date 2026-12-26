@@ -1,0 +1,71 @@
+{
+	"name": "ゴライダーカード",
+	"icon": "kamenridercraft:akarider_card",
+	"category": "kamenridercraft:gorider/items",
+	"sortnum": 0,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"anchor": "akarider_card",
+			"text": "登場作品:$(li)仮面ライダー×スーパー戦隊 超スーパーヒーロー大戦 (2017年劇場公開)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:akarider_card",
+			"text": "サバイバルでの入手は現時点で不可能です。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "aorider_card",
+			"title": "アオライダーカード",
+			"text": "登場作品:$(li)仮面ライダー×スーパー戦隊 超スーパーヒーロー大戦 (2017年劇場公開)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:aorider_card",
+			"title": " ",
+			"text": "サバイバルでの入手は現時点で不可能です。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "kirider_card",
+			"title": "キライダーカード",
+			"text": "登場作品:$(li)仮面ライダー×スーパー戦隊 超スーパーヒーロー大戦 (2017年劇場公開)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:kirider_card",
+			"title": " ",
+			"text": "サバイバルでの入手は現時点で不可能です。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "momorider_card",
+			"title": "モモライダーカード",
+			"text": "登場作品:$(li)仮面ライダー×スーパー戦隊 超スーパーヒーロー大戦 (2017年劇場公開)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:momorider_card",
+			"title": " ",
+			"text": "サバイバルでの入手は現時点で不可能です。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "midorider_card",
+			"title": "ミドライダーカード",
+			"text": "登場作品:$(li)仮面ライダー×スーパー戦隊 超スーパーヒーロー大戦 (2017年劇場公開)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:midorider_card",
+			"title": " ",
+			"text": "サバイバルでの入手は現時点で不可能です。"
+		}
+	]
+}

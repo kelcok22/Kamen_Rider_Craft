@@ -1,0 +1,19 @@
+{
+	"name": "魔化魍忍群の両刃の鎌",
+	"icon": "kamenridercraft:makamou_ninja_sickle",
+	"category": "kamenridercraft:hibiki/arsenal",
+	"sortnum": 20,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)劇場版 仮面ライダー響鬼と7人の戦鬼 (2005年劇場公開)$(br2)$(l:hibiki/mobs/makamou_ninja_group)魔化魍忍群$(/l)の使用する武器として登場しました。"
+		},
+		{
+          "type": "patchouli:spotlight",
+          "link_recipe": true,
+          "item": "kamenridercraft:makamou_ninja_sickle",
+          "title": " ",
+          "text": "ドロップするmob:$(li)$(l:hibiki/mobs/makamou_ninja_group)魔化魍忍群$(/l)"
+		}
+	]
+}

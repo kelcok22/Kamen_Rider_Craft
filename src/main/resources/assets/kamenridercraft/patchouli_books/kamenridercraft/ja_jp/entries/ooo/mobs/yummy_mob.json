@@ -1,0 +1,21 @@
+{
+	"name": "屑ヤミー",
+	"icon": "kamenridercraft:ooo_logo",
+	"category": "kamenridercraft:ooo/mobs",
+	"sortnum": 0,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"entity": "kamenridercraft:yummy_mob",
+			"text": "登場作品:$(li)仮面ライダーオーズ (2010年TV放送)$(br)体力: 30"
+		},
+		{
+			"type": "patchouli:text",
+			"text": "出現場所: 砂漠、吹きさらしの丘$(br2)ドロップ品$(li)2-4 $(l:ooo/items/cellmedal)セルメダル$(/l)$(li)1 $(l:ooo/items/cellmedal)セルメダル$(/l) (40%)$(li)1 $(l:ooo/items/core_medals#taka_medal)タカメダル$(/l) (20%)$(li)1 $(l:ooo/items/core_medals#tora_medal)トラメダル$(/l) (20%)$(li)1 $(l:ooo/items/core_medals#batta_medal)バッタメダル$(/l) (20%)$(br2)撃破時に出現するmobは次のページに記載。"
+		},
+		{
+			"type": "patchouli:text",
+			"text": "撃破時に出現:$(li)$(l:ooo/mobs/kazari_mob)カザリ$(/l) (サバンナバイオームにて出現)$(li)$(l:ooo/mobs/uva_mob)ウヴァ$(/l) (森林バイオームにて出現)$(li)$(l:ooo/mobs/gamel_mob)ガメル$(/l) (荒野バイオームにて出現)$(li)$(l:ooo/mobs/mezool_mob)メズール$(/l) (河川/海洋バイオームにて出現)$(li)$(l:ooo/mobs/ankh_lost_mob)アンク(ロスト)$(/l) (山岳バイオームにて出現)$(li)$(l:ooo/mobs/muchiri_mob)ムチリ$(/l) (ネザーにて出現)$(li)$(l:ooo/mobs/kyoryu_greeed_mob)恐竜グリード$(/l) (エンドにて出現)$(br2)$(li)$(l:ooo/mobs/shocker_greeed_mob)ショッカーグリード$(/l) ($(l:den_o/dimensions/sands_of_time)時の砂漠$(/l)にて出現)$(br2)その他のバイオームにて出現:$(li)$(l:ooo/mobs/kazari_mob)カザリ$(/l) (2%)$(li)$(l:ooo/mobs/uva_mob)ウヴァ$(/l) (2%)$(li)$(l:ooo/mobs/gamel_mob)ガメル$(/l) (2%)$(li)$(l:ooo/mobs/mezool_mob)メズール$(/l) (2%)$(li)$(l:ooo/mobs/ankh_lost_mob)アンク(ロスト)$(/l) (2%)"
+		}
+	]
+}

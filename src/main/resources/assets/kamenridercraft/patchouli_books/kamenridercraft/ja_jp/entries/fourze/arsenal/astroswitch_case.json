@@ -1,0 +1,16 @@
+{
+	"name": "アストロスイッチカバン",
+	"icon": "kamenridercraft:astroswitch_case",
+	"category": "kamenridercraft:fourze/arsenal",
+	"sortnum": 6,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダーフォーゼ (2011年TV放送)$(br2)アストロスイッチを10スタックまで収納できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:fourze/astroswitch_case"
+		}
+	]
+}

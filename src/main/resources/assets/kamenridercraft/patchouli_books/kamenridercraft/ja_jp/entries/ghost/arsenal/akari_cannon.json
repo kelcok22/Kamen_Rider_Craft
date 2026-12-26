@@ -1,0 +1,19 @@
+{
+	"name": "アカリキャノン",
+	"icon": "kamenridercraft:akari_cannon",
+	"category": "kamenridercraft:ghost/arsenal",
+	"sortnum": 13,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダーゴースト (2015年TV放送)$(br2)月村アカリの使用する武器として登場しました。$(br2)周囲の$(l:ghost/mobs/gamma_commandos)眼魔コマンド$(/l)に発光のステータス効果を10秒間付与します。"
+		},
+		{
+          "type": "patchouli:spotlight",
+          "link_recipe": true,
+          "item": "kamenridercraft:akari_cannon",
+          "title": " ",
+          "text": "$(l:misc/items/gashapon_capsules#gashapon_capsule)ガシャポンカプセル$(/l)を開封することで入手可能。"
+		}
+	]
+}

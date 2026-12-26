@@ -1,0 +1,17 @@
+{
+	"name": "ズオス・プレデター",
+	"icon": "kamenridercraft:saber_logo",
+	"category": "kamenridercraft:saber/mobs",
+	"sortnum": 10,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"entity": "kamenridercraft:zooous_predator",
+			"text": "登場作品:$(li)仮面ライダーセイバー (2020年TV放送)$(br)体力: 200"
+		},
+		{
+			"type": "patchouli:text",
+			"text": "特定の条件を満たした上で$(l:saber/mobs/zooous)ズオス$(/l)を撃破すると出現します。$(br2)ドロップ品$(li)4-6 $(l:saber/items/blank_wonder_ride_book)ブランクワンダーライドブック$(/l)$(li)1 $(l:saber/items/blank_wonder_world_story_wonder_ride_book)ブランクワンダーワールド物語ワンダーライドブック$(/l)$(li)1 $(l:saber/items/alter_ride_books#zooous_alter_ride_book)ズオス(EX)$(/l)"
+		}
+	]
+}

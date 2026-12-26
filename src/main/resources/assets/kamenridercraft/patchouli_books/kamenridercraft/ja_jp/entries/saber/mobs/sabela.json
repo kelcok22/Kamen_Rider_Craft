@@ -1,0 +1,17 @@
+{
+	"name": "仮面ライダーサーベラ",
+	"icon": "kamenridercraft:saber_logo",
+	"category": "kamenridercraft:saber/mobs",
+	"sortnum": 3,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"entity": "kamenridercraft:sabela",
+			"text": "登場作品:$(li)仮面ライダーセイバー (2020年TV放送)$(br)体力: 180"
+		},
+		{
+			"type": "patchouli:text",
+			"text": "$(l:misc/blocks/boss_blocks#sabela_boss_block)仮面ライダーサーベラボスブロック$(/l)を破壊することで召喚可能。$(br2)特殊行動:$(li)体力が100を下回ると狼煙夢中を発動し空を飛ぶようになります。$(br2)ドロップ品$(li)4-6 $(l:saber/items/blank_wonder_ride_book)ブランクワンダーライドブック$(/l)$(li)1 $(l:saber/items/blank_wonder_world_story_wonder_ride_book)ブランクワンダーワールド物語ワンダーライドブック$(/l)$(li)1 $(l:saber/items/wonder_ride_books#konchuu_daihyakka_wonder_ride_book)昆虫大百科$(/l)$(li)1 $(l:saber/devices/royal_sword_of_logos_buckle#royal_sword_of_logos_buckle_sabela)ロイヤルソードオブロゴスバックル(サーベラ)$(/l)$(li)1 $(l:saber/arsenal/eneiken_noroshi)煙叡剣狼煙$(/l)"
+		}
+	]
+}

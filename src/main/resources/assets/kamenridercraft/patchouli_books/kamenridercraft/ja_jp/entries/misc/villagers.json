@@ -1,0 +1,121 @@
+{
+	"name": "ライダーに関連する職業",
+	"icon": "minecraft:emerald",
+	"category": "kamenridercraft:misc/misc",
+	"sortnum": 1,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "KamenRiderCraftでは、新たな村人の職業に加え、既存の職業にも新たな取引が追加されます。"
+		},
+		{
+			"type": "patchouli:image",
+			"border": true,
+			"images": [
+				"kamenridercraft:patchouli_books/kamenridercraft/images/villagers.png"
+			],
+			"title": " "
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "shocker_villager",
+			"entity": "minecraft:villager{VillagerData:{profession:\"kamenridercraft:shocker_villager\",level:1},Xp:1}",
+			"name": "ショッカー(村人)",
+			"text": "$(l:misc/blocks/shocker_monitor)ショッカーモニター$(/l)を職業ブロックとして使用します。"
+		},
+		{
+			"type": "patchouli:text",
+			"text": "新米の取引:$(li)$(l:x/items/perfecter)パーフェクター$(/l)1個：$(l:x/items/ridol_core)ライドルコア$(/l)1個と交換$(li)$(l:ichigo/items/shocker_emblem)ショッカーエンブレム$(/l)1個：エメラルド2個と交換$(li)$(l:shin/items/shin_stone)真の石$(/l)1個：エメラルド2個と交換$(li)$(l:zo/items/zo_stone)ZOの石$(/l)1個：エメラルド2個と交換$(li)$(l:j/items/j_stone)Jの石$(/l)1個：エメラルド2個と交換"
+		},
+		{
+			"type": "patchouli:text",
+			"text": "見習いの取引:$(li)$(l:g/items/goro_wine_bottle)ゴロのワインボトル$(/l)1個：エメラルド2個と交換$(li)$(l:misc/items/sinister_pachinko_ball)ダークパチンコボール$(/l)1個：エメラルド4個と交換$(br2)一人前の取引:$(li)$(l:misc/blocks/chair_blocks#ichigo_chair)1号椅子$(/l)1個：エメラルド2個と交換$(li)$(l:ichigo/items/nophoon_core)ノフーン$(/l)1個：エメラルド2個と交換"
+		},
+		{
+			"type": "patchouli:text",
+			"text": " "
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "humagear_villager",
+			"entity": "minecraft:villager{VillagerData:{profession:\"kamenridercraft:humagear_villager\",level:1},Xp:1}",
+			"name": "ヒューマギア(村人)",
+			"text": "$(l:misc/blocks/machine_blocks#hiden_3d_printer)飛電3Dプリンター$(/l)を職業ブロックとして使用します。"
+		},
+		{
+			"type": "patchouli:text",
+			"text": "新米の取引:$(li)$(l:zero_one/items/blank_progrisekey)ブランクプログライズキー$(/l)3個：エメラルド1個と交換$(li)エメラルド1個：$(l:zero_one/items/hiden_metal)飛電メタル$(/l)3個と交換$(br2)見習いの取引:$(li)$(l:zero_one/items/humagear_progrisekey)ブランクヒューマギアプログライズキー$(/l)3個：エメラルド2個と交換$(br2)一人前の取引:$(li)$(l:zero_one/items/progrisekeys#thousand_key)サウザンドキー$(/l)1個：エメラルド12個と交換$(li)$(l:zero_one/arsenal/zaia_spec)ザイアスペック$(/l)1個：エメラルド30個と交換$(br2)達人の取引:$(li)$(l:misc/items/music_discs#realxeyez_music_disc)『REALxEYEZ』レコード$(/l)1個：エメラルド4個と交換"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "kamen_cafe_butler",
+			"entity": "minecraft:villager{VillagerData:{profession:\"kamenridercraft:kamen_cafe_butler\",level:1},Xp:1}",
+			"name": "仮面カフェ執事",
+			"text": "$(l:misc/blocks/kamen_cafe_counter)仮面カフェカウンター$(/l)を職業ブロックとして使用します。"
+		},
+		{
+			"type": "patchouli:text",
+			"text": "新米の取引:$(li)3 $(l:misc/items/foods#candy)滋養強壮キャンディーＳ$(/l)3個：エメラルド1個と交換$(li)$(l:ride_kamens/items/contract_chaostone)カオストーン$(/l)1個：エメラルド2個と交換$(br2)見習いの取引:$(li)$(l:ride_kamens/items/gasha_ticket)ガシャチケット$(/l)1個：エメラルド6個と交換$(li)$(l:misc/items/foods#energy_drink)エナジードリンク$(/l)1個：エメラルド2個と交換"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "agent_villager",
+			"entity": "minecraft:villager{VillagerData:{profession:\"kamenridercraft:agent_villager\",level:1},Xp:1}",
+			"name": "ストマック社エージェント",
+			"text": "$(l:misc/blocks/heatpress_extractor)ヒトプレス細胞抽出機$(/l)を職業ブロックとして使用します。"
+		},
+		{
+			"type": "patchouli:text",
+			"text": "新米の取引:$(li)$(l:gavv/items/gochizo#doppudding_gochizo)どっプリンゴチゾウ$(/l)1個：$(l:gavv/items/heatpress)ヒトプレス$(/l)1個と交換$(li)$(l:gavv/items/gochizo#purujelly_gochizo)ぷるゼリーゴチゾウ$(/l)1個：$(l:gavv/items/heatpress)ヒトプレス$(/l)2個と交換$(li)見習いの取引:$(li)$(l:misc/blocks/decor_blocks#dark_treat)闇菓子ブロック$(/l)1個：$(l:gavv/items/heatpress)ヒトプレス$(/l)3個と交換$(li)ゴチゾウジャー1個：エメラルド3個と交換$(br2)一人前の取引:$(li)$(l:gavv/items/gochizo#purujelly_noir_gochizo)ぷるゼリーノアールゴチゾウ$(/l)1個：$(l:gavv/items/heatpress)ヒトプレス$(/l)5個を交換"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "candyshop_villager",
+			"entity": "minecraft:villager{VillagerData:{profession:\"kamenridercraft:candyshop_villager\",level:1},Xp:1}",
+			"name": "お菓子屋",
+			"text": "$(l:misc/blocks/candy_shop)お菓子屋カウンター$(/l)を職業ブロックとして使用します。"
+		},
+		{
+			"type": "patchouli:text",
+			"text": "新米の取引:$(li)2 $(l:misc/items/foods#dango)団子$(/l)2個：エメラルド1個と交換$(li)$(l:misc/items/foods#gummi_candy)グミキャンディー$(/l)1個：エメラルド1個と交換$(li)$(l:misc/items/foods#potato_snacks)ポテトチップス$(/l)1個：エメラルド1個と交換$(li)$(l:misc/items/foods#marshmallow)マシュマロ$(/l)1個：エメラルド1個と交換$(li)クッキー：エメラルド1個と交換$(br2)"
+		},
+		{
+			"type": "patchouli:text",
+			"text": "見習いの取引:$(li)$(l:misc/items/foods#chocolate_bar)チョコレート$(/l)1個：エメラルド1個と交換$(li)$(l:misc/items/foods#lollipop)グルキャンディー$(/l)1個：エメラルド1個と交換$(li)$(l:misc/items/foods#corn_snack)コーンスナック$(/l)1個：エメラルド1個と交換$(li)$(l:misc/items/foods#candy)滋養強壮キャンディーS$(/l)1個：エメラルド1個と交換$(br2)一人前の取引:$(li)$(l:misc/items/foods#pudding)プリン$(/l)1個：エメラルド1個と交換$(li)$(l:misc/items/foods#mayo)マヨネーズ$(/l)1個：エメラルド1個と交換"
+		},
+		{
+			"type": "patchouli:text",
+			"text": " "
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "librarian",
+			"entity": "minecraft:villager{VillagerData:{profession:\"minecraft:librarian\",level:1},Xp:1}",
+			"name": "司書"
+		},
+		{
+			"type": "patchouli:text",
+			"text": "新米の取引:$(li)$(l:ichigo/items/rider3_vs_the_demon_of_general_black)『3号ライダーたいブラックしょうぐんのまき』漫画$(/l)1冊：エメラルド2個と交換$(li)$(l:kuuga/items/kuuga_manga)『仮面ライダークウガ』漫画$(/l)1冊：エメラルド2個と交換$(br2)見習いの取引:$(li)$(l:misc/items/card_warrior_kamen_rider_manga)駈斗戦士仮面ライダーズ漫画$(/l)1冊：エメラルド2個と交換"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "cleric",
+			"entity": "minecraft:villager{VillagerData:{profession:\"minecraft:cleric\",level:1},Xp:1}",
+			"name": "聖職者"
+		},
+		{
+			"type": "patchouli:text",
+			"text": "新米の取引:$(li)$(l:gotchard/items/alchemist_rings#alchemist_ring_no_gem)錬金指輪(空)$(/l)：エメラルド5個と交換"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "wandering_trader",
+			"entity": "minecraft:wandering_trader",
+			"name": "行商人"
+		},
+		{
+			"type": "patchouli:text",
+			"text": "取引内容:$(li)$(l:misc/blocks/decor_blocks#ginga_meteor)ギンガ隕石の石$(/l)1個：エメラルド3個と交換$(li)$(l:misc/blocks/helheim_sapling)ヘルヘイムの苗木$(/l)1個：エメラルド2個と交換$(li)$(l:misc/items/kuuga_amazing_mighty_artist)S.I.C.ヒーローサーガ$(/l)1冊：エメラルド2個と交換$(li)$(l:misc/blocks/machine_blocks#gashapon_machine)ガシャポンマシン$(/l)1個：エメラルド5個と交換$(li)$(l:zi_o/items/questionable_watch)堂安家の腕時計$(/l)1個：エメラルド3個と交換$(li)$(l:zi_o/items/toy_robot)ロボット玩具$(/l)1個：エメラルド3個と交換$(li)$(l:misc/blocks/boss_blocks#yaminin_boss_block)闇忍ボスブロック$(/l)1個：エメラルド5個と交換"
+		}
+	]
+}

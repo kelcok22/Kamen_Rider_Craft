@@ -1,0 +1,21 @@
+{
+	"name": "仮面ライダーウインド",
+	"icon": "kamenridercraft:alchemisdriver_wind",
+	"category": "kamenridercraft:gotchard/riders",
+	"sortnum": 8,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:alchemisdriver_wind\",Count:1b},{id:\"kamenridercraft:gotchard_legs\",Count:1b},{id:\"kamenridercraft:gotchard_torso\",Count:1b},{id:\"kamenridercraft:gotchard_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ブラックバハムート",
+			"text": " "
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーウインド",
+			"text": "登場作品:$(li)仮面ライダーガッチャード (2023年TV放送)$(br2)$(l:gotchard/devices/alchemisdriver#alchemisdriver_wind)アルケミスドライバー(ウインド)$(/l)を使用することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 II$(li)跳躍力上昇$(li)攻撃力上昇 IV$(li)飛行"
+		}
+	]
+}

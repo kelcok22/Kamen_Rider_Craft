@@ -1,0 +1,7 @@
+{
+	"parent": "kamenridercraft:drive/main",
+    "name": "ライダー",
+    "description": "仮面ライダードライブに関連するプレイヤーが変身可能なライダーと怪人一覧です。",
+    "icon": "kamenridercraft:drive_head",
+    "sortnum": 0
+}

@@ -1,0 +1,7 @@
+{
+	"parent": "kamenridercraft:gorider/main",
+    "name": "変身ベルト",
+    "description": "仮面戦隊ゴライダーに関連する擬似ライダーの変身ベルト及び防具一覧です。また、このカテゴリ内のベルト、防具は$(l:misc/items/rider_circuit)ライダーサーキット$(/l)を使い金床で修理することができます。",
+    "icon": "kamenridercraft:typhoon_akarider",
+    "sortnum": 1
+}

@@ -1,0 +1,34 @@
+{
+	"name": "ドラス",
+	"icon": "kamenridercraft:doras_core",
+	"category": "kamenridercraft:zo/riders",
+	"sortnum": 1,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:doras_core\",Count:1b},{id:\"kamenridercraft:zolegs\",Count:1b},{id:\"kamenridercraft:zotroso\",Count:1b},{id:\"kamenridercraft:zohead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": " ",
+			"text": ""
+		},
+		{
+			"type": "patchouli:text",
+			"title": "ドラス",
+			"text": "登場作品:$(li)仮面ライダーZO (1993年劇場公開)$(br2)$(l:zo/devices/doras_core)ドラスコア$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)パンチ II$(li)耐性 II$(li)採掘速度上昇$(li)跳躍力上昇 II$(li)攻撃力上昇 V (素手状態のみ)$(li)攻撃力上昇 II (武器装備時)"
+		},{
+        "type": "patchouli:entity",
+        "anchor": "doras_red",
+        "entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:doras_core\",components:{custom_data:{slot_tex1:\"kamenridercraft:power_up_neonoid_core\"}},Count:1b},{id:\"kamenridercraft:zolegs\",Count:1b},{id:\"kamenridercraft:zotroso\",Count:1b},{id:\"kamenridercraft:zohead\",Count:1b}]}",
+        "scale": -1,
+        "offset": 0.1,
+        "name": "ドラス(赤)",
+        "text": "$(l:zo/items/power_up_neonoid_core)進化ネオ生命体核$(/l)を使用することで変身可能。"
+      },
+      {
+        "type": "patchouli:text",
+        "title": "ドラス(赤)",
+        "text": "登場作品:$(li)仮面ライダーZO (1993年劇場公開)$(br2)$(l:zo/devices/doras_core)ドラスコア$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)パンチ IV$(li)耐性 II$(li)採掘速度上昇$(li)跳躍力上昇 II$(li)攻撃力上昇 VII (素手状態のみ)$(li)攻撃力上昇 II (武器装備時)"
+      }
+	]
+}

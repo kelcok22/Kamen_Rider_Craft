@@ -1,0 +1,19 @@
+{
+	"name": "ハザードトリガー",
+	"icon": "kamenridercraft:hazard_trigger",
+	"category": "kamenridercraft:build/items",
+	"sortnum": 7,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダービルド (2017年TV放送)$(br2)$(l:build/devices/build_driver#build_driver_blood)ビルドドライバー(ブラッド)$(/l)の作成に使用されます。$(br2)$(l:build/devices/build_driver#build_driver_metal)ビルドドライバー(メタルビルド)$(/l)または$(l:build/devices/build_driver#build_driver_phantom)ビルドドライバー(ファントムビルド)$(/l)の作成に使用されます。$(br2)$(l:build/devices/build_driver#build_driver)ビルドドライバー(ビルド)$(/l)装備時に使用すると$(l:build/riders/build#rabbittank_hazard)ハザードフォーム$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:hazard_trigger",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:build/mobs/blood_stalk)ブラッドスターク$(/l)"
+		}
+	]
+}

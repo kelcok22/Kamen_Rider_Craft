@@ -1,0 +1,17 @@
+{
+	"name": "アナザーアギト",
+	"icon": "kamenridercraft:agito_logo",
+	"category": "kamenridercraft:agito/mobs",
+	"sortnum": 3,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"entity": "kamenridercraft:another_agito",
+			"text": "登場作品:$(li)仮面ライダーアギト (2001年TV放送)$(br)体力: 200"
+		},
+		{
+			"type": "patchouli:text",
+			"text": "$(l:agito/mobs/anguis_masculus)アングィス・マルクルス$(/l)を撃破した際に10％の確率で出現します。$(br2)ドロップ品$(li)4-6 $(l:agito/items/agito_of_seed)アギトの種子$(/l)$(li)1 $(l:agito/items/philosophers_stones#another_agito)アナザーアギト賢者の石$(/l)"
+		}
+	]
+}

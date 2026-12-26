@@ -1,0 +1,63 @@
+{
+	"name": "メイジのベルト",
+	"icon": "kamenridercraft:magewizardriver",
+	"category": "kamenridercraft:wizard/devices",
+	"sortnum": 4,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"anchor": "magewizardriver",
+			"text": "登場作品:$(li)仮面ライダーウィザード (2012年TV放送)$(br2)$(l:wizard/devices/armor)ウィザード装備一式$(/l)と共に装備すると$(l:wizard/riders/mage#amber)仮面ライダーメイジ$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:wizard/magewizardriver"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "magewizardriver_b",
+			"title": "メイジのベルト(青)",
+			"text": "登場作品:$(li)仮面ライダーウィザード (2012年TV放送)$(br2)$(l:wizard/devices/armor)ウィザード装備一式$(/l)と共に装備すると$(l:wizard/riders/mage#blue)仮面ライダーメイジ(青)$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:wizard/magewizardriver_b"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "magewizardriver_g",
+			"title": "メイジのベルト(緑)",
+			"text": "登場作品:$(li)仮面ライダーウィザード (2012年TV放送)$(br2)$(l:wizard/devices/armor)ウィザード装備一式$(/l)と共に装備すると$(l:wizard/riders/mage#green)仮面ライダーメイジ(緑)$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:wizard/magewizardriver_g"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "magewizardriver_foot_soldiers",
+			"title": "メイジのベルト(近衛兵)",
+			"text": "登場作品:$(li)劇場版 仮面ライダーウィザード IN MAGIC LAND (2013年劇場公開)$(br2)$(l:wizard/devices/armor)ウィザード装備一式$(/l)と共に装備すると$(l:wizard/riders/mage_imperial_guard)仮面ライダーメイジ(近衛兵)$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:magewizardriver_foot_soldiers",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:wizard/mobs/mage_footsoldier)仮面ライダーメイジ(近衛兵)$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "magewizardriver_captain",
+			"title": "メイジのベルト(近衛隊長)",
+			"text": "登場作品:$(li)劇場版 仮面ライダーウィザード IN MAGIC LAND (2013年劇場公開)$(br2)$(l:wizard/devices/armor)ウィザード装備一式$(/l)と共に装備すると$(l:wizard/riders/mage_imperial_captain)仮面ライダーメイジ(近衛隊長)$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:magewizardriver_captain",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:wizard/mobs/mage_captain)仮面ライダーメイジ(近衛隊長)$(/l)"
+		}
+	]
+}

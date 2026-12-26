@@ -1,0 +1,7 @@
+{
+	"parent": "kamenridercraft:misc/misc",
+    "name": "ブロック",
+    "description": "KamenRiderClaft内で使用できるすべてのブロックの一覧。",
+    "icon": "kamenridercraft:ichigo_chair",
+    "sortnum": 1
+}

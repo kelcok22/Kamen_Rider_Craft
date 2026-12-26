@@ -1,0 +1,50 @@
+{
+	"name": "仮面ライダーストロンガー",
+	"icon": "kamenridercraft:electrer_core",
+	"category": "kamenridercraft:stronger/riders",
+	"sortnum": 0,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"anchor": "stronger",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:electrer\",components:{custom_data:{slot_tex1:\"kamenridercraft:electrer_core\"}},Count:1b},{id:\"kamenridercraft:strongerlegs\",Count:1b},{id:\"kamenridercraft:strongertroso\",Count:1b},{id:\"kamenridercraft:strongerhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": " ",
+			"text": "$(l:stronger/items/electrer_core)エレクタラーコア$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーストロンガー",
+			"text": "登場作品:$(li)仮面ライダーストロンガー (1975年TV放送)$(br2)$(l:stronger/devices/electrer#electrer)エレクタラー$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 III$(li)跳躍力上昇 II$(li)火炎耐性 II$(li)攻撃力上昇 II"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "charge_up",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:electrer\",components:{custom_data:{slot_tex1:\"kamenridercraft:charge_up\"}},Count:1b},{id:\"kamenridercraft:strongerlegs\",Count:1b},{id:\"kamenridercraft:strongertroso\",Count:1b},{id:\"kamenridercraft:strongerhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "チャージアップ",
+			"text": "$(l:stronger/items/charge_up)超電子ダイナモ$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーストロンガー",
+			"text": "登場作品:$(li)仮面ライダーストロンガー (1975年TV放送)$(br2)$(l:stronger/devices/electrer#electrer)エレクタラー$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 III$(li)跳躍力上昇 II$(li)火炎耐性 II$(li)攻撃力上昇 IV"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "white_color",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:electrer\",components:{custom_data:{slot_tex1:\"kamenridercraft:electrer_core_artist\"}},Count:1b},{id:\"kamenridercraft:strongerlegs\",Count:1b},{id:\"kamenridercraft:strongertroso\",Count:1b},{id:\"kamenridercraft:strongerhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "基本フォーム(S.I.C.アーティストシリーズ)",
+			"text": "$(l:misc/items/kuuga_amazing_mighty_artist)S.I.C.ヒーローサーガ$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーストロンガー",
+			"text": "登場作品:$(li)S.I.C. 匠魂VOL.4 (2004年玩具収録)$(br2)$(l:stronger/devices/electrer#electrer)エレクタラー$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 III$(li)跳躍力上昇 II$(li)火炎耐性 II$(li)攻撃力上昇 II"
+		}
+	]
+}

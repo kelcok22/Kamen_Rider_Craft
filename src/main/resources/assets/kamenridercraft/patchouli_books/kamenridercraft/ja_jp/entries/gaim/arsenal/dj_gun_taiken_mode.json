@@ -1,0 +1,16 @@
+{
+	"name": "火縄大橙DJ銃(大剣モード)",
+	"icon": "kamenridercraft:dj_gun_taiken_mode",
+	"category": "kamenridercraft:gaim/arsenal",
+	"sortnum": 6,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダー鎧武 (2013年TV放送)$(br2)$(l:gaim/riders/gaim#kachidoki)カチドキアームズ$(/l)の使用する武器として登場しました。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:gaim/dj_gun_taiken_mode"
+		}
+	]
+}

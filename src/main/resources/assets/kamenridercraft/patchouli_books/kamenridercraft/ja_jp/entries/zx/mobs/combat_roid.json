@@ -1,0 +1,17 @@
+{
+	"name": "コンバットロイド",
+	"icon": "kamenridercraft:zx_logo",
+	"category": "kamenridercraft:zx/mobs",
+	"sortnum": 0,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"entity": "kamenridercraft:combat_roid",
+			"text": "登場作品:$(li)10号誕生!仮面ライダー全員集合!! (1984年TV放送)$(br)体力: 30"
+		},
+		{
+			"type": "patchouli:text",
+			"text": "出現場所:平原、ヒマワリ平原、森林、タイガ、沼地、マングローブの沼地、凍った海、凍った深海、凍った川、海岸、砂漠、吹きさらしの丘、シラカバの森、暗い森、雪のタイガ、サバンナ、サバンナの高原、吹きさらしのサバンナ、荒野、侵食された荒野、森のある荒野$(br2)ドロップ品$(li)2-4 $(l:misc/items/rider_circuit)ライダーサーキット$(/l)$(li)1 $(l:misc/items/rider_circuit)ライダーサーキット$(/l) (50%)$(li)1 $(l:zx/items/zx_belt_core)ZXベルトコア$(/l) (50%)"
+		}
+	]
+}

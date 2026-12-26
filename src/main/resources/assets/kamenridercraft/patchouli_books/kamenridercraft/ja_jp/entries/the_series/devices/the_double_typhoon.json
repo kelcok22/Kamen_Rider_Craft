@@ -1,0 +1,17 @@
+{
+	"name": "ダブルタイフーン(THE NEXT)",
+	"icon": "kamenridercraft:the_double_typhoon",
+	"category": "kamenridercraft:the_series/devices",
+	"sortnum": 1,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダー THE NEXT (2007年劇場公開)$(br2)$(l:the_series/devices/armor)THE FIRST&NEXT装備一式$(/l)と共に装備すると$(l:the_series/riders/v3)仮面ライダーV3(THE NEXT)$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:the_series/the_double_typhoon"
+		}
+	]
+}

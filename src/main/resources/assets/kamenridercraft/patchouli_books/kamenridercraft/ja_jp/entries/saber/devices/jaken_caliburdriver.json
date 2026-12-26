@@ -1,0 +1,17 @@
+{
+	"name": "邪剣カリバードライバー",
+	"icon": "kamenridercraft:jaken_caliburdriver",
+	"category": "kamenridercraft:saber/devices",
+	"sortnum": 3,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダーセイバー (2020年TV放送)$(br2)$(l:saber/devices/armor)セイバー装備一式$(/l)と共に装備すると$(l:saber/riders/calibur)仮面ライダーカリバー$(/l)に変身できます。$(br2)聖剣を1スタック、ワンダーライドブックを3スタック分まで収納できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:saber/jaken_caliburdriver",
+          "text": "ドロップするmob:$(li)$(l:saber/mobs/calibur)仮面ライダーカリバー$(/l)"
+		}
+	]
+}

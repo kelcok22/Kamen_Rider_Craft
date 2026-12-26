@@ -1,0 +1,16 @@
+{
+  "name": "タカライドウォッチロイド",
+  "icon": "kamenridercraft:taka_ridewatch",
+  "category": "kamenridercraft:zi_o/arsenal",
+  "sortnum": 16,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "登場作品:$(li)仮面ライダージオウ (2018年TV放送)$(br2)使用するとタカウォッチロイドを召喚できます。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "kamenridercraft:zi_o/taka_ridewatch"
+    }
+  ]
+}

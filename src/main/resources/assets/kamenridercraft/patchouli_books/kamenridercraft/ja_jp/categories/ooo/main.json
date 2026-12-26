@@ -1,0 +1,7 @@
+{
+    "parent": "kamenridercraft:main/heisei",
+    "name": "仮面ライダーオーズ",
+    "description": "仮面ライダーオーズに関連するカテゴリー一覧です。",
+    "icon": "kamenridercraft:ooo_logo",
+    "sortnum": 26
+}

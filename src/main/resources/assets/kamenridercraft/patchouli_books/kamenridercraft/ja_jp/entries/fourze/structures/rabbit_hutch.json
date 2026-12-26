@@ -1,0 +1,22 @@
+{
+	"name": "ラビットハッチ",
+	"icon": "kamenridercraft:fourze_logo",
+	"category": "kamenridercraft:fourze/structures",
+	"sortnum": 0,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"title": "ラビットハッチ",
+			"text": "登場作品:$(li)仮面ライダーフォーゼ (2011年TV放送)$(br2)月ディメンションに生成されます。$(br2)内部に$(l:misc/blocks/machine_blocks#astroswitch_programmer)アストロスイッチプログラマー$(/l)が生成されます。"
+		},
+		{
+			"type": "patchouli:image",
+			"border": true,
+			"images": [
+				"kamenridercraft:patchouli_books/kamenridercraft/images/rabbit_hutch.png",
+				"kamenridercraft:patchouli_books/kamenridercraft/images/rabbit_hutch_2.png"
+			],
+			"title": " "
+		}
+	]
+}

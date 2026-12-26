@@ -1,0 +1,36 @@
+{
+	"name": "仮面ライダーアナザーアギト (真島浩二)",
+	"icon": "kamenridercraft:another_agito_koji",
+	"category": "kamenridercraft:agito/riders",
+	"sortnum": 14,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"anchor": "another_agito",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:ank_point_burning\",components:{custom_data:{slot_tex1:\"kamenridercraft:another_agito_koji\"}},Count:1b},{id:\"kamenridercraft:agitolegs\",Count:1b},{id:\"kamenridercraft:agitotroso\",Count:1b},{id:\"kamenridercraft:agitohead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "基本フォーム",
+			"text": "$(l:agito/items/philosophers_stones#another_agito_koji)アナザーアギト賢者の石(真島浩二)$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーアナザーアギト",
+			"text": "登場作品:$(li)S.I.C. HERO SAGA MASKED RIDER GILLS -仮面ライダーになってしまった男- (2012年小説刊行)$(br2)$(l:agito/devices/ank_point#ank_point_burning)アンクポイント(真島浩二)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 II$(li)跳躍力上昇 IV$(li)攻撃力上昇 II"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "burning",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:ank_point_burning\",components:{custom_data:{slot_tex1:\"kamenridercraft:another_agito_burning_form\"}},Count:1b},{id:\"kamenridercraft:agitolegs\",Count:1b},{id:\"kamenridercraft:agitotroso\",Count:1b},{id:\"kamenridercraft:agitohead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "バーニングフォーム",
+			"text": "$(l:agito/items/philosophers_stones#another_agito_burning_form)アナザーアギトバーニング賢者の石$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーアナザーアギト",
+			"text": "登場作品:$(li)S.I.C. HERO SAGA MASKED RIDER GILLS -仮面ライダーになってしまった男- (2012年小説刊行)$(br2)$(l:agito/devices/ank_point#ank_point_burning)アンクポイント(真島浩二)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)耐性 IV$(li)跳躍力上昇 VI$(li)火炎耐性$(li)攻撃力上昇 V"
+		}
+	]
+}

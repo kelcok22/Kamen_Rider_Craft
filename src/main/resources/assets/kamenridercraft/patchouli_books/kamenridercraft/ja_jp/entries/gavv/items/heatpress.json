@@ -1,0 +1,19 @@
+{
+	"name": "ヒトプレス",
+	"icon": "kamenridercraft:heatpress",
+	"category": "kamenridercraft:gavv/items",
+	"sortnum": 2,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダーガヴ (2024年TV放送)$(br2)$(l:misc/villagers#agent_villager)ストマック社エージェント$(/l)との取引で使用されます。$(br2)$(l:gavv/arsenal/agent_blaster)ストマック社ブラスター$(/l)の修理に使用されます。$(br2)以下の武器を使用することで、村人を解放することができます。:$(li)$(l:gavv/arsenal/gavvgablade)ガヴガブレイド$(/l)$(li)$(l:gavv/arsenal/gavvwhipir)ガヴホイッピア$(/l)$(li)$(l:gavv/arsenal/valenbuster)ヴァレンバスター$(/l)$(li)$(l:gavv/arsenal/vrambreaker)ヴラムブレイカー$(/l)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:heatpress",
+			"title": " ",
+			"text": "$(li)$(l:gavv/arsenal/bitter_gavvgablade)ビターガヴガブレイド$(/l)$(li)$(l:gavv/arsenal/bakemagnum)ベイクマグナム$(/l)$(br2)ドロップするmob:$(li)$(l:gavv/mobs/agent)エージェント$(/l)$(li)$(l:gavv/mobs/nyelv_stomach)ニェルブ・ストマック$(/l)$(li)$(l:gavv/mobs/glotta_stomach)グロッタ・ストマック$(/l)$(li)$(l:gavv/mobs/jeeb_stomach)ジープ・ストマック$(/l)$(li)$(l:gavv/mobs/shiita_stomach)シータ・ストマック$(/l)$(li)$(l:gavv/mobs/lango_stomach)ランゴ・ストマック$(/l)$(li)$(l:gavv/mobs/bocca_jaldak)ボッカ・ジャルダック$(/l)"
+		}
+	]
+}

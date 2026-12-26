@@ -1,0 +1,17 @@
+{
+	"name": "未精製メモリ(T2)",
+	"icon": "kamenridercraft:unrefined_memory_t2",
+	"category": "kamenridercraft:w/items",
+	"sortnum": 3,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダーW (2009年TV放送)$(br2)$(l:misc/blocks/machine_blocks#gaia_memory_refiner)ガイアメモリ精製器$(/l)に対して使用するとT2メモリを入手できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:w/unrefined_memory_t2",
+			"text": "ドロップするmob:$(li)$(l:w/mobs/eternal_mob)仮面ライダーエターナル$(/l)"
+		}
+	]
+}

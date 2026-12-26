@@ -1,0 +1,18 @@
+{
+	"name": "アポロガイストベルト",
+	"icon": "kamenridercraft:apollogeist_belt",
+	"category": "kamenridercraft:x/devices",
+	"sortnum": 2,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"anchor": "apollogeist_belt",
+			"text": "登場作品:$(li)仮面ライダーX (1974年TV放送)$(br2) $(l:x/devices/armor)X装備一式$(/l)と共に装備すると$(l:x/riders/apollogeist)アポロガイスト$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:x/apollogeist_belt"
+		}
+	]
+}

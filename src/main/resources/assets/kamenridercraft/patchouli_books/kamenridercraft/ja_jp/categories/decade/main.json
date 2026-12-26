@@ -1,0 +1,7 @@
+{
+    "parent": "kamenridercraft:main/heisei",
+    "name": "仮面ライダーディケイド",
+    "description": "仮面ライダーディケイドに関連するカテゴリー一覧です。",
+    "icon": "kamenridercraft:decade_logo",
+    "sortnum": 24
+}

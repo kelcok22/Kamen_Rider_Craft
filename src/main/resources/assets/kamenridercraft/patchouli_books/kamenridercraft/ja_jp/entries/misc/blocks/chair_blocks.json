@@ -1,0 +1,45 @@
+{
+	"name": "椅子ブロック",
+	"icon": "kamenridercraft:ichigo_chair",
+	"category": "kamenridercraft:misc/blocks",
+	"sortnum": 0,
+	"pages": [
+		{
+			"type": "patchouli:text",
+          "anchor": "ichigo_chair",
+			"text": "出典:$(li)タカトク製仮面ライダー椅子\"変身\" (緑)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:ichigo_chair",
+			"text": "$(l:misc/items/gashapon_capsules)ガシャポンカプセル$(/l)を開封することで入手可能。$(br2)$(l:misc/villagers#shocker_villager)ショッカー(村人)$(/l)との取引で入手可能。"
+		},
+      {
+        "type": "patchouli:text",
+        "anchor": "red_ichigo_chair",
+        "title": "アカライダー椅子",
+        "text": "出典:$(li)タカトク製仮面ライダー椅子\"変身\" (赤)"
+      },
+      {
+        "type": "patchouli:spotlight",
+        "link_recipe": true,
+        "item": "kamenridercraft:red_ichigo_chair",
+        "title": " ",
+        "text": "$(l:misc/items/gashapon_capsules)ガシャポンカプセル$(/l)を開封することで入手可能。$(br2)豆知識: モデルになった実在する椅子は、アカライダーが登場する30年以上前から存在していました。"
+      },
+      {
+        "type": "patchouli:text",
+        "anchor": "kiva_throne",
+        "title": "金の玉座",
+        "text": "登場作品:$(li)仮面ライダーキバ (2008年TV放送)"
+      },
+      {
+        "type": "patchouli:spotlight",
+        "link_recipe": true,
+        "item": "kamenridercraft:kiva_throne",
+        "title": " ",
+        "text": "$(l:kiva/structures/castle_doran)キャッスルドラン$(/l)内部で入手可能。"
+      }
+	]
+}

@@ -1,0 +1,16 @@
+{
+	"name": "サイガフォン",
+	"icon": "kamenridercraft:psyga_phone",
+	"category": "kamenridercraft:faiz/arsenal",
+	"sortnum": 12,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)劇場版 仮面ライダー555 パラダイス・ロスト (2003年劇場公開)$(br2)$(l:faiz/riders/psyga)仮面ライダーサイガ$(/l)の使用する武器として登場しました。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:faiz/psyga_phone"
+		}
+	]
+}

@@ -1,0 +1,58 @@
+{
+	"name": "アマゾン細胞瓶(変異後)",
+	"icon": "kamenridercraft:omega_amazon_cell_vial",
+	"category": "kamenridercraft:amazons/items",
+	"sortnum": 1,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"anchor": "omega_amazon_cell_vial",
+			"text": "$(l:amazons/items/condorer_cores#condorer_core_omega)コンドラーコア(オメガ)$(/l)と$(l:amazons/devices/amazons_driver#amazons_driver_omega)アマゾンズドライバー(オメガ)$(/l)の作成に使用されます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:omega_amazon_cell_vial",
+			"text": "$(l:misc/blocks/machine_blocks#amazon_cell_mutator)アマゾン細胞変異機$(/l)に$(l:amazons/items/amazon_cell_vial)アマゾン細胞瓶$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "alpha_amazon_cell_vial",
+			"title": "アマゾン細胞瓶(アルファ)",
+			"text": "$(l:amazons/items/condorer_cores#condorer_core_alpha)コンドラーコア(アルファ)$(/l)と$(l:amazons/devices/amazons_driver#amazons_driver_alpha)アマゾンズドライバー(アルファ)$(/l)の作成に使用されます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:alpha_amazon_cell_vial",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#amazon_cell_mutator)アマゾン細胞変異機$(/l)に$(l:amazons/items/amazon_cell_vial)アマゾン細胞瓶$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "sigma_amazon_cell_vial",
+			"title": "アマゾン細胞瓶(シグマ)",
+			"text": "$(l:amazons/items/condorer_cores#condorer_core_sigma)コンドラーコア(シグマ)$(/l)と$(l:amazons/devices/amazons_driver#amazons_driver_sigma)アマゾンズドライバー(シグマ)$(/l)の作成に使用されます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:sigma_amazon_cell_vial",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#amazon_cell_mutator)アマゾン細胞変異機$(/l)に$(l:amazons/items/amazon_cell_vial)アマゾン細胞瓶$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "neo_amazon_cell_vial",
+			"title": "アマゾン細胞瓶(ネオ)",
+			"text": "$(l:amazons/items/amazon_injectors#amazon_injector_neo)アマゾンズインジェクター(ネオ)$(/l)、$(l:amazons/items/amazon_injectors#amazon_injector_new_omega)アマゾンズインジェクター(オメガ)$(/l)、$(l:amazons/items/amazon_injectors#amazon_injector_neo_alpha)アマゾンズインジェクター(アルファ)$(/l)と$(l:amazons/devices/neo_amazons_driver#neo_amazons_driver_neo)ネオアマゾンズドライバー(ネオ)$(/l)、$(l:amazons/devices/neo_amazons_driver#neo_amazons_driver_omega)ネオアマゾンズドライバー(オメガ)$(/l)、$(l:amazons/devices/neo_amazons_driver#neo_amazons_driver_neo_alpha)ネオアマゾンズドライバー(アルファ)$(/l)の作成に使用されます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:neo_amazon_cell_vial",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#amazon_cell_mutator)アマゾン細胞変異機$(/l)に$(l:amazons/items/amazon_cell_vial)アマゾン細胞瓶$(/l)を使用することで入手可能。"
+		}
+	]
+}

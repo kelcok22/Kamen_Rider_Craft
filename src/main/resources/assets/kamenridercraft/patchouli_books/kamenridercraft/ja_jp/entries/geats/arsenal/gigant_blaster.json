@@ -1,0 +1,16 @@
+{
+	"name": "ギガントブラスター",
+	"icon": "kamenridercraft:gigant_blaster",
+	"category": "kamenridercraft:geats/arsenal",
+	"sortnum": 17,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダーギーツ (2022年TV放送)$(br2)$(l:geats/riders/geats#powered_builder)パワードビルダーフォーム$(/l)の使用する武器として登場しました。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:geats/gigant_blaster"
+		}
+	]
+}

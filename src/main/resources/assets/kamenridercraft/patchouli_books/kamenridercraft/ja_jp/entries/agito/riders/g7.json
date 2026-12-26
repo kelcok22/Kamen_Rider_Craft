@@ -1,0 +1,21 @@
+{
+	"name": "仮面ライダーG7",
+	"icon": "kamenridercraft:g7",
+	"category": "kamenridercraft:agito/riders",
+	"sortnum": 9,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:g7_belt\",Count:1b},{id:\"kamenridercraft:agitolegs\",Count:1b},{id:\"kamenridercraft:agitotroso\",Count:1b},{id:\"kamenridercraft:agitohead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": " ",
+			"text": ""
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーG7",
+          "text": "登場作品:$(li)アギトー超能力戦争ー (2026年劇場公開)$(br2)$(l:agito/devices/g_buckle#g7_belt)Gバックル Mark 7$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 III$(li)耐性 III$(li)暗視 II$(li)攻撃力上昇 III"
+        }
+	]
+}

@@ -1,0 +1,134 @@
+{
+	"name": "仮面ライダーデモンズ",
+	"icon": "kamenridercraft:demons_driver",
+	"category": "kamenridercraft:revice/riders",
+	"sortnum": 6,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"anchor": "spider",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:demons_driver\",components:{custom_data:{slot_tex1:\"kamenridercraft:spider_vistamp\"}},Count:1b},{id:\"kamenridercraft:revice_legs\",Count:1b},{id:\"kamenridercraft:revice_troso\",Count:1b},{id:\"kamenridercraft:revice_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "スパイダーゲノム",
+			"text": "$(l:revice/items/vistamps#spider_vistamp)スパイダーバイスタンプ$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーデモンズ",
+			"text": "登場作品:$(li)仮面ライダーリバイス (2021年TV放送)$(br2)$(l:revice/devices/demons_driver#demons_driver)デモンズドライバー(デモンズ)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 II$(li)毒$(li)耐性 II$(li)攻撃力上昇 III"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "batta",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:demons_driver\",components:{custom_data:{slot_tex5:\"kamenridercraft:batta_vistamp\"}},Count:1b},{id:\"kamenridercraft:revice_legs\",Count:1b},{id:\"kamenridercraft:revice_troso\",Count:1b},{id:\"kamenridercraft:revice_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "バッタゲノミクス",
+			"text": "$(l:revice/items/vistamps#batta_vistamp)バッタバイスタンプ$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーデモンズ",
+			"text": "登場作品:$(li)仮面ライダーリバイス (2021年TV放送)$(br2)$(l:revice/devices/demons_driver#demons_driver)デモンズドライバー(デモンズ)$(/l)を装備することで変身可能。$(br2)このフォームは$(l:revice/riders/demons)デモンズ$(/l)、$(l:revice/riders/over_demons)オーバーデモンズ$(/l)、$(l:revice/riders/get_over_demons)ゲットオーバーデモンズ$(/l)が変身できます。$(br2)ステータス効果:$(li)移動速度上昇 II$(li)毒$(li)耐性 II$(li)攻撃力上昇 III$(br2)バッタバイスタンプのステータス効果:$(li)跳躍力上昇 II"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "mogura",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:demons_driver\",components:{custom_data:{slot_tex2:\"kamenridercraft:mogura_vistamp\"}},Count:1b},{id:\"kamenridercraft:revice_legs\",Count:1b},{id:\"kamenridercraft:revice_troso\",Count:1b},{id:\"kamenridercraft:revice_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "モグラゲノミクス",
+			"text": "$(l:revice/items/vistamps#mogura_vistamp)モグラバイスタンプ$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーデモンズ",
+			"text": "登場作品:$(li)仮面ライダーリバイス (2021年TV放送)$(br2)$(l:revice/devices/demons_driver#demons_driver)デモンズドライバー(デモンズ)$(/l)を装備することで変身可能。$(br2)このフォームは$(l:revice/riders/demons)デモンズ$(/l)、$(l:revice/riders/over_demons)オーバーデモンズ$(/l)、$(l:revice/riders/get_over_demons)ゲットオーバーデモンズ$(/l)が変身できます。$(br2)ステータス効果:$(li)移動速度上昇 II$(li)毒$(li)耐性 II$(li)攻撃力上昇 III$(br2)モグラバイスタンプのステータス効果:$(li)採掘速度上昇 II"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "condor",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:demons_driver\",components:{custom_data:{slot_tex3:\"kamenridercraft:batta_vistamp_demons\"}},Count:1b},{id:\"kamenridercraft:revice_legs\",Count:1b},{id:\"kamenridercraft:revice_troso\",Count:1b},{id:\"kamenridercraft:revice_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "コンドルゲノミクス",
+			"text": "$(l:revice/items/vistamps#condor_vistamp)コンドルバイスタンプ$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーデモンズ",
+			"text": "登場作品:$(li)仮面ライダーリバイス (2021年TV放送)$(br2)$(l:revice/devices/demons_driver#demons_driver)デモンズドライバー(デモンズ)$(/l)を装備することで変身可能。$(br2)このフォームは$(l:revice/riders/demons)デモンズ$(/l)、$(l:revice/riders/over_demons)オーバーデモンズ$(/l)、$(l:revice/riders/get_over_demons)ゲットオーバーデモンズ$(/l)が変身できます。$(br2)ステータス効果:$(li)移動速度上昇 II$(li)毒$(li)耐性 II$(li)攻撃力上昇 III$(br2)コンドルバイスタンプのステータス効果:$(li)飛行"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "scorpion",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:demons_driver\",components:{custom_data:{slot_tex4:\"kamenridercraft:scorpion_vistamp\"}},Count:1b},{id:\"kamenridercraft:revice_legs\",Count:1b},{id:\"kamenridercraft:revice_troso\",Count:1b},{id:\"kamenridercraft:revice_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "スコーピオンゲノミクス",
+			"text": "$(l:revice/items/vistamps#scorpion_vistamp)スコーピオンバイスタンプ$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーデモンズ",
+			"text": "登場作品:$(li)仮面ライダーリバイス (2021年TV放送)$(br2)$(l:revice/devices/demons_driver#demons_driver)デモンズドライバー(デモンズ)$(/l)を装備することで変身可能。$(br2)このフォームは$(l:revice/riders/demons)デモンズ$(/l)、$(l:revice/riders/over_demons)オーバーデモンズ$(/l)、$(l:revice/riders/get_over_demons)ゲットオーバーデモンズ$(/l)が変身できます。$(br2)ステータス効果:$(li)移動速度上昇 II$(li)毒$(li)耐性 II$(li)攻撃力上昇 III$(br2)スコーピオンバイスタンプのステータス効果:$(li)移動速度上昇 V"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "anomalocaris",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:demons_driver\",components:{custom_data:{slot_tex2:\"kamenridercraft:anomalocaris_vistamp\"}},Count:1b},{id:\"kamenridercraft:revice_legs\",Count:1b},{id:\"kamenridercraft:revice_troso\",Count:1b},{id:\"kamenridercraft:revice_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "アノマロカリスゲノミクス",
+			"text": "$(l:revice/items/vistamps#anomalocaris_vistamp)アノマロカリスバイスタンプ$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーデモンズ",
+			"text": "登場作品:$(li)仮面ライダーリバイスコンセプトアート (2021年発売)$(br2)$(l:revice/devices/demons_driver#demons_driver)デモンズドライバー(デモンズ)$(/l)を装備することで変身可能。$(br2)このフォームは$(l:revice/riders/demons)デモンズ$(/l)、$(l:revice/riders/over_demons)オーバーデモンズ$(/l)、$(l:revice/riders/get_over_demons)ゲットオーバーデモンズ$(/l)が変身できます。$(br2)ステータス効果:$(li)移動速度上昇 II$(li)毒$(li)耐性 II$(li)攻撃力上昇 III$(br2)アノマロカリスバイスタンプのステータス効果:$(li)攻撃力上昇 V"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "imperial",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:demons_driver\",components:{custom_data:{slot_tex1:\"kamenridercraft:giant_spider_vistamp\"}},Count:1b},{id:\"kamenridercraft:revice_legs\",Count:1b},{id:\"kamenridercraft:revice_troso\",Count:1b},{id:\"kamenridercraft:revice_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "インペリアルデモンズ",
+			"text": "$(l:revice/items/vistamps#giant_spider_vistamp)ジャイアントスパイダーバイスタンプ$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーデモンズ",
+			"text": "登場作品:$(li)リバイスForward 仮面ライダーライブ&エビル&デモンズ (2023年Vシネマ発売)$(br2)$(l:revice/devices/demons_driver#demons_driver)デモンズドライバー(デモンズ)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 II$(li)毒$(li)耐性 II$(li)攻撃力上昇 III"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "crocodile",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:demons_driver\",components:{custom_data:{slot_tex1:\"kamenridercraft:giant_spider_vistamp\",slot_tex3:\"kamenridercraft:crocodile_vistamp_demons\"}},Count:1b},{id:\"kamenridercraft:revice_legs\",Count:1b},{id:\"kamenridercraft:revice_troso\",Count:1b},{id:\"kamenridercraft:revice_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "クロコダイルゲノミクス",
+			"text": "$(l:revice/riders/demons#imperial)インペリアルデモンズ$(/l)変身後に$(l:revice/items/vistamps#crocodile_vistamp)クロコダイルバイスタンプ$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーデモンズ",
+			"text": "登場作品:$(li)リバイスForward 仮面ライダーライブ&エビル&デモンズ (2023年Vシネマ発売)$(br2)$(l:revice/devices/demons_driver#demons_driver)デモンズドライバー(デモンズ)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 II$(li)毒$(li)耐性 II$(li)攻撃力上昇 III$(br2)クロコダイルバイスタンプのステータス効果:$(li)パンチ V$(li)攻撃力上昇 IX (素手状態のみ)"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "komodo_dragon",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:demons_driver\",components:{custom_data:{slot_tex1:\"kamenridercraft:giant_spider_vistamp\",slot_tex2:\"kamenridercraft:komodo_vistamp_demons\"}},Count:1b},{id:\"kamenridercraft:revice_legs\",Count:1b},{id:\"kamenridercraft:revice_troso\",Count:1b},{id:\"kamenridercraft:revice_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "コモドドラゴンゲノミクス",
+			"text": "$(l:revice/riders/demons#imperial)インペリアルデモンズ$(/l)変身後に$(l:revice/items/vistamps#komodo_dragon_vistamp)コモドドラゴンバイスタンプ$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーデモンズ",
+			"text": "登場作品:$(li)リバイスForward 仮面ライダーライブ&エビル&デモンズ (2023年Vシネマ発売)$(br2)$(l:revice/devices/demons_driver#demons_driver)デモンズドライバー(デモンズ)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 II$(li)毒$(li)耐性 II$(li)攻撃力上昇 III$(br2)コモドドラゴンバイスタンプのステータス効果:$(li)ファイアパンチ III"
+		}
+	]
+}

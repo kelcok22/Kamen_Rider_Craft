@@ -1,0 +1,21 @@
+{
+	"name": "クロニクルバグスター",
+	"icon": "kamenridercraft:gashacon_bugvisor_ii_chronicle_bugster",
+	"category": "kamenridercraft:ex_aid/riders",
+	"sortnum": 13,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:gashacon_bugvisor_ii_chronicle_bugster\",Count:1b},{id:\"kamenridercraft:ex_aidlegs\",Count:1b},{id:\"kamenridercraft:ex_aidtroso\",Count:1b},{id:\"kamenridercraft:ex_aidhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": " ",
+			"text": ""
+		},
+		{
+			"type": "patchouli:text",
+			"title": "クロニクルバグスター",
+			"text": "登場作品:$(li)仮面ライダーエグゼイドショー ラストステージにムテキゲーマー登場! (2017年上演)$(br2)$(l:ex_aid/devices/gashacon_bugvisor_ii#gashacon_bugvisor_ii_chronicle_bugster)ガシャコンバグヴァイザーII(クロニクルバグスター)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 V$(li)耐性 IV$(li)採掘速度上昇 IV$(li)跳躍力上昇 IV$(li)攻撃力上昇 IV"
+		}
+	]
+}

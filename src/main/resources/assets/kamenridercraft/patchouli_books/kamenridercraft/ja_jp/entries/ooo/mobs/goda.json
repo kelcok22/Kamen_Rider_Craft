@@ -1,0 +1,17 @@
+{
+	"name": "仮面ライダーゴーダ",
+	"icon": "kamenridercraft:ooo_logo",
+	"category": "kamenridercraft:ooo/mobs",
+	"sortnum": 15,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"entity": "kamenridercraft:goda",
+			"text": "登場作品:$(li)仮面ライダーオーズ 10th 復活のコアメダル (2022年Vシネマ発売)"
+		},
+		{
+			"type": "patchouli:text",
+			"text": "体力: 350$(br2)$(l:misc/blocks/boss_blocks#goda_boss_block)仮面ライダーゴーダボスブロック$(/l)を破壊することで召喚可能。$(br2)ドロップ品$(li)9-11 $(l:ooo/items/cellmedal)セルメダル$(/l)$(li)1 $(l:ooo/items/core_medals#mukade_goda_medal)ゴーダムカデメダル$(/l)$(li)1 $(l:ooo/items/core_medals#hachi_goda_medal)ゴーダハチメダル$(/l)$(li)1 $(l:ooo/items/core_medals#ari_goda_medal)ゴーダアリメダル$(/l)"
+		}
+	]
+}

@@ -1,0 +1,21 @@
+{
+	"name": "忍者プレイヤー",
+	"icon": "kamenridercraft:ninjaplayerbelt",
+	"category": "kamenridercraft:ex_aid/riders",
+	"sortnum": 16,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:ninjaplayerbelt\",Count:1b},{id:\"kamenridercraft:ex_aidlegs\",Count:1b},{id:\"kamenridercraft:ex_aidtroso\",Count:1b},{id:\"kamenridercraft:ex_aidhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": " ",
+			"text": ""
+		},
+		{
+			"type": "patchouli:text",
+			"title": "忍者プレイヤー",
+			"text": "登場作品:$(li)劇場版 仮面ライダーエグゼイド トゥルー・エンディング (2017年劇場公開)$(br2)$(l:ex_aid/devices/ninjaplayerbelt)忍者プレイヤーバックル$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇$(li)跳躍力上昇 II"
+		}
+	]
+}

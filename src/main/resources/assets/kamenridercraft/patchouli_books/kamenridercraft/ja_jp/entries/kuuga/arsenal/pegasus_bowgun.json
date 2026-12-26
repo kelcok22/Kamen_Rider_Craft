@@ -1,0 +1,16 @@
+{
+	"name": "ペガサスボウガン",
+	"icon": "kamenridercraft:pegasus_bowgun",
+	"category": "kamenridercraft:kuuga/arsenal",
+	"sortnum": 1,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダークウガ (2000年TV放送)$(br2)$(l:kuuga/riders/kuuga#pegasus)クウガペガサスフォーム$(/l)の使用する武器として登場しました。$(l:kuuga/riders/kuuga#rising_pegasus)ライジングペガサスフォーム$(/l)時に持つと「ライジングペガサスボウガン」に変化します。また、$(l:kuuga/riders/kuuga#ultimate)アルティメットフォーム$(/l)時に持つと「アルティメットペガサスボウガン」に変化します。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:kuuga/pegasus_bowgun"
+		}
+	]
+}

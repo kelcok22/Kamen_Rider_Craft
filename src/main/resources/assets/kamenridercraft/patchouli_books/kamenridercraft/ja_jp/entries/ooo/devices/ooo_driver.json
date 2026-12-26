@@ -1,0 +1,64 @@
+{
+	"name": "オーズドライバー",
+	"icon": "kamenridercraft:ooodriver",
+	"category": "kamenridercraft:ooo/devices",
+	"sortnum": 1,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"anchor": "ooodriver",
+			"text": "登場作品:$(li)仮面ライダーオーズ (2010年TV放送)$(br2)$(l:ooo/devices/armor)オーズ装備一式$(/l)と共に装備すると$(l:ooo/riders/ooo)仮面ライダーオーズ$(/l)に変身できます。$(br2)オーメダルを6スタックまで収納できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:ooo/ooo_driver"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "ancient_ooodriver",
+			"title": "オーズドライバー(古代オーズ)",
+			"text": "登場作品:$(li)仮面ライダーオーズ 10th 復活のコアメダル (2022年Vシネマ発売)$(br2)$(l:ooo/devices/armor)オーズ装備一式$(/l)と共に装備すると$(l:ooo/riders/ancient_ooo)古代オーズ$(/l)に変身できます。$(br2)オーメダルを6スタックまで収納できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:ooo/ancient_ooodriver",
+          "text": "ドロップするmob:$(li)$(l:ooo/mobs/ancient_ooo)古代王仮面ライダーオーズ$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "goda_ooodriver",
+			"title": "オーズドライバー(ゴーダ)",
+			"text": "登場作品:$(li)仮面ライダーオーズ 10th 復活のコアメダル (2022年Vシネマ発売)$(br2)$(l:ooo/devices/armor)オーズ装備一式$(/l)と共に装備すると$(l:ooo/riders/goda)仮面ライダーゴーダ$(/l)に変身できます。$(br2)オーメダルを6スタックまで収納できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:ooo/goda_ooodriver",
+          "text": "ドロップするmob:$(li)$(l:ooo/mobs/goda)仮面ライダーゴーダ$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "shocker_ooodriver",
+			"title": "オーズドライバー(ショッカーオーズ)",
+			"text": "登場作品:$(li)S.I.C. HERO SAGA KAMEN RIDER OOO EDITION -OOZ- (2010年小説刊行)$(br2)$(l:ooo/devices/armor)オーズ装備一式$(/l)と共に装備すると$(l:ooo/riders/shocker_ooo)ショッカーオーズ$(/l)に変身できます。$(br2)オーメダルを6スタックまで収納できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:ooo/shocker_ooodriver"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "oooooodriver",
+			"title": "六連オーズドライバー",
+			"text": "登場作品:$(li)S.I.C. HERO SAGA KAMEN RIDER OOO EDITION -OOZ- (2010年小説刊行)$(br2)$(l:ooo/devices/armor)オーズ装備一式$(/l)と共に装備すると$(l:ooo/riders/oooooo)ヘキサオーズ$(/l)に変身できます。$(br2)オーメダルを6スタックまで収納できます。"
+		},
+      {
+        "type": "patchouli:crafting",
+        "title": " ",
+        "recipe": "kamenridercraft:ooo/oooooodriver"
+      }
+	]
+}

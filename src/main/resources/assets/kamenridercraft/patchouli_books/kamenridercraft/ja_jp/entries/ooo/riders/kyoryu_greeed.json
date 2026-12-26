@@ -1,0 +1,21 @@
+{
+	"name": "恐竜グリード",
+	"icon": "kamenridercraft:greeed_blet_kyoryu",
+	"category": "kamenridercraft:ooo/riders",
+	"sortnum": 20,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:greeed_blet_kyoryu\",Count:1b},{id:\"kamenridercraft:ooolegs\",Count:1b},{id:\"kamenridercraft:oootroso\",Count:1b},{id:\"kamenridercraft:ooohead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": " ",
+			"text": ""
+		},
+		{
+			"type": "patchouli:text",
+			"title": "恐竜グリード",
+			"text": "登場作品:$(li)仮面ライダーオーズ (2010年TV放送)$(br2)$(l:ooo/devices/greeed_belt#greeed_blet_kyoryu)グリードベルト(恐竜グリード)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)耐性 IV$(li)跳躍力上昇 III$(li)攻撃力上昇 III"
+		}
+	]
+}

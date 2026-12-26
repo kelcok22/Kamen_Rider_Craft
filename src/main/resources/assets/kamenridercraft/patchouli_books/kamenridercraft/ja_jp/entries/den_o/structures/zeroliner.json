@@ -1,0 +1,21 @@
+{
+	"name": "ゼロライナー",
+	"icon": "kamenridercraft:den_o_logo",
+	"category": "kamenridercraft:den_o/structures",
+	"sortnum": 4,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"title": "ゼロライナー",
+			"text": "登場作品:$(li)仮面ライダー電王 (2007年TV放送)$(br2)時の砂漠の様々な場所に出現します。$(br2)チェストからの入手アイテム:$(li)1 $(l:den_o/items/zeronos_cards#zeronos_altair_card)ゼロノスカード(アルタイル)$(/l)$(li)4-6 $(l:den_o/items/imagin_sand)イマジン砂$(/l) (12%)$(li)3-7 $(l:den_o/items/zeronos_cards#zeronos_plat_card)ゼロノスカード(プラット)$(/l) (40%)$(li)1 $(l:den_o/items/zeronos_cards#zeronos_altair_card)ゼロノスカード(アルタイル)$(/l) (24%)$(li)1 $(l:den_o/items/zeronos_cards#zeronos_vega_card)ゼロノスカード(ベガ)$(/l) (24%)"
+		},
+		{
+			"type": "patchouli:image",
+			"border": true,
+			"images": [
+				"kamenridercraft:patchouli_books/kamenridercraft/images/zeroliner.png"
+			],
+			"title": " "
+		}
+	]
+}

@@ -1,0 +1,24 @@
+{
+	"name": "キバ装備一式",
+	"icon": "kamenridercraft:kivahead",
+	"category": "kamenridercraft:kiva/devices",
+	"sortnum": 0,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "キバ系ライダーのベルトと共に装備することで、該当するライダーや怪人に変身することができます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:kiva/kivahead"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:kiva/kivatroso"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:kiva/kivalegs"
+		}
+	]
+}

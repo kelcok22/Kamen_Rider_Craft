@@ -1,0 +1,16 @@
+{
+	"name": "ブラッドベイドベルト",
+	"icon": "kamenridercraft:vade_belt",
+	"category": "kamenridercraft:revice/devices",
+	"sortnum": 10,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダーリバイス ファイナルステージ＆番組キャストトークショー (2022年上演)$(br2)$(l:revice/devices/armor)リバイス装備一式$(/l)と共に装備すると$(l:revice/riders/blood_vade)ブラッドベイド$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:revice/vade_belt"
+		}
+	]
+}

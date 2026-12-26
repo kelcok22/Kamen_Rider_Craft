@@ -1,0 +1,84 @@
+{
+	"name": "ゴーストドライバー",
+	"icon": "kamenridercraft:ghost_driver",
+	"category": "kamenridercraft:ghost/devices",
+	"sortnum": 1,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"anchor": "ghost_driver",
+			"text": "登場作品:$(li)仮面ライダーゴースト (2015年TV放送)$(br2)$(l:ghost/devices/armor)ゴースト装備一式$(/l)と共に装備すると$(l:ghost/riders/ghost)仮面ライダーゴースト$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:ghost/ghost_driver"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "specter_driver",
+			"title": "ゴーストドライバー(スペクター)",
+			"text": "登場作品:$(li)仮面ライダーゴースト (2015年TV放送)$(br2)$(l:ghost/devices/armor)ゴースト装備一式$(/l)と共に装備すると$(l:ghost/riders/specter)仮面ライダースペクター$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:ghost/specter_driver"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "dark_ghost_driver",
+			"title": "ゴーストドライバー(ダークゴースト)",
+			"text": "登場作品:$(li)劇場版 仮面ライダーゴースト 100の眼魂とゴースト運命の瞬間 (2016年劇場公開)$(br2)$(l:ghost/devices/armor)ゴースト装備一式$(/l)と共に装備すると$(l:ghost/riders/dark_ghost)仮面ライダーダークゴースト$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:ghost/dark_ghost_driver"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "zero_specter_driver",
+			"title": "ゴーストドライバー(ゼロスペクター)",
+			"text": "登場作品:$(li)劇場版 仮面ライダーゴースト 100の眼魂とゴースト運命の瞬間 (2016年劇場公開)$(br2)$(l:ghost/devices/armor)ゴースト装備一式$(/l)と共に装備すると$(l:ghost/riders/zero_specter)仮面ライダーゼロスペクター$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:ghost/zero_specter_driver"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "kanon_specter_driver",
+			"title": "ゴーストドライバー(カノンスペクター)",
+			"text": "登場作品:$(li)仮面ライダースペクター×ブレイズ (2021年配信開始)$(br2)$(l:ghost/devices/armor)ゴースト装備一式$(/l)と共に装備すると$(l:ghost/riders/kanon_specter)仮面ライダーカノンスペクター$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:ghost/kanon_specter_driver"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "new_ghost_driver",
+			"title": "ゴーストドライバー(ニューゴースト)",
+			"text": "登場作品:$(li)仮面ライダーゴースト ファイナルステージ＆番組キャストトークショー (2017年上演)$(br2)$(l:ghost/devices/armor)ゴースト装備一式$(/l)と共に装備すると$(l:ghost/riders/new_ghost)仮面ライダーニューゴースト$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:ghost/new_ghost_driver"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "zero_ghost_driver",
+			"title": "ゴーストドライバー(ゼロゴースト)",
+			"text": "登場作品:$(li)小説 仮面ライダーゴースト ～未来への記憶～ (2017年小説刊行)$(br2)$(l:ghost/devices/armor)ゴースト装備一式$(/l)と共に装備すると$(l:ghost/riders/zero_ghost)仮面ライダーゼロゴースト$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:ghost/zero_ghost_driver"
+		}
+	]
+}

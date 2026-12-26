@@ -1,0 +1,16 @@
+{
+	"name": "レジェンドライドマグナム",
+	"icon": "kamenridercraft:legend_ride_magnum",
+	"category": "kamenridercraft:gotchard/arsenal",
+	"sortnum": 6,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダーガッチャードVS仮面ライダーレジェンド (2023年配信開始)$(br2)$(l:gotchard/riders/legend)仮面ライダーレジェンド$(/l)の使用する武器として登場しました。$(br2)$(l:gotchard/items/ride_chemy_cards#kuuga_ride_chemy_card)レジェンドライダーケミーカード$(/l)を装填することで、最大4人までライダーを召喚できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:gotchard/legend_ride_magnum"
+		}
+	]
+}

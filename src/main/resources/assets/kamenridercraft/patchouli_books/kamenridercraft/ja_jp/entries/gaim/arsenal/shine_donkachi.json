@@ -1,0 +1,16 @@
+{
+	"name": "シャインドンカチ",
+	"icon": "kamenridercraft:shine_donkachi",
+	"category": "kamenridercraft:gaim/arsenal",
+	"sortnum": 15,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)鎧武外伝 仮面ライダーグリドンVS仮面ライダーブラーボ (2020年公開)$(br2)$(l:gaim/riders/gridon#lychee)ライチアームズ$(/l)の使用する武器として登場しました。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:gaim/shine_donkachi"
+		}
+	]
+}

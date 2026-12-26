@@ -1,0 +1,30 @@
+{
+	"name": "バンノドライバー",
+	"icon": "kamenridercraft:banno_driver_gord_drive",
+	"category": "kamenridercraft:drive/devices",
+	"sortnum": 5,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"anchor": "banno_driver_gord_drive",
+			"text": "登場作品:$(li)仮面ライダードライブ (2014年TV放送)$(br2)$(l:drive/devices/armor)ドライブ装備一式$(/l)と共に装備すると$(l:drive/riders/gold_drive)ゴルドドライブ$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:drive/banno_driver_gord_drive",
+          "text": "ドロップするmob:$(li)$(l:drive/mobs/gord_drive)ゴルドドライブ$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "banno_driver_bronze_drive",
+			"title": "バンノドライバー(ブロンズドライブ)",
+			"text": "登場作品:$(li)仮面ライダーアウトサイダーズ (2022年公開)$(br2)$(l:drive/devices/armor)ドライブ装備一式$(/l)と共に装備すると$(l:drive/riders/bronze_drive)ブロンズドライブ$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:drive/banno_driver_bronze_drive"
+		}
+	]
+}

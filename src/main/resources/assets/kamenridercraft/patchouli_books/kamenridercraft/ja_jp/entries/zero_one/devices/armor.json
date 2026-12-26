@@ -1,0 +1,25 @@
+{
+	"name": "ゼロワン装備一式",
+	"icon": "kamenridercraft:zero_onehead",
+	"category": "kamenridercraft:zero_one/devices",
+	"sortnum": 0,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "ゼロワン系ライダーのベルトと共に装備することで、該当するライダーや怪人に変身することができます。$(br2)ドロップするmob:$(li)$(l:zero_one/mobs/battle_raider)通称バトルレイダー$(/l)$(li)$(l:zero_one/mobs/abaddon)仮面ライダーアバドン$(/l)$(li)$(l:zero_one/mobs/magia)マギア$(/l)$(li)$(l:zero_one/mobs/giger)ギーガー$(/l)$(li)$(l:zero_one/mobs/horobi)仮面ライダー滅$(/l)$(li)$(l:zero_one/mobs/jin)仮面ライダー迅$(/l)$(li)$(l:zero_one/mobs/ikazuchi)仮面ライダー雷$(/l)$(li)$(l:zero_one/mobs/naki)仮面ライダー亡$(/l)"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:zero_one/zero_onehead",
+          "text": "$(li)$(l:zero_one/mobs/dodo_magia)ドードーマギア$(/l)$(li)$(l:zero_one/mobs/raider)レイダー$(/l)$(li)$(l:zero_one/mobs/ark_zero)仮面ライダーアークゼロ$(/l)$(li)$(l:zero_one/mobs/abaddon_commander)仮面ライダーアバドン(指揮官仕様)$(/l)$(li)$(l:zero_one/mobs/eden)仮面ライダーエデン$(/l)$(li)$(l:zero_one/mobs/zaia)仮面ライダーザイア$(/l)"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:zero_one/zero_onetroso"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:zero_one/zero_onelegs"
+		}
+	]
+}

@@ -1,0 +1,17 @@
+{
+	"name": "GOD戦闘工作員",
+	"icon": "kamenridercraft:x_logo",
+	"category": "kamenridercraft:x/mobs",
+	"sortnum": 0,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"entity": "kamenridercraft:god_warfare_agent",
+			"text": "登場作品:$(li)仮面ライダーX (1974年TV放送)$(br)体力: 30"
+		},
+		{
+			"type": "patchouli:text",
+			"text": "出現場所:平原、ヒマワリ平原、砂漠、タイガ、雪原、海岸、ジャングル、シラカバの森、雪のタイガ、マツの原生林、サバンナ、サバンナの高原、吹きさらしのサバンナ$(br2)ドロップ品$(li)2-4 $(l:misc/items/rider_circuit)ライダーサーキット$(/l)$(li)1 $(l:misc/items/rider_circuit)ライダーサーキット$(/l) (50%)$(li)1 $(l:x/items/ridol_core)ライドルコア$(/l) (50%)"
+		}
+	]
+}

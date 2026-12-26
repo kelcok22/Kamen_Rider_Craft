@@ -1,0 +1,78 @@
+{
+	"name": "仮面ライダーナイト",
+	"icon": "kamenridercraft:darkwing_advent",
+	"category": "kamenridercraft:ryuki/riders",
+	"sortnum": 1,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"anchor": "blank",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:v_buckle_knight\",components:{custom_data:{slot_tex1:\"kamenridercraft:advent_card\"}},Count:1b},{id:\"kamenridercraft:ryukilegs\",Count:1b},{id:\"kamenridercraft:ryukitroso\",Count:1b},{id:\"kamenridercraft:ryukihead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ブランク体",
+			"text": "$(l:ryuki/items/advent_card)コントラクトカード$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーナイト",
+			"text": "登場作品:$(li)仮面ライダーアートコレクション ヒーロー編 (2003年刊行)$(br2)$(l:ryuki/devices/v_buckle#v_buckle_knight)Vバックル(ナイト)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)弱体化"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "knight",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:v_buckle_knight\",components:{custom_data:{slot_tex1:\"kamenridercraft:darkwing_advent\"}},Count:1b},{id:\"kamenridercraft:ryukilegs\",Count:1b},{id:\"kamenridercraft:ryukitroso\",Count:1b},{id:\"kamenridercraft:ryukihead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": " ",
+			"text": "$(l:ryuki/items/contract_advent_cards#darkwing_advent)アドベント(ナイト)$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーナイト",
+			"text": "登場作品:$(li)仮面ライダー龍騎 (2002年TV放送)$(br2)$(l:ryuki/devices/v_buckle#v_buckle_knight)Vバックル(ナイト)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇$(li)暗視$(li)攻撃力上昇"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "wingwall",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:v_buckle_knight\",components:{custom_data:{slot_tex1:\"kamenridercraft:wing_wall_vent\"}},Count:1b},{id:\"kamenridercraft:ryukilegs\",Count:1b},{id:\"kamenridercraft:ryukitroso\",Count:1b},{id:\"kamenridercraft:ryukihead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ガードベント状態",
+			"text": "$(l:ryuki/items/other_form_advent_cards#wing_wall_vent)ガードベント(ナイト)$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーナイト",
+			"text": "登場作品:$(li)仮面ライダー龍騎 (2002年TV放送)$(br2)$(l:ryuki/devices/v_buckle#v_buckle_knight)Vバックル(ナイト)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇$(li)耐性$(li)暗視$(li)攻撃力上昇"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "survive",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:v_buckle_knight\",components:{custom_data:{slot_tex1:\"kamenridercraft:survive_shippu\"}},Count:1b},{id:\"kamenridercraft:ryukilegs\",Count:1b},{id:\"kamenridercraft:ryukitroso\",Count:1b},{id:\"kamenridercraft:ryukihead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ナイトサバイブ",
+			"text": "$(l:ryuki/items/survive_cards#survive_shippu)サバイブカード(疾風)$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーナイト",
+			"text": "登場作品:$(li)仮面ライダー龍騎 (2002年TV放送)$(br2)$(l:ryuki/devices/v_buckle#v_buckle_knight)Vバックル(ナイト)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 II$(li)耐性 III$(li)暗視$(li)採掘速度上昇$(li)攻撃力上昇 VI"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "super_mode",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:v_buckle_knight\",components:{custom_data:{slot_tex1:\"kamenridercraft:darkwing\"}},Count:1b},{id:\"kamenridercraft:ryukilegs\",Count:1b},{id:\"kamenridercraft:ryukitroso\",Count:1b},{id:\"kamenridercraft:ryukihead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "スーパーモード",
+			"text": "$(l:misc/items/ride_monster_cards#darkwing)ダークウィングライドモンスターカード$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーナイト",
+			"text": "登場作品:$(li)駈斗戦士 仮面ライダーズ (2009年漫画連載、玩具収録)$(br2)$(l:ryuki/devices/v_buckle#v_buckle_knight)Vバックル(ナイト)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)飛行 II$(li)移動速度上昇$(li)暗視$(li)攻撃力上昇"
+		}
+	]
+}

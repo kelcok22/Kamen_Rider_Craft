@@ -1,0 +1,19 @@
+{
+	"name": "シェルディフェンス",
+	"icon": "kamenridercraft:shell_defense",
+	"category": "kamenridercraft:ryuki/arsenal",
+	"sortnum": 15,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダー龍騎 (2002年TV放送)$(br2)$(l:ryuki/riders/scissors)仮面ライダーシザース$(/l)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:shell_defense",
+			"title": " ",
+			"text": "$(l:ryuki/arsenal/guard_vent_cards#shell_defense_vent)ガードベント(シザース)$(/l)を使用することで入手可能。"
+		}
+	]
+}

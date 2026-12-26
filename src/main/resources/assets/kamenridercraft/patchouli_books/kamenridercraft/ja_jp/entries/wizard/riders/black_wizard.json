@@ -1,0 +1,21 @@
+{
+	"name": "仮面ライダーブラックウィザード",
+	"icon": "kamenridercraft:black_wizardriver",
+	"category": "kamenridercraft:wizard/riders",
+	"sortnum": 8,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:black_wizardriver\",Count:1b},{id:\"kamenridercraft:wizard_legs\",Count:1b},{id:\"kamenridercraft:wizard_troso\",Count:1b},{id:\"kamenridercraft:wizard_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": " ",
+			"text": ""
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーブラックウィザード",
+			"text": "登場作品:$(li)小説 仮面ライダーウィザード (2014年小説刊行)$(li)S.I.C. HERO SAGA KAMEN RIDER WIZARD EDITION -魔法使いの弟子- (2014年小説刊行)$(br2)$(l:wizard/devices/wizardriver#black_wizardriver)ウィザードライバー(ブラックウィザード)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇$(li)火炎耐性"
+		}
+	]
+}

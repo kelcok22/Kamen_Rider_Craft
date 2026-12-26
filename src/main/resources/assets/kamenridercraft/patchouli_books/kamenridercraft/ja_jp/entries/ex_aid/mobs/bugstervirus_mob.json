@@ -1,0 +1,21 @@
+{
+	"name": "バグスターウイルス",
+	"icon": "kamenridercraft:ex_aid_logo",
+	"category": "kamenridercraft:ex_aid/mobs",
+	"sortnum": 0,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"entity": "kamenridercraft:bugstervirus_mob",
+			"text": "登場作品:$(li)仮面ライダーエグゼイド (2016年TV放送)$(br)体力: 30"
+		},
+		{
+			"type": "patchouli:text",
+			"text": "出現場所: 平原、ヒマワリ平原、森林、タイガ、沼地、マングローブの沼地、シラカバの森t、暗い森、雪のタイガ、荒野、侵食された荒野、森のある荒野$(br2)ドロップ品$(li)1-3 $(l:ex_aid/items/bugster_virus_dna)バグスターウイルスDNA$(/l)$(li)1 $(l:ex_aid/items/bugster_virus_dna)バグスターウイルスDNA$(/l) (83%)$(li)1 $(l:ex_aid/items/rider_gashats#mighty_action_x_gashat)マイティアクションXガシャット$(/l) (6.7%)$(li)1 $(l:ex_aid/items/rider_gashats#taddle_quest_gashat)タドルクエストガシャット$(/l) (3.3%)$(li)1 $(l:ex_aid/items/rider_gashats#bang_bang_shooting_gashat)バンバンシューティングガシャット$(/l) (3.3%)$(li)1 $(l:ex_aid/items/rider_gashats#bakusou_bike_gashat)爆走バイクガシャット$(/l) (3.3%)"
+		},
+		{
+			"type": "patchouli:text",
+			"text": "撃破時に出現$(li)$(l:ex_aid/mobs/genm_mob)仮面ライダーゲンム$(/l) (5%)$(li)$(l:ex_aid/mobs/graphite_bugster_mob)グラファイトバグスター$(/l) (5%)"
+		}
+	]
+}

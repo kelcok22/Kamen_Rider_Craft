@@ -1,0 +1,19 @@
+{
+	"name": "ネオ生命体核",
+	"icon": "kamenridercraft:neonoid_core",
+	"category": "kamenridercraft:zo/items",
+	"sortnum": 1,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダーZO (1993年劇場公開)$(br2)$(l:zo/devices/doras_core)ドラスコア$(/l)装備時に使用すると$(l:zo/riders/doras)基本フォーム$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:neonoid_core",
+			"title": " ",
+			"text": "サバイバルでの入手は現時点で不可能です。"
+		}
+	]
+}

@@ -1,0 +1,16 @@
+{
+	"name": "改造兵士レベル3のDNA",
+	"icon": "kamenridercraft:cyborg_soldier_level_3_dna",
+	"category": "kamenridercraft:shin/devices",
+	"sortnum": 2,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)真・仮面ライダー 序章 (1992年劇場公開)$(br2)$(l:shin/devices/armor)真装備一式$(/l)と共に装備すると$(l:shin/riders/cyborg_soldier_level_3)改造兵士レベル3$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:shin/cyborg_soldier_level_3_dna"
+		}
+	]
+}

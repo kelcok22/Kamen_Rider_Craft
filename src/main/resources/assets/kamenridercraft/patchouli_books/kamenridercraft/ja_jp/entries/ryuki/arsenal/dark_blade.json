@@ -1,0 +1,19 @@
+{
+	"name": "ダークブレード",
+	"icon": "kamenridercraft:dark_blade",
+	"category": "kamenridercraft:ryuki/arsenal",
+	"sortnum": 10,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダー龍騎 (2002年TV放送)$(br2)$(l:ryuki/riders/knight#survive)ナイトサバイブ$(/l)の使用する武器として登場しました。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:dark_blade",
+			"title": " ",
+			"text": "$(l:ryuki/arsenal/sword_vent_cards#dark_blade_vent)ソードベント(ナイトサバイブ)$(/l)を使用することで入手可能。"
+		}
+	]
+}

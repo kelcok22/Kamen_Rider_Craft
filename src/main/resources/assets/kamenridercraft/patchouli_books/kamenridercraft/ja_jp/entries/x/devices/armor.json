@@ -1,0 +1,24 @@
+{
+	"name": "X装備一式",
+	"icon": "kamenridercraft:xhead",
+	"category": "kamenridercraft:x/devices",
+	"sortnum": 0,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "X系ライダーのベルトと共に装備することで、該当するライダーや疑似ライダー、怪人に変身することができます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:x/xhead"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:x/xtroso"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:x/xlegs"
+		}
+	]
+}

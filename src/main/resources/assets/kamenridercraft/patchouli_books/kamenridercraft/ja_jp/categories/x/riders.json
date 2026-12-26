@@ -1,0 +1,7 @@
+{
+	"parent": "kamenridercraft:x/main",
+    "name": "ライダー",
+    "description": "仮面ライダーXに関連するプレイヤーが変身可能なライダーと擬似ライダー、怪人一覧です。",
+    "icon": "kamenridercraft:xhead",
+    "sortnum": 0
+}

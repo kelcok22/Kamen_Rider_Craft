@@ -1,0 +1,61 @@
+{
+	"name": "音撃震",
+	"icon": "kamenridercraft:todorokidriver",
+	"category": "kamenridercraft:hibiki/devices",
+	"sortnum": 3,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"anchor": "todorokidriver",
+			"text": "登場作品:$(li)仮面ライダー響鬼 (2005年TV放送)$(br2)$(l:hibiki/devices/armor)響鬼装備一式$(/l)と共に装備すると$(l:hibiki/riders/todoroki)仮面ライダー轟鬼$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:hibiki/todorokidriver"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "zankidriver",
+			"title": "音撃震・斬徹",
+			"text": "登場作品:$(li)仮面ライダー響鬼 (2005年TV放送)$(br2)$(l:hibiki/devices/armor)響鬼装備一式$(/l)と共に装備すると$(l:hibiki/riders/zanki)仮面ライダー斬鬼$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:hibiki/zankidriver"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "sabakidriver",
+			"title": "音撃震・極楽",
+			"text": "登場作品:$(li)仮面ライダー響鬼 (2005年TV放送)$(br2)$(l:hibiki/devices/armor)響鬼装備一式$(/l)と共に装備すると$(l:hibiki/riders/sabaki)仮面ライダー裁鬼$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:hibiki/sabakidriver"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "shukidriver",
+			"title": "音撃震(朱鬼)",
+			"text": "登場作品:$(li)仮面ライダー響鬼 (2005年TV放送)$(br2)$(l:hibiki/devices/armor)響鬼装備一式$(/l)と共に装備すると$(l:hibiki/riders/shuki)仮面ライダー朱鬼$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:hibiki/shukidriver"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "bankidriver",
+			"title": "音撃震・地獄",
+			"text": "登場作品:$(li)仮面ライダー響鬼 (2005年TV放送)$(br2)$(l:hibiki/devices/armor)響鬼装備一式$(/l)と共に装備すると$(l:hibiki/riders/banki)仮面ライダー蛮鬼$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:hibiki/bankidriver"
+		}
+	]
+}

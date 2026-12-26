@@ -1,0 +1,18 @@
+{
+  "name": "バイクライドウォッチとライドストライカー",
+  "icon": "kamenridercraft:ridestriker_ridewatch",
+  "category": "kamenridercraft:zi_o/arsenal",
+  "sortnum": 99,
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "kamenridercraft:zi_o/ridestriker_ridewatch",
+      "text": "登場作品:$(li)仮面ライダージオウ (2018年TV放送)$(br2)ブロックに対して使用するとライドストライカーを召喚できます。"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "kamenridercraft:ridestriker",
+      "text": "$(l:zi_o/riders/zi_o)仮面ライダージオウ$(/l)の使用する武器として登場しました。"
+    }
+  ]
+}

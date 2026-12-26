@@ -1,0 +1,7 @@
+{
+	"parent": "kamenridercraft:drive/main",
+    "name": "武器",
+    "description": "仮面ライダードライブに関連するすべての武器との一覧です。また、このカテゴリ内の武器は$(l:drive/items/shift_alloy)シフト合金$(/l)を使い金床で修理することが可能です。",
+    "icon": "kamenridercraft:handle_sword",
+    "sortnum": 3
+}

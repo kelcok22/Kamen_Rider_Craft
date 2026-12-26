@@ -1,0 +1,332 @@
+{
+	"name": "エナジーアイテム",
+	"icon": "kamenridercraft:speed_energy_item",
+	"category": "kamenridercraft:ex_aid/arsenal",
+	"sortnum": 22,
+	"pages": [
+		{
+			"type": "patchouli:text",
+            "anchor": "speed_energy_item",
+			"text": "登場作品:$(li)仮面ライダーエグゼイド (2016年TV放送)$(br2)拾うと移動速度上昇 XXIの効果を得られます。(バグスターウイルスに感染するか$(l:ex_aid/arsenal/energy_item_holder)エナジーアイテムホルダー$(/l)を所持していると任意のタイミングで付与できます。)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:speed_energy_item",
+            "title": "高速化エナジーアイテム",
+			"text": "ドロップするブロック:$(li)$(l:misc/blocks/mighty_block)マイティーブロック$(/l)$(li)$(l:misc/blocks/bang_bang_drum)バンバンドラム$(/l)$(li)$(l:misc/blocks/bakusou_trophy)バクソウトロフィー$(/l)"
+		},
+      {
+        "type": "patchouli:text",
+        "anchor": "iron_energy_item",
+        "title": "鋼鉄化エナジーアイテム",
+        "text": "登場作品:$(li)仮面ライダーエグゼイド (2016年TV放送)$(br2)拾うと耐性 VIの効果を得られます。(バグスターウイルスに感染するか$(l:ex_aid/arsenal/energy_item_holder)エナジーアイテムホルダー$(/l)を所持していると任意のタイミングで付与できます。)"
+      },
+      {
+        "type": "patchouli:spotlight",
+        "link_recipe": true,
+        "item": "kamenridercraft:iron_energy_item",
+        "title": " ",
+        "text": "ドロップするブロック:$(li)$(l:misc/blocks/mighty_block)マイティーブロック$(/l)$(li)$(l:misc/blocks/bang_bang_drum)バンバンドラム$(/l)$(li)$(l:misc/blocks/bakusou_trophy)バクソウトロフィー$(/l)"
+      },
+      {
+        "type": "patchouli:text",
+        "anchor": "instigate_energy_item",
+        "title": "挑発エナジーアイテム",
+        "text": "登場作品:$(li)仮面ライダーエグゼイド (2016年TV放送)$(br2)拾うと発光の効果を得られます。(バグスターウイルスに感染するか$(l:ex_aid/arsenal/energy_item_holder)エナジーアイテムホルダー$(/l)を所持していると任意のタイミングで付与できます。)"
+      },
+      {
+        "type": "patchouli:spotlight",
+        "link_recipe": true,
+        "item": "kamenridercraft:instigate_energy_item",
+        "title": " ",
+        "text": "ドロップするブロック:$(li)$(l:misc/blocks/mighty_block)マイティーブロック$(/l)$(li)$(l:misc/blocks/bang_bang_drum)バンバンドラム$(/l)$(li)$(l:misc/blocks/bakusou_trophy)バクソウトロフィー$(/l)"
+      },
+      {
+        "type": "patchouli:text",
+        "anchor": "jump_energy_item",
+        "title": "ジャンプ強化エナジーアイテム",
+        "text": "登場作品:$(li)仮面ライダーエグゼイド (2016年TV放送)$(br2)拾うと跳躍力上昇 XIの効果を得られます。(バグスターウイルスに感染するか$(l:ex_aid/arsenal/energy_item_holder)エナジーアイテムホルダー$(/l)を所持していると任意のタイミングで付与できます。)"
+      },
+      {
+        "type": "patchouli:spotlight",
+        "link_recipe": true,
+        "item": "kamenridercraft:jump_energy_item",
+        "title": " ",
+        "text": "ドロップするブロック:$(li)$(l:misc/blocks/mighty_block)マイティーブロック$(/l)$(li)$(l:misc/blocks/bang_bang_drum)バンバンドラム$(/l)$(li)$(l:misc/blocks/bakusou_trophy)バクソウトロフィー$(/l)"
+      },
+      {
+        "type": "patchouli:text",
+        "anchor": "muscle_energy_item",
+        "title": "マッスル化エナジーアイテム",
+        "text": "登場作品:$(li)仮面ライダーエグゼイド (2016年TV放送)$(br2)拾うと攻撃力上昇 VIの効果を得られます。(バグスターウイルスに感染するか$(l:ex_aid/arsenal/energy_item_holder)エナジーアイテムホルダー$(/l)を所持していると任意のタイミングで付与できます。)"
+      },
+      {
+        "type": "patchouli:spotlight",
+        "link_recipe": true,
+        "item": "kamenridercraft:muscle_energy_item",
+        "title": " ",
+        "text": "ドロップするブロック:$(li)$(l:misc/blocks/mighty_block)マイティーブロック$(/l)$(li)$(l:misc/blocks/bang_bang_drum)バンバンドラム$(/l)$(li)$(l:misc/blocks/bakusou_trophy)バクソウトロフィー$(/l)"
+      },
+      {
+        "type": "patchouli:text",
+        "anchor": "shrink_energy_item",
+        "title": "縮小エナジーアイテム",
+        "text": "登場作品:$(li)仮面ライダーエグゼイド (2016年TV放送)$(br2)拾うとシュリンク IIIの効果を得られます。(バグスターウイルスに感染するか$(l:ex_aid/arsenal/energy_item_holder)エナジーアイテムホルダー$(/l)を所持していると任意のタイミングで付与できます。)"
+      },
+      {
+        "type": "patchouli:spotlight",
+        "link_recipe": true,
+        "item": "kamenridercraft:shrink_energy_item",
+        "title": " ",
+        "text": "ドロップするブロック:$(li)$(l:misc/blocks/mighty_block)マイティーブロック$(/l)$(li)$(l:misc/blocks/bang_bang_drum)バンバンドラム$(/l)$(li)$(l:misc/blocks/bakusou_trophy)バクソウトロフィー$(/l)"
+      },
+      {
+        "type": "patchouli:text",
+        "anchor": "christmas_energy_item",
+        "title": "クリスマスエナジーアイテム",
+        "text": "登場作品:$(li)仮面ライダーエグゼイド (2016年TV放送)$(br2)拾うとメリークリスマスの効果を得られます。(バグスターウイルスに感染するか$(l:ex_aid/arsenal/energy_item_holder)エナジーアイテムホルダー$(/l)を所持していると任意のタイミングで付与できます。)"
+      },
+      {
+        "type": "patchouli:spotlight",
+        "link_recipe": true,
+        "item": "kamenridercraft:christmas_energy_item",
+        "title": " ",
+        "text": "ドロップするブロック:$(li)$(l:misc/blocks/mighty_block)マイティーブロック$(/l)$(li)$(l:misc/blocks/bang_bang_drum)バンバンドラム$(/l)$(li)$(l:misc/blocks/bakusou_trophy)バクソウトロフィー$(/l)$(br2)$(l:misc/items/gift)プレゼント$(/l)を開封することで入手可能。"
+      },
+      {
+        "type": "patchouli:text",
+        "anchor": "stretch_energy_item",
+        "title": "伸縮エナジーアイテム",
+        "text": "登場作品:$(li)仮面ライダーエグゼイド (2016年TV放送)$(br2)拾うとストレッチ IIIの効果を得られます。(バグスターウイルスに感染するか$(l:ex_aid/arsenal/energy_item_holder)エナジーアイテムホルダー$(/l)を所持していると任意のタイミングで付与できます。)"
+      },
+      {
+        "type": "patchouli:spotlight",
+        "link_recipe": true,
+        "item": "kamenridercraft:stretch_energy_item",
+        "title": " ",
+        "text": "ドロップするブロック:$(li)$(l:misc/blocks/mighty_block)マイティーブロック$(/l)$(li)$(l:misc/blocks/bang_bang_drum)バンバンドラム$(/l)$(li)$(l:misc/blocks/bakusou_trophy)バクソウトロフィー$(/l)"
+      },
+      {
+        "type": "patchouli:text",
+        "anchor": "invisible_energy_item",
+        "title": "透明化エナジーアイテム",
+        "text": "登場作品:$(li)仮面ライダーエグゼイド (2016年TV放送)$(br2)拾うと透明化の効果を得られます。(バグスターウイルスに感染するか$(l:ex_aid/arsenal/energy_item_holder)エナジーアイテムホルダー$(/l)を所持していると任意のタイミングで付与できます。)"
+      },
+      {
+        "type": "patchouli:spotlight",
+        "link_recipe": true,
+        "item": "kamenridercraft:invisible_energy_item",
+        "title": " ",
+        "text": "ドロップするブロック:$(li)$(l:misc/blocks/mighty_block)マイティーブロック$(/l)$(li)$(l:misc/blocks/bang_bang_drum)バンバンドラム$(/l)$(li)$(l:misc/blocks/bakusou_trophy)バクソウトロフィー$(/l)"
+      },
+      {
+        "type": "patchouli:text",
+        "anchor": "confusion_energy_item",
+        "title": "混乱エナジーアイテム",
+        "text": "登場作品:$(li)仮面ライダーエグゼイド (2016年TV放送)$(br2)拾うと吐き気の効果を得られます。(バグスターウイルスに感染するか$(l:ex_aid/arsenal/energy_item_holder)エナジーアイテムホルダー$(/l)を所持していると任意のタイミングで付与できます。)"
+      },
+      {
+        "type": "patchouli:spotlight",
+        "link_recipe": true,
+        "item": "kamenridercraft:confusion_energy_item",
+        "title": " ",
+        "text": "ドロップするブロック:$(li)$(l:misc/blocks/mighty_block)マイティーブロック$(/l)$(li)$(l:misc/blocks/bang_bang_drum)バンバンドラム$(/l)$(li)$(l:misc/blocks/bakusou_trophy)バクソウトロフィー$(/l)"
+      },
+      {
+        "type": "patchouli:text",
+        "anchor": "recover_energy_item",
+        "title": "回復エナジーアイテム",
+        "text": "登場作品:$(li)仮面ライダーエグゼイド (2016年TV放送)$(br2)拾うと即時回復 XIの効果を得られます。(バグスターウイルスに感染するか$(l:ex_aid/arsenal/energy_item_holder)エナジーアイテムホルダー$(/l)を所持していると任意のタイミングで付与できます。)"
+      },
+      {
+        "type": "patchouli:spotlight",
+        "link_recipe": true,
+        "item": "kamenridercraft:recover_energy_item",
+        "title": " ",
+        "text": "ドロップするブロック:$(li)$(l:misc/blocks/mighty_block)マイティーブロック$(/l)$(li)$(l:misc/blocks/bang_bang_drum)バンバンドラム$(/l)$(li)$(l:misc/blocks/bakusou_trophy)バクソウトロフィー$(/l)"
+      },
+      {
+        "type": "patchouli:text",
+        "anchor": "emission_energy_item",
+        "title": "発光エナジーアイテム",
+        "text": "登場作品:$(li)仮面ライダーエグゼイド (2016年TV放送)$(br2)拾うと暗視の効果を得られます。(バグスターウイルスに感染するか$(l:ex_aid/arsenal/energy_item_holder)エナジーアイテムホルダー$(/l)を所持していると任意のタイミングで付与できます。)"
+      },
+      {
+        "type": "patchouli:spotlight",
+        "link_recipe": true,
+        "item": "kamenridercraft:emission_energy_item",
+        "title": " ",
+        "text": "ドロップするブロック:$(li)$(l:misc/blocks/mighty_block)マイティーブロック$(/l)$(li)$(l:misc/blocks/bang_bang_drum)バンバンドラム$(/l)$(li)$(l:misc/blocks/bakusou_trophy)バクソウトロフィー$(/l)"
+      },
+      {
+        "type": "patchouli:text",
+        "anchor": "reflect_energy_item",
+        "title": "反射エナジーアイテム",
+        "text": "登場作品:$(li)仮面ライダーエグゼイド (2016年TV放送)$(br2)拾うとミラーの効果を得られます。(バグスターウイルスに感染するか$(l:ex_aid/arsenal/energy_item_holder)エナジーアイテムホルダー$(/l)を所持していると任意のタイミングで付与できます。)"
+      },
+      {
+        "type": "patchouli:spotlight",
+        "link_recipe": true,
+        "item": "kamenridercraft:reflect_energy_item",
+        "title": " ",
+        "text": "ドロップするブロック:$(li)$(l:misc/blocks/mighty_block)マイティーブロック$(/l)$(li)$(l:misc/blocks/bang_bang_drum)バンバンドラム$(/l)$(li)$(l:misc/blocks/bakusou_trophy)バクソウトロフィー$(/l)"
+      },
+      {
+        "type": "patchouli:text",
+        "anchor": "save_energy_item",
+        "title": "セイブエナジーアイテム",
+        "text": "登場作品:$(li)仮面ライダーエグゼイド (2016年TV放送)$(br2)拾うとセイブの効果を得られます。(バグスターウイルスに感染するか$(l:ex_aid/arsenal/energy_item_holder)エナジーアイテムホルダー$(/l)を所持していると任意のタイミングで付与できます。)"
+      },
+      {
+        "type": "patchouli:spotlight",
+        "link_recipe": true,
+        "item": "kamenridercraft:save_energy_item",
+        "title": " ",
+        "text": "ドロップするブロック:$(li)$(l:misc/blocks/mighty_block)マイティーブロック$(/l)$(li)$(l:misc/blocks/bang_bang_drum)バンバンドラム$(/l)$(li)$(l:misc/blocks/bakusou_trophy)バクソウトロフィー$(/l)"
+      },
+      {
+        "type": "patchouli:text",
+        "anchor": "reverse_energy_item",
+        "title": "逆転エナジーアイテム",
+        "text": "登場作品:$(li)仮面ライダーエグゼイド (2016年TV放送)$(br2)拾うと即時回復 XIの効果を得られます。(バグスターウイルスに感染するか$(l:ex_aid/arsenal/energy_item_holder)エナジーアイテムホルダー$(/l)を所持していると任意のタイミングで付与できます。)"
+      },
+      {
+        "type": "patchouli:spotlight",
+        "link_recipe": true,
+        "item": "kamenridercraft:reverse_energy_item",
+        "title": " ",
+        "text": "ドロップするブロック:$(li)$(l:misc/blocks/mighty_block)マイティーブロック$(/l)$(li)$(l:misc/blocks/bang_bang_drum)バンバンドラム$(/l)$(li)$(l:misc/blocks/bakusou_trophy)バクソウトロフィー$(/l)"
+      },
+      {
+        "type": "patchouli:text",
+        "anchor": "giant_energy_item",
+        "title": "巨大化エナジーアイテム",
+        "text": "登場作品:$(li)仮面ライダーエグゼイド (2016年TV放送)$(br2)拾うとジャイアント IIIの効果を得られます。(バグスターウイルスに感染するか$(l:ex_aid/arsenal/energy_item_holder)エナジーアイテムホルダー$(/l)を所持していると任意のタイミングで付与できます。)"
+      },
+      {
+        "type": "patchouli:spotlight",
+        "link_recipe": true,
+        "item": "kamenridercraft:giant_energy_item",
+        "title": " ",
+        "text": "ドロップするブロック:$(li)$(l:misc/blocks/mighty_block)マイティーブロック$(/l)$(li)$(l:misc/blocks/bang_bang_drum)バンバンドラム$(/l)$(li)$(l:misc/blocks/bakusou_trophy)バクソウトロフィー$(/l)"
+      },
+      {
+        "type": "patchouli:text",
+        "anchor": "liquid_energy_item",
+        "title": "液状化エナジーアイテム",
+        "text": "登場作品:$(li)仮面ライダーエグゼイド (2016年TV放送)$(br2)拾うと水中呼吸の効果を得られます。(バグスターウイルスに感染するか$(l:ex_aid/arsenal/energy_item_holder)エナジーアイテムホルダー$(/l)を所持していると任意のタイミングで付与できます。)"
+      },
+      {
+        "type": "patchouli:spotlight",
+        "link_recipe": true,
+        "item": "kamenridercraft:liquid_energy_item",
+        "title": " ",
+        "text": "ドロップするブロック:$(li)$(l:misc/blocks/mighty_block)マイティーブロック$(/l)$(li)$(l:misc/blocks/bang_bang_drum)バンバンドラム$(/l)$(li)$(l:misc/blocks/bakusou_trophy)バクソウトロフィー$(/l)"
+      },
+      {
+        "type": "patchouli:text",
+        "anchor": "dark_energy_item",
+        "title": "暗黒エナジーアイテム",
+        "text": "登場作品:$(li)仮面ライダーエグゼイド (2016年TV放送)$(br2)拾うと盲目の効果を得られます。(バグスターウイルスに感染するか$(l:ex_aid/arsenal/energy_item_holder)エナジーアイテムホルダー$(/l)を所持していると任意のタイミングで付与できます。)"
+      },
+      {
+        "type": "patchouli:spotlight",
+        "link_recipe": true,
+        "item": "kamenridercraft:dark_energy_item",
+        "title": " ",
+        "text": "ドロップするブロック:$(li)$(l:misc/blocks/mighty_block)マイティーブロック$(/l)$(li)$(l:misc/blocks/bang_bang_drum)バンバンドラム$(/l)$(li)$(l:misc/blocks/bakusou_trophy)バクソウトロフィー$(/l)"
+      },
+      {
+        "type": "patchouli:text",
+        "anchor": "sleep_energy_item",
+        "title": "睡眠エナジーアイテム",
+        "text": "登場作品:$(li)仮面ライダーエグゼイド (2016年TV放送)$(br2)拾うとスリープの効果を得られます。(バグスターウイルスに感染するか$(l:ex_aid/arsenal/energy_item_holder)エナジーアイテムホルダー$(/l)を所持していると任意のタイミングで付与できます。)"
+      },
+      {
+        "type": "patchouli:spotlight",
+        "link_recipe": true,
+        "item": "kamenridercraft:sleep_energy_item",
+        "title": " ",
+        "text": "ドロップするブロック:$(li)$(l:misc/blocks/mighty_block)マイティーブロック$(/l)$(li)$(l:misc/blocks/bang_bang_drum)バンバンドラム$(/l)$(li)$(l:misc/blocks/bakusou_trophy)バクソウトロフィー$(/l)"
+      },
+      {
+        "type": "patchouli:text",
+        "anchor": "lucky_energy_item",
+        "title": "幸福エナジーアイテム",
+        "text": "登場作品:$(li)仮面ライダーエグゼイド (2016年TV放送)$(br2)拾うと幸運の効果を得られます。(バグスターウイルスに感染するか$(l:ex_aid/arsenal/energy_item_holder)エナジーアイテムホルダー$(/l)を所持していると任意のタイミングで付与できます。)"
+      },
+      {
+        "type": "patchouli:spotlight",
+        "link_recipe": true,
+        "item": "kamenridercraft:lucky_energy_item",
+        "title": " ",
+        "text": "ドロップするブロック:$(li)$(l:misc/blocks/mighty_block)マイティーブロック$(/l)$(li)$(l:misc/blocks/bang_bang_drum)バンバンドラム$(/l)$(li)$(l:misc/blocks/bakusou_trophy)バクソウトロフィー$(/l)"
+      },
+      {
+        "type": "patchouli:text",
+        "anchor": "flatten_energy_item",
+        "title": "平面化エナジーアイテム",
+        "text": "登場作品:$(li)仮面ライダーエグゼイド (2016年TV放送)$(br2)拾うとフラット IIIの効果を得られます。(バグスターウイルスに感染するか$(l:ex_aid/arsenal/energy_item_holder)エナジーアイテムホルダー$(/l)を所持していると任意のタイミングで付与できます。)"
+      },
+      {
+        "type": "patchouli:spotlight",
+        "link_recipe": true,
+        "item": "kamenridercraft:flatten_energy_item",
+        "title": " ",
+        "text": "ドロップするブロック:$(li)$(l:misc/blocks/mighty_block)マイティーブロック$(/l)$(li)$(l:misc/blocks/bang_bang_drum)バンバンドラム$(/l)$(li)$(l:misc/blocks/bakusou_trophy)バクソウトロフィー$(/l)"
+      },
+      {
+        "type": "patchouli:text",
+        "anchor": "balloon_energy_item",
+        "title": "風船化エナジーアイテム",
+        "text": "登場作品:$(li)仮面ライダーエグゼイド (2016年TV放送)$(br2)拾うとワイド IIIの効果を得られます。(バグスターウイルスに感染するか$(l:ex_aid/arsenal/energy_item_holder)エナジーアイテムホルダー$(/l)を所持していると任意のタイミングで付与できます。)"
+      },
+      {
+        "type": "patchouli:spotlight",
+        "link_recipe": true,
+        "item": "kamenridercraft:balloon_energy_item",
+        "title": " ",
+        "text": "ドロップするブロック:$(li)$(l:misc/blocks/mighty_block)マイティーブロック$(/l)$(li)$(l:misc/blocks/bang_bang_drum)バンバンドラム$(/l)$(li)$(l:misc/blocks/bakusou_trophy)バクソウトロフィー$(/l)"
+      },
+      {
+        "type": "patchouli:text",
+        "anchor": "halt_energy_item",
+        "title": "停止エナジーアイテム",
+        "text": "登場作品:$(li)仮面ライダーエグゼイド (2016年TV放送)$(br2)拾うと移動速度低下 CIの効果を得られます。(バグスターウイルスに感染するか$(l:ex_aid/arsenal/energy_item_holder)エナジーアイテムホルダー$(/l)を所持していると任意のタイミングで付与できます。)"
+      },
+      {
+        "type": "patchouli:spotlight",
+        "link_recipe": true,
+        "item": "kamenridercraft:halt_energy_item",
+        "title": " ",
+        "text": "ドロップするブロック:$(li)$(l:misc/blocks/mighty_block)マイティーブロック$(/l)$(li)$(l:misc/blocks/bang_bang_drum)バンバンドラム$(/l)$(li)$(l:misc/blocks/bakusou_trophy)バクソウトロフィー$(/l)"
+      },
+      {
+        "type": "patchouli:text",
+        "anchor": "end_energy_item",
+        "title": "終末エナジーアイテム",
+        "text": "登場作品:$(li)仮面ライダーエグゼイド (2016年TV放送)$(br2)拾うと爆破 IIの効果を得られます。(バグスターウイルスに感染するか$(l:ex_aid/arsenal/energy_item_holder)エナジーアイテムホルダー$(/l)を所持していると任意のタイミングで付与できます。)"
+      },
+      {
+        "type": "patchouli:spotlight",
+        "link_recipe": true,
+        "item": "kamenridercraft:end_energy_item",
+        "title": " ",
+        "text": "ドロップするブロック:$(li)$(l:misc/blocks/mighty_block)マイティーブロック$(/l)$(li)$(l:misc/blocks/bang_bang_drum)バンバンドラム$(/l)$(li)$(l:misc/blocks/bakusou_trophy)バクソウトロフィー$(/l)"
+      },
+      {
+        "type": "patchouli:text",
+        "anchor": "bug_energy_item",
+        "title": "バグエナジーアイテム",
+        "text": "登場作品:$(li)仮面ライダーブットバソウル (2016年アーケード初登場)$(br2)拾うとバグスターウイルス IIの効果を得られます。(バグスターウイルスに感染するか$(l:ex_aid/arsenal/energy_item_holder)エナジーアイテムホルダー$(/l)を所持していると任意のタイミングで付与できます。)"
+      },
+      {
+        "type": "patchouli:spotlight",
+        "link_recipe": true,
+        "item": "kamenridercraft:bug_energy_item",
+        "title": " ",
+        "text": "ドロップするブロック:$(li)$(l:misc/blocks/mighty_block)マイティーブロック$(/l)$(li)$(l:misc/blocks/bang_bang_drum)バンバンドラム$(/l)$(li)$(l:misc/blocks/bakusou_trophy)バクソウトロフィー$(/l)"
+      }
+	]
+}

@@ -1,0 +1,7 @@
+{
+    "parent": "kamenridercraft:main/heisei",
+    "name": "仮面ライダーゴースト",
+    "description": "仮面ライダーゴーストに関連するカテゴリー一覧です。",
+    "icon": "kamenridercraft:ghost_logo",
+    "sortnum": 31
+}

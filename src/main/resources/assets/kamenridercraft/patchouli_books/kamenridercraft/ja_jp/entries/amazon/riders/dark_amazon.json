@@ -1,0 +1,20 @@
+{
+	"name": "闇のアマゾン",
+	"icon": "kamenridercraft:sinister_pachinko_ball",
+	"category": "kamenridercraft:amazon/riders",
+	"sortnum": 1,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:dark_condorer\",Count:1b},{id:\"kamenridercraft:amazonlegs\",Count:1b},{id:\"kamenridercraft:amazontroso\",Count:1b},{id:\"kamenridercraft:amazonhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": " "
+		},
+		{
+			"type": "patchouli:text",
+			"title": "闇のアマゾン",
+			"text": "登場作品:$(li)CRぱちんこ仮面ライダー フルスロットル (2015年導入)$(br2)$(l:amazon/devices/condorer#dark_condorer)コンドラー(闇のアマゾン)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 III$(li)再生能力 II$(li)跳躍力上昇 III$(li)攻撃力上昇 II"
+		}
+	]
+}

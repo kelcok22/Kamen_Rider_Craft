@@ -1,0 +1,71 @@
+{
+	"name": "シュートベントカード",
+	"icon": "kamenridercraft:drag_visor_zwei_vent",
+	"category": "kamenridercraft:ryuki/arsenal",
+	"sortnum": 53,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"anchor": "drag_visor_zwei_vent",
+			"text": "登場作品:$(li)仮面ライダー龍騎 (2002年TV放送)$(br2)$(l:ryuki/riders/ryuki#survive)龍騎サバイブ$(/l)に変身し、$(l:ryuki/arsenal/drag_visor)ドラグバイザー$(/l)を所持した状態で使用することで$(l:ryuki/arsenal/drag_visor_zwei)ドラグバイザーツバイ$(/l)を入手できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:drag_visor_zwei_vent",
+			"text": "ドロップするmob$(li)$(l:ryuki/mobs/mirror_rider#ryuki_survive)仮面ライダー龍騎サバイブ$(/l)"
+		},
+      {
+        "type": "patchouli:text",
+        "anchor": "meteor_bullet_vent",
+        "title": "シュートベント(龍騎サバイブ)",
+        "text": "登場作品:$(li)仮面ライダー龍騎 (2002年TV放送)$(br2)$(l:ryuki/riders/ryuki#survive)龍騎サバイブ$(/l)に変身し、$(l:ryuki/arsenal/drag_visor)ドラグバイザー$(/l)を所持した状態で使用することで自身にキャノン IIIを10秒間付与します。"
+      },
+      {
+        "type": "patchouli:spotlight",
+        "link_recipe": true,
+        "item": "kamenridercraft:meteor_bullet_vent",
+        "title": " ",
+        "text": "ドロップするmob$(li)$(l:ryuki/mobs/mirror_rider#ryuki_survive)仮面ライダー龍騎サバイブ$(/l)"
+      },
+		{
+			"type": "patchouli:text",
+			"anchor": "dark_arrow_vent",
+			"title": "シュートベント(ナイトサバイブ)",
+			"text": "登場作品:$(li)仮面ライダー龍騎 (2002年TV放送)$(br2)$(l:ryuki/riders/knight#survive)ナイトサバイブ$(/l)に変身し、$(l:ryuki/arsenal/dark_visor)ダークバイザー$(/l)を所持した状態で使用することで$(l:ryuki/arsenal/dark_arrow)ダークアロー$(/l)を入手できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:dark_arrow_vent",
+			"title": " ",
+			"text": "ドロップするmob$(li)$(l:ryuki/mobs/mirror_rider#knight_survive)仮面ライダーナイトサバイブ$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "giga_launcher_vent",
+			"title": "シュートベント(ゾルダ ギガランチャー)",
+			"text": "登場作品:$(li)仮面ライダー龍騎 (2002年TV放送)$(br2)$(l:ryuki/riders/zolda#zolda)仮面ライダーゾルダ$(/l)に変身し、$(l:ryuki/arsenal/magna_visor)マグナバイザー$(/l)を所持した状態で使用することで$(l:ryuki/arsenal/giga_launcher)ギガランチャー$(/l)を入手できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:giga_launcher_vent",
+			"title": " ",
+			"text": "ドロップするmob$(li)$(l:ryuki/mobs/mirror_rider#zolda)仮面ライダーゾルダ$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "evil_visor_zwei_vent",
+			"title": "シュートベント(ライアサバイブ)",
+			"text": "登場作品:$(li)宇宙船 Vol.104 (2003年刊行)$(br2)$(l:ryuki/riders/raia#survive)ライアサバイブ$(/l)に変身し、$(l:ryuki/arsenal/evil_visor)エビルバイザー$(/l)を所持した状態で使用することで$(l:ryuki/arsenal/evil_visor_zwei)エビルバイザーツバイ$(/l)を入手できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:evil_visor_zwei_vent",
+			"title": " ",
+			"text": "ドロップするmob$(li)$(l:ryuki/mobs/mirror_rider#raia_survive)仮面ライダーライアサバイブ$(/l)"
+		}
+	]
+}

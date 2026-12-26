@@ -1,0 +1,17 @@
+{
+	"name": "マルガム",
+	"icon": "kamenridercraft:gotchard_logo",
+	"category": "kamenridercraft:gotchard/mobs",
+	"sortnum": 0,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"entity": "kamenridercraft:malgam",
+			"text": "登場作品:$(li)仮面ライダーガッチャード (2023年TV放送)$(br)体力: 45"
+		},
+		{
+			"type": "patchouli:text",
+			"text": "出現場所:サクラの林、砂漠、草地、平原、サバンナ、雪原、タイガ$(br2)ドロップ品$(li)1-3 $(l:gotchard/items/blank_ride_chemy_card)ブランクカード$(/l)$(li)1-3 $(l:wizard/items/magic_stones#wizardgem)オレンジの魔宝石$(/l)$(li)1 $(l:gotchard/items/ride_chemy_cards#hopper1_ride_chemy_card)ホッパー1$(/l) (33.3%)$(li)1 $(l:gotchard/items/ride_chemy_cards#steamliner_ride_chemy_card)スチームライナー$(/l) (33.3%)$(li)1 $(l:gotchard/items/blank_ride_chemy_card)ブランクカード$(/l) (33.3%)$(br2)撃破時に出現$(li)$(l:gotchard/mobs/dread)仮面ライダードレッド$(/l) (10%)"
+		}
+	]
+}

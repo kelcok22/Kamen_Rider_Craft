@@ -1,0 +1,21 @@
+{
+	"name": "仮面ライダーイカロス",
+	"icon": "kamenridercraft:ikaros_driver",
+	"category": "kamenridercraft:fourze/riders",
+	"sortnum": 3,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:ikaros_driver\",Count:1b},{id:\"kamenridercraft:fourze_legs\",Count:1b},{id:\"kamenridercraft:fourze_troso\",Count:1b},{id:\"kamenridercraft:fourze_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": " ",
+			"text": ""
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーイカロス",
+			"text": "登場作品:$(li)小説 仮面ライダーフォーゼ ～天・高・卒・業～ (2014年小説刊行)$(br2)$(l:fourze/devices/ikaros_driver)イカロスドライバー$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 III$(li)採掘速度上昇 III$(li)跳躍力上昇 III$(li)攻撃力上昇 II"
+		}
+	]
+}

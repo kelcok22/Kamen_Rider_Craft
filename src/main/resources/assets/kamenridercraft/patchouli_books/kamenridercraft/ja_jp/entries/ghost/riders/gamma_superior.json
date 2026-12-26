@@ -1,0 +1,64 @@
+{
+	"name": "眼魔スペリオル",
+	"icon": "kamenridercraft:proto_mega_ulorder_gamma_superior",
+	"category": "kamenridercraft:ghost/riders",
+	"sortnum": 13,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+          "anchor": "perfect",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:proto_mega_ulorder_gamma_superior\",components:{custom_data:{slot_tex2:\"kamenridercraft:gamma_superior_damashii\"}},Count:1b},{id:\"kamenridercraft:ghost_legs\",Count:1b},{id:\"kamenridercraft:ghost_troso\",Count:1b},{id:\"kamenridercraft:ghost_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "眼魔スペリオルパーフェクト",
+			"text": "$(l:ghost/items/gamma_eyecons#transform_gamma_eyecon)眼魔眼魂(眼魔スペリオル変身用)$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "眼魔スペリオル",
+			"text": "登場作品:$(li)仮面ライダーゴースト (2015年TV放送)$(br2)$(l:ghost/devices/proto_mega_ulorder#proto_mega_ulorder_gamma_superior)プロトメガウルオウダー(眼魔スペリオル)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 II$(li)耐性$(li)攻撃力上昇 II"
+		},
+      {
+        "type": "patchouli:entity",
+        "anchor": "knife",
+        "entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:proto_mega_ulorder_gamma_superior\",components:{custom_data:{slot_tex2:\"kamenridercraft:knife_gamma_eyecon\"}},Count:1b},{id:\"kamenridercraft:ghost_legs\",Count:1b},{id:\"kamenridercraft:ghost_troso\",Count:1b},{id:\"kamenridercraft:ghost_head\",Count:1b}]}",
+        "scale": -1,
+        "offset": 0.1,
+        "name": "眼魔スペリオルナイフ",
+        "text": "$(l:ghost/items/gamma_eyecons#knife_gamma_eyecon)眼魔眼魂(ナイフ)$(/l)を使用することで変身可能。"
+      },
+      {
+        "type": "patchouli:text",
+        "title": "眼魔スペリオル",
+        "text": "登場作品:$(li)仮面ライダーゴースト (2015年TV放送)$(br2)$(l:ghost/devices/proto_mega_ulorder#proto_mega_ulorder_gamma_superior)プロトメガウルオウダー(眼魔スペリオル)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 II$(li)耐性$(li)攻撃力上昇 II"
+      },
+      {
+        "type": "patchouli:entity",
+        "anchor": "grimm",
+        "entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:proto_mega_ulorder_gamma_superior\",components:{custom_data:{slot_tex2:\"kamenridercraft:grimm_ghost_eyecon\"}},Count:1b},{id:\"kamenridercraft:ghost_legs\",Count:1b},{id:\"kamenridercraft:ghost_troso\",Count:1b},{id:\"kamenridercraft:ghost_head\",Count:1b}]}",
+        "scale": -1,
+        "offset": 0.1,
+        "name": "眼魔スペリオルグリム",
+        "text": "$(l:ghost/items/ghost_eyecons#grimm_ghost_eyecon)グリムゴースト眼魂$(/l)を使用することで変身可能。"
+      },
+      {
+        "type": "patchouli:text",
+        "title": "眼魔スペリオル",
+        "text": "登場作品:$(li)仮面ライダーゴースト (2015年TV放送)$(br2)$(l:ghost/devices/proto_mega_ulorder#proto_mega_ulorder_gamma_superior)プロトメガウルオウダー(眼魔スペリオル)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 II$(li)耐性 II$(li)暗視$(li)再生能力 III$(li)攻撃力上昇 II"
+      },
+      {
+        "type": "patchouli:entity",
+        "anchor": "perfect_camille",
+        "entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:proto_mega_ulorder_gamma_superior\",components:{custom_data:{slot_tex2:\"kamenridercraft:transform_gamma_eyecon_camille\"}},Count:1b},{id:\"kamenridercraft:ghost_legs\",Count:1b},{id:\"kamenridercraft:ghost_troso\",Count:1b},{id:\"kamenridercraft:ghost_head\",Count:1b}]}",
+        "scale": -1,
+        "offset": 0.1,
+        "name": "眼魔スペリオルパーフェクト (カミーユ)",
+        "text": "$(l:ghost/items/gamma_eyecons#transform_gamma_eyecon_camille)眼魔眼魂(眼魔スペリオル変身用) (カミーユ)$(/l)を使用することで変身可能。"
+      },
+      {
+        "type": "patchouli:text",
+        "title": "眼魔スペリオル",
+        "text": "登場作品:$(li)仮面ライダースペクター×ブレイズ (2022年配信開始)$(br2)$(l:ghost/devices/proto_mega_ulorder#proto_mega_ulorder_gamma_superior)プロトメガウルオウダー(眼魔スペリオル)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇"
+      }
+    ]
+}

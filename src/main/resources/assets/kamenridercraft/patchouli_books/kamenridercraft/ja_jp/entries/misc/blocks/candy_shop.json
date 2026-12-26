@@ -1,0 +1,16 @@
+{
+	"name": "お菓子屋カウンター",
+	"icon": "kamenridercraft:candy_shop",
+	"category": "kamenridercraft:misc/blocks",
+	"sortnum": 47,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "$(l:misc/villagers#candyshop_villager)お菓子屋$(/l)が職業ブロックとして使用します。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:misc/block/candy_shop"
+		}
+	]
+}

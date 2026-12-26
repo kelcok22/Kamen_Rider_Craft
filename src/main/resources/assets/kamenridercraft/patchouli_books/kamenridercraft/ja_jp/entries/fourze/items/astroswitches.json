@@ -1,0 +1,960 @@
+{
+	"name": "アストロスイッチ",
+	"icon": "kamenridercraft:rocket_switch",
+	"category": "kamenridercraft:fourze/items",
+	"sortnum": 1,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"anchor": "rocket_switch",
+			"text": "登場作品:$(li)仮面ライダーフォーゼ (2011年TV放送)$(br2)$(l:fourze/devices/fourze_driver)フォーゼドライバー$(/l)の作成に使用されます。$(br2)$(l:fourze/devices/fourze_driver)フォーゼドライバー$(/l)装備時に使用すると$(l:fourze/riders/fourze#rocket)ロケットモジュール$(/l)に変身できます。$(br2)$(l:fourze/devices/nadeshiko_driver)なでしこドライバー$(/l)装備時に使用すると$(l:fourze/riders/nadeshiko#rocket)ロケットモジュール$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:rocket_switch",
+			"text": "$(l:misc/blocks/machine_blocks#astroswitch_programmer)アストロスイッチプログラマー$(/l)に$(l:fourze/items/astroswitch)ブランクスイッチ$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "launcher_switch",
+			"title": "No.2 ランチャースイッチ",
+			"text": "登場作品:$(li)仮面ライダーフォーゼ (2011年TV放送)$(br2)$(l:fourze/devices/fourze_driver)フォーゼドライバー$(/l)装備時に使用すると$(l:fourze/riders/fourze#launcher)ランチャーモジュール$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:launcher_switch",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#astroswitch_programmer)アストロスイッチプログラマー$(/l)に$(l:fourze/items/astroswitch)ブランクスイッチ$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "drill_switch",
+			"title": "No.3 ドリルスイッチ",
+			"text": "登場作品:$(li)仮面ライダーフォーゼ (2011年TV放送)$(br2)$(l:fourze/devices/fourze_driver)フォーゼドライバー$(/l)装備時に使用すると$(l:fourze/riders/fourze#drill)ドリルモジュール$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:drill_switch",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#astroswitch_programmer)アストロスイッチプログラマー$(/l)に$(l:fourze/items/astroswitch)ブランクスイッチ$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "radar_switch",
+			"title": "No.4 レーダースイッチ",
+			"text": "登場作品:$(li)仮面ライダーフォーゼ (2011年TV放送)$(br2)$(l:fourze/devices/fourze_driver)フォーゼドライバー$(/l)装備時に使用すると$(l:fourze/riders/fourze#radar)レーダーモジュール$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:radar_switch",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#astroswitch_programmer)アストロスイッチプログラマー$(/l)に$(l:fourze/items/astroswitch)ブランクスイッチ$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "magic_hand_switch",
+			"title": "No.5 マジックハンドスイッチ",
+			"text": "登場作品:$(li)仮面ライダーフォーゼ (2011年TV放送)$(br2)$(l:fourze/devices/fourze_driver)フォーゼドライバー$(/l)装備時に使用すると$(l:fourze/riders/fourze#magichand)マジックハンドモジュール$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:magic_hand_switch",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#astroswitch_programmer)アストロスイッチプログラマー$(/l)に$(l:fourze/items/astroswitch)ブランクスイッチ$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "camera_switch",
+			"title": "No.6 カメラスイッチ",
+			"text": "登場作品:$(li)仮面ライダーフォーゼ (2011年TV放送)$(br2)$(l:fourze/devices/fourze_driver)フォーゼドライバー$(/l)装備時に使用すると$(l:fourze/riders/fourze#camera)カメラモジュール$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:camera_switch",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#astroswitch_programmer)アストロスイッチプログラマー$(/l)に$(l:fourze/items/astroswitch)ブランクスイッチ$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "parachute_switch",
+			"title": "No.7 パラシュートスイッチ",
+			"text": "登場作品:$(li)仮面ライダーフォーゼ (2011年TV放送)$(br2)$(l:fourze/devices/fourze_driver)フォーゼドライバー$(/l)装備時に使用すると$(l:fourze/riders/fourze#parachute)パラシュートモジュール$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:parachute_switch",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#astroswitch_programmer)アストロスイッチプログラマー$(/l)に$(l:fourze/items/astroswitch)ブランクスイッチ$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "chainsaw_switch",
+			"title": "No.8 チェーンソースイッチ",
+			"text": "登場作品:$(li)仮面ライダーフォーゼ (2011年TV放送)$(br2)$(l:fourze/devices/fourze_driver)フォーゼドライバー$(/l)装備時に使用すると$(l:fourze/riders/fourze#chainsaw)チェーンソーモジュール$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:chainsaw_switch",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#astroswitch_programmer)アストロスイッチプログラマー$(/l)に$(l:fourze/items/astroswitch)ブランクスイッチ$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "hopping_switch",
+			"title": "No.9 ホッピングスイッチ",
+			"text": "登場作品:$(li)仮面ライダーフォーゼ (2011年TV放送)$(br2)$(l:fourze/devices/fourze_driver)フォーゼドライバー$(/l)装備時に使用すると$(l:fourze/riders/fourze#hopping)ホッピングモジュール$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:hopping_switch",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#astroswitch_programmer)アストロスイッチプログラマー$(/l)に$(l:fourze/items/astroswitch)ブランクスイッチ$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "elek_switch",
+			"title": "No.10 エレキスイッチ",
+			"text": "登場作品:$(li)仮面ライダーフォーゼ (2011年TV放送)$(br2)$(l:fourze/devices/fourze_driver)フォーゼドライバー$(/l)装備時に使用すると$(l:fourze/riders/fourze#elekstates)エレキステイツ$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:elek_switch",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#astroswitch_programmer)アストロスイッチプログラマー$(/l)に$(l:fourze/items/astroswitch)ブランクスイッチ$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "scissors_switch",
+			"title": "No.11 シザーススイッチ",
+			"text": "登場作品:$(li)仮面ライダーフォーゼ (2011年TV放送)$(br2)$(l:fourze/devices/fourze_driver)フォーゼドライバー$(/l)装備時に使用すると$(l:fourze/riders/fourze#scissors)シザースモジュール$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:scissors_switch",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#astroswitch_programmer)アストロスイッチプログラマー$(/l)に$(l:fourze/items/astroswitch)ブランクスイッチ$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "beat_switch",
+			"title": "No.12 ビートスイッチ",
+			"text": "登場作品:$(li)仮面ライダーフォーゼ (2011年TV放送)$(br2)$(l:fourze/devices/fourze_driver)フォーゼドライバー$(/l)装備時に使用すると$(l:fourze/riders/fourze#beat)ビートモジュール$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:beat_switch",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#astroswitch_programmer)アストロスイッチプログラマー$(/l)に$(l:fourze/items/astroswitch)ブランクスイッチ$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "chain_array_switch",
+			"title": "No.13 チェーンアレイスイッチ",
+			"text": "登場作品:$(li)仮面ライダーフォーゼ (2011年TV放送)$(br2)$(l:fourze/devices/fourze_driver)フォーゼドライバー$(/l)装備時に使用すると$(l:fourze/riders/fourze#chain_array)チェーンアレイモジュール$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:chain_array_switch",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#astroswitch_programmer)アストロスイッチプログラマー$(/l)に$(l:fourze/items/astroswitch)ブランクスイッチ$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "smoke_switch",
+			"title": "No.14 スモークスイッチ",
+			"text": "登場作品:$(li)仮面ライダーフォーゼ (2011年TV放送)$(br2)$(l:fourze/devices/fourze_driver)フォーゼドライバー$(/l)装備時に使用すると$(l:fourze/riders/fourze#smoke)スモークモジュール$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:smoke_switch",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#astroswitch_programmer)アストロスイッチプログラマー$(/l)に$(l:fourze/items/astroswitch)ブランクスイッチ$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "spike_switch",
+			"title": "No.15 スパイクスイッチ",
+			"text": "登場作品:$(li)仮面ライダーフォーゼ (2011年TV放送)$(br2)$(l:fourze/devices/fourze_driver)フォーゼドライバー$(/l)装備時に使用すると$(l:fourze/riders/fourze#spike)スパイクモジュール$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:spike_switch",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#astroswitch_programmer)アストロスイッチプログラマー$(/l)に$(l:fourze/items/astroswitch)ブランクスイッチ$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "winch_switch",
+			"title": "No.16 ウインチスイッチ",
+			"text": "登場作品:$(li)仮面ライダーフォーゼ (2011年TV放送)$(br2)$(l:fourze/devices/fourze_driver)フォーゼドライバー$(/l)装備時に使用すると$(l:fourze/riders/fourze#winch)ウインチモジュール$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:winch_switch",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#astroswitch_programmer)アストロスイッチプログラマー$(/l)に$(l:fourze/items/astroswitch)ブランクスイッチ$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "flash_switch",
+			"title": "No.17 フラッシュスイッチ",
+			"text": "登場作品:$(li)仮面ライダーフォーゼ (2011年TV放送)$(br2)$(l:fourze/devices/fourze_driver)フォーゼドライバー$(/l)装備時に使用すると$(l:fourze/riders/fourze#flash)フラッシュモジュール$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:flash_switch",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#astroswitch_programmer)アストロスイッチプログラマー$(/l)に$(l:fourze/items/astroswitch)ブランクスイッチ$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "shield_switch",
+			"title": "No.18 シールドスイッチ",
+			"text": "登場作品:$(li)仮面ライダーフォーゼ (2011年TV放送)$(br2)$(l:fourze/devices/fourze_driver)フォーゼドライバー$(/l)装備時に使用すると$(l:fourze/riders/fourze#shield)シールドモジュール$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:shield_switch",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#astroswitch_programmer)アストロスイッチプログラマー$(/l)に$(l:fourze/items/astroswitch)ブランクスイッチ$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "gatling_switch",
+			"title": "No.19 ガトリングスイッチ",
+			"text": "登場作品:$(li)仮面ライダーフォーゼ (2011年TV放送)$(br2)$(l:fourze/devices/fourze_driver)フォーゼドライバー$(/l)装備時に使用すると$(l:fourze/riders/fourze#gatling)ガトリングモジュール$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:gatling_switch",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#astroswitch_programmer)アストロスイッチプログラマー$(/l)に$(l:fourze/items/astroswitch)ブランクスイッチ$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "fire_switch",
+			"title": "No.20 ファイヤースイッチ",
+			"text": "登場作品:$(li)仮面ライダーフォーゼ (2011年TV放送)$(br2)$(l:fourze/devices/fourze_driver)フォーゼドライバー$(/l)装備時に使用すると$(l:fourze/riders/fourze#firestates)ファイヤーステイツ$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:fire_switch",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#astroswitch_programmer)アストロスイッチプログラマー$(/l)に$(l:fourze/items/astroswitch)ブランクスイッチ$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "stealth_switch",
+			"title": "No.21 ステルススイッチ",
+			"text": "登場作品:$(li)仮面ライダーフォーゼ (2011年TV放送)$(br2)$(l:fourze/devices/fourze_driver)フォーゼドライバー$(/l)装備時に使用すると$(l:fourze/riders/fourze#stealth)ステルスモジュール$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:stealth_switch",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#astroswitch_programmer)アストロスイッチプログラマー$(/l)に$(l:fourze/items/astroswitch)ブランクスイッチ$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "hammer_switch",
+			"title": "No.22 ハンマースイッチ",
+			"text": "登場作品:$(li)仮面ライダーフォーゼ (2011年TV放送)$(br2)$(l:fourze/devices/fourze_driver)フォーゼドライバー$(/l)装備時に使用すると$(l:fourze/riders/fourze#hammer)ハンマーモジュール$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:hammer_switch",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#astroswitch_programmer)アストロスイッチプログラマー$(/l)に$(l:fourze/items/astroswitch)ブランクスイッチ$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "water_switch",
+			"title": "No.23 ウォータースイッチ",
+			"text": "登場作品:$(li)仮面ライダーフォーゼ (2011年TV放送)$(br2)$(l:fourze/devices/fourze_driver)フォーゼドライバー$(/l)装備時に使用すると$(l:fourze/riders/fourze#water)ウォーターモジュール$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:water_switch",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#astroswitch_programmer)アストロスイッチプログラマー$(/l)に$(l:fourze/items/astroswitch)ブランクスイッチ$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "medical_switch",
+			"title": "No.24 メディカルスイッチ",
+			"text": "登場作品:$(li)仮面ライダーフォーゼ (2011年TV放送)$(br2)$(l:fourze/devices/fourze_driver)フォーゼドライバー$(/l)装備時に使用すると$(l:fourze/riders/fourze#medical)メディカルモジュール$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:medical_switch",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#astroswitch_programmer)アストロスイッチプログラマー$(/l)に$(l:fourze/items/astroswitch)ブランクスイッチ$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "pen_switch",
+			"title": "No.25 ペンスイッチ",
+			"text": "登場作品:$(li)仮面ライダーフォーゼ (2011年TV放送)$(br2)$(l:fourze/devices/fourze_driver)フォーゼドライバー$(/l)装備時に使用すると$(l:fourze/riders/fourze#pen)ペンモジュール$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:pen_switch",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#astroswitch_programmer)アストロスイッチプログラマー$(/l)に$(l:fourze/items/astroswitch)ブランクスイッチ$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "wheel_switch",
+			"title": "No.26 ホイールスイッチ",
+			"text": "登場作品:$(li)仮面ライダーフォーゼ (2011年TV放送)$(br2)$(l:fourze/devices/fourze_driver)フォーゼドライバー$(/l)装備時に使用すると$(l:fourze/riders/fourze#wheel)ホイールモジュール$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:wheel_switch",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#astroswitch_programmer)アストロスイッチプログラマー$(/l)に$(l:fourze/items/astroswitch)ブランクスイッチ$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "screw_switch",
+			"title": "No.27 スクリュースイッチ",
+			"text": "登場作品:$(li)仮面ライダーフォーゼ (2011年TV放送)$(br2)$(l:fourze/devices/fourze_driver)フォーゼドライバー$(/l)装備時に使用すると$(l:fourze/riders/fourze#screw)スクリューモジュール$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:screw_switch",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#astroswitch_programmer)アストロスイッチプログラマー$(/l)に$(l:fourze/items/astroswitch)ブランクスイッチ$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "hand_switch",
+			"title": "No.28 ハンドスイッチ",
+			"text": "登場作品:$(li)仮面ライダーフォーゼ (2011年TV放送)$(br2)$(l:fourze/devices/fourze_driver)フォーゼドライバー$(/l)装備時に使用すると$(l:fourze/riders/fourze#hand)ハンドモジュール$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:hand_switch",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#astroswitch_programmer)アストロスイッチプログラマー$(/l)に$(l:fourze/items/astroswitch)ブランクスイッチ$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "scoop_switch",
+			"title": "No.29 スコップスイッチ",
+			"text": "登場作品:$(li)仮面ライダーフォーゼ (2011年TV放送)$(br2)$(l:fourze/devices/fourze_driver)フォーゼドライバー$(/l)装備時に使用すると$(l:fourze/riders/fourze#scoop)スコップモジュール$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:scoop_switch",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#astroswitch_programmer)アストロスイッチプログラマー$(/l)に$(l:fourze/items/astroswitch)ブランクスイッチ$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "magnet_switch_n",
+			"title": "No.30 Nマグネットスイッチ",
+			"text": "登場作品:$(li)仮面ライダーフォーゼ (2011年TV放送)$(br2)$(l:fourze/devices/fourze_driver)フォーゼドライバー$(/l)装備時に使用すると$(l:fourze/riders/fourze#magnetstates)マグネットステイツ$(/l)と$(l:fourze/riders/fourze#n_magnet)Nマグネットモジュール$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:magnet_switch_n",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#astroswitch_programmer)アストロスイッチプログラマー$(/l)に$(l:fourze/items/astroswitch)ブランクスイッチ$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "magnet_switch_s",
+			"title": "No.31 Sマグネットスイッチ",
+			"text": "登場作品:$(li)仮面ライダーフォーゼ (2011年TV放送)$(br2)$(l:fourze/devices/fourze_driver)フォーゼドライバー$(/l)装備時に使用すると$(l:fourze/riders/fourze#magnetstates)マグネットステイツ$(/l)と$(l:fourze/riders/fourze#n_magnet)Sマグネットモジュール$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:magnet_switch_s",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#astroswitch_programmer)アストロスイッチプログラマー$(/l)に$(l:fourze/items/astroswitch)ブランクスイッチ$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "freeze_switch",
+			"title": "No.32 フリーススイッチ",
+			"text": "登場作品:$(li)仮面ライダーフォーゼ (2011年TV放送)$(br2)$(l:fourze/devices/fourze_driver)フォーゼドライバー$(/l)装備時に使用すると$(l:fourze/riders/fourze#freeze)フリーズモジュール$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:freeze_switch",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#astroswitch_programmer)アストロスイッチプログラマー$(/l)に$(l:fourze/items/astroswitch)ブランクスイッチ$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "claw_switch",
+			"title": "No.33 クロースイッチ",
+			"text": "登場作品:$(li)仮面ライダーフォーゼ (2011年TV放送)$(br2)$(l:fourze/devices/fourze_driver)フォーゼドライバー$(/l)装備時に使用すると$(l:fourze/riders/fourze#claw)クローモジュール$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:claw_switch",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#astroswitch_programmer)アストロスイッチプログラマー$(/l)に$(l:fourze/items/astroswitch)ブランクスイッチ$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "board_switch",
+			"title": "No.34 ボードスイッチ",
+			"text": "登場作品:$(li)仮面ライダーフォーゼ (2011年TV放送)$(br2)$(l:fourze/devices/fourze_driver)フォーゼドライバー$(/l)装備時に使用すると$(l:fourze/riders/fourze#board)ボードモジュール$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:board_switch",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#astroswitch_programmer)アストロスイッチプログラマー$(/l)に$(l:fourze/items/astroswitch)ブランクスイッチ$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "giantfoot_switch",
+			"title": "No.35 ジャイアントフットスイッチ",
+			"text": "登場作品:$(li)仮面ライダーフォーゼ (2011年TV放送)$(br2)$(l:fourze/devices/fourze_driver)フォーゼドライバー$(/l)装備時に使用すると$(l:fourze/riders/fourze#giantfoot)ジャイアントフットモジュール$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:giantfoot_switch",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#astroswitch_programmer)アストロスイッチプログラマー$(/l)に$(l:fourze/items/astroswitch)ブランクスイッチ$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "aero_switch",
+			"title": "No.36 エアロスイッチ",
+			"text": "登場作品:$(li)仮面ライダーフォーゼ (2011年TV放送)$(br2)$(l:fourze/devices/fourze_driver)フォーゼドライバー$(/l)装備時に使用すると$(l:fourze/riders/fourze#aero)エアロモジュール$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:aero_switch",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#astroswitch_programmer)アストロスイッチプログラマー$(/l)に$(l:fourze/items/astroswitch)ブランクスイッチ$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "gyro_switch",
+			"title": "No.37 ジャイロスイッチ",
+			"text": "登場作品:$(li)仮面ライダーフォーゼ (2011年TV放送)$(br2)$(l:fourze/devices/fourze_driver)フォーゼドライバー$(/l)装備時に使用すると$(l:fourze/riders/fourze#gyro)ジャイロモジュール$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:gyro_switch",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#astroswitch_programmer)アストロスイッチプログラマー$(/l)に$(l:fourze/items/astroswitch)ブランクスイッチ$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "net_switch",
+			"title": "No.38 ネットスイッチ",
+			"text": "登場作品:$(li)仮面ライダーフォーゼ (2011年TV放送)$(br2)$(l:fourze/devices/fourze_driver)フォーゼドライバー$(/l)装備時に使用すると$(l:fourze/riders/fourze#net)ネットモジュール$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:net_switch",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#astroswitch_programmer)アストロスイッチプログラマー$(/l)に$(l:fourze/items/astroswitch)ブランクスイッチ$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "stamper_switch",
+			"title": "No.39 スタンパースイッチ",
+			"text": "登場作品:$(li)仮面ライダーフォーゼ (2011年TV放送)$(br2)$(l:fourze/devices/fourze_driver)フォーゼドライバー$(/l)装備時に使用すると$(l:fourze/riders/fourze#stamper)スタンパーモジュール$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:stamper_switch",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#astroswitch_programmer)アストロスイッチプログラマー$(/l)に$(l:fourze/items/astroswitch)ブランクスイッチ$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "cosmic_switch",
+			"title": "No.40 コズミックスイッチ",
+			"text": "登場作品:$(li)仮面ライダーフォーゼ (2011年TV放送)$(br2)$(l:fourze/devices/fourze_driver)フォーゼドライバー$(/l)装備時に使用すると$(l:fourze/riders/fourze#cosmicstates)コズミックステイツ$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:cosmic_switch",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#astroswitch_programmer)アストロスイッチプログラマー$(/l)に$(l:fourze/items/astroswitch)ブランクスイッチ$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "super_rocket_switch",
+			"title": "ロケットスイッチスーパーワン",
+			"text": "登場作品:$(li)仮面ライダー×仮面ライダー フォーゼ&オーズ MOVIE大戦MEGA MAX (2011年劇場公開)$(br2)$(l:fourze/devices/fourze_driver)フォーゼドライバー$(/l)装備時に使用すると$(l:fourze/riders/fourze#rocketstates)ロケットステイツ$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:fourze/super_rocket_switch"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "super_launcher_switch",
+			"title": "ランチャースイッチスーパーツー",
+			"text": "登場作品:$(li)小説 仮面ライダーフォーゼ ～天・高・卒・業～ (2014年小説刊行)$(br2)$(l:fourze/devices/fourze_driver)フォーゼドライバー$(/l)装備時に使用すると$(l:fourze/riders/fourze#launcherstates)ランチャーステイツ$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:fourze/super_launcher_switch"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "super_drill_switch",
+			"title": "ドリルスイッチスーパースリー",
+			"text": "登場作品:$(li)仮面ライダー×スーパー戦隊 スーパーヒーロー大戦 (2012年劇場公開)"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:fourze/super_drill_switch"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "clear_drill_switch",
+			"title": "クリアドリルスイッチ",
+			"text": "登場作品:$(li)仮面ライダーフォーゼ 友情のロケットドリルステイツ (2012年OV発売)$(br2)$(l:fourze/devices/fourze_driver)フォーゼドライバー$(/l)装備時に使用すると$(l:fourze/riders/fourze#rocket_drill_states)ロケットドリルステイツ$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:clear_drill_switch",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:amazon/mobs/red_follower)赤ジューシャ$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "meteor_switch",
+			"title": "メテオスイッチ",
+			"text": "登場作品:$(li)仮面ライダーフォーゼ (2011年TV放送)$(br2)$(l:fourze/devices/meteor_driver)メテオドライバー$(/l)の作成に使用されます。$(br2)$(l:fourze/devices/meteor_driver)メテオドライバー$(/l)装備時に使用すると$(l:fourze/riders/meteor#meteor)基本フォーム$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:meteor_switch",
+			"title": " ",
+			"text": "$(l:fourze/structures/m_bus)M-BUS$(/l)内部にて入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "meteor_storm_switch",
+			"title": "メテオストームスイッチ",
+			"text": "登場作品:$(li)仮面ライダーフォーゼ (2011年TV放送)$(br2)$(l:fourze/devices/meteor_driver)メテオドライバー$(/l)装備時に使用すると$(l:fourze/riders/meteor#meteor_storm)メテオストーム$(/l)に変身できます"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:fourze/meteor_storm_switch"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "nadeshiko_switch",
+			"title": "なでしこスイッチ",
+			"text": "登場作品:$(li)仮面ライダー×仮面ライダー フォーゼ&オーズ MOVIE大戦MEGA MAX (2011年劇場公開)$(br2)$(l:fourze/devices/nadeshiko_driver)なでしこドライバー$(/l)の作成に使用されます。$(br2)$(l:fourze/devices/nadeshiko_driver)なでしこドライバー$(/l)装備時に使用すると$(l:fourze/riders/nadeshiko#nadeshiko)基本フォーム$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:nadeshiko_switch",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:fourze/mobs/super_gingaoh)超銀河王$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "ikaros_switch",
+			"title": "イカロススイッチ",
+			"text": "登場作品:$(li)小説 仮面ライダーフォーゼ ～天・高・卒・業～ (2014年小説刊行)$(br2)$(l:fourze/devices/ikaros_driver)イカロスドライバー$(/l)の作成に使用されます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:ikaros_switch",
+			"title": " ",
+			"text": "サバイバルでの入手は現時点で不可能です。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "solu_switch",
+			"title": "SOLUスイッチ",
+			"text": "登場作品:$(li)仮面ライダー×仮面ライダー フォーゼ&オーズ MOVIE大戦MEGA MAX (2011年劇場公開)"
+		},
+		{
+			"type": "patchouli:smelting",
+			"title": " ",
+			"recipe": "kamenridercraft:fourze/solu_switch"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "fusion_switch",
+			"title": "フュージョンスイッチ",
+			"text": "登場作品:$(li)仮面ライダーフォーゼ THE MOVIE みんなで宇宙キターッ! (2012年劇場公開)$(br2)$(l:fourze/devices/fourze_driver)フォーゼドライバー$(/l)装備時に使用すると$(l:fourze/riders/fourze#meteor_fusionstates)メテオフュージョンステイツ$(/l)または$(l:fourze/riders/fourze#meteor_nadeshiko_fusionstates)メテオなでしこフュージョンステイツ$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:fourze/fusion_switch"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "core_switch",
+			"title": "コアスイッチ",
+			"text": "登場作品:$(li)仮面ライダーフォーゼ (2011年TV放送)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:core_switch",
+			"title": " ",
+			"text": "サバイバルでの入手は現時点で不可能です。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "rocket_switch_christmas_ver",
+			"title": "No.1 ロケットスイッチクリアーバージョン",
+			"text": "登場作品:$(li)キャラデコクリスマス 仮面ライダーフォーゼ (2011年玩具収録)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:rocket_switch_christmas_ver",
+			"title": " ",
+			"text": "$(l:misc/items/gift)プレゼント$(/l)を開封することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "rider1_switch",
+			"title": "1号スイッチ",
+			"text": "登場作品:$(li)仮面ライダー×仮面ライダー フォーゼ&オーズ MOVIE大戦MEGA MAX (2011年劇場公開)$(br2)$(l:fourze/devices/fourze_driver)フォーゼドライバー$(/l)装備時に使用すると$(l:fourze/riders/fourze#ichigo)1号モジュール$(/l)に変身できます。$(br2)$(l:fourze/riders/fourze)仮面ライダーフォーゼ$(/l)変身時にスニークしながら使用すると$(l:ichigo/riders/ichigo)仮面ライダー1号$(/l)を召喚できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:fourze/rider1_switch"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "rider2_switch",
+			"title": "2号スイッチ",
+			"text": "登場作品:$(li)仮面ライダー×仮面ライダー フォーゼ&オーズ MOVIE大戦MEGA MAX (2011年劇場公開)$(br2)$(l:fourze/devices/fourze_driver)フォーゼドライバー$(/l)装備時に使用すると$(l:fourze/riders/fourze#nigo)2号モジュール$(/l)に変身できます。$(br2)$(l:fourze/riders/fourze)仮面ライダーフォーゼ$(/l)変身時にスニークしながら使用すると$(l:ichigo/riders/nigo)仮面ライダー2号$(/l)を召喚できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:fourze/rider2_switch"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "v3_switch",
+			"title": "V3スイッチ",
+			"text": "登場作品:$(li)仮面ライダー×仮面ライダー フォーゼ&オーズ MOVIE大戦MEGA MAX (2011年劇場公開)$(br2)$(l:fourze/devices/fourze_driver)フォーゼドライバー$(/l)装備時に使用すると$(l:fourze/riders/fourze#v3)V3モジュール$(/l)に変身できます。$(br2)$(l:fourze/riders/fourze)仮面ライダーフォーゼ$(/l)変身時にスニークしながら使用すると$(l:v3/riders/v3)仮面ライダーV3$(/l)を召喚できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:fourze/v3_switch"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "riderman_switch",
+			"title": "ライダーマンスイッチ",
+			"text": "登場作品:$(li)仮面ライダー×仮面ライダー フォーゼ&オーズ MOVIE大戦MEGA MAX (2011年劇場公開)$(br2)$(l:fourze/devices/fourze_driver)フォーゼドライバー$(/l)装備時に使用すると$(l:fourze/riders/fourze#riderman)ライダーマンモジュール$(/l)に変身できます。$(br2)$(l:v3/riders/riderman)ライダーマン$(/l)を召喚できます。$(l:fourze/riders/fourze)仮面ライダーフォーゼ$(/l)変身時にスニークしながら使用すると"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:fourze/riderman_switch"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "x_switch",
+			"title": "Xスイッチ",
+			"text": "登場作品:$(li)仮面ライダーバトル ガンバライド (2008年アーケード初登場)$(br2)$(l:fourze/devices/fourze_driver)フォーゼドライバー$(/l)装備時に使用すると$(l:fourze/riders/fourze#x)Xモジュール$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:fourze/x_switch"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "amazon_switch",
+			"title": "アマゾンスイッチ",
+			"text": "登場作品:$(li)仮面ライダーバトル ガンバライド (2008年アーケード初登場)$(br2)$(l:fourze/devices/fourze_driver)フォーゼドライバー$(/l)装備時に使用すると$(l:fourze/riders/fourze#amazon)アマゾンモジュール$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:fourze/amazon_switch"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "stronger_switch",
+			"title": "ストロンガースイッチ",
+			"text": "登場作品:$(li)仮面ライダーバトル ガンバライド (2008年アーケード初登場)$(br2)$(l:fourze/devices/fourze_driver)フォーゼドライバー$(/l)装備時に使用すると$(l:fourze/riders/fourze#stronger)ストロンガーモジュール$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:fourze/stronger_switch"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "skyrider_switch",
+			"title": "スカイライダー",
+			"text": "登場作品:$(li)仮面ライダーバトル ガンバライド (2008年アーケード初登場)$(br2)$(l:fourze/devices/fourze_driver)フォーゼドライバー$(/l)装備時に使用すると$(l:fourze/riders/fourze#skyrider)スカイライダーモジュール$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:fourze/skyrider_switch"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "super_1_switch",
+			"title": "スーパー1Switch",
+			"text": "登場作品:$(li)仮面ライダーバトル ガンバライド (2008年アーケード初登場)$(br2)$(l:fourze/devices/fourze_driver)フォーゼドライバー$(/l)装備時に使用すると$(l:fourze/riders/fourze#super_1)スーパー1モジュール$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:fourze/super_1_switch"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "zx_switch",
+			"title": "ZXスイッチ",
+			"text": "登場作品:$(li)仮面ライダーバトル ガンバライド (2008年アーケード初登場)$(br2)$(l:fourze/devices/fourze_driver)フォーゼドライバー$(/l)装備時に使用すると$(l:fourze/riders/fourze#zx)ZXモジュール$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:fourze/zx_switch"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "black_switch",
+			"title": "BLACKスイッチ",
+			"text": "登場作品:$(li)仮面ライダーバトル ガンバライド (2008年アーケード初登場)$(br2)$(l:fourze/devices/fourze_driver)フォーゼドライバー$(/l)装備時に使用すると$(l:fourze/riders/fourze#black)BLACKモジュール$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:fourze/black_switch"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "rx_switch",
+			"title": "BLACK RXスイッチ",
+			"text": "登場作品:$(li)仮面ライダーバトル ガンバライド (2008年アーケード初登場)$(br2)$(l:fourze/devices/fourze_driver)フォーゼドライバー$(/l)装備時に使用すると$(l:fourze/riders/fourze#rx)BLACK RXモジュール$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:fourze/rx_switch"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "kuuga_switch",
+			"title": "クウガスイッチ",
+			"text": "登場作品:$(li)仮面ライダーバトル ガンバライド (2008年アーケード初登場)$(br2)$(l:fourze/devices/fourze_driver)フォーゼドライバー$(/l)装備時に使用すると$(l:fourze/riders/fourze#kuuga)クウガモジュール$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:fourze/kuuga_switch"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "agito_switch",
+			"title": "アギトスイッチ",
+			"text": "登場作品:$(li)仮面ライダーバトル ガンバライド (2008年アーケード初登場)$(br2)$(l:fourze/devices/fourze_driver)フォーゼドライバー$(/l)装備時に使用すると$(l:fourze/riders/fourze#agito)アギトモジュール$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:fourze/agito_switch"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "ryuki_switch",
+			"title": "龍騎スイッチ",
+			"text": "登場作品:$(li)仮面ライダーバトル ガンバライド (2008年アーケード初登場)$(br2)$(l:fourze/devices/fourze_driver)フォーゼドライバー$(/l)装備時に使用すると$(l:fourze/riders/fourze#ryuki)龍騎モジュール$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:fourze/ryuki_switch"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "faiz_switch",
+			"title": "ファイズスイッチ",
+			"text": "登場作品:$(li)仮面ライダーバトル ガンバライド (2008年アーケード初登場)$(br2)$(l:fourze/devices/fourze_driver)フォーゼドライバー$(/l)装備時に使用すると$(l:fourze/riders/fourze#faiz)ファイズモジュール$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:fourze/faiz_switch"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "blade_switch",
+			"title": "ブレイドスイッチ",
+			"text": "登場作品:$(li)仮面ライダーバトル ガンバライド (2008年アーケード初登場)$(br2)$(l:fourze/devices/fourze_driver)フォーゼドライバー$(/l)装備時に使用すると$(l:fourze/riders/fourze#blade)ブレイドモジュール$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:fourze/blade_switch"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "hibiki_switch",
+			"title": "響鬼スイッチ",
+			"text": "登場作品:$(li)仮面ライダーバトル ガンバライド (2008年アーケード初登場)$(br2)$(l:fourze/devices/fourze_driver)フォーゼドライバー$(/l)装備時に使用すると$(l:fourze/riders/fourze#hibiki)響鬼モジュール$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:fourze/hibiki_switch"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "kabuto_switch",
+			"title": "カブトスイッチ",
+			"text": "登場作品:$(li)仮面ライダーバトル ガンバライド (2008年アーケード初登場)$(br2)$(l:fourze/devices/fourze_driver)フォーゼドライバー$(/l)装備時に使用すると$(l:fourze/riders/fourze#kabuto)カブトモジュール$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:fourze/kabuto_switch"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "den_o_switch",
+			"title": "電王スイッチ",
+			"text": "登場作品:$(li)仮面ライダーバトル ガンバライド (2008年アーケード初登場)$(br2)$(l:fourze/devices/fourze_driver)フォーゼドライバー$(/l)装備時に使用すると$(l:fourze/riders/fourze#den_o)電王モジュール$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:fourze/den_o_switch"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "kiva_switch",
+			"title": "キバスイッチ",
+			"text": "登場作品:$(li)仮面ライダーバトル ガンバライド (2008年アーケード初登場)$(br2)$(l:fourze/devices/fourze_driver)フォーゼドライバー$(/l)装備時に使用すると$(l:fourze/riders/fourze#kiva)キバモジュール$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:fourze/kiva_switch"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "decade_switch",
+			"title": "ディケイドスイッチ",
+			"text": "登場作品:$(li)仮面ライダーバトル ガンバライド (2008年アーケード初登場)$(br2)$(l:fourze/devices/fourze_driver)フォーゼドライバー$(/l)装備時に使用すると$(l:fourze/riders/fourze#decade)ディケイドモジュール$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:fourze/decade_switch"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "double_switch",
+			"title": "Wスイッチ",
+			"text": "登場作品:$(li)仮面ライダーバトル ガンバライド (2008年アーケード初登場)$(br2)$(l:fourze/devices/fourze_driver)フォーゼドライバー$(/l)装備時に使用すると$(l:fourze/riders/fourze#w)Wモジュール$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:fourze/double_switch"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "ooo_switch",
+			"title": "オーズスイッチ",
+			"text": "登場作品:$(li)仮面ライダーバトル ガンバライド (2008年アーケード初登場)$(br2)$(l:fourze/devices/fourze_driver)フォーゼドライバー$(/l)装備時に使用すると$(l:fourze/riders/fourze#ooo)オーズモジュール$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:fourze/ooo_switch"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "shin_chan_switch",
+			"title": "しんちゃんスイッチ",
+			"text": "登場作品:$(li)仮面ライダーフォーゼ×クレヨンしんちゃん (2012年TV放送)$(br2)$(l:fourze/devices/fourze_driver)フォーゼドライバー$(/l)装備時に使用すると$(l:fourze/riders/fourze#shin-chan)ベースステイツ(しんちゃん)$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:shin_chan_switch",
+			"title": " ",
+			"text": "$(l:misc/items/gashapon_capsules)ガシャポンカプセル$(/l)を開封することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "zodiarts_switch",
+			"title": "ゾディアーツスイッチ",
+			"text": "登場作品:$(li)仮面ライダーフォーゼ (2011年TV放送)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:zodiarts_switch",
+			"title": " ",
+			"text": "サバイバルでの入手は現時点で不可能です。"
+		}
+	]
+}

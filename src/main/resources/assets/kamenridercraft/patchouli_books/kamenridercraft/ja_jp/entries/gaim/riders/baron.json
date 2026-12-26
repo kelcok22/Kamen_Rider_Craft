@@ -1,0 +1,152 @@
+{
+	"name": "アーマードライダーバロン",
+	"icon": "kamenridercraft:sengoku_driver_baron",
+	"category": "kamenridercraft:gaim/riders",
+	"sortnum": 1,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"anchor": "banana",
+			"entity": "minecraft:armor_stand{Invisible:1b,ArmorItems:[{id:\"kamenridercraft:sengoku_driver_baron\",components:{custom_data:{slot_tex1:\"kamenridercraft:banana_lockseed\",slot_tex2:\"kamenridercraft:basic_baron_core\"}},Count:1b},{id:\"kamenridercraft:gaimlegs\",Count:1b},{id:\"kamenridercraft:gaimtroso\",Count:1b},{id:\"kamenridercraft:gaimhead\",Count:1b}]}",
+			"name": "バナナアームズ",
+			"text": "$(l:gaim/items/lockseeds#banana_lockseed)バナナロックシード$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "アーマードライダーバロン",
+			"text": "登場作品:$(li)仮面ライダー鎧武 (2013年TV放送)$(br2)$(l:gaim/devices/sengoku_driver#sengoku_driver_baron)戦極ドライバー(バロン)$(/l)を装備することで変身可能。$(br2)このフォームはすべての戦極ドライバー使用者が変身できます。$(br2)ステータス効果:$(li)移動速度上昇$(li)採掘速度上昇$(li)満腹度回復"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "mango",
+			"entity": "minecraft:armor_stand{Invisible:1b,ArmorItems:[{id:\"kamenridercraft:sengoku_driver_baron\",components:{custom_data:{slot_tex1:\"kamenridercraft:mango_lockseed\",slot_tex2:\"kamenridercraft:basic_baron_core\"}},Count:1b},{id:\"kamenridercraft:gaimlegs\",Count:1b},{id:\"kamenridercraft:gaimtroso\",Count:1b},{id:\"kamenridercraft:gaimhead\",Count:1b}]}",
+			"name": "マンゴーアームズ",
+			"text": "$(l:gaim/items/lockseeds#mango_lockseed)マンゴーロックシード$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "アーマードライダーバロン",
+			"text": "登場作品:$(li)仮面ライダー鎧武 (2013年TV放送)$(br2)$(l:gaim/devices/sengoku_driver#sengoku_driver_baron)戦極ドライバー(バロン)$(/l)を装備することで変身可能。$(br2)このフォームはすべての戦極ドライバー使用者が変身できます。$(br2)ステータス効果:$(li)耐性$(li)満腹度回復$(li)攻撃力上昇 II"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "suika",
+			"entity": "minecraft:armor_stand{Invisible:1b,ArmorItems:[{id:\"kamenridercraft:sengoku_driver_baron\",components:{custom_data:{slot_tex1:\"kamenridercraft:suika_lockseed\",slot_tex2:\"kamenridercraft:basic_baron_core\"}},Count:1b},{id:\"kamenridercraft:gaimlegs\",Count:1b},{id:\"kamenridercraft:gaimtroso\",Count:1b},{id:\"kamenridercraft:gaimhead\",Count:1b}]}",
+			"name": "スイカアームズ",
+			"text": "$(l:gaim/items/lockseeds#suika_lockseed)スイカロックシード$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "アーマードライダーバロン",
+			"text": "登場作品:$(li)仮面ライダー鎧武 (2013年TV放送)$(br2)$(l:gaim/devices/sengoku_driver#sengoku_driver_baron)戦極ドライバー(バロン)$(/l)を装備することで変身可能。$(br2)このフォームはすべての戦極ドライバー使用者が変身できます。$(br2)ステータス効果:$(li)ジャイアント II$(li)採掘速度低下 II$(li)耐性 III$(li)満腹度回復$(li)跳躍力上昇 IV$(li)攻撃力上昇 II"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "ringo",
+			"entity": "minecraft:armor_stand{Invisible:1b,ArmorItems:[{id:\"kamenridercraft:sengoku_driver_baron\",components:{custom_data:{slot_tex1:\"kamenridercraft:forbidden_ringo_lockseed\",slot_tex2:\"kamenridercraft:basic_baron_core\"}},Count:1b},{id:\"kamenridercraft:gaimlegs\",Count:1b},{id:\"kamenridercraft:gaimtroso\",Count:1b},{id:\"kamenridercraft:gaimhead\",Count:1b}]}",
+			"name": "リンゴアームズ",
+			"text": "$(l:gaim/items/lockseeds#forbidden_ringo_lockseed)禁断のリンゴロックシード$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "アーマードライダーバロン",
+			"text": "登場作品:$(li)仮面ライダー鎧武外伝 仮面ライダーバロン (2015年Vシネマ発売)$(br2)$(l:gaim/devices/sengoku_driver#sengoku_driver_baron)戦極ドライバー(バロン)$(/l)を装備することで変身可能。$(br2)このフォームはすべての戦極ドライバー使用者が変身できます。$(br2)ステータス効果:$(li)移動速度上昇 III$(li)再生能力 II$(li)採掘速度上昇 II$(li)満腹度回復$(li)攻撃力上昇 IV"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "ichigo",
+			"entity": "minecraft:armor_stand{Invisible:1b,ArmorItems:[{id:\"kamenridercraft:sengoku_driver_baron\",components:{custom_data:{slot_tex1:\"kamenridercraft:ichigo_lockseed\",slot_tex2:\"kamenridercraft:basic_baron_core\"}},Count:1b},{id:\"kamenridercraft:gaimlegs\",Count:1b},{id:\"kamenridercraft:gaimtroso\",Count:1b},{id:\"kamenridercraft:gaimhead\",Count:1b}]}",
+			"name": "イチゴアームズ",
+			"text": "$(l:gaim/items/lockseeds#ichigo_lockseed)イチゴロックシード$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "アーマードライダーバロン",
+			"text": "登場作品:$(li)仮面ライダー鎧武 フレッシュオレンジアームズ誕生！～君もつかめ！フレッシュの力～ (2014年OV発売)$(br2)$(l:gaim/devices/sengoku_driver#sengoku_driver_baron)戦極ドライバー(バロン)$(/l)を装備することで変身可能。$(br2)このフォームはすべての戦極ドライバー使用者が変身できます。$(br2)ステータス効果:$(li)移動速度上昇$(li)満腹度回復$(li)跳躍力上昇"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "melon",
+			"entity": "minecraft:armor_stand{Invisible:1b,ArmorItems:[{id:\"kamenridercraft:sengoku_driver_baron\",components:{custom_data:{slot_tex1:\"kamenridercraft:melon_lockseed\",slot_tex2:\"kamenridercraft:basic_baron_core\"}},Count:1b},{id:\"kamenridercraft:gaimlegs\",Count:1b},{id:\"kamenridercraft:gaimtroso\",Count:1b},{id:\"kamenridercraft:gaimhead\",Count:1b}]}",
+			"name": "メロンアームズ",
+			"text": "$(l:gaim/items/lockseeds#melon_lockseed)メロンロックシード$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "アーマードライダーバロン",
+			"text": "登場作品:$(li)仮面ライダー鎧武 フレッシュオレンジアームズ誕生！～君もつかめ！フレッシュの力～ (2014年OV発売)$(br2)$(l:gaim/devices/sengoku_driver#sengoku_driver_baron)戦極ドライバー(バロン)$(/l)を装備することで変身可能。$(br2)このフォームはすべての戦極ドライバー使用者が変身できます。$(br2)ステータス効果:$(li)移動速度上昇$(li)耐性$(li)満腹度回復"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "kiwi",
+			"entity": "minecraft:armor_stand{Invisible:1b,ArmorItems:[{id:\"kamenridercraft:sengoku_driver_baron\",components:{custom_data:{slot_tex1:\"kamenridercraft:kiwi_lockseed\",slot_tex2:\"kamenridercraft:basic_baron_core\"}},Count:1b},{id:\"kamenridercraft:gaimlegs\",Count:1b},{id:\"kamenridercraft:gaimtroso\",Count:1b},{id:\"kamenridercraft:gaimhead\",Count:1b}]}",
+			"name": "キウイアームズ",
+			"text": "$(l:gaim/items/lockseeds#kiwi_lockseed)キウイロックシード$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "アーマードライダーバロン",
+			"text": "登場作品:$(li)仮面ライダー鎧武 フレッシュオレンジアームズ誕生！～君もつかめ！フレッシュの力～ (2014年OV発売)$(br2)$(l:gaim/devices/sengoku_driver#sengoku_driver_baron)戦極ドライバー(バロン)$(/l)を装備することで変身可能。$(br2)このフォームはすべての戦極ドライバー使用者が変身できます。$(br2)ステータス効果:$(li)採掘速度上昇 II$(li)満腹度回復$(li)攻撃力上昇"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "lemon_energy",
+			"entity": "minecraft:armor_stand{Invisible:1b,ArmorItems:[{id:\"kamenridercraft:genesis_driver_baron_shin\",components:{custom_data:{slot_tex1:\"kamenridercraft:lemon_energy_lockseed\",slot_tex2:\"kamenridercraft:genesis_core\"}},Count:1b},{id:\"kamenridercraft:gaimlegs\",Count:1b},{id:\"kamenridercraft:gaimtroso\",Count:1b},{id:\"kamenridercraft:gaimhead\",Count:1b}]}",
+			"name": "レモンエナジーアームズ",
+			"text": "$(l:gaim/items/energy_lockseeds#lemon_energy_lockseed)レモンエナジーロックシード$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "アーマードライダーバロン",
+			"text": "登場作品:$(li)仮面ライダー鎧武 (2013年TV放送)$(br2)$(l:gaim/devices/genesis_driver#genesis_driver_baron_shin)ゲネシスドライバー(バロン)$(/l)を装備することで変身可能。$(br2)このフォームはすべてのゲネシスドライバー使用者が変身できます。$(br2)ステータス効果:$(li)採掘速度上昇 II$(li)満腹度回復$(li)攻撃力上昇 II"
+		},
+      {
+        "type": "patchouli:entity",
+        "anchor": "lord_baron",
+        "entity": "minecraft:armor_stand{Invisible:1b,ArmorItems:[{id:\"kamenridercraft:sengoku_driver_baron\",components:{custom_data:{slot_tex1:\"kamenridercraft:lord_baron\",slot_tex2:\"kamenridercraft:basic_baron_core\"}},Count:1b},{id:\"kamenridercraft:gaimlegs\",Count:1b},{id:\"kamenridercraft:gaimtroso\",Count:1b},{id:\"kamenridercraft:gaimhead\",Count:1b}]}",
+        "name": "ロード・バロン",
+        "text": "$(l:gaim/arsenal/guronbaryamu)グロンバリャム$(/l)を所持している状態で$(l:misc/items/foods#helheim_fruit)ヘルヘイムの果実$(/l)を食べることで変身可能。"
+      },
+      {
+        "type": "patchouli:text",
+        "title": "アーマードライダーバロン",
+        "text": "登場作品:$(li)仮面ライダー鎧武 (2013年TV放送)$(br2)$(l:gaim/devices/sengoku_driver#sengoku_driver_baron)戦極ドライバー(バロン)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 IV$(li)アンチ毒$(li)耐性 IV$(li)水中呼吸$(li)暗視$(li)再生能力 III$(li)採掘速度上昇 IV$(li)満腹度回復$(li)攻撃力上昇 III"
+      },
+		{
+			"type": "patchouli:entity",
+			"anchor": "den_o",
+			"entity": "minecraft:armor_stand{Invisible:1b,ArmorItems:[{id:\"kamenridercraft:sengoku_driver_baron\",components:{custom_data:{slot_tex1:\"kamenridercraft:den_o_lockseed\",slot_tex2:\"kamenridercraft:basic_baron_core\"}},Count:1b},{id:\"kamenridercraft:gaimlegs\",Count:1b},{id:\"kamenridercraft:gaimtroso\",Count:1b},{id:\"kamenridercraft:gaimhead\",Count:1b}]}",
+			"name": "電王アームズ",
+			"text": "$(l:gaim/items/lockseeds#den_o_lockseed)電王ロックシード$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "アーマードライダーバロン",
+			"text": "登場作品:$(li)仮面ライダーバトル ガンバライジング (2013年アーケード初登場)$(br2)$(l:gaim/devices/sengoku_driver#sengoku_driver_baron)戦極ドライバー(バロン)$(/l)を装備することで変身可能。$(br2)このフォームはすべてのアーマードライダーが変身できます。$(br2)ステータス効果:$(li)採掘速度上昇$(li)満腹度回復$(li)攻撃力上昇 II"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "ooo",
+			"entity": "minecraft:armor_stand{Invisible:1b,ArmorItems:[{id:\"kamenridercraft:sengoku_driver_baron\",components:{custom_data:{slot_tex1:\"kamenridercraft:ooo_lockseed\",slot_tex2:\"kamenridercraft:basic_baron_core\"}},Count:1b},{id:\"kamenridercraft:gaimlegs\",Count:1b},{id:\"kamenridercraft:gaimtroso\",Count:1b},{id:\"kamenridercraft:gaimhead\",Count:1b}]}",
+			"name": "オーズアームズ",
+			"text": "$(l:gaim/items/lockseeds#ooo_lockseed)オーズロックシード$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "アーマードライダーバロン",
+			"text": "登場作品:$(li)仮面ライダー×仮面ライダー 鎧武&ウィザード 天下分け目の戦国MOVIE大合戦 (2013年劇場公開)$(br2)$(l:gaim/devices/sengoku_driver#sengoku_driver_baron)戦極ドライバー(バロン)$(/l)を装備することで変身可能。$(br2)このフォームはすべてのアーマードライダーが変身できます。$(br2)ステータス効果:$(li)暗視 II$(li)採掘速度上昇 II$(li)満腹度回復$(li)跳躍力上昇 III"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "wizard",
+			"entity": "minecraft:armor_stand{Invisible:1b,ArmorItems:[{id:\"kamenridercraft:sengoku_driver_baron\",components:{custom_data:{slot_tex1:\"kamenridercraft:wizard_lockseed\",slot_tex2:\"kamenridercraft:basic_baron_core\"}},Count:1b},{id:\"kamenridercraft:gaimlegs\",Count:1b},{id:\"kamenridercraft:gaimtroso\",Count:1b},{id:\"kamenridercraft:gaimhead\",Count:1b}]}",
+			"name": "ウィザードアームズ",
+			"text": "$(l:gaim/items/lockseeds#wizard_lockseed)ウィザードロックシード$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "アーマードライダーバロン",
+			"text": "登場作品:$(li)仮面ライダーバトル ガンバライジング (2013年アーケード初登場)$(br2)$(l:gaim/devices/sengoku_driver#sengoku_driver_baron)戦極ドライバー(バロン)$(/l)を装備することで変身可能。$(br2)このフォームはすべてのアーマードライダーが変身できます。$(br2)ステータス効果:$(li)移動速度上昇$(li)満腹度回復$(li)火炎耐性"
+		}
+	]
+}

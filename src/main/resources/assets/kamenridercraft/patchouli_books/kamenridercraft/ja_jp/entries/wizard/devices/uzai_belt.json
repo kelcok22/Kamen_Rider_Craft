@@ -1,0 +1,18 @@
+{
+	"name": "ウザーイベルト",
+	"icon": "kamenridercraft:uzai_belt",
+	"category": "kamenridercraft:wizard/devices",
+	"sortnum": 6,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダーウィザード キャラクターショー$(br2)$(l:wizard/devices/armor)ウィザード装備一式$(/l)と共に装備すると$(l:wizard/riders/uzai)仮面ライダーウザーイ$(/l)に変身できます。"
+		},
+        {
+          "type": "patchouli:spotlight",
+          "link_recipe": true,
+          "item": "kamenridercraft:uzai_belt",
+          "text": "サバイバルでの入手は現時点で不可能です。"
+		}
+	]
+}

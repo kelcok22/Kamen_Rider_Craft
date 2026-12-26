@@ -1,0 +1,36 @@
+{
+	"name": "仮面ライダーJ",
+	"icon": "kamenridercraft:j_spirit",
+	"category": "kamenridercraft:j/riders",
+	"sortnum": 0,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"anchor": "j",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:j_spirit\",components:{custom_data:{slot_tex1:\"kamenridercraft:j_stone\"}},Count:1b},{id:\"kamenridercraft:jlegs\",Count:1b},{id:\"kamenridercraft:jtroso\",Count:1b},{id:\"kamenridercraft:jhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": " ",
+			"text": "$(l:j/items/j_stone)Jの石$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーJ",
+			"text": "登場作品:$(li)仮面ライダーJ (1994年劇場公開)$(br2)$(l:j/devices/j_spirit)Jスピリット$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)パンチ II$(li)採掘速度上昇$(li)跳躍力上昇 II$(li)攻撃力上昇 V (素手状態のみ)$(li)攻撃力上昇 II (武器装備時)"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "jumbo_formation",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:j_spirit\",components:{custom_data:{slot_tex1:\"kamenridercraft:j_stone_jumbo_formation\"}},Count:1b},{id:\"kamenridercraft:jlegs\",Count:1b},{id:\"kamenridercraft:jtroso\",Count:1b},{id:\"kamenridercraft:jhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ジャンボフォーメーション",
+			"text": "$(l:j/items/j_stone)Jの石$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーJ",
+			"text": "登場作品:$(li)仮面ライダーJ (1994年劇場公開)$(br2)$(l:j/devices/j_spirit)Jスピリット$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)パンチ II$(li)採掘速度上昇$(li)跳躍力上昇 II$(li)攻撃力上昇 V (素手状態のみ)$(li)攻撃力上昇 II (武器装備時)$(li)ジャイアント III"
+		}
+	]
+}

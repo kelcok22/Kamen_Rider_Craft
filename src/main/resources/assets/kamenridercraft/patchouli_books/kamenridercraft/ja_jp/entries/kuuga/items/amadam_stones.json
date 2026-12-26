@@ -1,0 +1,211 @@
+{
+	"name": "霊石アマダム",
+	"icon": "kamenridercraft:kuuga_mighty",
+	"category": "kamenridercraft:kuuga/items",
+	"sortnum": 1,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"anchor": "kuuga_mighty",
+			"text": "登場作品:$(li)仮面ライダークウガ (2000年TV放送)$(br2)$(l:kuuga/devices/arcle)アークル$(/l)の作成と、$(br2)$(l:kuuga/arsenal/rising_beat_armor)ライジングビートアーマー$(/l)の作成に使用されます。$(br2)$(l:kuuga/devices/arcle)アークル$(/l)装備時に使用すると$(l:kuuga/riders/kuuga#mighty)マイティーフォーム$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:kuuga_mighty",
+			"text": "$(l:kuuga/structures/kuuga_ruin)九郎ヶ岳遺跡$(/l)内部に生成される怪しげな砂利から入手できます。$(br2)ドロップするmob、ブロック:$(li)$(l:kuuga/mobs/zu_gumun_ba)ズ・グムン・バ$(/l)$(li)$(l:misc/blocks/stone_kuuga)クウガ鉱石$(/l)$(li)$(l:misc/blocks/deepslate_stone_kuuga)深層クウガ鉱石$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "kuuga_dragon",
+			"title": "クウガドラゴンアマダム",
+			"text": "登場作品:$(li)仮面ライダークウガ (2000年TV放送)$(br2)$(l:kuuga/devices/arcle)アークル$(/l)装備時に使用すると$(l:kuuga/riders/kuuga#dragon)ドラゴンフォーム$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:kuuga_dragon",
+			"title": " ",
+			"text": "$(l:kuuga/structures/kuuga_ruin)九郎ヶ岳遺跡$(/l)内部に生成される怪しげな砂利から入手できます。$(br2)ドロップするmob、ブロック:$(li)$(l:kuuga/mobs/zu_gumun_ba)ズ・グムン・バ$(/l)$(li)$(l:misc/blocks/stone_kuuga)クウガ鉱石$(/l)$(li)$(l:misc/blocks/deepslate_stone_kuuga)深層クウガ鉱石$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "kuuga_pegasus",
+			"title": "クウガペガサスアマダム",
+			"text": "登場作品:$(li)仮面ライダークウガ (2000年TV放送)$(br2)$(l:kuuga/devices/arcle)アークル$(/l)装備時に使用すると$(l:kuuga/riders/kuuga#pegasus)ペガサスフォーム$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:kuuga_pegasus",
+			"title": " ",
+			"text": "$(l:kuuga/structures/kuuga_ruin)九郎ヶ岳遺跡$(/l)内部に生成される怪しげな砂利から入手できます。$(br2)ドロップするmob、ブロック:$(li)$(l:kuuga/mobs/zu_gumun_ba)ズ・グムン・バ$(/l)$(li)$(l:misc/blocks/stone_kuuga)クウガ鉱石$(/l)$(li)$(l:misc/blocks/deepslate_stone_kuuga)深層クウガ鉱石$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "kuuga_titan",
+			"title": "クウガタイタンアマダム",
+			"text": "登場作品:$(li)仮面ライダークウガ (2000年TV放送)$(br2)$(l:kuuga/devices/arcle)アークル$(/l)装備時に使用すると$(l:kuuga/riders/kuuga#titan)タイタンフォーム$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:kuuga_titan",
+			"title": " ",
+			"text": "$(l:kuuga/structures/kuuga_ruin)九郎ヶ岳遺跡$(/l)内部に生成される怪しげな砂利から入手できます。$(br2)ドロップするmob、ブロック:$(li)$(l:kuuga/mobs/zu_gumun_ba)ズ・グムン・バ$(/l)$(li)$(l:misc/blocks/stone_kuuga)クウガ鉱石$(/l)$(li)$(l:misc/blocks/deepslate_stone_kuuga)深層クウガ鉱石$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "kuuga_rising_mighty",
+			"title": "クウガライジングマイティーアマダム",
+			"text": "登場作品:$(li)仮面ライダークウガ (2000年TV放送)$(br2)$(l:kuuga/devices/arcle)アークル$(/l)装備時に使用すると$(l:kuuga/riders/kuuga#rising_mighty)ライジングマイティーフォーム$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:kuuga/kuuga_rising_mighty",
+          "text": "ドロップするmob:$(li)$(l:kuuga/mobs/n_daguva_zeba)ン・ダグバ・ゼバ$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "kuuga_rising_dragon",
+			"title": "クウガライジングドラゴンアマダム",
+			"text": "登場作品:$(li)仮面ライダークウガ (2000年TV放送)$(br2)$(l:kuuga/devices/arcle)アークル$(/l)装備時に使用すると$(l:kuuga/riders/kuuga#rising_dragon)ライジングドラゴンフォーム$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:kuuga/kuuga_rising_dragon",
+          "text": "ドロップするmob:$(li)$(l:kuuga/mobs/n_daguva_zeba)ン・ダグバ・ゼバ$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "kuuga_rising_pegasus",
+			"title": "クウガライジングペガサスアマダム",
+			"text": "登場作品:$(li)仮面ライダークウガ (2000年TV放送)$(br2)$(l:kuuga/devices/arcle)アークル$(/l)装備時に使用すると$(l:kuuga/riders/kuuga#rising_pegasus)ライジングペガサスフォーム$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:kuuga/kuuga_rising_pegasus",
+          "text": "ドロップするmob:$(li)$(l:kuuga/mobs/n_daguva_zeba)ン・ダグバ・ゼバ$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "kuuga_rising_titan",
+			"title": "クウガライジングタイタンアマダム",
+			"text": "登場作品:$(li)仮面ライダークウガ (2000年TV放送)$(br2)$(l:kuuga/devices/arcle)アークル$(/l)装備時に使用すると$(l:kuuga/riders/kuuga#rising_titan)ライジングタイタンフォーム$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:kuuga/kuuga_rising_titan",
+          "text": "ドロップするmob:$(li)$(l:kuuga/mobs/n_daguva_zeba)ン・ダグバ・ゼバ$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "kuuga_amazing_mighty",
+			"title": "クウガアメイジングマイティーアマダム",
+			"text": "登場作品:$(li)仮面ライダークウガ (2000年TV放送)$(br2)$(l:kuuga/devices/arcle)アークル$(/l)装備時に使用すると$(l:kuuga/riders/kuuga#amazing_mighty)アメイジングマイティーフォーム$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:kuuga/kuuga_amazing_mighty"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "kuuga_ultimate",
+			"title": "クウガアルティメットアマダム",
+			"text": "登場作品:$(li)仮面ライダークウガ (2000年TV放送)$(br2)$(l:kuuga/devices/arcle)アークル$(/l)装備時に使用すると$(l:kuuga/riders/kuuga#ultimate)アルティメットフォーム$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:kuuga/kuuga_ultimate"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "kuuga_ultimate_black_eyes",
+			"title": "クウガアルティメットアマダム (ダークアイズVer.)",
+			"text": "登場作品:$(li)仮面ライダークウガ (2000年TV放送)$(br2)$(l:kuuga/devices/arcle)アークル$(/l)装備時に使用すると$(l:kuuga/riders/kuuga#ultimate_dark_eye)アルティメットフォーム(ダークアイズVer.)$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:kuuga/kuuga_ultimate_black_eyes"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "kuuga_rising_ultimate",
+			"title": "クウガライジングアルティメットアマダム",
+			"text": "登場作品:$(li)劇場版仮面ライダーディケイド オールライダー対大ショッカー (2009年劇場公開)$(li)仮面ライダーウィザード (2012年TV放送)$(br2)$(l:kuuga/devices/arcle)アークル$(/l)装備時に使用すると$(l:kuuga/riders/kuuga#rising_ultimate)ライジングアルティメットフォーム$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:kuuga/kuuga_rising_ultimate"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "kuuga_rising_ultimate_black_eyes",
+			"title": "クウガライジングアルティメットアマダム (ダークアイズVer.)",
+			"text": "登場作品:$(li)劇場版仮面ライダーディケイド オールライダー対大ショッカー (2009年劇場公開)$(br2)$(l:kuuga/devices/arcle)アークル$(/l)装備時に使用すると$(l:kuuga/riders/kuuga#rising_ultimate_dark_eye)ライジングアルティメットフォーム(ダークアイズVer.)$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:kuuga/kuuga_rising_ultimate_black_eyes"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "kuuga_super_rising_ultimate",
+			"title": "クウガスーパーライジングアルティメットアマダム",
+			"text": "登場作品:$(li)MASKED RIDER DECADE EDITION -オーズの世界- (2015年小説刊行)$(br2)$(l:kuuga/devices/arcle)アークル$(/l)装備時に使用すると$(l:kuuga/riders/kuuga#super_rising_ultimate)スーパーライジングアルティメットフォーム$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:kuuga/kuuga_super_rising_ultimate"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "kuuga_black_rising_mighty",
+			"title": "クウガブラックライジングマイティーアマダム",
+			"text": "登場作品:$(li)てれびくん (2001年1月号掲載)$(br2)$(l:kuuga/devices/arcle)アークル$(/l)装備時に使用すると$(l:kuuga/riders/kuuga#black_rising_mighty)ライジングマイティーフォーム(ブラックバージョン)$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:kuuga_black_rising_mighty",
+			"title": " ",
+          "text": "ドロップするmob:$(li)$(l:kuuga/mobs/n_daguva_zeba)ン・ダグバ・ゼバ$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "kuuga_touma",
+			"title": "クウガマイティーアマダム (-TOUMA-)",
+			"text": "登場作品:$(li)HEROES VINYL ART 仮面ライダークウガ-TOUMA- (2025年玩具収録)$(br2)$(l:kuuga/devices/arcle)アークル$(/l)装備時に使用すると$(l:kuuga/riders/kuuga#touma)マイティーフォーム(-TOUMA- Ver.)$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:kuuga_touma",
+			"title": " ",
+			"text": "サバイバルでの入手は現時点で不可能です。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "n_daguva_zeba_ultimate",
+			"title": "ン・ダグバ・ゼバのアマダム",
+			"text": "登場作品:$(li)仮面ライダークウガ (2000年TV放送)$(br2)$(l:kuuga/devices/n_daguva_zeba_belt)ゲドルード$(/l)の作成に使用されます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:n_daguva_zeba_ultimate",
+			"title": " ",
+          "text": "ドロップするmob:$(li)$(l:kuuga/mobs/n_daguva_zeba)ン・ダグバ・ゼバ$(/l)"
+		}
+	]
+}

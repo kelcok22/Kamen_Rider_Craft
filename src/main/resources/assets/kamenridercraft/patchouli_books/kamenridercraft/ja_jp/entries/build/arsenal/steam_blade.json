@@ -1,0 +1,17 @@
+{
+	"name": "スチームブレード",
+	"icon": "kamenridercraft:steam_blade",
+	"category": "kamenridercraft:build/arsenal",
+	"sortnum": 11,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダービルド (2017年TV放送)$(br2)$(l:build/riders/blood_stalk)ブラッドスターク$(/l)と$(l:build/riders/night_rogue)ナイトローグ$(/l)と$(l:build/riders/evol)仮面ライダーエボル$(/l)の使用する武器として登場しました。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:build/steam_blade",
+          "text": "ドロップするmob:$(li)$(l:build/mobs/night_rogue)ナイトローグ$(/l)$(li)$(l:build/mobs/remocon_bros)リモコンブロス$(/l)$(li)$(l:build/mobs/mad_rogue)仮面ライダーマッドローグ$(/l)"
+		}
+	]
+}

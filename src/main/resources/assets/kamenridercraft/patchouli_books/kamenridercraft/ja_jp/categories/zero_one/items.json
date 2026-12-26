@@ -1,0 +1,7 @@
+{
+	"parent": "kamenridercraft:zero_one/main",
+    "name": "アイテム",
+    "description": "武器や装備、道具やマシン以外の仮面ライダーゼロワンに関連するアイテム一覧です。",
+    "icon": "kamenridercraft:rising_hopper_progrisekey",
+    "sortnum": 2
+}

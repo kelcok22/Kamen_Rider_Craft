@@ -1,0 +1,16 @@
+{
+	"name": "レジェンドライバー",
+	"icon": "kamenridercraft:legendriver",
+	"category": "kamenridercraft:gotchard/devices",
+	"sortnum": 7,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダーガッチャードVS仮面ライダーレジェンド (2023年配信開始)$(br2)$(l:gotchard/devices/armor)ガッチャード装備一式$(/l)と共に装備すると$(l:gotchard/riders/legend)仮面ライダーレジェンド$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:gotchard/legendriver"
+		}
+	]
+}

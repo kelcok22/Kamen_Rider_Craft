@@ -1,0 +1,16 @@
+{
+	"name": "量産型マッハドライバー",
+	"icon": "kamenridercraft:metro_pd_driver_honoh",
+	"category": "kamenridercraft:drive/devices",
+	"sortnum": 6,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダードライブ (2014年TV放送)$(br2)$(l:drive/devices/armor)ドライブ装備一式$(/l)と共に装備すると$(l:drive/riders/mach_production_model)量産型仮面ライダーマッハ$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:drive/metro_pd_driver_honoh"
+		}
+	]
+}

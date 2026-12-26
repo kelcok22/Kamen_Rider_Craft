@@ -1,0 +1,7 @@
+{
+	"parent": "kamenridercraft:black_rx/main",
+    "name": "ライダー",
+    "description": "仮面ライダーBLACK RXに関連するプレイヤーが変身可能なライダーと擬似ライダー一覧です。",
+    "icon": "kamenridercraft:rxhead",
+    "sortnum": 0
+}

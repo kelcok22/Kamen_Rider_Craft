@@ -1,0 +1,19 @@
+{
+	"name": "グローイングアマダム",
+	"icon": "kamenridercraft:kuuga_growing",
+	"category": "kamenridercraft:kuuga/items",
+	"sortnum": 0,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダークウガ (2000年TV放送)$(br2)仮面ライダークウガに関連するほとんどの武器と装備の作成、修理に使われます。$(br2)$(l:kuuga/devices/arcle)アークル$(/l)装備時に使用すると$(l:kuuga/riders/kuuga#growing)グローイングフォーム$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:kuuga_growing",
+			"title": " ",
+			"text": "$(l:kuuga/structures/kuuga_ruin)九郎ヶ岳遺跡$(/l)内部に生成される怪しげな砂利から入手できます。$(br2)ドロップするmob、ブロック:$(li)$(l:kuuga/mobs/zu_gumun_ba)ズ・グムン・バ$(/l)$(li)$(l:kuuga/mobs/n_daguva_zeba)ン・ダグバ・ゼバ$(/l)$(li)$(l:misc/blocks/stone_kuuga)クウガ鉱石$(/l)$(li)$(l:misc/blocks/deepslate_stone_kuuga)深層クウガ鉱石$(/l)"
+		}
+	]
+}

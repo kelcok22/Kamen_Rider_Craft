@@ -1,0 +1,17 @@
+{
+	"name": "ギーガー",
+	"icon": "kamenridercraft:zero_one_logo",
+	"category": "kamenridercraft:zero_one/mobs",
+	"sortnum": 5,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"entity": "kamenridercraft:giger",
+			"text": "登場作品:$(li)仮面ライダーゼロワン (2019年TV放送)$(br)体力: 60"
+		},
+		{
+			"type": "patchouli:text",
+			"text": "$(l:zero_one/mobs/trilobite_magia)トリロバイトマギア$(/l)を撃破した際に3.3％の確率で出現します。$(br2)ドロップ品$(li)0-2 $(l:zero_one/items/blank_progrisekey)ブランクプログライズキー$(/l)$(li)1 $(l:zero_one/items/zetsumerisekeys#mammoth_zetsumerisekey)マンモスプログライズキー$(/l) (50%)$(li)1 $(l:zero_one/items/progrisekeys#breaking_mammoth_progrisekey)ブレイキングマンモスプログライズキー$(/l) (50%)"
+		}
+	]
+}

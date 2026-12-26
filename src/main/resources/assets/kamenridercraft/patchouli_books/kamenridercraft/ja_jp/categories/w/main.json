@@ -1,0 +1,7 @@
+{
+    "parent": "kamenridercraft:main/heisei",
+    "name": "仮面ライダーW",
+    "description": "仮面ライダーWに関連するカテゴリー一覧です。",
+    "icon": "kamenridercraft:w_logo",
+    "sortnum": 25
+}

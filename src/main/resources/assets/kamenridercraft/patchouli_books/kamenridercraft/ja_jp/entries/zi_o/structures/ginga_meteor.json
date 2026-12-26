@@ -1,0 +1,21 @@
+{
+	"name": "ギンガの隕石",
+	"icon": "kamenridercraft:zi_o_logo",
+	"category": "kamenridercraft:zi_o/structures",
+	"sortnum": 0,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"title": "ギンガの隕石",
+			"text": "登場作品:$(li)仮面ライダージオウ (2018年TV放送)$(br2)出現場所:桜の林、凍った山頂、林、尖った山頂、草地、雪の斜面、石だらけの山頂$(br2)内部に$(l:misc/blocks/boss_blocks#ginga_boss_block)仮面ライダーギンガボスブロック$(/l)が生成されます。"
+		},
+		{
+			"type": "patchouli:image",
+			"border": true,
+			"images": [
+				"kamenridercraft:patchouli_books/kamenridercraft/images/ginga_meteor.png"
+			],
+			"title": " "
+		}
+	]
+}

@@ -1,0 +1,7 @@
+{
+	"parent": "kamenridercraft:kuuga/main",
+    "name": "アイテム",
+    "description": "武器や装備、道具以外の仮面ライダークウガに関連するアイテム一覧です。",
+    "icon": "kamenridercraft:kuuga_mighty",
+    "sortnum": 2
+}

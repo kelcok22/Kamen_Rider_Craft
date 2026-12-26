@@ -1,0 +1,498 @@
+{
+  "name": "仮面ライダードライブ",
+  "icon": "kamenridercraft:drivedriver",
+  "category": "kamenridercraft:drive/riders",
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "patchouli:entity",
+      "anchor": "speed",
+      "entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:drivedriver\",components:{custom_data:{slot_tex1:\"kamenridercraft:speedshift\"}},Count:1b},{id:\"kamenridercraft:drive_legs\",Count:1b},{id:\"kamenridercraft:drive_troso\",Count:1b},{id:\"kamenridercraft:drive_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+      "name": "タイプスピード",
+      "text": "$(l:drive/items/shift_cars#speedshift)シフトスピード$(/l)を使用することで変身可能。"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "仮面ライダードライブ",
+      "text": "登場作品:$(li)仮面ライダードライブ (2014年TV放送)$(br2)$(l:drive/devices/drive_driver#drivedriver)ドライブドライバー(ドライブ)$(/l)を装備することで変身可能。$(br2)タイプのステータス効果:$(li)移動速度上昇$(li)跳躍力上昇 II"
+    },
+    {
+      "type": "patchouli:entity",
+      "anchor": "max_flare",
+      "entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:drivedriver\",components:{custom_data:{slot_tex1:\"kamenridercraft:speedshift\",slot_tex2:\"kamenridercraft:maxflare\"}},Count:1b},{id:\"kamenridercraft:drive_legs\",Count:1b},{id:\"kamenridercraft:drive_troso\",Count:1b},{id:\"kamenridercraft:drive_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+      "name": "タイプスピードフレア",
+      "text": "$(l:drive/items/shift_cars#maxflare)マックスフレア$(/l)を使用することで変身可能。"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "仮面ライダードライブ",
+      "text": "登場作品:$(li)仮面ライダードライブ (2014年TV放送)$(br2)$(l:drive/devices/drive_driver#drivedriver)ドライブドライバー(ドライブ)$(/l)を装備することで変身可能。$(br2)タイプのステータス効果:$(li)移動速度上昇$(li)跳躍力上昇 II$(br2)タイヤのステータス効果:$(li)火炎耐性"
+    },
+    {
+      "type": "patchouli:entity",
+      "anchor": "funky_spike",
+      "entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:drivedriver\",components:{custom_data:{slot_tex1:\"kamenridercraft:speedshift\",slot_tex2:\"kamenridercraft:funkyspike\"}},Count:1b},{id:\"kamenridercraft:drive_legs\",Count:1b},{id:\"kamenridercraft:drive_troso\",Count:1b},{id:\"kamenridercraft:drive_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+      "name": "タイプスピードスパイク",
+      "text": "$(l:drive/items/shift_cars#funkyspike)ファンキースパイク$(/l)を使用することで変身可能。"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "仮面ライダードライブ",
+      "text": "登場作品:$(li)仮面ライダードライブ (2014年TV放送)$(br2)$(l:drive/devices/drive_driver#drivedriver)ドライブドライバー(ドライブ)$(/l)を装備することで変身可能。$(br2)タイプのステータス効果:$(li)移動速度上昇$(li)跳躍力上昇 II$(br2)タイヤのステータス効果:$(li)移動速度上昇 II"
+    },
+    {
+      "type": "patchouli:entity",
+      "anchor": "midnight_shadow",
+      "entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:drivedriver\",components:{custom_data:{slot_tex1:\"kamenridercraft:speedshift\",slot_tex2:\"kamenridercraft:midnightshadow\"}},Count:1b},{id:\"kamenridercraft:drive_legs\",Count:1b},{id:\"kamenridercraft:drive_troso\",Count:1b},{id:\"kamenridercraft:drive_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+      "name": "タイプスピードシャドウ",
+      "text": "$(l:drive/items/shift_cars#midnightshadow)ミッドナイトシャドウ$(/l)を使用することで変身可能。"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "仮面ライダードライブ",
+      "text": "登場作品:$(li)仮面ライダードライブ (2014年TV放送)$(br2)$(l:drive/devices/drive_driver#drivedriver)ドライブドライバー(ドライブ)$(/l)を装備することで変身可能。$(br2)タイプのステータス効果:$(li)移動速度上昇$(li)跳躍力上昇 II$(br2)タイヤのステータス効果:$(li)キャノン"
+    },
+    {
+      "type": "patchouli:entity",
+      "anchor": "justice_hunter",
+      "entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:drivedriver\",components:{custom_data:{slot_tex1:\"kamenridercraft:speedshift\",slot_tex2:\"kamenridercraft:justice_hunter\"}},Count:1b},{id:\"kamenridercraft:drive_legs\",Count:1b},{id:\"kamenridercraft:drive_troso\",Count:1b},{id:\"kamenridercraft:drive_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+      "name": "タイプスピードハンター",
+      "text": "$(l:drive/items/shift_cars#justice_hunter)ジャスティスハンター$(/l)を使用することで変身可能。"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "仮面ライダードライブ",
+      "text": "登場作品:$(li)仮面ライダードライブ (2014年TV放送)$(br2)$(l:drive/devices/drive_driver#drivedriver)ドライブドライバー(ドライブ)$(/l)を装備することで変身可能。$(br2)タイプのステータス効果:$(li)移動速度上昇$(li)跳躍力上昇 II$(br2)タイヤのステータス効果:$(li)耐性"
+    },
+    {
+      "type": "patchouli:entity",
+      "anchor": "dream_vegas",
+      "entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:drivedriver\",components:{custom_data:{slot_tex1:\"kamenridercraft:speedshift\",slot_tex2:\"kamenridercraft:dream_vegas\"}},Count:1b},{id:\"kamenridercraft:drive_legs\",Count:1b},{id:\"kamenridercraft:drive_troso\",Count:1b},{id:\"kamenridercraft:drive_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+      "name": "タイプスピードベガス",
+      "text": "$(l:drive/items/shift_cars#dream_vegas)ドリームベガス$(/l)を使用することで変身可能。"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "仮面ライダードライブ",
+      "text": "登場作品:$(li)仮面ライダードライブ (2014年TV放送)$(br2)$(l:drive/devices/drive_driver#drivedriver)ドライブドライバー(ドライブ)$(/l)を装備することで変身可能。$(br2)タイプのステータス効果:$(li)移動速度上昇$(li)跳躍力上昇 II$(br2)タイヤのステータス効果:$(li)幸運"
+    },
+    {
+      "type": "patchouli:entity",
+      "anchor": "spin_mixer",
+      "entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:drivedriver\",components:{custom_data:{slot_tex1:\"kamenridercraft:speedshift\",slot_tex2:\"kamenridercraft:spin_mixer\"}},Count:1b},{id:\"kamenridercraft:drive_legs\",Count:1b},{id:\"kamenridercraft:drive_troso\",Count:1b},{id:\"kamenridercraft:drive_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+      "name": "タイプスピードミキサー",
+      "text": "$(l:drive/items/shift_cars#spin_mixer)スピンミキサー$(/l)を使用することで変身可能。"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "仮面ライダードライブ",
+      "text": "登場作品:$(li)仮面ライダードライブ (2014年TV放送)$(br2)$(l:drive/devices/drive_driver#drivedriver)ドライブドライバー(ドライブ)$(/l)を装備することで変身可能。$(br2)タイプのステータス効果:$(li)移動速度上昇$(li)跳躍力上昇 II$(br2)タイヤのステータス効果:$(li)移動速度低下$(li)耐性"
+    },
+    {
+      "type": "patchouli:entity",
+      "anchor": "massive_monster",
+      "entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:drivedriver\",components:{custom_data:{slot_tex1:\"kamenridercraft:speedshift\",slot_tex2:\"kamenridercraft:massive_monster\"}},Count:1b},{id:\"kamenridercraft:drive_legs\",Count:1b},{id:\"kamenridercraft:drive_troso\",Count:1b},{id:\"kamenridercraft:drive_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+      "name": "タイプスピードモンスター",
+      "text": "$(l:drive/items/shift_cars#massive_monster)マッシブモンスター$(/l)を使用することで変身可能。"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "仮面ライダードライブ",
+      "text": "登場作品:$(li)仮面ライダードライブ (2014年TV放送)$(br2)$(l:drive/devices/drive_driver#drivedriver)ドライブドライバー(ドライブ)$(/l)を装備することで変身可能。$(br2)タイプのステータス効果:$(li)移動速度上昇$(li)跳躍力上昇 II$(br2)タイヤのステータス効果:$(li)攻撃力上昇"
+    },
+    {
+      "type": "patchouli:entity",
+      "anchor": "dimension_cab",
+      "entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:drivedriver\",components:{custom_data:{slot_tex1:\"kamenridercraft:speedshift\",slot_tex2:\"kamenridercraft:dimension_cab\"}},Count:1b},{id:\"kamenridercraft:drive_legs\",Count:1b},{id:\"kamenridercraft:drive_troso\",Count:1b},{id:\"kamenridercraft:drive_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+      "name": "タイプスピードキャブ",
+      "text": "$(l:drive/items/shift_cars#dimension_cab)ディメンションキャブ$(/l)を使用することで変身可能。"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "仮面ライダードライブ",
+      "text": "登場作品:$(li)仮面ライダードライブ (2014年TV放送)$(br2)$(l:drive/devices/drive_driver#drivedriver)ドライブドライバー(ドライブ)$(/l)を装備することで変身可能。$(br2)タイプのステータス効果:$(li)移動速度上昇$(li)跳躍力上昇 II$(br2)タイヤのステータス効果:$(li)ウォープ"
+    },
+    {
+      "type": "patchouli:entity",
+      "anchor": "wild",
+      "entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:drivedriver\",components:{custom_data:{slot_tex1:\"kamenridercraft:wildshift\"}},Count:1b},{id:\"kamenridercraft:drive_legs\",Count:1b},{id:\"kamenridercraft:drive_troso\",Count:1b},{id:\"kamenridercraft:drive_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+      "name": "タイプワイルド",
+      "text": "$(l:drive/items/shift_cars#wildshift)シフトワイルド$(/l)を使用することで変身可能。"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "仮面ライダードライブ",
+      "text": "登場作品:$(li)仮面ライダードライブ (2014年TV放送)$(br2)$(l:drive/devices/drive_driver#drivedriver)ドライブドライバー(ドライブ)$(/l)を装備することで変身可能。$(br2)タイプのステータス効果:$(li)移動速度上昇$(li)耐性$(li)攻撃力上昇"
+    },
+    {
+      "type": "patchouli:entity",
+      "anchor": "rumble_dump",
+      "entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:drivedriver\",components:{custom_data:{slot_tex1:\"kamenridercraft:wildshift\",slot_tex2:\"kamenridercraft:rumble_dump\"}},Count:1b},{id:\"kamenridercraft:drive_legs\",Count:1b},{id:\"kamenridercraft:drive_troso\",Count:1b},{id:\"kamenridercraft:drive_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+      "name": "タイプワイルドダンプ",
+      "text": "$(l:drive/items/shift_cars#rumble_dump)ランブルダンプ$(/l)を使用することで変身可能。"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "仮面ライダードライブ",
+      "text": "登場作品:$(li)仮面ライダードライブ (2014年TV放送)$(br2)$(l:drive/devices/drive_driver#drivedriver)ドライブドライバー(ドライブ)$(/l)を装備することで変身可能。$(br2)タイプのステータス効果:$(li)移動速度上昇$(li)耐性$(li)攻撃力上昇$(br2)タイヤのステータス効果:$(li)移動速度低下$(li)攻撃力上昇 II"
+    },
+    {
+      "type": "patchouli:entity",
+      "anchor": "hooking_wrecker",
+      "entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:drivedriver\",components:{custom_data:{slot_tex1:\"kamenridercraft:wildshift\",slot_tex2:\"kamenridercraft:hooking_wrecker\"}},Count:1b},{id:\"kamenridercraft:drive_legs\",Count:1b},{id:\"kamenridercraft:drive_troso\",Count:1b},{id:\"kamenridercraft:drive_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+      "name": "タイプワイルドレッカー",
+      "text": "$(l:drive/items/shift_cars#hooking_wrecker)フッキングレッカー$(/l)を使用することで変身可能。"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "仮面ライダードライブ",
+      "text": "登場作品:$(li)仮面ライダードライブ (2014年TV放送)$(br2)$(l:drive/devices/drive_driver#drivedriver)ドライブドライバー(ドライブ)$(/l)を装備することで変身可能。$(br2)タイプのステータス効果:$(li)移動速度上昇$(li)耐性$(li)攻撃力上昇$(br2)タイヤのステータス効果:$(li)長腕 II"
+    },
+    {
+      "type": "patchouli:entity",
+      "anchor": "mad_doctor",
+      "entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:drivedriver\",components:{custom_data:{slot_tex1:\"kamenridercraft:wildshift\",slot_tex2:\"kamenridercraft:mad_doctor\"}},Count:1b},{id:\"kamenridercraft:drive_legs\",Count:1b},{id:\"kamenridercraft:drive_troso\",Count:1b},{id:\"kamenridercraft:drive_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+      "name": "タイプワイルドドクター",
+      "text": "$(l:drive/items/shift_cars#mad_doctor)マッドドクター$(/l)を使用することで変身可能。"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "仮面ライダードライブ",
+      "text": "登場作品:$(li)仮面ライダードライブ (2014年TV放送)$(br2)$(l:drive/devices/drive_driver#drivedriver)ドライブドライバー(ドライブ)$(/l)を装備することで変身可能。$(br2)タイプのステータス効果:$(li)移動速度上昇$(li)耐性$(li)攻撃力上昇$(br2)タイヤのステータス効果:$(li)再生能力 II"
+    },
+    {
+      "type": "patchouli:entity",
+      "anchor": "technic",
+      "entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:drivedriver\",components:{custom_data:{slot_tex1:\"kamenridercraft:technicshift\"}},Count:1b},{id:\"kamenridercraft:drive_legs\",Count:1b},{id:\"kamenridercraft:drive_troso\",Count:1b},{id:\"kamenridercraft:drive_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+      "name": "タイプテクニック",
+      "text": "$(l:drive/items/shift_cars#technicshift)シフトテクニック$(/l)を使用することで変身可能。"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "仮面ライダードライブ",
+      "text": "登場作品:$(li)仮面ライダードライブ (2014年TV放送)$(br2)$(l:drive/devices/drive_driver#drivedriver)ドライブドライバー(ドライブ)$(/l)を装備することで変身可能。$(br2)タイプのステータス効果:$(li)移動速度上昇$(li)耐性 II$(li)暗視"
+    },
+    {
+      "type": "patchouli:entity",
+      "anchor": "fire_braver",
+      "entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:drivedriver\",components:{custom_data:{slot_tex1:\"kamenridercraft:technicshift\",slot_tex2:\"kamenridercraft:fire_braver\"}},Count:1b},{id:\"kamenridercraft:drive_legs\",Count:1b},{id:\"kamenridercraft:drive_troso\",Count:1b},{id:\"kamenridercraft:drive_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+      "name": "タイプテクニックブレイバー",
+      "text": "$(l:drive/items/shift_cars#fire_braver)ファイヤーブレイバー$(/l)を使用することで変身可能。"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "仮面ライダードライブ",
+      "text": "登場作品:$(li)仮面ライダードライブ (2014年TV放送)$(br2)$(l:drive/devices/drive_driver#drivedriver)ドライブドライバー(ドライブ)$(/l)を装備することで変身可能。$(br2)タイプのステータス効果:$(li)移動速度上昇$(li)耐性 II$(li)暗視$(br2)タイヤのステータス効果:$(li)水中呼吸$(li)火炎耐性"
+    },
+    {
+      "type": "patchouli:entity",
+      "anchor": "rolling_gravity",
+      "entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:drivedriver\",components:{custom_data:{slot_tex1:\"kamenridercraft:technicshift\",slot_tex2:\"kamenridercraft:rolling_gravity\"}},Count:1b},{id:\"kamenridercraft:drive_legs\",Count:1b},{id:\"kamenridercraft:drive_troso\",Count:1b},{id:\"kamenridercraft:drive_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+      "name": "タイプテクニックグラビティ",
+      "text": "$(l:drive/items/shift_cars#rolling_gravity)ローリンググラビティ$(/l)を使用することで変身可能。"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "仮面ライダードライブ",
+      "text": "登場作品:$(li)仮面ライダードライブ (2014年TV放送)$(br2)$(l:drive/devices/drive_driver#drivedriver)ドライブドライバー(ドライブ)$(/l)を装備することで変身可能。$(br2)タイプのステータス効果:$(li)移動速度上昇$(li)耐性 II$(li)暗視$(br2)タイヤのステータス効果:$(li)採掘速度低下 II$(li)移動速度低下 II$(li)攻撃力上昇 IV"
+    },
+    {
+      "type": "patchouli:entity",
+      "anchor": "road_winter",
+      "entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:drivedriver\",components:{custom_data:{slot_tex1:\"kamenridercraft:technicshift\",slot_tex2:\"kamenridercraft:road_winter\"}},Count:1b},{id:\"kamenridercraft:drive_legs\",Count:1b},{id:\"kamenridercraft:drive_troso\",Count:1b},{id:\"kamenridercraft:drive_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+      "name": "タイプテクニックウィンター",
+      "text": "$(l:drive/items/shift_cars#road_winter)ロードウィンター$(/l)を使用することで変身可能。"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "仮面ライダードライブ",
+      "text": "登場作品:$(li)仮面ライダードライブ (2014年TV放送)$(br2)$(l:drive/devices/drive_driver#drivedriver)ドライブドライバー(ドライブ)$(/l)を装備することで変身可能。$(br2)タイプのステータス効果:$(li)移動速度上昇$(li)耐性 II$(li)暗視$(br2)タイヤのステータス効果:$(li)ブリザード"
+    },
+    {
+      "type": "patchouli:entity",
+      "anchor": "dead_heat",
+      "entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:drivedriver\",components:{custom_data:{slot_tex1:\"kamenridercraft:deadheatshift\"}},Count:1b},{id:\"kamenridercraft:drive_legs\",Count:1b},{id:\"kamenridercraft:drive_troso\",Count:1b},{id:\"kamenridercraft:drive_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+      "name": "タイプデッドヒート",
+      "text": "$(l:drive/items/shift_cars#deadheatshift)シフトデッドヒート$(/l)を使用することで変身可能。"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "仮面ライダードライブ",
+      "text": "登場作品:$(li)仮面ライダードライブ (2014年TV放送)$(br2)$(l:drive/devices/drive_driver#drivedriver)ドライブドライバー(ドライブ)$(/l)を装備することで変身可能。$(br2)タイプのステータス効果:$(li)移動速度上昇 III$(li)吐き気 II$(li)跳躍力上昇 III$(li)攻撃力上昇 IV"
+    },
+    {
+      "type": "patchouli:entity",
+      "anchor": "formula",
+      "entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:drivedriver\",components:{custom_data:{slot_tex1:\"kamenridercraft:formulashift\"}},Count:1b},{id:\"kamenridercraft:drive_legs\",Count:1b},{id:\"kamenridercraft:drive_troso\",Count:1b},{id:\"kamenridercraft:drive_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+      "name": "タイプフォーミュラ",
+      "text": "$(l:drive/items/shift_cars#formulashift)シフトフォーミュラ$(/l)を使用することで変身可能。"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "仮面ライダードライブ",
+      "text": "登場作品:$(li)仮面ライダードライブ (2014年TV放送)$(br2)$(l:drive/devices/drive_driver#drivedriver)ドライブドライバー(ドライブ)$(/l)を装備することで変身可能。$(br2)タイプのステータス効果:$(li)移動速度上昇 VI$(li)跳躍力上昇 IV$(li)攻撃力上昇 III"
+    },
+    {
+      "type": "patchouli:entity",
+      "anchor": "mantarn_f01",
+      "entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:drivedriver\",components:{custom_data:{slot_tex1:\"kamenridercraft:formulashift\",slot_tex2:\"kamenridercraft:mantarn_f01\"}},Count:1b},{id:\"kamenridercraft:drive_legs\",Count:1b},{id:\"kamenridercraft:drive_troso\",Count:1b},{id:\"kamenridercraft:drive_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+      "name": "タイプフォーミュラマンターン",
+      "text": "$(l:drive/items/shift_cars#mantarn_f01)マンターンF01$(/l)を使用することで変身可能。"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "仮面ライダードライブ",
+      "text": "登場作品:$(li)仮面ライダードライブ (2014年TV放送)$(br2)$(l:drive/devices/drive_driver#drivedriver)ドライブドライバー(ドライブ)$(/l)を装備することで変身可能。$(br2)タイプのステータス効果:$(li)移動速度上昇 VI$(li)跳躍力上昇 IV$(li)攻撃力上昇 III$(br2)タイヤのステータス効果:$(li)移動速度上昇 XL"
+    },
+    {
+      "type": "patchouli:entity",
+      "anchor": "jacky_f02",
+      "entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:drivedriver\",components:{custom_data:{slot_tex1:\"kamenridercraft:formulashift\",slot_tex2:\"kamenridercraft:jacky_f02\"}},Count:1b},{id:\"kamenridercraft:drive_legs\",Count:1b},{id:\"kamenridercraft:drive_troso\",Count:1b},{id:\"kamenridercraft:drive_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+      "name": "タイプフォーミュラジャッキー",
+      "text": "$(l:drive/items/shift_cars#jacky_f02)ジャッキーF02$(/l)を使用することで変身可能。"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "仮面ライダードライブ",
+      "text": "登場作品:$(li)仮面ライダードライブ (2014年TV放送)$(br2)$(l:drive/devices/drive_driver#drivedriver)ドライブドライバー(ドライブ)$(/l)を装備することで変身可能。$(br2)タイプのステータス効果:$(li)移動速度上昇 VI$(li)跳躍力上昇 IV$(li)攻撃力上昇 III$(br2)タイヤのステータス効果:$(li)耐性 IV"
+    },
+    {
+      "type": "patchouli:entity",
+      "anchor": "sparner_f03",
+      "entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:drivedriver\",components:{custom_data:{slot_tex1:\"kamenridercraft:formulashift\",slot_tex2:\"kamenridercraft:sparner_f03\"}},Count:1b},{id:\"kamenridercraft:drive_legs\",Count:1b},{id:\"kamenridercraft:drive_troso\",Count:1b},{id:\"kamenridercraft:drive_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+      "name": "タイプフォーミュラスパーナ",
+      "text": "$(l:drive/items/shift_cars#sparner_f03)スパーナF03$(/l)を使用することで変身可能。"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "仮面ライダードライブ",
+      "text": "登場作品:$(li)仮面ライダードライブ (2014年TV放送)$(br2)$(l:drive/devices/drive_driver#drivedriver)ドライブドライバー(ドライブ)$(/l)を装備することで変身可能。$(br2)タイプのステータス効果:$(li)移動速度上昇 VI$(li)跳躍力上昇 IV$(li)攻撃力上昇 III$(br2)タイヤのステータス効果:$(li)攻撃力上昇 V"
+    },
+    {
+      "type": "patchouli:entity",
+      "anchor": "tridoron",
+      "entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:drivedriver\",components:{custom_data:{slot_tex1:\"kamenridercraft:tridoronshift\"}},Count:1b},{id:\"kamenridercraft:drive_legs\",Count:1b},{id:\"kamenridercraft:drive_troso\",Count:1b},{id:\"kamenridercraft:drive_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+      "name": "タイプトライドロン",
+      "text": "$(l:drive/items/shift_cars#tridoronshift)シフトライドロン$(/l)を使用することで変身可能。"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "仮面ライダードライブ",
+      "text": "登場作品:$(li)仮面ライダードライブ (2014年TV放送)$(br2)$(l:drive/devices/drive_driver#drivedriver)ドライブドライバー(ドライブ)$(/l)を装備することで変身可能。$(br2)タイプのステータス効果:$(li)移動速度上昇 III$(li)耐性 IV$(li)暗視$(li)跳躍力上昇 IV$(li)攻撃力上昇 V"
+    },
+    {
+      "type": "patchouli:entity",
+      "anchor": "attack_123",
+      "entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:drivedriver\",components:{custom_data:{slot_tex1:\"kamenridercraft:tridoronshift\",slot_tex2:\"kamenridercraft:attack123_tire\"}},Count:1b},{id:\"kamenridercraft:drive_legs\",Count:1b},{id:\"kamenridercraft:drive_troso\",Count:1b},{id:\"kamenridercraft:drive_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+      "name": "タイプトライドロンアタック1.2.3",
+      "text": "$(l:drive/riders/drive#tridoron)タイプトライドロン$(/l)変身後に$(l:drive/items/shift_cars#maxflare)マックスフレア$(/l)、$(l:drive/items/shift_cars#funkyspike)ファンキースパイク$(/l)、$(l:drive/items/shift_cars#midnightshadow)ミッドナイトシャドウ$(/l)を所持している状態で使用することで変身可能。"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "仮面ライダードライブ",
+      "text": "登場作品:$(li)仮面ライダードライブ (2014年TV放送)$(br2)$(l:drive/devices/drive_driver#drivedriver)ドライブドライバー(ドライブ)$(/l)を装備することで変身可能。$(br2)タイプのステータス効果:$(li)移動速度上昇 III$(li)耐性 IV$(li)暗視$(li)跳躍力上昇 IV$(li)攻撃力上昇 V$(br2)タイヤのステータス効果:$(li)移動速度上昇 II$(li)キャノン"
+    },
+    {
+      "type": "patchouli:entity",
+      "anchor": "people_saver",
+      "entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:drivedriver\",components:{custom_data:{slot_tex1:\"kamenridercraft:tridoronshift\",slot_tex2:\"kamenridercraft:people_saver_tire\"}},Count:1b},{id:\"kamenridercraft:drive_legs\",Count:1b},{id:\"kamenridercraft:drive_troso\",Count:1b},{id:\"kamenridercraft:drive_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+      "name": "タイプトライドロンピーポーセイバー",
+      "text": "$(l:drive/riders/drive#tridoron)タイプトライドロン$(/l)変身後に$(l:drive/items/shift_cars#justice_hunter)ジャスティスハンター$(/l)、$(l:drive/items/shift_cars#mad_doctor)マッドドクター$(/l)、$(l:drive/items/shift_cars#fire_braver)ファイヤーブレイバー$(/l)を所持している状態で使用することで変身可能。"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "仮面ライダードライブ",
+      "text": "登場作品:$(li)仮面ライダードライブ (2014年TV放送)$(br2)$(l:drive/devices/drive_driver#drivedriver)ドライブドライバー(ドライブ)$(/l)を装備することで変身可能。$(br2)タイプのステータス効果:$(li)移動速度上昇 III$(li)耐性 IV$(li)暗視$(li)跳躍力上昇 IV$(li)攻撃力上昇 V$(br2)タイヤのステータス効果:$(li)再生能力 V$(li)満腹度回復 V$(li)火炎耐性$(li)暗視$(li)水中呼吸"
+    },
+    {
+      "type": "patchouli:entity",
+      "anchor": "kouji_genbar",
+      "entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:drivedriver\",components:{custom_data:{slot_tex1:\"kamenridercraft:tridoronshift\",slot_tex2:\"kamenridercraft:kouji_genbar_tire\"}},Count:1b},{id:\"kamenridercraft:drive_legs\",Count:1b},{id:\"kamenridercraft:drive_troso\",Count:1b},{id:\"kamenridercraft:drive_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+      "name": "タイプトライドロンコウジゲンバー",
+      "text": "$(l:drive/riders/drive#tridoron)タイプトライドロン$(/l)変身後に$(l:drive/items/shift_cars#rumble_dump)ランブルダンプ$(/l)、$(l:drive/items/shift_cars#spin_mixer)スピンミキサー$(/l)、$(l:drive/items/shift_cars#rolling_gravity)ローリンググラビティ$(/l)を所持している状態で使用することで変身可能。"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "仮面ライダードライブ",
+      "text": "登場作品:$(li)仮面ライダードライブ (2014年TV放送)$(br2)$(l:drive/devices/drive_driver#drivedriver)ドライブドライバー(ドライブ)$(/l)を装備することで変身可能。$(br2)タイプのステータス効果:$(li)移動速度上昇 III$(li)耐性 IV$(li)暗視$(li)跳躍力上昇 IV$(li)攻撃力上昇 V$(br2)タイヤのステータス効果:$(li)攻撃力上昇 VI$(li)移動速度低下 III$(li)採掘速度低下 III$(li)耐性 V"
+    },
+    {
+      "type": "patchouli:entity",
+      "anchor": "all_kakimazerl",
+      "entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:drivedriver\",components:{custom_data:{slot_tex1:\"kamenridercraft:tridoronshift\",slot_tex2:\"kamenridercraft:tridoron_all_tire\"}},Count:1b},{id:\"kamenridercraft:drive_legs\",Count:1b},{id:\"kamenridercraft:drive_troso\",Count:1b},{id:\"kamenridercraft:drive_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+      "name": "タイプトライドロン白く輝く究極のタイヤ",
+      "text": "すべてのタイヤコウカン用シフトカーを所持した状態で$(l:drive/items/shift_cars#tridoronshift)シフトトライドロン$(/l)を使用することで変身可能。"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "仮面ライダードライブ",
+      "text": "登場作品:$(li)仮面ライダードライブ (2014年TV放送)$(br2)$(l:drive/devices/drive_driver#drivedriver)ドライブドライバー(ドライブ)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)キャノン$(li)移動速度上昇 III$(li)耐性 IV$(li)水中呼吸$(li)暗視$(li)再生能力 V$(li)満腹度回復 V$(li)跳躍力上昇 IV$(li)火炎耐性$(li)攻撃力上昇 IX"
+    },
+    {
+      "type": "patchouli:entity",
+      "anchor": "chou_dead_heat",
+      "entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:mach_driver_honoh_drive\",components:{custom_data:{slot_tex1:\"kamenridercraft:tridoron_key\"}},Count:1b},{id:\"kamenridercraft:drive_legs\",Count:1b},{id:\"kamenridercraft:drive_troso\",Count:1b},{id:\"kamenridercraft:drive_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+      "name": "タイプ超デッドヒート",
+      "text": "$(l:drive/items/tridoron_key)トライドロンキー$(/l)を使用することで変身可能。"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "仮面ライダードライブ",
+      "text": "登場作品:$(li)劇場版 仮面ライダードライブ サプライズ・フューチャー (2015年劇場公開)$(br2)$(l:drive/devices/mach_driver_honoh#mach_driver_honoh_drive)マッハドライバー炎(ドライブ)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 III$(li)跳躍力上昇 III$(li)攻撃力上昇 VI"
+    },
+    {
+      "type": "patchouli:entity",
+      "anchor": "dead_heat_mach",
+      "entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:mach_driver_honoh_drive\",components:{custom_data:{slot_tex1:\"kamenridercraft:deadheatshift_drive_mach\"}},Count:1b},{id:\"kamenridercraft:drive_legs\",Count:1b},{id:\"kamenridercraft:drive_troso\",Count:1b},{id:\"kamenridercraft:drive_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+      "name": "タイプデッドヒート",
+      "text": "$(l:drive/items/shift_cars#deadheatshift)シフトデッドヒート$(/l)を使用することで変身可能。"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "仮面ライダードライブ",
+      "text": "登場作品:$(li)仮面ライダー×仮面ライダー ゴースト&ドライブ 超MOVIE大戦ジェネシス (2015年劇場公開)$(br2)$(l:drive/devices/mach_driver_honoh#mach_driver_honoh_drive)マッハドライバー炎(ドライブ)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 III$(li)吐き気 II$(li)跳躍力上昇 III$(li)攻撃力上昇 IV"
+    },
+    {
+      "type": "patchouli:entity",
+      "anchor": "fruits",
+      "entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:drivedriver\",components:{custom_data:{slot_tex1:\"kamenridercraft:fruitsshift\"}},Count:1b},{id:\"kamenridercraft:drive_legs\",Count:1b},{id:\"kamenridercraft:drive_troso\",Count:1b},{id:\"kamenridercraft:drive_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+      "name": "タイプフルーツ",
+      "text": "$(l:drive/items/shift_cars#fruitsshift)シフトフルーツ$(/l)を使用することで変身可能。"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "仮面ライダードライブ",
+      "text": "登場作品:$(li)仮面ライダー×仮面ライダー ドライブ&鎧武 MOVIE大戦フルスロットル (2014年劇場公開)$(br2)$(l:drive/devices/drive_driver#drivedriver)ドライブドライバー(ドライブ)$(/l)を装備することで変身可能。$(br2)タイプのステータス効果:$(li)移動速度上昇 II$(li)跳躍力上昇 II"
+    },
+    {
+      "type": "patchouli:entity",
+      "anchor": "high_speed",
+      "entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:drivedriver\",components:{custom_data:{slot_tex1:\"kamenridercraft:high_speedshift\"}},Count:1b},{id:\"kamenridercraft:drive_legs\",Count:1b},{id:\"kamenridercraft:drive_troso\",Count:1b},{id:\"kamenridercraft:drive_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+      "name": "タイプハイスピード",
+      "text": "$(l:drive/items/shift_cars#high_speedshift)シフトハイスピード$(/l)を使用することで変身可能。"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "仮面ライダードライブ",
+      "text": "登場作品:$(li)仮面ライダードライブ シークレットミッション type HIGH SPEED! ホンモノの力! タイプハイスピード誕生！ (2015年OV発売)$(br2)$(l:drive/devices/drive_driver#drivedriver)ドライブドライバー(ドライブ)$(/l)を装備することで変身可能。$(br2)タイプのステータス効果:$(li)移動速度上昇 II$(li)跳躍力上昇"
+    },
+    {
+      "type": "patchouli:entity",
+      "anchor": "mega_max_flare",
+      "entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:drivedriver\",components:{custom_data:{slot_tex1:\"kamenridercraft:high_speedshift\",slot_tex2:\"kamenridercraft:mega_maxflare\"}},Count:1b},{id:\"kamenridercraft:drive_legs\",Count:1b},{id:\"kamenridercraft:drive_troso\",Count:1b},{id:\"kamenridercraft:drive_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+      "name": "タイプハイスピードフレア",
+      "text": "$(l:drive/items/shift_cars#mega_maxflare)メガマックスフレア$(/l)を使用することで変身可能。"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "仮面ライダードライブ",
+      "text": "登場作品:$(li)仮面ライダードライブ シークレットミッション type HIGH SPEED! ホンモノの力! タイプハイスピード誕生！ (2015年OV発売)$(br2)$(l:drive/devices/drive_driver#drivedriver)ドライブドライバー(ドライブ)$(/l)を装備することで変身可能。$(br2)タイプのステータス効果:$(li)移動速度上昇 II$(li)跳躍力上昇$(br2)タイヤのステータス効果:$(li)火炎耐性"
+    },
+    {
+      "type": "patchouli:entity",
+      "anchor": "special",
+      "entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:drivedriver\",components:{custom_data:{slot_tex1:\"kamenridercraft:specialshift\"}},Count:1b},{id:\"kamenridercraft:drive_legs\",Count:1b},{id:\"kamenridercraft:drive_troso\",Count:1b},{id:\"kamenridercraft:drive_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+      "name": "タイプスペシャル",
+      "text": "$(l:drive/items/shift_cars#specialshift)シフトスペシャル$(/l)を使用することで変身可能。"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "仮面ライダードライブ",
+      "text": "登場作品:$(li)劇場版 仮面ライダードライブ サプライズ・フューチャー (2015年劇場公開)$(br2)$(l:drive/devices/drive_driver#drivedriver)ドライブドライバー(ドライブ)$(/l)を装備することで変身可能。$(br2)タイプのステータス効果:$(li)移動速度上昇 III$(li)跳躍力上昇 III$(li)攻撃力上昇 III"
+    },
+    {
+      "type": "patchouli:entity",
+      "anchor": "zero_drive",
+      "entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:drivedriver\",components:{custom_data:{slot_tex1:\"kamenridercraft:proto_speedshift\"}},Count:1b},{id:\"kamenridercraft:drive_legs\",Count:1b},{id:\"kamenridercraft:drive_troso\",Count:1b},{id:\"kamenridercraft:drive_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+      "name": "タイプスピード",
+      "text": "$(l:drive/items/shift_cars#proto_speedshift)シフトスピードプロトドライブ$(/l)を使用することで変身可能。"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "仮面ライダーゼロドライブ",
+      "text": "登場作品:$(li)仮面ライダー×仮面ライダー ゴースト&ドライブ 超MOVIE大戦ジェネシス (2015年劇場公開)$(br2)$(l:drive/devices/drive_driver#drivedriver)ドライブドライバー(ドライブ)$(/l)を装備することで変身可能。$(br2)タイプのステータス効果:$(li)移動速度上昇$(li)跳躍力上昇 II"
+    },
+    {
+      "type": "patchouli:entity",
+      "anchor": "speed_wild_technic",
+      "entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:drivedriver\",components:{custom_data:{slot_tex1:\"kamenridercraft:speedwildtechnicshift\",slot_tex2:\"kamenridercraft:basic_tire\"}},Count:1b},{id:\"kamenridercraft:drive_legs\",Count:1b},{id:\"kamenridercraft:drive_troso\",Count:1b},{id:\"kamenridercraft:drive_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+      "name": "タイプスピードワイルドテクニック",
+      "text": "$(l:drive/items/shift_cars#speedwildtechnicshift)シフトスピードワイルドテクニック$(/l)を使用することで変身可能。"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "仮面ライダードライブ",
+      "text": "登場作品:$(li)ドライブサーガ 仮面ライダーハート (2016年Vシネマ発売)$(br2)$(l:drive/devices/drive_driver#drivedriver)ドライブドライバー(ドライブ)$(/l)を装備することで変身可能。$(br2)タイプのステータス効果:$(li)移動速度上昇$(li)跳躍力上昇"
+    }
+  ]
+}

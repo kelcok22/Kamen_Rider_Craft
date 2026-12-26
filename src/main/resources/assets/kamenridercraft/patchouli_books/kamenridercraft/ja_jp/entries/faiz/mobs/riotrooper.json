@@ -1,0 +1,17 @@
+{
+	"name": "ライオトルーパー",
+	"icon": "kamenridercraft:faiz_logo",
+	"category": "kamenridercraft:faiz/mobs",
+	"sortnum": 0,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"entity": "kamenridercraft:riotrooper",
+			"text": "登場作品:$(li)仮面ライダー555 (2003年TV放送)$(br)体力: 30"
+		},
+		{
+			"type": "patchouli:text",
+			"text": "出現場所:ソウルサンドの谷$(br2)$(l:misc/items/kuuga_amazing_mighty_artist)S.I.C.ヒーローサーガ$(/l)を持っている状態で攻撃するとライオトルーパーV2に変身します。$(br2)ドロップ品$(li)2-4 $(l:faiz/items/blank_mission_memory)ブランクミッションメモリー$(/l)$(li)1 $(l:faiz/items/mission_memories#faiz_mission_memory)ファイズミッションメモリー$(/l)または$(l:faiz/items/mission_memories#kaixa_mission_memory)カイザミッションメモリー$(/l)または$(l:faiz/items/mission_memories#delta_mission_memory)デルタミッションメモリー$(/l)$(li)1 $(l:faiz/items/mission_memories#faiz_axel_mission_memory)ファイズアクセル$(/l)または$(l:faiz/items/mission_memories#psyga_mission_memory)サイガミッションメモリー$(/l) (20%)$(li)1 $(l:faiz/items/blank_mission_memory)ブランクミッションメモリー$(/l) (80%)$(li)1 $(l:faiz/items/mission_memories#neo_alpa_mission_memory)ネオアルパミッションメモリー$(/l)または$(l:faiz/items/mission_memories#pyron_mission_memory)白龍ミッションメモリー$(/l)または$(l:faiz/items/mission_memories#seeda_mission_memory)シーダミッションメモリー$(/l) (50%ライオトルーパーV2限定)$(li)1 $(l:faiz/items/blank_mission_memory)ブランクミッションメモリー$(/l) (50%ライオトルーパーV2限定)$(br2)撃破時に出現$(li)$(l:faiz/mobs/orga)仮面ライダーオーガ$(/l) (5%)$(li)$(l:faiz/mobs/muez)仮面ライダーミューズ$(/l) (5%)"
+		}
+	]
+}

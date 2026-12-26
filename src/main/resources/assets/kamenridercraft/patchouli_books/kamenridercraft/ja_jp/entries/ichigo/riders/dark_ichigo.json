@@ -1,0 +1,20 @@
+{
+	"name": "闇の1号",
+	"icon": "kamenridercraft:sinister_pachinko_ball",
+	"category": "kamenridercraft:ichigo/riders",
+	"sortnum": 6,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:typhoon_dark_ichigo\",Count:1b},{id:\"kamenridercraft:ichigolegs\",Count:1b},{id:\"kamenridercraft:ichigotroso\",Count:1b},{id:\"kamenridercraft:ichigohead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": " "
+		},
+		{
+			"type": "patchouli:text",
+			"title": "闇の1号",
+			"text": "登場作品:$(li)CRぱちんこ仮面ライダー フルスロットル (2015年導入)$(br2)$(l:ichigo/devices/typhoon#typhoon_dark_ichigo)タイフーン(闇の1号)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 II$(li)跳躍力上昇 III$(li)攻撃力上昇 II"
+		}
+	]
+}

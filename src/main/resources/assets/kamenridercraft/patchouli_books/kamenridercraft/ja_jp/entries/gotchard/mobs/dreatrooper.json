@@ -1,0 +1,17 @@
+{
+	"name": "ドレットルーパー",
+	"icon": "kamenridercraft:gotchard_logo",
+	"category": "kamenridercraft:gotchard/mobs",
+	"sortnum": 6,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"entity": "kamenridercraft:dreatrooper",
+			"text": "登場作品:$(li)仮面ライダーガッチャード (2023年TV放送)$(br)体力: 30"
+		},
+		{
+			"type": "patchouli:text",
+			"text": "出現場所:玄武岩の三角州$(br2)ドロップ品$(li)3-5 $(l:gotchard/items/blank_ride_chemy_card)ブランクカード$(/l) $(li)1 $(l:gotchard/items/replichemy_cards#antrooper_repli_chemy_card)レプリアントルーパー$(/l) $(br2)撃破時に出現$(li)$(l:gotchard/mobs/dreatrooper_commander)ドレットルーパー軍式(コマンダー)$(/l) (5%)$(li)$(l:gotchard/mobs/dorado)仮面ライダードラド$(/l) (5%)"
+		}
+	]
+}

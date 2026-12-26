@@ -1,0 +1,19 @@
+{
+	"name": "ドラグシールド",
+	"icon": "kamenridercraft:drag_shield",
+	"category": "kamenridercraft:ryuki/arsenal",
+	"sortnum": 5,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダー龍騎 (2002年TV放送)$(br2)$(l:ryuki/riders/ryuki#ryuki)仮面ライダー龍騎$(/l)の使用する武器として登場しました。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:drag_shield",
+			"title": " ",
+			"text": "$(l:ryuki/arsenal/guard_vent_cards#drag_shield_vent)ガードベント(龍騎)$(/l)を使用することで入手可能。"
+		}
+	]
+}

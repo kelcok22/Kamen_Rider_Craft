@@ -1,0 +1,19 @@
+{
+	"name": "イマジン砂",
+	"icon": "kamenridercraft:imagin_sand",
+	"category": "kamenridercraft:den_o/items",
+	"sortnum": 0,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダー電王 (2007年TV放送)$(br2)仮面ライダー電王に関連するほとんどの武器と装備の作成、修理に使われます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:imagin_sand",
+			"title": " ",
+			"text": "ドロップするmob、ブロック:$(li)$(l:den_o/mobs/new_mole_imagin)NEWモールイマジン$(/l)$(li)$(l:den_o/mobs/new_mole_imagin_sand)NEWモールイマジン(砂バージョン)$(/l)$(li)$(l:den_o/mobs/momotaros)モモタロス$(/l)$(li)$(l:den_o/mobs/urataros)ウラタロス$(/l)$(li)$(l:den_o/mobs/kintaros)キンタロス$(/l)$(li)$(l:den_o/mobs/ryutaros)リュウタロス$(/l)$(li)$(l:misc/blocks/decor_blocks#imagin_sand_block)イマジン砂ブロック$(/l)"
+		}
+	]
+}

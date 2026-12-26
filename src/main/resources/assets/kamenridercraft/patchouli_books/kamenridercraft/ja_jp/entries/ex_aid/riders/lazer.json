@@ -1,0 +1,176 @@
+{
+	"name": "仮面ライダーレーザー",
+	"icon": "kamenridercraft:gamer_driver_lazer",
+	"category": "kamenridercraft:ex_aid/riders",
+	"sortnum": 3,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"anchor": "bike_1",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:gamer_driver_lazer\",components:{custom_data:{slot_tex1:\"kamenridercraft:bakusou_bike_gashat_lv_1\",slot_tex2:\"kamenridercraft:blank_form\"}},Count:1b},{id:\"kamenridercraft:ex_aidlegs\",Count:1b},{id:\"kamenridercraft:ex_aidtroso\",Count:1b},{id:\"kamenridercraft:ex_aidhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "バイクゲーマーレベル1",
+			"text": "$(l:ex_aid/items/rider_gashats#bakusou_bike_gashat)爆走バイクガシャット$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーレーザー",
+			"text": "登場作品:$(li)仮面ライダーエグゼイド (2016年TV放送)$(br2)$(l:ex_aid/devices/gamer_driver#gamer_driver_lazer)ゲーマドライバー(レーザー)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 II$(li)跳躍力上昇 IV"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "bike_2",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:gamer_driver_lazer\",components:{custom_data:{slot_tex1:\"kamenridercraft:bakusou_bike_gashat\",slot_tex2:\"kamenridercraft:blank_form\"}},Count:1b},{id:\"kamenridercraft:ex_aidlegs\",Count:1b},{id:\"kamenridercraft:ex_aidtroso\",Count:1b},{id:\"kamenridercraft:ex_aidhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "バイクゲーマーレベル2",
+			"text": "$(l:ex_aid/items/rider_gashats#bakusou_bike_gashat)爆走バイクガシャット$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーレーザー",
+			"text": "登場作品:$(li)仮面ライダーエグゼイド (2016年TV放送)$(br2)$(l:ex_aid/devices/gamer_driver#gamer_driver_lazer)ゲーマドライバー(レーザー)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 IV$(li)跳躍力上昇 IV"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "chambara",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:gamer_driver_lazer\",components:{custom_data:{slot_tex1:\"kamenridercraft:bakusou_bike_gashat_under\",slot_tex2:\"kamenridercraft:giri_giri_chambara_gashat\"}},Count:1b},{id:\"kamenridercraft:ex_aidlegs\",Count:1b},{id:\"kamenridercraft:ex_aidtroso\",Count:1b},{id:\"kamenridercraft:ex_aidhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "チャンバラバイクゲーマーレベル3",
+			"text": "$(l:ex_aid/items/rider_gashats#giri_giri_chambara_gashat)ギリギリチャンバラガシャット$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーレーザー",
+			"text": "登場作品:$(li)仮面ライダーエグゼイド (2016年TV放送)$(br2)$(l:ex_aid/devices/gamer_driver#gamer_driver_lazer)ゲーマドライバー(レーザー)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 IV$(li)攻撃力上昇 II"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "chambara_zombie",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:gamer_driver_lazer\",components:{custom_data:{slot_tex1:\"kamenridercraft:bakusou_bike_gashat_under\",slot_tex2:\"kamenridercraft:dangerous_zombie_gashat_lazer\"}},Count:1b},{id:\"kamenridercraft:ex_aidlegs\",Count:1b},{id:\"kamenridercraft:ex_aidtroso\",Count:1b},{id:\"kamenridercraft:ex_aidhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "チャンバラバイクゲーマーレベル3 (ゾンビ)",
+			"text": "$(l:ex_aid/riders/lazer#chambara)チャンバラバイクゲーマーレベル3$(/l)変身後に$(l:ex_aid/items/rider_gashats#dangerous_zombie_gashat)デンジャラスゾンビガシャット$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーレーザー",
+			"text": "登場作品:$(li)仮面ライダーエグゼイド (2016年TV放送)$(br2)$(l:ex_aid/devices/gamer_driver#gamer_driver_lazer)ゲーマドライバー(レーザー)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 III$(li)弱体化$(li)吐き気$(li)衰弱 II$(li)バグスターウィルス$(li)フォームロック"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "hunter",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:gamer_driver_lazer\",components:{custom_data:{slot_tex1:\"kamenridercraft:bakusou_bike_gashat_under\",slot_tex2:\"kamenridercraft:drago_knight_hunter_z_gashat_claw\"}},Count:1b},{id:\"kamenridercraft:ex_aidlegs\",Count:1b},{id:\"kamenridercraft:ex_aidtroso\",Count:1b},{id:\"kamenridercraft:ex_aidhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ハンターバイクゲーマーレベル5 (ドラゴンクロー)",
+			"text": "スニークしながら$(l:ex_aid/items/rider_gashats#drago_knight_hunter_z_gashat)ドラゴナイトハンターZガシャット$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーレーザー",
+			"text": "登場作品:$(li)仮面ライダーエグゼイド (2016年TV放送)$(br2)$(l:ex_aid/devices/gamer_driver#gamer_driver_lazer)ゲーマドライバー(レーザー)$(/l)を装備することで変身可能。$(br2)このフォームは$(l:ex_aid/riders/ex_aid)エグゼイド$(/l)、$(l:ex_aid/riders/brave)ブレイブ$(/l)、$(l:ex_aid/riders/snipe)スナイプ$(/l)、$(l:ex_aid/riders/lazer)レーザー$(/l)、$(l:ex_aid/riders/genm)ゲンム$(/l)が変身できます。$(br2)ステータス効果:$(li)移動速度上昇 IV$(li)攻撃力上昇 III"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "bike_0",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:gamer_driver_lazer\",components:{custom_data:{slot_tex1:\"kamenridercraft:bakusou_bike_gashat_turbo\",slot_tex2:\"kamenridercraft:blank_form\"}},Count:1b},{id:\"kamenridercraft:ex_aidlegs\",Count:1b},{id:\"kamenridercraft:ex_aidtroso\",Count:1b},{id:\"kamenridercraft:ex_aidhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "バイクゲーマーレベル0",
+			"text": "$(l:ex_aid/items/rider_gashats#bakusou_bike_gashat_turbo)爆走バイクガシャット (レーザーターボ)$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーレーザーターボ",
+			"text": "登場作品:$(li)仮面ライダーエグゼイド (2016年TV放送)$(br2)$(l:ex_aid/devices/gamer_driver#gamer_driver_lazer)ゲーマドライバー(レーザー)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 III$(li)耐性$(li)採掘速度上昇 II$(li)跳躍力上昇 III$(li)攻撃力上昇 II"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "proto_sports",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:gamer_driver_lazer\",components:{custom_data:{slot_tex1:\"kamenridercraft:bakusou_bike_gashat_turbo\",slot_tex2:\"kamenridercraft:proto_shakariki_sports_gashat\"}},Count:1b},{id:\"kamenridercraft:ex_aidlegs\",Count:1b},{id:\"kamenridercraft:ex_aidtroso\",Count:1b},{id:\"kamenridercraft:ex_aidhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "プロトスポーツバイクゲーマーレベル0",
+			"text": "$(l:ex_aid/items/rider_gashats#proto_shakariki_sports_gashat)プロトシャカリキスポーツガシャット$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーレーザー Turbo",
+			"text": "登場作品:$(li)仮面ライダーエグゼイド (2016年TV放送)$(br2)$(l:ex_aid/devices/gamer_driver#gamer_driver_lazer)ゲーマドライバー(レーザー)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 III$(li)耐性$(li)採掘速度上昇 II$(li)バグスターウィルス$(li)跳躍力上昇 III$(li)攻撃力上昇 II"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "proto_combat",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:gamer_driver_lazer\",components:{custom_data:{slot_tex1:\"kamenridercraft:bakusou_bike_gashat_turbo\",slot_tex2:\"kamenridercraft:proto_jet_combat_gashat\"}},Count:1b},{id:\"kamenridercraft:ex_aidlegs\",Count:1b},{id:\"kamenridercraft:ex_aidtroso\",Count:1b},{id:\"kamenridercraft:ex_aidhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "プロトコンバットバイクゲーマーレベル0",
+			"text": "$(l:ex_aid/items/rider_gashats#proto_jet_combat_gashat)プロトジェットコンバットガシャット$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーレーザー Turbo",
+			"text": "登場作品:$(li)仮面ライダーエグゼイド (2016年TV放送)$(br2)$(l:ex_aid/devices/gamer_driver#gamer_driver_lazer)ゲーマドライバー(レーザー)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 III$(li)耐性$(li)採掘速度上昇 II$(li)バグスターウィルス$(li)跳躍力上昇 III$(li)ブースト II$(li)攻撃力上昇 II"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "lazer_x",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:gashacon_bugvisor_ii_lazer\",Count:1b},{id:\"kamenridercraft:ex_aidlegs\",Count:1b},{id:\"kamenridercraft:ex_aidtroso\",Count:1b},{id:\"kamenridercraft:ex_aidhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "レベルX",
+			"text": ""
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーレーザーX",
+			"text": "登場作品:$(li)仮面ライダーエグゼイド トリロジー アナザー・エンディング Part.III 仮面ライダーゲンムVSレーザー (2018年Vシネマ発売)$(br2)$(l:ex_aid/devices/gashacon_bugvisor_ii#gashacon_bugvisor_ii_lazer)ガシャコンバグヴァイザーII(レーザー)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 II$(li)攻撃力上昇 II"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "proto_chambara",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:gamer_driver_lazer\",components:{custom_data:{slot_tex1:\"kamenridercraft:bakusou_bike_gashat_under\",slot_tex2:\"kamenridercraft:proto_giri_giri_chambara_gashat\"}},Count:1b},{id:\"kamenridercraft:ex_aidlegs\",Count:1b},{id:\"kamenridercraft:ex_aidtroso\",Count:1b},{id:\"kamenridercraft:ex_aidhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "プロトチャンバラバイクゲーマーレベル0",
+			"text": "$(l:ex_aid/items/rider_gashats#proto_giri_giri_chambara_gashat)プロトギリギリチャンバラガシャット$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーレーザー",
+			"text": "登場作品:$(li)仮面ライダーバトル ガンバライジング (2013年アーケード初登場)$(br2)$(l:ex_aid/devices/gamer_driver#gamer_driver_lazer)ゲーマドライバー(レーザー)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 III$(li)バグスターウィルス II$(li)攻撃力上昇 III"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "proto_hunter",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:gamer_driver_lazer\",components:{custom_data:{slot_tex1:\"kamenridercraft:bakusou_bike_gashat_under\",slot_tex2:\"kamenridercraft:proto_drago_knight_hunter_z_gashat_claw\"}},Count:1b},{id:\"kamenridercraft:ex_aidlegs\",Count:1b},{id:\"kamenridercraft:ex_aidtroso\",Count:1b},{id:\"kamenridercraft:ex_aidhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "プロトハンターバイクゲーマーレベル0",
+			"text": "スニークしながら$(l:ex_aid/items/rider_gashats#proto_drago_knight_hunter_z_gashat)プロトドラゴナイトハンターZガシャット$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーレーザー",
+			"text": "登場作品:$(li)仮面ライダーバトル ガンバライジング (2013年アーケード初登場)$(br2)$(l:ex_aid/devices/gamer_driver#gamer_driver_lazer)ゲーマドライバー(レーザー)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 IV$(li)バグスターウィルス II$(li)攻撃力上昇 III"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "proto_bike_1",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:gamer_driver_lazer\",components:{custom_data:{slot_tex1:\"kamenridercraft:proto_bakusou_bike_gashat_lv_1\",slot_tex2:\"kamenridercraft:blank_form\"}},Count:1b},{id:\"kamenridercraft:ex_aidlegs\",Count:1b},{id:\"kamenridercraft:ex_aidtroso\",Count:1b},{id:\"kamenridercraft:ex_aidhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "バイクゲーマーレベル1 (プロト)",
+			"text": "$(l:ex_aid/items/rider_gashats#proto_bakusou_bike_gashat)プロト爆走バイクガシャット$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーレーザー",
+			"text": "登場作品:$(li)仮面ライダーバトル ガンバライジング (2013年アーケード初登場)$(br2)$(l:ex_aid/devices/gamer_driver#gamer_driver_lazer)ゲーマドライバー(レーザー)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 II$(li)バグスターウィルス$(li)跳躍力上昇 IV"
+		}
+	]
+}

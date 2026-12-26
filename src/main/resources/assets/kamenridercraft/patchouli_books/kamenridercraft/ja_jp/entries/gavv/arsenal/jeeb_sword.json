@@ -1,0 +1,17 @@
+{
+  "name": "ジープの剣",
+  "icon": "kamenridercraft:jeeb_sword",
+  "category": "kamenridercraft:gavv/arsenal",
+  "sortnum": 17,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "登場作品:$(li)仮面ライダーガヴ (2024年TV放送)$(br2)$(l:gavv/mobs/jeeb_stomach)ジープ・ストマック$(/l)の使用する武器として登場しました。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "kamenridercraft:gavv/jeeb_sword",
+      "text": "ドロップするmob:$(li)$(l:gavv/mobs/jeeb_stomach)ジープ・ストマック$(/l)"
+    }
+  ]
+}

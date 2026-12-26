@@ -1,0 +1,16 @@
+{
+	"name": "セイヴァーアロー",
+	"icon": "kamenridercraft:saver_arrow",
+	"category": "kamenridercraft:gaim/arsenal",
+	"sortnum": 43,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)鎧武外伝 仮面ライダーデューク (2015年Vシネマ発売)$(br2)$(l:gaim/riders/saver)アーマードライダーセイヴァー$(/l)の使用する武器として登場しました。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:gaim/saver_arrow"
+		}
+	]
+}

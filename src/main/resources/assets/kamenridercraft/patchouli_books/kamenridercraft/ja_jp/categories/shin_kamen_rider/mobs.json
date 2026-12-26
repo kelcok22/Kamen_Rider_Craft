@@ -1,0 +1,7 @@
+{
+	"parent": "kamenridercraft:shin_kamen_rider/main",
+    "name": "モブ",
+    "description": "シン・仮面ライダーに関連するすべてのモブの一覧です。",
+    "icon": "kamenridercraft:prana_infused_rider_circuit",
+    "sortnum": 3
+}

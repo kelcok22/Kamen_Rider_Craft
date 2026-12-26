@@ -1,0 +1,7 @@
+{
+	"parent": "kamenridercraft:shin_kamen_rider/main",
+    "name": "ライダー",
+    "description": "シン・仮面ライダーに関連するプレイヤーが変身可能なライダーと擬似ライダーの一覧です。",
+    "icon": "kamenridercraft:shin_ichigohead",
+    "sortnum": 0
+}

@@ -1,0 +1,36 @@
+{
+	"name": "仮面ライダーダークネクロムR",
+	"icon": "kamenridercraft:proto_mega_ulorder_red",
+	"category": "kamenridercraft:ghost/riders",
+	"sortnum": 7,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"anchor": "dark_necrom_red",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:proto_mega_ulorder_red\",components:{custom_data:{slot_tex1:\"kamenridercraft:necrom_ghost_eyecon\",slot_tex2:\"kamenridercraft:dark_necrom_red_ghost_eyecon\"}},Count:1b},{id:\"kamenridercraft:ghost_legs\",Count:1b},{id:\"kamenridercraft:ghost_troso\",Count:1b},{id:\"kamenridercraft:ghost_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ダークネクロムR魂",
+			"text": "$(l:ghost/items/ghost_eyecons#dark_necrom_red_ghost_eyecon)ダークネクロムRゴースト眼魂$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーダークネクロムR",
+			"text": "登場作品:$(li)劇場版 仮面ライダーゴースト 100の眼魂とゴースト運命の瞬間 (2016年劇場公開)$(br2)$(l:ghost/devices/proto_mega_ulorder#proto_mega_ulorder_red)プロトメガウルオウダー(ダークネクロムR)$(/l)を装備することで変身可能。$(br2)このフォームは全てのゴーストドライバー、メガウルオウダー使用者が変身できます。$(br2)ステータス効果:$(li)移動速度上昇 II$(li)耐性$(li)攻撃力上昇 II"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "benkei",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:proto_mega_ulorder_red\",components:{custom_data:{slot_tex1:\"kamenridercraft:necrom_ghost_eyecon\",slot_tex2:\"kamenridercraft:benkei_ghost_eyecon\"}},Count:1b},{id:\"kamenridercraft:ghost_legs\",Count:1b},{id:\"kamenridercraft:ghost_troso\",Count:1b},{id:\"kamenridercraft:ghost_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ベンケイ魂",
+			"text": "$(l:ghost/items/ghost_eyecons#benkei_ghost_eyecon)ベンケイゴースト眼魂$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーダークネクロムR",
+			"text": "登場作品:$(li)劇場版 仮面ライダーゴースト 100の眼魂とゴースト運命の瞬間 (2016年劇場公開)$(br2)$(l:ghost/devices/proto_mega_ulorder#proto_mega_ulorder_red)プロトメガウルオウダー(ダークネクロムR)$(/l)を装備することで変身可能。$(br2)このフォームは全てのゴーストドライバー、メガウルオウダー使用者が変身できます。$(br2)ステータス効果:$(li)移動速度上昇 II$(li)耐性$(li)攻撃力上昇 II"
+		}
+	]
+}

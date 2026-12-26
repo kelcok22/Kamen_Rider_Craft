@@ -1,0 +1,64 @@
+{
+	"name": "アーマードライダーブラーボ",
+	"icon": "kamenridercraft:sengoku_driver_bravo",
+	"category": "kamenridercraft:gaim/riders",
+	"sortnum": 6,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"anchor": "durian",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:sengoku_driver_bravo\",components:{custom_data:{slot_tex1:\"kamenridercraft:durian_lockseed\",slot_tex2:\"kamenridercraft:basic_bravo_core\"}},Count:1b},{id:\"kamenridercraft:gaimlegs\",Count:1b},{id:\"kamenridercraft:gaimtroso\",Count:1b},{id:\"kamenridercraft:gaimhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ドリアンアームズ",
+			"text": "$(l:gaim/items/lockseeds#durian_lockseed)ドリアンロックシード$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "アーマードライダーブラーボ",
+			"text": "登場作品:$(li)仮面ライダー鎧武 (2013年TV放送)$(br2)$(l:gaim/devices/sengoku_driver#sengoku_driver_bravo)戦極ドライバー(ブラーボ)$(/l)を装備することで変身可能。$(br2)このフォームはすべての戦極ドライバー使用者が変身できます。$(br2)ステータス効果:$(li)採掘速度上昇$(li)満腹度回復$(li)攻撃力上昇"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "kingdurian",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:sengoku_driver_bravo\",components:{custom_data:{slot_tex1:\"kamenridercraft:king_durian_lockseed\",slot_tex2:\"kamenridercraft:basic_bravo_core\"}},Count:1b},{id:\"kamenridercraft:gaimlegs\",Count:1b},{id:\"kamenridercraft:gaimtroso\",Count:1b},{id:\"kamenridercraft:gaimhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "キングドリアンアームズ",
+			"text": "$(l:gaim/items/lockseeds#king_durian_lockseed)キングドリアンロックシード$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "アーマードライダーブラーボ",
+			"text": "登場作品:$(li)鎧武外伝 仮面ライダーグリドンVS仮面ライダーブラーボ (2020年公開)$(br2)$(l:gaim/devices/sengoku_driver#sengoku_driver_bravo)戦極ドライバー(ブラーボ)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)採掘速度上昇 II$(li)満腹度回復$(li)攻撃力上昇 III"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "jimber_melon",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:sengoku_driver_bravo\",components:{custom_data:{slot_tex1:\"kamenridercraft:jimber_melon_energy\",slot_tex2:\"kamenridercraft:jimber_gaim_core\"}},Count:1b},{id:\"kamenridercraft:gaimlegs\",Count:1b},{id:\"kamenridercraft:gaimtroso\",Count:1b},{id:\"kamenridercraft:gaimhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ジンバーメロンアームズ",
+			"text": "$(l:gaim/items/energy_lockseeds#melon_energy_lockseed)メロンエナジーロックシード$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "アーマードライダーブラーボ",
+			"text": "登場作品:$(li)S.I.C. HERO SAGA (2017年玩具収録)$(br2)$(l:gaim/devices/sengoku_driver#sengoku_driver_bravo)戦極ドライバー(ブラーボ)$(/l)を装備することで変身可能。$(br2)このフォームは$(l:gaim/riders/gaim)鎧武$(/l)、$(l:gaim/riders/ryugen)龍玄$(/l)、$(l:gaim/riders/zangetsu)斬月$(/l)、$(l:gaim/riders/bravo)ブラーボ$(/l)、$(l:gaim/riders/knuckle)ナックル$(/l)が変身できます。$(br2)ステータス効果:$(li)移動速度上昇$(li)耐性$(li)暗視$(li)採掘速度上昇 II$(li)満腹度回復$(li)攻撃力上昇 II"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "hibiki",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:sengoku_driver_bravo\",components:{custom_data:{slot_tex1:\"kamenridercraft:hibiki_lockseed\",slot_tex2:\"kamenridercraft:basic_bravo_core\"}},Count:1b},{id:\"kamenridercraft:gaimlegs\",Count:1b},{id:\"kamenridercraft:gaimtroso\",Count:1b},{id:\"kamenridercraft:gaimhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "響鬼アームズ",
+			"text": "$(l:gaim/items/lockseeds#hibiki_lockseed)響鬼ロックシード$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "アーマードライダーブラーボ",
+			"text": "登場作品:$(li)仮面ライダーバトル ガンバライジング (2013年アーケード初登場)$(br2)$(l:gaim/devices/sengoku_driver#sengoku_driver_bravo)戦極ドライバー(ブラーボ)$(/l)を装備することで変身可能。$(br2)このフォームはすべてのアーマードライダーが変身できます。$(br2)ステータス効果:$(li)移動速度上昇$(li)採掘速度上昇 II$(li)満腹度回復$(li)攻撃力上昇"
+		}
+	]
+}

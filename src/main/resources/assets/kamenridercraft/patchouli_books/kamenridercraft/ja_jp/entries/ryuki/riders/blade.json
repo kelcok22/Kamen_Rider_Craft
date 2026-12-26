@@ -1,0 +1,22 @@
+{
+	"name": "仮面ライダーブレイド",
+	"icon": "kamenridercraft:guldthunder_advent",
+	"category": "kamenridercraft:ryuki/riders",
+	"sortnum": 17,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"anchor": "blade",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:v_buckle_blade\",components:{custom_data:{slot_tex1:\"kamenridercraft:guldthunder_advent\"}},Count:1b},{id:\"kamenridercraft:ryukilegs\",Count:1b},{id:\"kamenridercraft:ryukitroso\",Count:1b},{id:\"kamenridercraft:ryukihead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": " ",
+			"text": "$(l:ryuki/items/contract_advent_cards#guldthunder_advent)アドベント(ブレイド)$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーブレイド",
+			"text": "登場作品:$(li)ICON（イコン）篠原保画集 (2006年刊行)$(br2)$(l:ryuki/devices/v_buckle#v_buckle_blade)Vバックル(ブレイド)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 III$(li)採掘速度上昇 II$(li)攻撃力上昇 II"
+		}
+	]
+}

@@ -1,0 +1,19 @@
+{
+	"name": "メタルホーン",
+	"icon": "kamenridercraft:metal_horn",
+	"category": "kamenridercraft:ryuki/arsenal",
+	"sortnum": 24,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダー龍騎 (2002年TV放送)$(br2)$(l:ryuki/riders/gai)仮面ライダーガイ$(/l)の使用する武器として登場しました。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:metal_horn",
+			"title": " ",
+			"text": "$(l:ryuki/arsenal/strike_vent_cards#metal_horn_vent)ストライクベント(ガイ)$(/l)を使用することで入手可能。"
+		}
+	]
+}

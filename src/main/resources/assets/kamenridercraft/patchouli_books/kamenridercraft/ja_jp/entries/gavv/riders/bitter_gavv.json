@@ -1,0 +1,64 @@
+{
+	"name": "仮面ライダービターガヴ",
+	"icon": "kamenridercraft:sparkingummy_gochizo",
+	"category": "kamenridercraft:gavv/riders",
+	"sortnum": 3,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"anchor": "sparkingummy",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:henshin_belt_bitter_gavv\",components:{custom_data:{slot_tex1:\"kamenridercraft:sparkingummy_gochizo\"}},Count:1b},{id:\"kamenridercraft:gavv_legs\",Count:1b},{id:\"kamenridercraft:gavv_troso\",Count:1b},{id:\"kamenridercraft:gavv_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "スパーキングミフォーム",
+			"text": "$(l:gavv/items/gochizo#sparkingummy_gochizo)スパーキングミゴチゾウ$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダービターガヴ",
+			"text": "登場作品:$(li)仮面ライダーガヴ (2024年TV放送)$(br2)$(l:gavv/devices/henshin_belt_bitter_gavv)ビターガヴ$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)再生能力 II$(li)攻撃力上昇 III"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "breacookie",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:henshin_belt_bitter_gavv\",components:{custom_data:{slot_tex1:\"kamenridercraft:breacookie_gochizo\"}},Count:1b},{id:\"kamenridercraft:gavv_legs\",Count:1b},{id:\"kamenridercraft:gavv_troso\",Count:1b},{id:\"kamenridercraft:gavv_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ブレイクッキーフォーム",
+			"text": "$(l:gavv/items/gochizo#breacookie_gochizo)ブレイクッキーゴチゾウ$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダービターガヴ",
+			"text": "登場作品:$(li)仮面ライダーガヴ (2024年TV放送)$(br2)$(l:gavv/devices/henshin_belt_bitter_gavv)ビターガヴ$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)耐性 II$(li)攻撃力上昇 III"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "bakibaki_stick",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:henshin_belt_bitter_gavv\",components:{custom_data:{slot_tex1:\"kamenridercraft:bakibakistick_gochizo\"}},Count:1b},{id:\"kamenridercraft:gavv_legs\",Count:1b},{id:\"kamenridercraft:gavv_troso\",Count:1b},{id:\"kamenridercraft:gavv_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "バキバキスティックフォーム",
+			"text": "$(l:gavv/items/gochizo#bakibakistick_gochizo)バキバキスティックゴチゾウ$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダービターガヴ",
+			"text": "登場作品:$(li)仮面ライダーガヴ (2024年TV放送)$(br2)$(l:gavv/devices/henshin_belt_bitter_gavv)ビターガヴ$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)耐性$(li)跳躍力上昇 II$(li)攻撃力上昇 III"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "marble_breacookie",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:henshin_belt_bitter_gavv\",components:{custom_data:{slot_tex1:\"kamenridercraft:marble_breacookie_gochizo\"}},Count:1b},{id:\"kamenridercraft:gavv_legs\",Count:1b},{id:\"kamenridercraft:gavv_troso\",Count:1b},{id:\"kamenridercraft:gavv_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "マーブルブレイクッキーフォーム",
+			"text": "$(l:gavv/items/gochizo#marble_breacookie_gochizo)マーブルブレイクッキーゴチゾウ$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダービターガヴ",
+			"text": "登場作品:$(li)仮面ライダーガヴ (2024年TV放送)$(br2)$(l:gavv/devices/henshin_belt_bitter_gavv)ビターガヴ$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)耐性 II$(li)攻撃力上昇 III"
+		}
+	]
+}

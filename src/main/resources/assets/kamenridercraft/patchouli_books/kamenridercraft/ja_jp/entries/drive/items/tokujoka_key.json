@@ -1,0 +1,19 @@
+{
+	"name": "特状課キー",
+	"icon": "kamenridercraft:tokujoka_key",
+	"category": "kamenridercraft:drive/items",
+	"sortnum": 9,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダードライブ (2014年TV放送)$(br2)$(l:drive/devices/metro_pd_driver_honoh)量産型マッハドライバー$(/l)の作成に使用されます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:tokujoka_key",
+			"title": " ",
+			"text": "サバイバルでの入手は現時点で不可能です。"
+		}
+	]
+}

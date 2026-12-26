@@ -1,0 +1,53 @@
+{
+	"name": "ガシャコンバグヴァイザーII",
+	"icon": "kamenridercraft:gashacon_bugvisor_ii_chronos",
+	"category": "kamenridercraft:ex_aid/devices",
+	"sortnum": 3,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"anchor": "gashacon_bugvisor_ii_chronos",
+			"text": "登場作品:$(li)仮面ライダーエグゼイド (2016年TV放送)$(br2)$(l:ex_aid/devices/armor)エグゼイド装備一式$(/l)と共に装備すると$(l:ex_aid/riders/cronus)仮面ライダークロノス$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:exaid/gashacon_bugvisor_ii_chronos",
+          "text": "ドロップするmob:$(li)$(l:ex_aid/mobs/cronus)仮面ライダークロノス$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "gashacon_bugvisor_ii_poppy",
+			"title": "ガシャコンバグヴァイザーII(ポッピー)",
+			"text": "登場作品:$(li)仮面ライダーエグゼイド (2016年TV放送)$(br2)$(l:ex_aid/devices/armor)エグゼイド装備一式$(/l)と共に装備すると$(l:ex_aid/riders/poppy)仮面ライダーポッピー$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:exaid/gashacon_bugvisor_ii_poppy",
+          "text": "ドロップするmob:$(li)$(l:ex_aid/mobs/poppy_red_mob)仮面ライダーポッピー$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "gashacon_bugvisor_ii_lazer",
+			"title": "ガシャコンバグヴァイザーII(レーザー)",
+			"text": "登場作品:$(li)仮面ライダーエグゼイド トリロジー アナザー・エンディング Part.III 仮面ライダーゲンムVSレーザー (2018年Vシネマ発売)$(br2)$(l:ex_aid/devices/armor)エグゼイド装備一式$(/l)と共に装備すると$(l:ex_aid/riders/lazer)仮面ライダーレーザーX$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:exaid/gashacon_bugvisor_ii_lazer"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "gashacon_bugvisor_ii_chronicle_bugster",
+			"title": "ガシャコンバグヴァイザーII(クロニクルバグスター)",
+			"text": "登場作品:$(li)仮面ライダーエグゼイドショー ラストステージにムテキゲーマー登場! (2017年上演)$(br2)$(l:ex_aid/devices/armor)エグゼイド装備一式$(/l)と共に装備すると$(l:ex_aid/riders/chronicle_bugster)クロニクルバグスター$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:exaid/gashacon_bugvisor_ii_chronicle_bugster"
+		}
+	]
+}

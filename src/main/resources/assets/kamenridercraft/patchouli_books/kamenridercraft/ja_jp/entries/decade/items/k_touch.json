@@ -1,0 +1,16 @@
+{
+	"name": "ファイナルカメン端末 ケータッチ",
+	"icon": "kamenridercraft:k_touch",
+	"category": "kamenridercraft:decade/items",
+	"sortnum": 5,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダーディケイド (2009年TV放送)$(br2)$(l:decade/devices/decadriver)ディケイドライバー$(/l)装備時に使用すると$(l:decade/riders/decade#complete)コンプリートフォーム$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:decade/k_touch"
+		}
+	]
+}

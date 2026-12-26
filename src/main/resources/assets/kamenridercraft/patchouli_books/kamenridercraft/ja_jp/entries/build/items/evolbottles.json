@@ -1,0 +1,71 @@
+{
+	"name": "エボルボトル",
+	"icon": "kamenridercraft:rider_system_evol_bottle",
+	"category": "kamenridercraft:build/items",
+	"sortnum": 10,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"anchor": "great_dragon_evol_bottle",
+			"text": "登場作品:$(li)仮面ライダービルド (2017年TV放送)$(br2)$(l:build/devices/build_driver#build_driver_cross_z)ビルドドライバー(クローズ)$(/l)装備時に使用すると$(l:build/riders/cross-z#great)グレートクローズ$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:great_dragon_evol_bottle",
+			"text": "$(l:build/structures/pandora_tower)パンドラタワー$(/l)内部の試練のスポナーから入手できます。$(br2)ドロップするmob:$(li)$(l:build/mobs/killbus)仮面ライダーキルバス$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "cobra_evol_bottle",
+			"title": "コブラエボルボトル",
+			"text": "登場作品:$(li)仮面ライダービルド (2017年TV放送)$(br2)$(l:build/devices/evol_driver#evol_driver)エボルドライバー$(/l)の作成に使用されます。$(br2)$(l:build/devices/evol_driver#evol_driver)エボルドライバー$(/l)装備時に使用すると$(l:build/riders/evol#cobra)コブラフォーム$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:cobra_evol_bottle",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:build/mobs/evol)仮面ライダーエボル$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "rider_system_evol_bottle",
+			"title": "ライダーシステムエボルボトル",
+			"text": "登場作品:$(li)仮面ライダービルド (2017年TV放送)$(br2)$(l:build/devices/evol_driver#evol_driver)エボルドライバー$(/l)の作成に使用されます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:rider_system_evol_bottle",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:build/mobs/evol)仮面ライダーエボル$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "dragon_evol_bottle",
+			"title": "ドラゴンエボルボトル",
+			"text": "登場作品:$(li)仮面ライダービルド (2017年TV放送)$(br2)$(l:build/devices/evol_driver#evol_driver)エボルドライバー$(/l)装備時に使用すると$(l:build/riders/evol#dragon)ドラゴンフォーム$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:dragon_evol_bottle",
+			"title": " ",
+			"text": "$(l:build/structures/pandora_tower)パンドラタワー$(/l)内部の試練のスポナーから入手できます。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "rabbit_evol_bottle",
+			"title": "ラビットエボルボトル",
+			"text": "登場作品:$(li)仮面ライダービルド (2017年TV放送)$(br2)$(l:build/devices/evol_driver#evol_driver)エボルドライバー$(/l)装備時に使用すると$(l:build/riders/evol#rabbit)ラビットフォーム$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:rabbit_evol_bottle",
+			"title": " ",
+			"text": "$(l:build/structures/pandora_tower)パンドラタワー$(/l)内部の試練のスポナーから入手できます。"
+		}
+	]
+}

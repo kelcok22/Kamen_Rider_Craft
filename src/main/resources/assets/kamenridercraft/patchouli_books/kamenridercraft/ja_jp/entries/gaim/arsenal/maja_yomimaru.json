@@ -1,0 +1,16 @@
+{
+	"name": "魔邪の黄泉丸",
+	"icon": "kamenridercraft:maja_yomimaru",
+	"category": "kamenridercraft:gaim/arsenal",
+	"sortnum": 45,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダー鎧武 ファイナルステージ＆番組キャストトークショー (2014年上演)$(br2)$(l:gaim/riders/maja)アーマードライダー魔邪$(/l)の使用する武器として登場しました。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:gaim/maja_yomimaru"
+		}
+	]
+}

@@ -1,0 +1,19 @@
+{
+	"name": "ヘルヘイムのねじれツタ",
+	"icon": "kamenridercraft:helheim_vine",
+	"category": "kamenridercraft:misc/blocks",
+	"sortnum": 46,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "破壊すると$(l:gaim/items/lockseeds#orange_lockseed)ロックシード$(/l)を入手できます。$(br2)ドロップ品:$(li)$(l:gaim/items/himawari_lockseed)ヒマワリロックシード$(/l) (18.1%)$(li)$(l:gaim/items/lockseeds#matsubokkuri_lockseed)マツボックリロックシード$(/l) (12%)$(li)$(l:gaim/items/lockseeds#kurumi_lockseed)クルミロックシード$(/l) (12%)$(li)$(l:gaim/items/lockseeds#donguri_lockseed)ドングリロックシード$(/l) (12%)$(li)$(l:gaim/items/lockseeds#melon_lockseed)メロンロックシード$(/l) (6%)$(li)$(l:gaim/items/lockseeds#pine_lockseed)パインロックシード$(/l) (6%)$(li)$(l:gaim/items/lockseeds#ichigo_lockseed)1号ロックシード$(/l) (4.2%)$(li)$(l:gaim/items/lockseeds#orange_lockseed)オレンジロックシード$(/l) (6%)$(li)$(l:gaim/items/lockseeds#banana_lockseed)バナナロックシード$(/l) (6%)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:helheim_vine",
+			"title": " ",
+			"text": "$(li)$(l:gaim/items/lockseeds#budou_lockseed)ブドウロックシード$(/l) (6%)$(li)$(l:gaim/items/lockseeds#suika_lockseed)スイカロックシード$(/l) (0.6%)$(li)$(l:gaim/items/lockseeds#mango_lockseed)マンゴーロックシード$(/l) (1.8%)$(li)$(l:gaim/items/lockseeds#durian_lockseed)ドリアンロックシード$(/l) (3.6%)$(li)$(l:gaim/items/lockseeds#kiwi_lockseed)キウイロックシード$(/l) (1.8%)$(li)$(l:gaim/arsenal/sakura_hurricane)サクラハリケーンロックシード$(/l) (1.8%)$(li)$(l:gaim/arsenal/rose_attacker)ローズアタッカーロックシード$(/l) (1.8%)$(br2)ヘルヘイムの木から入手可能。"
+		}
+	]
+}

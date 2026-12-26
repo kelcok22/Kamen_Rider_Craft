@@ -1,0 +1,58 @@
+{
+	"name": "タイフーンコア(THE FIRST&NEXT)",
+	"icon": "kamenridercraft:the_typhoon_core",
+	"category": "kamenridercraft:the_series/items",
+	"sortnum": 0,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"anchor": "the_typhoon_core",
+			"text": "登場作品:$(li)仮面ライダー THE FIRST (2005年劇場公開)$(br2)$(l:the_series/devices/the_typhoon#the_typhoon_ichigo)タイフーン(1号THE FIRST)$(/l)の作成に使用されます。$(br2)$(l:the_series/devices/the_typhoon#the_typhoon_ichigo)タイフーン(1号THE FIRST)$(/l)装備時に使用すると$(l:the_series/riders/1)1号(THE FIRST)$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:the_typhoon_core",
+			"text": "サバイバルでの入手は現時点で不可能です。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "the_next_typhoon_core",
+			"title": "タイフーンコア(THE NEXT)",
+			"text": "登場作品:$(li)仮面ライダー THE NEXT (2007年劇場公開)$(br2)$(l:the_series/devices/the_typhoon#the_typhoon_ichigo)タイフーン(1号THE FIRST&NEXT)$(/l)装備時に使用すると$(l:the_series/riders/1#the_next)1号(THE NEXT)$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:the_next_typhoon_core",
+			"title": " ",
+			"text": "サバイバルでの入手は現時点で不可能です。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "the_typhoon_core_nigo",
+			"title": "タイフーンコア(2号)",
+			"text": "登場作品:$(li)仮面ライダー THE FIRST (2005年劇場公開)$(br2)$(l:the_series/devices/the_typhoon#the_typhoon_nigo)タイフーン(2号THE FIRST)$(/l)の作成に使用されます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:the_typhoon_core_nigo",
+			"title": " ",
+			"text": "サバイバルでの入手は現時点で不可能です。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "the_double_typhoon_core",
+			"title": "ダブルタイフーンコア(THE NEXT)",
+			"text": "登場作品:$(li)仮面ライダー THE NEXT (2007年劇場公開)$(br2)$(l:the_series/devices/the_double_typhoon)ダブルタイフーン(THE NEXT)$(/l)の作成に使用されます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:the_double_typhoon_core",
+			"title": " ",
+			"text": "サバイバルでの入手は現時点で不可能です。"
+		}
+	]
+}

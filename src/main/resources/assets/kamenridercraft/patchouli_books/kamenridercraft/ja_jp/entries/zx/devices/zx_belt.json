@@ -1,0 +1,16 @@
+{
+	"name": "ZXベルト",
+	"icon": "kamenridercraft:zx_belt",
+	"category": "kamenridercraft:zx/devices",
+	"sortnum": 1,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)10号誕生!仮面ライダー全員集合!! (1984年TV放送)$(br2)$(l:zx/devices/armor)ZX装備一式$(/l)と共に装備すると$(l:zx/riders/zx)仮面ライダーZX$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:zx/zx_belt"
+		}
+	]
+}

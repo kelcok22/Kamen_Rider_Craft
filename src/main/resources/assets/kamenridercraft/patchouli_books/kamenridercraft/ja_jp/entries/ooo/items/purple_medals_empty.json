@@ -1,0 +1,19 @@
+{
+	"name": "空っぽメダルコンテイナー",
+	"icon": "kamenridercraft:purple_medals_empty",
+	"category": "kamenridercraft:ooo/items",
+	"sortnum": 12,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダーオーズ (2010年TV放送)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:purple_medals_empty",
+			"title": " ",
+			"text": "$(l:ooo/items/purple_medals_sealed)封印されたメダルコンテイナー$(/l)から紫色のメダルを取り出すことで入手できます。"
+		}
+	]
+}

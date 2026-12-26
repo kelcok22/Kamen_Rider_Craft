@@ -1,0 +1,16 @@
+{
+	"name": "ブリードガヴ",
+	"icon": "kamenridercraft:henshin_belt_caries_gavv",
+	"category": "kamenridercraft:gavv/devices",
+	"sortnum": 5,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダーガヴ お菓子の家の侵略者 (2025年劇場公開)$(br2)$(l:gavv/devices/armor)ガヴ装備一式$(/l)と共に装備すると$(l:gavv/riders/caries)仮面ライダーカリエス$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:gavv/henshin_belt_caries_gavv"
+		}
+	]
+}

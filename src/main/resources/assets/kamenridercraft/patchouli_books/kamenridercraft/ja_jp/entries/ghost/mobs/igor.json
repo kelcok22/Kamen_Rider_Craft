@@ -1,0 +1,17 @@
+{
+	"name": "イゴール",
+	"icon": "kamenridercraft:ghost_logo",
+	"category": "kamenridercraft:ghost/mobs",
+	"sortnum": 1,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"entity": "kamenridercraft:igor",
+			"text": "登場作品:$(li)仮面ライダーゴースト (2015年TV放送)$(br)体力: 50"
+		},
+		{
+			"type": "patchouli:text",
+			"text": "$(l:ghost/mobs/gamma_commandos)眼魔コマンド$(/l)を撃破した際に5％の確率で出現します。$(br2)ドロップ品$(li)2-4 $(l:ghost/items/blank_ghost_eyecon)ブランクゴースト眼魂$(/l)$(li)1 $(l:ghost/items/gamma_eyecons#transform_gamma_eyecon)眼魔眼魂(眼魔スペリオル変身用)$(/l)$(li)1 $(l:ghost/items/gamma_eyecons#royalty_gamma_eyecon)眼魔眼魂(御成)$(/l) (20%)$(li)1 $(l:ghost/items/gamma_eyecons#knife_gamma_eyecon)眼魔眼魂(ナイフ)$(/l) (80%)"
+		}
+	]
+}

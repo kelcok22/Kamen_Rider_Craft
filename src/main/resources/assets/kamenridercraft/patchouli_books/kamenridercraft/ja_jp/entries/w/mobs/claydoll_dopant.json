@@ -1,0 +1,17 @@
+{
+	"name": "クレイドール・ドーパント",
+	"icon": "kamenridercraft:w_logo",
+	"category": "kamenridercraft:w/mobs",
+	"sortnum": 1,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"entity": "kamenridercraft:claydoll_dopant",
+			"text": "登場作品:$(li)仮面ライダーW (2009年TV放送)$(br)体力: 60"
+		},
+		{
+			"type": "patchouli:text",
+			"text": "$(l:w/mobs/masquerade)マスカレイド・ドーパント$(/l)を撃破した際に2.5％の確率で出現します。$(br2)ドロップ品$(li)3-5 $(l:w/items/gaiamemory)ガイアメモリ破片$(/l)$(li)1 $(l:w/items/gaiamemory)ガイアメモリ破片$(/l) (33%)$(li)1-3 $(l:w/items/unrefined_memory_g)未精製メモリ(金)$(/l) (33%)$(li)1-3 $(l:w/items/unrefined_memory_s)未精製メモリ(銀)$(/l) (33%)$(li)1 $(l:w/items/dopant_memories#claydoll_memory)クレイドールメモリ$(/l)"
+		}
+	]
+}

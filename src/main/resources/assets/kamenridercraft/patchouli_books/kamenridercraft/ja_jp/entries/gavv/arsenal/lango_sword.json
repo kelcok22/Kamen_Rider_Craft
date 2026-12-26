@@ -1,0 +1,17 @@
+{
+  "name": "ランゴの大剣",
+  "icon": "kamenridercraft:lango_sword",
+  "category": "kamenridercraft:gavv/arsenal",
+  "sortnum": 21,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "登場作品:$(li)仮面ライダーガヴ (2024年TV放送)$(br2)$(l:gavv/mobs/lango_stomach)ランゴ・ストマック$(/l)の使用する武器として登場しました。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "kamenridercraft:gavv/lango_sword",
+      "text": "ドロップするmob:$(li)$(l:gavv/mobs/lango_stomach)ランゴ・ストマック$(/l)"
+    }
+  ]
+}

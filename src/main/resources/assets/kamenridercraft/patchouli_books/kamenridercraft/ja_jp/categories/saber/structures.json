@@ -1,0 +1,7 @@
+{
+	"parent": "kamenridercraft:saber/main",
+    "name": "構造物",
+    "description": "仮面ライダーセイバーに関連するすべての構造物の一覧です。",
+    "icon": "kamenridercraft:sword_of_logos_bookshelf",
+    "sortnum": 6
+}

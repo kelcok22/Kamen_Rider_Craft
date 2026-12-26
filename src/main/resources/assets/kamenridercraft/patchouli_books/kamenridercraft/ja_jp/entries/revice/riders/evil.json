@@ -1,0 +1,50 @@
+{
+	"name": "仮面ライダーエビル",
+	"icon": "kamenridercraft:two_sidriver_evil",
+	"category": "kamenridercraft:revice/riders",
+	"sortnum": 3,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"anchor": "bat",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:two_sidriver_evil\",components:{custom_data:{slot_tex1:\"kamenridercraft:bat_vistamp_evil\"}},Count:1b},{id:\"kamenridercraft:revice_legs\",Count:1b},{id:\"kamenridercraft:revice_troso\",Count:1b},{id:\"kamenridercraft:revice_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "バットゲノム",
+			"text": "$(l:revice/items/vistamps#bat_vistamp)バットバイスタンプ$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーエビル",
+			"text": "登場作品:$(li)仮面ライダーリバイス (2021年TV放送)$(br2)$(l:revice/devices/two_sidriver#two_sidriver_evil)ツーサイドライバー(エビル)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇$(li)耐性"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "jackal",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:two_sidriver_evil\",components:{custom_data:{slot_tex1:\"kamenridercraft:jackal_vistamp_evil\"}},Count:1b},{id:\"kamenridercraft:revice_legs\",Count:1b},{id:\"kamenridercraft:revice_troso\",Count:1b},{id:\"kamenridercraft:revice_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ジャッカルゲノム",
+			"text": "$(l:revice/items/vistamps#jackal_vistamp)ジャッカルバイスタンプ$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーエビル",
+			"text": "登場作品:$(li)仮面ライダーリバイス (2021年TV放送)$(br2)$(l:revice/devices/two_sidriver#two_sidriver_evil)ツーサイドライバー(エビル)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 III$(li)採掘速度上昇 II"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "marvelous",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:revice_driver_evil\",Count:1b},{id:\"kamenridercraft:revice_legs\",Count:1b},{id:\"kamenridercraft:revice_troso\",Count:1b},{id:\"kamenridercraft:revice_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "エビルマーベラス",
+			"text": ""
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーエビル",
+			"text": "登場作品:$(li)リバイスForward 仮面ライダーライブ&エビル&デモンズ (2023年Vシネマ発売)$(br2)$(l:revice/devices/revice_driver#revice_driver_evil)リバイスドライバー(エビル)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 VII$(li)耐性 IV$(li)暗視$(li)攻撃力上昇 VII"
+		}
+	]
+}

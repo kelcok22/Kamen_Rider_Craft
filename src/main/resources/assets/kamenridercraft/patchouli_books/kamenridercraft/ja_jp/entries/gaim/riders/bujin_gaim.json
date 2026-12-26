@@ -1,0 +1,36 @@
+{
+	"name": "アーマードライダー武神鎧武",
+	"icon": "kamenridercraft:sengoku_driver_bujin_gaim",
+	"category": "kamenridercraft:gaim/riders",
+	"sortnum": 8,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"anchor": "blood_orange",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:sengoku_driver_bujin_gaim\",components:{custom_data:{slot_tex1:\"kamenridercraft:blood_orange_lockseed\",slot_tex2:\"kamenridercraft:basic_bujin_gaim_core\"}},Count:1b},{id:\"kamenridercraft:gaimlegs\",Count:1b},{id:\"kamenridercraft:gaimtroso\",Count:1b},{id:\"kamenridercraft:gaimhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ブラッドオレンジアームズ",
+			"text": "$(l:gaim/items/lockseeds#blood_orange_lockseed)ブラッドオレンジロックシード$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "アーマードライダー武神鎧武",
+			"text": "登場作品:$(li)仮面ライダー×仮面ライダー 鎧武&ウィザード 天下分け目の戦国MOVIE大合戦 (2013年劇場公開)$(br2)$(l:gaim/devices/sengoku_driver#sengoku_driver_bujin_gaim)戦極ドライバー(武神鎧武)$(/l)を装備することで変身可能。$(br2)このフォームはすべての戦極ドライバー使用者が変身できます。$(br2)ステータス効果:$(li)移動速度上昇$(li)採掘速度上昇$(li)満腹度回復"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "ochimusha",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:sengoku_driver_bujin_gaim\",components:{custom_data:{slot_tex1:\"kamenridercraft:blood_orange_lockseed_ochimusha\",slot_tex2:\"kamenridercraft:basic_bujin_gaim_core\"}},Count:1b},{id:\"kamenridercraft:gaimlegs\",Count:1b},{id:\"kamenridercraft:gaimtroso\",Count:1b},{id:\"kamenridercraft:gaimhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "落ち武者アームズ",
+			"text": "$(l:gaim/items/lockseeds#blood_orange_lockseed_ochimusha)落ち武者ロックシード$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "アーマードライダー武神鎧武",
+			"text": "登場作品:$(li)S.I.C. HERO SAGA (2018年玩具収録)$(br2)$(l:gaim/devices/sengoku_driver#sengoku_driver_bujin_gaim)戦極ドライバー(武神鎧武)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 II$(li)採掘速度上昇 II$(li)満腹度回復$(li)攻撃力上昇 II"
+		}
+	]
+}

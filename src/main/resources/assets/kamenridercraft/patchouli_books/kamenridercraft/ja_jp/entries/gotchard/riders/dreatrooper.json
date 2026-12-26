@@ -1,0 +1,21 @@
+{
+	"name": "ドレットルーパー",
+	"icon": "kamenridercraft:dreadriver_trooper",
+	"category": "kamenridercraft:gotchard/riders",
+	"sortnum": 6,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:dreadriver_trooper\",Count:1b},{id:\"kamenridercraft:gotchard_legs\",Count:1b},{id:\"kamenridercraft:gotchard_torso\",Count:1b},{id:\"kamenridercraft:gotchard_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "軍式",
+			"text": ""
+		},
+		{
+			"type": "patchouli:text",
+			"title": "ドレットルーパー",
+			"text": "登場作品:$(li)仮面ライダーガッチャード (2023年TV放送)$(br2)$(l:gotchard/devices/dreadriver#dreadriver_trooper)ドレッドライバー(ドレットルーパー)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)耐性 III"
+		}
+	]
+}

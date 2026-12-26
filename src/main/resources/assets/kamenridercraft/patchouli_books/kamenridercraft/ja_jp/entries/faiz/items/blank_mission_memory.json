@@ -1,0 +1,19 @@
+{
+	"name": "ブランクミッションメモリー",
+	"icon": "kamenridercraft:blank_mission_memory",
+	"category": "kamenridercraft:faiz/items",
+	"sortnum": 0,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダー555 (2003年TV放送)$(br2)仮面ライダーファイズに関連するほとんどの武器と装備の作成、修理に使われます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:blank_mission_memory",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:faiz/mobs/riotrooper)ライオトルーパー$(/l)$(li)$(l:faiz/mobs/orga)仮面ライダーオーガ$(/l)$(li)$(l:faiz/mobs/muez)仮面ライダーミューズ$(/l)$(li)$(l:faiz/mobs/faiz)仮面ライダーファイズ$(/l)"
+		}
+	]
+}

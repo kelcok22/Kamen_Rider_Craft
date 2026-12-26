@@ -1,0 +1,16 @@
+{
+	"name": "ガシャコンスパロー 鎌モード B",
+	"icon": "kamenridercraft:gashacon_sparrow_sickle_b",
+	"category": "kamenridercraft:ex_aid/arsenal",
+	"sortnum": 5,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダーエグゼイド (2016年TV放送)$(br2)$(l:ex_aid/riders/lazer#chambara)チャンバラバイクゲーマーレベル3$(/l)の使用する武器として登場しました。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:exaid/gashacon_sparrow_sickle_b"
+		}
+	]
+}

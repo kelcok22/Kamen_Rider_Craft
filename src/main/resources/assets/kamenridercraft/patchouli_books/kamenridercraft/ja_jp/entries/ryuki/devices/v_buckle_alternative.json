@@ -1,0 +1,29 @@
+{
+	"name": "Vバックルーオルタナティブー",
+	"icon": "kamenridercraft:alternative_v_buckle",
+	"category": "kamenridercraft:ryuki/devices",
+	"sortnum": 2,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"anchor": "alternative_v_buckle",
+			"text": "登場作品:$(li)仮面ライダー龍騎 (2002年TV放送)$(br2)$(l:ryuki/devices/armor)龍騎装備一式$(/l)と共に装備すると$(l:ryuki/riders/alternative)オルタナティブ$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:ryuki/alternative_v_buckle"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "alternative_zero_v_buckle",
+			"title": "Vバックルーオルタナティブー(オルタナティブ・ゼロ)",
+			"text": "登場作品:$(li)仮面ライダー龍騎 (2002年TV放送)$(br2)$(l:ryuki/devices/armor)龍騎装備一式$(/l)と共に装備すると$(l:ryuki/riders/alternative_zero)オルタナティブ・ゼロ$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:ryuki/alternative_zero_v_buckle"
+		}
+	]
+}

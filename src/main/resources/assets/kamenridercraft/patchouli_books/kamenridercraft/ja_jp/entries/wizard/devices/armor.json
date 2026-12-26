@@ -1,0 +1,24 @@
+{
+	"name": "ウィザード装備一式",
+	"icon": "kamenridercraft:wizard_head",
+	"category": "kamenridercraft:wizard/devices",
+	"sortnum": 0,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "ウィザード系ライダーのベルトと共に装備することで、該当するライダーに変身することができます。$(br2)ドロップするmob:$(li)$(l:wizard/mobs/mage_footsoldier)仮面ライダーメイジ(近衛兵)$(/l)$(li)$(l:wizard/mobs/mage_captain)仮面ライダーメイジ(近衛隊長)$(/l)$(li)$(l:wizard/mobs/sorcerer)仮面ライダーソーサラー$(/l)$(li)$(l:wizard/mobs/wiseman)仮面ライダーワイズマン$(/l)"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:wizard/wizard_head"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:wizard/wizard_troso"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:wizard/wizard_legs"
+		}
+	]
+}

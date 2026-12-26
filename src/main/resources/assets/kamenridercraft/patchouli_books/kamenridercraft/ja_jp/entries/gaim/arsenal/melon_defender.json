@@ -1,0 +1,16 @@
+{
+	"name": "メロンディフェンダー",
+	"icon": "kamenridercraft:melon_defender",
+	"category": "kamenridercraft:gaim/arsenal",
+	"sortnum": 20,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダー鎧武 (2013年TV放送)$(br2)$(l:gaim/riders/zangetsu)アーマードライダー斬月$(/l)の使用する武器として登場しました。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:gaim/melon_defender"
+		}
+	]
+}

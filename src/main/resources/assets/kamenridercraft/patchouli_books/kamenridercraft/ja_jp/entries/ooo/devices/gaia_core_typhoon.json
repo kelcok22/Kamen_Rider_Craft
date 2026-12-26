@@ -1,0 +1,33 @@
+{
+	"name": "ガイアコアタイフーン",
+	"icon": "kamenridercraft:core_driver",
+	"category": "kamenridercraft:ooo/devices",
+	"sortnum": 6,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"anchor": "core_driver",
+			"text": "登場作品:$(li)仮面ライダー×仮面ライダー オーズ&ダブル feat.スカル MOVIE大戦CORE (2010年劇場公開)$(br2)$(l:ooo/devices/armor)オーズ装備一式$(/l)と共に装備すると$(l:ooo/riders/core)仮面ライダーコア$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:core_driver",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:ooo/mobs/core)仮面ライダーコア$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "powered_up_core_driver",
+			"title": "強化ガイアコアタイフーン",
+			"text": "登場作品:$(li)仮面ライダー クライマックススクランブル ジオウ (2018年発売)$(br2)$(l:ooo/devices/armor)オーズ装備一式$(/l)と共に装備すると$(l:ooo/riders/powered_up_core)仮面ライダーコア(強化形態)$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:powered_up_core_driver",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:ooo/mobs/powered_up_core)仮面ライダーコア(強化形態)$(/l)"
+		}
+	]
+}

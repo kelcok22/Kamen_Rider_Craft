@@ -1,0 +1,17 @@
+{
+	"name": "ドライブシステムカー",
+	"icon": "kamenridercraft:drive_system_car",
+	"category": "kamenridercraft:drive/items",
+	"sortnum": 1,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダードライブ (2014年TV放送)$(br2)$(l:misc/blocks/machine_blocks#shift_chassis_assembler)シフトシャシー組立機$(/l)に対して使用すると様々なシフトカーを入手できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:drive/drive_system_car",
+			"text": "ドロップするmob:$(li)$(l:drive/mobs/gord_drive)ゴルドドライブ$(/l)"	
+		}
+	]
+}

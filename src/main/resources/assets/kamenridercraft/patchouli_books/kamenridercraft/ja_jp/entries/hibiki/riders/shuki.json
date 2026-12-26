@@ -1,0 +1,21 @@
+{
+	"name": "仮面ライダー朱鬼",
+	"icon": "kamenridercraft:henshin_kigen_shuki",
+	"category": "kamenridercraft:hibiki/riders",
+	"sortnum": 7,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:shukidriver\",Count:1b},{id:\"kamenridercraft:hibikilegs\",Count:1b},{id:\"kamenridercraft:hibikitroso\",Count:1b},{id:\"kamenridercraft:hibikihead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": " ",
+			"text": ""
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダー朱鬼",
+			"text": "登場作品:$(li)仮面ライダー響鬼 (2005年TV放送)$(br2)$(l:hibiki/devices/ongekishin#shukidriver)音撃震(朱鬼)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 II$(li)耐性$(li)再生能力$(li)火炎耐性$(li)攻撃力上昇 II"
+		}
+	]
+}

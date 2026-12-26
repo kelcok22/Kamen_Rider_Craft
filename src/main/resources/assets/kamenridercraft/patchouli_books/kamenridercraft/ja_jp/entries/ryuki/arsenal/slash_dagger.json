@@ -1,0 +1,19 @@
+{
+	"name": "スラッシュダガー",
+	"icon": "kamenridercraft:slash_dagger",
+	"category": "kamenridercraft:ryuki/arsenal",
+	"sortnum": 46,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダー龍騎 (2002年TV放送)$(br2)$(l:ryuki/riders/alternative)オルタナティブ$(/l)と$(l:ryuki/riders/alternative_zero)オルタナティブ・ゼロ$(/l)の使用する武器として登場しました。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:slash_dagger",
+			"title": " ",
+			"text": "$(l:ryuki/arsenal/sword_vent_cards#slash_dagger_vent)ソードベント(オルタナティブ)$(/l)を使用することで入手可能。"
+		}
+	]
+}

@@ -1,0 +1,17 @@
+{
+	"name": "仮面ライダーエデン",
+	"icon": "kamenridercraft:zero_one_logo",
+	"category": "kamenridercraft:zero_one/mobs",
+	"sortnum": 14,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"entity": "kamenridercraft:eden",
+			"text": "登場作品:$(li)劇場版 仮面ライダーゼロワン REAL×TIME (2020年劇場公開)$(br)体力: 200"
+		},
+		{
+			"type": "patchouli:text",
+			"text": "$(l:zero_one/mobs/abaddon)仮面ライダーアバドン$(/l)を撃破した際に5％の確率で出現します。$(br2)ドロップ品$(li)2-4 $(l:zero_one/items/blank_progrisekey)ブランクプログライズキー$(/l)$(li)1 $(l:zero_one/items/zetsumerisekeys#eden_zetsumerisekey)エデンゼツメライズキー$(/l)$(li)1 $(l:zero_one/items/progrisekeys#hellrise_progrisekey)ヘルライズプログライズキー$(/l) (20%)"
+		}
+	]
+}

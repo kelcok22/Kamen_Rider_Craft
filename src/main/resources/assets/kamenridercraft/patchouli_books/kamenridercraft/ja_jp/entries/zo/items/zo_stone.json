@@ -1,0 +1,19 @@
+{
+	"name": "ZOの石",
+	"icon": "kamenridercraft:zo_stone",
+	"category": "kamenridercraft:zo/items",
+	"sortnum": 0,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダーZO (1993年劇場公開)$(br2)$(l:zo/devices/zo_core)ZOコア$(/l)の作成に使用されます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:zo_stone",
+			"title": " ",
+			"text": "$(l:misc/villagers#shocker_villager)ショッカー(村人)$(/l)との取引で入手可能。"
+		}
+	]
+}

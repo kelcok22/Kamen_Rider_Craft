@@ -1,0 +1,20 @@
+{
+	"name": "ゴチポッド",
+	"icon": "kamenridercraft:gochipod",
+	"category": "kamenridercraft:gavv/items",
+	"sortnum": 5,
+	"pages": [
+		{
+        	"type": "patchouli:spotlight",
+        	"anchor": "gochipod",
+        	"link_recipe": true,
+        	"item": "kamenridercraft:gochipod",
+			"text": "登場作品:$(li)仮面ライダーガヴ (2024年TV放送)$(br2)$(l:gavv/devices/henshin_belt_gavv)ガヴ$(/l)装備時に使用すると$(l:gavv/riders/gavv#over)オーバーモード$(/l)または$(l:gavv/riders/gavv#master)マスターモード$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:gavv/gochipod",
+        	"text": "バンドルと同じように、右クリックで$(l:gavv/items/gochizo)ゴチゾウ$(/l)を詰め込むことができます。"
+		}
+	]
+}

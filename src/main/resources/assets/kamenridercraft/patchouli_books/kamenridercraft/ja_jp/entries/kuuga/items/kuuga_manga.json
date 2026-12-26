@@ -1,0 +1,19 @@
+{
+	"name": "『仮面ライダークウガ』漫画",
+	"icon": "kamenridercraft:kuuga_manga",
+	"category": "kamenridercraft:kuuga/items",
+	"sortnum": 2,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)劇場版 仮面ライダージオウ Over Quartzer (2019年劇場公開)$(br2)$(l:kuuga/devices/manga_arcle)アークル(漫画)$(/l)の作成に使用されます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:kuuga_manga",
+			"title": " ",
+			"text": "$(l:misc/villagers#librarian)司書$(/l)との取引で入手可能。"
+		}
+	]
+}

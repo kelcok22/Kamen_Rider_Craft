@@ -1,0 +1,99 @@
+{
+	"name": "ゲネシスドライバー",
+	"icon": "kamenridercraft:genesis_driver_zangetsu_shin",
+	"category": "kamenridercraft:gaim/devices",
+	"sortnum": 2,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"anchor": "genesis_driver_zangetsu_shin",
+			"text": "登場作品:$(li)仮面ライダー鎧武 (2013年TV放送)$(br2)$(l:gaim/devices/armor)鎧武装備一式$(/l)と共に装備すると$(l:gaim/riders/zangetsu_shin)アーマードライダー斬月・真$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:gaim/genesis_driver_zangetsu_shin",
+          "text": "ドロップするmob:$(li)$(l:gaim/mobs/zangetsu_shin)アーマードライダー斬月・真$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "genesis_driver_duke",
+			"title": "ゲネシスドライバー(デューク)",
+			"text": "登場作品:$(li)仮面ライダー鎧武 (2013年TV放送)$(br2)$(l:gaim/devices/armor)鎧武装備一式$(/l)と共に装備すると$(l:gaim/riders/duke)アーマードライダーデューク$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:gaim/genesis_driver_duke",
+          "text": "ドロップするmob:$(li)$(l:gaim/mobs/duke)アーマードライダーデューク$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "genesis_driver_sigurd",
+			"title": "ゲネシスドライバー(シグルド)",
+			"text": "登場作品:$(li)仮面ライダー鎧武 (2013年TV放送)$(br2)$(l:gaim/devices/armor)鎧武装備一式$(/l)と共に装備すると$(l:gaim/riders/sigurd)アーマードライダーシグルド$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:gaim/genesis_driver_sigurd",
+          "text": "ドロップするmob:$(li)$(l:gaim/mobs/sigurd)アーマードライダーシグルド$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "genesis_driver_marika",
+			"title": "ゲネシスドライバー(マリカ)",
+			"text": "登場作品:$(li)仮面ライダー鎧武 (2013年TV放送)$(br2)$(l:gaim/devices/armor)鎧武装備一式$(/l)と共に装備すると$(l:gaim/riders/marika)アーマードライダーマリカ$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:gaim/genesis_driver_marika",
+          "text": "ドロップするmob:$(li)$(l:gaim/mobs/marika)アーマードライダーマリカ$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "genesis_driver_baron_shin",
+			"title": "ゲネシスドライバー(バロン)",
+			"text": "登場作品:$(li)仮面ライダー鎧武 (2013年TV放送)$(br2)$(l:gaim/devices/armor)鎧武装備一式$(/l)と共に装備すると$(l:gaim/riders/baron#lemon_energy)アーマードライダーバロン$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:gaim/genesis_driver_baron_shin"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "genesis_driver_kurokage_shin",
+			"title": "ゲネシスドライバー(黒影・真)",
+			"text": "登場作品:$(li)劇場版 仮面ライダー鎧武 サッカー大決戦!黄金の果実争奪杯! (2014年劇場公開)$(br2)$(l:gaim/devices/armor)鎧武装備一式$(/l)と共に装備すると$(l:gaim/riders/kurokage_shin)アーマードライダー黒影・真$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:gaim/genesis_driver_kurokage_shin"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "genesis_driver_tyrant",
+			"title": "ゲネシスドライバー(タイラント)",
+			"text": "登場作品:$(li)仮面ライダー鎧武外伝 仮面ライダーバロン (2015年Vシネマ発売)$(br2)$(l:gaim/devices/armor)鎧武装備一式$(/l)と共に装備すると$(l:gaim/riders/tyrant)アーマードライダータイラント$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:gaim/genesis_driver_tyrant"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "genesis_driver_ryugen_shin",
+			"title": "ゲネシスドライバー(龍玄)",
+			"text": "登場作品:$(li)仮面ライダー バトライド・ウォーⅡ(未使用データ) (2014年発売)$(br2)$(l:gaim/devices/armor)鎧武装備一式$(/l)と共に装備すると$(l:gaim/riders/ryugen#melon_energy)アーマードライダー龍玄$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:gaim/genesis_driver_ryugen_shin"
+		}
+	]
+}

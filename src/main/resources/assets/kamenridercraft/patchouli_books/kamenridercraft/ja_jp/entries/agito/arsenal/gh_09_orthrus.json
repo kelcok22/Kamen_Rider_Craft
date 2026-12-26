@@ -1,0 +1,16 @@
+{
+	"name": "GH-09〈オルトロス〉",
+	"icon": "kamenridercraft:gh_09_orthrus",
+	"category": "kamenridercraft:agito/arsenal",
+	"sortnum": 12,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)アギトー超能力戦争ー (2026年劇場公開)$(br2)$(l:agito/riders/g6)仮面ライダーG6$(/l)の使用する武器として登場しました。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:agito/gh_09_orthrus"
+		}
+	]
+}

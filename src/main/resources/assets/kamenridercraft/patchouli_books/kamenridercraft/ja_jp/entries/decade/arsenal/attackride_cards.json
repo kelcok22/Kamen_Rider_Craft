@@ -1,0 +1,326 @@
+{
+	"name": "アタックライドカード",
+	"icon": "kamenridercraft:decade_blast_card",
+	"category": "kamenridercraft:decade/arsenal",
+	"sortnum": 7,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"anchor": "decade_blast_card",
+			"text": "登場作品:$(li)仮面ライダーディケイド (2009年TV放送)$(br2)$(l:decade/riders/decade#decade)仮面ライダーディケイド$(/l)変身時に使用するとショットブースト IIIの効果を得られます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:decade/decade_blast_card"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "decade_slash_card",
+			"title": "アタックライド スラッシュ",
+			"text": "登場作品:$(li)仮面ライダーディケイド (2009年TV放送)$(br2)$(l:decade/riders/decade#decade)仮面ライダーディケイド$(/l)変身時に使用するとスラッシュ IIIの効果を得られます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:decade/decade_slash_card"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "decade_illusion_card",
+			"title": "アタックライド イリュージョン",
+			"text": "登場作品:$(li)仮面ライダーディケイド (2009年TV放送)$(br2)$(l:decade/riders/decade#decade)仮面ライダーディケイド$(/l)変身時に使用すると自身の分身を2体召喚できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:decade/decade_illusion_card"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "decade_invisible_card",
+			"title": "アタックライド インビジブル",
+			"text": "登場作品:$(li)仮面ライダーディケイド (2009年TV放送)$(br2)$(l:decade/riders/decade#decade)仮面ライダーディケイド$(/l)変身時に使用すると透明化の効果を得られます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:decade/decade_invisible_card"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "diend_blast_card",
+			"title": "アタックライド ブラスト(ディエンド)",
+			"text": "登場作品:$(li)仮面ライダーディケイド (2009年TV放送)$(br2)$(l:decade/riders/diend#diend)仮面ライダーディエンド$(/l)変身時に$(l:decade/arsenal/diendriver)ディエンドライバー$(/l)に装填し、発射することでショットブースト IIIの効果を得られます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:decade/diend_blast_card"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "diend_invisible_card",
+			"title": "アタックライド インビジブル(ディエンド)",
+			"text": "登場作品:$(li)仮面ライダーディケイド (2009年TV放送)$(br2)$(l:decade/riders/diend#diend)仮面ライダーディエンド$(/l)変身時に$(l:decade/arsenal/diendriver)ディエンドライバー$(/l)に装填し、発射することで透明化の効果を得られます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:decade/diend_invisible_card"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "diend_crossattack_card",
+			"title": "アタックライド クロスアタック",
+			"text": "登場作品:$(li)仮面ライダーディケイド (2009年TV放送)$(br2)$(l:decade/riders/diend#diend)仮面ライダーディエンド$(/l)変身時に$(l:decade/arsenal/diendriver)ディエンドライバー$(/l)に装填し、発射することで周囲の味方mobやプレイヤーに攻撃力上昇 IVやショットブースト IVの効果を付与します。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:decade/diend_crossattack_card"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "diend_barrier_card",
+			"title": "アタックライド バリア",
+			"text": "登場作品:$(li)仮面ライダーディケイド (2009年TV放送)$(br2)$(l:decade/riders/diend#diend)仮面ライダーディエンド$(/l)変身時に$(l:decade/arsenal/diendriver)ディエンドライバー$(/l)に装填し、発射することで目の前に青色のガラスのバリアを作ります。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:decade/diend_barrier_card"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "diend_illusion_card",
+			"title": "アタックライド イリュージョン(ディエンド)",
+			"text": "登場作品:$(li)仮面ライダーディケイド (2009年TV放送)$(br2)$(l:decade/riders/diend#diend)仮面ライダーディエンド$(/l)変身時に$(l:decade/arsenal/diendriver)ディエンドライバー$(/l)に装填し、発射することで自身の分身を2体召喚できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:decade/diend_illusion_card"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "diend_neo_blast_card",
+			"title": "アタックライド ネオブラスト",
+			"text": "登場作品:$(li)仮面ライダージオウ (2018年TV放送)$(br2)$(l:decade/riders/diend#diend)仮面ライダーディエンド$(/l)変身時に$(l:decade/arsenal/neo_diendriver)ネオディエンドライバー$(/l)に装填し、発射することでショットブースト IIIの効果を得られます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:decade/diend_neo_blast_card"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "diend_neo_invisible_card",
+			"title": "アタックライド ネオインビジブル",
+			"text": "登場作品:$(li)仮面ライダージオウ (2018年TV放送)$(br2)$(l:decade/riders/diend#diend)仮面ライダーディエンド$(/l)変身時に$(l:decade/arsenal/neo_diendriver)ネオディエンドライバー$(/l)に装填し、発射することで透明化の効果を得られます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:decade/diend_neo_invisible_card"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "diend_neo_crossattack_card",
+			"title": "アタックライド ネオクロスアタック",
+			"text": "登場作品:$(li)DXネオディエンドライバー (2019年玩具収録)$(br2)$(l:decade/riders/diend#diend)仮面ライダーディエンド$(/l)変身時に$(l:decade/arsenal/neo_diendriver)ネオディエンドライバー$(/l)に装填し、発射することで周囲の味方mobやプレイヤーに攻撃力上昇 IVやショットブースト IVの効果を付与します。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:decade/diend_neo_crossattack_card"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "diend_neo_barrier_card",
+			"title": "アタックライド ネオバリア",
+			"text": "登場作品:$(li)DXネオディエンドライバー (2019年玩具収録)$(br2)$(l:decade/riders/diend#diend)仮面ライダーディエンド$(/l)変身時に$(l:decade/arsenal/neo_diendriver)ネオディエンドライバー$(/l)に装填し、発射することで目の前に青色のガラスのバリアを作ります。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:decade/diend_neo_barrier_card"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "diend_neo_illusion_card",
+			"title": "アタックライド ネオイリュージョン",
+			"text": "登場作品:$(li)DXネオディエンドライバー (2019年玩具収録)$(br2)$(l:decade/riders/diend#diend)仮面ライダーディエンド$(/l)変身時に$(l:decade/arsenal/neo_diendriver)ネオディエンドライバー$(/l)に装填し、発射することで自身の分身を2体召喚できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:decade/diend_neo_illusion_card"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "rekka_daizantou_card",
+			"title": "アタックライド 烈火大斬刀",
+			"text": "登場作品:$(li)仮面ライダーディケイド (2009年TV放送)$(br2)$(l:decade/riders/decade#complete)ディケイドコンプリートフォーム$(/l)変身時に使用することで烈火大斬刀を入手できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:decade/rekka_daizantou_card",
+			"text": "レシピが表示されない場合は、「スーパー戦隊クラフト」Modを導入する必要があります。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "g4_gigant_card",
+			"title": "アタックライド ギガント",
+			"text": "登場作品:$(li)仮面ライダー×仮面ライダー W&ディケイド MOVIE大戦2010 (2009年劇場公開)$(br2)$(l:decade/riders/decade#violent_emotion)ディケイド激情態$(/l)変身時に使用することで$(l:agito/riders/g4)仮面ライダーG4$(/l)の$(l:agito/arsenal/g4_gigant)ギガント$(/l)を入手できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:decade/g4_gigant_card"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "ryuki_strike_vent_card",
+			"title": "アタックライド ストライクベント",
+			"text": "登場作品:$(li)仮面ライダーディケイド (2009年TV放送)$(br2)$(l:decade/riders/decade#ryuki)ディケイド龍騎$(/l)変身時に使用することで$(l:ryuki/riders/ryuki#ryuki)仮面ライダー龍騎$(/l)の$(l:ryuki/arsenal/drag_claw)ドラグクロー$(/l)を入手できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:decade/ryuki_strike_vent_card"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "blade_metal_card",
+			"title": "アタックライド メタル",
+			"text": "登場作品:$(li)仮面ライダーディケイド (2009年TV放送)$(br2)$(l:decade/riders/decade#blade)ディケイドブレイド$(/l)変身時に使用することで耐性 IIの効果を得られます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:decade/blade_metal_card"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "blade_mach_card",
+			"title": "アタックライド マッハ",
+			"text": "登場作品:$(li)仮面ライダーディケイド (2009年TV放送)$(br2)$(l:decade/riders/decade#blade)ディケイドブレイド$(/l)変身時に使用することで移動速度上昇 IVの効果を得られます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:decade/blade_mach_card"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "hibiki_ongekibou_rekka_card",
+			"title": "アタックライド 音撃棒・烈火",
+			"text": "登場作品:$(li)仮面ライダーディケイド (2009年TV放送)$(br2)$(l:decade/riders/decade#hibiki)ディケイド響鬼$(/l)変身時に使用することで$(l:hibiki/riders/hibiki#hibiki)仮面ライダー響鬼$(/l)の$(l:hibiki/arsenal/ongekibo_rekka)音撃棒・烈火$(/l)を入手できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:decade/hibiki_ongekibou_rekka_card"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "hibiki_onibi_card",
+			"title": "アタックライド 鬼火",
+			"text": "登場作品:$(li)仮面ライダーディケイド (2009年TV放送)$(br2)$(l:decade/riders/decade#hibiki)ディケイド響鬼$(/l)変身時に使用することで火を吐くことができます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:decade/hibiki_onibi_card"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "kabuto_clock_up_card",
+			"title": "アタックライド クロックアップ",
+			"text": "登場作品:$(li)仮面ライダーディケイド (2009年TV放送)$(br2)$(l:decade/riders/decade#kabuto)ディケイドカブト$(/l)変身時に使用することで移動速度上昇 XXIの効果を得られます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:decade/kabuto_clock_up_card"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "den_o_ore_sanjou_card",
+			"title": "アタックライド 俺、参上！",
+			"text": "登場作品:$(li)仮面ライダーディケイド (2009年TV放送)$(br2)$(l:decade/riders/decade#den_o)ディケイド電王$(/l)変身時に使用するとチャットに\"俺...参上！\"と送り、ソードフォームに変身します。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:decade/den_o_ore_sanjou_card"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "den_o_bokuni_tsurarete_miru_card",
+			"title": "アタックライド 僕に釣られてみる？",
+			"text": "登場作品:$(li)仮面ライダーディケイド (2009年TV放送)$(br2)$(l:decade/riders/decade#den_o)ディケイド電王$(/l)変身時に使用するとチャットに\"僕に釣られてみる？\"と送り、ロッドフォームに変身します。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:decade/den_o_bokuni_tsurarete_miru_card"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "den_o_nakerude_card",
+			"title": "アタックライド 泣けるで",
+			"text": "登場作品:$(li)仮面ライダーディケイド (2009年TV放送)$(br2)$(l:decade/riders/decade#den_o)ディケイド電王$(/l)変身時に使用するとチャットに\"泣けるで！\"と送り、アックスフォームに変身します。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:decade/den_o_nakerude_card"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "den_o_kotaewa_kiite_nai_card",
+			"title": "アタックライド 答えは聞いてない",
+			"text": "登場作品:$(li)仮面ライダーディケイド (2009年TV放送)$(br2)$(l:decade/riders/decade#den_o)ディケイド電王$(/l)変身時に使用するとチャットに\"答えは聞いてない！\"と送り、ガンフォームに変身します。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:decade/den_o_kotaewa_kiite_nai_card"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "den_o_tsuppari_card",
+			"title": "アタックライド つっぱり",
+			"text": "登場作品:$(li)仮面ライダーディケイド (2009年TV放送)$(br2)$(l:decade/riders/decade#den_o_ax)ディケイド電王 アックスフォーム$(/l)変身時に使用することでパンチ IIの効果を得られます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:decade/den_o_tsuppari_card"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "den_o_utchari_card",
+			"title": "アタックライド うっちゃり",
+			"text": "登場作品:$(li)仮面ライダーディケイド (2009年TV放送)$(br2)$(l:decade/riders/decade#den_o_ax)ディケイド電王 アックスフォーム$(/l)変身時に使用することで跳躍力上昇 IVと攻撃力上昇 IIIの効果を得られます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:decade/den_o_utchari_card"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "amazon_gaga_no_udewa_card",
+			"title": "アタックライド ガガの腕輪",
+			"text": "登場作品:$(li)仮面ライダーディケイド (2009年TV放送)$(br2)$(l:decade/riders/decade#complete)ディケイドコンプリートフォーム$(/l)または$(l:decade/riders/decade#amazon)ディケイドアマゾン$(/l)変身時に使用することで$(l:amazon/riders/amazon)仮面ライダーアマゾン$(/l)の$(l:amazon/items/gaga_armlet)ガガの腕輪$(/l)を入手できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:decade/amazon_gaga_no_udewa_card"
+		}
+	]
+}

@@ -1,0 +1,456 @@
+{
+	"name": "仮面ライダーガヴ",
+	"icon": "kamenridercraft:poppingummy_gochizo",
+	"category": "kamenridercraft:gavv/riders",
+	"sortnum": 0,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"anchor": "poppingummy",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:henshin_belt_gavv\",components:{custom_data:{slot_tex1:\"kamenridercraft:poppingummy_gochizo\"}},Count:1b},{id:\"kamenridercraft:gavv_legs\",Count:1b},{id:\"kamenridercraft:gavv_troso\",Count:1b},{id:\"kamenridercraft:gavv_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ポッピングミゴチゾウフォーム",
+			"text": "$(l:gavv/items/gochizo#poppingummy_gochizo)ポッピングミゴチゾウ$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーガヴ",
+			"text": "登場作品:$(li)仮面ライダーガヴ (2024年TV放送)$(br2)$(l:gavv/devices/henshin_belt_gavv)ガヴ$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇$(li)跳躍力上昇 II"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "punchingummy",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:henshin_belt_gavv\",components:{custom_data:{slot_tex1:\"kamenridercraft:punchingummy_gochizo\"}},Count:1b},{id:\"kamenridercraft:gavv_legs\",Count:1b},{id:\"kamenridercraft:gavv_troso\",Count:1b},{id:\"kamenridercraft:gavv_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "パンチングミアシスト",
+			"text": "$(l:gavv/items/gochizo#punchingummy_gochizo)パンチングミゴチゾウ$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーガヴ",
+			"text": "登場作品:$(li)仮面ライダーガヴ (2024年TV放送)$(br2)$(l:gavv/devices/henshin_belt_gavv)ガヴ$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)攻撃力上昇 VII (素手状態のみ)$(li)パンチ IV$(li)跳躍力上昇 II"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "kickingummy",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:henshin_belt_gavv\",components:{custom_data:{slot_tex1:\"kamenridercraft:kickingummy_gochizo\"}},Count:1b},{id:\"kamenridercraft:gavv_legs\",Count:1b},{id:\"kamenridercraft:gavv_troso\",Count:1b},{id:\"kamenridercraft:gavv_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "キッキングミアシスト",
+			"text": "$(l:gavv/items/gochizo#kickingummy_gochizo)キッキングミゴチゾウ$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーガヴ",
+			"text": "登場作品:$(li)仮面ライダーガヴ (2024年TV放送)$(br2)$(l:gavv/devices/henshin_belt_gavv)ガヴ$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)攻撃力上昇 VII (素手状態のみ)$(li)パンチ IV$(li)跳躍力上昇 II"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "kickingummy_punchingummy",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:henshin_belt_gavv\",components:{custom_data:{slot_tex1:\"kamenridercraft:kickingummy_punchingummy_gochizo\"}},Count:1b},{id:\"kamenridercraft:gavv_legs\",Count:1b},{id:\"kamenridercraft:gavv_troso\",Count:1b},{id:\"kamenridercraft:gavv_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "キッキングミ&パンチングミアシスト",
+			"text": "$(l:gavv/items/gochizo#kickingummy_gochizo)キッキングミゴチゾウ$(/l)と$(l:gavv/items/gochizo#punchingummy_gochizo)パンチングミゴチゾウ$(/l)両方を所持した状態で片方をスニークしながら使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーガヴ",
+			"text": "登場作品:$(li)仮面ライダーガヴ (2024年TV放送)$(br2)$(l:gavv/devices/henshin_belt_gavv)ガヴ$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)攻撃力上昇 VII (素手状態のみ)$(li)パンチ IV$(li)跳躍力上昇 II"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "zakuzakuchips",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:henshin_belt_gavv\",components:{custom_data:{slot_tex1:\"kamenridercraft:zakuzakuchips_gochizo\"}},Count:1b},{id:\"kamenridercraft:gavv_legs\",Count:1b},{id:\"kamenridercraft:gavv_troso\",Count:1b},{id:\"kamenridercraft:gavv_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ザクザクチップスフォーム",
+			"text": "$(l:gavv/items/gochizo#zakuzakuchips_gochizo)ザクザクチップスゴチゾウ$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーガヴ",
+			"text": "登場作品:$(li)仮面ライダーガヴ (2024年TV放送)$(br2)$(l:gavv/devices/henshin_belt_gavv)ガヴ$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)スラッシュ II$(li)跳躍力上昇 II$(li)攻撃力上昇 II (武器装備時)"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "hirihirichips",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:henshin_belt_gavv\",components:{custom_data:{slot_tex1:\"kamenridercraft:hirihirichips_gochizo\"}},Count:1b},{id:\"kamenridercraft:gavv_legs\",Count:1b},{id:\"kamenridercraft:gavv_troso\",Count:1b},{id:\"kamenridercraft:gavv_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ヒリヒリチップアシスト",
+			"text": "$(l:gavv/items/gochizo#hirihirichips_gochizo)ヒリヒリチップスゴチゾウ$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーガヴ",
+			"text": "登場作品:$(li)仮面ライダーガヴ (2024年TV放送)$(br2)$(l:gavv/devices/henshin_belt_gavv)ガヴ$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)ファイアスラッシュ II$(li)跳躍力上昇 II"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "fuwamallow",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:henshin_belt_gavv\",components:{custom_data:{slot_tex1:\"kamenridercraft:fuwamallow_gochizo\"}},Count:1b},{id:\"kamenridercraft:gavv_legs\",Count:1b},{id:\"kamenridercraft:gavv_troso\",Count:1b},{id:\"kamenridercraft:gavv_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ふわマロフォーム",
+			"text": "$(l:gavv/items/gochizo#fuwamallow_gochizo)ふわマロゴチゾウ$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーガヴ",
+			"text": "登場作品:$(li)仮面ライダーガヴ (2024年TV放送)$(br2)$(l:gavv/devices/henshin_belt_gavv)ガヴ$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇$(li)跳躍力上昇 II"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "marumallow",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:henshin_belt_gavv\",components:{custom_data:{slot_tex1:\"kamenridercraft:marumallow_gochizo\"}},Count:1b},{id:\"kamenridercraft:gavv_legs\",Count:1b},{id:\"kamenridercraft:gavv_troso\",Count:1b},{id:\"kamenridercraft:gavv_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "まるマロアシスト",
+			"text": "$(l:gavv/items/gochizo#marumallow_gochizo)まるマロゴチゾウ$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーガヴ",
+			"text": "登場作品:$(li)仮面ライダーガヴ (2024年TV放送)$(br2)$(l:gavv/devices/henshin_belt_gavv)ガヴ$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)ジャイアント$(li)移動速度上昇"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "chocodan",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:henshin_belt_gavv\",components:{custom_data:{slot_tex1:\"kamenridercraft:chocodan_gochizo\"}},Count:1b},{id:\"kamenridercraft:gavv_legs\",Count:1b},{id:\"kamenridercraft:gavv_troso\",Count:1b},{id:\"kamenridercraft:gavv_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "チョコダンフォーム",
+			"text": "$(l:gavv/items/gochizo#chocodan_gochizo)チョコダンゴチゾウ$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーガヴ",
+			"text": "登場作品:$(li)仮面ライダーガヴ (2024年TV放送)$(br2)$(l:gavv/devices/henshin_belt_gavv)ガヴ$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)ショットブースト$(li)移動速度上昇"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "gurucan",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:henshin_belt_gavv\",components:{custom_data:{slot_tex1:\"kamenridercraft:gurucan_gochizo\"}},Count:1b},{id:\"kamenridercraft:gavv_legs\",Count:1b},{id:\"kamenridercraft:gavv_troso\",Count:1b},{id:\"kamenridercraft:gavv_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "グルキャンフォーム",
+			"text": "$(l:gavv/items/gochizo#gurucan_gochizo)グルキャンゴチゾウ$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーガヴ",
+			"text": "登場作品:$(li)仮面ライダーガヴ (2024年TV放送)$(br2)$(l:gavv/devices/henshin_belt_gavv)ガヴ$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)ジャイアント$(li)重力$(li)移動速度低下 II$(li)耐性 II"
+		},
+      {
+        "type": "patchouli:entity",
+        "anchor": "bakucan",
+        "entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:henshin_belt_gavv\",components:{custom_data:{slot_tex1:\"kamenridercraft:bakucan_gochizo\"}},Count:1b},{id:\"kamenridercraft:gavv_legs\",Count:1b},{id:\"kamenridercraft:gavv_troso\",Count:1b},{id:\"kamenridercraft:gavv_head\",Count:1b}]}",
+        "scale": -1,
+        "offset": 0.1,
+        "name": "バクキャンアシスト",
+        "text": "$(l:gavv/items/gochizo#bakucan_gochizo)バクキャンゴチゾウ$(/l)を使用することで変身可能。"
+      },
+      {
+        "type": "patchouli:text",
+        "title": "仮面ライダーガヴ",
+        "text": "登場作品:$(li)仮面ライダーガヴ (2024年TV放送)$(br2)$(l:gavv/devices/henshin_belt_gavv)ガヴ$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)ジャイアント$(li)キャノン$(li)重力$(li)移動速度低下 II$(li)耐性 II"
+      },
+		{
+			"type": "patchouli:entity",
+			"anchor": "bushel",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:henshin_belt_gavv\",components:{custom_data:{slot_tex1:\"kamenridercraft:bushel_gochizo\"}},Count:1b},{id:\"kamenridercraft:gavv_legs\",Count:1b},{id:\"kamenridercraft:gavv_troso\",Count:1b},{id:\"kamenridercraft:gavv_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ブシュエルフォーム",
+			"text": "$(l:gavv/items/gochizo#bushel_gochizo)ブシュエルゴチゾウ$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーガヴ",
+			"text": "登場作品:$(li)仮面ライダーガヴ (2024年TV放送)$(br2)$(l:gavv/devices/henshin_belt_gavv)ガヴ$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)メリークリスマス$(li)爆スラッシュ$(li)攻撃力上昇"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "caking",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:henshin_belt_gavv\",components:{custom_data:{slot_tex1:\"kamenridercraft:caking_gochizo\"}},Count:1b},{id:\"kamenridercraft:gavv_legs\",Count:1b},{id:\"kamenridercraft:gavv_troso\",Count:1b},{id:\"kamenridercraft:gavv_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ケーキングフォーム",
+			"text": "$(l:gavv/items/gochizo#caking_gochizo)ケーキングゴチゾウ$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーガヴ",
+			"text": "登場作品:$(li)仮面ライダーガヴ (2024年TV放送)$(br2)$(l:gavv/devices/henshin_belt_gavv)ガヴ$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)空腹$(li)攻撃力上昇 II$(li)耐性$(li)移動速度上昇"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "blizzardsorbet",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:henshin_belt_gavv\",components:{custom_data:{slot_tex1:\"kamenridercraft:blizzardsorbei_gochizo\"}},Count:1b},{id:\"kamenridercraft:gavv_legs\",Count:1b},{id:\"kamenridercraft:gavv_troso\",Count:1b},{id:\"kamenridercraft:gavv_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ブリザードソルベフォーム",
+			"text": "$(l:gavv/items/gochizo#blizzardsorbei_gochizo)ブリザードソルベエゴチゾウ$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーガヴ",
+			"text": "登場作品:$(li)仮面ライダーガヴ (2024年TV放送)$(br2)$(l:gavv/devices/henshin_belt_gavv)ガヴ$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇$(li)ブリザード$(li)耐性 II$(li)攻撃力上昇 III"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "over",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:henshin_belt_gavv\",components:{custom_data:{slot_tex1:\"kamenridercraft:gochipod\"}},Count:1b},{id:\"kamenridercraft:gavv_legs\",Count:1b},{id:\"kamenridercraft:gavv_troso\",Count:1b},{id:\"kamenridercraft:gavv_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "オーバーモード",
+			"text": "$(l:gavv/items/gochipod)ゴチポッド$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーガヴ",
+			"text": "登場作品:$(li)仮面ライダーガヴ (2024年TV放送)$(br2)$(l:gavv/devices/henshin_belt_gavv)ガヴ$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)パンチ VII$(li)攻撃力上昇 X (素手状態のみ)$(li)攻撃力上昇 V (武器装備時)$(li)爆パンチ$(li)重力$(li)移動速度低下 II$(li)耐性 IV$(li)跳躍力上昇 II"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "master",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:henshin_belt_gavv\",components:{custom_data:{slot_tex1:\"kamenridercraft:gochipod_master\"}},Count:1b},{id:\"kamenridercraft:gavv_legs\",Count:1b},{id:\"kamenridercraft:gavv_troso\",Count:1b},{id:\"kamenridercraft:gavv_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "マスターモード",
+			"text": "$(l:gavv/items/gochipod)ゴチポッド$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーガヴ",
+			"text": "登場作品:$(li)仮面ライダーガヴ (2024年TV放送)$(br2)$(l:gavv/devices/henshin_belt_gavv)ガヴ$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)攻撃力上昇 V$(li)移動速度上昇 III$(li)耐性 IV$(li)跳躍力上昇 VII"
+		},
+      {
+        "type": "patchouli:entity",
+        "anchor": "amazingummy",
+        "entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:henshin_belt_gavv\",components:{custom_data:{slot_tex1:\"kamenridercraft:amazingummy_gochizo\"}},Count:1b},{id:\"kamenridercraft:gavv_legs\",Count:1b},{id:\"kamenridercraft:gavv_troso\",Count:1b},{id:\"kamenridercraft:gavv_head\",Count:1b}]}",
+        "scale": -1,
+        "offset": 0.1,
+        "name": "アメイジングミフォーム",
+        "text": "$(l:gavv/items/gochizo#amazingummy_gochizo)アメイジングミゴチゾウ$(/l)を使用することで変身可能。"
+      },
+      {
+        "type": "patchouli:text",
+        "title": "仮面ライダーガヴ",
+        "text": "登場作品:$(li)仮面ライダーガヴ (2024年TV放送)$(br2)$(l:gavv/devices/henshin_belt_gavv)ガヴ$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)パンチ VI$(li)攻撃力上昇 IX (素手状態のみ)$(li)レーダー$(li)移動速度上昇 II$(li)耐性 III$(li)ファイアスラッシュ$(li)跳躍力上昇 III"
+      },
+      {
+        "type": "patchouli:entity",
+        "anchor": "hexenheim",
+        "entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:henshin_belt_gavv\",components:{custom_data:{slot_tex1:\"kamenridercraft:hexenheim_gochizo\"}},Count:1b},{id:\"kamenridercraft:gavv_legs\",Count:1b},{id:\"kamenridercraft:gavv_troso\",Count:1b},{id:\"kamenridercraft:gavv_head\",Count:1b}]}",
+        "scale": -1,
+        "offset": 0.1,
+        "name": "ヘクセンハイムフォーム",
+        "text": "$(l:gavv/items/gochizo#hexenheim_gochizo)ヘクセンハイムゴチゾウ$(/l)を使用することで変身可能。"
+      },
+      {
+        "type": "patchouli:text",
+        "title": "仮面ライダーガヴ",
+        "text": "登場作品:$(li)仮面ライダーガヴ お菓子の家の侵略者 (2025年劇場公開)$(br2)$(l:gavv/devices/henshin_belt_gavv)ガヴ$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)スラッシュ IV$(li)攻撃力上昇 IV (武器装備時)$(li)攻撃力上昇 III (素手状態のみ)$(li)移動速度上昇$(li)耐性 III"
+      },
+		{
+			"type": "patchouli:entity",
+			"anchor": "shield_snack",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:henshin_belt_gavv\",components:{custom_data:{slot_tex1:\"kamenridercraft:kungfu_ramen_gochizo\"}},Count:1b},{id:\"kamenridercraft:gavv_legs\",Count:1b},{id:\"kamenridercraft:gavv_troso\",Count:1b},{id:\"kamenridercraft:gavv_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "シールドスナックフォーム",
+			"text": "$(l:gavv/items/gochizo#kungfu_ramen_gochizo)カンフーラーメンゴチゾウ$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーガヴ",
+			"text": "登場作品:$(li)仮面ライダーガヴ お菓子なグルメで Woo！マイ ワカメ～ン！！ (2025年OV発売)$(br2)$(l:gavv/devices/henshin_belt_gavv)ガヴ$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)パンチ III$(li)攻撃力上昇 VI (素手状態のみ)$(li)耐性"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "choco_t",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:henshin_belt_gavv\",components:{custom_data:{slot_tex1:\"kamenridercraft:choco_treasure_gochizo\"}},Count:1b},{id:\"kamenridercraft:gavv_legs\",Count:1b},{id:\"kamenridercraft:gavv_troso\",Count:1b},{id:\"kamenridercraft:gavv_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "チョコティーアシスト",
+			"text": "$(l:gavv/items/gochizo#choco_treasure_gochizo)チョコトレジャーゴチゾウ$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーガヴ",
+			"text": "登場作品:$(li)仮面ライダーガヴ お菓子なグルメで Woo！マイ ワカメ～ン！！ (2025年OV発売)$(br2)$(l:gavv/devices/henshin_belt_gavv)ガヴ$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)パンチ III$(li)攻撃力上昇 VI (素手状態のみ)$(li)耐性"
+		},
+      {
+        "type": "patchouli:entity",
+        "anchor": "shot_snack",
+        "entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:henshin_belt_gavv\",components:{custom_data:{slot_tex1:\"kamenridercraft:umaibo_gochizo\"}},Count:1b},{id:\"kamenridercraft:gavv_legs\",Count:1b},{id:\"kamenridercraft:gavv_troso\",Count:1b},{id:\"kamenridercraft:gavv_head\",Count:1b}]}",
+        "scale": -1,
+        "offset": 0.1,
+        "name": "ショットスナックフォーム",
+        "text": "$(l:gavv/items/gochizo#umaibo_gochizo)うまい棒ゴチゾウ$(/l)を使用することで変身可能。"
+      },
+      {
+        "type": "patchouli:text",
+        "title": "仮面ライダーガヴ",
+        "text": "登場作品:$(li)DXライダーゴチゾウ スペシャルセット -うまい棒コラボver.-(2025年玩具収録)$(br2)$(l:gavv/devices/henshin_belt_gavv)ガヴ$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)パンチ III$(li)攻撃力上昇 VI (素手状態のみ)$(li)耐性"
+      },
+		{
+			"type": "patchouli:entity",
+			"anchor": "partea_scone",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:henshin_belt_gavv\",components:{custom_data:{slot_tex1:\"kamenridercraft:partea_gochizo\"}},Count:1b},{id:\"kamenridercraft:gavv_legs\",Count:1b},{id:\"kamenridercraft:gavv_troso\",Count:1b},{id:\"kamenridercraft:gavv_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "パーティースコーンフォーム",
+			"text": "$(l:gavv/items/gochizo#partea_gochizo)パーティースコーンゴチゾウ$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーガヴ",
+			"text": "登場作品:$(li)仮面ライダーガヴ おかしなお菓子なティーパーティー (2025年上演)$(br2)$(l:gavv/devices/henshin_belt_gavv)ガヴ$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)パンチ II$(li)攻撃力上昇 V (素手状態のみ)$(li)耐性"
+		},
+      {
+        "type": "patchouli:entity",
+        "anchor": "kin_choco",
+        "entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:henshin_belt_gavv\",components:{custom_data:{slot_tex1:\"kamenridercraft:kinchoco_gochizo\"}},Count:1b},{id:\"kamenridercraft:gavv_legs\",Count:1b},{id:\"kamenridercraft:gavv_troso\",Count:1b},{id:\"kamenridercraft:gavv_head\",Count:1b}]}",
+        "scale": -1,
+        "offset": 0.1,
+        "name": "金チョコフォーム",
+        "text": "$(l:gavv/items/gochizo#kinchoco_gochizo)金チョコゴチゾウ$(/l)を使用することで変身可能。"
+      },
+      {
+        "type": "patchouli:text",
+        "title": "仮面ライダーガヴ",
+        "text": "登場作品:$(li)仮面ライダーガヴ ファイナルステージ (2025年上演)$(br2)$(l:gavv/devices/henshin_belt_gavv)ガヴ$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)ショットブースト II$(li)耐性"
+      },
+      {
+        "type": "patchouli:entity",
+        "anchor": "uirou",
+        "entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:henshin_belt_gavv\",components:{custom_data:{slot_tex1:\"kamenridercraft:uirou_gochizo\"}},Count:1b},{id:\"kamenridercraft:gavv_legs\",Count:1b},{id:\"kamenridercraft:gavv_troso\",Count:1b},{id:\"kamenridercraft:gavv_head\",Count:1b}]}",
+        "scale": -1,
+        "offset": 0.1,
+        "name": "ういろうフォーム",
+        "text": "$(l:gavv/items/gochizo#uirou_gochizo)ういろうゴチゾウ$(/l)を使用することで変身可能。"
+      },
+      {
+        "type": "patchouli:text",
+        "title": "仮面ライダーガヴ",
+        "text": "登場作品:$(li)仮面ライダーガヴ ファイナルステージ (2025年上演)$(br2)$(l:gavv/devices/henshin_belt_gavv)ガヴ$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)スラッシュ II$(li)攻撃力上昇 II (武器装備時)$(li)移動速度上昇 II"
+      },
+      {
+        "type": "patchouli:entity",
+        "anchor": "men_sen",
+        "entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:henshin_belt_gavv\",components:{custom_data:{slot_tex1:\"kamenridercraft:mensen_gochizo\"}},Count:1b},{id:\"kamenridercraft:gavv_legs\",Count:1b},{id:\"kamenridercraft:gavv_troso\",Count:1b},{id:\"kamenridercraft:gavv_head\",Count:1b}]}",
+        "scale": -1,
+        "offset": 0.1,
+        "name": "メンセンフォーム",
+        "text": "$(l:gavv/items/gochizo#mensen_gochizo)メンセンゴチゾウ$(/l)を使用することで変身可能。"
+      },
+      {
+        "type": "patchouli:text",
+        "title": "仮面ライダーガヴ",
+        "text": "登場作品:$(li)仮面ライダーガヴ ファイナルステージ (2025年上演)$(br2)$(l:gavv/devices/henshin_belt_gavv)ガヴ$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)攻撃力上昇 II$(li)耐性"
+      },
+      {
+        "type": "patchouli:entity",
+        "anchor": "tako_sen",
+        "entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:henshin_belt_gavv\",components:{custom_data:{slot_tex1:\"kamenridercraft:takosen_gochizo\"}},Count:1b},{id:\"kamenridercraft:gavv_legs\",Count:1b},{id:\"kamenridercraft:gavv_troso\",Count:1b},{id:\"kamenridercraft:gavv_head\",Count:1b}]}",
+        "scale": -1,
+        "offset": 0.1,
+        "name": "たこせんフォーム",
+        "text": "$(l:gavv/items/gochizo#takosen_gochizo)たこせんゴチゾウ$(/l)を使用することで変身可能。"
+      },
+      {
+        "type": "patchouli:text",
+        "title": "仮面ライダーガヴ",
+        "text": "登場作品:$(li)仮面ライダーガヴ ファイナルステージ (2025年上演)$(br2)$(l:gavv/devices/henshin_belt_gavv)ガヴ$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)長腕 II$(li)採掘速度上昇 II"
+      },
+      {
+        "type": "patchouli:entity",
+        "anchor": "ningyo",
+        "entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:henshin_belt_gavv\",components:{custom_data:{slot_tex1:\"kamenridercraft:ningyo_gochizo\"}},Count:1b},{id:\"kamenridercraft:gavv_legs\",Count:1b},{id:\"kamenridercraft:gavv_troso\",Count:1b},{id:\"kamenridercraft:gavv_head\",Count:1b}]}",
+        "scale": -1,
+        "offset": 0.1,
+        "name": "ニンギョーフォーム",
+        "text": "$(l:gavv/items/gochizo#ningyo_gochizo)ニンギョーゴチゾウ$(/l)を使用することで変身可能。"
+      },
+      {
+        "type": "patchouli:text",
+        "title": "仮面ライダーガヴ",
+        "text": "登場作品:$(li)仮面ライダーガヴ ファイナルステージ (2025年上演)$(br2)$(l:gavv/devices/henshin_belt_gavv)ガヴ$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)スラッシュ II$(li)攻撃力上昇 II (武器装備時)$(li)移動速度上昇"
+      },
+		{
+			"type": "patchouli:entity",
+			"anchor": "chocohone",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:henshin_belt_gavv\",components:{custom_data:{slot_tex1:\"kamenridercraft:charapaki_gochizo\"}},Count:1b},{id:\"kamenridercraft:gavv_legs\",Count:1b},{id:\"kamenridercraft:gavv_troso\",Count:1b},{id:\"kamenridercraft:gavv_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "チョコホネフォーム",
+			"text": "$(l:gavv/items/gochizo#charapaki_gochizo)キャラパキゴチゾウ$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーガヴ",
+			"text": "登場作品:$(li)SG キャラパキゴチゾウ (2024年玩具収録)$(br2)$(l:gavv/devices/henshin_belt_gavv)ガヴ$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 V$(li)跳躍力上昇 II"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "chocohone_special",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:henshin_belt_gavv\",components:{custom_data:{slot_tex1:\"kamenridercraft:charapaki_gochizo_special\"}},Count:1b},{id:\"kamenridercraft:gavv_legs\",Count:1b},{id:\"kamenridercraft:gavv_troso\",Count:1b},{id:\"kamenridercraft:gavv_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "チョコホネフォーム(スペシャルセットVer.)",
+			"text": "$(l:gavv/items/gochizo#charapaki_gochizo_special)キャラパキゴチゾウ(スペシャルセットVer.)$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーガヴ",
+			"text": "登場作品:$(li)SG キャラパキゴチゾウ (2024年玩具収録)$(br2)$(l:gavv/devices/henshin_belt_gavv)ガヴ$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 V$(li)跳躍力上昇 II"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "fishingummy",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:henshin_belt_gavv\",components:{custom_data:{slot_tex1:\"kamenridercraft:tsurigummy_gochizo\"}},Count:1b},{id:\"kamenridercraft:gavv_legs\",Count:1b},{id:\"kamenridercraft:gavv_troso\",Count:1b},{id:\"kamenridercraft:gavv_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "フィッシングミアシスト",
+			"text": "$(l:gavv/items/gochizo#tsurigummy_gochizo)釣りグミゴチゾウ$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーガヴ",
+			"text": "登場作品:$(li)DXライダーゴチゾウスペシャルセット (2024年玩具収録)$(br2)$(l:gavv/devices/henshin_belt_gavv)ガヴ$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)魚!$(li)移動速度上昇$(li)跳躍力上昇 II"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "tirol",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:henshin_belt_gavv\",components:{custom_data:{slot_tex1:\"kamenridercraft:tirolchocolate_gochizo_variety\"}},Count:1b},{id:\"kamenridercraft:gavv_legs\",Count:1b},{id:\"kamenridercraft:gavv_troso\",Count:1b},{id:\"kamenridercraft:gavv_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "チロルフォーム",
+			"text": "$(l:gavv/items/gochizo#tirolchocolate_gochizo_variety)チロルチョコゴチゾウ(バラエティーパックver.)$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーガヴ",
+			"text": "登場作品:$(li)DXライダーゴチゾウスペシャルセット チロルチョココラボver (2025年玩具収録)$(br2)$(l:gavv/devices/henshin_belt_gavv)ガヴ$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)ショットブースト$(li)移動速度上昇"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "boonboomger",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:henshin_belt_gavv\",components:{custom_data:{slot_tex1:\"kamenridercraft:boonboomger_gochizo\"}},Count:1b},{id:\"kamenridercraft:gavv_legs\",Count:1b},{id:\"kamenridercraft:gavv_troso\",Count:1b},{id:\"kamenridercraft:gavv_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ブンブンジャーアシスト",
+			"text": "$(l:gavv/items/gochizo#boonboomger_gochizo)ブンブンジャーゴチゾウ$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーガヴ",
+			"text": "登場作品:$(li)てれびくん (2024年11月号収録)$(br2)$(l:gavv/devices/henshin_belt_gavv)ガヴ$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 V$(li)跳躍力上昇 II"
+		}
+	]
+}

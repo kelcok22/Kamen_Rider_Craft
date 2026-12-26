@@ -1,0 +1,17 @@
+{
+	"name": "仮面ライダードラド",
+	"icon": "kamenridercraft:gotchard_logo",
+	"category": "kamenridercraft:gotchard/mobs",
+	"sortnum": 9,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"entity": "kamenridercraft:dorado",
+			"text": "登場作品:$(li)仮面ライダーガッチャード ザ・フューチャー・デイブレイク (2024年劇場公開)$(br)体力: 200"
+		},
+		{
+			"type": "patchouli:text",
+			"text": "$(l:gotchard/mobs/dreatrooper)ドレットルーパー$(/l)を撃破した際に5％の確率で出現します。$(br2)ドロップ品$(li)5-7 $(l:gotchard/items/blank_ride_chemy_card)ブランクカード$(/l)$(li)1 $(l:gotchard/items/ride_chemy_cards#dark_ether_chemy_card)ダークエーテル$(/l)"
+		}
+	]
+}

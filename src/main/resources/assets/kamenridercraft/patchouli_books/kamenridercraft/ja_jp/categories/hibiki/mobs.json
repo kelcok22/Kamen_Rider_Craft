@@ -1,0 +1,7 @@
+{
+  "parent": "kamenridercraft:hibiki/main",
+  "name": "モブ",
+  "description": "仮面ライダー響鬼に関連するすべてのモブの一覧です。",
+  "icon": "kamenridercraft:hibiki_logo",
+  "sortnum": 4
+}

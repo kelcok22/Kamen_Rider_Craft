@@ -1,0 +1,19 @@
+{
+	"name": "RXコア",
+	"icon": "kamenridercraft:rx_core",
+	"category": "kamenridercraft:black_rx/items",
+	"sortnum": 2,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダーBLACK RX (1988年TV放送)$(br2)$(l:black_rx/devices/sun_riser)サンライザー$(/l)装備時に使用すると$(l:black_rx/riders/black_rx#black_rx)基本フォーム$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:rx_core",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:black_rx/mobs/grey_chap)グレーチャップ$(/l)"
+		}
+	]
+}

@@ -1,0 +1,36 @@
+{
+	"name": "アナザージオウ",
+	"icon": "kamenridercraft:another_ziku_driver_zi_o",
+	"category": "kamenridercraft:zi_o/riders",
+	"sortnum": 26,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+          "anchor": "zi_o",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:another_ziku_driver_zi_o\",components:{custom_data:{slot_tex1:\"kamenridercraft:another_zi_o_watch\"}},Count:1b},{id:\"kamenridercraft:zi_o_legs\",Count:1b},{id:\"kamenridercraft:zi_o_troso\",Count:1b},{id:\"kamenridercraft:zi_o_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": " ",
+			"text": "$(l:zi_o/items/anotherwatches#another_zi_o_watch)アナザージオウウォッチ$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "アナザージオウ",
+			"text": "登場作品:$(li)仮面ライダージオウ (2018年TV放送)$(br2)$(l:zi_o/devices/another_ziku_driver_zi_o)アナザージオウドライバー$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 II$(li)採掘速度上昇$(li)攻撃力上昇"
+		},
+      {
+        "type": "patchouli:entity",
+        "anchor": "zi_o_ii",
+        "entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:another_ziku_driver_zi_o\",components:{custom_data:{slot_tex1:\"kamenridercraft:another_zi_o_ii_watch\"}},Count:1b},{id:\"kamenridercraft:zi_o_legs\",Count:1b},{id:\"kamenridercraft:zi_o_troso\",Count:1b},{id:\"kamenridercraft:zi_o_head\",Count:1b}]}",
+        "scale": -1,
+        "offset": 0.1,
+        "name": " ",
+        "text": "$(l:zi_o/items/anotherwatches#another_zi_o_ii_watch)アナザージオウIIウォッチ$(/l)を使用することで変身可能。"
+      },
+      {
+        "type": "patchouli:text",
+        "title": "アナザージオウII",
+        "text": "登場作品:$(li)仮面ライダージオウ (2018年TV放送)$(br2)$(l:zi_o/devices/another_ziku_driver_zi_o)アナザージオウドライバー$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 III$(li)採掘速度上昇 II$(li)攻撃力上昇 II"
+      }
+	]
+}

@@ -1,0 +1,36 @@
+{
+	"name": "メタマテリアム",
+	"icon": "kamenridercraft:projection_capsem",
+	"category": "kamenridercraft:zeztz/riders",
+	"sortnum": 8,
+	"pages": [
+      {
+        "type": "patchouli:entity",
+        "anchor": "projection",
+        "entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:metamateriam_belt\",components:{custom_data:{slot_tex1:\"kamenridercraft:projection_capsem_metamateriam\"}},Count:1b},{id:\"kamenridercraft:zeztz_legs\",Count:1b},{id:\"kamenridercraft:zeztz_troso\",Count:1b},{id:\"kamenridercraft:zeztz_head\",Count:1b}]}",
+        "scale": -1,
+        "offset": 0.1,
+        "name": "テクロノムプロジェクション",
+        "text": "$(l:zeztz/items/capsems#projection_capsem)プロジェクションカプセム$(/l)を使用することで変身可能。"
+      },
+      {
+        "type": "patchouli:text",
+        "title": "メタマテリアム",
+        "text": "登場作品:$(li)仮面ライダーゼッツ (2025年TV放送)$(br2)$(l:zeztz/devices/metamateriam_belt)メタマテリアムベルト$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇$(li)跳躍力上昇 II"
+      },
+      {
+        "type": "patchouli:entity",
+        "anchor": "plasma",
+        "entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:metamateriam_belt\",components:{custom_data:{slot_tex1:\"kamenridercraft:plasma_capsem_metamateriam\"}},Count:1b},{id:\"kamenridercraft:zeztz_legs\",Count:1b},{id:\"kamenridercraft:zeztz_troso\",Count:1b},{id:\"kamenridercraft:zeztz_head\",Count:1b}]}",
+        "scale": -1,
+        "offset": 0.1,
+        "name": "イナズマプラズマ",
+        "text": "$(l:zeztz/items/capsems#plasma_capsem)プラズマカプセム$(/l)を使用することで変身可能。"
+      },
+      {
+        "type": "patchouli:text",
+        "title": "メタマテリアム",
+        "text": "登場作品:$(li)仮面ライダーノクス 変身講座 (2026年配信開始)$(br2)$(l:zeztz/devices/metamateriam_belt)メタマテリアムベルト$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)パンチ IV$(li)攻撃力上昇 VII (素手状態のみ)$(li)攻撃力上昇 II (武器装備時)$(li)移動速度上昇 II$(li)サンダーパンチ"
+      }
+    ]
+}

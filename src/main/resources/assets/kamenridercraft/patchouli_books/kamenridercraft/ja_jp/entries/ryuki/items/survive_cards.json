@@ -1,0 +1,58 @@
+{
+	"name": "サバイブカード",
+	"icon": "kamenridercraft:survive_rekka",
+	"category": "kamenridercraft:ryuki/items",
+	"sortnum": 2,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"anchor": "survive_rekka",
+			"text": "登場作品:$(li)仮面ライダー龍騎 (2002年TV放送)$(br2)$(l:ryuki/devices/v_buckle#v_buckle_ryuki)Vバックル(龍騎)$(/l)装備時に使用すると$(l:ryuki/riders/ryuki#survive)龍騎サバイブ$(/l)に変身できます。$(br2)$(l:ryuki/devices/v_buckle#v_buckle_ryuga)Vバックル(リュウガ)$(/l)装備時に使用すると$(l:ryuki/riders/ryuga#survive)リュウガサバイブ$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:survive_rekka",
+			"text": "ドロップするmob$(li)$(l:ryuki/mobs/odin)仮面ライダーオーディン$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "survive_shippu",
+			"title": "サバイブカード(疾風)",
+			"text": "登場作品:$(li)仮面ライダー龍騎 (2002年TV放送)$(br2)$(l:ryuki/devices/v_buckle#v_buckle_knight)Vバックル(ナイト)$(/l)装備時に使用すると$(l:ryuki/riders/knight#survive)ナイトサバイブ$(/l)に変身できます。$(br2)$(l:ryuki/devices/v_buckle#v_buckle_raia)Vバックル(ライア)$(/l)装備時に使用すると$(l:ryuki/riders/raia#survive)ライアサバイブ$(/l)に変身できます。$(br2)$(l:ryuki/devices/v_buckle#v_buckle_ouja)Vバックル(王蛇)$(/l)装備時に使用すると$(l:ryuki/riders/ouja#survive_sic)王蛇サバイブ$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:survive_shippu",
+			"title": " ",
+			"text": "ドロップするmob$(li)$(l:ryuki/mobs/odin)仮面ライダーオーディン$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "survive_mugen",
+			"title": "サバイブカード(無限)",
+			"text": "登場作品:$(li)仮面ライダー龍騎 (2002年TV放送)$(br2)$(l:ryuki/devices/v_buckle#v_buckle_ouja)Vバックル(王蛇)$(/l)装備時に使用すると$(l:ryuki/riders/ouja#survive)王蛇サバイブ$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:survive_mugen",
+			"title": " ",
+			"text": "ドロップするmob$(li)$(l:ryuki/mobs/odin)仮面ライダーオーディン$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "survive_black",
+			"title": "サバイブカード(ブラック)",
+			"text": "登場作品:$(li)ライダーヒーローシリーズ(てれびくん応募企画限定) (2003年玩具収録)$(br2)$(l:ryuki/devices/v_buckle#v_buckle_ryuki)Vバックル(龍騎)$(/l)装備時に使用すると$(l:ryuki/riders/ryuki#survive_black)ブラックサバイブ$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:survive_black",
+			"title": " ",
+			"text": "サバイバルでの入手は現時点で不可能です。"
+		}
+	]
+}

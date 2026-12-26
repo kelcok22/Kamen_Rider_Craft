@@ -1,0 +1,16 @@
+{
+	"name": "ベイルドライバー",
+	"icon": "kamenridercraft:vail_driver",
+	"category": "kamenridercraft:revice/devices",
+	"sortnum": 7,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダーリバイス (2021年TV放送)$(br2)$(l:revice/devices/armor)リバイス装備一式$(/l)と共に装備すると$(l:revice/riders/vail)仮面ライダーベイル$(/l)に変身できます。$(br2)バイスタンプを2スタック分まで収納できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:revice/vail_driver"
+		}
+	]
+}

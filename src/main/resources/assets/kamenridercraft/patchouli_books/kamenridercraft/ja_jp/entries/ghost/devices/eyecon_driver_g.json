@@ -1,0 +1,16 @@
+{
+	"name": "アイコンドライバーG",
+	"icon": "kamenridercraft:eyecon_driver_g",
+	"category": "kamenridercraft:ghost/devices",
+	"sortnum": 2,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダーゴースト (2015年TV放送)$(br2)$(l:ghost/devices/armor)ゴースト装備一式$(/l)と共に装備すると$(l:ghost/riders/ghost#grateful)仮面ライダーゴースト グレイトフル魂$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:ghost/eyecon_driver_g"
+		}
+	]
+}

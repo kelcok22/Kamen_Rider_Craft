@@ -1,0 +1,65 @@
+{
+	"name": "ヴィジョンドライバー",
+	"icon": "kamenridercraft:vision_driver_glare",
+	"category": "kamenridercraft:geats/devices",
+	"sortnum": 3,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"anchor": "vision_driver_glare",
+			"text": "登場作品:$(li)仮面ライダーギーツ (2022年TV放送)$(br2)$(l:geats/devices/armor)ギーツ装備一式$(/l)共に装備すると$(l:geats/riders/glare)仮面ライダーグレア$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:geats/vision_driver_glare",
+          "text": "ドロップするmob:$(li)$(l:geats/mobs/glare)仮面ライダーグレア$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "vision_driver_glare2",
+			"title": "ヴィジョンドライバー (グレア2)",
+			"text": "登場作品:$(li)仮面ライダーギーツ (2022年TV放送)$(br2)$(l:geats/devices/armor)ギーツ装備一式$(/l)共に装備すると$(l:geats/riders/glare2)仮面ライダーグレア2$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:geats/vision_driver_glare2",
+          "text": "ドロップするmob:$(li)$(l:geats/mobs/glare2)仮面ライダーグレア2$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "vision_driver_gazer",
+			"title": "ヴィジョンドライバー (ゲイザー)",
+			"text": "登場作品:$(li)仮面ライダーギーツ (2022年TV放送)$(br2)$(l:geats/devices/armor)ギーツ装備一式$(/l)共に装備すると$(l:geats/riders/gazer)仮面ライダーゲイザー$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:geats/vision_driver_gazer",
+          "text": "ドロップするmob:$(li)$(l:geats/mobs/gazer)仮面ライダーゲイザー$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "vision_driver_gazer_suel",
+			"title": "ヴィジョンドライバー (スエルゲイザー)",
+			"text": "登場作品:$(li)仮面ライダーギーツ (2022年TV放送)$(br2)$(l:geats/devices/armor)ギーツ装備一式$(/l)共に装備すると$(l:geats/riders/suel_gazer)仮面ライダースエルゲイザー$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:geats/vision_driver_gazer_suel"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "vision_driver_jyamato_glare",
+			"title": "ヴィジョンドライバー (ジャマトゲイザー)",
+			"text": "登場作品:$(li)仮面ライダーギーツ ファイナルステージ (2023年上演)$(br2)$(l:geats/devices/armor)ギーツ装備一式$(/l)共に装備すると$(l:geats/riders/jyamato_gazer)仮面ライダージャマトゲイザー$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:geats/vision_driver_jyamato_glare"
+		}
+	]
+}

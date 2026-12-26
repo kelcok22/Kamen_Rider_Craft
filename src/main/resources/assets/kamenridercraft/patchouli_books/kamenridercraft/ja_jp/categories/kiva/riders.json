@@ -1,0 +1,7 @@
+{
+	"parent": "kamenridercraft:kiva/main",
+    "name": "ライダー",
+    "description": "仮面ライダーキバに関連するプレイヤーが変身可能なライダーと怪人一覧です。",
+    "icon": "kamenridercraft:kivahead",
+    "sortnum": 0
+}

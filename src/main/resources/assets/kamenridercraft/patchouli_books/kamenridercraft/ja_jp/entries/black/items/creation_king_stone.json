@@ -1,0 +1,16 @@
+{
+	"name": "創世キングストーン",
+	"icon": "kamenridercraft:creation_king_stone",
+	"category": "kamenridercraft:black/items",
+	"sortnum": 4,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダー3Dバトル FROM ガンバライジング ドライブ登場Ver. (2014年上映)$(br2)$(l:black/devices/shadow_charger)シャドーチャージャー$(/l)装備時に使用すると$(l:black/riders/shadow_moon#red_shadow_moon)レッドシャドームーン$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:black/creatin_king_stone"
+		}
+	]
+}

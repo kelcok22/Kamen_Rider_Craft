@@ -1,0 +1,16 @@
+{
+	"name": "アックスカリバー",
+	"icon": "kamenridercraft:axcalibur",
+	"category": "kamenridercraft:wizard/arsenal",
+	"sortnum": 1,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダーウィザード (2012年TV放送)$(br2)$(l:wizard/riders/wizard#infinity)インフィニティスタイル$(/l)の使用する武器として登場しました。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:wizard/axcalibur"
+		}
+	]
+}

@@ -1,0 +1,21 @@
+{
+	"name": "仮面ライダー慈玄",
+	"icon": "kamenridercraft:chaos_driver_jigen",
+	"category": "kamenridercraft:ride_kamens/riders",
+	"sortnum": 3,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:chaos_driver_jigen\",Count:1b},{id:\"kamenridercraft:ride_kamens_legs\",Count:1b},{id:\"kamenridercraft:ride_kamens_troso\",Count:1b},{id:\"kamenridercraft:ride_kamens_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": " ",
+			"text": ""
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダー慈玄",
+			"text": "登場作品:$(li)ライドカメンズ (2024年サービス開始)$(br2)$(l:ride_kamens/devices/chaos_driver#chaos_driver_jigen)カオスドライバー(慈玄)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)パンチ II$(li)採掘速度上昇$(li)跳躍力上昇 II$(li)攻撃力上昇 V (素手状態のみ)$(li)攻撃力上昇 II (武器装備時)"
+		}
+	]
+}

@@ -1,0 +1,21 @@
+{
+	"name": "仮面ライダージュウガ",
+	"icon": "kamenridercraft:juuga_driver",
+	"category": "kamenridercraft:revice/riders",
+	"sortnum": 19,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:juuga_driver\",Count:1b},{id:\"kamenridercraft:revice_legs\",Count:1b},{id:\"kamenridercraft:revice_troso\",Count:1b},{id:\"kamenridercraft:revice_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": " ",
+			"text": ""
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダージュウガ",
+			"text": "登場作品:$(li)仮面ライダーリバイス (2021年TV放送)$(br2)$(l:revice/devices/juuga_driver)ジュウガドライバー$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)パンチ VII$(li)攻撃力上昇 X (素手状態のみ)$(li)攻撃力上昇 IV (武器装備時)$(li)移動速度上昇 IV$(li)耐性 IV$(li)水中呼吸$(li)暗視$(li)採掘速度上昇 III$(li)跳躍力上昇"
+		}
+	]
+}

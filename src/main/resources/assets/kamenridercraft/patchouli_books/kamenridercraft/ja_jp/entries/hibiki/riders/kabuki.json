@@ -1,0 +1,21 @@
+{
+	"name": "仮面ライダー歌舞鬼",
+	"icon": "kamenridercraft:henshin_onsa_kabuki",
+	"category": "kamenridercraft:hibiki/riders",
+	"sortnum": 14,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:kabukidriver\",Count:1b},{id:\"kamenridercraft:hibikilegs\",Count:1b},{id:\"kamenridercraft:hibikitroso\",Count:1b},{id:\"kamenridercraft:hibikihead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": " ",
+			"text": ""
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダー歌舞鬼",
+			"text": "登場作品:$(li)劇場版 仮面ライダー響鬼と7人の戦鬼 (2005年劇場公開)$(br2)$(l:hibiki/devices/ongekiko#kabukidriver)音撃鼓(歌舞鬼)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇$(li)耐性 III$(li)採掘速度上昇 II$(li)跳躍力上昇 II$(li)火炎耐性$(li)攻撃力上昇 IV"
+		}
+	]
+}

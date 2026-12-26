@@ -1,0 +1,36 @@
+{
+	"name": "仮面ライダーチェイサー",
+	"icon": "kamenridercraft:mach_driver_honoh_chaser",
+	"category": "kamenridercraft:drive/riders",
+	"sortnum": 2,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"anchor": "chaser",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:mach_driver_honoh_chaser\",components:{custom_data:{slot_tex1:\"kamenridercraft:signal_chaser\"}},Count:1b},{id:\"kamenridercraft:drive_legs\",Count:1b},{id:\"kamenridercraft:drive_troso\",Count:1b},{id:\"kamenridercraft:drive_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": " ",
+			"text": "$(l:drive/items/signal_bikes#signal_chaser)シグナルチェイサー$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーチェイサー",
+			"text": "登場作品:$(li)仮面ライダードライブ (2014年TV放送)$(br2)$(l:drive/devices/mach_driver_honoh#mach_driver_honoh_chaser)マッハドライバー炎(チェイサー)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 IV$(li)耐性 III$(li)跳躍力上昇 II$(li)攻撃力上昇 IV"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "hayai",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:mach_driver_honoh_chaser\",components:{custom_data:{slot_tex1:\"kamenridercraft:proto_speedshift_chaser\"}},Count:1b},{id:\"kamenridercraft:drive_legs\",Count:1b},{id:\"kamenridercraft:drive_troso\",Count:1b},{id:\"kamenridercraft:drive_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "チェイサーハヤーイ",
+			"text": "$(l:drive/items/shift_cars#proto_speedshift)シフトスピードプロトドライブ$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーチェイサー",
+			"text": "登場作品:$(li)仮面ライダードライブ (2014年TV放送)$(br2)$(l:drive/devices/mach_driver_honoh#mach_driver_honoh_chaser)マッハドライバー炎(チェイサー)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 IX$(li)耐性 III$(li)跳躍力上昇 II$(li)攻撃力上昇 IV"
+		}
+	]
+}

@@ -1,0 +1,33 @@
+{
+	"name": "ヴァルバラドローバックル",
+	"icon": "kamenridercraft:valvaradraw_buckle",
+	"category": "kamenridercraft:gotchard/devices",
+	"sortnum": 9,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"anchor": "valvaradraw_buckle",
+			"text": "登場作品:$(li)仮面ライダーガッチャード (2023年TV放送)$(br2)$(l:gotchard/devices/armor)ガッチャード装備一式$(/l)と共に装備すると$(l:gotchard/riders/valvarad)ヴァルバラド$(/l)に変身できます。$(br2)ライドケミーカードを10スタックまで収納できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:valvaradraw_buckle",
+			"title": " ",
+			"text": "足に何も装備していない状態で$(l:gotchard/arsenal/valvarusher)ヴァルバラッシャー$(/l)を撃つことで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "valvaradraw_buckle_lachesis",
+			"title": "ヴァルバラドローバックル",
+			"text": "登場作品:$(li)仮面ライダーガッチャード (2023年TV放送)$(br2)$(l:gotchard/devices/armor)ガッチャード装備一式$(/l)と共に装備すると$(l:gotchard/riders/valvarad_lachesis)ヴァルバラド(ラケシス)$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:valvaradraw_buckle_lachesis",
+			"title": " ",
+			"text": "足に何も装備していない状態で$(l:gotchard/items/replichemy_cards#madwheel_repli_chemy_card)レプリマッドウィール$(/l)をオフハンドに持ちながら$(l:gotchard/arsenal/valvarusher)ヴァルバラッシャー$(/l)を撃つことで変身可能。"
+		}
+	]
+}

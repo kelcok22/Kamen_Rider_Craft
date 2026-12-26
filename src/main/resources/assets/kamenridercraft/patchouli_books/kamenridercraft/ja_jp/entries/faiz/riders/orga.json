@@ -1,0 +1,21 @@
+{
+	"name": "仮面ライダーオーガ",
+	"icon": "kamenridercraft:orga_mission_memory",
+	"category": "kamenridercraft:faiz/riders",
+	"sortnum": 4,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:orga_driver\",Count:1b},{id:\"kamenridercraft:faizlegs\",Count:1b},{id:\"kamenridercraft:faiztroso\",Count:1b},{id:\"kamenridercraft:faizhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": " ",
+			"text": ""
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーオーガ",
+			"text": "登場作品:$(li)劇場版 仮面ライダー555 パラダイス・ロスト (2003年劇場公開)$(br2)$(l:faiz/devices/orga_driver)オーガドライバー$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度低下 II$(li)耐性 V$(li)暗視$(li)再生能力$(li)攻撃力上昇 V"
+		}
+	]
+}

@@ -1,0 +1,16 @@
+{
+  "name": "マイクロチェイン",
+  "icon": "kamenridercraft:micro_chain",
+  "category": "kamenridercraft:zx/arsenal",
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "登場作品:登場作品:$(li)10号誕生!仮面ライダー全員集合!! (1984年TV放送)$(br2)$(l:zx/riders/zx)仮面ライダーZX$(/l)の使用する武器として登場しました。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "kamenridercraft:zx/micro_chain"
+    }
+  ]
+}

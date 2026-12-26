@@ -1,0 +1,1276 @@
+{
+	"name": "バイスタンプ",
+	"icon": "kamenridercraft:rex_vistamp",
+	"category": "kamenridercraft:revice/items",
+	"sortnum": 1,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"anchor": "rex_vistamp",
+			"text": "登場作品:$(li)仮面ライダーリバイス (2021年TV放送)$(br2)$(l:revice/devices/revice_driver#revice_driver)リバイスドライバー$(/l)の作成に使用されます。$(br2)$(l:revice/devices/revice_driver#revice_driver)リバイスドライバー$(/l)装備時に使用すると$(l:revice/riders/revi#rex)レックスゲノム$(/l)に変身できます。$(br2)$(l:revice/devices/vice_belt)バディーバックル$(/l)装備時に使用すると$(l:revice/riders/vice#rex)レックスゲノム$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:rex_vistamp",
+			"text": "$(l:misc/items/bicycle_spawn_egg)自転車$(/l)に対して使用すると$(l:misc/items/bicycle_spawn_egg#vice_bike)バイス自転車$(/l)に変化します。$(br2)$(l:misc/blocks/machine_blocks#vistamp_bar)バイスタンプバー$(/l)に$(l:revice/items/proto_vistamp)ブランクバイスタンプ$(/l)を使用することで入手可能。$(br2)ドロップするmob:$(li)$(l:revice/mobs/giff_junior)ギフジュニア$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "barid_rex_vistamp_closed",
+			"title": "未完成のバリッドレックスバイスタンプ",
+			"text": "登場作品:$(li)仮面ライダーリバイス (2021年TV放送)"
+		},
+		{
+			"type": "patchouli:crafting",
+            "title": " ",
+			"recipe": "kamenridercraft:revice/barid_rex_vistamp_closed"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "barid_rex_vistamp",
+			"title": "バリッドレックスバイスタンプ",
+			"text": "登場作品:$(li)仮面ライダーリバイス (2021年TV放送)$(br2)$(l:revice/devices/revice_driver#revice_driver)リバイスドライバー$(/l)装備時に使用すると$(l:revice/riders/revi#barid_rex)バリッドレックスゲノム$(/l)に変身できます。$(br2)$(l:revice/devices/vice_belt)バディーバックル$(/l)装備時に使用すると$(l:revice/riders/vice#barid_rex)バリッドレックスゲノム$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+            "title": " ",
+			"recipe": "kamenridercraft:revice/barid_rex_vistamp"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "volcano_vistamp",
+			"title": "ボルケーノレックスバイスタンプ",
+			"text": "登場作品:$(li)仮面ライダーリバイス (2021年TV放送)$(br2)$(l:revice/devices/revice_driver#revice_driver)リバイスドライバー$(/l)装備時に使用すると$(l:revice/riders/revi#volcano_rex)ボルケーノレックスゲノム$(/l)に変身できます。$(br2)$(l:revice/devices/vice_belt)バディーバックル$(/l)装備時に使用すると$(l:revice/riders/vice#barid_rex)バリッドレックスゲノム$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:volcano_vistamp",
+			"title": " ",
+			"text": "$(l:revice/items/vistamps#barid_rex_vistamp)バリッドレックスバイスタンプ$(/l)を所持している状態で$(l:misc/blocks/machine_blocks#vistamp_bar)バイスタンプバー$(/l)に$(l:revice/items/proto_vistamp)ブランクバイスタンプ$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "rolling_vistamp",
+			"title": "ローリングバイスタンプ",
+			"text": "登場作品:$(li)仮面ライダーリバイス (2021年TV放送)$(br2)$(l:revice/devices/revice_driver#revice_driver)リバイスドライバー$(/l)装備時に使用すると$(l:revice/riders/revi#jack_revice)ジャックリバイス$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:rolling_vistamp",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:revice/mobs/daiouika_deadman)ダイオウイカ・デッドマン$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "thunder_gale_vistamp",
+			"title": "サンダーゲイルバイスタンプ",
+			"text": "登場作品:$(li)仮面ライダーリバイス (2021年TV放送)$(br2)$(l:revice/devices/revice_driver#revice_driver)リバイスドライバー$(/l)装備時に使用すると$(l:revice/riders/revi#thunder_gale)仮面ライダーリバイス$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:thunder_gale_vistamp",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:revice/mobs/anomalocaris_deadman)アノマロカリス・デッドマン$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "giffard_rex_vistamp",
+			"title": "ギファードレックスバイスタンプ",
+			"text": "登場作品:$(li)仮面ライダーリバイス (2021年TV放送)$(br2)$(l:revice/devices/revice_driver#revice_driver)リバイスドライバー$(/l)装備時に使用すると$(l:revice/riders/revi#ultimate)アルティメットリバイ$(/l)に変身できます。$(br2)$(l:revice/devices/vice_belt)バディーバックル$(/l)装備時に使用すると$(l:revice/riders/vice#ultimate)アルティメットバイス$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:revice/giffard_rex_vistamp"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "fifty_gale_vistamp",
+			"title": "フィフティーゲイルバイスタンプ",
+			"text": "登場作品:$(li)劇場版 仮面ライダーリバイス バトルファミリア (2022年劇場公開)$(br2)$(l:revice/devices/revice_driver#revice_driver)リバイスドライバー$(/l)装備時に使用すると$(l:revice/riders/revi#fifty_gale)仮面ライダー五十嵐$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:revice/fifty_gale_vistamp"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "gold_spino_vistamp",
+			"title": "ゴールドスピノバイスタンプ",
+			"text": "登場作品:$(li)仮面ライダーリバイス 2号ライダーはじめました～♪ (2022年OV発売)$(br2)$(l:revice/devices/revice_driver#revice_driver)リバイスドライバー$(/l)装備時に使用すると$(l:revice/riders/revi#gold_spino)ゴールドスピノゲノム$(/l)に変身できます。$(br2)$(l:revice/devices/vice_belt)バディーバックル$(/l)装備時に使用すると$(l:revice/riders/vice#gold_spino)ゴールドスピノゲノム$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:revice/gold_spino_vistamp"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "true_rex_vistamp",
+			"title": "トゥルーレックスバイスタンプ",
+			"text": "登場作品:$(li)仮面ライダーリバイス ファイナルステージ＆番組キャストトークショー (2022年上演)$(br2)$(l:revice/devices/revice_driver#revice_driver)リバイスドライバー$(/l)装備時に使用すると$(l:revice/riders/revi#revice_shin)リバイスシン$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:revice/true_rex_vistamp"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "eagle_vistamp",
+			"title": "イーグルバイスタンプ",
+			"text": "登場作品:$(li)仮面ライダーリバイス (2021年TV放送)$(br2)$(l:revice/devices/revice_driver#revice_driver)リバイスドライバー$(/l)装備時に使用すると$(l:revice/riders/revi#eagle)イーグルゲノム$(/l)に変身できます。$(br2)$(l:revice/devices/vice_belt)バディーバックル$(/l)装備時に使用すると$(l:revice/riders/vice#eagle)イーグルゲノム$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:eagle_vistamp",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#vistamp_bar)バイスタンプバー$(/l)に$(l:revice/items/proto_vistamp)ブランクバイスタンプ$(/l)を使用することで入手可能。$(br2)ドロップするmob:$(li)$(l:revice/mobs/giff_junior)ギフジュニア$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "mammoth_vistamp",
+			"title": "マンモスバイスタンプ",
+			"text": "登場作品:$(li)仮面ライダーリバイス (2021年TV放送)$(br2)$(l:revice/devices/revice_driver#revice_driver)リバイスドライバー$(/l)装備時に使用すると$(l:revice/riders/revi#mammoth)マンモスゲノム$(/l)に変身できます。$(br2)$(l:revice/devices/vice_belt)バディーバックル$(/l)装備時に使用すると$(l:revice/riders/vice#mammoth)マンモスゲノム$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:mammoth_vistamp",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#vistamp_bar)バイスタンプバー$(/l)に$(l:revice/items/proto_vistamp)ブランクバイスタンプ$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "megalodon_vistamp",
+			"title": "メガロドンバイスタンプ",
+			"text": "登場作品:$(li)仮面ライダーリバイス (2021年TV放送)$(br2)$(l:revice/devices/revice_driver#revice_driver)リバイスドライバー$(/l)装備時に使用すると$(l:revice/riders/revi#megalodon)メガロドンゲノム$(/l)に変身できます。$(br2)$(l:revice/devices/vice_belt)バディーバックル$(/l)装備時に使用すると$(l:revice/riders/vice#megalodon)メガロドンゲノム$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:megalodon_vistamp",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#vistamp_bar)バイスタンプバー$(/l)に$(l:revice/items/proto_vistamp)ブランクバイスタンプ$(/l)を使用することで入手可能。$(br2)ドロップするmob:$(li)$(l:revice/mobs/giff_junior)ギフジュニア$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "ptera_vistamp",
+			"title": "プテラバイスタンプ",
+			"text": "登場作品:$(li)仮面ライダーリバイス (2021年TV放送)$(br2)$(l:revice/devices/revice_driver#revice_driver)リバイスドライバー$(/l)装備時に使用すると$(l:revice/riders/revi#ptera)プテラゲノム$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:ptera_vistamp",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#vistamp_bar)バイスタンプバー$(/l)に$(l:revice/items/proto_vistamp)ブランクバイスタンプ$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "lion_vistamp",
+			"title": "ライオンバイスタンプ",
+			"text": "登場作品:$(li)仮面ライダーリバイス (2021年TV放送)$(br2)$(l:revice/devices/revice_driver#revice_driver)リバイスドライバー$(/l)装備時に使用すると$(l:revice/riders/revi#lion)ライオンゲノム$(/l)に変身できます。$(br2)$(l:revice/devices/vice_belt)バディーバックル$(/l)装備時に使用すると$(l:revice/riders/vice#lion)ライオンゲノム$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:lion_vistamp",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#vistamp_bar)バイスタンプバー$(/l)に$(l:revice/items/proto_vistamp)ブランクバイスタンプ$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "jackal_vistamp",
+			"title": "ジャッカルバイスタンプ",
+			"text": "登場作品:$(li)仮面ライダーリバイス (2021年TV放送)$(br2)$(l:revice/devices/revice_driver#revice_driver)リバイスドライバー$(/l)装備時に使用すると$(l:revice/riders/revi#jackal)ジャッカルゲノム$(/l)に変身できます。$(br2)$(l:revice/devices/vice_belt)バディーバックル$(/l)装備時に使用すると$(l:revice/riders/vice#jackal)ジャッカルゲノム$(/l)に変身できます。$(br2)$(l:revice/devices/two_sidriver#two_sidriver_live)ツーサイドライバー(ライブ)$(/l)装備時に使用すると$(l:revice/riders/live#jackal)ジャッカルゲノム$(/l)に変身できます。$(br2)$(l:revice/devices/two_sidriver#two_sidriver_evil)ツーサイドライバー(エビル)$(/l)装備時に使用すると$(l:revice/riders/evil#jackal)ジャッカルゲノム$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:jackal_vistamp",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#vistamp_bar)バイスタンプバー$(/l)に$(l:revice/items/proto_vistamp)ブランクバイスタンプ$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "kong_vistamp",
+			"title": "コングバイスタンプ",
+			"text": "登場作品:$(li)仮面ライダーリバイス (2021年TV放送)$(br2)$(l:revice/devices/revice_driver#revice_driver)リバイスドライバー$(/l)装備時に使用すると$(l:revice/riders/revi#kong)コングゲノム$(/l)に変身できます。$(br2)$(l:revice/devices/vice_belt)バディーバックル$(/l)装備時に使用すると$(l:revice/riders/vice#kong)コングゲノム$(/l)に変身できます。$(br2)$(l:revice/devices/destream_driver)デストリームドライバー$(/l)装備時に使用すると$(l:revice/riders/destream#kong)コングゲノミクス$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:kong_vistamp",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#vistamp_bar)バイスタンプバー$(/l)に$(l:revice/items/proto_vistamp)ブランクバイスタンプ$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "kamakiri_vistamp",
+			"title": "カマキリバイスタンプ",
+			"text": "登場作品:$(li)仮面ライダーリバイス (2021年TV放送)$(br2)$(l:revice/devices/revice_driver#revice_driver)リバイスドライバー$(/l)装備時に使用すると$(l:revice/riders/revi#kamakiri)カマキリゲノム$(/l)に変身できます。$(br2)$(l:revice/devices/vice_belt)バディーバックル$(/l)装備時に使用すると$(l:revice/riders/vice#kamakiri)カマキリゲノム$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:kamakiri_vistamp",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#vistamp_bar)バイスタンプバー$(/l)に$(l:revice/items/proto_vistamp)ブランクバイスタンプ$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "brachio_vistamp",
+			"title": "ブラキオバイスタンプ",
+			"text": "登場作品:$(li)仮面ライダーリバイス (2021年TV放送)$(br2)$(l:revice/devices/revice_driver#revice_driver)リバイスドライバー$(/l)装備時に使用すると$(l:revice/riders/revi#brachio)ブラキオゲノム$(/l)に変身できます。$(br2)$(l:revice/devices/vice_belt)バディーバックル$(/l)装備時に使用すると$(l:revice/riders/vice#brachio)ブラキオゲノム$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:brachio_vistamp",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#vistamp_bar)バイスタンプバー$(/l)に$(l:revice/items/proto_vistamp)ブランクバイスタンプ$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "neo_batta_vistamp",
+			"title": "ネオバッタバイスタンプ",
+			"text": "登場作品:$(li)仮面ライダー ビヨンド・ジェネレーションズ (2021年劇場公開)$(br2)$(l:revice/devices/revice_driver#revice_driver)リバイスドライバー$(/l)装備時に使用すると$(l:revice/riders/revi#neo_batta)ネオバッタゲノム$(/l)に変身できます。$(br2)$(l:revice/devices/vice_belt)バディーバックル$(/l)装備時に使用すると$(l:revice/riders/vice#neo_batta)ネオバッタゲノム$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:neo_batta_vistamp",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#vistamp_bar)バイスタンプバー$(/l)に$(l:revice/items/proto_vistamp)ブランクバイスタンプ$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "kangaroo_vistamp",
+			"title": "カンガルーバイスタンプ",
+			"text": "登場作品:$(li)仮面ライダーリバイス コアラVSカンガルー!! 結婚式のチュ～しんで愛をさけぶ!? (2021年OV発売)$(br2)$(l:revice/devices/revice_driver#revice_driver)リバイスドライバー$(/l)装備時に使用すると$(l:revice/riders/revi#kangaroo)カンガルーゲノム$(/l)に変身できます。$(br2)$(l:revice/devices/vice_belt)バディーバックル$(/l)装備時に使用すると$(l:revice/riders/vice#kangaroo)カンガルーゲノム$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:kangaroo_vistamp",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#vistamp_bar)バイスタンプバー$(/l)に$(l:revice/items/proto_vistamp)ブランクバイスタンプ$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "kirin_vistamp",
+			"title": "キリンバイスタンプ",
+			"text": "登場作品:$(li)仮面ライダーリバイス コアラVSカンガルー!! 結婚式のチュ～しんで愛をさけぶ!? (2021年OV発売)$(br2)$(l:revice/devices/revice_driver#revice_driver)リバイスドライバー$(/l)装備時に使用すると$(l:revice/riders/revi#kirin)キリンゲノム$(/l)に変身できます。$(br2)$(l:revice/devices/vice_belt)バディーバックル$(/l)装備時に使用すると$(l:revice/riders/vice#kirin)キリンゲノム$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:kirin_vistamp",
+			"title": " ",
+			"text": "$(l:misc/items/gashapon_capsules)ガシャポンカプセル$(/l)を開封することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "niwatori_vistamp",
+			"title": "ニワトリバイスタンプ",
+			"text": "登場作品:$(li)仮面ライダーリバイス コアラVSカンガルー!! 結婚式のチュ～しんで愛をさけぶ!? (2021年OV発売)$(br2)$(l:revice/devices/revice_driver#revice_driver)リバイスドライバー$(/l)装備時に使用すると$(l:revice/riders/revi#niwatori)ニワトリゲノム$(/l)に変身できます。$(br2)$(l:revice/devices/vice_belt)バディーバックル$(/l)装備時に使用すると$(l:revice/riders/vice#niwatori)ニワトリゲノム$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:niwatori_vistamp",
+			"title": " ",
+			"text": "$(l:misc/items/gashapon_capsules)ガシャポンカプセル$(/l)を開封することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "funkorogashi_vistamp",
+			"title": "フンコロガシバイスタンプ",
+			"text": "登場作品:$(li)仮面ライダーリバイス コアラVSカンガルー!! 結婚式のチュ～しんで愛をさけぶ!? (2021年OV発売)$(br2)$(l:revice/devices/revice_driver#revice_driver)リバイスドライバー$(/l)装備時に使用すると$(l:revice/riders/revi#funkorogashi)フンコロガシゲノム$(/l)に変身できます。$(br2)$(l:revice/devices/vice_belt)バディーバックル$(/l)装備時に使用すると$(l:revice/riders/vice#funkorogashi)フンコロガシゲノム$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:funkorogashi_vistamp",
+			"title": " ",
+			"text": "$(l:misc/items/gashapon_capsules)ガシャポンカプセル$(/l)を開封することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "bat_vistamp",
+			"title": "バットバイスタンプ",
+			"text": "登場作品:$(li)仮面ライダーリバイス (2021年TV放送)$(br2)$(l:revice/devices/two_sidriver#two_sidriver_live)ツーサイドライバー(ライブ)$(/l)の作成に使用されます。$(br2)$(l:revice/devices/two_sidriver#two_sidriver_live)ツーサイドライバー(ライブ)$(/l)装備時に使用すると$(l:revice/riders/live#bat)バットゲノム$(/l)に変身できます。$(br2)$(l:revice/devices/two_sidriver#two_sidriver_evil)ツーサイドライバー(エビル)$(/l)装備時に使用すると$(l:revice/riders/evil#bat)バットゲノム$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:bat_vistamp",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:revice/mobs/evil)仮面ライダーエビル$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "crow_vistamp",
+			"title": "クローバイスタンプ",
+			"text": "登場作品:$(li)仮面ライダーリバイス (2021年TV放送)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:crow_vistamp",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#vistamp_bar)バイスタンプバー$(/l)に$(l:revice/items/proto_vistamp)ブランクバイスタンプ$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "holy_wing_vistamp",
+			"title": "ホーリーウイングバイスタンプ",
+			"text": "登場作品:$(li)仮面ライダーリバイス (2021年TV放送)$(br2)$(l:revice/devices/two_sidriver#two_sidriver_live)ツーサイドライバー(ライブ)$(/l)装備時に使用すると$(l:revice/riders/live#holy_live)ホーリーライブ$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:holy_wing_vistamp",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:revice/mobs/evil)仮面ライダーエビル$(/l) ($(l:revice/items/vistamps#crow_vistamp)クローバイスタンプ$(/l)を所持している状態でのみドロップ)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "perfect_wing_vistamp",
+			"title": "パーフェクトウイングバイスタンプ",
+			"text": "登場作品:$(li)仮面ライダーリバイス (2021年TV放送)$(br2)$(l:revice/devices/two_sidriver#two_sidriver_live)ツーサイドライバー(ライブ)$(/l)装備時に使用すると$(l:revice/riders/live#evilytylive)エビリティライブ$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:revice/perfect_wing_vistamp"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "mega_bat_vistamp",
+			"title": "メガバットバイスタンプ",
+			"text": "登場作品:$(li)リバイスForward 仮面ライダーライブ&エビル&デモンズ (2023年Vシネマ発売)$(br2)$(l:revice/devices/revice_driver#revice_driver_live)リバイスドライバー(ライブ)$(/l)の作成に使用されます。$(br2)$(l:revice/devices/revice_driver#revice_driver_evil)リバイスドライバー(エビル)$(/l)の作成に使用されます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:revice/mega_bat_vistamp"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "spider_vistamp",
+			"title": "スパイダーバイスタンプ",
+			"text": "登場作品:$(li)仮面ライダーリバイス (2021年TV放送)$(br2)$(l:revice/devices/demons_driver#demons_driver)デモンズドライバー$(/l)の作成に使用されます。$(br2)$(l:revice/devices/demons_driver#demons_driver)デモンズドライバー$(/l)装備時に使用すると$(l:revice/riders/demons#spider)スパイダーゲノム$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:spider_vistamp",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#vistamp_bar)バイスタンプバー$(/l)に$(l:revice/items/proto_vistamp)ブランクバイスタンプ$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "giant_spider_vistamp",
+			"title": "ジャイアントスパイダー",
+			"text": "登場作品:$(li)リバイスForward 仮面ライダーライブ&エビル&デモンズ (2023年Vシネマ発売)$(br2)$(l:revice/devices/demons_driver#demons_driver)デモンズドライバー$(/l)装備時に使用すると$(l:revice/riders/demons#spider)ジャイアントスパイダーゲノム$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:revice/giant_spider_vistamp"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "kuwagata_vistamp",
+			"title": "クワガタバイスタンプ",
+			"text": "登場作品:$(li)仮面ライダーリバイス (2021年TV放送)$(br2)$(l:revice/devices/demons_driver#over_demons_driver)デモンズドライバー(オーバーデモンズ)$(/l)の作成に使用されます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:kuwagata_vistamp",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:revice/mobs/wolf_deadman)ウルフ・デッドマン$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "giraffa_vistamp",
+			"title": "ギラファバイスタンプ",
+			"text": "登場作品:$(li)仮面ライダーギーツ×リバイス MOVIEバトルロワイヤル (2022年劇場公開)$(br2)$(l:revice/devices/demons_driver#get_over_demons_driver)デモンズドライバー(ゲットオーバーデモンズ)$(/l)の作成に使用されます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:revice/giraffa_vistamp"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "batta_vistamp",
+			"title": "バッタバイスタンプ",
+			"text": "登場作品:$(li)仮面ライダーリバイス (2021年TV放送)$(br2)$(l:revice/devices/demons_driver#demons_driver)デモンズドライバー$(/l)装備時に使用すると$(l:revice/riders/demons#batta)バッタゲノミクス$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:batta_vistamp",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#vistamp_bar)バイスタンプバー$(/l)に$(l:revice/items/proto_vistamp)ブランクバイスタンプ$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "mogura_vistamp",
+			"title": "モグラバイスタンプ",
+			"text": "登場作品:$(li)仮面ライダーリバイス (2021年TV放送)$(br2)$(l:revice/devices/demons_driver#demons_driver)デモンズドライバー$(/l)装備時に使用すると$(l:revice/riders/demons#mogura)モグラゲノミクス$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:mogura_vistamp",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#vistamp_bar)バイスタンプバー$(/l)に$(l:revice/items/proto_vistamp)ブランクバイスタンプ$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "scorpion_vistamp",
+			"title": "スコーピオンバイスタンプ",
+			"text": "登場作品:$(li)仮面ライダーリバイス (2021年TV放送)$(br2)$(l:revice/devices/demons_driver#demons_driver)デモンズドライバー$(/l)装備時に使用すると$(l:revice/riders/demons#scorpion)スコーピオンゲノミクス$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:scorpion_vistamp",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#vistamp_bar)バイスタンプバー$(/l)に$(l:revice/items/proto_vistamp)ブランクバイスタンプ$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "anomalocaris_vistamp",
+			"title": "アノマロカリスバイスタンプ",
+			"text": "登場作品:$(li)仮面ライダーリバイス (2021年TV放送)$(br2)$(l:revice/devices/demons_driver#demons_driver)デモンズドライバー$(/l)装備時に使用すると$(l:revice/riders/demons#anomalocaris)アノマロカリスゲノミクス$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:anomalocaris_vistamp",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#vistamp_bar)バイスタンプバー$(/l)に$(l:revice/items/proto_vistamp)ブランクバイスタンプ$(/l)を使用することで入手可能。$(br2)ドロップするmob:$(li)$(l:revice/mobs/anomalocaris_deadman)アノマロカリス・デッドマン$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "cobra_vistamp",
+			"title": "コブラバイスタンプ",
+			"text": "登場作品:$(li)仮面ライダーリバイス (2021年TV放送)$(br2)$(l:revice/devices/libera_driver)リベラドライバー$(/l)の作成に使用されます。$(br2)$(l:revice/devices/libera_driver)リベラドライバー$(/l)装備時に使用すると$(l:revice/riders/jeanne#cobra)コブラゲノム$(/l)に変身できます。$(br2)$(l:revice/devices/lovekov_belt)ラブコフのベルト$(/l)装備時に使用すると$(l:revice/riders/lovekov#lovekov)基本フォーム$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:cobra_vistamp",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#vistamp_bar)バイスタンプバー$(/l)に$(l:revice/items/proto_vistamp)ブランクバイスタンプ$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "kujaku_vistamp",
+			"title": "クジャクバイスタンプ",
+			"text": "登場作品:$(li)仮面ライダーリバイス (2021年TV放送)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:kujaku_vistamp",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#vistamp_bar)バイスタンプバー$(/l)に$(l:revice/items/proto_vistamp)ブランクバイスタンプ$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "turtle_vistamp",
+			"title": "タートルバイスタンプ",
+			"text": "登場作品:$(li)仮面ライダーリバイス (2021年TV放送)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:turtle_vistamp",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#vistamp_bar)バイスタンプバー$(/l)に$(l:revice/items/proto_vistamp)ブランクバイスタンプ$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "hashibiroko_vistamp",
+			"title": "ハシビロコウバイスタンプ",
+			"text": "登場作品:$(li)仮面ライダーリバイス (2021年TV放送)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:hashibiroko_vistamp",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#vistamp_bar)バイスタンプバー$(/l)に$(l:revice/items/proto_vistamp)ブランクバイスタンプ$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "tricera_vistamp",
+			"title": "トリケラバイスタンプ",
+			"text": "登場作品:$(li)仮面ライダージャンヌ&仮面ライダーアギレラ withガールズリミックス (2022年配信開始)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:tricera_vistamp",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#vistamp_bar)バイスタンプバー$(/l)に$(l:revice/items/proto_vistamp)ブランクバイスタンプ$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "king_cobra_vistamp",
+			"title": "キングコブラバイスタンプ",
+			"text": "登場作品:$(li)仮面ライダーリバイス (2021年TV放送)$(br2)$(l:revice/devices/libera_driver)リベラドライバー$(/l)装備時に使用すると$(l:revice/riders/jeanne#invincible)インビンシブルジャンヌ$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:revice/king_cobra_vistamp"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "kabuto_vistamp",
+			"title": "カブトバイスタンプ",
+			"text": "登場作品:$(li)仮面ライダーリバイス (2021年TV放送)$(br2)$(l:revice/devices/vail_driver)ベイルドライバー$(/l)の作成に使用されます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:kabuto_vistamp",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:revice/mobs/vail)クリムゾンベイル$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "crimson_vail_vistamp",
+			"title": "クリムゾンベイルバイスタンプ",
+			"text": "登場作品:$(li)仮面ライダーリバイス (2021年TV放送)$(br2)$(l:revice/devices/vail_belt)クリムゾンベイルベルト$(/l)の作成に使用されます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:crimson_vail_vistamp",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:revice/mobs/vail)クリムゾンベイル$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "hercules_vistamp",
+			"title": "ヘラクレスバイスタンプ",
+			"text": "登場作品:$(li)仮面ライダーリバイス (2021年TV放送)$(br2)$(l:revice/devices/destream_driver)デストリームドライバー$(/l)の作成に使用されます。$(br2)$(l:revice/devices/destream_driver)デストリームドライバー$(/l)装備時に使用すると$(l:revice/riders/destream#hercules)ヘラクレスゲノム$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:hercules_vistamp",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:revice/mobs/vail)クリムゾンベイル$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "crocodile_vistamp",
+			"title": "クロコダイルバイスタンプ",
+			"text": "登場作品:$(li)仮面ライダーリバイス (2021年TV放送)$(br2)$(l:revice/devices/demons_driver#demons_driver)デモンズドライバー$(/l)装備時に使用すると$(l:revice/riders/demons#crocodile)クロコダイルゲノミクス$(/l)に変身できます。$(br2)$(l:revice/devices/destream_driver)デストリームドライバー$(/l)装備時に使用すると$(l:revice/riders/destream#crocodile)クロコダイルゲノミクス$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:crocodile_vistamp",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#vistamp_bar)バイスタンプバー$(/l)に$(l:revice/items/proto_vistamp)ブランクバイスタンプ$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "komodo_dragon_vistamp",
+			"title": "コモドドラゴンバイスタンプ",
+			"text": "登場作品:$(li)仮面ライダーリバイス (2021年TV放送)$(br2)$(l:revice/devices/demons_driver#demons_driver)デモンズドライバー$(/l)装備時に使用すると$(l:revice/riders/demons#komodo_dragon)コモドドラゴンゲノミクス$(/l)に変身できます。$(br2)$(l:revice/devices/destream_driver)デストリームドライバー$(/l)装備時に使用すると$(l:revice/riders/destream#komodo_dragon)コモドドラゴンゲノミクス$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:komodo_dragon_vistamp",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#vistamp_bar)バイスタンプバー$(/l)に$(l:revice/items/proto_vistamp)ブランクバイスタンプ$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "blood_vade_vistamp",
+			"title": "ブラッドベイドバイスタンプ",
+			"text": "登場作品:$(li)仮面ライダーリバイス ファイナルステージ＆番組キャストトークショー (2022年上演)$(br2)$(l:revice/devices/vade_belt)ブラッドベイドベルト$(/l)の作成に使用されます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:blood_vade_vistamp",
+			"title": " ",
+			"text": "$(l:misc/stageshow)ステージショー$(/l)内部にて入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "spider_trooper_vistamp",
+			"title": "トルーパースパイダーバイスタンプ",
+			"text": "登場作品:$(li)仮面ライダーリバイス (2021年TV放送)$(br2)$(l:revice/devices/demons_driver#demons_driver_demons_trooper_a)デモンズドライバー(トルーパーα)$(/l)の作成に使用されます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:spider_trooper_vistamp",
+			"title": " ",
+			"text": "サバイバルでの入手は現時点で不可能です。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "kuwagata_trooper_vistamp",
+			"title": "トルーパークワガタバイスタンプ",
+			"text": "登場作品:$(li)仮面ライダーリバイス (2021年TV放送)$(br2)$(l:revice/devices/demons_driver#demons_driver_demons_trooper_b)デモンズドライバー(トルーパーβ)$(/l)の作成に使用されます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:kuwagata_trooper_vistamp",
+			"title": " ",
+			"text": "サバイバルでの入手は現時点で不可能です。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "queen_bee_vistamp",
+			"title": "クイーンビーバイスタンプ",
+			"text": "登場作品:$(li)仮面ライダーリバイス (2021年TV放送)$(br2)$(l:revice/devices/week_endriver#week_endriver)ウィークエンドライバー(アギレラ)$(/l)の作成に使用されます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:queen_bee_vistamp",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#vistamp_bar)バイスタンプバー$(/l)に$(l:revice/items/vistamps#proto_queen_bee_vistamp)クイーンビープロトバイスタンプ$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "buffalo_vistamp",
+			"title": "バッファローバイスタンプ",
+			"text": "登場作品:$(li)仮面ライダージャンヌ&仮面ライダーアギレラ withガールズリミックス (2022年配信開始)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:buffalo_vistamp",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:revice/mobs/wolf_deadman)ウルフ・デッドマン$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "twin_chimera_vistamp",
+			"title": "ツインキメラバイスタンプ",
+			"text": "登場作品:$(li)「劇場版 仮面ライダーリバイス」スピンオフ配信ドラマ「Birth of Chimera」 (2022年配信開始)$(br2)$(l:revice/devices/chimera_driver#chimera_driver)キメラドライバー(キメラ)$(/l)の作成に使用されます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:revice/twin_chimera_vistamp"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "tri_chimera_vistamp",
+			"title": "トライキメラバイスタンプ",
+			"text": "登場作品:$(li)劇場版 仮面ライダーリバイス バトルファミリア (2022年劇場公開)$(br2)$(l:revice/devices/chimera_driver#chimera_driver_daimon)キメラドライバー(ダイモン)$(/l)の作成に使用されます。$(br2)$(l:revice/devices/lovekov_belt)ラブコフのベルト$(/l)装備時に使用すると$(l:revice/riders/lovekov#snake_woman)蛇女$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:revice/tri_chimera_vistamp"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "juuga_vistamp",
+			"title": "ジュウガバイスタンプ",
+			"text": "登場作品:$(li)仮面ライダーリバイス (2021年TV放送)$(br2)$(l:revice/devices/juuga_driver)ジュウガドライバー$(/l)の作成に使用されます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:revice/juuga_vistamp"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "kraken_vistamp",
+			"title": "クラーケンバイスタンプ",
+			"text": "登場作品:$(li)仮面ライダージュウガVS仮面ライダーオルテカ (2023年配信開始)$(br2)$(l:revice/devices/demons_driver#demons_driver_orteca)デモンズドライバー(オルテカ)$(/l)の作成に使用されます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:kraken_vistamp",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#vistamp_bar)バイスタンプバー$(/l)に$(l:revice/items/vistamps#daiouika_vistamp)ダイオウイカプロトバイスタンプ$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "condor_vistamp",
+			"title": "コンドルバイスタンプ",
+			"text": "登場作品:$(li)仮面ライダーリバイス (2021年TV放送)$(br2)$(l:revice/devices/revice_driver#revice_driver)リバイスドライバー$(/l)装備時に使用すると$(l:revice/riders/revi#condor)コンドルゲノム$(/l)に変身できます。$(br2)$(l:revice/devices/vice_belt)バディーバックル$(/l)装備時に使用すると$(l:revice/riders/vice#condor)コンドルゲノム$(/l)に変身できます。$(br2)$(l:revice/devices/demons_driver#demons_driver)デモンズドライバー$(/l)装備時に使用すると$(l:revice/riders/demons#condor)コンドルゲノミクス$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:condor_vistamp",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#vistamp_bar)バイスタンプバー$(/l)に$(l:revice/items/proto_vistamp)ブランクバイスタンプ$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "white_leo_vistamp",
+			"title": "ホワイトレオバイスタンプ",
+			"text": "登場作品:$(li)DXホワイトレオ&ケツァルコアトルスバイスタンプセット (2021年玩具収録)$(br2)$(l:revice/devices/revice_driver#revice_driver)リバイスドライバー$(/l)装備時に使用すると$(l:revice/riders/revi#white_leo)ホワイトレオゲノム$(/l)に変身できます。$(br2)$(l:revice/devices/vice_belt)バディーバックル$(/l)装備時に使用すると$(l:revice/riders/vice#white_leo)ホワイトレオゲノム$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:white_leo_vistamp",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#vistamp_bar)バイスタンプバー$(/l)に$(l:revice/items/proto_vistamp)ブランクバイスタンプ$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "quetzalcoatlus_vistamp",
+			"title": "ケツァルコアトルスバイスタンプ",
+			"text": "登場作品:$(li)DXホワイトレオ&ケツァルコアトルスバイスタンプセット (2021年玩具収録)$(br2)$(l:revice/devices/revice_driver#revice_driver)リバイスドライバー$(/l)装備時に使用すると$(l:revice/riders/revi#quetzalcoatlus)ケツァルコアトルスゲノム$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:quetzalcoatlus_vistamp",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#vistamp_bar)バイスタンプバー$(/l)に$(l:revice/items/proto_vistamp)ブランクバイスタンプ$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "kajiki_vistamp",
+			"title": "カジキバイスタンプ",
+			"text": "登場作品:$(li)DXカジキバイスタンプ (2021年玩具収録)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:kajiki_vistamp",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#vistamp_bar)バイスタンプバー$(/l)に$(l:revice/items/proto_vistamp)ブランクバイスタンプ$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "hedgehog_vistamp",
+			"title": "ヘッジホッグバイスタンプ",
+			"text": "登場作品:$(li)DXヘッジホッグバイスタンプ (2021年玩具収録)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:hedgehog_vistamp",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#vistamp_bar)バイスタンプバー$(/l)に$(l:revice/items/proto_vistamp)ブランクバイスタンプ$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "king_crab_vistamp",
+			"title": "キングクラブバイスタンプ",
+			"text": "登場作品:$(li)DXバイスタンプセレクション 04 (2022年玩具収録)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:king_crab_vistamp",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#vistamp_bar)バイスタンプバー$(/l)に$(l:revice/items/proto_vistamp)ブランクバイスタンプ$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "kurosai_vistamp",
+			"title": "クロサイバイスタンプ",
+			"text": "登場作品:$(li)DXバイスタンプセレクション 04 (2022年玩具収録)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:kurosai_vistamp",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#vistamp_bar)バイスタンプバー$(/l)に$(l:revice/items/proto_vistamp)ブランクバイスタンプ$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "octopus_vistamp",
+			"title": "オクトパスバイスタンプ",
+			"text": "登場作品:$(li)仮面ライダージュウガVS仮面ライダーオルテカ (2023年配信開始)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:octopus_vistamp",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#vistamp_bar)バイスタンプバー$(/l)に$(l:revice/items/proto_vistamp)ブランクバイスタンプ$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "oomukade_vistamp",
+			"title": "オオムカデバイスタンプ",
+			"text": "登場作品:$(li)DXバイスタンプセレクション 04 (2022年玩具収録)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:oomukade_vistamp",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#vistamp_bar)バイスタンプバー$(/l)に$(l:revice/items/proto_vistamp)ブランクバイスタンプ$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "daiouika_vistamp",
+			"title": "ダイオウイカプロトバイスタンプ",
+			"text": "登場作品:$(li)仮面ライダーリバイス (2021年TV放送)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:daiouika_vistamp",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:revice/mobs/daiouika_deadman)ダイオウイカ・デッドマン$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "wolf_vistamp",
+			"title": "ウルフプロトバイスタンプ",
+			"text": "登場作品:$(li)仮面ライダーリバイス (2021年TV放送)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:wolf_vistamp",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:revice/mobs/wolf_deadman)ウルフ・デッドマン$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "planarian_vistamp",
+			"title": "プラナリアバイスタンプ",
+			"text": "登場作品:$(li)仮面ライダージュウガVS仮面ライダーオルテカ (2023年配信開始)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:planarian_vistamp",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#vistamp_bar)バイスタンプバー$(/l)に$(l:revice/items/vistamps#proto_planarian_vistamp)プラナリアプロトバイスタンプ$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "chameleon_vistamp",
+			"title": "カメレオンバイスタンプ",
+			"text": "登場作品:$(li)仮面ライダージュウガVS仮面ライダーオルテカ (2023年配信開始)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:chameleon_vistamp",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#vistamp_bar)バイスタンプバー$(/l)に$(l:revice/items/vistamps#proto_chameleon_vistamp)カメレオンプロトバイスタンプ$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "proto_planarian_vistamp",
+			"title": "プラナリアプロトバイスタンプ",
+			"text": "登場作品:$(li)仮面ライダーリバイス (2021年TV放送)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:proto_planarian_vistamp",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:revice/mobs/anomalocaris_deadman)アノマロカリス・デッドマン$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "proto_chameleon_vistamp",
+			"title": "カメレオンプロトバイスタンプ",
+			"text": "登場作品:$(li)仮面ライダーリバイス (2021年TV放送)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:proto_chameleon_vistamp",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:revice/mobs/daiouika_deadman)ダイオウイカ・デッドマン$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "sabertiger_vistamp",
+			"title": "サーベルタイガープロトバイスタンプ",
+			"text": "登場作品:$(li)仮面ライダーリバイス (2021年TV放送)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:sabertiger_vistamp",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:revice/mobs/wolf_deadman)ウルフ・デッドマン$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "proto_queen_bee_vistamp",
+			"title": "クイーンビープロトバイスタンプ",
+			"text": "登場作品:$(li)仮面ライダーリバイス (2021年TV放送)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:proto_queen_bee_vistamp",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:revice/mobs/queen_bee_deadman)クイーンビー・デッドマン$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "cheetah_vistamp",
+			"title": "チータープロトバイスタンプ",
+			"text": "登場作品:$(li)仮面ライダーリバイス (2021年TV放送)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:cheetah_vistamp",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:revice/mobs/wolf_deadman)ウルフ・デッドマン$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "elephant_vistamp",
+			"title": "エレファントプロトバイスタンプ",
+			"text": "登場作品:$(li)仮面ライダーリバイス (2021年TV放送)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:elephant_vistamp",
+			"title": " ",
+			"text": "サバイバルでの入手は現時点で不可能です。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "shark_vistamp",
+			"title": "シャークプロトバイスタンプ",
+			"text": "登場作品:$(li)仮面ライダーリバイス (2021年TV放送)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:shark_vistamp",
+			"title": " ",
+			"text": "サバイバルでの入手は現時点で不可能です。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "koala_vistamp",
+			"title": "コアラプロトバイスタンプ",
+			"text": "登場作品:$(li)仮面ライダーリバイス コアラVSカンガルー!! 結婚式のチュ～しんで愛をさけぶ!? (2021年OV発売)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:koala_vistamp",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:revice/mobs/queen_bee_deadman)クイーンビー・デッドマン$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "raflessia_vistamp",
+			"title": "ラフレシアプロトバイスタンプ",
+			"text": "登場作品:$(li)仮面ライダーリバイス (2021年TV放送)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:raflessia_vistamp",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:revice/mobs/queen_bee_deadman)クイーンビー・デッドマン$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "proto_jackal_vistamp",
+			"title": "ジャッカルプロトバイスタンプ",
+			"text": "$(l:revice/devices/vice_belt)バディーバックル$(/l)装備時に使用すると$(l:revice/riders/vice#jackal_theoretical)ジャッカルゲノム(コンセプト)$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:proto_jackal_vistamp",
+			"title": " ",
+			"text": "サバイバルでの入手は現時点で不可能です。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "oblivion_stamp",
+			"title": "オブリビアンスタンプ",
+			"text": "登場作品:$(li)仮面ライダーリバイス The Mystery (2022年配信開始)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:oblivion_stamp",
+			"title": " ",
+			"text": "サバイバルでの入手は現時点で不可能です。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "deadman_stamp",
+			"title": "デッドマンスタンプ",
+			"text": "登場作品:$(li)仮面ライダーリバイス The Mystery (2022年配信開始)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:deadman_stamp",
+			"title": " ",
+			"text": "サバイバルでの入手は現時点で不可能です。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "dopant_stamp",
+			"title": "・ドーパントスタンプ",
+			"text": "登場作品:$(li)仮面ライダーリバイス The Mystery (2022年配信開始)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:dopant_stamp",
+			"title": " ",
+			"text": "サバイバルでの入手は現時点で不可能です。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "inves_stamp",
+			"title": "インベススタンプ",
+			"text": "登場作品:$(li)仮面ライダーリバイス The Mystery (2022年配信開始)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:inves_stamp",
+			"title": " ",
+			"text": "サバイバルでの入手は現時点で不可能です。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "roidmude_stamp",
+			"title": "ロイミュードスタンプ",
+			"text": "登場作品:$(li)仮面ライダーリバイス The Mystery (2022年配信開始)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:roidmude_stamp",
+			"title": " ",
+			"text": "サバイバルでの入手は現時点で不可能です。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "smash_stamp",
+			"title": "スマッシュスタンプ",
+			"text": "登場作品:$(li)仮面ライダーリバイス The Mystery (2022年配信開始)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:smash_stamp",
+			"title": " ",
+			"text": "サバイバルでの入手は現時点で不可能です。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "worm_stamp",
+			"title": "ワームスタンプ",
+			"text": "登場作品:$(li)仮面ライダーリバイス The Mystery (2022年配信開始)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:worm_stamp",
+			"title": " ",
+			"text": "サバイバルでの入手は現時点で不可能です。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "gurongi_stamp",
+			"title": "グロンギスタンプ",
+			"text": "登場作品:$(li)仮面ライダーリバイス The Mystery (2022年配信開始)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:gurongi_stamp",
+			"title": " ",
+			"text": "サバイバルでの入手は現時点で不可能です。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "fangire_stamp",
+			"title": "ファンガイアスタンプ",
+			"text": "登場作品:$(li)仮面ライダーリバイス The Mystery (2022年配信開始)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:fangire_stamp",
+			"title": " ",
+			"text": "サバイバルでの入手は現時点で不可能です。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "zodiarts_stamp",
+			"title": "ゾディアーツスタンプ",
+			"text": "登場作品:$(li)仮面ライダーリバイス The Mystery (2022年配信開始)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:zodiarts_stamp",
+			"title": " ",
+			"text": "サバイバルでの入手は現時点で不可能です。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "orphnoch_stamp",
+			"title": "オルフェノクスタンプ",
+			"text": "登場作品:$(li)仮面ライダーリバイス The Mystery (2022年配信開始)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:orphnoch_stamp",
+			"title": " ",
+			"text": "サバイバルでの入手は現時点で不可能です。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "rex_vistamp_metal",
+			"title": "レックスバイスタンプ(ブラックメタルメッキ)",
+			"text": "登場作品:$(li)DXレックスバイスタンプ(ブラックメタルメッキver.) (2021年玩具収録)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:rex_vistamp_metal",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:revice/mobs/giff_junior)ギフジュニア$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "rex_vistamp_christmas",
+			"title": "レックスバイスタンプ(クリスマス)",
+			"text": "登場作品:$(li)キャラデコクリスマス 仮面ライダーリバイス (2021年発売)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:rex_vistamp_christmas",
+			"title": " ",
+			"text": "$(l:misc/items/gift)プレゼント$(/l)を開封することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "rex_vistamp_theme",
+			"title": "レックスバイスタンプ(主題歌)",
+			"text": "登場作品:$(li)DX レックスバイスタンプ(主題歌ver.) (2021年玩具収録)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:rex_vistamp_theme",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:revice/mobs/wolf_deadman)ウルフ・デッドマン$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "toysaurus_vistamp",
+			"title": "トイザウルスバイスタンプ",
+			"text": "登場作品:$(li)DXトイザウルスバイスタンプ (2021年玩具収録)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:toysaurus_vistamp",
+			"title": " ",
+			"text": "サバイバルでの入手は現時点で不可能です。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "telemag_rex_vistamp",
+			"title": "レックスバイスタンプ(キラキラ)",
+			"text": "登場作品:$(li)レックスバイスタンプ(テレマガオリジナルVer.) (2022年玩具収録)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:telemag_rex_vistamp",
+			"title": " ",
+			"text": "サバイバルでの入手は現時点で不可能です。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "mammoth_vistamp_china",
+			"title": "マンモスバイスタンプ(中国限定)",
+			"text": "登場作品:$(li)DXマンモスバイスタンプ (中国限定Ver.) (2021年玩具収録)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:mammoth_vistamp_china",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#vistamp_bar)バイスタンプバー$(/l)に$(l:revice/items/proto_vistamp)ブランクバイスタンプ$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "giff_junior_vistamp",
+			"title": "ギフジュニアバイスタンプ",
+			"text": "登場作品:$(li)仮面ライダーリバイス (2021年TV放送)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:giff_junior_vistamp",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:revice/mobs/giff_junior)ギフジュニア$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "giff_stamp",
+			"title": "ギフスタンプ",
+			"text": "登場作品:$(li)仮面ライダーリバイス (2021年TV放送)"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:revice/giff_stamp"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "diablo_stamp",
+			"title": "ディアボロスタンプ",
+			"text": "登場作品:$(li)仮面ライダー ビヨンド・ジェネレーションズ (2021年劇場公開)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:diablo_stamp",
+			"title": " ",
+			"text": "サバイバルでの入手は現時点で不可能です。"
+		}
+	]
+}

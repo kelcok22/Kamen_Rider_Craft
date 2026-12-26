@@ -1,0 +1,20 @@
+{
+	"name": "仮面ライダープロトイクサ",
+	"icon": "kamenridercraft:knucklefuestle",
+	"category": "kamenridercraft:kiva/riders",
+	"sortnum": 2,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:proto_ixa_belt\",Count:1b},{id:\"kamenridercraft:kivalegs\",Count:1b},{id:\"kamenridercraft:kivatroso\",Count:1b},{id:\"kamenridercraft:kivahead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": " "
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダープロトイクサ",
+			"text": "登場作品:$(li)仮面ライダーキバ (2008年TV放送)$(br2)$(l:kiva/devices/ixa_belt#proto_ixa_belt)イクサベルト(プロト)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)耐性$(li)採掘速度上昇$(li)攻撃力上昇"
+		}
+	]
+}

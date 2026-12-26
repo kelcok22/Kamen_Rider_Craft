@@ -1,0 +1,16 @@
+{
+	"name": "ダークキバットベルト",
+	"icon": "kamenridercraft:darkkivadriver",
+	"category": "kamenridercraft:kiva/devices",
+	"sortnum": 5,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダーキバ (2008年TV放送)$(br2)$(l:kiva/devices/armor)キバ装備一式$(/l)と共に装備すると$(l:kiva/riders/dark_kiva)仮面ライダーダークキバ$(/l)に変身できます。$(br2)フエッスルを6スタックまで収納できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:kiva/darkkivadriver"
+		}
+	]
+}

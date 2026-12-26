@@ -1,0 +1,7 @@
+{
+    "parent": "kamenridercraft:main/heisei",
+    "name": "仮面ライダー555",
+    "description": "仮面ライダーファイズに関連するカテゴリー一覧です。",
+    "icon": "kamenridercraft:faiz_logo",
+    "sortnum": 18
+}

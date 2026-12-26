@@ -1,0 +1,21 @@
+{
+	"name": "ジープ・ストマック",
+	"icon": "kamenridercraft:jeeb_mimic_key",
+	"category": "kamenridercraft:gavv/riders",
+	"sortnum": 6,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:jeeb_mimicdeviser\",Count:1b},{id:\"kamenridercraft:gavv_legs\",Count:1b},{id:\"kamenridercraft:gavv_troso\",Count:1b},{id:\"kamenridercraft:gavv_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": " ",
+			"text": ""
+		},
+		{
+			"type": "patchouli:text",
+			"title": "ジープ・ストマック",
+			"text": "登場作品:$(li)仮面ライダーガヴ (2024年TV放送)$(br2)$(l:gavv/devices/mimicdeviser#jeeb_mimicdeviser)ミミックデバイザー(ジープ)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)スラッシュ$(li)移動速度上昇 II$(li)攻撃力上昇"
+		}
+	]
+}

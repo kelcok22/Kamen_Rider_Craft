@@ -1,0 +1,76 @@
+{
+	"name": "仮面ライダー最光",
+	"icon": "kamenridercraft:seiken_saikou_driver",
+	"category": "kamenridercraft:saber/riders",
+	"sortnum": 7,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"anchor": "saikou",
+			"entity": "minecraft:armor_stand{Invisible:1b,HandItems:[{id:\"kamenridercraft:kougouken_saikou\",Count:1b},{}]}",
+			"name": " ",
+			"text": "$(l:saber/items/wonder_ride_books#kin_no_buki_gin_no_buki_wonder_ride_book)金の武器 銀の武器$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダー最光",
+			"text": "登場作品:$(li)仮面ライダーセイバー (2020年TV放送)$(br2)$(l:saber/devices/seiken_saikou_driver)聖剣サイコウドライバー$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)スラッシュ$(li)攻撃力上昇 (武器装備時)$(li)再生能力$(li)採掘速度上昇 III$(li)透明化"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "shadow",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:seiken_saikou_driver\",components:{custom_data:{slot_tex1:\"kamenridercraft:kin_no_buki_gin_no_buki_wonder_ride_book_shadow\"}},Count:1b},{id:\"kamenridercraft:saberlegs\",Count:1b},{id:\"kamenridercraft:sabertroso\",Count:1b},{id:\"kamenridercraft:saberhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "最光シャドー",
+			"text": "$(l:saber/items/wonder_ride_books#kin_no_buki_gin_no_buki_wonder_ride_book)金の武器 銀の武器$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダー最光",
+			"text": "登場作品:$(li)仮面ライダーセイバー (2020年TV放送)$(br2)$(l:saber/devices/seiken_saikou_driver)聖剣サイコウドライバー$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)スラッシュ$(li)攻撃力上昇 (武器装備時)$(li)再生能力$(li)採掘速度上昇 III"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "x_swordman",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:seiken_saikou_driver\",components:{custom_data:{slot_tex1:\"kamenridercraft:x_swordman_wonder_ride_book_colorful\"}},Count:1b},{id:\"kamenridercraft:saberlegs\",Count:1b},{id:\"kamenridercraft:sabertroso\",Count:1b},{id:\"kamenridercraft:saberhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "エックスソードマン",
+			"text": "$(l:saber/items/wonder_ride_books#x_swordman_wonder_ride_book)エックスソードマン$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダー最光",
+			"text": "登場作品:$(li)仮面ライダーセイバー (2020年TV放送)$(br2)$(l:saber/devices/seiken_saikou_driver)聖剣サイコウドライバー$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)スラッシュ$(li)移動速度上昇 IV$(li)耐性 II$(li)再生能力$(li)採掘速度上昇 III$(li)跳躍力上昇 III$(li)攻撃力上昇 II"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "x_swordman_powerful",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:seiken_saikou_driver\",components:{custom_data:{slot_tex1:\"kamenridercraft:x_swordman_wonder_ride_book_powerful\"}},Count:1b},{id:\"kamenridercraft:saberlegs\",Count:1b},{id:\"kamenridercraft:sabertroso\",Count:1b},{id:\"kamenridercraft:saberhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "エックスソードマンパワフル",
+			"text": "$(l:saber/items/wonder_ride_books#x_swordman_wonder_ride_book)エックスソードマン$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダー最光",
+			"text": "登場作品:$(li)仮面ライダーセイバー (2020年TV放送)$(br2)$(l:saber/devices/seiken_saikou_driver)聖剣サイコウドライバー$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)スラッシュ$(li)移動速度上昇 IV$(li)耐性 IV$(li)再生能力$(li)採掘速度上昇 III$(li)跳躍力上昇 III$(li)攻撃力上昇 III"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "x_swordman_wonderful",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:seiken_saikou_driver\",components:{custom_data:{slot_tex1:\"kamenridercraft:x_swordman_wonder_ride_book\"}},Count:1b},{id:\"kamenridercraft:saberlegs\",Count:1b},{id:\"kamenridercraft:sabertroso\",Count:1b},{id:\"kamenridercraft:saberhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "エックスソードマンワンダフル",
+			"text": "$(l:saber/items/wonder_ride_books#x_swordman_wonder_ride_book)エックスソードマン$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダー最光",
+			"text": "登場作品:$(li)仮面ライダーセイバー (2020年TV放送)$(br2)$(l:saber/devices/seiken_saikou_driver)聖剣サイコウドライバー$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)スラッシュ$(li)移動速度上昇 IV$(li)耐性 III$(li)再生能力$(li)採掘速度上昇 III$(li)跳躍力上昇 V$(li)攻撃力上昇 II"
+		}
+	]
+}

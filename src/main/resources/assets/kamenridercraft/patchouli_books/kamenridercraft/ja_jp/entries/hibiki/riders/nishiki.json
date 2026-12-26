@@ -1,0 +1,21 @@
+{
+	"name": "仮面ライダー西鬼",
+	"icon": "kamenridercraft:henshin_onsa_nishiki",
+	"category": "kamenridercraft:hibiki/riders",
+	"sortnum": 17,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:nishikidriver\",Count:1b},{id:\"kamenridercraft:hibikilegs\",Count:1b},{id:\"kamenridercraft:hibikitroso\",Count:1b},{id:\"kamenridercraft:hibikihead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": " ",
+			"text": ""
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダー西鬼",
+			"text": "登場作品:$(li)劇場版 仮面ライダー響鬼と7人の戦鬼 (2005年劇場公開)$(br2)$(l:hibiki/devices/ongekiko#nishikidriver)音撃鼓(西鬼)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇$(li)耐性 II$(li)水中呼吸$(li)採掘速度上昇 IV$(li)火炎耐性$(li)攻撃力上昇"
+		}
+	]
+}

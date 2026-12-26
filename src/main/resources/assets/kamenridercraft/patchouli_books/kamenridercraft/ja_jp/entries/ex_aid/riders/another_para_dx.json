@@ -1,0 +1,21 @@
+{
+	"name": "仮面ライダーアナザーパラドクス",
+	"icon": "kamenridercraft:gamer_driver_anotherparadox",
+	"category": "kamenridercraft:ex_aid/riders",
+	"sortnum": 8,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:gamer_driver_anotherparadox\",Count:1b},{id:\"kamenridercraft:ex_aidlegs\",Count:1b},{id:\"kamenridercraft:ex_aidtroso\",Count:1b},{id:\"kamenridercraft:ex_aidhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": " ",
+			"text": ""
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーアナザーパラドクス",
+			"text": "登場作品:$(li)仮面ライダーエグゼイド トリロジー アナザー・エンディング Part.II 『仮面ライダーパラドクスwithポッピー』 (2018年Vシネマ発売)$(br2)$(l:ex_aid/devices/gamer_driver#gamer_driver_anotherparadox)ゲーマドライバー(アナザーパラドクス)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 III$(li)耐性 III$(li)暗視$(li)採掘速度上昇 III$(li)攻撃力上昇 IV"
+		}
+	]
+}

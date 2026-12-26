@@ -1,0 +1,29 @@
+{
+	"name": "ジリオンドライバー",
+	"icon": "kamenridercraft:zillion_driver",
+	"category": "kamenridercraft:geats/devices",
+	"sortnum": 4,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"anchor": "zillion_driver",
+			"text": "登場作品:$(li)仮面ライダーギーツ (2022年TV放送)$(br2)$(l:geats/devices/armor)ギーツ装備一式$(/l)共に装備すると$(l:geats/riders/regad)仮面ライダーリガド$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:geats/zillion_driver"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "zillion_driver_gazer_zero",
+			"title": "ジリオンドライバー (ゲイザーゼロ)",
+			"text": "登場作品:$(li)ギーツエクストラ 仮面ライダーゲイザー (2024年配信開始)$(br2)$(l:geats/devices/armor)ギーツ装備一式$(/l)共に装備すると$(l:geats/riders/gazer_zero)仮面ライダーゲイザーゼロ$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:geats/zillion_driver_gazer_zero"
+		}
+	]
+}

@@ -1,0 +1,17 @@
+{
+	"name": "アナザージオウドライバー",
+	"icon": "kamenridercraft:another_ziku_driver_zi_o",
+	"category": "kamenridercraft:zi_o/devices",
+	"sortnum": 22,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダージオウ (2018年TV放送)$(br2)$(l:zi_o/devices/armor)ジオウ装備一式$(/l)と共に装備すると$(l:zi_o/riders/another_zi_o)アナザージオウ$(/l)に変身できます。"
+		},
+		{
+          "type": "patchouli:crafting",
+          "recipe": "kamenridercraft:zi_o/another_ziku_driver_zi_o",
+          "text": "ドロップするmob:$(li)$(l:zi_o/mobs/another_zi_o)アナザージオウ$(/l)"
+		}
+	]
+}

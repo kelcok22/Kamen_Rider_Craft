@@ -1,0 +1,16 @@
+{
+	"name": "破滅の本",
+	"icon": "kamenridercraft:book_of_ruin",
+	"category": "kamenridercraft:saber/items",
+	"sortnum": 6,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)劇場短編 仮面ライダーセイバー 不死鳥の剣士と破滅の本 (2020年劇場公開)$(br2)使用すると$(l:saber/mobs/falchion)仮面ライダーファルシオン$(/l)を召喚できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:saber/book_of_ruin"
+		}
+	]
+}

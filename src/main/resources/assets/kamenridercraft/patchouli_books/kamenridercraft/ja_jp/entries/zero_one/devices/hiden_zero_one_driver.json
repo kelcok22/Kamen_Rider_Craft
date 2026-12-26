@@ -1,0 +1,40 @@
+{
+	"name": "飛電ゼロワンドライバー",
+	"icon": "kamenridercraft:hiden_zero_one_driver",
+	"category": "kamenridercraft:zero_one/devices",
+	"sortnum": 1,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"anchor": "hiden_zero_one_driver",
+			"text": "登場作品:$(li)仮面ライダーゼロワン (2019年TV放送)$(br2)$(l:zero_one/devices/armor)ゼロワン装備一式$(/l)と共に装備すると$(l:zero_one/riders/zero_one)仮面ライダーゼロワン$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:zero_one/hiden_zero_one_driver"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "hiden_zero_one_driver_azu",
+			"title": "飛電ゼロワンドライバー(アークゼロワン)",
+			"text": "登場作品:$(li)仮面ライダーゼロワン ファイナルステージ&番組キャストトークショー (2020年上演)$(br2)$(l:zero_one/devices/armor)ゼロワン装備一式$(/l)と共に装備すると$(l:zero_one/riders/ark_zero_one)仮面ライダーアークゼロワン$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:zero_one/hiden_zero_one_driver_azu"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "hiden_zero_one_driver_vulcan",
+			"title": "飛電ゼロワンドライバー(バルカン)",
+			"text": "登場作品:$(li)ゼロワン Others 仮面ライダーバルカン & バルキリー (2021年Vシネマ発売)$(br2)$(l:zero_one/devices/armor)ゼロワン装備一式$(/l)と共に装備すると$(l:zero_one/riders/vulcan#lone_wolf)仮面ライダーバルカンローンウルフ$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:zero_one/hiden_zero_one_driver_vulcan"
+		}
+	]
+}

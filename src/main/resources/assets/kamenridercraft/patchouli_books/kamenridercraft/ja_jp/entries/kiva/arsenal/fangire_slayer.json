@@ -1,0 +1,16 @@
+{
+	"name": "ファンガイアスレイヤー",
+	"icon": "kamenridercraft:fangire_slayer",
+	"category": "kamenridercraft:kiva/arsenal",
+	"sortnum": 14,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダーキバ (2008年TV放送)$(br2)素晴らしき青空の会の会員が使用する武器として登場しました。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:kiva/fangire_slayer"
+		}
+	]
+}

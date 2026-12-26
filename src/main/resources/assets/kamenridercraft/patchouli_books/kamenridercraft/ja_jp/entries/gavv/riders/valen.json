@@ -1,0 +1,162 @@
+{
+	"name": "仮面ライダーヴァレン",
+	"icon": "kamenridercraft:chocodon_gochizo",
+	"category": "kamenridercraft:gavv/riders",
+	"sortnum": 1,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"anchor": "chocodon",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:valenbuckle\",components:{custom_data:{slot_tex1:\"kamenridercraft:chocodon_gochizo\"}},Count:1b},{id:\"kamenridercraft:gavv_legs\",Count:1b},{id:\"kamenridercraft:gavv_troso\",Count:1b},{id:\"kamenridercraft:gavv_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "チョコドンフォーム",
+			"text": "$(l:gavv/items/gochizo#chocodon_gochizo)チョコドンゴチゾウ$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーヴァレン",
+			"text": "登場作品:$(li)仮面ライダーガヴ (2024年TV放送)$(br2)$(l:gavv/arsenal/valenbuster)ヴァレンバスター$(/l)と$(l:gavv/devices/valenbuckle)ヴァレンバックル$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)ショットブースト$(li)移動速度上昇"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "doumaru",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:valenbuckle\",components:{custom_data:{slot_tex1:\"kamenridercraft:doumaru_gochizo\"}},Count:1b},{id:\"kamenridercraft:gavv_legs\",Count:1b},{id:\"kamenridercraft:gavv_troso\",Count:1b},{id:\"kamenridercraft:gavv_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ドーマルフォーム",
+			"text": "$(l:gavv/items/gochizo#doumaru_gochizo)ドーマルゴチゾウ$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーヴァレン",
+			"text": "登場作品:$(li)仮面ライダーガヴ (2024年TV放送)$(br2)$(l:gavv/arsenal/valenbuster)ヴァレンバスター$(/l)と$(l:gavv/devices/valenbuckle)ヴァレンバックル$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇$(li)跳躍力上昇 II"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "bushel",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:valenbuckle\",components:{custom_data:{slot_tex1:\"kamenridercraft:bushel_gochizo\"}},Count:1b},{id:\"kamenridercraft:gavv_legs\",Count:1b},{id:\"kamenridercraft:gavv_troso\",Count:1b},{id:\"kamenridercraft:gavv_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ブシュエルフォーム",
+			"text": "$(l:gavv/items/gochizo#bushel_gochizo)ブシュエルゴチゾウ$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーヴァレン",
+			"text": "登場作品:$(li)仮面ライダーガヴ (2024年TV放送)$(br2)$(l:gavv/arsenal/valenbuster)ヴァレンバスター$(/l)と$(l:gavv/devices/valenbuckle)ヴァレンバックル$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)メリークリスマス$(li)爆スラッシュ$(li)攻撃力上昇"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "chocold",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:valenbuckle\",components:{custom_data:{slot_tex1:\"kamenridercraft:chocold_gochizo\"}},Count:1b},{id:\"kamenridercraft:gavv_legs\",Count:1b},{id:\"kamenridercraft:gavv_troso\",Count:1b},{id:\"kamenridercraft:gavv_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "チョコルドフォーム",
+			"text": "$(l:gavv/items/gochizo#chocold_gochizo)チョコルドゴチゾウ$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーヴァレン",
+			"text": "登場作品:$(li)仮面ライダーガヴ (2024年TV放送)$(br2)$(l:gavv/arsenal/valenbuster)ヴァレンバスター$(/l)と$(l:gavv/devices/valenbuckle)ヴァレンバックル$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 II$(li)衰弱 III$(li)攻撃力上昇 II"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "frappe",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:vrastumgear_valen\",components:{custom_data:{slot_tex1:\"kamenridercraft:frappeis_gochizo\"}},Count:1b},{id:\"kamenridercraft:gavv_legs\",Count:1b},{id:\"kamenridercraft:gavv_troso\",Count:1b},{id:\"kamenridercraft:gavv_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "フラッペカスタム",
+			"text": "$(l:gavv/items/gochizo#frappeis_gochizo)フラッペいずゴチゾウ$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーヴァレン",
+			"text": "登場作品:$(li)仮面ライダーガヴ (2024年TV放送)$(br2)$(l:gavv/devices/vrastumgear#vrastumgear_valen)ヴラスタムギア(ヴァレン)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 III$(li)ブリザード$(li)耐性 III$(li)攻撃力上昇 III"
+		},
+      {
+        "type": "patchouli:entity",
+        "anchor": "frappe_punchingummy",
+        "entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:vrastumgear_valen\",components:{custom_data:{slot_tex1:\"kamenridercraft:punchingummy_gochizo_valen\"}},Count:1b},{id:\"kamenridercraft:gavv_legs\",Count:1b},{id:\"kamenridercraft:gavv_troso\",Count:1b},{id:\"kamenridercraft:gavv_head\",Count:1b}]}",
+        "scale": -1,
+        "offset": 0.1,
+        "name": "パンチングミアシスト",
+        "text": "$(l:gavv/items/gochizo#punchingummy_gochizo)パンチングミゴチゾウ$(/l)を使用することで変身可能。"
+      },
+      {
+        "type": "patchouli:text",
+        "title": "仮面ライダーヴァレン",
+        "text": "登場作品:$(li)仮面ライダーガヴ お菓子の家の侵略者 (2025年劇場公開)$(br2)$(l:gavv/devices/vrastumgear#vrastumgear_valen)ヴラスタムギア(ヴァレン)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)パンチ II$(li)攻撃力上昇 V (素手状態のみ)$(li)攻撃力上昇 III (武器装備時)$(li)移動速度上昇 III$(li)ブリザード$(li)耐性 III$(li)跳躍力上昇 II"
+      },
+      {
+        "type": "patchouli:entity",
+        "anchor": "frappe_kickingummy",
+        "entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:vrastumgear_valen\",components:{custom_data:{slot_tex1:\"kamenridercraft:kickingummy_gochizo_valen\"}},Count:1b},{id:\"kamenridercraft:gavv_legs\",Count:1b},{id:\"kamenridercraft:gavv_troso\",Count:1b},{id:\"kamenridercraft:gavv_head\",Count:1b}]}",
+        "scale": -1,
+        "offset": 0.1,
+        "name": "キッキングミアシスト",
+        "text": "$(l:gavv/items/gochizo#kickingummy_gochizo)キッキングミゴチゾウ$(/l)を使用することで変身可能。"
+      },
+      {
+        "type": "patchouli:text",
+        "title": "仮面ライダーヴァレン",
+        "text": "登場作品:$(li)仮面ライダーガヴ お菓子の家の侵略者 (2025年劇場公開)$(br2)$(l:gavv/devices/vrastumgear#vrastumgear_valen)ヴラスタムギア(ヴァレン)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)パンチ IV$(li)攻撃力上昇 VII (素手状態のみ)$(li)攻撃力上昇 III (武器装備時)$(li)移動速度上昇 III$(li)ブリザード$(li)耐性 III$(li)攻撃力上昇 III$(li)跳躍力上昇 II"
+      },
+      {
+        "type": "patchouli:entity",
+        "anchor": "frappe_kickingummy_punchingummy",
+        "entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:vrastumgear_valen\",components:{custom_data:{slot_tex1:\"kamenridercraft:kickingummy_punchingummy_gochizo_valen\"}},Count:1b},{id:\"kamenridercraft:gavv_legs\",Count:1b},{id:\"kamenridercraft:gavv_troso\",Count:1b},{id:\"kamenridercraft:gavv_head\",Count:1b}]}",
+        "scale": -1,
+        "offset": 0.1,
+        "name": "キッキングミ&パンチングミアシスト",
+        "text": "$(l:gavv/items/gochizo#kickingummy_gochizo)キッキングミゴチゾウ$(/l)と$(l:gavv/items/gochizo#punchingummy_gochizo)パンチングミゴチゾウ$(/l)両方を所持した状態で片方をスニークしながら使用することで変身可能。"
+      },
+      {
+        "type": "patchouli:text",
+        "title": "仮面ライダーヴァレン",
+        "text": "登場作品:$(li)仮面ライダーガヴ お菓子の家の侵略者 (2025年劇場公開)$(br2)$(l:gavv/devices/vrastumgear#vrastumgear_valen)ヴラスタムギア(ヴァレン)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)パンチ II$(li)攻撃力上昇 V (素手状態のみ)$(li)攻撃力上昇 III (武器装備時)$(li)移動速度上昇 III$(li)ブリザード$(li)耐性 III$(li)跳躍力上昇 II"
+      },
+      {
+        "type": "patchouli:entity",
+        "anchor": "frappe_gurucan",
+        "entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:vrastumgear_valen\",components:{custom_data:{slot_tex1:\"kamenridercraft:gurucan_gochizo_valen\"}},Count:1b},{id:\"kamenridercraft:gavv_legs\",Count:1b},{id:\"kamenridercraft:gavv_troso\",Count:1b},{id:\"kamenridercraft:gavv_head\",Count:1b}]}",
+        "scale": -1,
+        "offset": 0.1,
+        "name": "グルキャンアシスト",
+        "text": "$(l:gavv/items/gochizo#gurucan_gochizo)グルキャンゴチゾウ$(/l)を使用することで変身可能。"
+      },
+      {
+        "type": "patchouli:text",
+        "title": "仮面ライダーヴァレン",
+        "text": "登場作品:$(li)仮面ライダーガヴ お菓子の家の侵略者 (2025年劇場公開)$(br2)$(l:gavv/devices/vrastumgear#vrastumgear_valen)ヴラスタムギア(ヴァレン)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)重力$(li)移動速度上昇 III$(li)ブリザード$(li)移動速度低下 II$(li)耐性 III$(li)攻撃力上昇 III"
+      },
+		{
+			"type": "patchouli:entity",
+			"anchor": "parfait",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:vrastumgear_valen\",components:{custom_data:{slot_tex1:\"kamenridercraft:chocorappa_gochizo\"}},Count:1b},{id:\"kamenridercraft:gavv_legs\",Count:1b},{id:\"kamenridercraft:gavv_troso\",Count:1b},{id:\"kamenridercraft:gavv_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "パフェモード",
+			"text": "$(l:gavv/items/gochizo#chocorappa_gochizo)チョコらっぱゴチゾウ$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーヴァレン",
+			"text": "登場作品:$(li)仮面ライダーガヴ ギルティパルフェ (2025年Vシネマ発売)$(br2)$(l:gavv/devices/vrastumgear#vrastumgear_valen)ヴラスタムギア(ヴァレン)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 III$(li)耐性 IV$(li)攻撃力上昇 IV"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "tirol",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:valenbuckle\",components:{custom_data:{slot_tex1:\"kamenridercraft:tirolchocolate_gochizo_variety\"}},Count:1b},{id:\"kamenridercraft:gavv_legs\",Count:1b},{id:\"kamenridercraft:gavv_troso\",Count:1b},{id:\"kamenridercraft:gavv_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "チロルフォーム",
+			"text": "$(l:gavv/items/gochizo#tirolchocolate_gochizo_variety)チロルチョコゴチゾウ(バラエティーパックver.)$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーヴァレン",
+			"text": "登場作品:$(li)DXライダーゴチゾウスペシャルセット チロルチョココラボver (2025年玩具収録)$(br2)$(l:gavv/arsenal/valenbuster)ヴァレンバスター$(/l)と$(l:gavv/devices/valenbuckle)ヴァレンバックル$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)ショットブースト$(li)移動速度上昇"
+		}
+	]
+}

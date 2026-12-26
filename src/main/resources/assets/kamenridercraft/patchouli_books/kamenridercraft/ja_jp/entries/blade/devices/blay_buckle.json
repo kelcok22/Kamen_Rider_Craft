@@ -1,0 +1,31 @@
+{
+	"name": "ブレイバックル",
+	"icon": "kamenridercraft:blay_buckle",
+	"category": "kamenridercraft:blade/devices",
+	"sortnum": 1,
+	"pages": [
+      {
+        "type": "patchouli:text",
+        "anchor": "blay_buckle",
+        "text": "登場作品:$(li)仮面ライダーブレイド (2004年TV放送)$(br2)$(l:blade/devices/armor)ブレイド装備一式$(/l)と共に装備すると$(l:blade/riders/blade)仮面ライダーブレイド$(/l)に変身できます。"
+      },
+      {
+        "type": "patchouli:crafting",
+        "title": " ",
+        "recipe": "kamenridercraft:blade/blay_buckle"
+      },
+      {
+        "type": "patchouli:text",
+        "anchor": "blay_buckle_fake",
+        "title": "ブレイバックル(偽ブレイド)",
+        "text": "登場作品:$(li)仮面ライダー剣VSブレイド (2004年OV発売)$(br2)$(l:blade/devices/armor)ブレイド装備一式$(/l)と共に装備すると$(l:blade/riders/fake_blade)偽ブレイド$(/l)に変身できます。"
+      },
+      {
+        "type": "patchouli:spotlight",
+        "link_recipe": true,
+        "item": "kamenridercraft:blay_buckle_fake",
+        "title": " ",
+        "text": "サバイバルでの入手は現時点で不可能です。"
+      }
+	]
+}

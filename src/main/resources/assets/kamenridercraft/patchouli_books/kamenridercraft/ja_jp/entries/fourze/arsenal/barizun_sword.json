@@ -1,0 +1,16 @@
+{
+	"name": "コズミックモジュール バリズンソード",
+	"icon": "kamenridercraft:barizun_sword",
+	"category": "kamenridercraft:fourze/arsenal",
+	"sortnum": 3,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダーフォーゼ (2011年TV放送)$(br2)$(l:fourze/riders/fourze#cosmicstates)コズミックステイツ$(/l)の使用する武器として登場しました。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:fourze/barizun_sword"
+		}
+	]
+}

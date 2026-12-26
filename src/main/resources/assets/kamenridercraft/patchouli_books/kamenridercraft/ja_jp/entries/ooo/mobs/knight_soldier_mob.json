@@ -1,0 +1,17 @@
+{
+	"name": "ナイト兵",
+	"icon": "kamenridercraft:ooo_logo",
+	"category": "kamenridercraft:ooo/mobs",
+	"sortnum": 1,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"entity": "kamenridercraft:knight_soldier_mob",
+			"text": "登場作品:$(li)劇場版 仮面ライダーオーズ WONDERFUL 将軍と21のコアメダル (2011年劇場公開)"
+		},
+		{
+			"type": "patchouli:text",
+			"text": "体力: 50$(br2)$(l:ooo/structures/gara_edo_village)ガラの江戸村$(/l)内部に出現します。$(br2)ドロップ品$(li)3-5 $(l:ooo/items/cellmedal)セルメダル$(/l)$(li)1 $(l:ooo/items/core_medals#panda_medal)パンダメダル$(/l) (33.3%)$(li)1 $(l:ooo/items/core_medals#yadokari_medal)ヤドカリメダル$(/l) (33.3%)$(li)1 $(l:ooo/items/core_medals#kangaroo_medal)カンガルーメダル$(/l) (33.3%)"
+		}
+	]
+}

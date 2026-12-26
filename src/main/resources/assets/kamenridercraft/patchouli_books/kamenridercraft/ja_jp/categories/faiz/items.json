@@ -1,0 +1,7 @@
+{
+	"parent": "kamenridercraft:faiz/main",
+    "name": "アイテム",
+    "description": "武器や装備、道具やマシン以外の仮面ライダーファイズに関連するアイテム一覧です。",
+    "icon": "kamenridercraft:faiz_mission_memory",
+    "sortnum": 2
+}

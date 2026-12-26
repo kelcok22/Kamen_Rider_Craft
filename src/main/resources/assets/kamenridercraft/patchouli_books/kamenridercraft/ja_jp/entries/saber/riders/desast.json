@@ -1,0 +1,21 @@
+{
+	"name": "仮面ライダーデザスト",
+	"icon": "kamenridercraft:seiken_swordriver_desast",
+	"category": "kamenridercraft:saber/riders",
+	"sortnum": 14,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:seiken_swordriver_desast\",Count:1b},{id:\"kamenridercraft:saberlegs\",Count:1b},{id:\"kamenridercraft:sabertroso\",Count:1b},{id:\"kamenridercraft:saberhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": " ",
+			"text": ""
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーデザスト",
+			"text": "登場作品:$(li)仮面ライダーアウトサイダーズ (2022年配信開始)$(br2)$(l:saber/devices/seiken_swordriver#seiken_swordriver_desast)聖剣ソードライバー(デザスト)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)スラッシュ$(li)移動速度上昇 IV$(li)跳躍力上昇 VII$(li)攻撃力上昇 II"
+		}
+	]
+}

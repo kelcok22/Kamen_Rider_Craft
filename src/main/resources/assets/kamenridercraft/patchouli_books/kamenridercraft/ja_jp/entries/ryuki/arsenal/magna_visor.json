@@ -1,0 +1,16 @@
+{
+	"name": "マグナバイザー",
+	"icon": "kamenridercraft:magna_visor",
+	"category": "kamenridercraft:ryuki/arsenal",
+	"sortnum": 16,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダー龍騎 (2002年TV放送)$(br2)$(l:ryuki/riders/zolda)仮面ライダーゾルダ$(/l)の使用する武器として登場しました。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:ryuki/magna_visor"
+		}
+	]
+}

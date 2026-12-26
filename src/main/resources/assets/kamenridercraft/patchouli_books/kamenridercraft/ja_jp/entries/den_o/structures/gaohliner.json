@@ -1,0 +1,21 @@
+{
+	"name": "ガオウライナー",
+	"icon": "kamenridercraft:den_o_logo",
+	"category": "kamenridercraft:den_o/structures",
+	"sortnum": 7,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"title": "ガオウライナー",
+			"text": "登場作品:$(li)劇場版 仮面ライダー電王 俺、誕生!! (2007年劇場公開)$(br2)時の砂漠の様々な場所に出現します。$(br2)内部に$(l:misc/blocks/boss_blocks#gaoh_boss_block)仮面ライダーガオウボスブロック$(/l)が生成されます。"
+		},
+		{
+			"type": "patchouli:image",
+			"border": true,
+			"images": [
+				"kamenridercraft:patchouli_books/kamenridercraft/images/gaohliner.png"
+			],
+			"title": " "
+		}
+	]
+}

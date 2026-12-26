@@ -2369,7 +2369,7 @@ public class GotchardRiderItems {
                     new MobEffectInstance(MobEffects.DIG_SPEED, 40, 3, true, false),
                     new MobEffectInstance(MobEffects.FIRE_RESISTANCE, 40, 0, true, false))
                     .setBaseSummon((RiderDriverItem) GaimRiderItems.SENGOKU_DRIVER_GAIM.get())
-                    .setSuperSummon((RiderDriverItem) GaimRiderItems.SENGOKU_DRIVER_GAIM.get(), (RiderFormChangeItem) GaimRiderItems.KACHIDOKI_LOCKSEED.get())
+                    .setSuperSummon((RiderDriverItem) GaimRiderItems.SENGOKU_DRIVER_GAIM.get(), (RiderFormChangeItem) GaimRiderItems.KACHIDOKI_LOCKSEED.get(), (RiderFormChangeItem) GaimRiderItems.GAIM_CORE_KACHIDOKI.get())
                     .alsoChange2ndSlot(LEGENDARY_LEGEND.get()).isGlowing().addNeedForm(LEGENDARY_LEGEND.get(), 2)
                     .hasCape()
                     .addToList(GOTCHARD_TAB_ITEM).useBasicModel());

@@ -1,0 +1,7 @@
+{
+	"parent": "kamenridercraft:gotchard/main",
+    "name": "モブ",
+    "description": "仮面ライダーガッチャードに関連するすべてのモブの一覧です。",
+    "icon": "kamenridercraft:gotchard_logo",
+    "sortnum": 4
+}

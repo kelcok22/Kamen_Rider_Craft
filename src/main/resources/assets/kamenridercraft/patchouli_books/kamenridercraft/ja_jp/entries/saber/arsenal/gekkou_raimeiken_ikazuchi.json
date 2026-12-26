@@ -1,0 +1,16 @@
+{
+	"name": "月光雷鳴剣黄雷",
+	"icon": "kamenridercraft:gekkou_raimeiken_ikazuchi",
+	"category": "kamenridercraft:saber/arsenal",
+	"sortnum": 19,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダーセイバー 深罪の三重奏 (2022年Vシネマ発売)$(br2)$(l:saber/riders/espada#arabiana_night)アラビアーナナイト$(/l)の使用する武器として登場しました。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:saber/gekkou_raimeiken_ikazuchi"
+		}
+	]
+}

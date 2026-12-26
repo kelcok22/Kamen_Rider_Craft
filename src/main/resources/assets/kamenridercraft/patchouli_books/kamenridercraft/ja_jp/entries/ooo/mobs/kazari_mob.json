@@ -1,0 +1,17 @@
+{
+	"name": "カザリ",
+	"icon": "kamenridercraft:ooo_logo",
+	"category": "kamenridercraft:ooo/mobs",
+	"sortnum": 6,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"entity": "kamenridercraft:kazari_mob",
+			"text": "登場作品:$(li)仮面ライダーオーズ (2010年TV放送)$(br)体力: 60"
+		},
+		{
+			"type": "patchouli:text",
+			"text": "$(l:ooo/mobs/yummy_mob)屑ヤミー$(/l)を撃破した際に2％の確率で出現します。$(br2)ドロップ品$(li)3-5 $(l:ooo/items/cellmedal)セルメダル$(/l)$(li)1 $(l:ooo/items/cellmedal)セルメダル$(/l) (90%)$(li)1 $(l:ooo/devices/greeed_belt#greeed_blet_kazari)グリードベルト(カザリ)$(/l) (10%)$(li)1 $(l:ooo/items/core_medals#lion_medal)ライオンメダル$(/l) (40%)$(li)1 $(l:ooo/items/core_medals#tora_medal)トラメダル$(/l) (20%)$(li)1 $(l:ooo/items/core_medals#cheetah_medal)チーターメダル$(/l) (40%)"
+		}
+	]
+}

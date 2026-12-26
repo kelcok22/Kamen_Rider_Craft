@@ -1,0 +1,16 @@
+{
+	"name": "グリスブリザードナックル",
+	"icon": "kamenridercraft:blizzard_knuckle",
+	"category": "kamenridercraft:build/arsenal",
+	"sortnum": 8,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダービルド (2017年TV放送)$(br2)$(l:build/riders/grease#blizzard)グリスブリザード$(/l)の使用する武器として登場しました。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:build/blizzard_knuckle"
+		}
+	]
+}

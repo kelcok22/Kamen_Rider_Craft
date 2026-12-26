@@ -1,0 +1,38 @@
+{
+	"name": "レジェンダリーレジェンドの断片",
+	"icon": "kamenridercraft:kuuga_kiva_legend",
+	"category": "kamenridercraft:gotchard/items",
+	"sortnum": 10,
+	"pages": [
+      {
+        "type": "patchouli:text",
+        "anchor": "kuuga_kiva_legend",
+        "title": "レジェンダリーレジェンドの断片(クウガ - キバ)",
+        "text": "登場作品:$(li)仮面ライダーガッチャード (2023年TV放送)"
+      },
+      {
+        "type": "patchouli:crafting",
+        "recipe": "kamenridercraft:gotchard/kuuga_kiva_legend"
+      },
+      {
+        "type": "patchouli:text",
+        "anchor": "decade_ex_aid_legend",
+        "title": "レジェンダリーレジェンドの断片(ディケイド - エグゼイド)",
+        "text": "登場作品:$(li)仮面ライダーガッチャード (2023年TV放送)"
+      },
+      {
+        "type": "patchouli:crafting",
+        "recipe": "kamenridercraft:gotchard/decade_ex_aid_legend"
+      },
+      {
+        "type": "patchouli:text",
+        "anchor": "build_gotchard_legend",
+        "title": "レジェンダリーレジェンドの断片(ビルド - ガッチャード)",
+        "text": "登場作品:$(li)仮面ライダーガッチャード (2023年TV放送)"
+      },
+      {
+        "type": "patchouli:crafting",
+        "recipe": "kamenridercraft:gotchard/build_gotchard_legend"
+      }
+    ]
+}

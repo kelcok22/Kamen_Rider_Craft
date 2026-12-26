@@ -1,0 +1,16 @@
+{
+	"name": "バッシャーマグナム",
+	"icon": "kamenridercraft:basshaamagnum",
+	"category": "kamenridercraft:kiva/arsenal",
+	"sortnum": 1,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダーキバ (2008年TV放送)$(br2)$(l:kiva/riders/kiva#basshaa)バッシャーフォーム$(/l)および$(l:kiva/riders/kiva#dogabaki)ドガバキフォーム$(/l)の使用する武器として登場しました。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:kiva/basshaa_magnum"
+		}
+	]
+}

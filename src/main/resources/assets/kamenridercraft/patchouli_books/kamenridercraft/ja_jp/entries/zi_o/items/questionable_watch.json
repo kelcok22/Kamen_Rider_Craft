@@ -1,0 +1,19 @@
+{
+	"name": "堂安家の時計",
+	"icon": "kamenridercraft:questionable_watch",
+	"category": "kamenridercraft:zi_o/items",
+	"sortnum": 17,
+	"pages": [
+      {
+        "type": "patchouli:text",
+        "text": "登場作品:$(li)仮面ライダージオウ (2018年TV放送)"
+      },
+      {
+        "type": "patchouli:spotlight",
+        "link_recipe": true,
+        "item": "kamenridercraft:questionable_watch",
+        "title": " ",
+        "text": "$(l:misc/villagers#wandering_trader)行商人$(/l)との取引で入手可能。"
+      }
+	]
+}

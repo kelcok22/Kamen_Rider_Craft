@@ -1,0 +1,19 @@
+{
+	"name": "ゼクトルーパーベルト(見習い隊員)",
+	"icon": "kamenridercraft:brightrooper_belt",
+	"category": "kamenridercraft:kabuto/devices",
+	"sortnum": 5,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダーカブト (2006年TV放送)$(br2)$(l:kabuto/devices/armor)カブト装備一式$(/l)と共に装備すると$(l:kabuto/riders/brightrooper)ゼクトルーパー(見習い隊員)$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:brightrooper_belt",
+			"title": " ",
+			"text": "サバイバルでの入手は現時点で不可能です。"
+		}
+	]
+}

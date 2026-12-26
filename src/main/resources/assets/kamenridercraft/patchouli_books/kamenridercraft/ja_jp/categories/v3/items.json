@@ -1,0 +1,7 @@
+{
+	"parent": "kamenridercraft:v3/main",
+    "name": "アイテム",
+    "description": "武器や装備以外の仮面ライダーV3に関連するアイテムの一覧です。",
+    "icon": "kamenridercraft:double_typhoon_core",
+    "sortnum": 2
+}

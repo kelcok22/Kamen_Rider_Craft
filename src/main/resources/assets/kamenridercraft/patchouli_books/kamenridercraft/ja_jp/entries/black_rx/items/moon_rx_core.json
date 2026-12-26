@@ -1,0 +1,19 @@
+{
+	"name": "アナザーRXコア",
+	"icon": "kamenridercraft:moon_rx_core",
+	"category": "kamenridercraft:black_rx/items",
+	"sortnum": 5,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)MASKED RIDER BLACK RX EDITION -After 0- (2002年小説刊行)$(br2)$(l:black_rx/devices/moon_riser)ムーンライザー$(/l)の作成に使用されます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:moon_rx_core",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:black/mobs/shadow_moon)シャドームーン$(/l)"
+		}
+	]
+}

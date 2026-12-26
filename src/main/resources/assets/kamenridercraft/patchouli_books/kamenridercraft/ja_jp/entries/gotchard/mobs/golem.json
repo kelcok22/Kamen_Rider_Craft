@@ -1,0 +1,17 @@
+{
+	"name": "ゴーレム",
+	"icon": "kamenridercraft:gotchard_logo",
+	"category": "kamenridercraft:gotchard/mobs",
+	"sortnum": 2,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"entity": "kamenridercraft:golem",
+			"text": "登場作品:$(li)仮面ライダーガッチャード (2023年TV放送)$(br)体力: 45"
+		},
+		{
+			"type": "patchouli:text",
+			"text": "出現場所:エンドの高地$(br2)ドロップ品$(li)2-4 $(l:gotchard/items/blank_ride_chemy_card)ブランクカード$(/l)$(br2)撃破時に出現$(li)$(l:gotchard/mobs/gigist)冥黒王ギギストス$(/l) (3.3%)$(li)$(l:gotchard/mobs/germain)冥黒王ジェルマン$(/l) (3.3%)$(li)$(l:gotchard/mobs/gaelijah)冥黒王ガエリヤス$(/l) (3.3%)"
+		}
+	]
+}

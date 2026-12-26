@@ -1,0 +1,21 @@
+{
+	"name": "アナザーオーズ",
+	"icon": "kamenridercraft:another_ooo_driver",
+	"category": "kamenridercraft:zi_o/riders",
+	"sortnum": 19,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:another_ooo_driver\",Count:1b},{id:\"kamenridercraft:zi_o_legs\",Count:1b},{id:\"kamenridercraft:zi_o_troso\",Count:1b},{id:\"kamenridercraft:zi_o_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": " ",
+			"text": ""
+		},
+		{
+			"type": "patchouli:text",
+			"title": "アナザーオーズ",
+			"text": "登場作品:$(li)仮面ライダージオウ (2018年TV放送)$(br2)$(l:zi_o/devices/another_ooo_driver)アナザーオーズドライバー$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)暗視 II$(li)採掘速度上昇 II$(li)跳躍力上昇 III"
+		}
+	]
+}

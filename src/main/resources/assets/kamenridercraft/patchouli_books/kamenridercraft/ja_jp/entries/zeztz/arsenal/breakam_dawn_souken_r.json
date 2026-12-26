@@ -1,0 +1,20 @@
+{
+	"name": "ブレイカムドォーン〈双剣モード：ギルティ〉",
+	"icon": "kamenridercraft:breakam_dawn_souken_r",
+	"category": "kamenridercraft:zeztz/arsenal",
+	"sortnum": 10,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダーゼッツ (2025年TV放送)$(br2)$(l:zeztz/riders/dawn)仮面ライダードォーン$(/l)の使用する武器として登場しました。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:zeztz/breakam_dawn_souken"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:zeztz/breakam_dawn_souken2"
+		}
+	]
+}

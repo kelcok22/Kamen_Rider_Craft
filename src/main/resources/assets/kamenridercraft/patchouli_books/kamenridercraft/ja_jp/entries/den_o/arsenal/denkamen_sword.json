@@ -1,0 +1,19 @@
+{
+	"name": "デンカメンソード",
+	"icon": "kamenridercraft:denkamen_sword",
+	"category": "kamenridercraft:den_o/arsenal",
+	"sortnum": 7,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダー電王 (2007年TV放送)$(br2)$(l:den_o/devices/den_o_belt#den_o_belt)デンオウベルト$(/l)装備時に使用することで$(l:den_o/riders/den_o#liner)ライナーフォーム$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:denkamen_sword",
+			"title": " ",
+			"text": "$(l:den_o/structures/kingliner)キングライナー$(/l)内部にて入手可能。"
+		}
+	]
+}

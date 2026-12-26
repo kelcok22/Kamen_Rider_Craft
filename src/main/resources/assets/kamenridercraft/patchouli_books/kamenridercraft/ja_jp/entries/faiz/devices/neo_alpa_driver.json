@@ -1,0 +1,16 @@
+{
+	"name": "ネオ・アルパドライバー",
+	"icon": "kamenridercraft:neo_alpa_driver",
+	"category": "kamenridercraft:faiz/devices",
+	"sortnum": 9,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)ICON（イコン）篠原保画集 (2006年刊行)$(br2)$(l:faiz/devices/armor)ファイズ装備一式$(/l)と共に装備すると$(l:faiz/riders/neo-alpa)仮面ライダーネオ・アルパ$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:faiz/neo_alpa_driver"
+		}
+	]
+}

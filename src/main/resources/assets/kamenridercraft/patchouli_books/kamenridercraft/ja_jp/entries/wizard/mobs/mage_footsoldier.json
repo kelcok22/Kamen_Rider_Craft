@@ -1,0 +1,17 @@
+{
+	"name": "仮面ライダーメイジ(近衛兵)",
+	"icon": "kamenridercraft:wizard_logo",
+	"category": "kamenridercraft:wizard/mobs",
+	"sortnum": 4,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"entity": "kamenridercraft:mage_footsoldier",
+			"text": "登場作品:$(li)劇場版 仮面ライダーウィザード IN MAGIC LAND (2013年劇場公開)$(br)体力: 45"
+		},
+		{
+			"type": "patchouli:text",
+			"text": "出現場所: 歪んだ森$(br2)ドロップ品$(li)1-2 $(l:wizard/items/magic_stones#wizardgem)オレンジの魔法石$(/l)$(li)1 $(l:wizard/devices/mages_belt#magewizardriver_foot_soldiers)メイジのベルト(近衛兵)$(/l) (40%)$(br2)撃破時に出現$(li)$(l:wizard/mobs/sorcerer)仮面ライダーソーサラー$(/l) (10%)"
+		}
+	]
+}

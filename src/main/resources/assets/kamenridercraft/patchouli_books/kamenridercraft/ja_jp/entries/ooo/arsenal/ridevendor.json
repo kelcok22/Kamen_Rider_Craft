@@ -1,0 +1,29 @@
+{
+  "name": "ライドベンダー+トライドベンダー",
+  "icon": "kamenridercraft:ridevendor_spawn_egg",
+  "category": "kamenridercraft:ooo/arsenal",
+  "sortnum": 99,
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "kamenridercraft:ooo/ridevendor_spawn_egg",
+      "text": "登場作品:$(li)仮面ライダーオーズ (2010年TV放送)$(br2)$(l:ooo/riders/ooo)仮面ライダーオーズ$(/l)の使用するマシンとして登場しました。$(br2)ブロックに対して使用するとライドベンダーを召喚できます。"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "kamenridercraft:ridevendor",
+      "text": "スニークしながら右クリックすることでマシンバイクモードとマシンベンダーモードを切り替えられます。"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "kamenridercraft:ridevendor_vending",
+      "text": "$(l:ooo/items/cellmedal)セルメダル$(/l)を使用することで様々な$(l:ooo/arsenal/candroids)カンドロイド$(/l)を入手できます。"
+    },
+    {
+      "type": "patchouli:entity",
+      "anchor": "toridevendor",
+      "entity": "kamenridercraft:toridevendor",
+      "text": "ライドベンダーに$(l:ooo/arsenal/candroids#tora_candroid)トラカンドロイド$(/l)を使用することで変化します。"
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+	"name": "ファイナルフォームライドカード",
+	"icon": "kamenridercraft:kuuga_ball",
+	"category": "kamenridercraft:decade/items",
+	"sortnum": 9,
+	"pages": [
+      {
+        "type": "patchouli:text",
+		"anchor": "decade_ooo_armor_card",
+        "text": "登場作品:$(li)S.I.C. HERO SAGA MASKED RIDER DECADE EDITION -オーズの世界- (2015年小説刊行)$(br2)$(l:decade/devices/decadriver)ディケイドライバー$(/l)装備時に使用すると$(l:decade/riders/decade#ooo_armor)オーズアーマー$(/l)に変身できます。"
+      },
+      {
+        "type": "patchouli:spotlight",
+        "link_recipe": true,
+        "item": "kamenridercraft:decade_ooo_armor_card",
+        "title": "ファイナルフォームライド オーズアーマー",
+        "text": "ドロップするmob:$(li)$(l:decade/mobs/decade_violent)仮面ライダーディケイド激情態$(/l)"
+      },
+		{
+			"type": "patchouli:text",
+			"anchor": "kuuga_ball",
+          "title": "ファイナルフォームライド クウガボール",
+			"text": "登場作品:$(li)仮面ライダーバトル ガンバライド (2008年アーケード初登場)$(br2)$(l:kuuga/devices/arcle)アークル$(/l)装備時に使用すると$(l:kuuga/riders/kuuga#kuuga_ball)クウガボール$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:kuuga_ball",
+			"title": " ",
+			"text": "$(l:misc/items/gashapon_capsules)ガシャポンカプセル$(/l)を開封することで入手可能。"
+		},
+      {
+        "type": "patchouli:text",
+        "anchor": "chalice_choco",
+        "title": "ファイナルフォームライド カリスチョコ",
+        "text": "登場作品:$(li)ネット版 オーズ・電王・オールライダー レッツゴー仮面ライダー ～ガチで探せ！君だけのライダー48～ (2011年配信開始)$(br2)$(l:blade/devices/chalice_rouzer)カリスラウザー$(/l)装備時に使用すると$(l:blade/riders/chalice#chalice_choco)カリスチョコ$(/l)に変身できます。"
+      },
+      {
+        "type": "patchouli:spotlight",
+        "link_recipe": true,
+        "item": "kamenridercraft:final_form_ride_chalice_choco",
+        "title": " ",
+        "text": "$(l:misc/items/gashapon_capsules#valentine_gashapon_capsule)バレンタインガシャポンカプセル$(/l)を開封することで入手可能。"
+      }
+	]
+}

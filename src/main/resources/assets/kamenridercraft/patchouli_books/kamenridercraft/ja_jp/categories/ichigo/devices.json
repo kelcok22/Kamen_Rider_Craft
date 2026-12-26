@@ -1,0 +1,7 @@
+{
+	"parent": "kamenridercraft:ichigo/main",
+    "name": "変身ベルト",
+    "description": "仮面ライダー(1971年放送)に関連するライダーと擬似ライダー、怪人の変身ベルト及び防具一覧です。また、このカテゴリ内のベルト、防具は$(l:misc/items/rider_circuit)ライダーサーキット$(/l)を使い金床で修理することができます。",
+    "icon": "kamenridercraft:typhoon_ichigo",
+    "sortnum": 1
+}

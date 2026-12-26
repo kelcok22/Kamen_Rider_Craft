@@ -1,0 +1,7 @@
+{
+	"parent": "kamenridercraft:faiz/main",
+    "name": "モブ",
+    "description": "仮面ライダーファイズに関連するすべてのモブの一覧です。",
+    "icon": "kamenridercraft:faiz_logo",
+    "sortnum": 4
+}

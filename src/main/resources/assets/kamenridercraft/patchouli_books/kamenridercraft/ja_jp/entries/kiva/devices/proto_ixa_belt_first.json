@@ -1,0 +1,19 @@
+{
+	"name": "プロトイクサ(The First)",
+	"icon": "kamenridercraft:proto_ixa_belt_first",
+	"category": "kamenridercraft:kiva/devices",
+	"sortnum": 3,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)S.I.C. HERO SAGA MASKED RIDER KIVA -KING OF VAMPIRE- (2010年小説刊行)$(br2)$(l:kiva/devices/armor)キバ装備一式$(/l)と共に装備すると$(l:kiva/riders/proto_ixa_the_first)仮面ライダープロトイクサ(The First)$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:proto_ixa_belt_first",
+			"title": " ",
+			"text": "サバイバルでの入手は現時点で不可能です。"
+		}
+	]
+}

@@ -1,0 +1,134 @@
+{
+	"name": "仮面ライダーバース",
+	"icon": "kamenridercraft:birth_driver",
+	"category": "kamenridercraft:ooo/riders",
+	"sortnum": 1,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"anchor": "birth",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:birth_driver\",Count:1b},{id:\"kamenridercraft:ooolegs\",Count:1b},{id:\"kamenridercraft:oootroso\",Count:1b},{id:\"kamenridercraft:ooohead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": " ",
+			"text": ""
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーバース",
+			"text": "登場作品:$(li)仮面ライダーオーズ (2010年TV放送)$(br2)$(l:ooo/devices/birth_driver#birth_driver)バースドライバー$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)採掘速度上昇$(li)攻撃力上昇"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "powered",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:birth_driver\",components:{custom_data:{slot_tex1:\"kamenridercraft:birth_core_eyes\"}},Count:1b},{id:\"kamenridercraft:ooolegs\",Count:1b},{id:\"kamenridercraft:oootroso\",Count:1b},{id:\"kamenridercraft:ooohead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "パワード",
+			"text": "$(l:ooo/items/birth_cell_medals#birth_core_eyes)バースコア(パワード)$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーバース",
+			"text": "登場作品:$(li)仮面ライダーオーズ (2010年TV放送)$(br2)$(l:ooo/devices/birth_driver#birth_driver)バースドライバー$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)採掘速度上昇$(li)攻撃力上昇$(br2)パワードメダルのステータス効果:$(li)暗視 II"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "crane_arm",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:birth_driver\",components:{custom_data:{slot_tex3:\"kamenridercraft:birth_core_crane_arm\"}},Count:1b},{id:\"kamenridercraft:ooolegs\",Count:1b},{id:\"kamenridercraft:oootroso\",Count:1b},{id:\"kamenridercraft:ooohead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "クレーンアーム",
+			"text": "$(l:ooo/items/birth_cell_medals#birth_core_crane_arm)セルメダル(クレーンアーム)$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーバース",
+			"text": "登場作品:$(li)仮面ライダーオーズ (2010年TV放送)$(br2)$(l:ooo/devices/birth_driver#birth_driver)バースドライバー$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)採掘速度上昇$(li)攻撃力上昇$(br2)クレーンアームメダルのステータス効果:$(li)採掘速度上昇 III"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "breast_cannon",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:birth_driver\",components:{custom_data:{slot_tex2:\"kamenridercraft:birth_core_breast_cannon\"}},Count:1b},{id:\"kamenridercraft:ooolegs\",Count:1b},{id:\"kamenridercraft:oootroso\",Count:1b},{id:\"kamenridercraft:ooohead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ブレストキャノン",
+			"text": "$(l:ooo/items/birth_cell_medals#birth_core_breast_cannon)セルメダル(ブレストキャノン)$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーバース",
+			"text": "登場作品:$(li)仮面ライダーオーズ (2010年TV放送)$(br2)$(l:ooo/devices/birth_driver#birth_driver)バースドライバー$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)採掘速度上昇$(li)攻撃力上昇$(br2)ブレストキャノンメダルのステータス効果:$(li)火炎耐性"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "drill_arm",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:birth_driver\",components:{custom_data:{slot_tex6:\"kamenridercraft:birth_core_drill_arm\"}},Count:1b},{id:\"kamenridercraft:ooolegs\",Count:1b},{id:\"kamenridercraft:oootroso\",Count:1b},{id:\"kamenridercraft:ooohead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ドリルアーム",
+			"text": "$(l:ooo/items/birth_cell_medals#birth_core_drill_arm)セルメダル(ドリルアーム)$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーバース",
+			"text": "登場作品:$(li)仮面ライダーオーズ (2010年TV放送)$(br2)$(l:ooo/devices/birth_driver#birth_driver)バースドライバー$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)採掘速度上昇$(li)攻撃力上昇$(br2)ドリルアームメダルのステータス効果:$(li)攻撃力上昇 III"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "caterpillar_leg",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:birth_driver\",components:{custom_data:{slot_tex5:\"kamenridercraft:birth_core_catepillar_leg\"}},Count:1b},{id:\"kamenridercraft:ooolegs\",Count:1b},{id:\"kamenridercraft:oootroso\",Count:1b},{id:\"kamenridercraft:ooohead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "キャタピラレッグ",
+			"text": "$(l:ooo/items/birth_cell_medals#birth_core_catepillar_leg)セルメダル(キャタピラレッグ)$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーバース",
+			"text": "登場作品:$(li)仮面ライダーオーズ (2010年TV放送)$(br2)$(l:ooo/devices/birth_driver#birth_driver)バースドライバー$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)採掘速度上昇$(li)攻撃力上昇$(br2)キャタピラレッグメダルのステータス効果:$(li)移動速度上昇 IV"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "shovel_arm",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:birth_driver\",components:{custom_data:{slot_tex4:\"kamenridercraft:birth_core_shovel_arm\"}},Count:1b},{id:\"kamenridercraft:ooolegs\",Count:1b},{id:\"kamenridercraft:oootroso\",Count:1b},{id:\"kamenridercraft:ooohead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ショベルアーム",
+			"text": "$(l:ooo/items/birth_cell_medals#birth_core_shovel_arm)セルメダル(ショベルアーム)$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーバース",
+			"text": "登場作品:$(li)仮面ライダーオーズ (2010年TV放送)$(br2)$(l:ooo/devices/birth_driver#birth_driver)バースドライバー$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)採掘速度上昇$(li)攻撃力上昇$(br2)ショベルアームメダルのステータス効果:$(li)耐性 III"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "cutter_wing",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:birth_driver\",components:{custom_data:{slot_tex7:\"kamenridercraft:birth_core_cutter_wing\"}},Count:1b},{id:\"kamenridercraft:ooolegs\",Count:1b},{id:\"kamenridercraft:oootroso\",Count:1b},{id:\"kamenridercraft:ooohead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "カッターウィング",
+			"text": "$(l:ooo/items/birth_cell_medals#birth_core_cutter_wing)セルメダル(カッターウィング)$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーバース",
+			"text": "登場作品:$(li)仮面ライダーオーズ (2010年TV放送)$(br2)$(l:ooo/devices/birth_driver#birth_driver)バースドライバー$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)採掘速度上昇$(li)攻撃力上昇$(br2)カッターウィングメダルのステータス効果:$(li)飛行"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "birth_day",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:birth_driver\",components:{custom_data:{slot_tex1:\"kamenridercraft:birth_core_eyes\",slot_tex2:\"kamenridercraft:birth_core_breast_cannon\",slot_tex3:\"kamenridercraft:birth_core_crane_arm\",slot_tex4:\"kamenridercraft:birth_core_shovel_arm\",slot_tex5:\"kamenridercraft:birth_core_catepillar_leg\",slot_tex6:\"kamenridercraft:birth_core_drill_arm\",slot_tex7:\"kamenridercraft:birth_core_cutter_wing\"}},Count:1b},{id:\"kamenridercraft:ooolegs\",Count:1b},{id:\"kamenridercraft:oootroso\",Count:1b},{id:\"kamenridercraft:ooohead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "バースデイ",
+			"text": "7つすべての$(l:ooo/items/birth_cell_medals#birth_core_eyes)バースセルメダル$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーバース",
+			"text": "登場作品:$(li)仮面ライダーオーズ (2010年TV放送)$(br2)$(l:ooo/devices/birth_driver#birth_driver)バースドライバー$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)飛行$(li)移動速度上昇 IV$(li)耐性 III$(li)暗視 II$(li)採掘速度上昇 III$(li)火炎耐性 II$(li)攻撃力上昇 III"
+		}
+	]
+}

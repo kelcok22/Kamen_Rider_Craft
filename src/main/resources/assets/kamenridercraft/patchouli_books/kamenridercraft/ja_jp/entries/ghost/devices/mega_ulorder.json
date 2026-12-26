@@ -1,0 +1,17 @@
+{
+	"name": "メガウルオウダー",
+	"icon": "kamenridercraft:mega_ulorder",
+	"category": "kamenridercraft:ghost/devices",
+	"sortnum": 3,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダーゴースト (2015年TV放送)$(br2)$(l:ghost/devices/armor)ゴースト装備一式$(/l)と共に装備すると$(l:ghost/riders/necrom)仮面ライダーネクロム$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:ghost/mega_ulorder",
+          "text": "ドロップするmob:$(li)$(l:ghost/mobs/necrom)仮面ライダーネクロム$(/l)"
+		}
+	]
+}

@@ -1,0 +1,17 @@
+{
+	"name": "NEWモールイマジン(砂バージョン)",
+	"icon": "kamenridercraft:imagin_sand",
+	"category": "kamenridercraft:den_o/mobs",
+	"sortnum": 1,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"entity": "kamenridercraft:new_mole_imagin_sand",
+			"text": "登場作品:$(li)仮面ライダー電王 (2007年TV放送)$(br)体力: 30"
+		},
+		{
+			"type": "patchouli:text",
+			"text": "出現場所: 砂漠、海岸、タイガ、荒野、浸食された荒野、森のある荒野、$(l:den_o/dimensions/sands_of_time)時の砂漠$(/l)$(br2)ドロップ品$(li)2-4 $(l:den_o/items/imagin_sand)イマジン砂$(/l)$(li)1 $(l:den_o/items/rider_tickets#rider_ticket)ブランクチケット$(/l) (10%)"
+		}
+	]
+}

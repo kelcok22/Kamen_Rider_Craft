@@ -1,0 +1,19 @@
+{
+	"name": "メンキョカイデンプレート(ハッタリ)",
+	"icon": "kamenridercraft:shuriken_starter_hattari",
+	"category": "kamenridercraft:zi_o/items",
+	"sortnum": 11,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダーシノビ $(m)(2022年TV放送)/$ (2019年配信開始)$(br2)$(l:zi_o/devices/hattari_driver)ハッタリドライバー$(/l)の作成に使用されます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:shuriken_starter_hattari",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:zi_o/mobs/yaminin)闇忍$(/l)"
+		}
+	]
+}

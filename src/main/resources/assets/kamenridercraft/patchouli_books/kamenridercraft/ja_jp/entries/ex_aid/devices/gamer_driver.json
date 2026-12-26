@@ -1,0 +1,129 @@
+{
+	"name": "ゲーマドライバー",
+	"icon": "kamenridercraft:gamer_driver_ex_aid",
+	"category": "kamenridercraft:ex_aid/devices",
+	"sortnum": 1,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"anchor": "gamer_driver_ex_aid",
+			"text": "登場作品:$(li)仮面ライダーエグゼイド (2016年TV放送)$(br2)$(l:ex_aid/devices/armor)エグゼイド装備一式$(/l)と共に装備すると$(l:ex_aid/riders/ex_aid)仮面ライダーエグゼイド$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:exaid/gamer_driver_ex_aid"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "gamer_driver_brave",
+			"title": "ゲーマドライバー(ブレイブ)",
+			"text": "登場作品:$(li)仮面ライダーエグゼイド (2016年TV放送)$(br2)$(l:ex_aid/devices/armor)エグゼイド装備一式$(/l)と共に装備すると$(l:ex_aid/riders/brave)仮面ライダーブレイブ$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:exaid/gamer_driver_brave"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "gamer_driver_snipe",
+			"title": "ゲーマドライバー(スナイプ)",
+			"text": "登場作品:$(li)仮面ライダーエグゼイド (2016年TV放送)$(br2)$(l:ex_aid/devices/armor)エグゼイド装備一式$(/l)と共に装備すると$(l:ex_aid/riders/snipe)仮面ライダースナイプ$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:exaid/gamer_driver_snipe"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "gamer_driver_lazer",
+			"title": "ゲーマドライバー(レーザー)",
+			"text": "登場作品:$(li)仮面ライダーエグゼイド (2016年TV放送)$(br2)$(l:ex_aid/devices/armor)エグゼイド装備一式$(/l)と共に装備すると$(l:ex_aid/riders/lazer)仮面ライダーレーザー$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:exaid/gamer_driver_lazer"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "gamer_driver_genmu",
+			"title": "ゲーマドライバー(ゲンム)",
+			"text": "登場作品:$(li)仮面ライダーエグゼイド (2016年TV放送)$(br2)$(l:ex_aid/devices/armor)エグゼイド装備一式$(/l)と共に装備すると$(l:ex_aid/riders/genm)仮面ライダーゲンム$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:exaid/gamer_driver_genmu",
+          "text": "ドロップするmob:$(li)$(l:ex_aid/mobs/genm_mob)仮面ライダーゲンム$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "gamer_driver_paradx",
+			"title": "ゲーマドライバー(パラドクス)",
+			"text": "登場作品:$(li)仮面ライダーエグゼイド (2016年TV放送)$(br2)$(l:ex_aid/devices/armor)エグゼイド装備一式$(/l)と共に装備すると$(l:ex_aid/riders/para_dx#perfect_knock_out)仮面ライダーパラドクス$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:exaid/gamer_driver_paradox"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "gamer_driver_true_brave",
+			"title": "ゲーマドライバー(トゥルーブレイブ)",
+			"text": "登場作品:$(li)仮面ライダー×スーパー戦隊 超スーパーヒーロー大戦 (2017年劇場公開)$(br2)$(l:ex_aid/devices/armor)エグゼイド装備一式$(/l)と共に装備すると$(l:ex_aid/riders/true_brave)仮面ライダートゥルーブレイブ$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:exaid/gamer_driver_truebrave"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "gamer_driver_fuuma",
+			"title": "ゲーマドライバー(風魔)",
+			"text": "登場作品:$(li)劇場版 仮面ライダーエグゼイド トゥルー・エンディング (2017年劇場公開)$(br2)$(l:ex_aid/devices/armor)エグゼイド装備一式$(/l)と共に装備すると$(l:ex_aid/riders/fuma)仮面ライダー風魔$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:exaid/gamer_driver_fuuma"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "gamer_driver_anotherparadox",
+			"title": "ゲーマドライバー(アナザーパラドクス)",
+			"text": "登場作品:$(li)仮面ライダーエグゼイド トリロジー アナザー・エンディング Part.II 『仮面ライダーパラドクスwithポッピー』 (2018年Vシネマ発売)$(br2)$(l:ex_aid/devices/armor)エグゼイド装備一式$(/l)と共に装備すると$(l:ex_aid/riders/another_para_dx)仮面ライダーアナザーパラドクス$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:exaid/gamer_driver_anotherparadox"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "gamer_driver_nico_snipe",
+			"title": "ゲーマドライバー(ニコスナイプ)",
+			"text": "登場作品:$(li)仮面ライダーエグゼイド ファイナルステージ～約束のドレミファビート～ (2017年上演)$(br2)$(l:ex_aid/devices/armor)エグゼイド装備一式$(/l)と共に装備すると$(l:ex_aid/riders/nico_snipe)仮面ライダーニコスナイプ$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:exaid/gamer_driver_nico_snipe"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "gamer_driver_gamedeus_muteki",
+			"title": "ゲーマドライバー(ゲムデウスムテキ)",
+			"text": "登場作品:$(li)仮面ライダーエグゼイド ファイナルステージ～約束のドレミファビート～ (2017年上演)$(br2)$(l:ex_aid/devices/armor)エグゼイド装備一式$(/l)と共に装備すると$(l:ex_aid/riders/gamedeus_muteki)ゲムデウスムテキ$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:exaid/gamer_driver_gamedeus_muteki"
+		}
+	]
+}

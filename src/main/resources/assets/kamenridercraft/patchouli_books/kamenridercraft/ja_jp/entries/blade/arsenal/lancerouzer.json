@@ -1,0 +1,16 @@
+{
+	"name": "ランスラウザー",
+	"icon": "kamenridercraft:lancerouzer",
+	"category": "kamenridercraft:blade/arsenal",
+	"sortnum": 5,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)劇場版 仮面ライダー剣 MISSING ACE (2004年劇場公開)$(br2)$(l:blade/riders/lance)仮面ライダーランス$(/l)の使用する武器として登場しました。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:blade/lancerouzer"
+		}
+	]
+}

@@ -1,0 +1,24 @@
+{
+	"name": "ZO装備一式",
+	"icon": "kamenridercraft:zohead",
+	"category": "kamenridercraft:zo/devices",
+	"sortnum": 0,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "$(l:zo/devices/zo_core)ZOコア$(/l)と共に装備すると$(l:zo/riders/zo)仮面ライダーZO$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:zo/zohead"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:zo/zotroso"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:zo/zolegs"
+		}
+	]
+}

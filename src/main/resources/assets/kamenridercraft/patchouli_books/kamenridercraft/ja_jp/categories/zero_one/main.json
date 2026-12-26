@@ -1,0 +1,7 @@
+{
+    "parent": "kamenridercraft:main/reiwa",
+    "name": "仮面ライダーゼロワン",
+    "description": "仮面ライダーゼロワンに関連するカテゴリー一覧です。",
+    "icon": "kamenridercraft:zero_one_logo",
+    "sortnum": 0
+}

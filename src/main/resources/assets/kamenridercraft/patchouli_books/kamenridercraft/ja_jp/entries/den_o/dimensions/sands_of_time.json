@@ -1,0 +1,22 @@
+{
+	"name": "時の砂漠",
+	"icon": "kamenridercraft:rider_pass",
+	"category": "kamenridercraft:den_o/dimensions",
+	"sortnum": 0,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"title": "時の砂漠",
+			"text": "登場作品:$(li)仮面ライダー電王 (2007年TV放送)$(br2)$(l:den_o/arsenal/rider_pass)ライダーパス$(/l)を使用することで移動可能。$(br2)生成される構造物:$(li)$(l:den_o/structures/denliner_gouka)デンライナーゴウカ$(/l)$(li)$(l:den_o/structures/denliner_isurugi)デンライナーイルスギ$(/l)$(li)$(l:den_o/structures/denliner_rekkou)デンライナーレッコウ$(/l)$(li)$(l:den_o/structures/denliner_ikazuchi)デンライナーイカヅチ$(/l)$(li)$(l:den_o/structures/zeroliner)ゼロライナー$(/l)$(li)$(l:den_o/structures/kingliner)キングライナー$(/l)$(li)$(l:den_o/structures/new_denliner)NEWデンライナー$(/l)"
+		},
+		{
+			"type": "patchouli:image",
+			"border": true,
+			"images": [
+				"kamenridercraft:patchouli_books/kamenridercraft/images/sands_of_time.png"
+			],
+			"title": " ",
+			"text": "$(li)$(l:den_o/structures/gaohliner)ガオウライナー$(/l)$(li)$(l:den_o/structures/nega_denliner)ネガデンライナー$(/l)$(li)$(l:den_o/structures/ghostliner)幽霊列車$(/l)"
+		}
+	]
+}

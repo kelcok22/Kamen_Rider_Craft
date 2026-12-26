@@ -1,0 +1,16 @@
+{
+	"name": "ベータドライバー",
+	"icon": "kamenridercraft:beta_driver",
+	"category": "kamenridercraft:faiz/devices",
+	"sortnum": 13,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダーバトルステージ ファイズvsデルタ (2003年上演)$(br2)$(l:faiz/devices/armor)ファイズ装備一式$(/l)と共に装備すると$(l:faiz/riders/alpha)仮面ライダーベータ$(/l)に変身できます。"
+		},
+      {
+        "type": "patchouli:crafting",
+        "recipe": "kamenridercraft:faiz/beta_driver"
+      }
+	]
+}

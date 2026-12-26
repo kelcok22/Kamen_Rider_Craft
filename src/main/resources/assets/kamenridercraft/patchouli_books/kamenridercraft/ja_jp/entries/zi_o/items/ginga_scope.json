@@ -1,0 +1,19 @@
+{
+	"name": "ギンガスコープ",
+	"icon": "kamenridercraft:ginga_scope",
+	"category": "kamenridercraft:zi_o/items",
+	"sortnum": 15,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダージオウ (2018年TV放送)$(br2)$(l:zi_o/devices/ginga_driver)ギンガドライバー$(/l)の作成に使用されます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:ginga_scope",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:zi_o/mobs/ginga)仮面ライダーギンガ$(/l)"
+		}
+	]
+}

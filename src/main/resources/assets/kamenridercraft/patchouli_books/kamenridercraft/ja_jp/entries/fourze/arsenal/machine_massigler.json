@@ -1,0 +1,18 @@
+{
+  "name": "マシンマッシグラー",
+  "icon": "kamenridercraft:machine_massigler_spawn_egg",
+  "category": "kamenridercraft:fourze/arsenal",
+  "sortnum": 99,
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "kamenridercraft:fourze/machine_massigler_spawn_egg",
+      "text": "登場作品:$(li)仮面ライダーフォーゼ (2011年TV放送)$(br2)ブロックに対して使用するとマシンマッシグラーを召喚できます。"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "kamenridercraft:machine_massigler",
+      "text": "$(l:fourze/riders/fourze)仮面ライダーフォーゼ$(/l)の使用するマシンとして登場しました。"
+    }
+  ]
+}

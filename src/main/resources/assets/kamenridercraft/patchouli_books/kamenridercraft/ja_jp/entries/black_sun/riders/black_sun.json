@@ -1,0 +1,36 @@
+{
+	"name": "仮面ライダーBLACK SUN",
+	"icon": "kamenridercraft:king_stone_sun",
+	"category": "kamenridercraft:black_sun/riders",
+	"sortnum": 0,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"anchor": "black_sun",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:century_king_sun_driver\",components:{custom_data:{slot_tex1:\"kamenridercraft:king_stone_sun\"}},Count:1b},{id:\"kamenridercraft:blacksunlegs\",Count:1b},{id:\"kamenridercraft:blacksuntroso\",Count:1b},{id:\"kamenridercraft:blacksunhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": " ",
+			"text": "$(l:black_sun/items/kingstones#king_stone_sun)サンキングストーン$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーBLACK SUN",
+			"text": "登場作品:$(li)仮面ライダーBLACK SUN (2022年配信開始)$(br2)$(l:black_sun/devices/century_king_sun_driver)世紀王サンドライバー$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)パンチ II$(li)採掘速度上昇$(li)跳躍力上昇 II$(li)攻撃力上昇 V (素手状態のみ)$(li)攻撃力上昇 II (武器装備時)"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "glowing_eyes",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:century_king_sun_driver\",components:{custom_data:{slot_tex1:\"kamenridercraft:glowing_king_stone_sun\"}},Count:1b},{id:\"kamenridercraft:blacksunlegs\",Count:1b},{id:\"kamenridercraft:blacksuntroso\",Count:1b},{id:\"kamenridercraft:blacksunhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "明るい目",
+			"text": "$(l:black_sun/items/kingstones#glowing_king_stone_sun)明るいサンキングストーン$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーBLACK SUN",
+			"text": "登場作品:$(li)仮面ライダーBLACK SUN (2022年配信開始)$(br2)$(l:black_sun/devices/century_king_sun_driver)世紀王サンドライバー$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)パンチ II$(li)採掘速度上昇$(li)跳躍力上昇 II$(li)攻撃力上昇 V (素手状態のみ)$(li)攻撃力上昇 II (武器装備時)"
+		}
+	]
+}

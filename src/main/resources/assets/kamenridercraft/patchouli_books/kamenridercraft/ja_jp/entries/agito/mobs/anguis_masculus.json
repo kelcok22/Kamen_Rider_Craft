@@ -1,0 +1,17 @@
+{
+	"name": "アングィス・マルクルス",
+	"icon": "kamenridercraft:agito_logo",
+	"category": "kamenridercraft:agito/mobs",
+	"sortnum": 2,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"entity": "kamenridercraft:anguis_masculus",
+			"text": "登場作品:$(li)仮面ライダーアギト (2001年TV放送)$(br)体力:45"
+		},
+		{
+			"type": "patchouli:text",
+			"text": "出現場所:ソウルサンドの谷$(br2)ドロップ品$(li)2-4 $(l:agito/items/agito_of_seed)アギトの種子$(/l)$(li)1 $(l:agito/items/agito_of_seed)アギトの種子$(/l) (20%)$(li)1 $(l:agito/items/philosophers_stones#gills)ギルス賢者の石$(/l) (60%)$(li)1 $(l:agito/items/g3core)ブランクGシステムチップ$(/l) (20%)$(br2)撃破時に出現$(li)$(l:agito/mobs/another_agito)アナザーアギト$(/l) (10%)"
+		}
+	]
+}

@@ -1,0 +1,21 @@
+{
+	"name": "ダウンフォールの倉庫",
+	"icon": "kamenridercraft:build_logo",
+	"category": "kamenridercraft:build/structures",
+	"sortnum": 2,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"title": "ダウンフォールの倉庫",
+			"text": "登場作品:$(li)ビルド NEW WORLD 仮面ライダーグリス (2019年Vシネマ発売)$(br2)ネザー全域に出現します。$(br2)内部に$(l:build/mobs/downfall_guardian)ガーディアン(ダウンフォールver)$(/l)のスポナーが3個生成されます。"
+		},
+		{
+			"type": "patchouli:image",
+			"border": true,
+			"images": [
+				"kamenridercraft:patchouli_books/kamenridercraft/images/build_warehouse.png"
+			],
+			"title": " "
+		}
+	]
+}

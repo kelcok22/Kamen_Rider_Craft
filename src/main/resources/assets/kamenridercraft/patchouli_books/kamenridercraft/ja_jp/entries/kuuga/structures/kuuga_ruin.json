@@ -1,0 +1,23 @@
+{
+	"name": "九郎ヶ岳遺跡",
+	"icon": "kamenridercraft:kuuga_logo",
+	"category": "kamenridercraft:kuuga/structures",
+	"sortnum": 0,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"title": "九郎ヶ岳遺跡",
+			"text": "登場作品:$(li)仮面ライダークウガ (2000年TV放送)$(br2)出現場所: 河川、凍った川$(br2)遺跡内には怪しげな砂利が生成されます。$(br2)怪しげな砂利からは以下のアイテムを入手できます。:$(li)1 $(l:kuuga/items/kuuga_growing)クウガグローイングアマダム$(/l) (23.1%)$(li)1 $(l:kuuga/items/amadam_stones#kuuga_mighty)クウガマイティーアマダム$(/l) (23.1%)$(li)1 $(l:kuuga/items/amadam_stones#kuuga_dragon)クウガドラゴンアマダム$(/l) (15.4%)"
+		},
+		{
+			"type": "patchouli:image",
+			"border": true,
+			"images": [
+				"kamenridercraft:patchouli_books/kamenridercraft/images/kuuga_ruin.png",
+				"kamenridercraft:patchouli_books/kamenridercraft/images/kuuga_ruin_2.png"
+			],
+			"title": " ",
+			"text": "$(li)1 $(l:kuuga/items/amadam_stones#kuuga_pegasus)クウガペガサスアマダム$(/l) (15.4%)$(li)1 $(l:kuuga/items/amadam_stones#kuuga_titan)クウガタイタンアマダム$(/l) (15.4%)$(li)1 $(l:misc/items/music_discs#kamen_rider_kuuga_music_disc)『仮面ライダークウガ!』レコード$(/l) (7.7%)"
+		}
+	]
+}

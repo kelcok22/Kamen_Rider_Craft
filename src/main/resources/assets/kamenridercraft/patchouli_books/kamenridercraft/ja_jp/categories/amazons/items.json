@@ -1,0 +1,7 @@
+{
+	"parent": "kamenridercraft:amazons/main",
+    "name": "アイテム",
+    "description": "装備以外の仮面ライダーアマゾンズに関連するアイテム一覧です。",
+    "icon": "kamenridercraft:condorer_core_omega",
+    "sortnum": 2
+}

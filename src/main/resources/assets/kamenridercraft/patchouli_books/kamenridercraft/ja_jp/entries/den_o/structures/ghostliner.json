@@ -1,0 +1,21 @@
+{
+	"name": "幽霊列車",
+	"icon": "kamenridercraft:den_o_logo",
+	"category": "kamenridercraft:den_o/structures",
+	"sortnum": 10,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"title": "幽霊列車",
+			"text": "登場作品:$(li)劇場版 さらば仮面ライダー電王 ファイナル・カウントダウン (2008年劇場公開)$(br2)時の砂漠の様々な場所に出現します。$(br2)チェストからの入手アイテム:$(li)1 $(l:den_o/items/rider_tickets#rider_ticket_yuuki)ライダーチケット ゴーストイマジン$(/l)$(li)4-6 $(l:den_o/items/imagin_sand)イマジン砂$(/l) (15.8%)$(li)3-7 $(l:den_o/items/rider_tickets#rider_ticket)ブランクチケット$(/l) (52.6%)$(li)1 $(l:den_o/items/rider_tickets#rider_ticket_yuuki)ライダーチケット ゴーストイマジン$(/l) (31.6%)"
+		},
+		{
+			"type": "patchouli:image",
+			"border": true,
+			"images": [
+				"kamenridercraft:patchouli_books/kamenridercraft/images/ghostliner.png"
+			],
+			"title": " "
+		}
+	]
+}

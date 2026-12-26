@@ -1,0 +1,36 @@
+{
+	"name": "仮面ライダーメテオ",
+	"icon": "kamenridercraft:meteor_driver",
+	"category": "kamenridercraft:fourze/riders",
+	"sortnum": 1,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"anchor": "meteor",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:meteor_driver\",components:{custom_data:{slot_tex1:\"kamenridercraft:meteor_switch\"}},Count:1b},{id:\"kamenridercraft:fourze_legs\",Count:1b},{id:\"kamenridercraft:fourze_troso\",Count:1b},{id:\"kamenridercraft:fourze_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": " ",
+			"text": "$(l:fourze/items/astroswitches#meteor_switch)メテオスイッチ$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーメテオ",
+			"text": "登場作品:$(li)仮面ライダーフォーゼ (2011年TV放送)$(br2)$(l:fourze/devices/meteor_driver)メテオドライバー$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)パンチ IV$(li)攻撃力上昇 VIII (素手状態のみ)$(li)移動速度上昇 II$(li)採掘速度上昇"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "meteor_storm",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:meteor_driver\",components:{custom_data:{slot_tex1:\"kamenridercraft:meteor_storm_switch\"}},Count:1b},{id:\"kamenridercraft:fourze_legs\",Count:1b},{id:\"kamenridercraft:fourze_troso\",Count:1b},{id:\"kamenridercraft:fourze_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "メテオストーム",
+			"text": "$(l:fourze/items/astroswitches#meteor_storm_switch)メテオストームスイッチ$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーメテオ",
+			"text": "登場作品:$(li)仮面ライダーフォーゼ (2011年TV放送)$(br2)$(l:fourze/devices/meteor_driver)メテオドライバー$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)パンチ VI$(li)攻撃力上昇 IX (素手状態のみ)$(li)移動速度上昇 III$(li)採掘速度上昇 III"
+		}
+	]
+}

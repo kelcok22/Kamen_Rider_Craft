@@ -1,0 +1,17 @@
+{
+	"name": "クリムゾンベイル",
+	"icon": "kamenridercraft:revice_logo",
+	"category": "kamenridercraft:revice/mobs",
+	"sortnum": 7,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"entity": "kamenridercraft:vail",
+			"text": "登場作品:$(li)仮面ライダーリバイス (2021年TV放送)$(br)体力: 100"
+		},
+		{
+			"type": "patchouli:text",
+			"text": "$(l:revice/mobs/giff_junior)ギフジュニア$(/l)を撃破した際に2％の確率で出現します。$(br2)ドロップ品$(li)2-4 $(l:revice/items/proto_vistamp)ブランクバイスタンプ$(/l)$(li)1 $(l:revice/items/vistamps#kabuto_vistamp)カブトバイスタンプ$(/l)$(li)1 $(l:revice/items/vistamps#crimson_vail_vistamp)クリムゾンベイルバイスタンプ$(/l) (37.5%)$(li)1 $(l:revice/items/vistamps#hercules_vistamp)ヘラクレスバイスタンプ$(/l) (62.5%)"
+		}
+	]
+}

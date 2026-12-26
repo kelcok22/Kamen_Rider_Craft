@@ -1,0 +1,7 @@
+{
+	"parent": "kamenridercraft:ride_kamens/main",
+    "name": "アイテム",
+    "description": "ライドカメンズに関連するアイテム一覧です。",
+    "icon": "kamenridercraft:chaos_ring_saigo",
+    "sortnum": 2
+}

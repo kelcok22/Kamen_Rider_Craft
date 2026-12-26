@@ -1,0 +1,17 @@
+{
+	"name": "乱れ童子",
+	"icon": "kamenridercraft:hibiki_logo",
+	"category": "kamenridercraft:hibiki/mobs",
+	"sortnum": 1,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"entity": "kamenridercraft:midaredouji",
+			"text": "登場作品:$(li)仮面ライダー響鬼 (2005年TV放送)$(br)体力: 60"
+		},
+		{
+			"type": "patchouli:text",
+			"text": "$(l:hibiki/mobs/bakeneko)バケネコ$(/l)を撃破した際に10％の確率で出現します。$(br2)特殊行動:$(li)$(l:hibiki/items/henshin_onsa#henshin_onsa_kurenai)変身音叉・音角(紅)$(/l)をプレイヤーが所持している状態で体力が40を下回ると$(l:hibiki/arsenal/midaredouji_blade)乱れ童子の刃物$(/l)を装備します。$(li)飛行することができます。$(br2)ドロップ品$(li)2-4 $(l:hibiki/items/oni_ore)赤色の鬼石$(/l)$(li)0-2 ブレイズパウダー$(li)1 $(l:hibiki/arsenal/midaredouji_blade)乱れ童子の刃物$(/l) ($(l:hibiki/items/henshin_onsa#henshin_onsa_kurenai)変身音叉・音角(紅)$(/l)を所持している状態でのみドロップ)"
+		}
+	]
+}

@@ -1,0 +1,64 @@
+{
+	"name": "ヴァルバラド",
+	"icon": "kamenridercraft:valvaradraw_buckle",
+	"category": "kamenridercraft:gotchard/riders",
+	"sortnum": 12,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"anchor": "madwheel",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:valvaradraw_buckle\",components:{custom_data:{slot_tex1:\"kamenridercraft:madwheel_ride_chemy_card\"}},Count:1b},{id:\"kamenridercraft:gotchard_legs\",Count:1b},{id:\"kamenridercraft:gotchard_torso\",Count:1b},{id:\"kamenridercraft:gotchard_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": " ",
+			"text": ""
+		},
+		{
+			"type": "patchouli:text",
+			"title": "ヴァルバラド",
+			"text": "登場作品:$(li)仮面ライダーガッチャード (2023年TV放送)$(br2)$(l:gotchard/arsenal/valvarusher)ヴァルバラッシャー$(/l)と$(l:gotchard/devices/valvaradraw_buckle)ヴァルバラドローバックル$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇$(li)跳躍力上昇"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "gutsshovel",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:valvaradraw_buckle\",components:{custom_data:{slot_tex1:\"kamenridercraft:madwheel_ride_chemy_card\",slot_tex3:\"kamenridercraft:gutsshovel_ride_chemy_card\"}},Count:1b},{id:\"kamenridercraft:gotchard_legs\",Count:1b},{id:\"kamenridercraft:gotchard_torso\",Count:1b},{id:\"kamenridercraft:gotchard_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ガッツショベルカスタム",
+			"text": "$(l:gotchard/items/ride_chemy_cards#gutsshovel_ride_chemy_card)ガッツショベル$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "ヴァルバラド",
+			"text": "登場作品:$(li)仮面ライダーガッチャード (2023年TV放送)$(br2)$(l:gotchard/arsenal/valvarusher)ヴァルバラッシャー$(/l)と$(l:gotchard/devices/valvaradraw_buckle)ヴァルバラドローバックル$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)パンチ$(li)攻撃力上昇 IV (素手状態のみ)$(li)攻撃力上昇 (武器装備時)$(li)移動速度上昇$(li)跳躍力上昇"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "gekiocopter",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:valvaradraw_buckle\",components:{custom_data:{slot_tex1:\"kamenridercraft:madwheel_ride_chemy_card\",slot_tex2:\"kamenridercraft:gekiocopter_ride_chemy_card\"}},Count:1b},{id:\"kamenridercraft:gotchard_legs\",Count:1b},{id:\"kamenridercraft:gotchard_torso\",Count:1b},{id:\"kamenridercraft:gotchard_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ゲキオコプターカスタム",
+			"text": "$(l:gotchard/items/ride_chemy_cards#gekiocopter_ride_chemy_card)ゲキオコプター$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "ヴァルバラド",
+			"text": "登場作品:$(li)仮面ライダーガッチャード (2023年TV放送)$(br2)$(l:gotchard/arsenal/valvarusher)ヴァルバラッシャー$(/l)と$(l:gotchard/devices/valvaradraw_buckle)ヴァルバラドローバックル$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇$(li)跳躍力上昇$(li)飛行 II"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "tri_custom",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:valvaradraw_buckle\",components:{custom_data:{slot_tex1:\"kamenridercraft:madwheel_ride_chemy_card\",slot_tex2:\"kamenridercraft:gekiocopter_ride_chemy_card\",slot_tex3:\"kamenridercraft:gutsshovel_ride_chemy_card\"}},Count:1b},{id:\"kamenridercraft:gotchard_legs\",Count:1b},{id:\"kamenridercraft:gotchard_torso\",Count:1b},{id:\"kamenridercraft:gotchard_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "トライカスタム",
+			"text": "$(l:gotchard/items/ride_chemy_cards#gekiocopter_ride_chemy_card)ゲキオコプター$(/l)と$(l:gotchard/items/ride_chemy_cards#gutsshovel_ride_chemy_card)ガッツショベル$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "ヴァルバラド",
+			"text": "登場作品:$(li)仮面ライダーガッチャード (2023年TV放送)$(br2)$(l:gotchard/arsenal/valvarusher)ヴァルバラッシャー$(/l)と$(l:gotchard/devices/valvaradraw_buckle)ヴァルバラドローバックル$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)パンチ$(li)攻撃力上昇 IV (素手状態のみ)$(li)攻撃力上昇 (武器装備時)$(li)移動速度上昇$(li)跳躍力上昇$(li)飛行 II"
+		}
+	]
+}

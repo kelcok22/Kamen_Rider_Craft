@@ -1,0 +1,17 @@
+{
+	"name": "仮面ライダーポセイドン",
+	"icon": "kamenridercraft:ooo_logo",
+	"category": "kamenridercraft:ooo/mobs",
+	"sortnum": 12,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"entity": "kamenridercraft:poseidon",
+			"text": "登場作品:$(li)仮面ライダー×仮面ライダー フォーゼ&オーズ MOVIE大戦MEGA MAX (2011年劇場公開)"
+		},
+		{
+			"type": "patchouli:text",
+			"text": "$(l:misc/blocks/boss_blocks#poseidon_boss_block)仮面ライダーポセイドンボスブロック$(/l)を破壊することで召喚可能。$(br2)体力: 45$(br2)ドロップ品$(li)8-10 $(l:ooo/items/cellmedal)セルメダル$(/l)$(li)1 $(l:ooo/items/core_medals#same_medal)サメメダル$(/l)$(li)1 $(l:ooo/items/core_medals#kujira_medal)クジラメダル$(/l)$(li)1 $(l:ooo/items/core_medals#ookamiuo_medal)オオカミウオメダル$(/l)$(li)1 $(l:ooo/devices/poseidon_driver)ポセイドンドライバー$(/l)$(li)1 $(l:ooo/arsenal/deepest_harpoon)ディーペストハープーン$(/l)$(li)1 $(l:ooo/items/aqua_core)アクアコア$(/l)"
+		}
+	]
+}

@@ -1,0 +1,16 @@
+{
+	"name": "ヴァルバラッシャー",
+	"icon": "kamenridercraft:valvarusher",
+	"category": "kamenridercraft:gotchard/arsenal",
+	"sortnum": 3,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダーガッチャード (2023年TV放送)$(br2)$(l:gotchard/riders/valvarad)ヴァルバラド$(/l)の使用する武器として登場しました。$(br2)$(l:gotchard/devices/valvaradraw_buckle)ヴァルバラドローバックル$(/l)の入手に使用されます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:gotchard/valvarusher"
+		}
+	]
+}

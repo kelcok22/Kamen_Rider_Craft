@@ -1,0 +1,16 @@
+{
+	"name": "ネビュラスチームガンライフルモード",
+	"icon": "kamenridercraft:nebulasteam_gun_rifle",
+	"category": "kamenridercraft:build/arsenal",
+	"sortnum": 13,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダービルド (2017年TV放送)$(br2)$(l:build/riders/kaiser)カイザー$(/l)や$(l:build/riders/bros)ブロス$(/l)の使用する武器として登場しました。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:build/nebulasteam_gun_rifle"
+		}
+	]
+}

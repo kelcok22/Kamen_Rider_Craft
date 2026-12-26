@@ -1,0 +1,17 @@
+{
+	"name": "バケネコ",
+	"icon": "kamenridercraft:hibiki_logo",
+	"category": "kamenridercraft:hibiki/mobs",
+	"sortnum": 0,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"entity": "kamenridercraft:bakeneko",
+			"text": "登場作品:$(li)仮面ライダー響鬼 (2005年TV放送)$(br)体力: 30"
+		},
+		{
+			"type": "patchouli:text",
+			"text": "出現場所: 桜の林、草地、シラカバの森、暗い森、花の森、森林、林、シラカバの原生林$(br2)ドロップ品$(li)1-3 $(l:hibiki/items/oni_ore)赤色の鬼石$(/l)$(li)1 鍾乳石、火打石、レッドストーンダスト、骨、レンガ (50%、昼にドロップ)$(li)1 アメジストの欠片、ウィンドチャージ、銅インゴット、矢、、火薬 (50%、夜にドロップ)$(br2)撃破時に出現$(li)$(l:hibiki/mobs/midaredouji)乱れ童子$(/l) (10%)"
+		}
+	]
+}

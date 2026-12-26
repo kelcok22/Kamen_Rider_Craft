@@ -1,0 +1,21 @@
+{
+	"name": "NEWデンライナー",
+	"icon": "kamenridercraft:den_o_logo",
+	"category": "kamenridercraft:den_o/structures",
+	"sortnum": 6,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"title": "NEWデンライナー",
+			"text": "登場作品:$(li)劇場版 さらば仮面ライダー電王 ファイナル・カウントダウン (2008年劇場公開)$(br2)時の砂漠の様々な場所に出現します。$(br2)チェストからの入手アイテム:$(li)1 $(l:den_o/items/rider_tickets#rider_ticket_strike)ライターチケット テディ$(/l)$(li)4-6 $(l:den_o/items/imagin_sand)イマジン砂$(/l) (16%)$(li)3-7 $(l:den_o/items/rider_tickets#rider_ticket)ブランクチケット$(/l) (53%)$(li)1 $(l:den_o/items/rider_tickets#rider_ticket_strike)ライターチケット テディ$(/l) (31%)"
+		},
+		{
+			"type": "patchouli:image",
+			"border": true,
+			"images": [
+				"kamenridercraft:patchouli_books/kamenridercraft/images/new_denliner.png"
+			],
+			"title": " "
+		}
+	]
+}

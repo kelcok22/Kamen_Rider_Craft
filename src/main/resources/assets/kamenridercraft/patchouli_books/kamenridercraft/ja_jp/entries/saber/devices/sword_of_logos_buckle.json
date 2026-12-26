@@ -1,0 +1,40 @@
+{
+	"name": "ソードオブロゴスバックル",
+	"icon": "kamenridercraft:sword_of_logos_buckle_buster",
+	"category": "kamenridercraft:saber/devices",
+	"sortnum": 2,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"anchor": "sword_of_logos_buckle_buster",
+			"text": "登場作品:$(li)仮面ライダーセイバー (2020年TV放送)$(br2)$(l:saber/devices/armor)セイバー装備一式$(/l)と共に装備すると$(l:saber/riders/buster)仮面ライダーバスター$(/l)に変身できます。$(br2)聖剣を1スタック、ワンダーライドブックを3スタック分まで収納できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:saber/sword_of_logos_buckle_buster"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "sword_of_logos_buckle_kenzan",
+			"title": "ソードオブロゴスバックル (剣斬)",
+			"text": "登場作品:$(li)仮面ライダーセイバー (2020年TV放送)$(br2)$(l:saber/devices/armor)セイバー装備一式$(/l)と共に装備すると$(l:saber/riders/kenzan)仮面ライダー剣斬$(/l)に変身できます。$(br2)聖剣を1スタック、ワンダーライドブックを3スタック分まで収納できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:saber/sword_of_logos_buckle_kenzan"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "sword_of_logos_buckle_slash",
+			"title": "ソードオブロゴスバックル (スラッシュ)",
+			"text": "登場作品:$(li)仮面ライダーセイバー (2020年TV放送)$(br2)$(l:saber/devices/armor)セイバー装備一式$(/l)と共に装備すると$(l:saber/riders/slash)仮面ライダースラッシュ$(/l)に変身できます。$(br2)聖剣を1スタック、ワンダーライドブックを3スタック分まで収納できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:saber/sword_of_logos_buckle_slash"
+		}
+	]
+}

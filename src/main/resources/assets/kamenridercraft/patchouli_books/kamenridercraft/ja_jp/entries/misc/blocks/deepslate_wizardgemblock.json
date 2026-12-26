@@ -1,0 +1,19 @@
+{
+	"name": "深層魔宝石鉱石",
+	"icon": "kamenridercraft:deepslate_wizardgemblock",
+	"category": "kamenridercraft:misc/blocks",
+	"sortnum": 21,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "採掘することで$(l:wizard/items/magic_stones#wizardgem)魔宝石$(/l)を入手できます。$(br2)鉄のツルハシかそれ以上のグレードのツルハシで採掘可能。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:deepslate_wizardgemblock",
+			"title": " ",
+			"text": "ドロップ品:$(li)$(l:wizard/items/magic_stones#wizardgem)オレンジの魔宝石$(/l) (19.2%)$(li)$(l:wizard/items/magic_stones#wizardgem_red)赤い魔宝石$(/l) (19.2%)$(li)$(l:wizard/items/magic_stones#wizardgem_blue)青い魔宝石$(/l) (19.2%)$(li)$(l:wizard/items/magic_stones#wizardgem_green)緑の魔宝石$(/l) (19.2%)$(li)$(l:wizard/items/magic_stones#wizardgem_yellow)黄の魔宝石$(/l) (19.2%)$(li)$(l:wizard/items/magic_stones#wizardgem_violet)紫の魔宝石$(/l) (3.8%)"
+		}
+	]
+}

@@ -1,0 +1,7 @@
+{
+	"parent": "kamenridercraft:super-1/main",
+    "name": "ライダー",
+    "description": "仮面ライダースーパー1に関連するプレイヤーが変身可能なライダーと擬似ライダー一覧です。",
+    "icon": "kamenridercraft:super_1head",
+    "sortnum": 0
+}

@@ -1,0 +1,21 @@
+{
+	"name": "仮面ライダージーン",
+	"icon": "kamenridercraft:raise_riser_belt_ziin",
+	"category": "kamenridercraft:geats/riders",
+	"sortnum": 29,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:raise_riser_belt_ziin\",Count:1b},{id:\"kamenridercraft:geatslegs\",Count:1b},{id:\"kamenridercraft:geatstroso\",Count:1b},{id:\"kamenridercraft:geatshead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": " ",
+			"text": ""
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダージーン",
+			"text": "登場作品:$(li)仮面ライダーギーツ (2022年TV放送)$(br2)$(l:geats/devices/raise_riser_belt#raise_riser_belt_ziin)レイズライザーベルト(ジーン)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 III$(li)暗視$(li)低速落下 IV$(li)跳躍力上昇 VI"
+		}
+	]
+}

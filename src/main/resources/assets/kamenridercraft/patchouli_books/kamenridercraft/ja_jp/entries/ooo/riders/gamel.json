@@ -1,0 +1,21 @@
+{
+	"name": "ガメル",
+	"icon": "kamenridercraft:greeed_blet_gamel",
+	"category": "kamenridercraft:ooo/riders",
+	"sortnum": 18,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:greeed_blet_gamel\",Count:1b},{id:\"kamenridercraft:ooolegs\",Count:1b},{id:\"kamenridercraft:oootroso\",Count:1b},{id:\"kamenridercraft:ooohead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": " ",
+			"text": ""
+		},
+		{
+			"type": "patchouli:text",
+			"title": "ガメル",
+			"text": "登場作品:$(li)仮面ライダーオーズ (2010年TV放送)$(br2)$(l:ooo/devices/greeed_belt#greeed_blet_gamel)グリードベルト(ガメル)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度低下 II$(li)耐性$(li)攻撃力上昇"
+		}
+	]
+}

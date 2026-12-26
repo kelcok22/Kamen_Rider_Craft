@@ -1,0 +1,7 @@
+{
+    "parent": "kamenridercraft:main/heisei",
+    "name": "仮面ライダーフォーゼ",
+    "description": "仮面ライダーフォーゼに関連するカテゴリー一覧です。",
+    "icon": "kamenridercraft:fourze_logo",
+    "sortnum": 27
+}

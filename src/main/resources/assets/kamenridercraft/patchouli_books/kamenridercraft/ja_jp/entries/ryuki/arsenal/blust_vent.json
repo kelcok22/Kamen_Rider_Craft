@@ -1,0 +1,19 @@
+{
+	"name": "ブラストベント(ナイトサバイブ)",
+	"icon": "kamenridercraft:blust_vent",
+	"category": "kamenridercraft:ryuki/arsenal",
+	"sortnum": 56,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダー龍騎 (2002年TV放送)$(br2)$(l:ryuki/riders/knight#knight)仮面ライダーナイト$(/l)に変身し、$(l:ryuki/arsenal/dark_visor)ダークバイザー$(/l)を所持した状態で使用することで自身にプッシュ IIIを10秒間付与します。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:blust_vent",
+			"title": " ",
+			"text": "ドロップするmob$(li)$(l:ryuki/mobs/mirror_rider#knight_survive)仮面ライダーナイトサバイブ$(/l)"
+		}
+	]
+}

@@ -1,0 +1,19 @@
+{
+	"name": "ファーバス",
+	"icon": "kamenridercraft:ferbus",
+	"category": "kamenridercraft:misc/blocks",
+	"sortnum": 54,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "頭に装備出来ます。"
+		},
+      {
+        "type": "patchouli:spotlight",
+        "link_recipe": true,
+        "item": "kamenridercraft:ferbus",
+        "title": " ",
+        "text": "$(l:misc/items/gashapon_capsules#halloween_gashapon_capsule)ハロウィーンガシャポンカプセル$(/l)を開封することで入手可能。"
+      }
+    ]
+}

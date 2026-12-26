@@ -1,0 +1,17 @@
+{
+	"name": "ビターガヴ",
+	"icon": "kamenridercraft:henshin_belt_bitter_gavv",
+	"category": "kamenridercraft:gavv/devices",
+	"sortnum": 4,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダーガヴ (2024年TV放送)$(br2)$(l:gavv/devices/armor)ガヴ装備一式$(/l)と共に装備すると$(l:gavv/riders/bitter_gavv)仮面ライダービターガヴ$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:gavv/henshin_belt_bitter_gavv",
+          "text": "ドロップするmob:$(li)$(l:gavv/mobs/bitter_gavv)仮面ライダービターガヴ$(/l)$(li)$(l:gavv/mobs/jeeb_stomach)ジープ・ストマック$(/l)(仮面ライダービターガヴバキバキスティックフォームのみ)"
+		}
+	]
+}

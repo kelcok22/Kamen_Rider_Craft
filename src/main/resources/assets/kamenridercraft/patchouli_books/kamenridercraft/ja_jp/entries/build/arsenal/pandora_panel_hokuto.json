@@ -1,0 +1,19 @@
+{
+	"name": "パンドラパネル(北都)",
+	"icon": "kamenridercraft:pandora_panel_hokuto",
+	"category": "kamenridercraft:build/arsenal",
+	"sortnum": 16,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダービルド (2017年TV放送)$(br2)フルボトルを10スタックまで収納できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:pandora_panel_hokuto",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:build/mobs/grease)仮面ライダーグリス$(/l)"
+		}
+	]
+}

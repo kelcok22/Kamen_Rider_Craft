@@ -1,0 +1,34 @@
+{
+	"name": "パンドラタワー",
+	"icon": "kamenridercraft:build_logo",
+	"category": "kamenridercraft:build/structures",
+	"sortnum": 1,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"title": "パンドラタワー",
+			"text": "登場作品:$(li)仮面ライダービルド (2017年TV放送)$(br2)出現場所: シラカバの森、暗い森、森林、花の森、林、マングローブの沼地、シラカバの原生林、平原、サバンナ、サバンナの高原、ヒマワリ平原、沼地、吹きさらしのサバンナ"
+		},
+		{
+			"type": "patchouli:image",
+			"border": true,
+			"images": [
+				"kamenridercraft:patchouli_books/kamenridercraft/images/pandora_tower.png"
+			],
+			"title": " ",
+			"text": "その他の情報は次のページに記載"
+		},
+		{
+			"type": "patchouli:text",
+			"text": "内部に$(l:build/mobs/touto_guardian)ガーディアン(東都ver.)$(/l)、$(l:build/mobs/hokuto_guardian)ガーディアン(北都ver.)$(/l)、$(l:build/mobs/seito_guardian)ガーディアン(西都ver.)$(/l)、$(l:build/mobs/hard_guardian)ハードガーディアン$(/l)の出現する試練のスポナーが生成されます。$(br2)内部に$(l:misc/blocks/boss_blocks#hokuto_trio_boss_block)北都三羽ガラスボスブロック$(/l)が生成されます。$(br)内部に$(l:misc/blocks/boss_blocks#hell_bros_boss_block)ヘルブロスボスブロック$(/l)が生成されます。$(br)内部に$(l:misc/blocks/boss_blocks#mad_rogue_boss_block)仮面ライダーマッドローグボスブロック$(/l)が生成されます。$(br)内部に$(l:misc/blocks/boss_blocks#evol_boss_block)仮面ライダーエボルボスブロック$(/l)が生成されます。$(br2)試練のスポナーからのドロップ品:$(li)67%の確率で通常アイテムがドロップします$(li)33%の確率でロストフルボトルがドロップします。"
+		},
+		{
+			"type": "patchouli:text",
+			"text": "通常ドロップ:$(li)1 $(l:build/items/fullbottles#buttobasoul_full_bottle)ブットバソウルフルボトル$(/l) (7.7%)$(li)1 $(l:build/items/fullbottles#ganbarizing_full_bottle)ガンバライジングフルボトル$(/l) (7.7%)$(li)2-4 $(l:build/items/smash_bottle)スマッシュボトル$(/l) (23.1%)$(li)1 $(l:build/items/evolbottles#great_dragon_evol_bottle)グレートドラゴンエボルボトル$(/l) (15.4%)$(li)1 $(l:build/items/evolbottles#dragon_evol_bottle)ドラゴンエボルボトル$(/l) (15.4%)$(li)1 $(l:build/items/evolbottles#rabbit_evol_bottle)ラビットエボルボトル$(/l) (15.4%)$(li)1 $(l:build/arsenal/nanba_walking_stick)難波の杖$(/l) (15.4%)$(br2)ドロップするロストフルボトルは次のページに記載"
+		},
+		{
+			"type": "patchouli:text",
+			"text": "ドロップするロストフルボトル:$(li)1 $(l:build/items/fullbottles#black_lost_cd_full_bottle)CDロストフルボトル$(/l) (25%)$(li)1 $(l:build/items/fullbottles#black_lost_cobra_full_bottle)コブラロストフルボトル$(/l) (25%)$(li)1 $(l:build/items/fullbottles#black_lost_shimauma_full_bottle)シマウマロストフルボトル$(/l) (25%)$(li)1 $(l:build/items/fullbottles#black_lost_hasami_full_bottle)ハサミロストフルボトル$(/l) (25%)"
+		}
+	]
+}

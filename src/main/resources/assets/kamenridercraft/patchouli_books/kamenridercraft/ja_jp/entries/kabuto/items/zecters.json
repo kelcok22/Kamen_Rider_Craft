@@ -1,0 +1,214 @@
+{
+	"name": "ゼクター",
+	"icon": "kamenridercraft:kabuto_zecter",
+	"category": "kamenridercraft:kabuto/items",
+	"sortnum": 2,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"anchor": "kabuto_zecter",
+			"text": "登場作品:$(li)仮面ライダーカブト (2006年TV放送)$(br2)$(l:kabuto/devices/rider_belt#kabuto_rider_belt)ライダーベルト(カブト)$(/l)の作成に使用されます。$(br2)$(l:kabuto/devices/rider_belt#kabuto_rider_belt)ライダーベルト(カブト)$(/l)装備時に使用することで$(l:kabuto/riders/kabuto#masked)マスクドフォーム$(/l)と$(l:kabuto/riders/kabuto#rider)ライダーフォーム$(/l)を切り替えることができます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:kabuto_zecter",
+			"text": "ドロップするmob:$(li)$(l:kabuto/mobs/zectrooper)ゼクトルーパー$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "thebee_zecter",
+			"title": "ザビーゼクター",
+			"text": "登場作品:$(li)仮面ライダーカブト (2006年TV放送)$(br2)$(l:kabuto/devices/zect_buckle#thebee_rider_belt)ZECTバックル(ザビー)$(/l)の作成に使用されます。$(br2)$(l:kabuto/devices/zect_buckle#thebee_rider_belt)ZECTバックル(ザビー)$(/l)装備時に使用することで$(l:kabuto/riders/thebee#masked)マスクドフォーム$(/l)と$(l:kabuto/riders/thebee#rider)ライダーフォーム$(/l)を切り替えることができます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:thebee_zecter",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:kabuto/mobs/zectrooper)ゼクトルーパー$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "drake_zecter",
+			"title": "ドレイクゼクター",
+			"text": "登場作品:$(li)仮面ライダーカブト (2006年TV放送)$(br2)$(l:kabuto/devices/zect_buckle#drake_rider_belt)ZECTバックル(ドレイク)$(/l)装備時に使用することで$(l:kabuto/riders/drake#masked)マスクドフォーム$(/l)と$(l:kabuto/riders/drake#rider)ライダーフォーム$(/l)を切り替えることができます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:drake_zecter",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:kabuto/mobs/zectrooper)ゼクトルーパー$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "sasword_zecter",
+			"title": "サソードゼクター",
+			"text": "登場作品:$(li)仮面ライダーカブト (2006年TV放送)$(br2)$(l:kabuto/devices/zect_buckle#sasword_rider_belt)ZECTバックル(サソード)$(/l)装備時に使用することで$(l:kabuto/riders/sasword#masked)マスクドフォーム$(/l)と$(l:kabuto/riders/sasword#rider)ライダーフォーム$(/l)を切り替えることができます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:sasword_zecter",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:kabuto/mobs/zectrooper)ゼクトルーパー$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "gatack_zecter",
+			"title": "ガタックゼクター",
+			"text": "登場作品:$(li)仮面ライダーカブト (2006年TV放送)$(br2)$(l:kabuto/devices/rider_belt#gatack_rider_belt)ライダーベルト(ガタック)$(/l)の作成に使用されます。$(br2)$(l:kabuto/devices/rider_belt#gatack_rider_belt)ライダーベルト(ガタック)$(/l)装備時に使用することで$(l:kabuto/riders/gatack#masked)マスクドフォーム$(/l)と$(l:kabuto/riders/gatack#rider)ライダーフォーム$(/l)を切り替えることができます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:gatack_zecter",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:kabuto/mobs/shadow_trooper)ゼクトルーパー(シャドウ隊員)$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "kickhopper_zecter",
+			"title": "ホッパーゼクター(キックホッパー)",
+			"text": "登場作品:$(li)仮面ライダーカブト (2006年TV放送)$(br2)$(l:kabuto/devices/zect_buckle#kickhopper_rider_belt)ZECTバックル(キックホッパー)$(/l)の作成に使用されます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:kickhopper_zecter",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:kabuto/mobs/shadow_trooper)ゼクトルーパー(シャドウ隊員)$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "punchhopper_zecter",
+			"title": "ホッパーゼクター(パンチホッパー)",
+			"text": "登場作品:$(li)仮面ライダーカブト (2006年TV放送)$(br2)$(l:kabuto/devices/zect_buckle#punchhopper_rider_belt)ZECTバックル(パンチホッパー)$(/l)の作成に使用されます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:punchhopper_zecter",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:kabuto/mobs/shadow_trooper)ゼクトルーパー(シャドウ隊員)$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "dark_kabuto_zecter",
+			"title": "ダークカブトゼクター",
+			"text": "登場作品:$(li)仮面ライダーカブト (2006年TV放送)$(br2)$(l:kabuto/devices/rider_belt#dark_kabuto_rider_belt)ライダーベルト(ダークカブト)$(/l)の作成に使用されます。$(br2)$(l:kabuto/devices/rider_belt#dark_kabuto_rider_belt)ライダーベルト(ダークカブト)$(/l)装備時に使用することで$(l:kabuto/riders/dark_kabuto#masked)マスクドフォーム$(/l)と$(l:kabuto/riders/dark_kabuto#rider)ライダーフォーム$(/l)を切り替えることができます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:dark_kabuto_zecter",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:kabuto/mobs/neotrooper)ネオトルーパー$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "caucasus_zecter",
+			"title": "コーカサスゼクター",
+			"text": "登場作品:$(li)劇場版 仮面ライダーカブト GOD SPEED LOVE (2006年劇場公開)$(br2)$(l:kabuto/devices/zect_buckle#caucasus_rider_belt)ZECTバックル(コーカサス)$(/l)の作成に使用されます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:caucasus_zecter",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:kabuto/mobs/caucasus)仮面ライダーコーカサス$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "hercus_zecter",
+			"title": "ヘラクスゼクター",
+			"text": "登場作品:$(li)劇場版 仮面ライダーカブト GOD SPEED LOVE (2006年劇場公開)$(br2)$(l:kabuto/devices/zect_buckle#hercus_rider_belt)ZECTバックル(ヘラクス)$(/l)の作成に使用されます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:hercus_zecter",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:kabuto/mobs/caucasus)仮面ライダーコーカサス$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "ketaros_zecter",
+			"title": "ケタロスゼクター",
+			"text": "登場作品:$(li)劇場版 仮面ライダーカブト GOD SPEED LOVE (2006年劇場公開)$(br2)$(l:kabuto/devices/zect_buckle#ketaros_rider_belt)ZECTバックル(ケタロス)$(/l)の作成に使用されます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:ketaros_zecter",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:kabuto/mobs/caucasus)仮面ライダーコーカサス$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "lady_zecter",
+			"title": "レディーゼクター",
+			"text": "登場作品:$(li)仮面ライダーカブト スペシャルショー (2006年上演)$(br2)$(l:kabuto/devices/zect_buckle#lady_rider_belt)ZECTバックル(レディー)$(/l)の作成に使用されます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:lady_zecter",
+			"title": " ",
+			"text": "$(l:kabuto/structures/god_speed_love)GOD SPEED LOVE$(/l)内部の試練のスポナーから入手できます。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "hyper_zecter",
+			"title": "ハイパーゼクター",
+			"text": "登場作品:$(li)仮面ライダーカブト (2006年TV放送)$(br2)$(l:kabuto/devices/rider_belt#kabuto_rider_belt)ライダーベルト(カブト)$(/l)装備時に使用することで$(l:kabuto/riders/kabuto#hyper)カブトハイパーフォーム$(/l)に、$(l:kabuto/devices/rider_belt#gatack_rider_belt)ライダーベルト(ガタック)$(/l)装備時に使用することで$(l:kabuto/riders/gatack#hyper)ガタックハイパーフォーム$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:hyper_zecter",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:kabuto/mobs/caucasus)仮面ライダーコーカサス$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "perfectthebee_zecter",
+			"title": "パーフェクトザビーゼクター",
+			"text": "登場作品:$(li)仮面ライダーカブト (2006年TV放送)$(br2)$(l:kabuto/arsenal/perfect_zecter)パーフェクトゼクター$(/l)の作成に使用されます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:perfectthebee_zecter",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:kabuto/mobs/neotrooper)ネオトルーパー$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "perfectdrake_zecter",
+			"title": "パーフェクトドレイクゼクター",
+			"text": "登場作品:$(li)仮面ライダーカブト (2006年TV放送)$(br2)$(l:kabuto/arsenal/perfect_zecter)パーフェクトゼクター$(/l)の作成に使用されます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:perfectdrake_zecter",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:kabuto/mobs/neotrooper)ネオトルーパー$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "perfectsasword_zecter",
+			"title": "パーフェクトサソードゼクター",
+			"text": "登場作品:$(li)仮面ライダーカブト (2006年TV放送)$(br2)$(l:kabuto/arsenal/perfect_zecter)パーフェクトゼクター$(/l)の作成に使用されます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:perfectsasword_zecter",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:kabuto/mobs/neotrooper)ネオトルーパー$(/l)"
+		}
+	]
+}

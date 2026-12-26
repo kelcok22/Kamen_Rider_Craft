@@ -1,0 +1,7 @@
+{
+	"parent": "kamenridercraft:gaim/main",
+    "name": "アイテム",
+    "description": "武器や装備、道具やマシン以外の仮面ライダー鎧武に関連するアイテム一覧です。",
+    "icon": "kamenridercraft:orange_lockseed",
+    "sortnum": 2
+}

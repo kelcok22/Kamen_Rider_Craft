@@ -1,0 +1,19 @@
+{
+	"name": "ベイクバックル",
+	"icon": "kamenridercraft:bakebuckle",
+	"category": "kamenridercraft:gavv/devices",
+	"sortnum": 5,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダーガヴ (2024年TV放送)$(br2)$(l:gavv/devices/armor)ガヴ装備一式$(/l)と共に装備すると$(l:gavv/riders/bake)仮面ライダーベイク$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:bakebuckle",
+			"title": " ",
+			"text": "足に何も装備していない状態で$(l:gavv/arsenal/bakemagnum)ベイクマグナム$(/l)を撃つことで入手可能。"
+		}
+	]
+}

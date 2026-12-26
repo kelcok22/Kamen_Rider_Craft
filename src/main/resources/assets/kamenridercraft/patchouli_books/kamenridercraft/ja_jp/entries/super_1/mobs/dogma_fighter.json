@@ -1,0 +1,17 @@
+{
+	"name": "ドグマファイター",
+	"icon": "kamenridercraft:super_1_logo",
+	"category": "kamenridercraft:super-1/mobs",
+	"sortnum": 0,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"entity": "kamenridercraft:dogma_fighter",
+			"text": "登場作品:$(li)仮面ライダースーパー1 (1980年TV放送)$(br)体力: 45"
+		},
+		{
+			"type": "patchouli:text",
+			"text": "出現場所: 森林、沼地、マングローブの沼地、雪原、海岸、砂漠、タイガ、吹きさらしの丘、ジャングル、シラカバの森、雪のタイガ$(br2)ドロップ品$(li)2-4 $(l:misc/items/rider_circuit)ライダーサーキット$(/l)$(li)1 $(l:misc/items/rider_circuit)ライダーサーキット$(/l) (50%)$(li)1 $(l:super_1/items/cyclode_core)サイクロードコア$(/l) (50%)"
+		}
+	]
+}

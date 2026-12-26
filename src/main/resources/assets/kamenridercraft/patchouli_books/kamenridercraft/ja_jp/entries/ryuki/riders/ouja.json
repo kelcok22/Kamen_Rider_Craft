@@ -1,0 +1,64 @@
+{
+	"name": "仮面ライダー王蛇",
+	"icon": "kamenridercraft:venosnaker_advent",
+	"category": "kamenridercraft:ryuki/riders",
+	"sortnum": 6,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"anchor": "blank",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:v_buckle_ouja\",components:{custom_data:{slot_tex1:\"kamenridercraft:advent_card\"}},Count:1b},{id:\"kamenridercraft:ryukilegs\",Count:1b},{id:\"kamenridercraft:ryukitroso\",Count:1b},{id:\"kamenridercraft:ryukihead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "仮面ライダー王蛇",
+			"text": "$(l:ryuki/items/advent_card)コントラクトカード$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダー王蛇",
+			"text": "登場作品:$(li)劇場版 仮面ライダー龍騎 EPISODE FINAL (2002年劇場公開)$(br2)$(l:ryuki/devices/v_buckle#v_buckle_ouja)Vバックル(王蛇)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)弱体化"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "ouja",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:v_buckle_ouja\",components:{custom_data:{slot_tex1:\"kamenridercraft:venosnaker_advent\"}},Count:1b},{id:\"kamenridercraft:ryukilegs\",Count:1b},{id:\"kamenridercraft:ryukitroso\",Count:1b},{id:\"kamenridercraft:ryukihead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": " ",
+			"text": "$(l:ryuki/items/contract_advent_cards#venosnaker_advent)アドベント(王蛇)$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダー王蛇",
+			"text": "登場作品:$(li)仮面ライダー龍騎 (2002年TV放送)$(br2)$(l:ryuki/devices/v_buckle#v_buckle_ouja)Vバックル(王蛇)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇$(li)攻撃力上昇 III"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "survive",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:v_buckle_ouja\",components:{custom_data:{slot_tex1:\"kamenridercraft:survive_mugen\"}},Count:1b},{id:\"kamenridercraft:ryukilegs\",Count:1b},{id:\"kamenridercraft:ryukitroso\",Count:1b},{id:\"kamenridercraft:ryukihead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "王蛇サバイブ",
+			"text": "$(l:ryuki/items/survive_cards#survive_mugen)サバイブカード(無限)$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダー王蛇",
+			"text": "登場作品:$(li)仮面ライダーアウトサイダーズ (2022年配信開始)$(br2)$(l:ryuki/devices/v_buckle#v_buckle_ouja)Vバックル(王蛇)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 II$(li)耐性 III$(li)暗視$(li)採掘速度上昇$(li)攻撃力上昇 VI"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "survive_sic",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:v_buckle_ouja\",components:{custom_data:{slot_tex1:\"kamenridercraft:survive_shippu_ouja\"}},Count:1b},{id:\"kamenridercraft:ryukilegs\",Count:1b},{id:\"kamenridercraft:ryukitroso\",Count:1b},{id:\"kamenridercraft:ryukihead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "王蛇サバイブ(S.I.C.)",
+			"text": "$(l:ryuki/items/survive_cards#survive_shippu)サバイブカード(疾風)$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダー王蛇",
+			"text": "登場作品:$(li)S.I.C. HERO SAGA MASKED RIDER RYUKI EDITION -アドベントカレンダー- (2004年小説刊行)$(br2)$(l:ryuki/devices/v_buckle#v_buckle_ouja)Vバックル(王蛇)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 II$(li)耐性 III$(li)暗視$(li)採掘速度上昇$(li)攻撃力上昇 VI"
+		}
+	]
+}

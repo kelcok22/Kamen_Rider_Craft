@@ -1,0 +1,21 @@
+{
+	"name": "ライオトルーパー",
+	"icon": "kamenridercraft:smartbuckle",
+	"category": "kamenridercraft:faiz/riders",
+	"sortnum": 5,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:smartbuckle\",Count:1b},{id:\"kamenridercraft:faizlegs\",Count:1b},{id:\"kamenridercraft:faiztroso\",Count:1b},{id:\"kamenridercraft:faizhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": " ",
+			"text": ""
+		},
+		{
+			"type": "patchouli:text",
+			"title": "ライオトルーパー",
+			"text": "登場作品:$(li)仮面ライダー555 (2003年TV放送)$(br2)$(l:faiz/devices/smart_buckle#smartbuckle)スマートバックル$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)耐性$(li)暗視$(li)攻撃力上昇 III"
+		}
+	]
+}

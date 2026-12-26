@@ -1,0 +1,50 @@
+{
+	"name": "デンライナーゴウカ",
+	"icon": "kamenridercraft:den_o_logo",
+	"category": "kamenridercraft:den_o/structures",
+	"sortnum": 0,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"title": "デンライナーゴウカ",
+			"text": "登場作品:$(li)仮面ライダー電王 (2007年TV放送)$(br2)時の砂漠の様々な場所に出現します。$(br2)内部に$(l:den_o/mobs/momotaros)モモタロス$(/l)がスポーンする可能性があります。$(br)1/6の確率で$(l:den_o/structures/denliner_gouka#sieg_carriage)追加の$(/l)$(l:den_o/structures/denliner_gouka#g_den_o_carriage)車両が$(/l)現れるかもしれません...$(br2)チェストからの入手アイテム:$(li)1 $(l:den_o/items/rider_tickets#rider_ticket_sword)ライダーチケット モモタロス$(/l)$(li)4-6 $(l:den_o/items/imagin_sand)イマジン砂$(/l) (16%)"
+		},
+		{
+			"type": "patchouli:image",
+			"border": true,
+			"images": [
+				"kamenridercraft:patchouli_books/kamenridercraft/images/denliner_gouka.png"
+			],
+			"title": " ",
+			"text": "$(li)3-7 $(l:den_o/items/rider_tickets#rider_ticket)ブランクチケット$(/l) (53%)$(li)1 $(l:den_o/items/rider_tickets#rider_ticket_sword)ライダーチケット モモタロス$(/l) (31%)"
+		},
+      {
+        "type": "patchouli:text",
+        "anchor": "sieg_carriage",
+        "title": "ジークの車両",
+        "text": "登場作品:$(li)仮面ライダー電王 (2007年TV放送)$(br2)チェストからの入手アイテム:$(li)1 $(l:den_o/items/rider_tickets#rider_ticket_wing)ライダーチケット ジーク$(/l)$(li)4-6 $(l:den_o/items/imagin_sand)イマジン砂$(/l) (16%)$(li)3-7 $(l:den_o/items/rider_tickets#rider_ticket)ブランクチケット$(/l) (53%)$(li)1 $(l:den_o/items/rider_tickets#rider_ticket_wing)ライダーチケット ジーク$(/l) (31%)"
+      },
+      {
+        "type": "patchouli:image",
+        "border": true,
+        "images": [
+          "kamenridercraft:patchouli_books/kamenridercraft/images/wing_carriage.png"
+        ],
+        "title": " "
+      },
+      {
+        "type": "patchouli:text",
+        "anchor": "g_den_o_carriage",
+        "title": "時間警察の護送車両",
+        "text": "チェストからの入手アイテム:$(li)1 $(l:den_o/items/rider_tickets#rider_ticket_g)ライダーチケット イーブ$(/l)$(li)4-6 $(l:den_o/items/imagin_sand)イマジン砂$(/l) (16%)$(li)3-7 $(l:den_o/items/rider_tickets#rider_ticket)ブランクチケット$(/l) (53%)$(li)1 $(l:den_o/items/rider_tickets#rider_ticket_wing)ライダーチケット ジーク$(/l) (31%)"
+      },
+      {
+        "type": "patchouli:image",
+        "border": true,
+        "images": [
+          "kamenridercraft:patchouli_books/kamenridercraft/images/g_den_o_carriage.png"
+        ],
+        "title": " "
+      }
+	]
+}

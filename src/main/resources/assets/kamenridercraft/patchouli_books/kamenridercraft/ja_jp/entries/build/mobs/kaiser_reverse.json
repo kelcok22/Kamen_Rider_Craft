@@ -1,0 +1,17 @@
+{
+	"name": "カイザーリバース",
+	"icon": "kamenridercraft:build_logo",
+	"category": "kamenridercraft:build/mobs",
+	"sortnum": 20,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"entity": "kamenridercraft:kaiser_reverse",
+			"text": "登場作品:$(li)仮面ライダー平成ジェネレーションズ FINAL ビルド&エグゼイドwithレジェンドライダー (2017年劇場公開)$(br)体力: 60"
+		},
+		{
+			"type": "patchouli:text",
+			"text": "$(l:ex_aid/mobs/nebula_bugstervirus_mob)ネビュラバグスター$(/l)をcityディメンションで撃破した際に10％の確率で出現します。$(br2)ドロップ品$(li)2-3 $(l:build/items/full_bottle)エンプティボトル$(/l)$(li)1 $(l:build/items/gears#gear_engine_red)ギアエンジン(赤)$(/l)$(li)1 $(l:ooo/items/foundation_x_core_medals#foundation_x_condor_medal)コンドルメダル(財団X製)$(/l) (20%)$(li)1 $(l:ooo/items/foundation_x_core_medals#foundation_x_batta_medal)バッタメダル(財団X製)$(/l) (20%)$(li)1 $(l:ooo/items/foundation_x_core_medals#foundation_x_cheetah_medal)チーターメダル(財団X製)$(/l) (20%)$(li)1 $(l:ooo/items/foundation_x_core_medals#foundation_x_zou_medal)ゾウメダル(財団X製)$(/l) (20%)$(li)1 $(l:ooo/items/foundation_x_core_medals#foundation_x_tako_medal)タコメダル(財団X製)$(/l) (20%)$(li)1 $(l:build/items/fullbottles#wizard_full_bottle)ウィザードフルボトル$(/l) (50%)$(li)1 $(l:build/items/fullbottles#drive_full_bottle)ドライブフルボトル$(/l) (50%)"
+		}
+	]
+}

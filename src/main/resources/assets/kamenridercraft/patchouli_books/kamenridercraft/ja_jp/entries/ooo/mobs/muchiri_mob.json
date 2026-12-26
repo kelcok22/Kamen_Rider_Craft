@@ -1,0 +1,17 @@
+{
+	"name": "ムチリ",
+	"icon": "kamenridercraft:ooo_logo",
+	"category": "kamenridercraft:ooo/mobs",
+	"sortnum": 9,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"entity": "kamenridercraft:muchiri_mob",
+			"text": "登場作品:$(li)KAMEN RIDER: memory of heroez (2020年発売)$(br)体力: 60"
+		},
+		{
+			"type": "patchouli:text",
+			"text": "$(l:w/mobs/foundation_x_masquerade)マスカレイド・ドーパント(財団X)$(/l)を撃破した際に3.3％の確率で出現します。$(br2)ドロップ品$(li)3-5 $(l:ooo/items/cellmedal)セルメダル$(/l)$(li)1 $(l:ooo/items/cellmedal)セルメダル$(/l) (90%)$(li)1 $(l:ooo/devices/greeed_belt#greeed_blet_muchiri)グリードベルト(ムチリ)$(/l) (10%)$(li)1 $(l:ooo/items/core_medals#mukade_medal)ムカデメダル$(/l) (33.3%)$(li)1 $(l:ooo/items/core_medals#hachi_medal)ハチメダル$(/l) (33.3%)$(li)1 $(l:ooo/items/core_medals#ari_medal)アリメダル$(/l) (33.3%)"
+		}
+	]
+}

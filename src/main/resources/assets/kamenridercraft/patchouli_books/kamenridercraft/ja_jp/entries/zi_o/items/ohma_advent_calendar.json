@@ -1,0 +1,16 @@
+{
+	"name": "『逢魔降臨暦』",
+	"icon": "kamenridercraft:ohma_advent_calendar",
+	"category": "kamenridercraft:zi_o/items",
+	"sortnum": 16,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダージオウ (2018年TV放送)$(br2)$(l:zi_o/riders/zi_o)ジオウ$(/l)に変身した際に使用すると特別な行動をします。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:zi_o/ohma_advent_calendar"
+		}
+	]
+}

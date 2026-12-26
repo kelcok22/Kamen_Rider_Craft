@@ -1,0 +1,16 @@
+{
+	"name": "エナジーアイテムホルダー",
+	"icon": "kamenridercraft:energy_item_holder",
+	"category": "kamenridercraft:ex_aid/arsenal",
+	"sortnum": 21,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダーエグゼイド (2016年TV放送)$(br2)エナジーアイテムを24スタックまで収納できます。$(br2)所持していると拾った$(l:ex_aid/arsenal/energy_items)エナジーアイテム$(/l)を任意のタイミングで使用できるようになります。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:exaid/energy_item_holder"
+		}
+	]
+}

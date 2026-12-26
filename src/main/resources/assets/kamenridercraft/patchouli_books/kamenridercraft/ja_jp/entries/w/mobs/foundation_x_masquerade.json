@@ -1,0 +1,17 @@
+{
+	"name": "マスカレイド・ドーパント(財団X)",
+	"icon": "kamenridercraft:w_logo",
+	"category": "kamenridercraft:w/mobs",
+	"sortnum": 7,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"entity": "kamenridercraft:foundation_x_masquerade",
+			"text": "登場作品:$(li)仮面ライダー×仮面ライダー フォーゼ&オーズ MOVIE大戦MEGA MAX (2011年劇場公開)"
+		},
+		{
+			"type": "patchouli:text",
+			"text": "体力: 30$(br2)出現場所: エンドの高地$(br2)ドロップ品$(li)3-6 $(l:w/items/gaiamemory)ガイアメモリ破片$(/l)$(li)1 $(l:w/items/gaia_memories#skull_memory)スカルメモリ$(/l) (45%)$(li)1 $(l:w/items/gaia_memories#accel_memory)アクセルメモリ$(/l) (45%)$(li)1 $(l:w/items/dopant_memories#masquerade_memory)マスカレイドメモリ$(/l) (10%)$(li)1 $(l:ooo/items/core_medals#shika_medal)シカメダル$(/l) (17%)$(li)1 $(l:ooo/items/core_medals#gazelle_medal)ガゼルメダル$(/l) (17%)$(li)1 $(l:ooo/items/core_medals#ushi_medal)ウシメダル$(/l) (17%)$(li)1 $(l:w/items/gaiamemory)ガイアメモリ破片$(/l) (50%)$(br2)撃破時に出現$(li)$(l:w/mobs/eternal_mob)仮面ライダーエターナル$(/l) (3.3%)$(li)$(l:w/mobs/commander_dopant)コマンダー・ドーパント$(/l) (3.3%)$(li)$(l:ooo/mobs/muchiri_mob)ムチリ$(/l) (3.3%)"
+		}
+	]
+}

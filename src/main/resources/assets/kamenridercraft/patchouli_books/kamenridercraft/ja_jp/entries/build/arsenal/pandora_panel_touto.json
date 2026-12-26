@@ -1,0 +1,19 @@
+{
+	"name": "パンドラパネル(東都)",
+	"icon": "kamenridercraft:pandora_panel_touto",
+	"category": "kamenridercraft:build/arsenal",
+	"sortnum": 15,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダービルド (2017年TV放送)$(br2)フルボトルを10スタックまで収納できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:pandora_panel_touto",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:build/mobs/blood_stalk)ブラッドスターク$(/l)"
+		}
+	]
+}

@@ -1,0 +1,78 @@
+{
+	"name": "仮面ライダーロポ",
+	"icon": "kamenridercraft:desire_driver_lopo",
+	"category": "kamenridercraft:geats/riders",
+	"sortnum": 12,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"anchor": "entry",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:desire_driver_lopo\",components:{custom_data:{slot_tex1:\"kamenridercraft:lopo_rider_core_id\",slot_tex2:\"kamenridercraft:blank_form\",slot_tex3:\"kamenridercraft:blank_form\"}},Count:1b},{id:\"kamenridercraft:geatslegs\",Count:1b},{id:\"kamenridercraft:geatstroso\",Count:1b},{id:\"kamenridercraft:geatshead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "エントリーフォーム",
+			"text": "$(l:geats/items/rider_core_ids#lopo_rider_core_id)仮面ライダーロポコアID$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーロポ",
+			"text": "登場作品:$(li)仮面ライダーギーツ (2022年TV放送)$(br2)$(l:geats/devices/desire_driver#desire_driver_lopo)デザイアドライバー(ロポ)$(/l)を装備することで変身可能。$(br2)コアIDのステータス効果:$(li)移動速度上昇 III"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "zombie",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:desire_driver_lopo\",components:{custom_data:{slot_tex1:\"kamenridercraft:lopo_rider_core_id\",slot_tex2:\"kamenridercraft:zombie_raise_buckle\",slot_tex3:\"kamenridercraft:blank_form\"}},Count:1b},{id:\"kamenridercraft:geatslegs\",Count:1b},{id:\"kamenridercraft:geatstroso\",Count:1b},{id:\"kamenridercraft:geatshead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ゾンビフォーム",
+			"text": "$(l:geats/items/raise_buckles#zombie_raise_buckle)ゾンビバックル$(/l)を使用することで変身可能。(メインハンドで使用すると右スロットに、オフハンドで使用すると左スロットに装填します)"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーロポ",
+			"text": "登場作品:$(li)仮面ライダーギーツ (2022年TV放送)$(br2)$(l:geats/devices/desire_driver#desire_driver_lopo)デザイアドライバー(ロポ)$(/l)を装備することで変身可能。$(br2)このフォームは、$(l:geats/riders/xgeats)Xギーツ$(/l)及び$(l:geats/riders/dooms_geats)ドゥームズギーツ$(/l)を除く、すべてのデザイアドライバー使用ライダーが変身できます。$(br2)コアIDのステータス効果:$(li)移動速度上昇 III$(br2)ゾンビバックルのステータス効果:$(li)アンチ毒$(li)攻撃力上昇 II"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "ninja",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:desire_driver_lopo\",components:{custom_data:{slot_tex1:\"kamenridercraft:lopo_rider_core_id\",slot_tex2:\"kamenridercraft:ninja_raise_buckle\",slot_tex3:\"kamenridercraft:blank_form\"}},Count:1b},{id:\"kamenridercraft:geatslegs\",Count:1b},{id:\"kamenridercraft:geatstroso\",Count:1b},{id:\"kamenridercraft:geatshead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ニンジャフォーム",
+			"text": "$(l:geats/items/raise_buckles#ninja_raise_buckle)ニンジャバックル$(/l)を使用することで変身可能。 (メインハンドで使用すると右スロットに、オフハンドで使用すると左スロットに装填します)"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーロポ",
+			"text": "登場作品:$(li)仮面ライダーギーツ (2022年TV放送)$(br2)$(l:geats/devices/desire_driver#desire_driver_lopo)デザイアドライバー(ロポ)$(/l)を装備することで変身可能。$(br2)このフォームは、$(l:geats/riders/xgeats)Xギーツ$(/l)及び$(l:geats/riders/dooms_geats)ドゥームズギーツ$(/l)を除く、すべてのデザイアドライバー使用ライダーが変身できます。$(br2)コアIDのステータス効果:$(li)移動速度上昇 III$(br2)ニンジャバックルのステータス効果:$(li)移動速度上昇 III$(li)採掘速度上昇 II$(li)跳躍力上昇 V"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "boost",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:desire_driver_lopo\",components:{custom_data:{slot_tex1:\"kamenridercraft:lopo_rider_core_id\",slot_tex2:\"kamenridercraft:boost_raise_buckle_fever\",slot_tex3:\"kamenridercraft:blank_form\"}},Count:1b},{id:\"kamenridercraft:geatslegs\",Count:1b},{id:\"kamenridercraft:geatstroso\",Count:1b},{id:\"kamenridercraft:geatshead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ブーストフォーム",
+			"text": "$(l:geats/items/raise_buckles#fever_slot_raise_buckle)フィーバースロットバックル$(/l)を使用することで変身可能。 (メインハンドで使用すると右スロットに、オフハンドで使用すると左スロットに装填します)"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーロポ",
+			"text": "登場作品:$(li)仮面ライダーギーツ (2022年TV放送)$(br2)$(l:geats/devices/desire_driver#desire_driver_lopo)デザイアドライバー(ロポ)$(/l)を装備することで変身可能。$(br2)このフォームは、$(l:geats/riders/xgeats)Xギーツ$(/l)及び$(l:geats/riders/dooms_geats)ドゥームズギーツ$(/l)を除く、すべてのデザイアドライバー使用ライダーが変身できます。$(br2)コアIDのステータス効果:$(li)移動速度上昇$(br2)ブーストバックルのステータス効果:$(li)ブースト"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "boost",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:desire_driver_lopo\",components:{custom_data:{slot_tex1:\"kamenridercraft:lopo_rider_core_id\",slot_tex2:\"kamenridercraft:boost_raise_buckle\",slot_tex3:\"kamenridercraft:blank_form\"}},Count:1b},{id:\"kamenridercraft:geatslegs\",Count:1b},{id:\"kamenridercraft:geatstroso\",Count:1b},{id:\"kamenridercraft:geatshead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ブーストフォーム",
+			"text": "$(l:geats/items/raise_buckles#boost_raise_buckle)ブーストバックル$(/l)を使用することで変身可能。 (メインハンドで使用すると右スロットに、オフハンドで使用すると左スロットに装填します)"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーロポ",
+			"text": "登場作品:$(li)映画 仮面ライダーギーツ 4人のエースと黒狐 (2023年劇場公開)$(br2)$(l:geats/devices/desire_driver#desire_driver_lopo)デザイアドライバー(ロポ)$(/l)を装備することで変身可能。$(br2)このフォームは、$(l:geats/riders/xgeats)Xギーツ$(/l)及び$(l:geats/riders/dooms_geats)ドゥームズギーツ$(/l)を除く、すべてのデザイアドライバー使用ライダーが変身できます。$(br2)コアIDのステータス効果:$(li)移動速度上昇$(br2)ブーストバックルのステータス効果:$(li)ブースト"
+		}
+	]
+}

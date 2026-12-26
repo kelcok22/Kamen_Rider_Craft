@@ -1,0 +1,53 @@
+{
+	"name": "ブランクゴチゾウ",
+	"icon": "kamenridercraft:blank_gochizo",
+	"category": "kamenridercraft:gavv/items",
+	"sortnum": 0,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダーガヴ (2024年TV放送)$(br2)仮面ライダーガヴに関連するほとんどの武器と装備の作成、修理に使われます。$(br2)特定の食べ物を食べると様々なゴチゾウを入手できます。(入手できるゴチゾウは次のページに記載)"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:gavv/blank_gochizo",
+			"text": "$(l:misc/stageshow)ステージショー$(/l)内部にて入手可能。$(br2)ドロップするmob:$(li)$(l:gavv/mobs/agent)エージェント$(/l)"
+		},
+      {
+        "type": "patchouli:text",
+        "text": "$(l:misc/items/foods#gummi_candy)グミキャンディー$(/l)を食べた際に入手可能:$(li)$(l:gavv/items/gochizo#poppingummy_gochizo)ポッピングミゴチゾウ$(/l) (33.3%)$(li)$(l:gavv/items/gochizo#punchingummy_gochizo)パンチングミゴチゾウ$(/l) (11.1%)$(li)$(l:gavv/items/gochizo#kickingummy_gochizo)キッキングミゴチゾウ$(/l) (11.1%)$(li)$(l:gavv/items/gochizo#tsurigummy_gochizo)釣りグミゴチゾウ$(/l) (11.1%)$(li)$(l:gavv/items/gochizo#hichew_gochizo)ハイチュウゴチゾウ$(/l) (11.1%)$(li)$(l:gavv/items/gochizo#kamenridergummy_gochizo)仮面ライダーグミゴチゾウ$(/l) (22.2%)$(br2)$(l:misc/items/foods#potato_snacks)ポテトチップス$(/l)を食べた際に入手可能:$(li)$(l:gavv/items/gochizo#zakuzakuchips_gochizo)ザクザクチップスゴチゾウ$(/l) (35.7%)$(li)$(l:gavv/items/gochizo#hirihirichips_gochizo)ヒリヒリチップスゴチゾウ$(/l) (21.4%)$(li)$(l:gavv/items/gochizo#kungfu_ramen_gochizo)カンフーラーメンゴチゾウ$(/l) (14.3%)$(li)$(l:gavv/items/gochizo#bonchiage_gochizo)ぼんち揚ゴチゾウ$(/l) (7.1%)$(li)$(l:gavv/items/gochizo#happyturn_gochizo)ハッピーターンゴチゾウ$(/l) (7.1%)$(li)$(l:gavv/items/gochizo#ottotto_gochizo)おっとっとゴチゾウ$(/l) (7.1%)"
+      },
+      {
+        "type": "patchouli:text",
+        "text": "$(li)$(l:gavv/items/gochizo#peanutage_gochizo)ピーナッツあげゴチゾウ$(/l) (7.1%)$(br2)$(l:misc/items/foods#marshmallow)マシュマロ$(/l)を食べた際に入手可能:$(li)$(l:gavv/items/gochizo#fuwamallow_gochizo)ふわマロゴチゾウ$(/l) (55.6%)$(li)$(l:gavv/items/gochizo#marumallow_gochizo)まるマロゴチゾウ$(/l) (22.2%)$(li)$(l:gavv/items/gochizo#oshiruko_gochizo)おしるこゴチゾウ$(/l) (11.1%)$(li)$(l:gavv/items/gochizo#angelpie_gochizo)エンゼルパイゴチゾウ$(/l) (11.1%)$(br2)$(l:misc/items/foods#chocolate_bar)チョコレート$(/l)を食べた際に入手可能:$(li)$(l:gavv/items/gochizo#chocodan_gochizo)チョコダンゴチゾウ$(/l) (21.4%)$(li)$(l:gavv/items/gochizo#chocodon_gochizo)チョコドンゴチゾウ$(/l) (21.4%)$(li)$(l:gavv/items/gochizo#choco_treasure_gochizo)チョコ トレジャーゴチゾウ$(/l) (7.1%)$(li)$(l:gavv/items/gochizo#chocoball_gochizo)チョコボールゴチゾウ$(/l) (2.4%)$(li)$(l:gavv/items/gochizo#crunky_gochizo)クランキーゴチゾウ$(/l) (2.4%)"
+      },
+      {
+        "type": "patchouli:text",
+        "text": "$(li)$(l:gavv/items/gochizo#ghana_gochizo)ガーナチョコレートゴチゾウ$(/l) (2.4%)$(li)$(l:gavv/items/gochizo#meitoalphabet_gochizo)メイトアルファベットチョコレートゴチゾウ$(/l) (2.4%)$(li)$(l:gavv/items/gochizo#tirolchocolate_gochizo)チロルチョコゴチゾウ$(/l) (2.4%)$(li)$(l:gavv/items/gochizo#tirolchocolate_gochizo_variety)チロルチョコゴチゾウ(バラエティーパックver.)$(/l) (4.8%)$(li)$(l:gavv/items/gochizo#strawberryjellytirol_gochizo)いちごゼリーチロルチョコゴチゾウ$(/l) (2.4%)$(li)$(l:gavv/items/gochizo#nougattirol_gochizo)ミルクヌガーチロルチョコゴチゾウ$(/l) (2.4%)$(li)$(l:gavv/items/gochizo#milktirol_gochizo)ミルクチロルチョコゴチゾウ$(/l) (2.4%)$(li)$(l:gavv/items/gochizo#bispinktirol_gochizo)ビス・ピンクチロルチョコゴチゾウ$(/l) (2.4%)"
+      },
+      {
+        "type": "patchouli:text",
+        "text": "$(li)$(l:gavv/items/gochizo#whiteandcookiestirol_gochizo)ホワイト&クッキーチロルチョコゴチゾウ$(/l) (2.4%)$(li)$(l:gavv/items/gochizo#crunchtirol_gochizo)ザクチロゴチゾウ$(/l) (2.4%)$(li)$(l:gavv/items/gochizo#almondtirol_gochizo)アーモンドチロルチョコゴチゾウ$(/l) (2.4%)$(li)$(l:gavv/items/gochizo#bisbluetirol_gochizo)ビス・ブルーチロルチョコゴチゾウ$(/l) (2.4%)$(li)$(l:gavv/items/gochizo#charapaki_gochizo)キャラパキゴチゾウ$(/l) (7.1%)$(li)$(l:gavv/items/gochizo#charapaki_gochizo_special)キャラパキゴチゾウ(スペシャルセットVer.)$(/l) (7.1%)$(br2)クッキーを食べた際に入手可能:$(li)$(l:gavv/items/gochizo#cookiekie_gochizo)クッキッキーゴチゾウ$(/l) (23.8%)$(li)$(l:gavv/items/gochizo#byunbei_gochizo)ビュンベイゴチゾウ$(/l) (19%)$(li)$(l:gavv/items/gochizo#eleganmacaron_gochizo)エレガンマカロンゴチゾウ$(/l) (19%)"
+      },
+      {
+        "type": "patchouli:text",
+        "text": "$(li)$(l:gavv/items/gochizo#amondcokikkie_gochizo)アモンドクッキッキーゴチゾウ$(/l) (9.5%)$(li)$(l:gavv/items/gochizo#chocopie_gochizo)チョコパイゴチゾウ$(/l) (4.8%)$(li)$(l:gavv/items/gochizo#koalamarch_gochizo)コアラのマーチゴチゾウ$(/l) (4.8%)$(li)$(l:gavv/items/gochizo#moonlightcookie_gochizo)ムーンライトゴチゾウ$(/l) (4.8%)$(li)$(l:gavv/items/gochizo#pienomi_gochizo)パイの実ゴチゾウ$(/l) (4.8%)$(li)$(l:gavv/items/gochizo#pukupukutai_gochizo)ぷくぷくたいゴチゾウ$(/l) (4.8%)$(li)$(l:gavv/items/gochizo#toppo_gochizo)トッポゴチゾウ$(/l) (4.8%)$(br2)$(l:misc/items/foods#donut)ドーナツ$(/l)を食べた際に入手可能:$(li)$(l:gavv/items/gochizo#doumaru_gochizo)ドーマルゴチゾウ$(/l)$(br2)生鱈を食べた際に入手可能:$(li)$(l:gavv/items/gochizo#tarakomentaiko_gochizo)たらこ明太子ゴチゾウ$(/l)"
+      },
+      {
+        "type": "patchouli:text",
+        "text": "$(l:misc/items/foods#lollipop)グルキャンディー$(/l)を食べた際に入手可能:$(li)$(l:gavv/items/gochizo#gurucan_gochizo)グルキャンゴチゾウ$(/l) (26.3%)$(li)$(l:gavv/items/gochizo#vrocan_gochizo)ブルキャンゴチゾウ$(/l) (5.3%)$(li)$(l:gavv/items/gochizo#bakucan_gochizo)バクキャンゴチゾウ$(/l) (15.8%)$(li)$(l:gavv/items/gochizo#caramelmel_gochizo)キャラメルゴチゾウ$(/l) (10.5%)$(li)$(l:gavv/items/gochizo#bubbleramune_gochizo)バブルラムネゴチゾウ$(/l) (10.5%)$(li)$(l:gavv/items/gochizo#bubbleramune_gochizo_peach)バブルラムネゴチゾウ ピーチ味$(/l) (10.5%)$(li)$(l:gavv/items/gochizo#mofupachi_gochizo)もふパチゴチゾウ$(/l) (10.5%)$(li)$(l:gavv/items/gochizo#morinagaramune_gochizo)森永ラムネゴチゾウ$(/l) (5.3%)$(li)$(l:gavv/items/gochizo#artcandy_gochizo)パパバブルアートキャンディゴチゾウ$(/l) (5.3%)"
+      },
+      {
+        "type": "patchouli:text",
+        "text": "ケーキを食べた際に入手可能:$(li)$(l:gavv/items/gochizo#bushel_gochizo)ブシュエルゴチゾウ$(/l) (55.6%)$(li)$(l:gavv/items/gochizo#caking_gochizo)ケーキングゴチゾウ$(/l) (11.1%)$(li)$(l:gavv/items/gochizo#sporki_gochizo)スポーキゴチゾウ$(/l) (22.2%)$(li)$(l:gavv/items/gochizo#custardcake_gochizo)カスタードケーキゴチゾウ$(/l) (11.1%)$(br2)$(l:misc/items/foods#pancake)ホットケーキ$(/l)を食べた際に入手可能:$(li)$(l:gavv/items/gochizo#wafusaku_gochizo)ワフサクゴチゾウ$(/l) (25%)$(li)$(l:gavv/items/gochizo#hotcaken_gochizo)ホットケイクンゴチゾウ$(/l) (25%)$(li)$(l:gavv/items/gochizo#crepuna_gochizo)クレプーナゴチゾウ$(/l) (25%)$(li)$(l:gavv/items/gochizo#doranosuke_gochizo)どらのすけゴチゾウ$(/l) (25%)$(br2)$(l:misc/items/foods#dango)団子$(/l)を食べた際に入手可能:$(li)$(l:gavv/items/gochizo#hagigoro_gochizo)はぎごろゴチゾウ$(/l) (33.3%)$(li)$(l:gavv/items/gochizo#mitaramotti_gochizo)みたらもっちゴチゾウ$(/l) (33.3%)$(li)$(l:gavv/items/gochizo#mogimaru_gochizo)もぎまるゴチゾウ$(/l) (33.3%)"
+      },
+      {
+        "type": "patchouli:text",
+        "text": "$(l:misc/items/foods#pudding)プリン$(/l)を食べた際に入手可能:$(li)$(l:gavv/items/gochizo#shouma_doppudding_gochizo)どっプリンゴチゾウ(ショウマver.)$(/l) (75%)$(li)$(l:gavv/items/gochizo#prujelly_gochizo)ぷるゼリーゴチゾウ$(/l) (25%)$(br2)$(l:misc/items/foods#corn_snack)コーンスナック$(/l)を食べた際に入手可能:$(li)$(l:gavv/items/gochizo#umaibo_gochizo)うまい棒ゴチゾウ$(/l) (21.4%)$(li)$(l:gavv/items/gochizo#popburn_gochizo)Popburnゴチゾウ$(/l) (21.4%)$(li)$(l:gavv/items/gochizo#takoyaki_umaibo_gochizo)うまい棒ゴチゾウ たこ焼き味$(/l) (7.1%)$(li)$(l:gavv/items/gochizo#teriyaki_umaibo_gochizo)うまい棒ゴチゾウ テリヤキバーガー味$(/l) (7.1%)$(li)$(l:gavv/items/gochizo#salad_umaibo_gochizo)うまい棒ゴチゾウ やさいサラダ味$(/l) (7.1%)$(li)$(l:gavv/items/gochizo#tonkatsu_umaibo_gochizo)うまい棒ゴチゾウ とんかつソース味$(/l) (7.1%)"
+      },
+      {
+        "type": "patchouli:text",
+        "text": "$(li)$(l:gavv/items/gochizo#potage_umaibo_gochizo)うまい棒ゴチゾウ コーンポタージュ味$(/l) (7.1%)$(li)$(l:gavv/items/gochizo#natto_umaibo_gochizo)うまい棒ゴチゾウ なっとう味$(/l) (7.1%)$(li)$(l:gavv/items/gochizo#salami_umaibo_gochizo)うまい棒ゴチゾウ サラミ味$(/l) (7.1%)$(li)$(l:gavv/items/gochizo#mentaiko_umaibo_gochizo)うまい棒ゴチゾウ めんたい味$(/l) (7.1%)"
+      }
+    ]
+}

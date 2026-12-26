@@ -1,0 +1,19 @@
+{
+	"name": "バグスターウイルスDNA",
+	"icon": "kamenridercraft:bugster_virus_dna",
+	"category": "kamenridercraft:ex_aid/items",
+	"sortnum": 0,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダーエグゼイド (2016年TV放送)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:bugster_virus_dna",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:ex_aid/mobs/bugstervirus_mob)バグスターウイルス$(/l)$(li)$(l:ex_aid/mobs/graphite_bugster_mob)グラファイトバグスター$(/l)$(li)$(l:ex_aid/mobs/nebula_bugstervirus_mob)ネビュラバグスター$(/l)"
+		}
+	]
+}

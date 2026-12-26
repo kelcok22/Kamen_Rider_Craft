@@ -1,0 +1,17 @@
+{
+  "name": "仮面ライダーアーク",
+  "icon": "kamenridercraft:kiva_logo",
+  "category": "kamenridercraft:kiva/mobs",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:entity",
+      "entity": "kamenridercraft:arc",
+      "text": "登場作品:$(li)劇場版 仮面ライダーキバ 魔界城の王 (2008年劇場公開)"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "体力: 80$(br2)$(l:misc/blocks/boss_blocks#arc_boss_block)仮面ライダーアークボスブロック$(/l)の作成に使用されます。$(br2)ドロップ品$(li)3-6 $(l:kiva/items/fuestle)フエッスル$(/l)$(li)1-2 $(l:kiva/items/fuestles#keyfuestle)ウェイクアップフエッスル(レイ/アーク)$(/l)$(li)1 $(l:kiva/items/fuestles#kivalafuestle)ウェイクアップフエッスル(キバーラ)$(/l) ($(l:decade/items/decade_camera)ブラックバードフライ$(/l)を所持している状態でのみドロップ)"
+    }
+  ]
+}

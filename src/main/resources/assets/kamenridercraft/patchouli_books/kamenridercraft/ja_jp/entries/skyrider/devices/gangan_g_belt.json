@@ -1,0 +1,16 @@
+{
+	"name": "がんがんじいベルト",
+	"icon": "kamenridercraft:gangan_g_belt",
+	"category": "kamenridercraft:skyrider/devices",
+	"sortnum": 2,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダー(新) (1979年TV放送)$(br2)$(l:skyrider/devices/armor)スカイライダー装備一式$(/l)と共に装備すると$(l:skyrider/riders/gangan_g)がんがんじい$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:skyrider/gangan_g_belt"
+		}
+	]
+}

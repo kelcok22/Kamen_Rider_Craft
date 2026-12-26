@@ -1,0 +1,16 @@
+{
+	"name": "一ノ瀬のお宝",
+	"icon": "kamenridercraft:young_ichinose_treasure",
+	"category": "kamenridercraft:gotchard/items",
+	"sortnum": 6,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダーガッチャード (2023年TV放送)"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:gotchard/young_ichinose_treasure"
+		}
+	]
+}

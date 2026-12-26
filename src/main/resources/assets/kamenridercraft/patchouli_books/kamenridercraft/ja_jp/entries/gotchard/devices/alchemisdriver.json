@@ -1,0 +1,29 @@
+{
+	"name": "アルケミスドライバー",
+	"icon": "kamenridercraft:alchemisdriver",
+	"category": "kamenridercraft:gotchard/devices",
+	"sortnum": 4,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"anchor": "alchemisdriver",
+			"text": "登場作品:$(li)仮面ライダーガッチャード (2023年TV放送)$(br2)$(l:gotchard/devices/armor)ガッチャード装備一式$(/l)と共に装備すると$(l:gotchard/riders/majade)仮面ライダーマジェード$(/l)に変身できます。$(br2)ライドケミーカードを10スタックまで収納できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:gotchard/alchemisdriver"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "alchemisdriver_wind",
+			"title": "アルケミスドライバー",
+			"text": "登場作品:$(li)仮面ライダーガッチャード (2023年TV放送)$(br2)$(l:gotchard/devices/armor)ガッチャード装備一式$(/l)と共に装備すると$(l:gotchard/riders/wind)仮面ライダーウインド$(/l)に変身できます。$(br2)ライドケミーカードを10スタックまで収納できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:gotchard/alchemisdriver_wind"
+		}
+	]
+}

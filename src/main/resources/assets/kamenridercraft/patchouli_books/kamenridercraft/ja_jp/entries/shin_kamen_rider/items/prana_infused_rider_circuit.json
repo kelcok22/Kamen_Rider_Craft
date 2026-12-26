@@ -1,0 +1,19 @@
+{
+	"name": "プラーナ注入ライダーサーキット",
+	"icon": "kamenridercraft:prana_infused_rider_circuit",
+	"category": "kamenridercraft:shin_kamen_rider/items",
+	"sortnum": 0,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)シン・仮面ライダー (2023年劇場公開)$(br2)シン・仮面ライダーに関連するほとんどの武器と装備の作成、修理に使われます。"
+		},
+      {
+        "type": "patchouli:spotlight",
+        "link_recipe": true,
+        "item": "kamenridercraft:prana_infused_rider_circuit",
+        "title": " ",
+        "text": "サバイバルでの入手は現時点で不可能です。"
+      }
+    ]
+}

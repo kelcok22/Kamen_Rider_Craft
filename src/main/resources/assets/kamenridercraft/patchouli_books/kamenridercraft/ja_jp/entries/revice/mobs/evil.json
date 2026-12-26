@@ -1,0 +1,17 @@
+{
+	"name": "仮面ライダーエビル",
+	"icon": "kamenridercraft:revice_logo",
+	"category": "kamenridercraft:revice/mobs",
+	"sortnum": 2,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"entity": "kamenridercraft:evil",
+			"text": "登場作品:$(li)仮面ライダーリバイス (2021年TV放送)$(br)体力: 60"
+		},
+		{
+			"type": "patchouli:text",
+			"text": "$(l:revice/mobs/giff_junior)ギフジュニア$(/l)を撃破した際に2％の確率で出現します。$(br2)ドロップ品$(li)2-4 $(l:revice/items/proto_vistamp)ブランクバイスタンプ$(/l)$(li)1 $(l:revice/items/vistamps#bat_vistamp)バットバイスタンプ$(/l)$(li)1 $(l:revice/items/proto_vistamp)ブランクバイスタンプ$(/l) (66.7%)$(li)1 $(l:revice/devices/two_sidriver#two_sidriver_evil)ツーサイドライバー(エビル)$(/l) (16.7%)$(li)1 $(l:revice/arsenal/evil_blade)エビルブレード$(/l) (16.7%)$(li)1 $(l:revice/items/vistamps#holy_wing_vistamp)ホーリーウイングバイスタンプ$(/l) (撃破時に所持している$(l:revice/items/vistamps#crow_vistamp)クローバイスタンプ$(/l)が変化します。)"
+		}
+	]
+}

@@ -1,0 +1,17 @@
+{
+	"name": "ドレットルーパー軍式(コマンダー)",
+	"icon": "kamenridercraft:gotchard_logo",
+	"category": "kamenridercraft:gotchard/mobs",
+	"sortnum": 8,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"entity": "kamenridercraft:dreatrooper_commander",
+			"text": "登場作品:$(li)仮面ライダーガッチャード (2023年TV放送)$(br)体力: 45"
+		},
+		{
+			"type": "patchouli:text",
+			"text": "$(l:gotchard/mobs/dreatrooper)ドレットルーパー$(/l)を撃破した際に5％の確率で出現します。$(br2)ドロップ品$(li)3-5 $(l:gotchard/items/blank_ride_chemy_card)ブランクカード$(/l)$(li)1 $(l:gotchard/items/replichemy_cards#steamliner_repli_chemy_card)レプリスチームライナー$(/l) (33%)$(li)1 $(l:gotchard/items/replichemy_cards#unicon_repli_chemy_card)レプリユニコン$(/l) (33%)$(li)1 $(l:gotchard/items/replichemy_cards#daiohni_repli_chemy_card)レプリダイオーニ$(/l) (33%)$(li)1 $(l:gotchard/items/replichemy_cards#madwheel_repli_chemy_card)レプリマッドウィール$(/l) (20%)$(li)1 $(l:gotchard/items/replichemy_cards#bulletbaang_repli_chemy_card)レプリバレットバーン$(/l) (20%)$(li)1 $(l:gotchard/items/replichemy_cards#apparebushido_repli_chemy_card)レプリバレットバーン$(/l) (20%)$(li)1 $(l:gotchard/items/replichemy_cards#kamantis_repli_chemy_card)レプリカマンティス$(/l) (20%)"
+		}
+	]
+}

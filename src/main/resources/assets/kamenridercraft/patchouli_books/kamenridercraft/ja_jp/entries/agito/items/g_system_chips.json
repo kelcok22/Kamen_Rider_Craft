@@ -1,0 +1,120 @@
+{
+	"name": "Gシステムチップ",
+	"icon": "kamenridercraft:g3",
+	"category": "kamenridercraft:agito/items",
+	"sortnum": 3,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"anchor": "g3",
+			"text": "登場作品:$(li)仮面ライダーアギト (2001年TV放送)$(br2)$(l:agito/devices/g_buckle#g3_belt)Gバックル(G3)$(/l)の作成に使用されます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:g3",
+			"text": "$(l:misc/blocks/machine_blocks#g_chip_programer)Gチッププログラマー$(/l)に$(l:agito/items/g3core)ブランクGシステムチップ$(/l)を使用することで一定確率で入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "g3x",
+			"title": "G3-Xチップ",
+			"text": "登場作品:$(li)仮面ライダーアギト (2001年TV放送)$(br2)$(l:agito/devices/g_buckle#g3_x_belt)Gバックル(G3-X)$(/l)の作成に使用されます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:g3x",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#g_chip_programer)Gチッププログラマー$(/l)に$(l:agito/items/g3core)ブランクGシステムチップ$(/l)を使用することで一定確率で入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "g3mild",
+			"title": "G3マイルドチップ",
+			"text": "登場作品:$(li)仮面ライダーアギトスペシャル 新たなる変身 (2001年TV放送)$(br2)$(l:agito/devices/g_buckle#g3_mild_belt)Gバックル(G3マイルド)$(/l)の作成に使用されます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:g3mild",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#g_chip_programer)Gチッププログラマー$(/l)に$(l:agito/items/g3core)ブランクGシステムチップ$(/l)を使用することで一定確率で入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "g4",
+			"title": "G4チップ",
+			"text": "登場作品:$(li)劇場版 仮面ライダーアギト PROJECT G4 (2001年劇場公開)$(br2)$(l:agito/devices/g_buckle#g4_belt)Gバックル(G4)$(/l)の作成に使用されます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:g4",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#g_chip_programer)Gチッププログラマー$(/l)に$(l:agito/items/g3core)ブランクGシステムチップ$(/l)を使用することで一定確率で入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "g4x",
+			"title": "G4-Xチップ",
+			"text": "登場作品:$(li)S.I.C. HERO SAGA MASKED RIDER AGITΩ EDITION -PROJECT G1- (2007年小説刊行)$(br2)$(l:agito/devices/g_buckle#g4_x_belt)Gバックル(G4-X)$(/l)の作成に使用されます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:agito/g4x"
+		},	{
+        "type": "patchouli:text",
+        "anchor": "g6",
+			"title": "G6チップ",
+        "text": "登場作品:$(li)アギトー超能力戦争ー (2026年劇場公開)$(br2)$(l:agito/devices/g_buckle#g6_belt)Gバックル(G6)$(/l)の作成に使用されます。"
+      },
+      {
+        "type": "patchouli:spotlight",
+        "link_recipe": true,
+        "item": "kamenridercraft:g6",
+		  "title": " ",
+        "text": "$(l:misc/blocks/machine_blocks#g_chip_programer)Gチッププログラマー$(/l)に$(l:agito/items/g3core)ブランクGシステムチップ$(/l)を使用することで一定確率で入手可能。"
+      },
+		{
+			"type": "patchouli:text",
+			"anchor": "g7",
+			"title": "G7チップ",
+			"text": "登場作品:$(li)アギトー超能力戦争ー (2026年劇場公開)$(br2)$(l:agito/devices/g_buckle#g7_belt)Gバックル Mark 7$(/l)の作成に使用されます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:g7",
+			"title": " ",
+			"text": "サバイバルでの入手は現時点で不可能です。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "g1",
+			"title": "G1チップ",
+			"text": "登場作品:$(li)S.I.C. HERO SAGA MASKED RIDER AGITΩ EDITION -PROJECT G1- (2007年小説刊行)$(br2)$(l:agito/devices/g_buckle#g1_belt)Gバックル(G1)$(/l)の作成に使用されます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:g1",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#g_chip_programer)Gチッププログラマー$(/l)に$(l:agito/items/g3core)ブランクGシステムチップ$(/l)を使用することで一定確率で入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "v1",
+			"title": "V1チップ",
+			"text": "登場作品:$(li)仮面ライダーアギト (2001年TV放送)$(br2)$(l:agito/devices/v1_belt)V1ベルト$(/l)の作成に使用されます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:v1",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#g_chip_programer)Gチッププログラマー$(/l)に$(l:agito/items/g3core)ブランクGシステムチップ$(/l)を使用することで一定確率で入手可能。"
+		}
+	]
+}

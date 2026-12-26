@@ -1,0 +1,17 @@
+{
+	"name": "ドードーマギア",
+	"icon": "kamenridercraft:zero_one_logo",
+	"category": "kamenridercraft:zero_one/mobs",
+	"sortnum": 10,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"entity": "kamenridercraft:dodo_magia",
+			"text": "登場作品:$(li)仮面ライダーゼロワン (2019年TV放送)$(br)体力: 100"
+		},
+		{
+			"type": "patchouli:text",
+			"text": "$(l:zero_one/mobs/dodo_magia_chick)ドードーマギア・ヒナ$(/l)を撃破した際に10％の確率で出現します。$(br2)ドロップ品$(li)3-5 $(l:zero_one/items/hiden_metal)Hiden Metal(飛電メタル)$(/l)$(li)1 $(l:zero_one/items/humagear_progrisekey)ブランクヒューマギアプログライズキー$(/l)$(li)1 $(l:zero_one/items/zetsumerisekeys#dodo_zetsumerisekey)ドードーゼツメライズキー$(/l)$(li)1 $(l:zero_one/items/progrisekeys#matsurida_z_progrisekey)フェスティバルエンターテイナー：マツリダゼット$(/l)$(li)1 $(l:misc/blocks/boss_blocks#ikazuchi_boss_block)仮面ライダー雷ボスブロック$(/l) (50%)"
+		}
+	]
+}

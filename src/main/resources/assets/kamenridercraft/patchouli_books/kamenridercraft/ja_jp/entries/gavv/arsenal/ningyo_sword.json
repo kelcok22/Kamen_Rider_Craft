@@ -1,0 +1,16 @@
+{
+	"name": "ニンギョーソード",
+	"icon": "kamenridercraft:ningyo_sword",
+	"category": "kamenridercraft:gavv/arsenal",
+	"sortnum": 24,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダーガヴ ファイナルステージ (2025年上演)$(br2)$(l:gavv/riders/gavv#ningyo)ニンギョーフォーム$(/l)の使用する武器として登場しました。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:gavv/ningyo_sword"
+		}
+	]
+}

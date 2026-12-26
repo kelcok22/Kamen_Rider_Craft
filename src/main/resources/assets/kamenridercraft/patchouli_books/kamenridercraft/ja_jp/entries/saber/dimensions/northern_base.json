@@ -1,0 +1,21 @@
+{
+	"name": "ノーザンベース",
+	"icon": "kamenridercraft:book_gate_wonder_ride_book",
+	"category": "kamenridercraft:saber/dimensions",
+	"sortnum": 0,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"title": "ノーザンベース",
+			"text": "登場作品:$(li)仮面ライダーセイバー (2020年TV放送)$(br2)$(l:saber/arsenal/book_gate_wonder_ride_book)ブックゲート$(/l)を使用することで移動可能。$(br2)生成される構造物:$(li)$(l:saber/structures/northern_base)ノーザンベース$(/l)"
+		},
+		{
+			"type": "patchouli:image",
+			"border": true,
+			"images": [
+				"kamenridercraft:patchouli_books/kamenridercraft/images/northern_base.png"
+			],
+			"title": " "
+		}
+	]
+}

@@ -1,0 +1,23 @@
+{
+	"name": "セイバー装備一式",
+	"icon": "kamenridercraft:saberhead",
+	"category": "kamenridercraft:saber/devices",
+	"sortnum": 0,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "セイバー系ライダーのベルトと共に装備することで、該当するライダーに変身することができます。$(br2)ドロップするmob:$(li)$(l:saber/mobs/calibur)仮面ライダーカリバー$(/l)$(li)$(l:saber/mobs/falchion)仮面ライダーファルシオン$(/l)$(li)$(l:saber/mobs/sabela)仮面ライダーサーベラ$(/l)$(li)$(l:saber/mobs/durendal)仮面ライダーデュランダル$(/l)$(li)$(l:saber/mobs/solomon)仮面ライダーソロモン$(/l)$(li)$(l:saber/mobs/storious)仮面ライダーストリウス$(/l)"		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:saber/saberhead"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:saber/sabertroso"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:saber/saberlegs"
+		}
+	]
+}

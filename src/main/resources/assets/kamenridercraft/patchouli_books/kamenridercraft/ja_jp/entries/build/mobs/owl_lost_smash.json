@@ -1,0 +1,17 @@
+{
+	"name": "フクロウロストスマッシュ",
+	"icon": "kamenridercraft:build_logo",
+	"category": "kamenridercraft:build/mobs",
+	"sortnum": 14,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"entity": "kamenridercraft:owl_lost_smash",
+			"text": "登場作品:$(li)仮面ライダービルド (2017年TV放送)$(br)体力: 80"
+		},
+		{
+			"type": "patchouli:text",
+			"text": "$(l:misc/blocks/boss_blocks#hokuto_trio_boss_block)北都三羽ガラスボスブロック$(/l)を破壊することで召喚可能。$(br2)特殊行動:$(li)飛行することができます。$(br2)ドロップ品$(li)2-3 $(l:build/items/smash_bottle)スマッシュボトル$(/l)$(li)1 $(l:build/items/fullbottles#lost_fukurou_full_bottle)フクロウフルボトル$(/l) (50%)$(li)1 $(l:build/items/fullbottles#black_lost_fukurou_full_bottle)フクロウロストフルボトル$(/l) (50%)"
+		}
+	]
+}

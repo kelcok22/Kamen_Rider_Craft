@@ -1,0 +1,21 @@
+{
+	"name": "仮面ライダーグレイブ",
+	"icon": "kamenridercraft:change_kerberos_glaive",
+	"category": "kamenridercraft:blade/riders",
+	"sortnum": 4,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:glaive_buckle\",Count:1b},{id:\"kamenridercraft:bladelegs\",Count:1b},{id:\"kamenridercraft:bladetroso\",Count:1b},{id:\"kamenridercraft:bladehead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": " ",
+			"text": ""
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーグレイブ",
+			"text": "登場作品:$(li)劇場版 仮面ライダー剣 MISSING ACE (2004年劇場公開)$(br2)$(l:blade/devices/glaive_buckle)グレイブバックル$(/l)を使用することで変身可能。$(br2)ステータス効果:$(li)採掘速度上昇 II$(li)攻撃力上昇"
+		}
+	]
+}

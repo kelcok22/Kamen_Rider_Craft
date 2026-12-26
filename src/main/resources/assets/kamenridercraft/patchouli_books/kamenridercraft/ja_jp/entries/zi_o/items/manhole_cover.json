@@ -1,0 +1,19 @@
+{
+	"name": "マンホールの蓋",
+	"icon": "kamenridercraft:manhole_cover",
+	"category": "kamenridercraft:zi_o/items",
+	"sortnum": 19,
+	"pages": [
+      {
+        "type": "patchouli:text",
+        "text": "登場作品:$(li)仮面ライダージオウ (2018年TV放送)"
+      },
+      {
+        "type": "patchouli:spotlight",
+        "link_recipe": true,
+        "item": "kamenridercraft:manhole_cover",
+        "title": " ",
+        "text": "$(l:misc/items/gashapon_capsules#valentine_gashapon_capsule)バレンタインガシャポンカプセル$(/l)を開封することで入手可能。"
+      }
+	]
+}

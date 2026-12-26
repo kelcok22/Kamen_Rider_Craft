@@ -1,0 +1,20 @@
+{
+	"name": "メガヘクスコア",
+	"icon": "kamenridercraft:megahex_kiwami",
+	"category": "kamenridercraft:gaim/items",
+	"sortnum": 3,
+	"pages": [
+		{
+		  "type": "patchouli:text",
+		  "title": "メガヘクスコア",
+		  "text": "登場作品:$(li)仮面ライダー×仮面ライダー ドライブ&鎧武 MOVIE大戦フルスロットル (2014年劇場公開)$(br2)$(l:gaim/devices/megahex)メガヘクス$(/l)装備時に使用すると$(l:gaim/riders/megahex#megahex)基本フォーム$(/l)と$(l:gaim/riders/megahex#kiwami)メガヘクス（極）$(/l)に変身できます。"
+		},
+		{
+		"type": "patchouli:spotlight",
+		"link_recipe": true,
+		"item": "kamenridercraft:megahex_kiwami",
+		"title": " ",
+		"text": "ドロップするmob:$(li)$(l:gaim/mobs/megahex)メガヘクス$(/l)"
+		}
+	]
+}

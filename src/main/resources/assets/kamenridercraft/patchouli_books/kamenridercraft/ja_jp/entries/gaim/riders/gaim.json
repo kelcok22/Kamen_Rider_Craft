@@ -1,0 +1,358 @@
+{
+	"name": "アーマードライダー鎧武",
+	"icon": "kamenridercraft:sengoku_driver_gaim",
+	"category": "kamenridercraft:gaim/riders",
+	"sortnum": 0,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"anchor": "orange",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:sengoku_driver_gaim\",components:{custom_data:{slot_tex1:\"kamenridercraft:orange_lockseed\",slot_tex2:\"kamenridercraft:basic_gaim_core\"}},Count:1b},{id:\"kamenridercraft:gaimlegs\",Count:1b},{id:\"kamenridercraft:gaimtroso\",Count:1b},{id:\"kamenridercraft:gaimhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "オレンジアームズ",
+			"text": "$(l:gaim/items/lockseeds#orange_lockseed)オレンジロックシード$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "アーマードライダー鎧武",
+			"text": "登場作品:$(li)仮面ライダー鎧武 (2013年TV放送)$(br2)$(l:gaim/devices/sengoku_driver#sengoku_driver_gaim)戦極ドライバー(鎧武)$(/l)を装備することで変身可能。$(br2)このフォームはすべての戦極ドライバー使用者が変身できます。$(br2)ステータス効果:$(li)移動速度上昇$(li)採掘速度上昇$(li)満腹度回復"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "pine",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:sengoku_driver_gaim\",components:{custom_data:{slot_tex1:\"kamenridercraft:pine_lockseed\",slot_tex2:\"kamenridercraft:basic_gaim_core\"}},Count:1b},{id:\"kamenridercraft:gaimlegs\",Count:1b},{id:\"kamenridercraft:gaimtroso\",Count:1b},{id:\"kamenridercraft:gaimhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "パインアームズ",
+			"text": "$(l:gaim/items/lockseeds#pine_lockseed)パインロックシード$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "アーマードライダー鎧武",
+			"text": "登場作品:$(li)仮面ライダー鎧武 (2013年TV放送)$(br2)$(l:gaim/devices/sengoku_driver#sengoku_driver_gaim)戦極ドライバー(鎧武)$(/l)を装備することで変身可能。$(br2)このフォームはすべての戦極ドライバー使用者が変身できます。$(br2)ステータス効果:$(li)耐性$(li)満腹度回復$(li)攻撃力上昇"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "ichigo",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:sengoku_driver_gaim\",components:{custom_data:{slot_tex1:\"kamenridercraft:ichigo_lockseed\",slot_tex2:\"kamenridercraft:basic_gaim_core\"}},Count:1b},{id:\"kamenridercraft:gaimlegs\",Count:1b},{id:\"kamenridercraft:gaimtroso\",Count:1b},{id:\"kamenridercraft:gaimhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "イチゴアームズ",
+			"text": "$(l:gaim/items/lockseeds#ichigo_lockseed)イチゴロックシード$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "アーマードライダー鎧武",
+			"text": "登場作品:$(li)仮面ライダー鎧武 (2013年TV放送)$(br2)$(l:gaim/devices/sengoku_driver#sengoku_driver_gaim)戦極ドライバー(鎧武)$(/l)を装備することで変身可能。$(br2)このフォームはすべての戦極ドライバー使用者が変身できます。$(br2)ステータス効果:$(li)移動速度上昇$(li)満腹度回復$(li)跳躍力上昇"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "suika",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:sengoku_driver_gaim\",components:{custom_data:{slot_tex1:\"kamenridercraft:suika_lockseed\",slot_tex2:\"kamenridercraft:basic_gaim_core\"}},Count:1b},{id:\"kamenridercraft:gaimlegs\",Count:1b},{id:\"kamenridercraft:gaimtroso\",Count:1b},{id:\"kamenridercraft:gaimhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "スイカアームズ",
+			"text": "$(l:gaim/items/lockseeds#suika_lockseed)スイカロックシード$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "アーマードライダー鎧武",
+			"text": "登場作品:$(li)仮面ライダー鎧武 (2013年TV放送)$(br2)$(l:gaim/devices/sengoku_driver#sengoku_driver_gaim)戦極ドライバー(鎧武)$(/l)を装備することで変身可能。$(br2)このフォームはすべての戦極ドライバー使用者が変身できます。$(br2)ステータス効果:$(li)ジャイアント II$(li)採掘速度低下 II$(li)耐性 III$(li)満腹度回復$(li)跳躍力上昇 IV$(li)攻撃力上昇 II"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "banana",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:sengoku_driver_gaim\",components:{custom_data:{slot_tex1:\"kamenridercraft:banana_lockseed\",slot_tex2:\"kamenridercraft:basic_gaim_core\"}},Count:1b},{id:\"kamenridercraft:gaimlegs\",Count:1b},{id:\"kamenridercraft:gaimtroso\",Count:1b},{id:\"kamenridercraft:gaimhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "バナナアームズ",
+			"text": "$(l:gaim/items/lockseeds#banana_lockseed)バナナロックシード$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "アーマードライダー鎧武",
+			"text": "登場作品:$(li)仮面ライダー鎧武 (2013年TV放送)$(br2)$(l:gaim/devices/sengoku_driver#sengoku_driver_gaim)戦極ドライバー(鎧武)$(/l)を装備することで変身可能。$(br2)このフォームはすべての戦極ドライバー使用者が変身できます。$(br2)ステータス効果:$(li)移動速度上昇$(li)採掘速度上昇$(li)満腹度回復"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "donguri",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:sengoku_driver_gaim\",components:{custom_data:{slot_tex1:\"kamenridercraft:donguri_lockseed\",slot_tex2:\"kamenridercraft:basic_gaim_core\"}},Count:1b},{id:\"kamenridercraft:gaimlegs\",Count:1b},{id:\"kamenridercraft:gaimtroso\",Count:1b},{id:\"kamenridercraft:gaimhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ドングリアームズ",
+			"text": "$(l:gaim/items/lockseeds#donguri_lockseed)ドングリロックシード$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "アーマードライダー鎧武",
+			"text": "登場作品:$(li)劇場版 仮面ライダー鎧武 サッカー大決戦!黄金の果実争奪杯! (2014年劇場公開)$(br2)$(l:gaim/devices/sengoku_driver#sengoku_driver_gaim)戦極ドライバー(鎧武)$(/l)を装備することで変身可能。$(br2)このフォームはすべての戦極ドライバー使用者が変身できます。$(br2)ステータス効果:$(li)耐性$(li)満腹度回復"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "durian",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:sengoku_driver_gaim\",components:{custom_data:{slot_tex1:\"kamenridercraft:durian_lockseed\",slot_tex2:\"kamenridercraft:basic_gaim_core\"}},Count:1b},{id:\"kamenridercraft:gaimlegs\",Count:1b},{id:\"kamenridercraft:gaimtroso\",Count:1b},{id:\"kamenridercraft:gaimhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ドリアンアームズ",
+			"text": "$(l:gaim/items/lockseeds#durian_lockseed)ドリアンロックシード$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "アーマードライダー鎧武",
+			"text": "登場作品:$(li)劇場版 仮面ライダー鎧武 サッカー大決戦!黄金の果実争奪杯! (2014年劇場公開)$(br2)$(l:gaim/devices/sengoku_driver#sengoku_driver_gaim)戦極ドライバー(鎧武)$(/l)を装備することで変身可能。$(br2)このフォームはすべての戦極ドライバー使用者が変身できます。$(br2)ステータス効果:$(li)採掘速度上昇$(li)満腹度回復$(li)攻撃力上昇"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "jimber_lemon",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:sengoku_driver_gaim\",components:{custom_data:{slot_tex1:\"kamenridercraft:jimber_lemon_energy\",slot_tex2:\"kamenridercraft:jimber_gaim_core\"}},Count:1b},{id:\"kamenridercraft:gaimlegs\",Count:1b},{id:\"kamenridercraft:gaimtroso\",Count:1b},{id:\"kamenridercraft:gaimhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ジンバーレモンアームズ",
+			"text": "$(l:gaim/items/energy_lockseeds#lemon_energy_lockseed)レモンエナジーロックシード$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "アーマードライダー鎧武",
+			"text": "登場作品:$(li)仮面ライダー鎧武 (2013年TV放送)$(br2)$(l:gaim/devices/sengoku_driver#sengoku_driver_gaim)戦極ドライバー(鎧武)$(/l)を装備することで変身可能。$(br2)このフォームは$(l:gaim/riders/gaim)鎧武$(/l)、$(l:gaim/riders/ryugen)龍玄$(/l)、$(l:gaim/riders/zangetsu)斬月$(/l)、$(l:gaim/riders/bravo)ブラーボ$(/l)、$(l:gaim/riders/knuckle)ナックル$(/l)が変身できます。$(br2)ステータス効果:$(li)移動速度上昇$(li)採掘速度上昇 II$(li)満腹度回復$(li)攻撃力上昇 II"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "jimber_cherry",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:sengoku_driver_gaim\",components:{custom_data:{slot_tex1:\"kamenridercraft:jimber_cherry_energy\",slot_tex2:\"kamenridercraft:jimber_gaim_core\"}},Count:1b},{id:\"kamenridercraft:gaimlegs\",Count:1b},{id:\"kamenridercraft:gaimtroso\",Count:1b},{id:\"kamenridercraft:gaimhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ジンバーチェリーアームズ",
+			"text": "$(l:gaim/items/energy_lockseeds#cherry_energy_lockseed)チェリーエナジーロックシード$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "アーマードライダー鎧武",
+			"text": "登場作品:$(li)仮面ライダー鎧武 (2013年TV放送)$(br2)$(l:gaim/devices/sengoku_driver#sengoku_driver_gaim)戦極ドライバー(鎧武)$(/l)を装備することで変身可能。$(br2)このフォームは$(l:gaim/riders/gaim)鎧武$(/l)、$(l:gaim/riders/ryugen)龍玄$(/l)、$(l:gaim/riders/zangetsu)斬月$(/l)、$(l:gaim/riders/bravo)ブラーボ$(/l)、$(l:gaim/riders/knuckle)ナックル$(/l)が変身できます。$(br2)ステータス効果:$(li)移動速度上昇$(li)採掘速度上昇 II$(li)満腹度回復$(li)火炎耐性$(li)攻撃力上昇 II"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "jimber_peach",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:sengoku_driver_gaim\",components:{custom_data:{slot_tex1:\"kamenridercraft:jimber_peach_energy\",slot_tex2:\"kamenridercraft:jimber_gaim_core\"}},Count:1b},{id:\"kamenridercraft:gaimlegs\",Count:1b},{id:\"kamenridercraft:gaimtroso\",Count:1b},{id:\"kamenridercraft:gaimhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ジンバーピーチアームズ",
+			"text": "$(l:gaim/items/energy_lockseeds#peach_energy_lockseed)ピーチエナジーロックシード$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "アーマードライダー鎧武",
+			"text": "登場作品:$(li)仮面ライダー鎧武 (2013年TV放送)$(br2)$(l:gaim/devices/sengoku_driver#sengoku_driver_gaim)戦極ドライバー(鎧武)$(/l)を装備することで変身可能。$(br2)このフォームは$(l:gaim/riders/gaim)鎧武$(/l)、$(l:gaim/riders/ryugen)龍玄$(/l)、$(l:gaim/riders/zangetsu)斬月$(/l)、$(l:gaim/riders/bravo)ブラーボ$(/l)、$(l:gaim/riders/knuckle)ナックル$(/l)が変身できます。$(br2)ステータス効果:$(li)移動速度上昇$(li)暗視$(li)採掘速度上昇 II$(li)満腹度回復$(li)攻撃力上昇 II"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "jimber_melon",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:sengoku_driver_gaim\",components:{custom_data:{slot_tex1:\"kamenridercraft:jimber_melon_energy\",slot_tex2:\"kamenridercraft:jimber_gaim_core\"}},Count:1b},{id:\"kamenridercraft:gaimlegs\",Count:1b},{id:\"kamenridercraft:gaimtroso\",Count:1b},{id:\"kamenridercraft:gaimhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ジンバーメロンアームズ",
+			"text": "$(l:gaim/items/energy_lockseeds#melon_energy_lockseed)メロンエナジーロックシード$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "アーマードライダー鎧武",
+			"text": "登場作品:$(li)仮面ライダー鎧武/ガイム 公式完全読本 GAIM WARRING FRUIT COCKTAIL (2014年刊行)$(br2)$(l:gaim/devices/sengoku_driver#sengoku_driver_gaim)戦極ドライバー(鎧武)$(/l)を装備することで変身可能。$(br2)このフォームは$(l:gaim/riders/gaim)鎧武$(/l)、$(l:gaim/riders/ryugen)龍玄$(/l)、$(l:gaim/riders/zangetsu)斬月$(/l)、$(l:gaim/riders/bravo)ブラーボ$(/l)、$(l:gaim/riders/knuckle)ナックル$(/l)が変身できます。$(br2)ステータス効果:$(li)移動速度上昇$(li)耐性$(li)暗視$(li)採掘速度上昇 II$(li)満腹度回復$(li)攻撃力上昇 II"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "black_jimber",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:sengoku_driver_gaim\",components:{custom_data:{slot_tex1:\"kamenridercraft:dark_lemon_energy_lockseed\",slot_tex2:\"kamenridercraft:gaim_yami\"}},Count:1b},{id:\"kamenridercraft:gaimlegs\",Count:1b},{id:\"kamenridercraft:gaimtroso\",Count:1b},{id:\"kamenridercraft:gaimhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ブラックジンバーアームズ",
+			"text": "$(l:gaim/items/lockseeds#dark_orange_lockseed)ブラックオレンジロックシード$(/l)を所持している状態で$(l:gaim/items/energy_lockseeds#dark_lemon_energy_lockseed)ブラックレモンエナジーロックシード$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "アーマードライダー鎧武・闇",
+			"text": "登場作品:$(li)劇場版 仮面ライダー鎧武 サッカー大決戦!黄金の果実争奪杯! (2014年劇場公開)$(br2)$(l:gaim/devices/sengoku_driver#sengoku_driver_gaim)戦極ドライバー(鎧武)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇$(li)採掘速度上昇 II$(li)満腹度回復$(li)攻撃力上昇 II"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "kachidoki",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:sengoku_driver_gaim\",components:{custom_data:{slot_tex1:\"kamenridercraft:kachidoki_lockseed\",slot_tex2:\"kamenridercraft:basic_gaim_core\"}},Count:1b},{id:\"kamenridercraft:gaimlegs\",Count:1b},{id:\"kamenridercraft:gaimtroso\",Count:1b},{id:\"kamenridercraft:gaimhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "カチドキアームズ",
+			"text": "$(l:gaim/items/lockseeds#kachidoki_lockseed)カチドキロックシード$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "アーマードライダー鎧武",
+			"text": "登場作品:$(li)仮面ライダー鎧武 (2013年TV放送)$(br2)$(l:gaim/devices/sengoku_driver#sengoku_driver_gaim)戦極ドライバー(鎧武)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇$(li)耐性 III$(li)満腹度回復$(li)攻撃力上昇 III"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "kiwami",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:sengoku_driver_gaim\",components:{custom_data:{slot_tex1:\"kamenridercraft:kiwami_lockseed\",slot_tex2:\"kamenridercraft:basic_gaim_core\"}},Count:1b},{id:\"kamenridercraft:gaimlegs\",Count:1b},{id:\"kamenridercraft:gaimtroso\",Count:1b},{id:\"kamenridercraft:gaimhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "極アームズ",
+			"text": "$(l:gaim/riders/gaim#kachidoki)カチドキアームズ$(/l)変身後に$(l:gaim/items/lockseeds#kiwami_lockseed)極ロックシード$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "アーマードライダー鎧武",
+			"text": "登場作品:$(li)仮面ライダー鎧武 (2013年TV放送)$(br2)$(l:gaim/devices/sengoku_driver#sengoku_driver_gaim)戦極ドライバー(鎧武)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 IV$(li)耐性 IV$(li)水中呼吸$(li)暗視$(li)再生能力 III$(li)採掘速度上昇 IV$(li)満腹度回復$(li)火炎耐性$(li)攻撃力上昇 III"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "kabi_orange",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:sengoku_driver_gaim\",components:{custom_data:{slot_tex1:\"kamenridercraft:kabi_orange_lockseed\",slot_tex2:\"kamenridercraft:basic_gaim_core\"}},Count:1b},{id:\"kamenridercraft:gaimlegs\",Count:1b},{id:\"kamenridercraft:gaimtroso\",Count:1b},{id:\"kamenridercraft:gaimhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "オレンジアームズ(記憶喪失)",
+			"text": "$(l:gaim/items/lockseeds#kabi_orange_lockseed)黴オレンジロックシード$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "アーマードライダー鎧武",
+			"text": "登場作品:$(li)仮面ライダー鎧武 ファイナルステージ＆番組キャストトークショー (2014年上演)$(br2)$(l:gaim/devices/sengoku_driver#sengoku_driver_gaim)戦極ドライバー(鎧武)$(/l)を装備することで変身可能。$(br2)このフォームはすべての戦極ドライバー使用者が変身できます。$(br2)ステータス効果:$(li)弱体化$(li)採掘速度低下$(li)満腹度回復"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "fresh_orange",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:sengoku_driver_gaim\",components:{custom_data:{slot_tex1:\"kamenridercraft:fresh_orange_lockseed\",slot_tex2:\"kamenridercraft:basic_gaim_core\"}},Count:1b},{id:\"kamenridercraft:gaimlegs\",Count:1b},{id:\"kamenridercraft:gaimtroso\",Count:1b},{id:\"kamenridercraft:gaimhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "フレッシュオレンジアームズ",
+			"text": "$(l:gaim/items/lockseeds#fresh_orange_lockseed)フレッシュオレンジロックシード$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "アーマードライダー鎧武",
+			"text": "登場作品:$(li)仮面ライダー鎧武 フレッシュオレンジアームズ誕生！～君もつかめ！フレッシュの力～ (2014年OV発売)$(br2)$(l:gaim/devices/sengoku_driver#sengoku_driver_gaim)戦極ドライバー(鎧武)$(/l)を装備することで変身可能。$(br2)このフォームはすべての戦極ドライバー使用者が変身できます。$(br2)ステータス効果:$(li)移動速度上昇 II$(li)採掘速度上昇 II$(li)満腹度回復"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "rider_ichigo",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:sengoku_driver_gaim\",components:{custom_data:{slot_tex1:\"kamenridercraft:rider_ichigo_lockseed\",slot_tex2:\"kamenridercraft:basic_gaim_core\"}},Count:1b},{id:\"kamenridercraft:gaimlegs\",Count:1b},{id:\"kamenridercraft:gaimtroso\",Count:1b},{id:\"kamenridercraft:gaimhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "1号アームズ",
+			"text": "$(l:gaim/items/lockseeds#rider_ichigo_lockseed)1号ロックシード$(/l)または$(l:gaim/items/lockseeds#heisei_rider_lockseed)平成十五ライダーロックシード$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "アーマードライダー鎧武",
+			"text": "登場作品:$(li)平成ライダー対昭和ライダー 仮面ライダー大戦 feat.スーパー戦隊 (2014年劇場公開)$(br2)$(l:gaim/devices/sengoku_driver#sengoku_driver_gaim)戦極ドライバー(鎧武)$(/l)を装備することで変身可能。$(br2)このフォームはすべてのアーマードライダーが変身できます。$(br2)ステータス効果:$(li)移動速度上昇 II$(li)満腹度回復$(li)跳躍力上昇 III$(li)攻撃力上昇 II"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "ryuki",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:sengoku_driver_gaim\",components:{custom_data:{slot_tex1:\"kamenridercraft:ryuki_lockseed\",slot_tex2:\"kamenridercraft:basic_gaim_core\"}},Count:1b},{id:\"kamenridercraft:gaimlegs\",Count:1b},{id:\"kamenridercraft:gaimtroso\",Count:1b},{id:\"kamenridercraft:gaimhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "龍騎アームズ",
+			"text": "$(l:gaim/items/lockseeds#ryuki_lockseed)龍騎ロックシード$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "アーマードライダー鎧武",
+			"text": "登場作品:$(li)仮面ライダーバトル ガンバライジング (2013年アーケード初登場)$(br2)$(l:gaim/devices/sengoku_driver#sengoku_driver_gaim)戦極ドライバー(鎧武)$(/l)を装備することで変身可能。$(br2)このフォームはすべてのアーマードライダーが変身できます。$(br2)ステータス効果:$(li)移動速度上昇$(li)採掘速度上昇$(li)満腹度回復$(li)火炎耐性"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "den_o",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:sengoku_driver_gaim\",components:{custom_data:{slot_tex1:\"kamenridercraft:den_o_lockseed\",slot_tex2:\"kamenridercraft:basic_gaim_core\"}},Count:1b},{id:\"kamenridercraft:gaimlegs\",Count:1b},{id:\"kamenridercraft:gaimtroso\",Count:1b},{id:\"kamenridercraft:gaimhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "電王アームズ",
+			"text": "$(l:gaim/items/lockseeds#den_o_lockseed)電王ロックシード$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "アーマードライダー鎧武",
+			"text": "登場作品:$(li)仮面ライダーバトル ガンバライジング (2013年アーケード初登場)$(br2)$(l:gaim/devices/sengoku_driver#sengoku_driver_gaim)戦極ドライバー(鎧武)$(/l)を装備することで変身可能。$(br2)このフォームはすべてのアーマードライダーが変身できます。$(br2)ステータス効果:$(li)採掘速度上昇$(li)満腹度回復$(li)攻撃力上昇 II"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "decade",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:sengoku_driver_gaim\",components:{custom_data:{slot_tex1:\"kamenridercraft:decade_lockseed\",slot_tex2:\"kamenridercraft:basic_gaim_core\"}},Count:1b},{id:\"kamenridercraft:gaimlegs\",Count:1b},{id:\"kamenridercraft:gaimtroso\",Count:1b},{id:\"kamenridercraft:gaimhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ディケイドアームズ",
+			"text": "$(l:gaim/items/lockseeds#decade_lockseed)ディケイドロックシード$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "アーマードライダー鎧武",
+			"text": "登場作品:$(li)仮面ライダーバトル ガンバライジング (2013年アーケード初登場)$(br2)$(l:gaim/devices/sengoku_driver#sengoku_driver_gaim)戦極ドライバー(鎧武)$(/l)を装備することで変身可能。$(br2)このフォームはすべてのアーマードライダーが変身できます。$(br2)ステータス効果:$(li)採掘速度上昇 III$(li)満腹度回復$(li)攻撃力上昇"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "w",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:sengoku_driver_gaim\",components:{custom_data:{slot_tex1:\"kamenridercraft:w_lockseed\",slot_tex2:\"kamenridercraft:basic_gaim_core\"}},Count:1b},{id:\"kamenridercraft:gaimlegs\",Count:1b},{id:\"kamenridercraft:gaimtroso\",Count:1b},{id:\"kamenridercraft:gaimhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "Wアームズ",
+			"text": "$(l:gaim/items/lockseeds#w_lockseed)Wロックシード$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "アーマードライダー鎧武",
+			"text": "登場作品:$(li)仮面ライダーバトル ガンバライジング (2013年アーケード初登場)$(br2)$(l:gaim/devices/sengoku_driver#sengoku_driver_gaim)戦極ドライバー(鎧武)$(/l)を装備することで変身可能。$(br2)このフォームはすべてのアーマードライダーが変身できます。$(br2)ステータス効果:$(li)パンチ$(li)攻撃力上昇 IV (素手状態のみ)$(li)攻撃力上昇 II (武器装備時)$(li)移動速度上昇 II$(li)満腹度回復$(li)跳躍力上昇"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "ooo",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:sengoku_driver_gaim\",components:{custom_data:{slot_tex1:\"kamenridercraft:ooo_lockseed\",slot_tex2:\"kamenridercraft:basic_gaim_core\"}},Count:1b},{id:\"kamenridercraft:gaimlegs\",Count:1b},{id:\"kamenridercraft:gaimtroso\",Count:1b},{id:\"kamenridercraft:gaimhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "オーズアームズ",
+			"text": "$(l:gaim/items/lockseeds#ooo_lockseed)オーズロックシード$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "アーマードライダー鎧武",
+			"text": "登場作品:$(li)仮面ライダーバトル ガンバライジング (2013年アーケード初登場)$(br2)$(l:gaim/devices/sengoku_driver#sengoku_driver_gaim)戦極ドライバー(鎧武)$(/l)を装備することで変身可能。$(br2)このフォームはすべてのアーマードライダーが変身できます。$(br2)ステータス効果:$(li)暗視 II$(li)採掘速度上昇 II$(li)満腹度回復$(li)跳躍力上昇 III"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "fourze",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:sengoku_driver_gaim\",components:{custom_data:{slot_tex1:\"kamenridercraft:fourze_lockseed\",slot_tex2:\"kamenridercraft:basic_gaim_core\"}},Count:1b},{id:\"kamenridercraft:gaimlegs\",Count:1b},{id:\"kamenridercraft:gaimtroso\",Count:1b},{id:\"kamenridercraft:gaimhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "フォーゼアームズ",
+			"text": "$(l:gaim/items/lockseeds#fourze_lockseed)フォーゼロックシード$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "アーマードライダー鎧武",
+			"text": "登場作品:$(li)仮面ライダーバトル ガンバライジング (2013年アーケード初登場)$(br2)$(l:gaim/devices/sengoku_driver#sengoku_driver_gaim)戦極ドライバー(鎧武)$(/l)を装備することで変身可能。$(br2)このフォームはすべてのアーマードライダーが変身できます。$(br2)ステータス効果:$(li)移動速度上昇$(li)満腹度回復$(li)跳躍力上昇 II"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "wizard",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:sengoku_driver_gaim\",components:{custom_data:{slot_tex1:\"kamenridercraft:wizard_lockseed\",slot_tex2:\"kamenridercraft:basic_gaim_core\"}},Count:1b},{id:\"kamenridercraft:gaimlegs\",Count:1b},{id:\"kamenridercraft:gaimtroso\",Count:1b},{id:\"kamenridercraft:gaimhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ウィザードアームズ",
+			"text": "$(l:gaim/items/lockseeds#wizard_lockseed)ウィザードロックシード$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "アーマードライダー鎧武",
+			"text": "登場作品:$(li)仮面ライダー×仮面ライダー 鎧武&ウィザード 天下分け目の戦国MOVIE大合戦 (2013年劇場公開)$(br2)$(l:gaim/devices/sengoku_driver#sengoku_driver_gaim)戦極ドライバー(鎧武)$(/l)を装備することで変身可能。$(br2)このフォームはすべてのアーマードライダーが変身できます。$(br2)ステータス効果:$(li)移動速度上昇$(li)満腹度回復$(li)火炎耐性"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "drive",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:sengoku_driver_gaim\",components:{custom_data:{slot_tex1:\"kamenridercraft:drive_lockseed\",slot_tex2:\"kamenridercraft:basic_gaim_core\"}},Count:1b},{id:\"kamenridercraft:gaimlegs\",Count:1b},{id:\"kamenridercraft:gaimtroso\",Count:1b},{id:\"kamenridercraft:gaimhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ドライブアームズ",
+			"text": "$(l:gaim/items/lockseeds#drive_lockseed)ドライブロックシード$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "アーマードライダー鎧武",
+			"text": "登場作品:$(li)仮面ライダー×仮面ライダー ドライブ&鎧武 MOVIE大戦フルスロットル (2014年劇場公開)$(br2)$(l:gaim/devices/sengoku_driver#sengoku_driver_gaim)戦極ドライバー(鎧武)$(/l)を装備することで変身可能。$(br2)このフォームはすべてのアーマードライダーが変身できます。$(br2)ステータス効果:$(li)移動速度上昇$(li)満腹度回復$(li)跳躍力上昇 II"
+		}
+	]
+}

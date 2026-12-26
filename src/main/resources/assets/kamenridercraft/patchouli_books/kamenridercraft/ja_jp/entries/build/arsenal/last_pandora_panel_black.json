@@ -1,0 +1,19 @@
+{
+	"name": "パンドラパネル(黒)",
+	"icon": "kamenridercraft:last_pandora_panel_black",
+	"category": "kamenridercraft:build/arsenal",
+	"sortnum": 18,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダービルド (2017年TV放送)$(br2)フルボトルを10スタックまで収納できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:last_pandora_panel_black",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:build/mobs/evol)仮面ライダーエボル$(/l)"
+		}
+	]
+}

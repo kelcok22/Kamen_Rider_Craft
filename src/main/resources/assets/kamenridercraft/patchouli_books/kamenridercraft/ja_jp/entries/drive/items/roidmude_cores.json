@@ -1,0 +1,84 @@
+{
+	"name": "ロイミュードコア",
+	"icon": "kamenridercraft:roidmude_core_002",
+	"category": "kamenridercraft:drive/items",
+	"sortnum": 10,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"anchor": "roidmude_core_002",
+			"text": "登場作品:$(li)仮面ライダードライブ (2014年TV放送)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:roidmude_core_002",
+			"text": "ドロップするmob:$(li)$(l:drive/mobs/heart_roidmude)ハートロイミュード$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "roidmude_core_003",
+			"title": "ロイミュードコア003",
+			"text": "登場作品:$(li)仮面ライダードライブ (2014年TV放送)$(br2)$(l:drive/devices/brain_driver)ブレンドライバー$(/l)の作成に使用されます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:roidmude_core_003",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:drive/mobs/brain_roidmude)ブレンロイミュード$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "roidmude_core_009",
+			"title": "ロイミュードコア009",
+			"text": "登場作品:$(li)仮面ライダードライブ (2014年TV放送)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:roidmude_core_009",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:drive/mobs/medic_roidmude)メディックロイミュード$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "protozero_core",
+			"title": "ロイミュードコア000",
+			"text": "登場作品:$(li)仮面ライダードライブ (2014年TV放送)$(br2)$(l:drive/arsenal/break_gunner)ブレイクガンナー$(/l)の作成に使用されます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:protozero_core",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:drive/mobs/mashin_chaser)魔進チェイサー$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "cyberoid_zzz_core",
+			"title": "サイバロイドコアZZZ",
+			"text": "登場作品:$(li)仮面ライダー×仮面ライダー ドライブ&鎧武 MOVIE大戦フルスロットル (2014年劇場公開)$(br2)$(l:drive/arsenal/lupin_gunner)ルパンガンナー$(/l)の作成に使用されます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:cyberoid_zzz_core",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:gaim/mobs/megahex)メガヘクス$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "roidmude_core_108",
+			"title": "ロイミュードコア108",
+			"text": "登場作品:$(li)劇場版 仮面ライダードライブ サプライズ・フューチャー (2015年劇場公開)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:roidmude_core_108",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:drive/mobs/dark_drive)仮面ライダーダークドライブ$(/l)"
+		}
+	]
+}

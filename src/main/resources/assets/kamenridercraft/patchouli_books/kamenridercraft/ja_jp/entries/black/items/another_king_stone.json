@@ -1,0 +1,19 @@
+{
+	"name": "アナザーキングストーン",
+	"icon": "kamenridercraft:another_king_stone",
+	"category": "kamenridercraft:black/items",
+	"sortnum": 5,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)MASKED RIDER BLACK RX EDITION -After 0- (2002年小説刊行)$(br2))$(l:black/devices/shadow_charger)シャドーチャージャー$(/l)装備時に使用すると$(l:black/riders/shadow_moon#another_shadow_moon)創世王アナザーシャドームーン$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:another_king_stone",
+			"title": " ",
+			"text": "サバイバルでの入手は現時点で不可能です。"
+		}
+	]
+}

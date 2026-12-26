@@ -1,0 +1,25 @@
+{
+	"name": "ギーツ装備一式",
+	"icon": "kamenridercraft:geatshead",
+	"category": "kamenridercraft:geats/devices",
+	"sortnum": 0,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "ギーツ系ライダーのベルトと共に装備することで、該当するライダーに変身することができます。$(br2)ドロップするmob:$(li)$(l:geats/mobs/jyamatorider)ジャマトライダー$(/l)$(li)$(l:geats/mobs/gmrider)GMライダー$(/l)$(li)$(l:geats/mobs/glare)仮面ライダーグレア$(/l)$(li)$(l:geats/mobs/gazer)仮面ライダーゲイザー$(/l)$(li)$(l:geats/mobs/glare2)カメンライダーグレア2$(/l)$(li)$(l:geats/mobs/end_rider)ジエンドライダー$(/l)"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:geats/geatshead",
+          "text": "$(li)$(l:geats/mobs/premium_kekera)プレミアムケケラ$(/l)$(li)$(l:geats/mobs/premium_beroba)プレミアムベロバ$(/l)"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:geats/geatstroso"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:geats/geatslegs"
+		}
+	]
+}

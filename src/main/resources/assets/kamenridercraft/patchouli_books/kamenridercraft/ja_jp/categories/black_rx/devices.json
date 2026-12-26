@@ -1,0 +1,7 @@
+{
+	"parent": "kamenridercraft:black_rx/main",
+    "name": "変身ベルト",
+    "description": "仮面ライダーBLACK RXに関連するライダーと擬似ライダーの変身ベルト及び防具一覧です。また、このカテゴリ内のベルト、防具は$(l:misc/items/rider_circuit)ライダーサーキット$(/l)を使い金床で修理することができます。",
+    "icon": "kamenridercraft:sun_riser",
+    "sortnum": 1
+}

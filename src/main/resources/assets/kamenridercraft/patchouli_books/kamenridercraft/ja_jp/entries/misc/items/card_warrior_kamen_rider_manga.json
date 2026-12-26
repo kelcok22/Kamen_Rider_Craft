@@ -1,0 +1,19 @@
+{
+	"name": "『駈斗戦士仮面ライダーズ』漫画",
+	"icon": "kamenridercraft:card_warrior_kamen_rider_manga",
+	"category": "kamenridercraft:misc/items",
+	"sortnum": 8,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "ライドモンスターカードの作成に使用されます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:card_warrior_kamen_rider_manga",
+			"title": " ",
+			"text": "$(l:misc/villagers#librarian)司書$(/l)との交易で入手可能。"
+		}
+	]
+}

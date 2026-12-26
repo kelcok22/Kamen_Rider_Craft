@@ -1,0 +1,21 @@
+{
+	"name": "ライオトルーパーV2",
+	"icon": "kamenridercraft:smartbuckle_v2",
+	"category": "kamenridercraft:faiz/riders",
+	"sortnum": 6,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:smartbuckle_v2\",Count:1b},{id:\"kamenridercraft:faizlegs\",Count:1b},{id:\"kamenridercraft:faiztroso\",Count:1b},{id:\"kamenridercraft:faizhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": " ",
+			"text": ""
+		},
+		{
+			"type": "patchouli:text",
+			"title": "ライオトルーパーV2",
+			"text": "登場作品:$(li)S.I.C. HERO SAGA MASKED RIDER 555 EDITION -ロスト・ワールド- (2005年小説刊行)$(br2)$(l:faiz/devices/smart_buckle#smartbuckle_v2)スマートバックル(V2)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)耐性$(li)暗視$(li)攻撃力上昇 III"
+		}
+	]
+}

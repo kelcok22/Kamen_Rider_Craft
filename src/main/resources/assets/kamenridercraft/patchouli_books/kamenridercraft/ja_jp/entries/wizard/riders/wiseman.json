@@ -1,0 +1,36 @@
+{
+	"name": "仮面ライダーワイズマン",
+	"icon": "kamenridercraft:whitewizardriver",
+	"category": "kamenridercraft:wizard/riders",
+	"sortnum": 2,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"anchor": "wiseman",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:whitewizardriver\",Count:1b},{id:\"kamenridercraft:wizard_legs\",Count:1b},{id:\"kamenridercraft:wizard_troso\",Count:1b},{id:\"kamenridercraft:wizard_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": " ",
+			"text": ""
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーワイズマン",
+			"text": "登場作品:$(li)仮面ライダーウィザード (2012年TV放送)$(br2)$(l:wizard/devices/wise_driver#whitewizardriver)ワイズドライバー$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 IV$(li)火炎耐性$(li)攻撃力上昇 V$(li)採掘速度上昇 II$(li)耐性 IV"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "koyomi",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:whitewizardriver_f\",Count:1b},{id:\"kamenridercraft:wizard_legs\",Count:1b},{id:\"kamenridercraft:wizard_troso\",Count:1b},{id:\"kamenridercraft:wizard_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": " ",
+			"text": ""
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーワイズマン",
+			"text": "登場作品:$(li)仮面ライダー×仮面ライダー 鎧武&ウィザード 天下分け目の戦国MOVIE大合戦 (2013年劇場公開)$(br2)$(l:wizard/devices/wise_driver#whitewizardriver_f)ワイズドライバー(コヨミ)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 IV$(li)火炎耐性$(li)攻撃力上昇 V$(li)採掘速度上昇 II$(li)耐性 IV"
+		}
+	]
+}

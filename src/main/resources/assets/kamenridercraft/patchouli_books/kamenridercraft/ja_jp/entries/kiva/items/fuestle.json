@@ -1,0 +1,19 @@
+{
+	"name": "フエッスル(白)",
+	"icon": "kamenridercraft:fuestle",
+	"category": "kamenridercraft:kiva/items",
+	"sortnum": 0,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダーキバ (2008年TV放送)$(br2)キバに関連するほとんどの武器と装備の作成、修理に使われます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:fuestle",
+			"title": " ",
+			"text": "$(l:kiva/structures/shoodoran)シュードラン$(/l)または$(l:kiva/structures/castle_doran)キャッスルドラン$(/l)内部にて入手可能。$(br2)ドロップするmob、ブロック:$(li)$(l:kiva/mobs/arc)仮面ライダーアーク$(/l)$(li)$(l:misc/blocks/stone_kiva)フエッスル鉱石$(/l)$(li)$(l:misc/blocks/deepslate_stone_kiva)深層フエッスル鉱石$(/l)"
+		}
+	]
+}

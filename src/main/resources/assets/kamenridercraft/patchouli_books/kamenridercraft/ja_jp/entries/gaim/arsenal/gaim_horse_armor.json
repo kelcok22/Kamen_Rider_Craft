@@ -1,0 +1,19 @@
+{
+	"name": "鎧武馬鎧",
+	"icon": "kamenridercraft:gaim_horse_armor",
+	"category": "kamenridercraft:gaim/arsenal",
+	"sortnum": 46,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダー鎧武 (2013年TV放送)$(br2)馬に装備させることができます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:gaim_horse_armor",
+			"title": " ",
+			"text": "$(l:gaim/structures/rosyuo_helheim_city)ロシュオの廃都市$(/l)、$(l:gaim/structures/redyue_helheim_city)レデュエの遺跡$(/l)、$(l:gaim/structures/demushu_helheim_city)デェムシュの洞窟$(/l)周辺、及び内部に生成される怪しげな砂利から入手できます。"
+		}
+	]
+}

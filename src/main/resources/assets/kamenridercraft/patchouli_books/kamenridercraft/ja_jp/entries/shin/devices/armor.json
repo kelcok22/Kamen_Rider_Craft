@@ -1,0 +1,24 @@
+{
+	"name": "真装備一式",
+	"icon": "kamenridercraft:shinhead",
+	"category": "kamenridercraft:shin/devices",
+	"sortnum": 0,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "$(l:shin/devices/grasshopper_dna)バッタDNA$(/l)と共に装備すると$(l:shin/riders/shin)仮面ライダー真$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:shin/shinhead"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:shin/shintroso"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:shin/shinlegs"
+		}
+	]
+}

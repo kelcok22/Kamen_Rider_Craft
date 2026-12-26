@@ -1,0 +1,40 @@
+{
+	"name": "タイフーン(シン・仮面ライダー)",
+	"icon": "kamenridercraft:shin_typhoon_ichigo",
+	"category": "kamenridercraft:shin_kamen_rider/devices",
+	"sortnum": 1,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"anchor": "shin_typhoon_ichigo",
+			"text": "登場作品:$(li)シン・仮面ライダー (2023年劇場公開)$(br2)$(l:shin_kamen_rider/devices/armor)シン・仮面ライダー装備一式$(/l)と共に装備すると$(l:shin_kamen_rider/riders/no_1)仮面ライダー第1号$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:shin_kamen_rider/shin_typhoon_ichigo"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "shin_typhoon_nigo",
+			"title": "タイフーン(第2号)",
+			"text": "登場作品:$(li)シン・仮面ライダー (2023年劇場公開)$(br2)$(l:shin_kamen_rider/devices/armor)シン・仮面ライダー装備一式$(/l)と共に装備すると$(l:shin_kamen_rider/riders/no_2)仮面ライダー第2号$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:shin_kamen_rider/shin_typhoon_nigo"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "shin_typhoon_2_1",
+			"title": "タイフーン(第2+1号)",
+			"text": "登場作品:$(li)シン・仮面ライダー (2023年劇場公開)$(br2)$(l:shin_kamen_rider/devices/armor)シン・仮面ライダー装備一式$(/l)と共に装備すると$(l:shin_kamen_rider/riders/no_2_plus_1)仮面ライダー第2+1号$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:shin_kamen_rider/shin_typhoon_2_1"
+		}
+	]
+}

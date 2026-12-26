@@ -1,0 +1,21 @@
+{
+	"name": "仮面ライダーサイクロン",
+	"icon": "kamenridercraft:cyclone_t2_memory",
+	"category": "kamenridercraft:w/riders",
+	"sortnum": 3,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:lostdriver_cyclone\",Count:1b},{id:\"kamenridercraft:wlegs\",Count:1b},{id:\"kamenridercraft:wtroso\",Count:1b},{id:\"kamenridercraft:whead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": " ",
+			"text": ""
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーサイクロン",
+			"text": "登場作品:$(li)小説 仮面ライダーW 〜Zを継ぐ者〜 (2012年小説刊行)$(br2)$(l:w/devices/lostdriver#lostdriver_cyclone)ロストドライバー(サイクロン)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)パンチ$(li)移動速度上昇 II$(li)跳躍力上昇 V$(li)攻撃力上昇 IV (素手状態のみ)$(li)攻撃力上昇 II (武器装備時)"
+		}
+	]
+}

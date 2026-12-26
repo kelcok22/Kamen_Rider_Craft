@@ -1,0 +1,21 @@
+{
+	"name": "仮面ライダーG4-X",
+	"icon": "kamenridercraft:g4x",
+	"category": "kamenridercraft:agito/riders",
+	"sortnum": 7,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:g4_x_belt\",Count:1b},{id:\"kamenridercraft:agitolegs\",Count:1b},{id:\"kamenridercraft:agitotroso\",Count:1b},{id:\"kamenridercraft:agitohead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": " ",
+			"text": ""
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーG4-X",
+			"text": "登場作品:$(li)S.I.C. HERO SAGA MASKED RIDER AGITΩ EDITION -PROJECT G1- (2007年小説刊行)$(br2)$(l:agito/devices/g_buckle#g4_x_belt)Gバックル(G4-X)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇$(li)耐性 III$(li)攻撃力上昇 II"
+		}
+	]
+}

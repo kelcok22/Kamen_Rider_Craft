@@ -1,0 +1,16 @@
+{
+	"name": "ゼッツドライバー",
+	"icon": "kamenridercraft:zeztz_driver",
+	"category": "kamenridercraft:zeztz/devices",
+	"sortnum": 1,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダーゼッツ (2025年TV放送)$(br2)$(l:zeztz/devices/armor)ゼッツ装備一式$(/l)と共に装備すると$(l:zeztz/riders/zeztz)仮面ライダーゼッツ$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:zeztz/zeztz_driver"
+		}
+	]
+}

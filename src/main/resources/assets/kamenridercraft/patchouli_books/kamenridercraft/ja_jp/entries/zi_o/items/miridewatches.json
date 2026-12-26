@@ -1,0 +1,71 @@
+{
+	"name": "ミライドウォッチ",
+	"icon": "kamenridercraft:woz_miridewatch",
+	"category": "kamenridercraft:zi_o/items",
+	"sortnum": 2,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"anchor": "woz_miridewatch",
+			"text": "登場作品:$(li)仮面ライダージオウ (2018年TV放送)$(br2)$(l:zi_o/devices/beyondriver)ビヨンドライバー$(/l)の作成に使用されます。$(br2)$(l:zi_o/devices/beyondriver)ビヨンドライバー$(/l)装備時に使用すると$(l:zi_o/riders/woz#woz)基本フォーム$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:woz_miridewatch",
+			"text": "ドロップするmob:$(li)$(l:zi_o/mobs/woz)仮面ライダーウォズ(白ウォズ)$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "shinobi_miridewatch",
+			"title": "シノビミライドウォッチ",
+			"text": "登場作品:$(li)仮面ライダージオウ (2018年TV放送)$(br2)$(l:zi_o/devices/beyondriver)ビヨンドライバー$(/l)装備時に使用すると$(l:zi_o/riders/woz#shinobi)フューチャーリングシノビ$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:shinobi_miridewatch",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:zi_o/mobs/woz)仮面ライダーウォズ(白ウォズ)$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "quiz_miridewatch",
+			"title": "クイズミライドウォッチ",
+			"text": "登場作品:$(li)仮面ライダージオウ (2018年TV放送)$(br2)$(l:zi_o/devices/beyondriver)ビヨンドライバー$(/l)装備時に使用すると$(l:zi_o/riders/woz#quiz)フューチャーリングクイズ$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:quiz_miridewatch",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:zi_o/mobs/woz)仮面ライダーウォズ(白ウォズ)$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "kikai_miridewatch",
+			"title": "キカイミライドウォッチ",
+			"text": "登場作品:$(li)仮面ライダージオウ (2018年TV放送)$(br2)$(l:zi_o/devices/beyondriver)ビヨンドライバー$(/l)装備時に使用すると$(l:zi_o/riders/woz#kikai)フューチャーリングキカイ$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:kikai_miridewatch",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:zi_o/mobs/woz)仮面ライダーウォズ(白ウォズ)$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "ginga_miridewatch",
+			"title": "ギンガミライドウォッチ",
+			"text": "登場作品:$(li)仮面ライダージオウ (2018年TV放送)$(br2)$(l:zi_o/devices/beyondriver)ビヨンドライバー$(/l)装備時に使用すると$(l:zi_o/riders/woz#gingafinaly)ギンガファイナリー$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:ginga_miridewatch",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:zi_o/mobs/ginga)仮面ライダーギンガ$(/l)"
+		}
+	]
+}

@@ -1,0 +1,115 @@
+{
+	"name": "都会エリアの構造物",
+	"icon": "kamenridercraft:woz_time_majin_ridewatch",
+	"category": "kamenridercraft:misc/city",
+	"sortnum": 1,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "都会エリアは、高層の建物やレクリエーション施設で構成されています。一部の建物には、Modで追加される食べ物やバニラの食べ物が陳列されています。$(br2)この項目では、ライダーシリーズに登場する建物について詳しく解説しています。"
+		},
+		{
+			"type": "patchouli:image",
+			"border": true,
+			"images": [
+              "kamenridercraft:patchouli_books/kamenridercraft/images/cornerhotel.png",
+              "kamenridercraft:patchouli_books/kamenridercraft/images/cornerpark1.png",
+              "kamenridercraft:patchouli_books/kamenridercraft/images/cornershop.png",
+              "kamenridercraft:patchouli_books/kamenridercraft/images/cornershop2.png",
+              "kamenridercraft:patchouli_books/kamenridercraft/images/cornerstore711.png",
+              "kamenridercraft:patchouli_books/kamenridercraft/images/corner_construction.png",
+              "kamenridercraft:patchouli_books/kamenridercraft/images/cornerhelheim.png",
+              "kamenridercraft:patchouli_books/kamenridercraft/images/park1.png",
+              "kamenridercraft:patchouli_books/kamenridercraft/images/rainbow_tower.png",
+              "kamenridercraft:patchouli_books/kamenridercraft/images/shop.png",
+              "kamenridercraft:patchouli_books/kamenridercraft/images/shop2.png",
+              "kamenridercraft:patchouli_books/kamenridercraft/images/tower1.png",
+              "kamenridercraft:patchouli_books/kamenridercraft/images/tower2.png",
+              "kamenridercraft:patchouli_books/kamenridercraft/images/gachapon.png"
+			],
+			"title": " "
+		},
+      {
+        "type": "patchouli:text",
+        "anchor": "kikuchi_cleaners",
+        "title": "西洋洗濯舗菊池",
+        "text": "登場作品:$(li)仮面ライダー555 (2003年TV放送)$(br2)入手アイテム:$(li)2-6 革 (60% x2) (3つあるラージチェストから入手)$(li)1 革の帽子、革の上着、革のズボン、革のブーツ (10% x2) (3つあるラージチェストから入手)$(br)$(li)1-2 $(l:misc/items/foods#transform_one_shot)変身一発$(/l) (60% x2) (3つあるラージチェストから入手)$(li)1 $(l:faiz/items/mission_memories#faiz_mission_memory_toy)ファイズミッションメモリー(玩具版)$(/l) or $(l:faiz/items/mission_memories#kaixa_mission_memory_toy)カイザミッションメモリー(玩具版)$(/l) (20% x2) (3つあるラージチェストから入手)"
+      },
+      {
+        "type": "patchouli:image",
+        "border": true,
+        "images": [
+          "kamenridercraft:patchouli_books/kamenridercraft/images/kikuchi_cleaners.png",
+          "kamenridercraft:patchouli_books/kamenridercraft/images/kikuchi_cleaners_2.png",
+          "kamenridercraft:patchouli_books/kamenridercraft/images/kikuchi_cleaners_3.png"
+        ],
+        "title": " ",
+        "text": "$(li)1 $(l:misc/items/music_discs#justifaiz_music_disc)『Justiφ's』レコード$(/l) (2階の寝室にあるチェストから入手)"
+      },
+		{
+			"type": "patchouli:text",
+			"anchor": "narumi_detective_office",
+			"title": "鳴海探偵事務所",
+			"text": "登場作品:$(li)仮面ライダーW (2009年TV放送)$(br2)入手アイテム:$(li)6 $(l:w/items/unrefined_memory_g)未精製メモリ（金）$(/l)、5 $(l:w/items/unrefined_memory_s)未精製メモリ（銀）$(/l)、1 $(l:misc/items/music_discs#w_b_x_w_boiled_xtreme_music_disc)『W-B-X ~W-Boiled Extreme~』レコード$(/l) (地下のバンカー内にある樽から入手)"
+		},
+		{
+			"type": "patchouli:image",
+			"border": true,
+			"images": [
+			  "kamenridercraft:patchouli_books/kamenridercraft/images/narumi_detective_office.png",
+			  "kamenridercraft:patchouli_books/kamenridercraft/images/narumi_detective_office_2.png",
+              "kamenridercraft:patchouli_books/kamenridercraft/images/narumi_detective_office_3.png",
+              "kamenridercraft:patchouli_books/kamenridercraft/images/narumi_detective_office_4.png",
+              "kamenridercraft:patchouli_books/kamenridercraft/images/narumi_detective_office_5.png"
+			],
+			"title": " "
+		},
+      {
+        "type": "patchouli:text",
+        "anchor": "omokagedo",
+        "title": "面影堂",
+        "text": "登場作品:$(li)仮面ライダーウィザード (2012年TV放送)$(br2)入手アイテム:$(li)4 鉄インゴット、12 鉄塊、4 $(l:wizard/items/magic_stones#wizardgem)オレンジの魔宝石$(/l)、1 $(l:wizard/items/wizard_gem_crafting_chisel)魔宝石彫刻刀$(/l) (チェストから入手)"
+      },
+      {
+        "type": "patchouli:image",
+        "border": true,
+        "images": [
+          "kamenridercraft:patchouli_books/kamenridercraft/images/omokagedo.png",
+          "kamenridercraft:patchouli_books/kamenridercraft/images/omokagedo_2.png",
+          "kamenridercraft:patchouli_books/kamenridercraft/images/omokagedo_3.png"
+        ],
+        "title": " "
+      },
+      {
+        "type": "patchouli:text",
+        "anchor": "donut_shop_hungry",
+        "title": "ど～なつ屋 はんぐり～",
+        "text": "登場作品:$(li)仮面ライダーウィザード (2012年TV放送)$(br2)入手アイテム:$(li)12 $(l:misc/items/foods#donut)ドーナツ$(/l), 2 $(l:misc/items/foods#vienna_coffee)ウイーンコーヒー$(/l)、1 $(l:misc/items/foods#mayo)マヨネーズ$(/l) (チェストから入手)$(li)2 $(l:misc/items/foods#donut)ドーナツ$(/l)、1 $(l:misc/items/foods#vienna_coffee)ウイーンコーヒー$(/l) (店の展示から入手)"
+      },
+      {
+        "type": "patchouli:image",
+        "border": true,
+        "images": [
+          "kamenridercraft:patchouli_books/kamenridercraft/images/donut_shop_hungry.png"
+        ],
+        "title": " "
+      },
+      {
+        "type": "patchouli:text",
+        "anchor": "nascita",
+        "title": "カフェ Nascita",
+        "text": "登場作品:$(li)仮面ライダービルド (2017年TV放送)$(br2)入手アイテム:$(li)4 $(l:misc/items/foods#coffee)コーヒー$(/l) (店の展示から入手)$(li)5 $(l:build/items/full_bottle)エンプティボトル$(/l)、5 $(l:build/items/smash_bottle)スマッシュボトル$(/l) (戦兎の研究室にある樽から入手)$(li)1 $(l:misc/items/music_discs#be_the_one_music_disc)『Be The One』レコード$(/l) (隠し階段の下にある樽から入手)"
+      },
+      {
+        "type": "patchouli:image",
+        "border": true,
+        "images": [
+          "kamenridercraft:patchouli_books/kamenridercraft/images/nascita.png",
+          "kamenridercraft:patchouli_books/kamenridercraft/images/nascita_2.png",
+          "kamenridercraft:patchouli_books/kamenridercraft/images/nascita_3.png",
+          "kamenridercraft:patchouli_books/kamenridercraft/images/nascita_4.png"
+        ],
+        "title": " "
+      }
+	]
+}

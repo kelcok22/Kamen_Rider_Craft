@@ -1,0 +1,36 @@
+{
+	"name": "仮面ライダーライア",
+	"icon": "kamenridercraft:evildiver_advent",
+	"category": "kamenridercraft:ryuki/riders",
+	"sortnum": 4,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"anchor": "raia",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:v_buckle_raia\",components:{custom_data:{slot_tex1:\"kamenridercraft:evildiver_advent\"}},Count:1b},{id:\"kamenridercraft:ryukilegs\",Count:1b},{id:\"kamenridercraft:ryukitroso\",Count:1b},{id:\"kamenridercraft:ryukihead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": " ",
+			"text": "$(l:ryuki/items/contract_advent_cards#evildiver_advent)アドベント(ライア)$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーライア",
+			"text": "登場作品:$(li)仮面ライダー龍騎 (2002年TV放送)$(br2)$(l:ryuki/devices/v_buckle#v_buckle_raia)Vバックル(ライア)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 III$(li)採掘速度上昇 II$(li)攻撃力上昇 II"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "survive",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:v_buckle_raia\",components:{custom_data:{slot_tex1:\"kamenridercraft:survive_shippu_raia\"}},Count:1b},{id:\"kamenridercraft:ryukilegs\",Count:1b},{id:\"kamenridercraft:ryukitroso\",Count:1b},{id:\"kamenridercraft:ryukihead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ライアサバイブ",
+			"text": "$(l:ryuki/items/survive_cards#survive_shippu)サバイブカード(疾風)$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーライア",
+			"text": "登場作品:$(li)宇宙船 Vol.104 (2003年刊行)$(br2)$(l:ryuki/devices/v_buckle#v_buckle_raia)Vバックル(ライア)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 III$(li)耐性 III$(li)暗視$(li)採掘速度上昇$(li)攻撃力上昇 VI"
+		}
+	]
+}

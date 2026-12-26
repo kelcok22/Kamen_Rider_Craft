@@ -1,0 +1,17 @@
+{
+	"name": "仮面ライダーワイズマン",
+	"icon": "kamenridercraft:wizard_logo",
+	"category": "kamenridercraft:wizard/mobs",
+	"sortnum": 7,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"entity": "kamenridercraft:wiseman",
+			"text": "登場作品:$(li)仮面ライダーウィザード (2012年TV放送)$(br)体力: 45"
+		},
+		{
+			"type": "patchouli:text",
+			"text": "$(l:misc/blocks/boss_blocks#wiseman_boss_block)仮面ライダーワイズマンボスブロック$(/l)を破壊することで召喚可能。$(br2)ドロップ品$(li)4-10 $(l:wizard/items/magic_stones#wizardgem)オレンジの魔法石$(/l)$(li)2-5 $(l:wizard/items/magic_stones#wizardgem_violet)紫の魔法石$(/l)$(li)1-3 $(l:wizard/items/magic_stones#wizardgem_cyan)青緑の魔法石$(/l)$(li)1 $(l:wizard/items/philosophers_stone)賢者の石$(/l)$(li)1 $(l:wizard/items/wizard_rings#wiseman_ring)ワイズマンウィザードリング$(/l) (50%)$(li)1 $(l:wizard/items/wizard_rings#driver_on_ring_white_wizard)ドライバーオンウィザードリング(ワイズマン)$(/l) (50%)"
+		}
+	]
+}

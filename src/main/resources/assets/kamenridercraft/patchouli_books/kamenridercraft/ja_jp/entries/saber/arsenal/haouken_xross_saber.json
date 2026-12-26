@@ -1,0 +1,19 @@
+{
+	"name": "刃王剣十聖刃",
+	"icon": "kamenridercraft:haouken_xross_saber",
+	"category": "kamenridercraft:saber/arsenal",
+	"sortnum": 17,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダーセイバー (2020年TV放送)$(br2)$(l:saber/riders/saber#xross_saber)クロスセイバー$(/l)の使用する武器として登場しました。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:haouken_xross_saber",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:saber/mobs/falchion)仮面ライダーファルシオン$(/l)"
+		}
+	]
+}

@@ -1,0 +1,106 @@
+{
+	"name": "仮面ライダー1号",
+	"icon": "kamenridercraft:typhoon_core",
+	"category": "kamenridercraft:ichigo/riders",
+	"sortnum": 0,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"anchor": "new_ichigo",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:typhoon_ichigo\",components:{custom_data:{slot_tex1:\"kamenridercraft:typhoon_core\"}},Count:1b},{id:\"kamenridercraft:ichigolegs\",Count:1b},{id:\"kamenridercraft:ichigotroso\",Count:1b},{id:\"kamenridercraft:ichigohead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "新1号",
+			"text": "$(l:ichigo/items/typhoon_cores#typhoon_core)タイフーンコア$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダー1号",
+			"text": "登場作品:$(li)仮面ライダー (1971年TV放送)$(br2)$(l:ichigo/devices/typhoon#typhoon_ichigo)タイフーン$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 II$(li)跳躍力上昇 III$(li)攻撃力上昇 II"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "original_ichigo",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:typhoon_ichigo\",components:{custom_data:{slot_tex1:\"kamenridercraft:original_typhoon_core\"}},Count:1b},{id:\"kamenridercraft:ichigolegs\",Count:1b},{id:\"kamenridercraft:ichigotroso\",Count:1b},{id:\"kamenridercraft:ichigohead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "旧1号",
+			"text": "$(l:ichigo/items/typhoon_cores#original_typhoon_core)タイフーンコア(旧1号)$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダー1号",
+			"text": "登場作品:$(li)仮面ライダー (1971年TV放送)$(br2)$(l:ichigo/devices/typhoon#typhoon_ichigo)タイフーン$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 II$(li)跳躍力上昇 III$(li)攻撃力上昇 II"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "sakurajima_ichigo",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:typhoon_ichigo\",components:{custom_data:{slot_tex1:\"kamenridercraft:sakurajima_typhoon_core\"}},Count:1b},{id:\"kamenridercraft:ichigolegs\",Count:1b},{id:\"kamenridercraft:ichigotroso\",Count:1b},{id:\"kamenridercraft:ichigohead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "桜島1号",
+			"text": "$(l:ichigo/items/typhoon_cores#sakurajima_typhoon_core)タイフーンコア(桜島)$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダー1号",
+			"text": "登場作品:$(li)仮面ライダー (1971年TV放送)$(br2)$(l:ichigo/devices/typhoon#typhoon_ichigo)タイフーン$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 II$(li)跳躍力上昇 III$(li)攻撃力上昇 II"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "power_up_ichigo",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:typhoon_ichigo\",components:{custom_data:{slot_tex1:\"kamenridercraft:new_typhoon_core\"}},Count:1b},{id:\"kamenridercraft:ichigolegs\",Count:1b},{id:\"kamenridercraft:ichigotroso\",Count:1b},{id:\"kamenridercraft:ichigohead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ネオ1号",
+			"text": "$(l:ichigo/items/typhoon_cores#new_typhoon_core)パワーアップタイフーンコア$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダー1号",
+			"text": "登場作品:$(li)仮面ライダー1号 (2016年劇場公開)$(br2)$(l:ichigo/devices/typhoon#typhoon_ichigo)タイフーン$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 II$(li)跳躍力上昇 III$(li)攻撃力上昇 II"
+		},
+      {
+        "type": "patchouli:entity",
+        "anchor": "manga_ichigo",
+        "entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:typhoon_ichigo\",components:{custom_data:{slot_tex1:\"kamenridercraft:ichigo_manga\"}},Count:1b},{id:\"kamenridercraft:ichigolegs\",Count:1b},{id:\"kamenridercraft:ichigotroso\",Count:1b},{id:\"kamenridercraft:ichigohead\",Count:1b}]}",
+        "scale": -1,
+        "offset": 0.1,
+        "name": "基本フォーム(漫画)",
+        "text": "$(l:ichigo/items/ichigo_manga)『仮面ライダー』漫画$(/l)を使用することで変身可能。"
+      },
+      {
+        "type": "patchouli:text",
+        "title": "仮面ライダー1号",
+        "text": "登場作品:$(li)仮面ライダー (1971年漫画連載)$(br2)$(l:ichigo/devices/typhoon#typhoon_ichigo)タイフーン$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 II$(li)跳躍力上昇 III$(li)攻撃力上昇 II$(li)フラット"
+      },
+		{
+			"type": "patchouli:entity",
+			"anchor": "super_mode",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:typhoon_ichigo\",components:{custom_data:{slot_tex1:\"kamenridercraft:cyclonehopper\"}},Count:1b},{id:\"kamenridercraft:ichigolegs\",Count:1b},{id:\"kamenridercraft:ichigotroso\",Count:1b},{id:\"kamenridercraft:ichigohead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "スーパーモード",
+			"text": "$(l:misc/items/ride_monster_cards#cyclonehopper)サイクロンホッパーライドモンスターカード$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダー1号",
+			"text": "登場作品:$(li)駈斗戦士 仮面ライダーズ (2009年漫画連載、玩具収録)$(br2)$(l:ichigo/devices/typhoon#typhoon_ichigo)タイフーン$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)飛行 II$(li)パンチ V (素手状態のみ)$(li)移動速度上昇 IV$(li)耐性 IV$(li)跳躍力上昇 V$(li)攻撃力上昇 VIII (素手状態のみ)$(li)攻撃力上昇 IV (武器装備時)"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "blue_metallic_color",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:typhoon_ichigo\",components:{custom_data:{slot_tex1:\"kamenridercraft:typhoon_core_artist\"}},Count:1b},{id:\"kamenridercraft:ichigolegs\",Count:1b},{id:\"kamenridercraft:ichigotroso\",Count:1b},{id:\"kamenridercraft:ichigohead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "基本フォーム(S.I.C.アーティストシリーズ)",
+			"text": "$(l:misc/items/kuuga_amazing_mighty_artist)S.I.C.ヒーローサーガ$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダー1号",
+			"text": "登場作品:$(li)S.I.C.シリーズ 匠魂VOL.2 (2003年玩具収録)$(br2)$(l:ichigo/devices/typhoon#typhoon_ichigo)タイフーン$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 II$(li)跳躍力上昇 III$(li)攻撃力上昇 II"
+		}
+	]
+}

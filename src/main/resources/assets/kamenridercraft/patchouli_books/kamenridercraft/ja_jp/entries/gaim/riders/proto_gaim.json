@@ -1,0 +1,21 @@
+{
+	"name": "アーマードライダープロト鎧武",
+	"icon": "kamenridercraft:sengoku_driver_proto_gaim",
+	"category": "kamenridercraft:gaim/riders",
+	"sortnum": 20,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:sengoku_driver_proto_gaim\",components:{custom_data:{slot_tex1:\"kamenridercraft:proto_orange_lockseed\",slot_tex2:\"kamenridercraft:basic_proto_gaim_core\"}},Count:1b},{id:\"kamenridercraft:gaimlegs\",Count:1b},{id:\"kamenridercraft:gaimtroso\",Count:1b},{id:\"kamenridercraft:gaimhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "オレンジアームズ",
+			"text": "$(l:gaim/items/lockseeds#proto_orange_lockseed)プロトオレンジロックシード$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "アーマードライダープロト鎧武",
+			"text": "登場作品:$(li)『仮面ライダー斬月』 -鎧武外伝- (2019年上演)$(br2)$(l:gaim/devices/sengoku_driver#sengoku_driver_proto_gaim)戦極ドライバー(プロト鎧武)$(/l)を装備することで変身可能。$(br2)このフォームはすべての戦極ドライバー使用者が変身できます。$(br2)ステータス効果:$(li)移動速度上昇$(li)採掘速度上昇$(li)満腹度回復"
+		}
+	]
+}

@@ -1,0 +1,16 @@
+{
+	"name": "Xレイジングソード",
+	"icon": "kamenridercraft:x_raising_sword",
+	"category": "kamenridercraft:geats/arsenal",
+	"sortnum": 11,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)映画 仮面ライダーギーツ 4人のエースと黒狐 (2023年劇場公開)$(br2)$(l:geats/riders/xgeats)仮面ライダーXギーツ$(/l)の使用する武器として登場しました。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:geats/x_raising_sword"
+		}
+	]
+}

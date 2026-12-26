@@ -1,0 +1,536 @@
+{
+	"name": "ライダーコアID",
+	"icon": "kamenridercraft:geats_rider_core_id",
+	"category": "kamenridercraft:geats/items",
+	"sortnum": 4,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"anchor": "geats_rider_core_id",
+			"text": "登場作品:$(li)仮面ライダーギーツ (2022年TV放送)$(br2)$(l:geats/devices/desire_driver#desire_driver_geats)デザイアドライバー(ギーツ)$(/l)の作成に使用されます。$(br2)$(l:geats/riders/geats)仮面ライダーギーツ$(/l)変身時に使用するとエントリーフォームに戻ります。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:geats_rider_core_id",
+			"text": "$(l:geats/items/bikkuri_mission_box)ビックリミッションボックス001$(/l)を開封することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "geats_oneness_rider_core_id",
+			"title": "仮面ライダーギーツワンネスコアID",
+			"text": "登場作品:$(li)映画 仮面ライダーギーツ 4人のエースと黒狐 (2023年劇場公開)$(br2)所持していると$(l:geats/devices/desire_driver#desire_driver_geats)デザイアドライバー(ギーツ)$(/l)装備時に$(l:geats/riders/geats#oneness)ギーツワンネス$(/l)に変身できるようになります。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:geats/geats_oneness_rider_core_id"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "tycoon_rider_core_id",
+			"title": "仮面ライダータイクーンコアID",
+			"text": "登場作品:$(li)仮面ライダーギーツ (2022年TV放送)$(br2)$(l:geats/devices/desire_driver#desire_driver_tycoon)デザイアドライバー(タイクーン)$(/l)の作成に使用されます。$(br2)$(l:geats/riders/tycoon)仮面ライダータイクーン$(/l)変身時に使用するとエントリーフォームに戻ります。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:tycoon_rider_core_id",
+			"title": " ",
+			"text": "$(l:geats/items/bikkuri_mission_box)ビックリミッションボックス001$(/l)を開封することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "na_go_rider_core_id",
+			"title": "仮面ライダーナーゴコアID",
+			"text": "登場作品:$(li)仮面ライダーギーツ (2022年TV放送)$(br2)$(l:geats/devices/desire_driver#desire_driver_na_go)デザイアドライバー(ナーゴ)$(/l)の作成に使用されます。$(br2)$(l:geats/riders/na_go)仮面ライダーナーゴ$(/l)変身時に使用するとエントリーフォームに戻ります。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:na_go_rider_core_id",
+			"title": " ",
+			"text": "$(l:geats/items/bikkuri_mission_box)ビックリミッションボックス001$(/l)を開封することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "buffa_rider_core_id",
+			"title": "仮面ライダーバッファコアID",
+			"text": "登場作品:$(li)仮面ライダーギーツ (2022年TV放送)$(br2)$(l:geats/devices/desire_driver#desire_driver_buffa)デザイアドライバー(バッファ)$(/l)の作成に使用されます。$(br2)$(l:geats/riders/buffa)仮面ライダーバッファ$(/l)変身時に使用するとエントリーフォームに戻ります。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:buffa_rider_core_id",
+			"title": " ",
+			"text": "$(l:geats/items/bikkuri_mission_box)ビックリミッションボックス001$(/l)を開封することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "buffa_rider_core_id_cracked",
+			"title": "仮面ライダーバッファコアID (ひび割れ)",
+			"text": "登場作品:$(li)仮面ライダーギーツ (2022年TV放送)$(br2)$(l:geats/riders/buffa)仮面ライダーバッファ$(/l)装備時に使用するとエントリーフォームに戻り、$(l:geats/riders/buffa#jyamato)ジャマトフォーム$(/l)に変身できるようになります。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:buffa_rider_core_id_cracked",
+			"title": " ",
+			"text": "$(l:geats/structures/jamar_garden)ジャマーガーデン$(/l)内部にて入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "punkjack_rider_core_id",
+			"title": "仮面ライダーパンクジャックコアID",
+			"text": "登場作品:$(li)仮面ライダーギーツ (2022年TV放送)$(br2)$(l:geats/devices/desire_driver#desire_driver_punkjack)デザイアドライバー(パンクジャック)$(/l)の作成に使用されます。$(br2)$(l:geats/riders/punkjack)仮面ライダーパンクジャック$(/l)変身時に使用するとエントリーフォームに戻ります。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:punkjack_rider_core_id",
+			"title": " ",
+			"text": "$(l:geats/items/bikkuri_mission_box)ビックリミッションボックス001$(/l)を開封することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "nudge_sparrow_rider_core_id",
+			"title": "仮面ライダーナッジスパロウコアID",
+			"text": "登場作品:$(li)仮面ライダーギーツ (2022年TV放送)$(br2)$(l:geats/devices/desire_driver#desire_driver_nudge_sparrow)デザイアドライバー(ナッジスパロウ)$(/l)の作成に使用されます。$(br2)$(l:geats/riders/nadge_sparrow)仮面ライダーナッジスパロウ$(/l)変身時に使用するとエントリーフォームに戻ります。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:nudge_sparrow_rider_core_id",
+			"title": " ",
+			"text": "$(l:geats/items/bikkuri_mission_box)ビックリミッションボックス001$(/l)を開封することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "shirowe_rider_core_id",
+			"title": "仮面ライダーシローコアID",
+			"text": "登場作品:$(li)仮面ライダーギーツ (2022年TV放送)$(br2)$(l:geats/devices/desire_driver#desire_driver_shirowe)デザイアドライバー(シロー)$(/l)の作成に使用されます。$(br2)$(l:geats/riders/shirowe)仮面ライダーシロー$(/l)変身時に使用するとエントリーフォームに戻ります。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:shirowe_rider_core_id",
+			"title": " ",
+			"text": "$(l:geats/items/bikkuri_mission_box)ビックリミッションボックス001$(/l)を開封することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "ginpen_rider_core_id",
+			"title": "仮面ライダーギンペンコアID",
+			"text": "登場作品:$(li)仮面ライダーギーツ (2022年TV放送)$(br2)$(l:geats/devices/desire_driver#desire_driver_ginpen)デザイアドライバー(ギンペン)$(/l)の作成に使用されます。$(br2)$(l:geats/riders/ginpen)仮面ライダーギンペン$(/l)変身時に使用するとエントリーフォームに戻ります。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:ginpen_rider_core_id",
+			"title": " ",
+			"text": "$(l:geats/items/bikkuri_mission_box)ビックリミッションボックス001$(/l)を開封することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "mary_rider_core_id",
+			"title": "仮面ライダーメリーコアID",
+			"text": "登場作品:$(li)仮面ライダーギーツ (2022年TV放送)$(br2)$(l:geats/devices/desire_driver#desire_driver_mary)デザイアドライバー(Mary)$(/l)の作成に使用されます。$(br2)$(l:geats/riders/mary)仮面ライダーメリー$(/l)変身時に使用するとエントリーフォームに戻ります。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:mary_rider_core_id",
+			"title": " ",
+			"text": "$(l:geats/items/bikkuri_mission_box)ビックリミッションボックス001$(/l)を開封することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "da_paan_rider_core_id",
+			"title": "仮面ライダーダパーンコアID",
+			"text": "登場作品:$(li)仮面ライダーギーツ (2022年TV放送)$(br2)$(l:geats/devices/desire_driver#desire_driver_da_paan)デザイアドライバー(ダパーン)$(/l)の作成に使用されます。$(br2)$(l:geats/riders/da_paan)仮面ライダーダパーン$(/l)変身時に使用するとエントリーフォームに戻ります。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:da_paan_rider_core_id",
+			"title": " ",
+			"text": "$(l:geats/items/bikkuri_mission_box)ビックリミッションボックス001$(/l)を開封することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "keirou_rider_core_id",
+			"title": "仮面ライダーケイロウコアID",
+			"text": "登場作品:$(li)仮面ライダーギーツ (2022年TV放送)$(br2)$(l:geats/devices/desire_driver#desire_driver_keirou)デザイアドライバー(ケイロウ)$(/l)の作成に使用されます。$(br2)$(l:geats/riders/keilow)仮面ライダーケイロウ$(/l)変身時に使用するとエントリーフォームに戻ります。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:keirou_rider_core_id",
+			"title": " ",
+			"text": "$(l:geats/items/bikkuri_mission_box)ビックリミッションボックス001$(/l)を開封することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "letter_rider_core_id",
+			"title": "仮面ライダーレターコアID",
+			"text": "登場作品:$(li)仮面ライダーギーツ (2022年TV放送)$(br2)$(l:geats/devices/desire_driver#desire_driver_letter)デザイアドライバー(レター)$(/l)の作成に使用されます。$(br2)$(l:geats/riders/letter)仮面ライダーレター$(/l)変身時に使用するとエントリーフォームに戻ります。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:letter_rider_core_id",
+			"title": " ",
+			"text": "$(l:geats/items/bikkuri_mission_box)ビックリミッションボックス001$(/l)を開封することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "lopo_rider_core_id",
+			"title": "仮面ライダーロポコアID",
+			"text": "登場作品:$(li)仮面ライダーギーツ (2022年TV放送)$(br2)$(l:geats/devices/desire_driver#desire_driver_lopo)デザイアドライバー(ロポ)$(/l)の作成に使用されます。$(br2)$(l:geats/riders/lopo)仮面ライダーロポ$(/l)変身時に使用するとエントリーフォームに戻ります。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:lopo_rider_core_id",
+			"title": " ",
+			"text": "$(l:geats/items/bikkuri_mission_box)ビックリミッションボックス001$(/l)を開封することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "groovy_rider_core_id",
+			"title": "仮面ライダーグルービーコアID",
+			"text": "登場作品:$(li)仮面ライダーギーツ (2022年TV放送)$(br2)$(l:geats/devices/desire_driver#desire_driver_groovy)デザイアドライバー(グルービー)$(/l)の作成に使用されます。$(br2)$(l:geats/riders/groovy)仮面ライダーグルービー$(/l)変身時に使用するとエントリーフォームに戻ります。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:groovy_rider_core_id",
+			"title": " ",
+			"text": "$(l:geats/items/bikkuri_mission_box)ビックリミッションボックス001$(/l)を開封することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "hakubi_rider_core_id",
+			"title": "仮面ライダーハクビコアID",
+			"text": "登場作品:$(li)仮面ライダーギーツ (2022年TV放送)$(br2)$(l:geats/devices/desire_driver#desire_driver_hakubi)デザイアドライバー(ハクビ)$(/l)の作成に使用されます。$(br2)$(l:geats/riders/hakubi)仮面ライダーハクビ$(/l)変身時に使用するとエントリーフォームに戻ります。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:hakubi_rider_core_id",
+			"title": " ",
+			"text": "$(l:geats/items/bikkuri_mission_box)ビックリミッションボックス001$(/l)を開封することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "turbon_rider_core_id",
+			"title": "仮面ライダーターボンコアID",
+			"text": "登場作品:$(li)仮面ライダーギーツ (2022年TV放送)$(br2)$(l:geats/devices/desire_driver#desire_driver_turbon)デザイアドライバー(ターボン)$(/l)の作成に使用されます。$(br2)$(l:geats/riders/turbon)仮面ライダーターボン$(/l)変身時に使用するとエントリーフォームに戻ります。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:turbon_rider_core_id",
+			"title": " ",
+			"text": "$(l:geats/items/bikkuri_mission_box)ビックリミッションボックス001$(/l)を開封することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "brali_rider_core_id",
+			"title": "仮面ライダーブラーリコアID",
+			"text": "登場作品:$(li)仮面ライダーギーツ (2022年TV放送)$(br2)$(l:geats/devices/desire_driver#desire_driver_brali)デザイアドライバー(ブラーリ)$(/l)の作成に使用されます。$(br2)$(l:geats/riders/brali)仮面ライダーブラーリ$(/l)変身時に使用するとエントリーフォームに戻ります。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:brali_rider_core_id",
+			"title": " ",
+			"text": "$(l:geats/items/bikkuri_mission_box)ビックリミッションボックス001$(/l)を開封することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "gya_go_rider_core_id",
+			"title": "仮面ライダーギャーゴコアID",
+			"text": "登場作品:$(li)仮面ライダーギーツ (2022年TV放送)$(br2)$(l:geats/devices/desire_driver#desire_driver_gya_go)デザイアドライバー(ギャーゴ)$(/l)の作成に使用されます。$(br2)$(l:geats/riders/gya_go)仮面ライダーギャーゴ$(/l)変身時に使用するとエントリーフォームに戻ります。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:gya_go_rider_core_id",
+			"title": " ",
+			"text": "$(l:geats/items/bikkuri_mission_box)ビックリミッションボックス001$(/l)を開封することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "seeker_rider_core_id",
+			"title": "仮面ライダーシーカーコアID",
+			"text": "登場作品:$(li)仮面ライダーギーツ×リバイス MOVIEバトルロワイヤル (2022年劇場公開)$(br2)$(l:geats/devices/desire_driver#desire_driver_seeker)デザイアドライバー(シーカー)$(/l)の作成に使用されます。$(br2)$(l:geats/riders/seeker)仮面ライダーシーカー$(/l)変身時に使用するとエントリーフォームに戻ります。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:seeker_rider_core_id",
+			"title": " ",
+			"text": "$(l:geats/items/bikkuri_mission_box)ビックリミッションボックス001$(/l)を開封することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "butchi_rider_core_id",
+			"title": "仮面ライダーブッチーコアID",
+			"text": "登場作品:$(li)ギーツエクストラ 仮面ライダーパンクジャック (2023年配信開始)$(br2)$(l:geats/devices/desire_driver#desire_driver_butchi)デザイアドライバー(ブッチー)$(/l)の作成に使用されます。$(br2)$(l:geats/riders/butchi)仮面ライダーブッチー$(/l)変身時に使用するとエントリーフォームに戻ります。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:butchi_rider_core_id",
+			"title": " ",
+			"text": "$(l:geats/items/bikkuri_mission_box)ビックリミッションボックス001$(/l)を開封することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "revi_rider_core_id",
+			"title": "仮面ライダーリバイコアID",
+			"text": "登場作品:$(li)仮面ライダーギーツ×リバイス MOVIEバトルロワイヤル (2022年劇場公開)$(br2)$(l:geats/devices/desire_driver#desire_driver_revi)デザイアドライバー(リバイ)$(/l)の作成に使用されます。$(br2)$(l:geats/riders/revi)仮面ライダーリバイ$(/l)変身時に使用するとエントリーフォームに戻ります。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:revi_rider_core_id",
+			"title": " ",
+			"text": "$(l:geats/items/bikkuri_mission_box)ビックリミッションボックス001$(/l)を開封することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "vice_rider_core_id",
+			"title": "仮面ライダーバイスコアID",
+			"text": "登場作品:$(li)仮面ライダーギーツ×リバイス MOVIEバトルロワイヤル (2022年劇場公開)$(br2)$(l:geats/devices/desire_driver#desire_driver_vice)デザイアドライバー(バイス)$(/l)の作成に使用されます。$(br2)$(l:geats/riders/vice)仮面ライダーバイス$(/l)変身時に使用するとエントリーフォームに戻ります。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:vice_rider_core_id",
+			"title": " ",
+			"text": "$(l:geats/items/bikkuri_mission_box)ビックリミッションボックス001$(/l)を開封することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "chuta_rider_core_id",
+			"title": "仮面ライダーチュータコアID",
+			"text": "登場作品:$(li)仮面ライダーギーツ (2022年TV放送)$(br2)$(l:geats/devices/desire_driver#desire_driver_gm)デザイアドライバー(GM)$(/l)の作成に使用されます。$(br2)$(l:geats/riders/gm_rider)GMライダー$(/l)変身時に使用するとエントリーフォームに戻ります。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:chuta_rider_core_id",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:geats/mobs/gmrider)GMライダー$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "gesshi_rider_core_id",
+			"title": "仮面ライダーゲッシーコアID",
+			"text": "登場作品:$(li)仮面ライダーギーツ (2022年TV放送)$(br2)$(l:geats/devices/desire_driver#desire_driver_gm_chirami)デザイアドライバー(グレア2)$(/l)の作成に使用されます。$(br2)$(l:geats/riders/gm_rider_chirami)GMライダー(グレア2)$(/l)変身時に使用するとエントリーフォームに戻ります。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:gesshi_rider_core_id",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:geats/mobs/gmrider)GMライダー$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "x_geats_rider_core_id",
+			"title": "仮面ライダーXギーツコアID",
+			"text": "登場作品:$(li)映画 仮面ライダーギーツ 4人のエースと黒狐 (2023年劇場公開)$(br2)$(l:geats/devices/desire_driver#desire_driver_x_geats)デザイアドライバー(Xギーツ)$(/l)の作成に使用されます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:x_geats_rider_core_id",
+			"title": " ",
+			"text": "サバイバルでの入手は現時点で不可能です。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "dooms_geats_rider_core_id",
+			"title": "仮面ライダードゥームズギーツコアID",
+			"text": "登場作品:$(li)仮面ライダーギーツ ジャマト・アウェイキング (2024年Vシネマ発売)$(br2)$(l:geats/devices/desire_driver#desire_driver_dooms_geats)デザイアドライバー(ドゥームズギーツ)$(/l)の作成に使用されます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:dooms_geats_rider_core_id",
+			"title": " ",
+			"text": "サバイバルでの入手は現時点で不可能です。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "discore_id",
+			"title": "ディスコアID",
+			"text": "登場作品:$(li)仮面ライダーギーツ (2022年TV放送)$(br2)$(l:geats/devices/desire_driver#desire_driver_jyamato)デザイアドライバー(ジャマト)$(/l)の作成に使用されます。$(br2)$(l:geats/riders/jyamato_rider)ジャマトライダー$(/l)変身時に使用するとエントリーフォームに戻ります。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:discore_id",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:geats/mobs/jyamatorider)ジャマトライダー$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "togechi_rider_core_id",
+			"title": "仮面ライダートゲッチコアID",
+			"text": "登場作品:$(li)仮面ライダーギーツ (2022年TV放送)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:togechi_rider_core_id",
+			"title": " ",
+			"text": "$(l:geats/structures/jamar_garden)ジャマーガーデン$(/l)内部にて入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "lancer_rider_core_id",
+			"title": "仮面ライダーランサーコアID",
+			"text": "登場作品:$(li)仮面ライダーギーツ (2022年TV放送)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:lancer_rider_core_id",
+			"title": " ",
+			"text": "$(l:geats/structures/jamar_garden)ジャマーガーデン$(/l)内部にて入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "garun_rider_core_id",
+			"title": "仮面ライダーガルンコアID",
+			"text": "登場作品:$(li)仮面ライダーギーツ (2022年TV放送)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:garun_rider_core_id",
+			"title": " ",
+			"text": "$(l:geats/structures/jamar_garden)ジャマーガーデン$(/l)内部にて入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "togechi_rider_core_id_cracked",
+			"title": "仮面ライダートゲッチコアID (ひび割れ)",
+			"text": "登場作品:$(li)仮面ライダーギーツ (2022年TV放送)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:togechi_rider_core_id_cracked",
+			"title": " ",
+			"text": "$(l:geats/structures/jamar_garden)ジャマーガーデン$(/l)内部にて入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "letter_rider_core_id_cracked",
+			"title": "仮面ライダーレターコアID (ひび割れ)",
+			"text": "登場作品:$(li)仮面ライダーギーツ (2022年TV放送)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:letter_rider_core_id_cracked",
+			"title": " ",
+			"text": "$(l:geats/structures/jamar_garden)ジャマーガーデン$(/l)内部にて入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "ginpen_rider_core_id_cracked",
+			"title": "仮面ライダーギンペンコアID (ひび割れ)",
+			"text": "登場作品:$(li)仮面ライダーギーツ (2022年TV放送)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:ginpen_rider_core_id_cracked",
+			"title": " ",
+			"text": "$(l:geats/structures/jamar_garden)ジャマーガーデン$(/l)内部にて入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "shirowe_rider_core_id_cracked",
+			"title": "仮面ライダーシローコアID (ひび割れ)",
+			"text": "登場作品:$(li)仮面ライダーギーツ (2022年TV放送)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:shirowe_rider_core_id_cracked",
+			"title": " ",
+			"text": "$(l:geats/structures/jamar_garden)ジャマーガーデン$(/l)内部にて入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "nudge_sparrow_rider_core_id_cracked",
+			"title": "仮面ライダーナッジスパロウコアID (ひび割れ)",
+			"text": "登場作品:$(li)仮面ライダーギーツ (2022年TV放送)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:nudge_sparrow_rider_core_id_cracked",
+			"title": " ",
+			"text": "$(l:geats/structures/jamar_garden)ジャマーガーデン$(/l)内部にて入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "geats_rider_core_id_osaka",
+			"title": "仮面ライダー大阪ギーツコアID",
+			"text": "登場作品:$(li)仮面ライダーギーツ ファイナルステージ (2023年上演)$(br2)$(l:geats/devices/desire_driver#desire_driver_geats)デザイアドライバー(ギーツ)$(/l)装備時に使用すると$(l:geats/riders/geats#osaka)仮面ライダー大阪ギーツ$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:geats_rider_core_id_osaka",
+			"title": " ",
+			"text": "$(l:misc/stageshow)ステージショー$(/l)内部にて入手可能。$(br2)$(l:geats/items/bikkuri_mission_box)ビックリミッションボックス001$(/l)を開封することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "geats_rider_core_id_fukuoka",
+			"title": "仮面ライダー福岡ギーツコアID",
+			"text": "登場作品:$(li)仮面ライダーギーツ ファイナルステージ (2023年上演)$(br2)$(l:geats/devices/desire_driver#desire_driver_geats)デザイアドライバー(ギーツ)$(/l)装備時に使用すると$(l:geats/riders/geats#fukuoka)仮面ライダー福岡ギーツ$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:geats_rider_core_id_fukuoka",
+			"title": " ",
+			"text": "$(l:misc/stageshow)ステージショー$(/l)内部にて入手可能。$(br2)$(l:geats/items/bikkuri_mission_box)ビックリミッションボックス001$(/l)を開封することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "geats_rider_core_id_nagoya",
+			"title": "仮面ライダー名古屋ギーツコアID",
+			"text": "登場作品:$(li)仮面ライダーギーツ ファイナルステージ (2023年上演)$(br2)$(l:geats/devices/desire_driver#desire_driver_geats)デザイアドライバー(ギーツ)$(/l)装備時に使用すると$(l:geats/riders/geats#nagoya)仮面ライダー名古屋ギーツ$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:geats_rider_core_id_nagoya",
+			"title": " ",
+			"text": "$(l:misc/stageshow)ステージショー$(/l)内部にて入手可能。$(br2)$(l:geats/items/bikkuri_mission_box)ビックリミッションボックス001$(/l)を開封することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "geats_rider_core_id_tokyo",
+			"title": "仮面ライダー東京ギーツコアID",
+			"text": "登場作品:$(li)仮面ライダーギーツ ファイナルステージ (2023年上演)$(br2)$(l:geats/devices/desire_driver#desire_driver_geats)デザイアドライバー(ギーツ)$(/l)装備時に使用すると$(l:geats/riders/geats#tokyo)仮面ライダー東京ギーツ$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:geats_rider_core_id_tokyo",
+			"title": " ",
+			"text": "$(l:misc/stageshow)ステージショー$(/l)内部にて入手可能。$(br2)$(l:geats/items/bikkuri_mission_box)ビックリミッションボックス001$(/l)を開封することで入手可能。"
+		}
+	]
+}

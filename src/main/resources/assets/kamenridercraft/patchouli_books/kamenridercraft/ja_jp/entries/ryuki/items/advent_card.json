@@ -1,0 +1,18 @@
+{
+	"name": "コントラクトカード",
+	"icon": "kamenridercraft:advent_card",
+	"category": "kamenridercraft:ryuki/items",
+	"sortnum": 0,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダー龍騎 (2002年TV放送)$(br2)仮面ライダー龍騎に関連するほとんどの武器と装備の作成、修理に使われます。$(br2)また、かまどや溶鉱炉で精錬すると$(l:misc/blocks/decor_blocks#glass_ryuki)アドベントガラス$(/l)に変化します。"
+		},
+		{
+			"type": "patchouli:crafting",
+          "title": " ",
+          "recipe": "kamenridercraft:ryuki/advent_card",
+			"text": "ドロップするmob:$(li)$(l:ryuki/mobs/mirror_rider#scissors)ミラーライダー$(/l)$(li)$(l:ryuki/mobs/odin)仮面ライダーオーディン$(/l)"
+		}
+	]
+}

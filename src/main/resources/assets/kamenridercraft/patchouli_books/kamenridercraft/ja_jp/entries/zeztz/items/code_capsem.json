@@ -1,0 +1,17 @@
+{
+	"name": "コードカプセム",
+	"icon": "kamenridercraft:code_capsem",
+	"category": "kamenridercraft:zeztz/items",
+	"sortnum": 0,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダーゼッツ (2025年TV放送)$(br2)仮面ライダーゼッツに関連するほとんどの武器と装備の作成、修理に使われます。$(br2)$(l:zeztz/devices/knight_invoker#knight_invoker_seventeen)ナイトインヴォーカー(ナイトセブンティーン)$(/l)の作成に使用されます。"
+		},
+        {
+          "type": "patchouli:crafting",
+          "recipe": "kamenridercraft:zeztz/code_capsem",
+		  "text": "$(l:misc/stageshow)ステージショー$(/l)内部にて入手可能。$(br2)ドロップするmob:$(li)$(l:zeztz/mobs/nox_mob)ノクスナイト$(/l)"
+        }
+	]
+}

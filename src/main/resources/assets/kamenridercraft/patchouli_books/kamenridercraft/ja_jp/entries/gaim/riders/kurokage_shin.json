@@ -1,0 +1,21 @@
+{
+	"name": "アーマードライダー黒影・真",
+	"icon": "kamenridercraft:genesis_driver_kurokage_shin",
+	"category": "kamenridercraft:gaim/riders",
+	"sortnum": 29,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:genesis_driver_kurokage_shin\",components:{custom_data:{slot_tex1:\"kamenridercraft:matsubokkuri_energy_lockseed\",slot_tex2:\"kamenridercraft:genesis_core\"}},Count:1b},{id:\"kamenridercraft:gaimlegs\",Count:1b},{id:\"kamenridercraft:gaimtroso\",Count:1b},{id:\"kamenridercraft:gaimhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "マツボックリエナジーアームズ",
+			"text": "$(l:gaim/items/energy_lockseeds#matsubokkuri_energy_lockseed)マツボックリエナジーロックシード$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "アーマードライダー黒影・真",
+			"text": "登場作品:$(li)劇場版 仮面ライダー鎧武 サッカー大決戦!黄金の果実争奪杯! (2014年劇場公開)$(br2)$(l:gaim/devices/genesis_driver#genesis_driver_kurokage_shin)ゲネシスドライバー(黒影・真)$(/l)を装備することで変身可能。$(br2)このフォームはすべてのゲネシスドライバー使用者が変身できます。$(br2)ステータス効果:$(li)暗視$(li)採掘速度上昇 II$(li)満腹度回復$(li)攻撃力上昇 II"
+		}
+	]
+}

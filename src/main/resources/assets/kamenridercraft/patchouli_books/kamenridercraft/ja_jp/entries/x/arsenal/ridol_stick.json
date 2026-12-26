@@ -1,0 +1,16 @@
+{
+  "name": "ライドルスティック",
+	"icon": "kamenridercraft:ridol_stick",
+	"category": "kamenridercraft:x/arsenal",
+	"sortnum": 0,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダーX (1974年TV放送)$(br2)$(l:x/riders/x)仮面ライダーX$(/l)の使用する武器として登場しました。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:x/ridol_stick"
+		}
+	]
+}

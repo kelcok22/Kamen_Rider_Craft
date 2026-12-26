@@ -1,0 +1,19 @@
+{
+	"name": "マシンガンブレード",
+	"icon": "kamenridercraft:machinegun_blade",
+	"category": "kamenridercraft:kabuto/arsenal",
+	"sortnum": 12,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダーカブト (2006年TV放送)$(br2)$(l:kabuto/mobs/zectrooper)ゼクトルーパー(一般隊員)$(/l)と$(l:kabuto/mobs/shadow_trooper)ゼクトルーパー(シャドウ隊員)$(/l)、$(l:kabuto/mobs/neotrooper)ネオトルーパー$(/l)の使用する武器として登場しました。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:machinegun_blade",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:kabuto/mobs/zectrooper)ゼクトルーパー$(/l)$(li)$(l:kabuto/mobs/shadow_trooper)ゼクトルーパー(シャドウ隊員)$(/l)$(li)$(l:kabuto/mobs/neotrooper)ネオトルーパー$(/l)"
+		}
+	]
+}

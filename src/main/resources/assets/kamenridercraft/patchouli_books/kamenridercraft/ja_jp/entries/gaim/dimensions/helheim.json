@@ -1,0 +1,21 @@
+{
+	"name": "ヘルヘイムの森",
+	"icon": "kamenridercraft:sid_lockseed",
+	"category": "kamenridercraft:gaim/dimensions",
+	"sortnum": 0,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"title": "ヘルヘイムの森",
+			"text": "登場作品:$(li)仮面ライダー鎧武 (2013年TV放送)$(br2)$(l:misc/blocks/helheim_crack)ヘルヘイムクラック$(/l)を通過することで移動できます。$(br2)生成される構造物:$(li)$(l:gaim/structures/yggdrasil_base)ユグドラシルの研究キャンプ$(/l)$(li)$(l:gaim/structures/rosyuo_helheim_city)ロシュオの廃都市$(/l)$(li)$(l:gaim/structures/redyue_helheim_city)レデュエの遺跡$(/l)$(li)$(l:gaim/structures/demushu_helheim_city)デェムシュの洞窟$(/l)$(li)$(l:gaim/structures/megahex_planet)惑星メガヘクス$(/l)"
+		},
+		{
+			"type": "patchouli:image",
+			"border": true,
+			"images": [
+				"kamenridercraft:patchouli_books/kamenridercraft/images/helheim.png"
+			],
+			"title": " "
+		}
+	]
+}

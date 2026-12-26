@@ -1,0 +1,50 @@
+{
+	"name": "カイザー",
+	"icon": "kamenridercraft:nebula_steam_gun_kaiser",
+	"category": "kamenridercraft:build/riders",
+	"sortnum": 11,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"anchor": "kaiser",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:nebula_steam_gun_kaiser\",components:{custom_data:{slot_tex1:\"kamenridercraft:gear_remocon_blue\"}},Count:1b},{id:\"kamenridercraft:buildlegs\",Count:1b},{id:\"kamenridercraft:buildtroso\",Count:1b},{id:\"kamenridercraft:buildhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": " ",
+			"text": "$(l:build/items/gears#gear_remocon_blue)ギアリモコン(青)$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "カイザー",
+			"text": "登場作品:$(li)仮面ライダー平成ジェネレーションズ FINAL ビルド&エグゼイドwithレジェンドライダー (2017年劇場公開)$(br2)$(l:build/arsenal/nebulasteam_gun)ネビュラスチームガン$(/l)と$(l:build/devices/nebulasteam_gun#nebula_steam_gun_kaiser)ネビュラスチームガン(ベルト)(カイザー)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 VI$(li)耐性 III$(li)水中呼吸$(li)暗視$(li)攻撃力上昇 IV"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "reverse",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:nebula_steam_gun_kaiser\",components:{custom_data:{slot_tex1:\"kamenridercraft:gear_engine_red\"}},Count:1b},{id:\"kamenridercraft:buildlegs\",Count:1b},{id:\"kamenridercraft:buildtroso\",Count:1b},{id:\"kamenridercraft:buildhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": " ",
+			"text": "$(l:build/items/gears#gear_engine_red)ギアエンジン(赤)$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "カイザーリバース",
+			"text": "登場作品:$(li)仮面ライダー平成ジェネレーションズ FINAL ビルド&エグゼイドwithレジェンドライダー (2017年劇場公開)$(br2)$(l:build/arsenal/nebulasteam_gun)ネビュラスチームガン$(/l)と$(l:build/devices/nebulasteam_gun#nebula_steam_gun_kaiser)ネビュラスチームガン(ベルト)(カイザー)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 IV$(li)耐性 III$(li)暗視$(li)火炎耐性$(li)攻撃力上昇 V"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "bikaiser",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:nebula_steam_gun_kaiser\",components:{custom_data:{slot_tex1:\"kamenridercraft:gear_bi_kaiser\"}},Count:1b},{id:\"kamenridercraft:buildlegs\",Count:1b},{id:\"kamenridercraft:buildtroso\",Count:1b},{id:\"kamenridercraft:buildhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": " ",
+			"text": "$(l:build/items/gears#gear_engine_red)ギアエンジン(赤)$(/l)と$(l:build/items/gears#gear_remocon_blue)ギアリモコン(青)$(/l)両方を所持した状態で片方をスニークしながら使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "バイカイザー",
+			"text": "登場作品:$(li)仮面ライダー平成ジェネレーションズ FINAL ビルド&エグゼイドwithレジェンドライダー (2017年劇場公開)$(br2)$(l:build/arsenal/nebulasteam_gun)ネビュラスチームガン$(/l)と$(l:build/devices/nebulasteam_gun#nebula_steam_gun_kaiser)ネビュラスチームガン(ベルト)(カイザー)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 V$(li)耐性 IV$(li)水中呼吸$(li)暗視$(li)ファイアパンチ V$(li)火炎耐性$(li)攻撃力上昇 V"
+		}
+	]
+}

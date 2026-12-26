@@ -1,0 +1,16 @@
+{
+	"name": "ゴルドバイザー",
+	"icon": "kamenridercraft:gold_visor",
+	"category": "kamenridercraft:ryuki/arsenal",
+	"sortnum": 28,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダー龍騎 (2002年TV放送)$(br2)$(l:ryuki/riders/odin)仮面ライダーオーディン$(/l)の使用する武器として登場しました。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:ryuki/gold_visor"
+		}
+	]
+}

@@ -1,0 +1,16 @@
+{
+	"name": "ギャレンバックル",
+	"icon": "kamenridercraft:garren_buckle",
+	"category": "kamenridercraft:blade/devices",
+	"sortnum": 2,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダーブレイド (2004年TV放送)$(br2)$(l:blade/devices/armor)ブレイド装備一式$(/l)と共に装備すると$(l:blade/riders/garren)仮面ライダーギャレン$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:blade/garren_buckle"
+		}
+	]
+}

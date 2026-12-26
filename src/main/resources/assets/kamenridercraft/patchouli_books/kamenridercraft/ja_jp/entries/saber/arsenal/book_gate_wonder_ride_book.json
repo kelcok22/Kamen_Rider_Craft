@@ -1,0 +1,19 @@
+{
+	"name": "ブックゲート",
+	"icon": "kamenridercraft:book_gate_wonder_ride_book",
+	"category": "kamenridercraft:saber/arsenal",
+	"sortnum": 0,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダーセイバー (2020年TV放送)$(br2)ソードオブロゴスの使用する道具として登場しました。$(br2)使用すると$(l:saber/dimensions/northern_base)ノーザンベース$(/l)に移動できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:book_gate_wonder_ride_book",
+			"title": " ",
+			"text": "$(l:saber/structures/northern_base)ノーザンベース$(/l)及び$(l:misc/city/suburban_area#fantastic_bookstore_kamiyama)ファンタジック本屋かみやま$(/l)内部にて入手可能。$(br2)ドロップするmob:$(li)$(l:saber/mobs/shimi)シミー$(/l)"
+		}
+	]
+}

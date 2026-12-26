@@ -1,0 +1,24 @@
+{
+	"name": "鎧武装備一式",
+	"icon": "kamenridercraft:gaimhead",
+	"category": "kamenridercraft:gaim/devices",
+	"sortnum": 0,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "鎧武系ライダーのベルトと共に装備することで、該当するアーマードライダーや怪人に変身することができます。$(br2)ドロップするmob:$(li)$(l:gaim/mobs/kurokage_trooper)黒影トルーパー$(/l)$(li)$(l:gaim/mobs/zangetsu_shin)アーマードライダー斬月・真$(/l)$(li)$(l:gaim/mobs/marika)アーマードライダーマリカ$(/l)$(li)$(l:gaim/mobs/duke)アーマードライダーデューク$(/l)$(li)$(l:gaim/mobs/sigurd)アーマードライダーシグルド$(/l)"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:gaim/gaimhead"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:gaim/gaimtroso"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:gaim/gaimlegs"
+		}
+	]
+}

@@ -1,0 +1,16 @@
+{
+	"name": "ブレイドガンナー",
+	"icon": "kamenridercraft:blade_gunner",
+	"category": "kamenridercraft:drive/arsenal",
+	"sortnum": 7,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)劇場版 仮面ライダードライブ サプライズ・フューチャー (2015年劇場公開)$(br2)$(l:drive/riders/dark_drive)仮面ライダーダークドライブ$(/l)の使用する武器として登場しました。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:drive/blade_gunner"
+		}
+	]
+}

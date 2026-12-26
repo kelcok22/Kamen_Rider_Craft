@@ -1,0 +1,16 @@
+{
+	"name": "グロンギヌス",
+	"icon": "kamenridercraft:grandgouram_rod",
+	"category": "kamenridercraft:kuuga/arsenal",
+	"sortnum": 4,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)駈斗戦士 仮面ライダーズ (2009年漫画連載、玩具収録)$(br2)$(l:kuuga/riders/kuuga#super_mode)クウガスーパーモード$(/l)の使用する武器として登場しました。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:misc/grandgouram_rod"
+		}
+	]
+}

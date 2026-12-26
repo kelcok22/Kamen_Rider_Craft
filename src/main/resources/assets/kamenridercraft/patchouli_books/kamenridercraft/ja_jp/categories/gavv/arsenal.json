@@ -1,0 +1,7 @@
+{
+	"parent": "kamenridercraft:gavv/main",
+    "name": "武器",
+    "description": "仮面ライダーガヴに関連するすべての武器の一覧です。また、このカテゴリ内の武器は$(l:gavv/items/blank_gochizo)ブランクゴチゾウ$(/l)を使い金床で修理することが可能です。",
+    "icon": "kamenridercraft:gavvgablade",
+    "sortnum": 3
+}

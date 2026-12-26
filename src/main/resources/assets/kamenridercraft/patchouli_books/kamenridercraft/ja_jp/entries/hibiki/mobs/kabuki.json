@@ -1,0 +1,17 @@
+{
+	"name": "仮面ライダー歌舞鬼",
+	"icon": "kamenridercraft:hibiki_logo",
+	"category": "kamenridercraft:hibiki/mobs",
+	"sortnum": 3,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"entity": "kamenridercraft:kabuki",
+			"text": "登場作品:$(li)劇場版 仮面ライダー響鬼と7人の戦鬼 (2005年劇場公開)$(br)体力: 100"
+		},
+		{
+			"type": "patchouli:text",
+			"text": "$(l:hibiki/mobs/makamou_ninja_group)魔化魍忍群$(/l)を撃破した際に10％の確率で出現します。$(br2)ドロップ品$(li)2-4 $(l:hibiki/items/oni_orehell)緑の鬼石$(/l)$(li)1 $(l:hibiki/items/henshin_onsa#henshin_onsa_kabuki)変身音叉(歌舞鬼)$(/l)"
+		}
+	]
+}

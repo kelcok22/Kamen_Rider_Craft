@@ -1,0 +1,21 @@
+{
+	"name": "仮面ライダーミラージュアギト",
+	"icon": "kamenridercraft:agito_miracle",
+	"category": "kamenridercraft:agito/riders",
+	"sortnum": 12,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:alter_ring_miracle\",Count:1b},{id:\"kamenridercraft:agitolegs\",Count:1b},{id:\"kamenridercraft:agitotroso\",Count:1b},{id:\"kamenridercraft:agitohead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": " ",
+			"text": ""
+		},
+		{
+			"type": "patchouli:text",
+			"title": "ミラージュフォーム",
+			"text": "登場作品:$(li)MASKED RIDER AGITΩ EDITION -HEAVEN'S DOOR- (2003年小説刊行)$(br2)$(l:agito/devices/altering#alter_ring_miracle)オルタリング(ミラージュアギト)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 V$(li)耐性 IV$(li)跳躍力上昇 III$(li)火炎耐性$(li)攻撃力上昇 V"
+		}
+	]
+}

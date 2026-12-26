@@ -1,0 +1,73 @@
+{
+	"name": "デモンズドライバー",
+	"icon": "kamenridercraft:demons_driver",
+	"category": "kamenridercraft:revice/devices",
+	"sortnum": 6,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"anchor": "demons_driver",
+			"text": "登場作品:$(li)仮面ライダーリバイス (2021年TV放送)$(br2)$(l:revice/devices/armor)リバイス装備一式$(/l)と共に装備すると$(l:revice/riders/demons)仮面ライダーデモンズ$(/l)に変身できます。$(br2)バイスタンプを2スタック分まで収納できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:revice/demons_driver"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "over_demons_driver",
+			"title": "デモンズドライバー (オーバーデモンズ)",
+			"text": "登場作品:$(li)仮面ライダーリバイス (2021年TV放送)$(br2)$(l:revice/devices/armor)リバイス装備一式$(/l)と共に装備すると$(l:revice/riders/over_demons)仮面ライダーオーバーデモンズ$(/l)に変身できます。$(br2)バイスタンプを2スタック分まで収納できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:revice/over_demons_driver"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "get_over_demons_driver",
+			"title": "デモンズドライバー (ゲットオーバーデモンズ)",
+			"text": "登場作品:$(li)仮面ライダーギーツ×リバイス MOVIEバトルロワイヤル (2022年劇場公開)$(br2)$(l:revice/devices/armor)リバイス装備一式$(/l)と共に装備すると$(l:revice/riders/get_over_demons)仮面ライダーゲットオーバーデモンズ$(/l)に変身できます。$(br2)バイスタンプを2スタック分まで収納できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:revice/get_over_demons_driver"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "demons_driver_demons_trooper_a",
+			"title": "デモンズドライバー (デモンズトルーパーα)",
+			"text": "登場作品:$(li)仮面ライダーリバイス (2021年TV放送)$(br2)$(l:revice/devices/armor)リバイス装備一式$(/l)と共に装備すると$(l:revice/riders/demons_trooper_a)仮面ライダーデモンズトルーパーα$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:revice/demons_driver_demons_trooper_a"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "demons_driver_demons_trooper_b",
+			"title": "デモンズドライバー (デモンズトルーパーß)",
+			"text": "登場作品:$(li)仮面ライダーリバイス (2021年TV放送)$(br2)$(l:revice/devices/armor)リバイス装備一式$(/l)と共に装備すると$(l:revice/riders/demons_trooper_b)仮面ライダーデモンズトルーパーß$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:revice/demons_driver_demons_trooper_b"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "demons_driver_orteca",
+			"title": "デモンズドライバー (Orteca)",
+			"text": "登場作品:$(li)仮面ライダージュウガVS仮面ライダーオルテカ (2023年配信開始)$(br2)$(l:revice/devices/armor)リバイス装備一式$(/l)と共に装備すると$(l:revice/riders/orteca)仮面ライダーオルテカ$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:revice/demons_driver_orteca"
+		}
+	]
+}

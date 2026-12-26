@@ -1,0 +1,7 @@
+{
+	"parent": "kamenridercraft:shin/main",
+    "name": "アイテム",
+    "description": "装備以外の仮面ライダー真に関連するアイテムの一覧です。",
+    "icon": "kamenridercraft:shin_stone",
+    "sortnum": 2
+}

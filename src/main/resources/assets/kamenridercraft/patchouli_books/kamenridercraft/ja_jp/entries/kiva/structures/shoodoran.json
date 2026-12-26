@@ -1,0 +1,26 @@
+{
+	"name": "シュードラン",
+	"icon": "kamenridercraft:kiva_logo",
+	"category": "kamenridercraft:kiva/structures",
+	"sortnum": 1,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"title": "シュードラン",
+			"text": "登場作品:$(li)仮面ライダーキバ (2008年TV放送)$(br2)出現場所: シラカバの森、暗い森、花の森、森林、林、シラカバの原生林、キノコ島$(br2)チェストからの入手アイテムは次のページに記載"
+		},
+		{
+			"type": "patchouli:image",
+			"border": true,
+			"images": [
+              "kamenridercraft:patchouli_books/kamenridercraft/images/shoodoran.png",
+              "kamenridercraft:patchouli_books/kamenridercraft/images/shoodoran_2.png"
+			],
+			"title": " "
+		},
+      {
+        "type": "patchouli:text",
+        "text": "チェストからの入手アイテム:$(li)3-6 $(l:kiva/items/fuestle)フエッスル$(/l) (40% x2-3)$(li)4-6 骨、糸、クモの目 (60% x2-3)$(li)1 $(l:kiva/items/fuestles#wakeupfuestle)ウェイクアップフエッスル(キバ)$(/l) (57.1% x2-3)$(li)1 $(l:kiva/items/fuestles#sagafuestle)ウェイクアップフエッスル(サガ)$(/l)、$(l:kiva/items/fuestles#darkwakeupfuestle)ウェイクアップフエッスル(ダークキバ)$(/l)、$(l:kiva/items/fuestles#newwakeupfuestle)ウェイクアップフエッスル(IV世)$(/l) (14.3% x2-3)"
+      }
+    ]
+}

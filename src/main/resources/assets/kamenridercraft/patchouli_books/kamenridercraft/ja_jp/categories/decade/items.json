@@ -1,0 +1,7 @@
+{
+	"parent": "kamenridercraft:decade/main",
+    "name": "アイテム",
+    "description": "武器や装備以外の仮面ライダーディケイドに関連するアイテム一覧です。",
+    "icon": "kamenridercraft:decade_card",
+    "sortnum": 2
+}

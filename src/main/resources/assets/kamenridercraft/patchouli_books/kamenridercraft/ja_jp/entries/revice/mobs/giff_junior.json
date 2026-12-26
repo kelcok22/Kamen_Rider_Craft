@@ -1,0 +1,21 @@
+{
+	"name": "ギフジュニア",
+	"icon": "kamenridercraft:revice_logo",
+	"category": "kamenridercraft:revice/mobs",
+	"sortnum": 1,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"entity": "kamenridercraft:giff_junior",
+			"text": "登場作品:$(li)仮面ライダーリバイス (2021年TV放送)$(br)体力: 30"
+		},
+		{
+			"type": "patchouli:text",
+			"text": "出現場所:平原、ヒマワリ平原、吹きさらしの丘、雪のタイガ$(br2)ドロップ品$(li)2-4 $(l:revice/items/proto_vistamp)ブランクバイスタンプ$(/l)$(li)1 $(l:revice/items/proto_vistamp)ブランクバイスタンプ$(/l) (50%)$(li)1 $(l:revice/items/vistamps#rex_vistamp)レックスバイスタンプ$(/l) (25%)$(li)1 $(l:revice/items/vistamps#megalodon_vistamp)メガロドンバイスタンプ$(/l) (6.3%)$(li)1 $(l:revice/items/vistamps#eagle_vistamp)イーグルバイスタンプ$(/l) (6.3%)$(li)1 $(l:revice/items/vistamps#giff_junior_vistamp)ギフジュニアバイスタンプ$(/l) (6.3%)$(li)1 $(l:revice/items/vistamps#rex_vistamp_metal)レックスバイスタンプ(ブラックメタルメッキ)$(/l) (6.3%)$(br2)撃破時に出現するmobは次のページに記載"
+		},
+		{
+			"type": "patchouli:text",
+			"text": "撃破時に出現$(li)$(l:revice/mobs/evil)仮面ライダーエビル$(/l) (2%)$(li)$(l:revice/mobs/daiouika_deadman)ダイオウイカ・デッドマン$(/l) (2%)$(li)$(l:revice/mobs/wolf_deadman)ウルフ・デッドマン$(/l) (2%)$(li)$(l:revice/mobs/queen_bee_deadman)クイーンビー・デッドマン$(/l) (2%)$(li)$(l:revice/mobs/vail)クリムゾンベイル$(/l) (2%)"
+		}
+	]
+}

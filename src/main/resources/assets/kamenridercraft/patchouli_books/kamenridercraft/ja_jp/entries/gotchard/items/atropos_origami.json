@@ -1,0 +1,19 @@
+{
+	"name": "アトロポスの折り紙",
+	"icon": "kamenridercraft:atropos_origami",
+	"category": "kamenridercraft:gotchard/items",
+	"sortnum": 8,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダーガッチャード (2023年TV放送)"
+		},
+      {
+        "type": "patchouli:spotlight",
+        "link_recipe": true,
+        "item": "kamenridercraft:atropos_origami",
+        "title": " ",
+        "text": "ドロップするmob:$(li)$(l:gotchard/mobs/gaelijah)冥黒王ガエリヤス$(/l)"
+      }
+    ]
+}

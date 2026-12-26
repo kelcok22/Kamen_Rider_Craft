@@ -1,0 +1,19 @@
+{
+	"name": "ルパンベルト",
+	"icon": "kamenridercraft:lupin_belt",
+	"category": "kamenridercraft:drive/devices",
+	"sortnum": 4,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダー×仮面ライダー ドライブ&鎧武 MOVIE大戦フルスロットル (2014年劇場公開)$(br2)$(l:drive/devices/armor)ドライブ装備一式$(/l)と共に装備すると$(l:drive/riders/lupin)仮面ライダールパン$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:lupin_belt",
+			"title": " ",
+			"text": "足に何も装備していない状態で$(l:drive/arsenal/lupin_gunner)ルパンガンナー$(/l)を持って右クリックすることで入手可能。"
+		}
+	]
+}

@@ -1,0 +1,7 @@
+{
+	"parent": "kamenridercraft:ride_kamens/main",
+    "name": "ライダー",
+    "description": "ライドカメンズに関連するプレイヤーが変身可能なライダー一覧です。",
+    "icon": "kamenridercraft:ride_kamens_head",
+    "sortnum": 0
+}

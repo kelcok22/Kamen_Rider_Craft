@@ -1,0 +1,31 @@
+{
+	"name": "ウィークエンドライバー",
+	"icon": "kamenridercraft:week_endriver",
+	"category": "kamenridercraft:revice/devices",
+	"sortnum": 11,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"anchor": "week_endriver",
+			"text": "登場作品:$(li)仮面ライダーリバイス (2021年TV放送)$(br2)$(l:revice/devices/armor)リバイス装備一式$(/l)と共に装備すると$(l:revice/riders/aguilera)仮面ライダーアギレラ$(/l)に変身できます。$(br2)バイスタンプを2スタック分まで収納できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:revice/week_endriver"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "dark_week_endriver",
+			"title": "ウィークエンドライバー (アークアギレラ)",
+			"text": "登場作品:$(li)仮面ライダージャンヌ&仮面ライダーアギレラ withガールズリミックス (2022年配信開始)$(br2)$(l:revice/devices/armor)リバイス装備一式$(/l)と共に装備すると$(l:revice/riders/dark_aguilera)仮面ライダーアークアギレラ$(/l)に変身できます。$(br2)バイスタンプを2スタック分まで収納できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:dark_week_endriver",
+			"title": " ",
+			"text": "サバイバルでの入手は現時点で不可能です。"
+		}
+	]
+}

@@ -1,0 +1,36 @@
+{
+	"name": "ラブコフ",
+	"icon": "kamenridercraft:lovekov_belt",
+	"category": "kamenridercraft:revice/riders",
+	"sortnum": 5,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+          "anchor": "lovekov",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:lovekov_belt\",components:{custom_data:{slot_tex1:\"kamenridercraft:cobra_vistamp_lovekov\"}},Count:1b},{id:\"kamenridercraft:revice_legs\",Count:1b},{id:\"kamenridercraft:revice_troso\",Count:1b},{id:\"kamenridercraft:revice_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": " ",
+			"text": "$(l:revice/items/vistamps#cobra_vistamp)コブラバイスタンプ$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "ラブコフ",
+			"text": "登場作品:$(li)仮面ライダーリバイス (2021年TV放送)$(br2)$(l:revice/devices/lovekov_belt)ラブコフのベルト$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)パンチ VI$(li)攻撃力上昇 IX (素手状態のみ)$(li)移動速度上昇 II$(li)アンチ毒$(li)採掘速度上昇 II"
+		},
+      {
+        "type": "patchouli:entity",
+        "anchor": "snake_woman",
+        "entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:lovekov_belt\",components:{custom_data:{slot_tex1:\"kamenridercraft:lovekov_snake_woman\"}},Count:1b},{id:\"kamenridercraft:revice_legs\",Count:1b},{id:\"kamenridercraft:revice_troso\",Count:1b},{id:\"kamenridercraft:revice_head\",Count:1b}]}",
+        "scale": -1,
+        "offset": 0.1,
+        "name": "蛇女",
+        "text": "$(l:revice/items/vistamps#tri_chimera_vistamp)トライキメラバイスタンプ$(/l)を使用することで変身可能。"
+      },
+      {
+        "type": "patchouli:text",
+        "title": "ラブコフ",
+        "text": "登場作品:$(li)劇場版 仮面ライダーリバイス バトルファミリア (2022年劇場公開)$(br2)$(l:revice/devices/lovekov_belt)ラブコフのベルト$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)パンチ VI$(li)攻撃力上昇 IX (素手状態のみ)$(li)移動速度上昇 II$(li)アンチ毒$(li)採掘速度上昇 II"
+      }
+	]
+}

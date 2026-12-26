@@ -1,0 +1,178 @@
+{
+	"name": "ショッカーライダー",
+	"icon": "kamenridercraft:shocker_rider_typhoon_core",
+	"category": "kamenridercraft:ichigo/riders",
+	"sortnum": 4,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"anchor": "shocker_rider_no_1",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:typhoon_shocker_rider_1\",components:{custom_data:{slot_tex1:\"kamenridercraft:shocker_rider_typhoon_core\"}},Count:1b},{id:\"kamenridercraft:ichigolegs\",Count:1b},{id:\"kamenridercraft:ichigotroso\",Count:1b},{id:\"kamenridercraft:ichigohead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ショッカーライダー No.1"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "ショッカーライダー",
+			"text": "登場作品:$(li)仮面ライダー (1971年TV放送)$(br2)$(l:ichigo/devices/typhoon#typhoon_shocker_rider_1)タイフーン(ショッカーライダーNo.1)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 II$(li)跳躍力上昇 III$(li)攻撃力上昇 II"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "saikyo_kaijin",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:typhoon_shocker_rider_1\",components:{custom_data:{slot_tex1:\"kamenridercraft:saikyo_kaijin_typhoon_core\"}},Count:1b},{id:\"kamenridercraft:ichigolegs\",Count:1b},{id:\"kamenridercraft:ichigotroso\",Count:1b},{id:\"kamenridercraft:ichigohead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "最強怪人",
+			"text": "$(l:ichigo/items/typhoon_cores#saikyo_kaijin_typhoon_core)最強怪人タイフーンコア$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "最強怪人",
+			"text": "登場作品:$(li)仮面ライダー (PS1) (1998年ゲーム発売)$(br2)$(l:ichigo/devices/typhoon#typhoon_shocker_rider_1)タイフーン(ショッカーライダーNo.1)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 IV$(li)跳躍力上昇 V$(li)攻撃力上昇 VI"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "shocker_rider_no_2",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:typhoon_shocker_rider_2\",Count:1b},{id:\"kamenridercraft:ichigolegs\",Count:1b},{id:\"kamenridercraft:ichigotroso\",Count:1b},{id:\"kamenridercraft:ichigohead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ショッカーライダー No.2"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "ショッカーライダー",
+			"text": "登場作品:$(li)仮面ライダー (1971年TV放送)$(br2)$(l:ichigo/devices/typhoon#typhoon_shocker_rider_2)タイフーン(ショッカーライダーNo.2)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 II$(li)跳躍力上昇 III$(li)攻撃力上昇 II"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "shocker_rider_no_3",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:typhoon_shocker_rider_3\",Count:1b},{id:\"kamenridercraft:ichigolegs\",Count:1b},{id:\"kamenridercraft:ichigotroso\",Count:1b},{id:\"kamenridercraft:ichigohead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ショッカーライダー No.3"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "ショッカーライダー",
+			"text": "登場作品:$(li)仮面ライダー (1971年TV放送)$(br2)$(l:ichigo/devices/typhoon#typhoon_shocker_rider_3)タイフーン(ショッカーライダーNo.3)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 II$(li)跳躍力上昇 III$(li)攻撃力上昇 II"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "shocker_rider_no_4",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:typhoon_shocker_rider_4\",Count:1b},{id:\"kamenridercraft:ichigolegs\",Count:1b},{id:\"kamenridercraft:ichigotroso\",Count:1b},{id:\"kamenridercraft:ichigohead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ショッカーライダー No.4"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "ショッカーライダー",
+			"text": "登場作品:$(li)仮面ライダー (1971年TV放送)$(br2)$(l:ichigo/devices/typhoon#typhoon_shocker_rider_4)タイフーン(ショッカーライダーNo.4)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 II$(li)跳躍力上昇 III$(li)攻撃力上昇 II"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "shocker_rider_no_5",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:typhoon_shocker_rider_5\",Count:1b},{id:\"kamenridercraft:ichigolegs\",Count:1b},{id:\"kamenridercraft:ichigotroso\",Count:1b},{id:\"kamenridercraft:ichigohead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ショッカーライダー No.5"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "ショッカーライダー",
+			"text": "登場作品:$(li)仮面ライダー (1971年TV放送)$(br2)$(l:ichigo/devices/typhoon#typhoon_shocker_rider_5)タイフーン(ショッカーライダーNo.5)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 II$(li)跳躍力上昇 III$(li)攻撃力上昇 II"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "shocker_rider_no_6",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:typhoon_shocker_rider_6\",Count:1b},{id:\"kamenridercraft:ichigolegs\",Count:1b},{id:\"kamenridercraft:ichigotroso\",Count:1b},{id:\"kamenridercraft:ichigohead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ショッカーライダー No.6"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "ショッカーライダー",
+			"text": "登場作品:$(li)仮面ライダー (1971年TV放送)$(br2)$(l:ichigo/devices/typhoon#typhoon_shocker_rider_6)タイフーン(ショッカーライダーNo.6)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 II$(li)跳躍力上昇 III$(li)攻撃力上昇 II"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "shocker_rider_no_7",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:typhoon_shocker_rider_7\",Count:1b},{id:\"kamenridercraft:ichigolegs\",Count:1b},{id:\"kamenridercraft:ichigotroso\",Count:1b},{id:\"kamenridercraft:ichigohead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ショッカーライダー No.7"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "ショッカーライダー",
+			"text": "登場作品:$(li)仮面ライダー (1971年漫画連載)$(li)MASKED RIDER EDITION -Missing Link- (2002年小説刊行)$(br2)$(l:ichigo/devices/typhoon#typhoon_shocker_rider_7)タイフーン(ショッカーライダーNo.7)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 II$(li)跳躍力上昇 III$(li)攻撃力上昇 II"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "shocker_rider_no_8",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:typhoon_shocker_rider_8\",Count:1b},{id:\"kamenridercraft:ichigolegs\",Count:1b},{id:\"kamenridercraft:ichigotroso\",Count:1b},{id:\"kamenridercraft:ichigohead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ショッカーライダー No.8"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "ショッカーライダー",
+			"text": "登場作品:$(li)仮面ライダー (1971年漫画連載)$(li)MASKED RIDER EDITION -Missing Link- (2002年小説刊行)$(br2)$(l:ichigo/devices/typhoon#typhoon_shocker_rider_8)タイフーン(ショッカーライダーNo.8)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 II$(li)跳躍力上昇 III$(li)攻撃力上昇 II"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "shocker_rider_no_9",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:typhoon_shocker_rider_9\",Count:1b},{id:\"kamenridercraft:ichigolegs\",Count:1b},{id:\"kamenridercraft:ichigotroso\",Count:1b},{id:\"kamenridercraft:ichigohead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ショッカーライダー No.9"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "ショッカーライダー",
+			"text": "登場作品:$(li)仮面ライダー (1971年漫画連載)$(li)MASKED RIDER EDITION -Missing Link- (2002年小説刊行)$(br2)$(l:ichigo/devices/typhoon#typhoon_shocker_rider_9)タイフーン(ショッカーライダーNo.9)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 II$(li)跳躍力上昇 III$(li)攻撃力上昇 II"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "shocker_rider_no_10",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:typhoon_shocker_rider_10\",Count:1b},{id:\"kamenridercraft:ichigolegs\",Count:1b},{id:\"kamenridercraft:ichigotroso\",Count:1b},{id:\"kamenridercraft:ichigohead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ショッカーライダー No.10"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "ショッカーライダー",
+			"text": "登場作品:$(li)仮面ライダー (1971年漫画連載)$(li)MASKED RIDER EDITION -Missing Link- (2002年小説刊行)$(br2)$(l:ichigo/devices/typhoon#typhoon_shocker_rider_10)タイフーン(ショッカーライダーNo.10)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 II$(li)跳躍力上昇 III$(li)攻撃力上昇 II"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "shocker_rider_no_11",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:typhoon_shocker_rider_11\",Count:1b},{id:\"kamenridercraft:ichigolegs\",Count:1b},{id:\"kamenridercraft:ichigotroso\",Count:1b},{id:\"kamenridercraft:ichigohead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ショッカーライダー No.11"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "ショッカーライダー",
+			"text": "登場作品:$(li)仮面ライダー (1971年漫画連載)$(li)MASKED RIDER EDITION -Missing Link- (2002年小説刊行)$(br2)$(l:ichigo/devices/typhoon#typhoon_shocker_rider_11)タイフーン(ショッカーライダーNo.11)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 II$(li)跳躍力上昇 III$(li)攻撃力上昇 II"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "shocker_rider_no_12",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:typhoon_shocker_rider_12\",Count:1b},{id:\"kamenridercraft:ichigolegs\",Count:1b},{id:\"kamenridercraft:ichigotroso\",Count:1b},{id:\"kamenridercraft:ichigohead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ショッカーライダー No.12"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "ショッカーライダー",
+			"text": "登場作品:$(li)仮面ライダー (1971年漫画連載)$(li)MASKED RIDER EDITION -Missing Link- (2002年小説刊行)$(br2)$(l:ichigo/devices/typhoon#typhoon_shocker_rider_12)タイフーン(ショッカーライダーNo.12)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 II$(li)跳躍力上昇 III$(li)攻撃力上昇 II"
+		}
+	]
+}

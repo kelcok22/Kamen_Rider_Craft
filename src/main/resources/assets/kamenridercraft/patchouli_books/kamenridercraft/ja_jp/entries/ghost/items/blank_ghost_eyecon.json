@@ -1,0 +1,25 @@
+{
+	"name": "ブランクゴースト眼魂",
+	"icon": "kamenridercraft:blank_ghost_eyecon",
+	"category": "kamenridercraft:ghost/items",
+	"sortnum": 0,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダーゴースト (2015年TV放送)$(br2)仮面ライダーゴーストに関連するほとんどの武器と装備の作成、修理に使われます。$(br2)$(l:misc/blocks/machine_blocks#monolith)モノリス$(/l)に使用使用することで15の英雄眼魂やその他様々な眼魂を入手できます。$(br2)入手できる眼魂は次のページに記載"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:ghost/blank_ghost_eyecon",
+			"text": "$(l:misc/stageshow)ステージショー$(/l)内部で入手可能。$(br2)ドロップするmob:$(li)$(l:ghost/mobs/gamma_commandos)眼魔コマンド$(/l)$(li)$(l:ghost/mobs/igor)イゴール$(/l)$(li)$(l:ghost/mobs/necrom)仮面ライダーネクロム$(/l)$(li)$(l:ghost/mobs/dark_necrom)仮面ライダーダークネクロム$(/l)$(li)$(l:ghost/mobs/dark_ghost)仮面ライダーダークゴースト$(/l)"
+		},
+      {
+        "type": "patchouli:text",
+        "text": "入手できる眼魂:$(li)$(l:ghost/items/ghost_eyecons#ore_ghost_eyecon)オレゴースト眼魂$(/l) (42.1%)$(li)$(l:ghost/items/ghost_eyecons#specter_ghost_eyecon)スペクターゴースト眼魂$(/l) (31.6%)$(li)$(l:ghost/items/ghost_eyecons#zero_specter_ghost_eyecon)ゼロスペクターゴースト眼魂$(/l) (10.5%)$(li)$(l:ghost/items/ghost_eyecons#proto_ore_ghost_eyecon)プロトタイプオレゴースト眼魂$(/l) (5.3%)$(li)$(l:ghost/items/ghost_eyecons#kanon_specter_ghost_eyecon)カノンスペクターゴースト眼魂$(/l) (5.3%)$(li)$(l:ghost/items/ghost_eyecons#new_ore_ghost_eyecon)ニューオレゴースト眼魂$(/l) (5.3%)$(br2)15個の英雄眼魂を所持している状態でドロップ:$(li)$(l:ghost/items/ghost_eyecons#boost_ghost_eyecon)闘魂ブーストゴースト眼魂$(/l) (71.4%)$(li)$(l:ghost/items/ghost_eyecons#deep_specter_ghost_eyecon)ディープスペクターゴースト眼魂$(/l) (21.4%)"
+      },
+      {
+        "type": "patchouli:text",
+        "text": "$(li)$(l:ghost/items/ghost_eyecons#tousan_ghost_eyecon)トウサンゴースト眼魂$(/l) (7.1%)$(br2)15個の英雄眼魂と、$(li)$(l:ghost/items/ghost_eyecons#boost_ghost_eyecon)闘魂ブーストゴースト眼魂$(/l)、$(li)$(l:ghost/devices/eyecon_driver_g)アイコンドライバーG$(/l)を所持している状態でドロップ:$(li)$(l:ghost/items/ghost_eyecons#mugen_ghost_eyecon)ムゲンゴースト眼魂$(/l) (71.4%)$(li)$(l:ghost/items/ghost_eyecons#sin_specter_ghost_eyecon)シンスペクターゴースト眼魂$(/l) (14.3%)$(li)$(l:ghost/items/ghost_eyecons#tenkatoitsu_ghost_eyecon)テンカトウイツゴースト眼魂$(/l) (7.1%)$(li)$(l:ghost/items/ghost_eyecons#shinsengumi_ghost_eyecon)シンセングミゴースト眼魂$(/l) (7.1%)"
+      }
+	]
+}

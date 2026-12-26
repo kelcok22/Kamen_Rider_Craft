@@ -1,0 +1,52 @@
+{
+	"name": "ロストドライバー",
+	"icon": "kamenridercraft:lostdriver_joker",
+	"category": "kamenridercraft:w/devices",
+	"sortnum": 3,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"anchor": "lostdriver_joker",
+			"text": "登場作品:$(li)仮面ライダーW FOREVER AtoZ/運命のガイアメモリ (2010年劇場公開)$(br2)$(l:w/devices/armor)W装備一式$(/l)と共に装備すると$(l:w/riders/joker)仮面ライダージョーカー$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:w/lostdriver_joker"
+        },
+		{
+			"type": "patchouli:text",
+			"anchor": "lostdriver_cyclone",
+			"title": "ロストドライバー(サイクロン)",
+			"text": "登場作品:$(li)小説 仮面ライダーW 〜Zを継ぐ者〜 (2012年小説刊行)$(br2)$(l:w/devices/armor)W装備一式$(/l)と共に装備すると$(l:w/riders/cyclone)仮面ライダーサイクロン$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:w/lostdriver_cyclone"
+        },
+		{
+			"type": "patchouli:text",
+			"anchor": "lostdriver_skull",
+			"title": "ロストドライバー(スカル)",
+			"text": "登場作品:$(li)仮面ライダー×仮面ライダー W&ディケイド MOVIE大戦2010 (2009年劇場公開)$(br2)$(l:w/devices/armor)W装備一式$(/l)と共に装備すると$(l:w/riders/skull)仮面ライダースカル$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:w/lostdriver_skull"
+        },
+		{
+			"type": "patchouli:text",
+			"anchor": "lostdriver_eternal",
+			"title": "ロストドライバー(エターナル)",
+			"text": "登場作品:$(li)仮面ライダーW FOREVER AtoZ/運命のガイアメモリ (2010年劇場公開)$(br2)$(l:w/devices/armor)W装備一式$(/l)と共に装備すると$(l:w/riders/eternal)仮面ライダーエターナル$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:w/lostdriver_eternal",
+          "text": "ドロップするmob:$(li)$(l:w/mobs/eternal_mob)仮面ライダーエターナル$(/l)"
+        }
+	]
+}

@@ -1,0 +1,16 @@
+{
+	"name": "レンゲルラウザー",
+	"icon": "kamenridercraft:leanglerouzer",
+	"category": "kamenridercraft:blade/arsenal",
+	"sortnum": 3,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダーブレイド (2004年TV放送)$(br2)レンゲル$(l:blade/riders/leangle#leangle)基本フォーム$(/l)と$(l:blade/riders/leangle#jack)ジャックフォーム$(/l)と$(l:blade/riders/leangle#king)キングフォーム$(/l)の使用する武器として登場しました。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:blade/leanglerouzer"
+		}
+	]
+}

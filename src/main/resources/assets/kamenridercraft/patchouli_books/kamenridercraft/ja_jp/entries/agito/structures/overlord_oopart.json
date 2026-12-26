@@ -1,0 +1,21 @@
+{
+	"name": "オーバーロードのオーパーツ",
+	"icon": "kamenridercraft:overlord_oopart2",
+	"category": "kamenridercraft:agito/structures",
+	"sortnum": 0,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"title": "オーバーロードのオーパーツ",
+			"text": "登場作品:$(li)仮面ライダーアギト (2001年TV放送)$(br2)出現場所: 海岸、雪の砂浜$(br2)内部に$(l:agito/mobs/pantheras_luteus)パンテラス・ルテウス$(/l)のスポナーが生成されます。"
+		},
+		{
+			"type": "patchouli:image",
+			"border": true,
+			"images": [
+				"kamenridercraft:patchouli_books/kamenridercraft/images/overlord_oopart.png"
+			],
+			"title": " "
+		}
+	]
+}

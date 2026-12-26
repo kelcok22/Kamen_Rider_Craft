@@ -1,0 +1,36 @@
+{
+	"name": "アーマードライダーマリカ",
+	"icon": "kamenridercraft:genesis_driver_marika",
+	"category": "kamenridercraft:gaim/riders",
+	"sortnum": 28,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"anchor": "peach_energy",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:genesis_driver_marika\",components:{custom_data:{slot_tex1:\"kamenridercraft:peach_energy_lockseed\",slot_tex2:\"kamenridercraft:genesis_core\"}},Count:1b},{id:\"kamenridercraft:gaimlegs\",Count:1b},{id:\"kamenridercraft:gaimtroso\",Count:1b},{id:\"kamenridercraft:gaimhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ピーチエナジーアームズ",
+			"text": "$(l:gaim/items/energy_lockseeds#peach_energy_lockseed)ピーチエナジーロックシード$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "アーマードライダーマリカ",
+			"text": "登場作品:$(li)仮面ライダー鎧武 (2013年TV放送)$(br2)$(l:gaim/devices/genesis_driver#genesis_driver_marika)ゲネシスドライバー(マリカ)$(/l)を装備することで変身可能。$(br2)このフォームはすべてのゲネシスドライバー使用者が変身できます。$(br2)ステータス効果:$(li)暗視$(li)採掘速度上昇 II$(li)満腹度回復$(li)攻撃力上昇 II"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "fourze",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:genesis_driver_marika\",components:{custom_data:{slot_tex1:\"kamenridercraft:fourze_lockseed\",slot_tex2:\"kamenridercraft:genesis_core\"}},Count:1b},{id:\"kamenridercraft:gaimlegs\",Count:1b},{id:\"kamenridercraft:gaimtroso\",Count:1b},{id:\"kamenridercraft:gaimhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "フォーゼアームズ",
+			"text": "$(l:gaim/items/lockseeds#fourze_lockseed)フォーゼロックシード$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "アーマードライダーマリカ",
+			"text": "登場作品:$(li)仮面ライダーバトル ガンバライジング (2013年アーケード初登場)$(br2)$(l:gaim/devices/genesis_driver#genesis_driver_marika)ゲネシスドライバー(マリカ)$(/l)を装備することで変身可能。$(br2)このフォームはすべてのアーマードライダーが変身できます。$(br2)ステータス効果:$(li)移動速度上昇$(li)満腹度回復$(li)跳躍力上昇 II"
+		}
+	]
+}

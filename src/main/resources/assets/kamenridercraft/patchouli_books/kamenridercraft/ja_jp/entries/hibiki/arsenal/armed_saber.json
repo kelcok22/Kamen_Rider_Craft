@@ -1,0 +1,16 @@
+{
+	"name": "音撃増幅剣・装甲声剣",
+	"icon": "kamenridercraft:armed_saber",
+	"category": "kamenridercraft:hibiki/arsenal",
+	"sortnum": 1,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダー響鬼 (2005年TV放送)$(br2)$(l:hibiki/riders/hibiki#armed)装甲響鬼$(/l)の使用する武器として登場しました。$(br2)$(l:hibiki/devices/ongekiko#hibikidriver)音撃鼓・火炎鼓$(/l)装備時に使用すると$(l:hibiki/riders/hibiki#armed)装甲響鬼$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:hibiki/armed_saber"
+		}
+	]
+}

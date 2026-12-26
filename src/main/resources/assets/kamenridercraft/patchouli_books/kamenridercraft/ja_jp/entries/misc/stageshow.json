@@ -1,0 +1,33 @@
+{
+	"name": "ステージショー",
+	"icon": "minecraft:red_wool",
+	"category": "kamenridercraft:misc/misc",
+	"sortnum": 2,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"title": "ステージショー",
+			"text": "出現場所:森林、平原、サバンナ、ヒマワリ平原$(br2)様々なライダーシリーズごとのチェストの中身(入手アイテムは次のページに記載)"
+		},
+		{
+			"type": "patchouli:image",
+			"border": true,
+			"images": [
+              "kamenridercraft:patchouli_books/kamenridercraft/images/stageshow.png"
+			],
+			"title": " "
+		},
+      {
+        "type": "patchouli:text",
+        "text": "ウィザードのチェストからの入手アイテム:$(li)3-7 $(l:wizard/items/magic_stones#wizardgem)オレンジの魔宝石$(/l) (x1-2)$(li)1 $(l:wizard/items/wizard_rings#dark_ring)ダークウィザードリング$(/l)$(br2)鎧武のチェストからの入手アイテム:$(li)3-7 $(l:gaim/items/himawari_lockseed)ヒマワリロックシード$(/l) (x1-2)$(li)1 $(l:gaim/items/lockseeds#maja_lockseed)魔蛇ロックシード$(/l) (83.3%)$(li)1 $(l:gaim/items/lockseeds#kabi_orange_lockseed)黴オレンジロックシード$(/l) (16.7%)$(br2)ゴーストのチェストからの入手アイテム:$(li)3-7 $(l:ghost/items/blank_ghost_eyecon)ブランクゴースト眼魂$(/l) (x1-2)$(li)1 $(l:ghost/items/ghost_eyecons#new_ore_ghost_eyecon)ニューオレゴースト眼魂$(/l)"
+      },
+		{
+			"type": "patchouli:text",
+			"text": "リバイスのチェストからの入手アイテム:$(li)3-7 $(l:revice/items/proto_vistamp)ブランクバイスタンプ$(/l) (x1-2)$(li)1 $(l:revice/items/vistamps#blood_vade_vistamp)ブラッドベイドバイスタンプ$(/l)$(br2)ギーツのチェストからの入手アイテム:$(li)3-7 $(l:geats/items/blank_rider_core_id)ブランクライダーのコアID$(/l) (x1-2)$(li)1 $(l:geats/items/rider_core_ids#geats_rider_core_id_osaka)仮面ライダー大阪ギーツコアID$(/l) (22.2%)$(li)1 $(l:geats/items/rider_core_ids#geats_rider_core_id_fukuoka)仮面ライダー福岡ギーツコアID$(/l) (22.2%)$(li)1 $(l:geats/items/rider_core_ids#geats_rider_core_id_nagoya)仮面ライダー名古屋ギーツコアID$(/l) (22.2%)$(li)1 $(l:geats/items/rider_core_ids#geats_rider_core_id_tokyo)仮面ライダー東京ギーツコアID$(/l) (22.2%)$(li)1 $(l:geats/arsenal/laser_raise_bazooka)レーザーレイズバズーカ$(/l) (11.1%)"
+		},
+		{
+			"type": "patchouli:text",
+			"text": "ガヴのチェストからの入手アイテム:$(li)3-7 $(l:gavv/items/blank_gochizo)ブランクゴチゾウ$(/l) (x1-2)$(li)1 $(l:gavv/items/gochizo#partea_gochizo)パーティースコーンゴチゾウ$(/l) (20%)$(li)1 $(l:gavv/items/gochizo#kinchoco_gochizo)金チョコゴチゾウ$(/l) (20%)$(li)1 $(l:gavv/items/gochizo#uirou_gochizo)ういろうゴチゾウ$(/l) (20%)$(li)1 $(l:gavv/items/gochizo#mensen_gochizo)メンセンゴチゾウ$(/l) (20%)$(li)1 $(l:gavv/items/gochizo#takosen_gochizo)たこせんゴチゾウ$(/l) (10%)$(li)1 $(l:gavv/items/gochizo#ningyo_gochizo)ニンギョーゴチゾウ$(/l) (10%)$(br2)ゼッツのチェストからの入手アイテム:$(li)3-7 $(l:zeztz/items/code_capsem)コードカプセム$(/l) (x1-2)$(li)1 $(l:zeztz/items/capsems#charge_capsem)チャージカプセム$(/l)"
+		}
+    ]
+}

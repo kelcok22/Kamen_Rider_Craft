@@ -1,0 +1,2411 @@
+{
+	"name": "ライドケミーカード",
+	"icon": "kamenridercraft:hopper1_ride_chemy_card",
+	"category": "kamenridercraft:gotchard/items",
+	"sortnum": 1,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"anchor": "hopper1_ride_chemy_card",
+			"text": "登場作品:$(li)仮面ライダーガッチャード (2023年TV放送)$(br2)$(l:gotchard/devices/gotchardriver)ガッチャードライバー$(/l)の作成に使用されます。$(br2)$(l:gotchard/devices/gotchardriver)ガッチャードライバー$(/l)装備時に使用すると$(l:gotchard/riders/gotchard#steamhopper)スチームホッパー$(/l)に変身できます。$(br2)$(l:gotchard/devices/gotchardriver_brother)ブラザーガッチャードライバー$(/l)装備時及び$(l:gotchard/riders/gotchard#rainbow_gotchard)レインボーガッチャード$(/l)変身時に使用すると$(l:gotchard/riders/gotcharbrothers#steamhopper)ガッチャーブラザーズスチームホッパー$(/l)に変身または召喚できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:hopper1_ride_chemy_card",
+			"title": " ",
+			"text": "$(l:gotchard/arsenal/chemy_riser)ケミーライザー$(/l)に$(l:gotchard/items/blank_ride_chemy_card)ブランクカード$(/l)と$(l:gotchard/items/alchemist_rings#alchemist_ring_blue)アルケミストリング(青)$(/l)を装填した状態で使用することで一定確率で入手可能。$(br2)ドロップするmob:$(li)$(l:gotchard/mobs/malgam)マルガム$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "pikahotaru_ride_chemy_card",
+			"title": "ピカホタル",
+			"text": "登場作品:$(li)仮面ライダーガッチャード (2023年TV放送)$(br2)$(l:gotchard/devices/gotchardriver)ガッチャードライバー$(/l)装備時に使用すると$(l:gotchard/riders/gotchard#smahotaru)スマホタル$(/l)に変身できます。$(br2)$(l:gotchard/devices/gotchardriver_brother)ブラザーガッチャードライバー$(/l)装備時及び$(l:gotchard/riders/gotchard#rainbow_gotchard)レインボーガッチャード$(/l)変身時に使用すると$(l:gotchard/riders/gotcharbrothers#smahotaru)ガッチャーブラザーズスマホタル$(/l)に変身または召喚できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:pikahotaru_ride_chemy_card",
+			"title": " ",
+			"text": "$(l:gotchard/arsenal/chemy_riser)ケミーライザー$(/l)に$(l:gotchard/items/blank_ride_chemy_card)ブランクカード$(/l)と$(l:gotchard/items/alchemist_rings#alchemist_ring_blue)アルケミストリング(青)$(/l)を装填した状態で使用することで一定確率で入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "gengenchoucho_ride_chemy_card",
+			"title": "ゲンゲンチョウチョ",
+			"text": "登場作品:$(li)仮面ライダーガッチャード (2023年TV放送)$(br2)$(l:gotchard/devices/gotchardriver)ガッチャードライバー$(/l)装備時に使用すると$(l:gotchard/riders/gotchard#bulletchoucho)バレットチョウチョ$(/l)に変身できます。$(br2)$(l:gotchard/devices/gotchardriver_brother)ブラザーガッチャードライバー$(/l)装備時及び$(l:gotchard/riders/gotchard#rainbow_gotchard)レインボーガッチャード$(/l)変身時に使用すると$(l:gotchard/riders/gotcharbrothers#bulletchoucho)ガッチャーブラザーズバレットチョウチョ$(/l)に変身または召喚できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:gengenchoucho_ride_chemy_card",
+			"title": " ",
+			"text": "$(l:gotchard/arsenal/chemy_riser)ケミーライザー$(/l)に$(l:gotchard/items/blank_ride_chemy_card)ブランクカード$(/l)と$(l:gotchard/items/alchemist_rings#alchemist_ring_blue)アルケミストリング(青)$(/l)を装填した状態で使用することで一定確率で入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "bakuonzemi_ride_chemy_card",
+			"title": "バクオンゼミ",
+			"text": "登場作品:$(li)仮面ライダーガッチャード (2023年TV放送)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:bakuonzemi_ride_chemy_card",
+			"title": " ",
+			"text": "$(l:gotchard/arsenal/chemy_riser)ケミーライザー$(/l)に$(l:gotchard/items/blank_ride_chemy_card)ブランクカード$(/l)と$(l:gotchard/items/alchemist_rings#alchemist_ring_blue)アルケミストリング(青)$(/l)を装填した状態で使用することで一定確率で入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "antrooper_ride_chemy_card",
+			"title": "アントルーパー",
+			"text": "登場作品:$(li)仮面ライダーガッチャード (2023年TV放送)$(br2)$(l:gotchard/devices/gotchardriver)ガッチャードライバー$(/l)装備時に使用すると$(l:gotchard/riders/gotchard#antwrestler)アントレスラー$(/l)に変身できます。$(br2)$(l:gotchard/devices/gotchardriver_brother)ブラザーガッチャードライバー$(/l)装備時及び$(l:gotchard/riders/gotchard#rainbow_gotchard)レインボーガッチャード$(/l)変身時に使用すると$(l:gotchard/riders/gotcharbrothers#antwrestler)ガッチャーブラザーズアントレスラー$(/l)に変身または召喚できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:antrooper_ride_chemy_card",
+			"title": " ",
+			"text": "$(l:gotchard/arsenal/chemy_riser)ケミーライザー$(/l)に$(l:gotchard/items/blank_ride_chemy_card)ブランクカード$(/l)と$(l:gotchard/items/alchemist_rings#alchemist_ring_blue)アルケミストリング(青)$(/l)を装填した状態で使用することで一定確率で入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "greatonbo_ride_chemy_card",
+			"title": "グレイトンボ",
+			"text": "登場作品:$(li)仮面ライダーガッチャード (2023年TV放送)$(br2)$(l:gotchard/devices/gotchardriver)ガッチャードライバー$(/l)装備時に使用すると$(l:gotchard/riders/gotchard#greatsasorry)グレイトサソーリー$(/l)に変身できます。$(br2)$(l:gotchard/devices/gotchardriver_brother)ブラザーガッチャードライバー$(/l)装備時及び$(l:gotchard/riders/gotchard#rainbow_gotchard)レインボーガッチャード$(/l)変身時に使用すると$(l:gotchard/riders/gotcharbrothers#greatsasorry)ガッチャーブラザーズグレイトサソーリー$(/l)に変身または召喚できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:greatonbo_ride_chemy_card",
+			"title": " ",
+			"text": "$(l:gotchard/arsenal/chemy_riser)ケミーライザー$(/l)に$(l:gotchard/items/blank_ride_chemy_card)ブランクカード$(/l)と$(l:gotchard/items/alchemist_rings#alchemist_ring_blue)アルケミストリング(青)$(/l)を装填した状態で使用することで一定確率で入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "stagvine_ride_chemy_card",
+			"title": "スタッグバイン",
+			"text": "登場作品:$(li)仮面ライダーガッチャード (2023年TV放送)$(br2)$(l:gotchard/devices/gotchardriver)ガッチャードライバー$(/l)装備時に使用すると$(l:gotchard/riders/gotchard#stagmirror)スタッグミラー$(/l)に変身できます。$(br2)$(l:gotchard/devices/gotchardriver_brother)ブラザーガッチャードライバー$(/l)装備時及び$(l:gotchard/riders/gotchard#rainbow_gotchard)レインボーガッチャード$(/l)変身時に使用すると$(l:gotchard/riders/gotcharbrothers#stagmirror)ガッチャーブラザーズスタッグミラー$(/l)に変身または召喚できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:stagvine_ride_chemy_card",
+			"title": " ",
+			"text": "$(l:gotchard/arsenal/chemy_riser)ケミーライザー$(/l)に$(l:gotchard/items/blank_ride_chemy_card)ブランクカード$(/l)と$(l:gotchard/items/alchemist_rings#alchemist_ring_blue)アルケミストリング(青)$(/l)を装填した状態で使用することで一定確率で入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "kaiserbee_ride_chemy_card",
+			"title": "カイザービー",
+			"text": "登場作品:$(li)仮面ライダーガッチャード (2023年TV放送)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:kaiserbee_ride_chemy_card",
+			"title": " ",
+			"text": "$(l:gotchard/arsenal/chemy_riser)ケミーライザー$(/l)に$(l:gotchard/items/blank_ride_chemy_card)ブランクカード$(/l)と$(l:gotchard/items/alchemist_rings#alchemist_ring_blue)アルケミストリング(青)$(/l)を装填した状態で使用することで一定確率で入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "kamantis_ride_chemy_card",
+			"title": "カマンティス",
+			"text": "登場作品:$(li)仮面ライダーガッチャード (2023年TV放送)$(br2)$(l:gotchard/devices/gotchardriver)ガッチャードライバー$(/l)装備時に使用すると$(l:gotchard/riders/gotchard#odorimantis)オドリマンティス$(/l)に変身できます。$(br2)$(l:gotchard/devices/gotchardriver_brother)ブラザーガッチャードライバー$(/l)装備時及び$(l:gotchard/riders/gotchard#rainbow_gotchard)レインボーガッチャード$(/l)変身時に使用すると$(l:gotchard/riders/gotcharbrothers#odorimantis)ガッチャーブラザーズオドリマンティス$(/l)に変身または召喚できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:kamantis_ride_chemy_card",
+			"title": " ",
+			"text": "$(l:gotchard/arsenal/chemy_riser)ケミーライザー$(/l)に$(l:gotchard/items/blank_ride_chemy_card)ブランクカード$(/l)と$(l:gotchard/items/alchemist_rings#alchemist_ring_blue)アルケミストリング(青)$(/l)を装填した状態で使用することで一定確率で入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "beetlx_ride_chemy_card",
+			"title": "ビートルクス",
+			"text": "登場作品:$(li)仮面ライダーガッチャード (2023年TV放送)"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:gotchard/beetlx_ride_chemy_card"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "odorippa_ride_chemy_card",
+			"title": "オドリッパ",
+			"text": "登場作品:$(li)仮面ライダーガッチャード (2023年TV放送)$(br2)$(l:gotchard/devices/gotchardriver)ガッチャードライバー$(/l)装備時に使用すると$(l:gotchard/riders/gotchard#odorimantis)オドリマンティス$(/l)に変身できます。$(br2)$(l:gotchard/devices/gotchardriver_brother)ブラザーガッチャードライバー$(/l)装備時及び$(l:gotchard/riders/gotchard#rainbow_gotchard)レインボーガッチャード$(/l)変身時に使用すると$(l:gotchard/riders/gotcharbrothers#odorimantis)ガッチャーブラザーズオドリマンティス$(/l)に変身または召喚できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:odorippa_ride_chemy_card",
+			"title": " ",
+			"text": "$(l:gotchard/arsenal/chemy_riser_supana)ケミーライザー(黒鋼スパナver.)$(/l)に$(l:gotchard/items/blank_ride_chemy_card)ブランクカード$(/l)と$(l:gotchard/items/alchemist_rings#alchemist_ring_green)アルケミストリング(緑)$(/l)を装填した状態で使用することで一定確率で入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "dokkirimajin_ride_chemy_card",
+			"title": "ドッキリマジシャン",
+			"text": "登場作品:$(li)仮面ライダーガッチャード (2023年TV放送)$(br2)$(l:gotchard/devices/gotchardriver)ガッチャードライバー$(/l)装備時に使用すると$(l:gotchard/riders/gotchard#dokkirishovel)ドッキリショベル$(/l)に変身できます。$(br2)$(l:gotchard/devices/gotchardriver_brother)ブラザーガッチャードライバー$(/l)装備時及び$(l:gotchard/riders/gotchard#rainbow_gotchard)レインボーガッチャード$(/l)変身時に使用すると$(l:gotchard/riders/gotcharbrothers#dokkirishovel)ガッチャーブラザーズドッキリショベル$(/l)に変身または召喚できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:dokkirimajin_ride_chemy_card",
+			"title": " ",
+			"text": "$(l:gotchard/arsenal/chemy_riser_supana)ケミーライザー(黒鋼スパナver.)$(/l)に$(l:gotchard/items/blank_ride_chemy_card)ブランクカード$(/l)と$(l:gotchard/items/alchemist_rings#alchemist_ring_green)アルケミストリング(緑)$(/l)を装填した状態で使用することで一定確率で入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "doctorkozo_ride_chemy_card",
+			"title": "ドクターコゾー",
+			"text": "登場作品:$(li)仮面ライダーガッチャード (2023年TV放送)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:doctorkozo_ride_chemy_card",
+			"title": " ",
+			"text": "$(l:gotchard/arsenal/chemy_riser_supana)ケミーライザー(黒鋼スパナver.)$(/l)に$(l:gotchard/items/blank_ride_chemy_card)ブランクカード$(/l)と$(l:gotchard/items/alchemist_rings#alchemist_ring_green)アルケミストリング(緑)$(/l)を装填した状態で使用することで一定確率で入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "pilets_ride_chemy_card",
+			"title": "パイレッツ",
+			"text": "登場作品:$(li)仮面ライダーガッチャード (2023年TV放送)$(br2)$(l:gotchard/devices/gotchardriver)ガッチャードライバー$(/l)装備時に使用すると$(l:gotchard/riders/gotchard#madpirates)マッドパイレーツ$(/l)に変身できます。$(br2)$(l:gotchard/devices/gotchardriver_brother)ブラザーガッチャードライバー$(/l)装備時及び$(l:gotchard/riders/gotchard#rainbow_gotchard)レインボーガッチャード$(/l)変身時に使用すると$(l:gotchard/riders/gotcharbrothers#madpirates)ガッチャーブラザーズマッドパイレーツ$(/l)に変身または召喚できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:pilets_ride_chemy_card",
+			"title": " ",
+			"text": "$(l:gotchard/arsenal/chemy_riser_supana)ケミーライザー(黒鋼スパナver.)$(/l)に$(l:gotchard/items/blank_ride_chemy_card)ブランクカード$(/l)と$(l:gotchard/items/alchemist_rings#alchemist_ring_green)アルケミストリング(緑)$(/l)を装填した状態で使用することで一定確率で入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "wrestler_g_ride_chemy_card",
+			"title": "レスラーG",
+			"text": "登場作品:$(li)仮面ライダーガッチャード (2023年TV放送)$(br2)$(l:gotchard/devices/gotchardriver)ガッチャードライバー$(/l)装備時に使用すると$(l:gotchard/riders/gotchard#antwrestler)アントレスラー$(/l)に変身できます。$(br2)$(l:gotchard/devices/gotchardriver_brother)ブラザーガッチャードライバー$(/l)装備時及び$(l:gotchard/riders/gotchard#rainbow_gotchard)レインボーガッチャード$(/l)変身時に使用すると$(l:gotchard/riders/gotcharbrothers#antwrestler)ガッチャーブラザーズアントレスラー$(/l)に変身または召喚できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:wrestler_g_ride_chemy_card",
+			"title": " ",
+			"text": "$(l:gotchard/arsenal/chemy_riser_supana)ケミーライザー(黒鋼スパナver.)$(/l)に$(l:gotchard/items/blank_ride_chemy_card)ブランクカード$(/l)と$(l:gotchard/items/alchemist_rings#alchemist_ring_green)アルケミストリング(緑)$(/l)を装填した状態で使用することで一定確率で入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "sasukemaru_ride_chemy_card",
+			"title": "サスケマル",
+			"text": "登場作品:$(li)仮面ライダーガッチャード (2023年TV放送)$(br2)$(l:gotchard/devices/gotchardriver)ガッチャードライバー$(/l)装備時に使用すると$(l:gotchard/riders/gotchard#energymaru)エナジーマル$(/l)に変身できます。$(br2)$(l:gotchard/devices/gotchardriver_brother)ブラザーガッチャードライバー$(/l)装備時及び$(l:gotchard/riders/gotchard#rainbow_gotchard)レインボーガッチャード$(/l)変身時に使用すると$(l:gotchard/riders/gotcharbrothers#energymaru)ガッチャーブラザーズエナジーマル$(/l)に変身または召喚できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:sasukemaru_ride_chemy_card",
+			"title": " ",
+			"text": "$(l:gotchard/arsenal/chemy_riser_supana)ケミーライザー(黒鋼スパナver.)$(/l)に$(l:gotchard/items/blank_ride_chemy_card)ブランクカード$(/l)と$(l:gotchard/items/alchemist_rings#alchemist_ring_green)アルケミストリング(緑)$(/l)を装填した状態で使用することで一定確率で入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "bulletbaang_ride_chemy_card",
+			"title": "バレットバーン",
+			"text": "登場作品:$(li)仮面ライダーガッチャード (2023年TV放送)$(br2)$(l:gotchard/devices/gotchardriver)ガッチャードライバー$(/l)装備時に使用すると$(l:gotchard/riders/gotchard#bulletchoucho)バレットチョウチョ$(/l)に変身できます。$(br2)$(l:gotchard/devices/gotchardriver_brother)ブラザーガッチャードライバー$(/l)装備時及び$(l:gotchard/riders/gotchard#rainbow_gotchard)レインボーガッチャード$(/l)変身時に使用すると$(l:gotchard/riders/gotcharbrothers#bulletchoucho)ガッチャーブラザーズバレットチョウチョ$(/l)に変身または召喚できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:bulletbaang_ride_chemy_card",
+			"title": " ",
+			"text": "$(l:gotchard/arsenal/chemy_riser_supana)ケミーライザー(黒鋼スパナver.)$(/l)に$(l:gotchard/items/blank_ride_chemy_card)ブランクカード$(/l)と$(l:gotchard/items/alchemist_rings#alchemist_ring_green)アルケミストリング(緑)$(/l)を装填した状態で使用することで一定確率で入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "apparebushido_ride_chemy_card",
+			"title": "アッパレブシドー",
+			"text": "登場作品:$(li)仮面ライダーガッチャード (2023年TV放送)$(br2)$(l:gotchard/devices/gotchardriver)ガッチャードライバー$(/l)装備時に使用すると$(l:gotchard/riders/gotchard#appareskebow)アッパレスケボー$(/l)に変身できます。$(br2)$(l:gotchard/devices/gotchardriver_brother)ブラザーガッチャードライバー$(/l)装備時及び$(l:gotchard/riders/gotchard#rainbow_gotchard)レインボーガッチャード$(/l)変身時に使用すると$(l:gotchard/riders/gotcharbrothers#appareskebow)ガッチャーブラザーズアッパレスケボー$(/l)に変身または召喚できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:apparebushido_ride_chemy_card",
+			"title": " ",
+			"text": "$(l:gotchard/arsenal/chemy_riser_supana)ケミーライザー(黒鋼スパナver.)$(/l)に$(l:gotchard/items/blank_ride_chemy_card)ブランクカード$(/l)と$(l:gotchard/items/alchemist_rings#alchemist_ring_green)アルケミストリング(緑)$(/l)を装填した状態で使用することで一定確率で入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "karyudos_ride_chemy_card",
+			"title": "カリュードス",
+			"text": "登場作品:$(li)仮面ライダーガッチャード (2023年TV放送)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:karyudos_ride_chemy_card",
+			"title": " ",
+			"text": "$(l:gotchard/arsenal/chemy_riser_supana)ケミーライザー(黒鋼スパナver.)$(/l)に$(l:gotchard/items/blank_ride_chemy_card)ブランクカード$(/l)と$(l:gotchard/items/alchemist_rings#alchemist_ring_green)アルケミストリング(緑)$(/l)を装填した状態で使用することで一定確率で入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "x_wizard_ride_chemy_card",
+			"title": "クロスウィザード",
+			"text": "登場作品:$(li)仮面ライダーガッチャード (2023年TV放送)"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:gotchard/x_wizard_ride_chemy_card"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "spicle_ride_chemy_card",
+			"title": "スパイクル",
+			"text": "登場作品:$(li)仮面ライダーガッチャード (2023年TV放送)$(br2)$(l:gotchard/devices/gotchardriver)ガッチャードライバー$(/l)装備時に使用すると$(l:gotchard/riders/gotchard#spiclewhale)スパイクルホエール$(/l)に変身できます。$(br2)$(l:gotchard/devices/gotchardriver_brother)ブラザーガッチャードライバー$(/l)装備時及び$(l:gotchard/riders/gotchard#rainbow_gotchard)レインボーガッチャード$(/l)変身時に使用すると$(l:gotchard/riders/gotcharbrothers#spiclewhale)ガッチャーブラザーズスパイクルホエール$(/l)に変身または召喚できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:spicle_ride_chemy_card",
+			"title": " ",
+			"text": "$(l:gotchard/arsenal/chemy_riser_supana)ケミーライザー(黒鋼スパナver.)$(/l)に$(l:gotchard/items/blank_ride_chemy_card)ブランクカード$(/l)と$(l:gotchard/items/alchemist_rings#alchemist_ring_blue)アルケミストリング(青)$(/l)を装填した状態で使用することで一定確率で入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "skebows_ride_chemy_card",
+			"title": "スケボーズ",
+			"text": "登場作品:$(li)仮面ライダーガッチャード (2023年TV放送)$(br2)$(l:gotchard/devices/gotchardriver)ガッチャードライバー$(/l)装備時に使用すると$(l:gotchard/riders/gotchard#appareskebow)アッパレスケボー$(/l)に変身できます。$(br2)$(l:gotchard/devices/gotchardriver_brother)ブラザーガッチャードライバー$(/l)装備時及び$(l:gotchard/riders/gotchard#rainbow_gotchard)レインボーガッチャード$(/l)変身時に使用すると$(l:gotchard/riders/gotcharbrothers#appareskebow)ガッチャーブラザーズアッパレスケボー$(/l)に変身または召喚できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:skebows_ride_chemy_card",
+			"title": " ",
+			"text": "$(l:gotchard/arsenal/chemy_riser_supana)ケミーライザー(黒鋼スパナver.)$(/l)に$(l:gotchard/items/blank_ride_chemy_card)ブランクカード$(/l)と$(l:gotchard/items/alchemist_rings#alchemist_ring_blue)アルケミストリング(青)$(/l)を装填した状態で使用することで一定確率で入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "hiikescue_ride_chemy_card",
+			"title": "ヒーケスキュー",
+			"text": "登場作品:$(li)仮面ライダーガッチャード (2023年TV放送)$(br2)$(l:gotchard/devices/gotchardriver)ガッチャードライバー$(/l)装備時に使用すると$(l:gotchard/riders/gotchard#hiikesurose)ヒーケスローズ$(/l)に変身できます。$(br2)$(l:gotchard/devices/gotchardriver_brother)ブラザーガッチャードライバー$(/l)装備時及び$(l:gotchard/riders/gotchard#rainbow_gotchard)レインボーガッチャード$(/l)変身時に使用すると$(l:gotchard/riders/gotcharbrothers#hiikesurose)ガッチャーブラザーズヒーケスローズ$(/l)に変身または召喚できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:hiikescue_ride_chemy_card",
+			"title": " ",
+			"text": "$(l:gotchard/arsenal/chemy_riser_supana)ケミーライザー(黒鋼スパナver.)$(/l)に$(l:gotchard/items/blank_ride_chemy_card)ブランクカード$(/l)と$(l:gotchard/items/alchemist_rings#alchemist_ring_blue)アルケミストリング(青)$(/l)を装填した状態で使用することで一定確率で入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "gekiocopter_ride_chemy_card",
+			"title": "ゲキオコプター",
+			"text": "登場作品:$(li)仮面ライダーガッチャード (2023年TV放送)$(br2)$(l:gotchard/devices/valvaradraw_buckle)ヴァルバラドローバックル$(/l)装備時に使用すると$(l:gotchard/riders/valvarad#gekiocopter)ゲキオコプターカスタム$(/l)に変身できます。$(l:gotchard/riders/valvarad_rider#angecopter)エンジェコプターカスタム$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:gekiocopter_ride_chemy_card",
+			"title": " ",
+			"text": "$(l:gotchard/arsenal/chemy_riser_supana)ケミーライザー(黒鋼スパナver.)$(/l)に$(l:gotchard/items/blank_ride_chemy_card)ブランクカード$(/l)と$(l:gotchard/items/alchemist_rings#alchemist_ring_blue)アルケミストリング(青)$(/l)を装填した状態で使用することで一定確率で入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "deepmariner_ride_chemy_card",
+			"title": "ディープマリナー",
+			"text": "登場作品:$(li)仮面ライダーガッチャード (2023年TV放送)$(br2)$(l:gotchard/devices/gotchardriver)ガッチャードライバー$(/l)装備時に使用すると$(l:gotchard/riders/gotchard#venommariner)ヴェノムマリナー$(/l)に変身できます。$(br2)$(l:gotchard/devices/gotchardriver_brother)ブラザーガッチャードライバー$(/l)装備時及び$(l:gotchard/riders/gotchard#rainbow_gotchard)レインボーガッチャード$(/l)変身時に使用すると$(l:gotchard/riders/gotcharbrothers#venommariner)ガッチャーブラザーズヴェノムマリナー$(/l)に変身または召喚できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:deepmariner_ride_chemy_card",
+			"title": " ",
+			"text": "$(l:gotchard/arsenal/chemy_riser_supana)ケミーライザー(黒鋼スパナver.)$(/l)に$(l:gotchard/items/blank_ride_chemy_card)ブランクカード$(/l)と$(l:gotchard/items/alchemist_rings#alchemist_ring_blue)アルケミストリング(青)$(/l)を装填した状態で使用することで一定確率で入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "madwheel_ride_chemy_card",
+			"title": "マッドウィール",
+			"text": "登場作品:$(li)仮面ライダーガッチャード (2023年TV放送)$(br2)$(l:gotchard/arsenal/valvarusher)ヴァルバラッシャー$(/l)の作成に使用されます。$(br2)$(l:gotchard/devices/gotchardriver)ガッチャードライバー$(/l)装備時に使用すると$(l:gotchard/riders/gotchard#madpirates)マッドパイレーツ$(/l)に変身できます。$(br2)$(l:gotchard/devices/gotchardriver_brother)ブラザーガッチャードライバー$(/l)装備時及び$(l:gotchard/riders/gotchard#rainbow_gotchard)レインボーガッチャード$(/l)変身時に使用すると$(l:gotchard/riders/gotcharbrothers#madpirates)ガッチャーブラザーズマッドパイレーツ$(/l)に変身または召喚できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:madwheel_ride_chemy_card",
+			"title": " ",
+			"text": "$(l:gotchard/arsenal/chemy_riser_supana)ケミーライザー(黒鋼スパナver.)$(/l)に$(l:gotchard/items/blank_ride_chemy_card)ブランクカード$(/l)と$(l:gotchard/items/alchemist_rings#alchemist_ring_blue)アルケミストリング(青)$(/l)を装填した状態で使用することで一定確率で入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "machwheel_ride_chemy_card",
+			"title": "マッハウィール",
+			"text": "登場作品:$(li)仮面ライダーガッチャード (2023年TV放送)$(br2)$(l:gotchard/devices/valvaradriver)ヴァルバラドライバー$(/l)の作成に使用されます。$(br2)$(l:gotchard/devices/valvaradraw_buckle)ヴァルバラドローバックル$(/l)装備時に使用すると$(l:gotchard/riders/valvarad#madwheel)基本フォーム$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:gotchard/machwheel_ride_chemy_card",
+			"title": " "
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "golddash_ride_chemy_card",
+			"title": "ゴルドダッシュ",
+			"text": "登場作品:$(li)仮面ライダーガッチャード (2023年TV放送)$(br2)$(l:gotchard/devices/gotchardriver)ガッチャードライバー$(/l)装備時に使用すると$(l:gotchard/riders/gotchard#goldmechanichor)ゴルドメカニッカー$(/l)に変身できます。$(br2)$(l:gotchard/devices/gotchardriver_brother)ブラザーガッチャードライバー$(/l)装備時及び$(l:gotchard/riders/gotchard#rainbow_gotchard)レインボーガッチャード$(/l)変身時に使用すると$(l:gotchard/riders/gotcharbrothers#goldmechanichor)ガッチャーブラザーズゴルドメカニッカー$(/l)に変身または召喚できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:golddash_ride_chemy_card",
+			"title": " ",
+			"text": "$(l:gotchard/arsenal/chemy_riser_supana)ケミーライザー(黒鋼スパナver.)$(/l)に$(l:gotchard/items/blank_ride_chemy_card)ブランクカード$(/l)と$(l:gotchard/items/alchemist_rings#alchemist_ring_blue)アルケミストリング(青)$(/l)を装填した状態で使用することで一定確率で入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "gutsshovel_ride_chemy_card",
+			"title": "ガッツショベル",
+			"text": "登場作品:$(li)仮面ライダーガッチャード (2023年TV放送)$(br2)$(l:gotchard/devices/gotchardriver)ガッチャードライバー$(/l)装備時に使用すると$(l:gotchard/riders/gotchard#dokkirishovel)ドッキリショベル$(/l)に変身できます。$(br2)$(l:gotchard/devices/gotchardriver_brother)ブラザーガッチャードライバー$(/l)装備時及び$(l:gotchard/riders/gotchard#rainbow_gotchard)レインボーガッチャード$(/l)変身時に使用すると$(l:gotchard/riders/gotcharbrothers#dokkirishovel)ガッチャーブラザーズドッキリショベル$(/l)に変身または召喚できます。$(br2)$(l:gotchard/devices/valvaradraw_buckle)ヴァルバラドローバックル$(/l)装備時に使用すると$(l:gotchard/riders/valvarad#gutsshovel)ガッツショベル$(/l)に変身できます。$(l:gotchard/devices/valvaradriver)ヴァルバラドライバー$(/l)装備時に使用すると$(l:gotchard/riders/valvarad_rider#orochishovel)オロチショベルカスタム$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:gutsshovel_ride_chemy_card",
+			"title": " ",
+			"text": "$(l:gotchard/arsenal/chemy_riser_supana)ケミーライザー(黒鋼スパナver.)$(/l)に$(l:gotchard/items/blank_ride_chemy_card)ブランクカード$(/l)と$(l:gotchard/items/alchemist_rings#alchemist_ring_blue)アルケミストリング(青)$(/l)を装填した状態で使用することで一定確率で入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "steamliner_ride_chemy_card",
+			"title": "スチームライナー",
+			"text": "登場作品:$(li)仮面ライダーガッチャード (2023年TV放送)$(br2)$(l:gotchard/devices/gotchardriver)ガッチャードライバー$(/l)に変身できます。$(br2)$(l:gotchard/devices/gotchardriver)ガッチャードライバー$(/l)装備時に使用すると$(l:gotchard/riders/gotchard#steamhopper)スチームホッパー$(/l)に変身できます。$(br2)$(l:gotchard/devices/gotchardriver_brother)ブラザーガッチャードライバー$(/l)装備時及び$(l:gotchard/riders/gotchard#rainbow_gotchard)レインボーガッチャード$(/l)変身時に使用すると$(l:gotchard/riders/gotcharbrothers#steamhopper)ガッチャーブラザーズスチームホッパー$(/l)に変身または召喚できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:steamliner_ride_chemy_card",
+			"title": " ",
+			"text": "$(l:gotchard/arsenal/chemy_riser_supana)ケミーライザー(黒鋼スパナver.)$(/l)に$(l:gotchard/items/blank_ride_chemy_card)ブランクカード$(/l)と$(l:gotchard/items/alchemist_rings#alchemist_ring_blue)アルケミストリング(青)$(/l)を装填した状態で使用することで一定確率で入手可能。$(br2)ドロップするmob:$(li)$(l:gotchard/mobs/malgam)マルガム$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "exceedfighter_ride_chemy_card",
+			"title": "エクシードファイター",
+			"text": "登場作品:$(li)仮面ライダーガッチャード (2023年TV放送)"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:gotchard/exceedfighter_ride_chemy_card"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "yamibat_ride_chemy_card",
+			"title": "ヤミバット",
+			"text": "登場作品:$(li)仮面ライダーガッチャード (2023年TV放送)$(br2)$(l:gotchard/devices/gotchardriver)ガッチャードライバー$(/l)装備時に使用すると$(l:gotchard/riders/gotchard#batkingrobo)バットキングロボ$(/l)に変身できます。$(br2)$(l:gotchard/devices/gotchardriver_brother)ブラザーガッチャードライバー$(/l)装備時及び$(l:gotchard/riders/gotchard#rainbow_gotchard)レインボーガッチャード$(/l)変身時に使用すると$(l:gotchard/riders/gotcharbrothers#batkingrobo)ガッチャーブラザーズバットキングロボ$(/l)に変身または召喚できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:yamibat_ride_chemy_card",
+			"title": " ",
+			"text": "$(l:gotchard/arsenal/chemy_riser)ケミーライザー$(/l)に$(l:gotchard/items/blank_ride_chemy_card)ブランクカード$(/l)と$(l:gotchard/items/alchemist_rings#alchemist_ring_red)アルケミストリング(赤)$(/l)を装填した状態で使用することで一定確率で入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "catchula_ride_chemy_card",
+			"title": "キャッチュラー",
+			"text": "登場作品:$(li)仮面ライダーガッチャード (2023年TV放送)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:catchula_ride_chemy_card",
+			"title": " ",
+			"text": "$(l:gotchard/arsenal/chemy_riser)ケミーライザー$(/l)に$(l:gotchard/items/blank_ride_chemy_card)ブランクカード$(/l)と$(l:gotchard/items/alchemist_rings#alchemist_ring_red)アルケミストリング(赤)$(/l)を装填した状態で使用することで一定確率で入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "mechanichani_ride_chemy_card",
+			"title": "メカニッカニ",
+			"text": "登場作品:$(li)仮面ライダーガッチャード (2023年TV放送)$(br2)$(l:gotchard/devices/gotchardriver)ガッチャードライバー$(/l)装備時に使用すると$(l:gotchard/riders/gotchard#goldmechanichor)ゴルドメカニッカー$(/l)に変身できます。$(br2)$(l:gotchard/devices/gotchardriver_brother)ブラザーガッチャードライバー$(/l)装備時及び$(l:gotchard/riders/gotchard#rainbow_gotchard)レインボーガッチャード$(/l)変身時に使用すると$(l:gotchard/riders/gotcharbrothers#goldmechanichor)ガッチャーブラザーズゴルドメカニッカー$(/l)に変身または召喚できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:mechanichani_ride_chemy_card",
+			"title": " ",
+			"text": "$(l:gotchard/arsenal/chemy_riser)ケミーライザー$(/l)に$(l:gotchard/items/blank_ride_chemy_card)ブランクカード$(/l)と$(l:gotchard/items/alchemist_rings#alchemist_ring_red)アルケミストリング(赤)$(/l)を装填した状態で使用することで一定確率で入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "bussasorry_ride_chemy_card",
+			"title": "ブッサソーリー",
+			"text": "登場作品:$(li)仮面ライダーガッチャード (2023年TV放送)$(br2)$(l:gotchard/devices/gotchardriver)ガッチャードライバー$(/l)装備時に使用すると$(l:gotchard/riders/gotchard#greatsasorry)グレイトサソーリー$(/l)に変身できます。$(br2)$(l:gotchard/devices/gotchardriver_brother)ブラザーガッチャードライバー$(/l)装備時及び$(l:gotchard/riders/gotchard#rainbow_gotchard)レインボーガッチャード$(/l)変身時に使用すると$(l:gotchard/riders/gotcharbrothers#greatsasorry)ガッチャーブラザーズグレイトサソーリー$(/l)に変身または召喚できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:bussasorry_ride_chemy_card",
+			"title": " ",
+			"text": "$(l:gotchard/arsenal/chemy_riser)ケミーライザー$(/l)に$(l:gotchard/items/blank_ride_chemy_card)ブランクカード$(/l)と$(l:gotchard/items/alchemist_rings#alchemist_ring_red)アルケミストリング(赤)$(/l)を装填した状態で使用することで一定確率で入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "bountybunny_ride_chemy_card",
+			"title": "バウンティーバニー",
+			"text": "登場作品:$(li)仮面ライダーガッチャード (2023年TV放送)$(br2)$(l:gotchard/devices/gotchardriver)ガッチャードライバー$(/l)装備時に使用すると$(l:gotchard/riders/gotchard#bunnyparka)バニーパーカー$(/l)に変身できます。$(br2)$(l:gotchard/devices/gotchardriver_brother)ブラザーガッチャードライバー$(/l)装備時及び$(l:gotchard/riders/gotchard#rainbow_gotchard)レインボーガッチャード$(/l)変身時に使用すると$(l:gotchard/riders/gotcharbrothers#bunnyparka)ガッチャーブラザーズバニーパーカー$(/l)に変身または召喚できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:bountybunny_ride_chemy_card",
+			"title": " ",
+			"text": "$(l:gotchard/arsenal/chemy_riser)ケミーライザー$(/l)に$(l:gotchard/items/blank_ride_chemy_card)ブランクカード$(/l)と$(l:gotchard/items/alchemist_rings#alchemist_ring_red)アルケミストリング(赤)$(/l)を装填した状態で使用することで一定確率で入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "hawkstar_ride_chemy_card",
+			"title": "ホークスター",
+			"text": "登場作品:$(li)仮面ライダーガッチャード (2023年TV放送)$(br2)$(l:gotchard/devices/gotchardriver)ガッチャードライバー$(/l)装備時に使用すると$(l:gotchard/riders/gotchard#needlehawk)ニードルホーク$(/l)に変身できます。$(br2)$(l:gotchard/devices/gotchardriver_brother)ブラザーガッチャードライバー$(/l)装備時及び$(l:gotchard/riders/gotchard#rainbow_gotchard)レインボーガッチャード$(/l)変身時に使用すると$(l:gotchard/riders/gotcharbrothers#needlehawk)ガッチャーブラザーズニードルホーク$(/l)に変身または召喚できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:hawkstar_ride_chemy_card",
+			"title": " ",
+			"text": "$(l:gotchard/arsenal/chemy_riser)ケミーライザー$(/l)に$(l:gotchard/items/blank_ride_chemy_card)ブランクカード$(/l)と$(l:gotchard/items/alchemist_rings#alchemist_ring_red)アルケミストリング(赤)$(/l)を装填した状態で使用することで一定確率で入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "tsupparihebi_ride_chemy_card",
+			"title": "ツッパリヘビ",
+			"text": "登場作品:$(li)仮面ライダーガッチャード (2023年TV放送)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:tsupparihebi_ride_chemy_card",
+			"title": " ",
+			"text": "$(l:gotchard/arsenal/chemy_riser)ケミーライザー$(/l)に$(l:gotchard/items/blank_ride_chemy_card)ブランクカード$(/l)と$(l:gotchard/items/alchemist_rings#alchemist_ring_red)アルケミストリング(赤)$(/l)を装填した状態で使用することで一定確率で入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "gorillasensei_ride_chemy_card",
+			"title": "ゴリラセンセイ",
+			"text": "登場作品:$(li)仮面ライダーガッチャード (2023年TV放送)$(br2)$(l:gotchard/devices/gotchardriver)ガッチャードライバー$(/l)装備時に使用すると$(l:gotchard/riders/gotchard#burninggorilla)バーニングゴリラ$(/l)に変身できます。$(br2)$(l:gotchard/devices/gotchardriver_brother)ブラザーガッチャードライバー$(/l)装備時及び$(l:gotchard/riders/gotchard#rainbow_gotchard)レインボーガッチャード$(/l)変身時に使用すると$(l:gotchard/riders/gotcharbrothers#burninggorilla)ガッチャーブラザーズバーニングゴリラ$(/l)に変身または召喚できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:gorillasensei_ride_chemy_card",
+			"title": " ",
+			"text": "$(l:gotchard/arsenal/chemy_riser)ケミーライザー$(/l)に$(l:gotchard/items/blank_ride_chemy_card)ブランクカード$(/l)と$(l:gotchard/items/alchemist_rings#alchemist_ring_red)アルケミストリング(赤)$(/l)を装填した状態で使用することで一定確率で入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "ganvhale_ride_chemy_card",
+			"title": "ギャンボエール",
+			"text": "登場作品:$(li)仮面ライダーガッチャード (2023年TV放送)$(br2)$(l:gotchard/devices/gotchardriver)ガッチャードライバー$(/l)装備時に使用すると$(l:gotchard/riders/gotchard#spiclewhale)スパイクルホエール$(/l)に変身できます。$(br2)$(l:gotchard/devices/gotchardriver_brother)ブラザーガッチャードライバー$(/l)装備時及び$(l:gotchard/riders/gotchard#rainbow_gotchard)レインボーガッチャード$(/l)変身時に使用すると$(l:gotchard/riders/gotcharbrothers#spiclewhale)ガッチャーブラザーズスパイクルホエール$(/l)に変身または召喚できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:ganvhale_ride_chemy_card",
+			"title": " ",
+			"text": "$(l:gotchard/arsenal/chemy_riser)ケミーライザー$(/l)に$(l:gotchard/items/blank_ride_chemy_card)ブランクカード$(/l)と$(l:gotchard/items/alchemist_rings#alchemist_ring_red)アルケミストリング(赤)$(/l)を装填した状態で使用することで一定確率で入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "lixion_ride_chemy_card",
+			"title": "リクシオン",
+			"text": "登場作品:$(li)仮面ライダーガッチャード (2023年TV放送)"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:gotchard/lixion_ride_chemy_card"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "raidenji_ride_chemy_card",
+			"title": "ライデンジ",
+			"text": "登場作品:$(li)仮面ライダーガッチャード (2023年TV放送)$(br2)$(l:gotchard/devices/gotchardriver)ガッチャードライバー$(/l)装備時に使用すると$(l:gotchard/riders/gotchard#lightningjungle)ライトニングジャングル$(/l)に変身できます。$(br2)$(l:gotchard/devices/gotchardriver_brother)ブラザーガッチャードライバー$(/l)装備時及び$(l:gotchard/riders/gotchard#rainbow_gotchard)レインボーガッチャード$(/l)変身時に使用すると$(l:gotchard/riders/gotcharbrothers#lightningjungle)ガッチャーブラザーズライトニングジャングル$(/l)に変身または召喚できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:raidenji_ride_chemy_card",
+			"title": " ",
+			"text": "$(l:gotchard/arsenal/chemy_riser)ケミーライザー$(/l)に$(l:gotchard/items/blank_ride_chemy_card)ブランクカード$(/l)と$(l:gotchard/items/alchemist_rings#alchemist_ring_purple)アルケミストリング(紫)$(/l)を装填した状態で使用することで一定確率で入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "kesuzo_ride_chemy_card",
+			"title": "ケスゾー",
+			"text": "登場作品:$(li)仮面ライダーガッチャード (2023年TV放送)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:kesuzo_ride_chemy_card",
+			"title": " ",
+			"text": "$(l:gotchard/arsenal/chemy_riser)ケミーライザー$(/l)に$(l:gotchard/items/blank_ride_chemy_card)ブランクカード$(/l)と$(l:gotchard/items/alchemist_rings#alchemist_ring_purple)アルケミストリング(紫)$(/l)を装填した状態で使用することで一定確率で入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "mitemirror_ride_chemy_card",
+			"title": "ミテミラー",
+			"text": "登場作品:$(li)仮面ライダーガッチャード (2023年TV放送)$(br2)$(l:gotchard/devices/gotchardriver)ガッチャードライバー$(/l)装備時に使用すると$(l:gotchard/riders/gotchard#stagmirror)スタッグミラー$(/l)に変身できます。$(br2)$(l:gotchard/devices/gotchardriver_brother)ブラザーガッチャードライバー$(/l)装備時及び$(l:gotchard/riders/gotchard#rainbow_gotchard)レインボーガッチャード$(/l)変身時に使用すると$(l:gotchard/riders/gotcharbrothers#stagmirror)ガッチャーブラザーズスタッグミラー$(/l)に変身または召喚できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:mitemirror_ride_chemy_card",
+			"title": " ",
+			"text": "$(l:gotchard/arsenal/chemy_riser)ケミーライザー$(/l)に$(l:gotchard/items/blank_ride_chemy_card)ブランクカード$(/l)と$(l:gotchard/items/alchemist_rings#alchemist_ring_purple)アルケミストリング(紫)$(/l)を装填した状態で使用することで一定確率で入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "energyl_ride_chemy_card",
+			"title": "エナジール",
+			"text": "登場作品:$(li)仮面ライダーガッチャード (2023年TV放送)$(br2)$(l:gotchard/devices/gotchardriver)ガッチャードライバー$(/l)装備時に使用すると$(l:gotchard/riders/gotchard#energymaru)エナジーマル$(/l)に変身できます。$(br2)$(l:gotchard/devices/gotchardriver_brother)ブラザーガッチャードライバー$(/l)装備時及び$(l:gotchard/riders/gotchard#rainbow_gotchard)レインボーガッチャード$(/l)変身時に使用すると$(l:gotchard/riders/gotcharbrothers#energymaru)ガッチャーブラザーズエナジーマル$(/l)に変身または召喚できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:energyl_ride_chemy_card",
+			"title": " ",
+			"text": "$(l:gotchard/arsenal/chemy_riser)ケミーライザー$(/l)に$(l:gotchard/items/blank_ride_chemy_card)ブランクカード$(/l)と$(l:gotchard/items/alchemist_rings#alchemist_ring_purple)アルケミストリング(紫)$(/l)を装填した状態で使用することで一定確率で入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "panpakaparka_ride_chemy_card",
+			"title": "パンパカパーカー",
+			"text": "登場作品:$(li)仮面ライダーガッチャード (2023年TV放送)$(br2)$(l:gotchard/devices/gotchardriver)ガッチャードライバー$(/l)装備時に使用すると$(l:gotchard/riders/gotchard#bunnyparka)バニーパーカー$(/l)に変身できます。$(br2)$(l:gotchard/devices/gotchardriver_brother)ブラザーガッチャードライバー$(/l)装備時及び$(l:gotchard/riders/gotchard#rainbow_gotchard)レインボーガッチャード$(/l)変身時に使用すると$(l:gotchard/riders/gotcharbrothers#bunnyparka)ガッチャーブラザーズバニーパーカー$(/l)に変身または召喚できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:panpakaparka_ride_chemy_card",
+			"title": " ",
+			"text": "$(l:gotchard/arsenal/chemy_riser)ケミーライザー$(/l)に$(l:gotchard/items/blank_ride_chemy_card)ブランクカード$(/l)と$(l:gotchard/items/alchemist_rings#alchemist_ring_purple)アルケミストリング(紫)$(/l)を装填した状態で使用することで一定確率で入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "televi_ride_chemy_card",
+			"title": "テレヴィ",
+			"text": "登場作品:$(li)仮面ライダーガッチャード (2023年TV放送)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:televi_ride_chemy_card",
+			"title": " ",
+			"text": "$(l:gotchard/arsenal/chemy_riser)ケミーライザー$(/l)に$(l:gotchard/items/blank_ride_chemy_card)ブランクカード$(/l)と$(l:gotchard/items/alchemist_rings#alchemist_ring_purple)アルケミストリング(紫)$(/l)を装填した状態で使用することで一定確率で入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "timelord_ride_chemy_card",
+			"title": "タイムロード",
+			"text": "登場作品:$(li)仮面ライダーガッチャード (2023年TV放送)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:timelord_ride_chemy_card",
+			"title": " ",
+			"text": "$(l:gotchard/arsenal/chemy_riser)ケミーライザー$(/l)に$(l:gotchard/items/blank_ride_chemy_card)ブランクカード$(/l)と$(l:gotchard/items/alchemist_rings#alchemist_ring_purple)アルケミストリング(紫)$(/l)を装填した状態で使用することで一定確率で入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "smaphone_ride_chemy_card",
+			"title": "スマホーン",
+			"text": "登場作品:$(li)仮面ライダーガッチャード (2023年TV放送)$(br2)$(l:gotchard/devices/gotchardriver)ガッチャードライバー$(/l)装備時に使用すると$(l:gotchard/riders/gotchard#smahotaru)スマホタル$(/l)に変身できます。$(br2)$(l:gotchard/devices/gotchardriver_brother)ブラザーガッチャードライバー$(/l)装備時及び$(l:gotchard/riders/gotchard#rainbow_gotchard)レインボーガッチャード$(/l)変身時に使用すると$(l:gotchard/riders/gotcharbrothers#smahotaru)ガッチャーブラザーズスマホタル$(/l)に変身または召喚できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:smaphone_ride_chemy_card",
+			"title": " ",
+			"text": "$(l:gotchard/arsenal/chemy_riser)ケミーライザー$(/l)に$(l:gotchard/items/blank_ride_chemy_card)ブランクカード$(/l)と$(l:gotchard/items/alchemist_rings#alchemist_ring_purple)アルケミストリング(紫)$(/l)を装填した状態で使用することで一定確率で入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "renkingrobo_ride_chemy_card",
+			"title": "レンキングロボ",
+			"text": "登場作品:$(li)仮面ライダーガッチャード (2023年TV放送)$(br2)$(l:gotchard/devices/gotchardriver)ガッチャードライバー$(/l)装備時に使用すると$(l:gotchard/riders/gotchard#batkingrobo)バットキングロボ$(/l)に変身できます。$(br2)$(l:gotchard/devices/gotchardriver_brother)ブラザーガッチャードライバー$(/l)装備時及び$(l:gotchard/riders/gotchard#rainbow_gotchard)レインボーガッチャード$(/l)変身時に使用すると$(l:gotchard/riders/gotcharbrothers#batkingrobo)ガッチャーブラザーズバットキングロボ$(/l)に変身または召喚できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:renkingrobo_ride_chemy_card",
+			"title": " ",
+			"text": "$(l:gotchard/arsenal/chemy_riser)ケミーライザー$(/l)に$(l:gotchard/items/blank_ride_chemy_card)ブランクカード$(/l)と$(l:gotchard/items/alchemist_rings#alchemist_ring_purple)アルケミストリング(紫)$(/l)を装填した状態で使用することで一定確率で入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "x_fortress_ride_chemy_card",
+			"title": "テンフォートレス",
+			"text": "登場作品:$(li)仮面ライダーガッチャード (2023年TV放送)"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:gotchard/x_fortress_ride_chemy_card"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "happyclover_ride_chemy_card",
+			"title": "ハピクローバー",
+			"text": "登場作品:$(li)仮面ライダーガッチャード (2023年TV放送)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:happyclover_ride_chemy_card",
+			"title": " ",
+			"text": "$(l:gotchard/arsenal/chemy_riser)ケミーライザー$(/l)に$(l:gotchard/items/blank_ride_chemy_card)ブランクカード$(/l)と$(l:gotchard/items/alchemist_rings#alchemist_ring_green)アルケミストリング(緑)$(/l)を装填した状態で使用することで一定確率で入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "burningnero_ride_chemy_card",
+			"title": "バーニングレオ",
+			"text": "登場作品:$(li)仮面ライダーガッチャード (2023年TV放送)$(br2)$(l:gotchard/devices/gotchardriver)ガッチャードライバー$(/l)装備時に使用すると$(l:gotchard/riders/gotchard#burninggorilla)バーニングゴリラ$(/l)に変身できます。$(br2)$(l:gotchard/devices/gotchardriver_brother)ブラザーガッチャードライバー$(/l)装備時及び$(l:gotchard/riders/gotchard#rainbow_gotchard)レインボーガッチャード$(/l)変身時に使用すると$(l:gotchard/riders/gotcharbrothers#burninggorilla)ガッチャーブラザーズバーニングゴリラ$(/l)に変身または召喚できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:burningnero_ride_chemy_card",
+			"title": " ",
+			"text": "$(l:gotchard/arsenal/chemy_riser)ケミーライザー$(/l)に$(l:gotchard/items/blank_ride_chemy_card)ブランクカード$(/l)と$(l:gotchard/items/alchemist_rings#alchemist_ring_green)アルケミストリング(緑)$(/l)を装填した状態で使用することで一定確率で入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "bambamboo_ride_chemy_card",
+			"title": "バンバンブー",
+			"text": "登場作品:$(li)仮面ライダーガッチャード (2023年TV放送)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:bambamboo_ride_chemy_card",
+			"title": " ",
+			"text": "$(l:gotchard/arsenal/chemy_riser)ケミーライザー$(/l)に$(l:gotchard/items/blank_ride_chemy_card)ブランクカード$(/l)と$(l:gotchard/items/alchemist_rings#alchemist_ring_green)アルケミストリング(緑)$(/l)を装填した状態で使用することで一定確率で入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "saboneedle_ride_chemy_card",
+			"title": "サボニードル",
+			"text": "登場作品:$(li)仮面ライダーガッチャード (2023年TV放送)$(br2)$(l:gotchard/devices/gotchardriver)ガッチャードライバー$(/l)装備時に使用すると$(l:gotchard/riders/gotchard#needlehawk)ニードルホーク$(/l)に変身できます。$(br2)$(l:gotchard/devices/gotchardriver_brother)ブラザーガッチャードライバー$(/l)装備時及び$(l:gotchard/riders/gotchard#rainbow_gotchard)レインボーガッチャード$(/l)変身時に使用すると$(l:gotchard/riders/gotcharbrothers#needlehawk)ガッチャーブラザーズニードルホーク$(/l)に変身または召喚できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:saboneedle_ride_chemy_card",
+			"title": " ",
+			"text": "$(l:gotchard/arsenal/chemy_riser)ケミーライザー$(/l)に$(l:gotchard/items/blank_ride_chemy_card)ブランクカード$(/l)と$(l:gotchard/items/alchemist_rings#alchemist_ring_green)アルケミストリング(緑)$(/l)を装填した状態で使用することで一定確率で入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "venomdake_ride_chemy_card",
+			"title": "ヴェノムダケ",
+			"text": "登場作品:$(li)仮面ライダーガッチャード (2023年TV放送)$(br2)$(l:gotchard/devices/gotchardriver)ガッチャードライバー$(/l)装備時に使用すると$(l:gotchard/riders/gotchard#venommariner)ヴェノムマリナー$(/l)に変身できます。$(br2)$(l:gotchard/devices/gotchardriver_brother)ブラザーガッチャードライバー$(/l)装備時及び$(l:gotchard/riders/gotchard#rainbow_gotchard)レインボーガッチャード$(/l)変身時に使用すると$(l:gotchard/riders/gotcharbrothers#venommariner)ガッチャーブラザーズヴェノムマリナー$(/l)に変身または召喚できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:venomdake_ride_chemy_card",
+			"title": " ",
+			"text": "$(l:gotchard/arsenal/chemy_riser)ケミーライザー$(/l)に$(l:gotchard/items/blank_ride_chemy_card)ブランクカード$(/l)と$(l:gotchard/items/alchemist_rings#alchemist_ring_green)アルケミストリング(緑)$(/l)を装填した状態で使用することで一定確率で入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "utsubocchama_ride_chemy_card",
+			"title": "ウツボッチャマ",
+			"text": "登場作品:$(li)仮面ライダーガッチャード (2023年TV放送)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:utsubocchama_ride_chemy_card",
+			"title": " ",
+			"text": "$(l:gotchard/arsenal/chemy_riser)ケミーライザー$(/l)に$(l:gotchard/items/blank_ride_chemy_card)ブランクカード$(/l)と$(l:gotchard/items/alchemist_rings#alchemist_ring_green)アルケミストリング(緑)$(/l)を装填した状態で使用することで一定確率で入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "flayrose_ride_chemy_card",
+			"title": "フレイローズ",
+			"text": "登場作品:$(li)仮面ライダーガッチャード (2023年TV放送)$(br2)$(l:gotchard/devices/gotchardriver)ガッチャードライバー$(/l)装備時に使用すると$(l:gotchard/riders/gotchard#hiikesurose)ヒーケスローズ$(/l)に変身できます。$(br2)$(l:gotchard/devices/gotchardriver_brother)ブラザーガッチャードライバー$(/l)装備時及び$(l:gotchard/riders/gotchard#rainbow_gotchard)レインボーガッチャード$(/l)変身時に使用すると$(l:gotchard/riders/gotcharbrothers#hiikesurose)ガッチャーブラザーズヒーケスローズ$(/l)に変身または召喚できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:flayrose_ride_chemy_card",
+			"title": " ",
+			"text": "$(l:gotchard/arsenal/chemy_riser)ケミーライザー$(/l)に$(l:gotchard/items/blank_ride_chemy_card)ブランクカード$(/l)と$(l:gotchard/items/alchemist_rings#alchemist_ring_green)アルケミストリング(緑)$(/l)を装填した状態で使用することで一定確率で入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "buglesia_ride_chemy_card",
+			"title": "バグレシア",
+			"text": "登場作品:$(li)仮面ライダーガッチャード (2023年TV放送)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:buglesia_ride_chemy_card",
+			"title": " ",
+			"text": "$(l:gotchard/arsenal/chemy_riser)ケミーライザー$(/l)に$(l:gotchard/items/blank_ride_chemy_card)ブランクカード$(/l)と$(l:gotchard/items/alchemist_rings#alchemist_ring_green)アルケミストリング(緑)$(/l)を装填した状態で使用することで一定確率で入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "junglejan_ride_chemy_card",
+			"title": "ジャングルジャン",
+			"text": "登場作品:$(li)仮面ライダーガッチャード (2023年TV放送)$(br2)$(l:gotchard/devices/gotchardriver)ガッチャードライバー$(/l)装備時に使用すると$(l:gotchard/riders/gotchard#lightningjungle)ライトニングジャングル$(/l)に変身できます。$(br2)$(l:gotchard/devices/gotchardriver_brother)ブラザーガッチャードライバー$(/l)装備時及び$(l:gotchard/riders/gotchard#rainbow_gotchard)レインボーガッチャード$(/l)変身時に使用すると$(l:gotchard/riders/gotcharbrothers#lightningjungle)ガッチャーブラザーズライトニングジャングル$(/l)に変身または召喚できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:junglejan_ride_chemy_card",
+			"title": " ",
+			"text": "$(l:gotchard/arsenal/chemy_riser)ケミーライザー$(/l)に$(l:gotchard/items/blank_ride_chemy_card)ブランクカード$(/l)と$(l:gotchard/items/alchemist_rings#alchemist_ring_green)アルケミストリング(緑)$(/l)を装填した状態で使用することで一定確率で入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "xeggdrasil_ride_chemy_card",
+			"title": "ゼグドラシル",
+			"text": "登場作品:$(li)仮面ライダーガッチャード (2023年TV放送)"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:gotchard/xeggdrasil_ride_chemy_card"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "carery_ride_chemy_card",
+			"title": "ケアリー",
+			"text": "登場作品:$(li)仮面ライダーガッチャード (2023年TV放送)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:carery_ride_chemy_card",
+			"title": " ",
+			"text": "$(l:gotchard/arsenal/chemy_riser_supana)ケミーライザー(黒鋼スパナver.)$(/l)に$(l:gotchard/items/blank_ride_chemy_card)ブランクカード$(/l)と$(l:gotchard/items/alchemist_rings#alchemist_ring_purple)アルケミストリング(紫)$(/l)を装填した状態で使用することで一定確率で入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "berosol_ride_chemy_card",
+			"title": "ベロソル",
+			"text": "登場作品:$(li)仮面ライダーガッチャード (2023年TV放送)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:berosol_ride_chemy_card",
+			"title": " ",
+			"text": "$(l:gotchard/arsenal/chemy_riser_supana)ケミーライザー(黒鋼スパナver.)$(/l)に$(l:gotchard/items/blank_ride_chemy_card)ブランクカード$(/l)と$(l:gotchard/items/alchemist_rings#alchemist_ring_purple)アルケミストリング(紫)$(/l)を装填した状態で使用することで一定確率で入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "sayzombie_ride_chemy_card",
+			"title": "セイゾンビ",
+			"text": "登場作品:$(li)仮面ライダーガッチャード (2023年TV放送)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:sayzombie_ride_chemy_card",
+			"title": " ",
+			"text": "$(l:gotchard/arsenal/chemy_riser_supana)ケミーライザー(黒鋼スパナver.)$(/l)に$(l:gotchard/items/blank_ride_chemy_card)ブランクカード$(/l)と$(l:gotchard/items/alchemist_rings#alchemist_ring_purple)アルケミストリング(紫)$(/l)を装填した状態で使用することで一定確率で入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "angelead_ride_chemy_card",
+			"title": "エンジェリード",
+			"text": "登場作品:$(li)仮面ライダーガッチャード (2023年TV放送)$(br2)$(l:gotchard/devices/valvaradriver)ヴァルバラドライバー$(/l)装備時に使用すると$(l:gotchard/riders/valvarad_rider#angecopter)エンジェコプターカスタム$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:angelead_ride_chemy_card",
+			"title": " ",
+			"text": "$(l:gotchard/arsenal/chemy_riser_supana)ケミーライザー(黒鋼スパナver.)$(/l)に$(l:gotchard/items/blank_ride_chemy_card)ブランクカード$(/l)と$(l:gotchard/items/alchemist_rings#alchemist_ring_purple)アルケミストリング(紫)$(/l)を装填した状態で使用することで一定確率で入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "zukyumpire_ride_chemy_card",
+			"title": "ズキュンパイア",
+			"text": "登場作品:$(li)仮面ライダーガッチャード (2023年TV放送)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:zukyumpire_ride_chemy_card",
+			"title": " ",
+			"text": "$(l:gotchard/arsenal/chemy_riser_supana)ケミーライザー(黒鋼スパナver.)$(/l)に$(l:gotchard/items/blank_ride_chemy_card)ブランクカード$(/l)と$(l:gotchard/items/alchemist_rings#alchemist_ring_purple)アルケミストリング(紫)$(/l)を装填した状態で使用することで一定確率で入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "daiohni_ride_chemy_card",
+			"title": "ダイオーニ",
+			"text": "登場作品:$(li)仮面ライダーガッチャード (2023年TV放送)$(br2)$(l:gotchard/devices/valvaradriver)ヴァルバラドライバー$(/l)の作成に使用されます。$(br2)$(l:gotchard/devices/valvaradriver)ヴァルバラドライバー$(/l)装備時に使用すると$(l:gotchard/riders/valvarad_rider#valvarad)基本フォーム$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:daiohni_ride_chemy_card",
+			"title": " ",
+			"text": "$(l:gotchard/arsenal/chemy_riser_supana)ケミーライザー(黒鋼スパナver.)$(/l)に$(l:gotchard/items/blank_ride_chemy_card)ブランクカード$(/l)と$(l:gotchard/items/alchemist_rings#alchemist_ring_purple)アルケミストリング(紫)$(/l)を装填した状態で使用することで一定確率で入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "mackraken_ride_chemy_card",
+			"title": "マックラーケン",
+			"text": "登場作品:$(li)仮面ライダーガッチャード (2023年TV放送)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:mackraken_ride_chemy_card",
+			"title": " ",
+			"text": "$(l:gotchard/arsenal/chemy_riser_supana)ケミーライザー(黒鋼スパナver.)$(/l)に$(l:gotchard/items/blank_ride_chemy_card)ブランクカード$(/l)と$(l:gotchard/items/alchemist_rings#alchemist_ring_purple)アルケミストリング(紫)$(/l)を装填した状態で使用することで一定確率で入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "jyamatanoorochi_ride_chemy_card",
+			"title": "ジャマタノオロチ",
+			"text": "登場作品:$(li)仮面ライダーガッチャード (2023年TV放送)$(br2)$(l:gotchard/devices/valvaradriver)ヴァルバラドライバー$(/l)装備時に使用すると$(l:gotchard/riders/valvarad_rider#orochishovel)オロチショベルカスタム$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:jyamatanoorochi_ride_chemy_card",
+			"title": " ",
+			"text": "$(l:gotchard/arsenal/chemy_riser_supana)ケミーライザー(黒鋼スパナver.)$(/l)に$(l:gotchard/items/blank_ride_chemy_card)ブランクカード$(/l)と$(l:gotchard/items/alchemist_rings#alchemist_ring_purple)アルケミストリング(紫)$(/l)を装填した状態で使用することで一定確率で入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "ninetail_ride_chemy_card",
+			"title": "ナインテイル",
+			"text": "登場作品:$(li)仮面ライダーガッチャード (2023年TV放送)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:ninetail_ride_chemy_card",
+			"title": " ",
+			"text": "$(l:gotchard/arsenal/chemy_riser_supana)ケミーライザー(黒鋼スパナver.)$(/l)に$(l:gotchard/items/blank_ride_chemy_card)ブランクカード$(/l)と$(l:gotchard/items/alchemist_rings#alchemist_ring_purple)アルケミストリング(紫)$(/l)を装填した状態で使用することで一定確率で入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "ufo_x_ride_chemy_card",
+			"title": "ユーフォーエックス",
+			"text": "登場作品:$(li)仮面ライダーガッチャード (2023年TV放送)$(br2)$(l:gotchard/devices/gotchardriver)ガッチャードライバー$(/l)装備時に使用すると$(l:gotchard/riders/gotchard#cross_ufo_x)スーパーガッチャードクロスユーフォーエックス$(/l)に変身できます。$(br2)$(l:gotchard/devices/gotchardriver_brother)ブラザーガッチャードライバー$(/l)装備時及び$(l:gotchard/riders/gotchard#rainbow_gotchard)レインボーガッチャード$(/l)変身時に使用すると$(l:gotchard/riders/gotcharbrothers#cross_ufo_x)ガッチャーブラザーズスーパークロスユーフォーエックス$(/l)に変身または召喚できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:gotchard/ufo_x_ride_chemy_card"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "nammonite_ride_chemy_card",
+			"title": "ナンモナイト",
+			"text": "登場作品:$(li)仮面ライダーガッチャード (2023年TV放送)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:nammonite_ride_chemy_card",
+			"title": " ",
+			"text": "$(l:gotchard/arsenal/chemy_riser_supana)ケミーライザー(黒鋼スパナver.)$(/l)に$(l:gotchard/items/blank_ride_chemy_card)ブランクカード$(/l)と$(l:gotchard/items/alchemist_rings#alchemist_ring_red)アルケミストリング(赤)$(/l)を装填した状態で使用することで一定確率で入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "akumanocaris_ride_chemy_card",
+			"title": "アクマノカリス",
+			"text": "登場作品:$(li)仮面ライダーガッチャード (2023年TV放送)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:akumanocaris_ride_chemy_card",
+			"title": " ",
+			"text": "$(l:gotchard/arsenal/chemy_riser_supana)ケミーライザー(黒鋼スパナver.)$(/l)に$(l:gotchard/items/blank_ride_chemy_card)ブランクカード$(/l)と$(l:gotchard/items/alchemist_rings#alchemist_ring_red)アルケミストリング(赤)$(/l)を装填した状態で使用することで一定確率で入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "pakuraptor_ride_chemy_card",
+			"title": "パクラプター",
+			"text": "登場作品:$(li)仮面ライダーガッチャード (2023年TV放送)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:pakuraptor_ride_chemy_card",
+			"title": " ",
+			"text": "$(l:gotchard/arsenal/chemy_riser_supana)ケミーライザー(黒鋼スパナver.)$(/l)に$(l:gotchard/items/blank_ride_chemy_card)ブランクカード$(/l)と$(l:gotchard/items/alchemist_rings#alchemist_ring_red)アルケミストリング(赤)$(/l)を装填した状態で使用することで一定確率で入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "ojilacanth_ride_chemy_card",
+			"title": "オジーラカンス",
+			"text": "登場作品:$(li)仮面ライダーガッチャード (2023年TV放送)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:ojilacanth_ride_chemy_card",
+			"title": " ",
+			"text": "$(l:gotchard/arsenal/chemy_riser_supana)ケミーライザー(黒鋼スパナver.)$(/l)に$(l:gotchard/items/blank_ride_chemy_card)ブランクカード$(/l)と$(l:gotchard/items/alchemist_rings#alchemist_ring_red)アルケミストリング(赤)$(/l)を装填した状態で使用することで一定確率で入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "sabeliger_ride_chemy_card",
+			"title": "サーベライガー",
+			"text": "登場作品:$(li)仮面ライダーガッチャード (2023年TV放送)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:sabeliger_ride_chemy_card",
+			"title": " ",
+			"text": "$(l:gotchard/arsenal/chemy_riser_supana)ケミーライザー(黒鋼スパナver.)$(/l)に$(l:gotchard/items/blank_ride_chemy_card)ブランクカード$(/l)と$(l:gotchard/items/alchemist_rings#alchemist_ring_red)アルケミストリング(赤)$(/l)を装填した状態で使用することで一定確率で入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "warptera_ride_chemy_card",
+			"title": "ワープテラ",
+			"text": "登場作品:$(li)仮面ライダーガッチャード (2023年TV放送)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:warptera_ride_chemy_card",
+			"title": " ",
+			"text": "$(l:gotchard/arsenal/chemy_riser_supana)ケミーライザー(黒鋼スパナver.)$(/l)に$(l:gotchard/items/blank_ride_chemy_card)ブランクカード$(/l)と$(l:gotchard/items/alchemist_rings#alchemist_ring_red)アルケミストリング(赤)$(/l)を装填した状態で使用することで一定確率で入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "gigalodon_ride_chemy_card",
+			"title": "ギガロドン",
+			"text": "登場作品:$(li)仮面ライダーガッチャード (2023年TV放送)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:gigalodon_ride_chemy_card",
+			"title": " ",
+			"text": "$(l:gotchard/arsenal/chemy_riser_supana)ケミーライザー(黒鋼スパナver.)$(/l)に$(l:gotchard/items/blank_ride_chemy_card)ブランクカード$(/l)と$(l:gotchard/items/alchemist_rings#alchemist_ring_red)アルケミストリング(赤)$(/l)を装填した状態で使用することで一定確率で入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "tricera_ride_chemy_card",
+			"title": "トライケラ",
+			"text": "登場作品:$(li)仮面ライダーガッチャード (2023年TV放送)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:tricera_ride_chemy_card",
+			"title": " ",
+			"text": "$(l:gotchard/arsenal/chemy_riser_supana)ケミーライザー(黒鋼スパナver.)$(/l)に$(l:gotchard/items/blank_ride_chemy_card)ブランクカード$(/l)と$(l:gotchard/items/alchemist_rings#alchemist_ring_red)アルケミストリング(赤)$(/l)を装填した状態で使用することで一定確率で入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "blizzammoth_ride_chemy_card",
+			"title": "ブリザンモス",
+			"text": "登場作品:$(li)仮面ライダーガッチャード (2023年TV放送)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:blizzammoth_ride_chemy_card",
+			"title": " ",
+			"text": "$(l:gotchard/arsenal/chemy_riser_supana)ケミーライザー(黒鋼スパナver.)$(/l)に$(l:gotchard/items/blank_ride_chemy_card)ブランクカード$(/l)と$(l:gotchard/items/alchemist_rings#alchemist_ring_red)アルケミストリング(赤)$(/l)を装填した状態で使用することで一定確率で入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "x_rex_ride_chemy_card",
+			"title": "エックスレックス",
+			"text": "登場作品:$(li)仮面ライダーガッチャード (2023年TV放送)$(br2)$(l:gotchard/devices/gotchardriver)ガッチャードライバー$(/l)装備時に使用すると$(l:gotchard/riders/gotchard#cross_x_rex)スーパーガッチャードクロスエックスレックス$(/l)に変身できます。$(br2)$(l:gotchard/devices/gotchardriver_brother)ブラザーガッチャードライバー$(/l)装備時及び$(l:gotchard/riders/gotchard#rainbow_gotchard)レインボーガッチャード$(/l)変身時に使用すると$(l:gotchard/riders/gotcharbrothers#cross_x_rex)ガッチャーブラザーズスーパークロスエックス$(/l)に変身または召喚できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:gotchard/x_rex_ride_chemy_card"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "mercurin_ride_chemy_card",
+			"title": "マーキュリン",
+			"text": "登場作品:$(li)仮面ライダーガッチャード (2023年TV放送)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:mercurin_ride_chemy_card",
+			"title": " ",
+			"text": "$(l:gotchard/arsenal/chemy_riser_supana)ケミーライザー(黒鋼スパナver.)$(/l)に$(l:gotchard/items/blank_ride_chemy_card)ブランクカード$(/l)と$(l:gotchard/items/alchemist_rings#alchemist_ring_orange)アルケミストリング(オレンジ)$(/l)を装填した状態で使用することで一定確率で入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "kinkiravina_ride_chemy_card",
+			"title": "キンキラヴィーナ",
+			"text": "登場作品:$(li)仮面ライダーガッチャード (2023年TV放送)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:kinkiravina_ride_chemy_card",
+			"title": " ",
+			"text": "$(l:gotchard/arsenal/chemy_riser_supana)ケミーライザー(黒鋼スパナver.)$(/l)に$(l:gotchard/items/blank_ride_chemy_card)ブランクカード$(/l)と$(l:gotchard/items/alchemist_rings#alchemist_ring_orange)アルケミストリング(オレンジ)$(/l)を装填した状態で使用することで一定確率で入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "gokigenmeteon_ride_chemy_card",
+			"title": "ゴキゲンメテオン",
+			"text": "登場作品:$(li)仮面ライダーガッチャード (2023年TV放送)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:gokigenmeteon_ride_chemy_card",
+			"title": " ",
+			"text": "$(l:gotchard/arsenal/chemy_riser_supana)ケミーライザー(黒鋼スパナver.)$(/l)に$(l:gotchard/items/blank_ride_chemy_card)ブランクカード$(/l)と$(l:gotchard/items/alchemist_rings#alchemist_ring_orange)アルケミストリング(オレンジ)$(/l)を装填した状態で使用することで一定確率で入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "neminemoon_ride_chemy_card",
+			"title": "ネミネムーン",
+			"text": "登場作品:$(li)仮面ライダーガッチャード (2023年TV放送)$(br2)$(l:gotchard/devices/alchemisdriver)アルケミスドライバー$(/l)装備時に使用すると$(l:gotchard/riders/majade#mooncerberus)ムーンケルベロス$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:neminemoon_ride_chemy_card",
+			"title": " ",
+			"text": "$(l:gotchard/arsenal/chemy_riser_supana)ケミーライザー(黒鋼スパナver.)$(/l)に$(l:gotchard/items/blank_ride_chemy_card)ブランクカード$(/l)と$(l:gotchard/items/alchemist_rings#alchemist_ring_orange)アルケミストリング(オレンジ)$(/l)を装填した状態で使用することで一定確率で入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "firemars_ride_chemy_card",
+			"title": "ファイヤマルス",
+			"text": "登場作品:$(li)仮面ライダーガッチャード (2023年TV放送)$(br2)$(l:gotchard/devices/gotchardriver)ガッチャードライバー$(/l)装備時に使用すると$(l:gotchard/riders/gotchard#marsphoenix)マーズフェニックス$(/l)に変身できます。$(br2)$(l:gotchard/devices/gotchardriver_brother)ブラザーガッチャードライバー$(/l)装備時及び$(l:gotchard/riders/gotchard#rainbow_gotchard)レインボーガッチャード$(/l)変身時に使用すると$(l:gotchard/riders/gotcharbrothers#marsphoenix)ガッチャーブラザーズマーズフェニックス$(/l)に変身または召喚できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:firemars_ride_chemy_card",
+			"title": " ",
+			"text": "$(l:gotchard/arsenal/chemy_riser_supana)ケミーライザー(黒鋼スパナver.)$(/l)に$(l:gotchard/items/blank_ride_chemy_card)ブランクカード$(/l)と$(l:gotchard/items/alchemist_rings#alchemist_ring_orange)アルケミストリング(オレンジ)$(/l)を装填した状態で使用することで一定確率で入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "grandsaturn_ride_chemy_card",
+			"title": "グランドサターン",
+			"text": "登場作品:$(li)仮面ライダーガッチャード (2023年TV放送)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:grandsaturn_ride_chemy_card",
+			"title": " ",
+			"text": "$(l:gotchard/arsenal/chemy_riser_supana)ケミーライザー(黒鋼スパナver.)$(/l)に$(l:gotchard/items/blank_ride_chemy_card)ブランクカード$(/l)と$(l:gotchard/items/alchemist_rings#alchemist_ring_orange)アルケミストリング(オレンジ)$(/l)を装填した状態で使用することで一定確率で入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "the_sun_ride_chemy_card",
+			"title": "ザ・サン",
+			"text": "登場作品:$(li)仮面ライダーガッチャード (2023年TV放送)$(br2)$(l:gotchard/devices/alchemisdriver)アルケミスドライバー$(/l)の作成に使用されます。$(br2)$(l:gotchard/devices/alchemisdriver)アルケミスドライバー$(/l)装備時に使用すると$(l:gotchard/riders/majade#sununicorn)サンユニコーン$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:the_sun_ride_chemy_card",
+			"title": " ",
+			"text": "$(l:gotchard/arsenal/chemy_riser_supana)ケミーライザー(黒鋼スパナver.)$(/l)に$(l:gotchard/items/blank_ride_chemy_card)ブランクカード$(/l)と$(l:gotchard/items/alchemist_rings#alchemist_ring_orange)アルケミストリング(オレンジ)$(/l)を装填した状態で使用することで一定確率で入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "jupitta_ride_chemy_card",
+			"title": "ジュピッタ",
+			"text": "登場作品:$(li)仮面ライダーガッチャード (2023年TV放送)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:jupitta_ride_chemy_card",
+			"title": " ",
+			"text": "$(l:gotchard/arsenal/chemy_riser_supana)ケミーライザー(黒鋼スパナver.)$(/l)に$(l:gotchard/items/blank_ride_chemy_card)ブランクカード$(/l)と$(l:gotchard/items/alchemist_rings#alchemist_ring_orange)アルケミストリング(オレンジ)$(/l)を装填した状態で使用することで一定確率で入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "kuroana_ride_chemy_card",
+			"title": "クロアナ",
+			"text": "登場作品:$(li)仮面ライダーガッチャード (2023年TV放送)$(br2)$(l:gotchard/devices/alchemisdriver#alchemisdriver_wind)アルケミスドライバー(ウインド)$(/l)の作成に使用されます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:kuroana_ride_chemy_card",
+			"title": " ",
+			"text": "$(l:gotchard/arsenal/chemy_riser_supana)ケミーライザー(黒鋼スパナver.)$(/l)に$(l:gotchard/items/blank_ride_chemy_card)ブランクカード$(/l)と$(l:gotchard/items/alchemist_rings#alchemist_ring_orange)アルケミストリング(オレンジ)$(/l)を装填した状態で使用することで一定確率で入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "gaiard_ride_chemy_card",
+			"title": "ガイアード",
+			"text": "登場作品:$(li)仮面ライダーガッチャード (2023年TV放送)"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:gotchard/gaiard_ride_chemy_card",
+			"title": " "
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "gigabaham_ride_chemy_card",
+			"title": "ギガバハム",
+			"text": "登場作品:$(li)仮面ライダーガッチャード (2023年TV放送)$(br2)$(l:gotchard/devices/alchemisdriver#alchemisdriver_wind)アルケミスドライバー(ウインド)$(/l)の作成に使用されます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:gigabaham_ride_chemy_card",
+			"title": " ",
+			"text": "$(l:gotchard/arsenal/chemy_riser)ケミーライザー$(/l)に$(l:gotchard/items/blank_ride_chemy_card)ブランクカード$(/l)と$(l:gotchard/items/alchemist_rings#alchemist_ring_orange)アルケミストリング(オレンジ)$(/l)を装填した状態で使用することで一定確率で入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "macentaurus_ride_chemy_card",
+			"title": "マケンタウロス",
+			"text": "登場作品:$(li)仮面ライダーガッチャード (2023年TV放送)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:macentaurus_ride_chemy_card",
+			"title": " ",
+			"text": "$(l:gotchard/arsenal/chemy_riser)ケミーライザー$(/l)に$(l:gotchard/items/blank_ride_chemy_card)ブランクカード$(/l)と$(l:gotchard/items/alchemist_rings#alchemist_ring_orange)アルケミストリング(オレンジ)$(/l)を装填した状態で使用することで一定確率で入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "unicon_ride_chemy_card",
+			"title": "ユニコン",
+			"text": "登場作品:$(li)仮面ライダーガッチャード (2023年TV放送)$(br2)$(l:gotchard/devices/alchemisdriver)アルケミスドライバー$(/l)の作成に使用されます。$(br2)$(l:gotchard/devices/alchemisdriver)アルケミスドライバー$(/l)装備時に使用すると$(l:gotchard/riders/majade#sununicorn)サンユニコーン$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:unicon_ride_chemy_card",
+			"title": " ",
+			"text": "$(l:gotchard/arsenal/chemy_riser)ケミーライザー$(/l)に$(l:gotchard/items/blank_ride_chemy_card)ブランクカード$(/l)と$(l:gotchard/items/alchemist_rings#alchemist_ring_orange)アルケミストリング(オレンジ)$(/l)を装填した状態で使用することで一定確率で入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "vanfenrir_ride_chemy_card",
+			"title": "ヴァンフェンリル",
+			"text": "登場作品:$(li)仮面ライダーガッチャード (2023年TV放送)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:vanfenrir_ride_chemy_card",
+			"title": " ",
+			"text": "$(l:gotchard/arsenal/chemy_riser)ケミーライザー$(/l)に$(l:gotchard/items/blank_ride_chemy_card)ブランクカード$(/l)と$(l:gotchard/items/alchemist_rings#alchemist_ring_orange)アルケミストリング(オレンジ)$(/l)を装填した状態で使用することで一定確率で入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "inphoenix_ride_chemy_card",
+			"title": "インフェニックス",
+			"text": "登場作品:$(li)仮面ライダーガッチャード (2023年TV放送)$(br2)$(l:gotchard/devices/gotchardriver)ガッチャードライバー$(/l)装備時に使用すると$(l:gotchard/riders/gotchard#marsphoenix)マーズフェニックス$(/l)に変身できます。$(br2)$(l:gotchard/devices/gotchardriver_brother)ブラザーガッチャードライバー$(/l)装備時及び$(l:gotchard/riders/gotchard#rainbow_gotchard)レインボーガッチャード$(/l)変身時に使用すると$(l:gotchard/riders/gotcharbrothers#marsphoenix)ガッチャーブラザーズマーズフェニックス$(/l)に変身または召喚できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:inphoenix_ride_chemy_card",
+			"title": " ",
+			"text": "$(l:gotchard/arsenal/chemy_riser)ケミーライザー$(/l)に$(l:gotchard/items/blank_ride_chemy_card)ブランクカード$(/l)と$(l:gotchard/items/alchemist_rings#alchemist_ring_orange)アルケミストリング(オレンジ)$(/l)を装填した状態で使用することで一定確率で入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "yoacerberus_ride_chemy_card",
+			"title": "ヨアケルベロス",
+			"text": "登場作品:$(li)仮面ライダーガッチャード (2023年TV放送)$(br2)$(l:gotchard/devices/alchemisdriver)アルケミスドライバー$(/l)装備時に使用すると$(l:gotchard/riders/majade#mooncerberus)ムーンケルベロス$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:yoacerberus_ride_chemy_card",
+			"title": " ",
+			"text": "$(l:gotchard/arsenal/chemy_riser)ケミーライザー$(/l)に$(l:gotchard/items/blank_ride_chemy_card)ブランクカード$(/l)と$(l:gotchard/items/alchemist_rings#alchemist_ring_orange)アルケミストリング(オレンジ)$(/l)を装填した状態で使用することで一定確率で入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "haodin_ride_chemy_card",
+			"title": "ハオーディン",
+			"text": "登場作品:$(li)仮面ライダーガッチャード (2023年TV放送)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:haodin_ride_chemy_card",
+			"title": " ",
+			"text": "$(l:gotchard/arsenal/chemy_riser)ケミーライザー$(/l)に$(l:gotchard/items/blank_ride_chemy_card)ブランクカード$(/l)と$(l:gotchard/items/alchemist_rings#alchemist_ring_orange)アルケミストリング(オレンジ)$(/l)を装填した状態で使用することで一定確率で入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "gingriffon_ride_chemy_card",
+			"title": "ギングリフォン",
+			"text": "登場作品:$(li)仮面ライダーガッチャード (2023年TV放送)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:gingriffon_ride_chemy_card",
+			"title": " ",
+			"text": "$(l:gotchard/arsenal/chemy_riser)ケミーライザー$(/l)に$(l:gotchard/items/blank_ride_chemy_card)ブランクカード$(/l)と$(l:gotchard/items/alchemist_rings#alchemist_ring_orange)アルケミストリング(オレンジ)$(/l)を装填した状態で使用することで一定確率で入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "donposeidon_ride_chemy_card",
+			"title": "ドンポセイドン",
+			"text": "登場作品:$(li)仮面ライダーガッチャード (2023年TV放送)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:donposeidon_ride_chemy_card",
+			"title": " ",
+			"text": "$(l:gotchard/arsenal/chemy_riser)ケミーライザー$(/l)に$(l:gotchard/items/blank_ride_chemy_card)ブランクカード$(/l)と$(l:gotchard/items/alchemist_rings#alchemist_ring_orange)アルケミストリング(オレンジ)$(/l)を装填した状態で使用することで一定確率で入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "dragonalos_ride_chemy_card",
+			"title": "ドラゴナオス",
+			"text": "登場作品:$(li)仮面ライダーガッチャード (2023年TV放送)"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:gotchard/dragonalos_ride_chemy_card",
+			"title": " "
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "tamagon_ride_chemy_card",
+			"title": "タマゴン",
+			"text": "登場作品:$(li)仮面ライダーガッチャード (2023年TV放送)"
+		},
+		{
+          "type": "patchouli:crafting",
+          "recipe": "kamenridercraft:gotchard/tamagon_ride_chemy_card"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "nijigon_ride_chemy_card_extra",
+			"title": "ニジゴン(エクストラ)",
+			"text": "登場作品:$(li)仮面ライダーガッチャード (2023年TV放送)$(br2)$(l:gotchard/devices/gotchardriver)ガッチャードライバー$(/l)装備時に使用すると$(l:gotchard/riders/gotchard#rainbow_gotchard)レインボーガッチャード$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:nijigon_ride_chemy_card_extra",
+			"title": " ",
+			"text": "$(l:gotchard/arsenal/chemy_riser)ケミーライザー$(/l)または$(l:gotchard/arsenal/chemy_riser_supana)ケミーライザー(黒鋼スパナVer.)$(/l)に$(l:gotchard/items/ride_chemy_cards#tamagon_ride_chemy_card)タマゴン$(/l)と$(l:gotchard/items/alchemist_rings#alchemist_ring_blue)アルケミストリング$(/l)を装填した状態で使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "nijigon_ride_chemy_card_special",
+			"title": "ニジゴン(スペシャル)",
+			"text": "登場作品:$(li)仮面ライダーガッチャード (2023年TV放送)$(br2)$(l:gotchard/devices/gotchardriver)ガッチャードライバー$(/l)装備時に使用すると$(l:gotchard/riders/gotchard#rainbow_gotchard)レインボーガッチャード$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:nijigon_ride_chemy_card_special",
+			"title": " ",
+			"text": "$(l:gotchard/arsenal/chemy_riser)ケミーライザー$(/l)または$(l:gotchard/arsenal/chemy_riser_supana)ケミーライザー(黒鋼スパナVer.)$(/l)に$(l:gotchard/items/ride_chemy_cards#tamagon_ride_chemy_card)タマゴン$(/l)と$(l:gotchard/items/alchemist_rings#alchemist_ring_blue)アルケミストリング$(/l)を装填した状態で使用することで入手可能。"
+		},
+      {
+        "type": "patchouli:text",
+        "anchor": "tenliner_ride_chemy_card",
+        "title": "テンライナー",
+        "text": "登場作品:$(li)仮面ライダーガッチャード (2023年TV放送)$(br2)$(l:gotchard/devices/gotchardriver)ガッチャードライバー$(/l)装備時に使用すると$(l:gotchard/riders/gotchard#iron_gotchard)アイアンガッチャード$(/l)及び$(l:gotchard/riders/gotchard#platina_gotchard)プラチナガッチャード$(/l)に変身できます。$(br2)$(l:gotchard/devices/gotchardriver_brother)ブラザーガッチャードライバー$(/l)装備時及び$(l:gotchard/riders/gotchard#rainbow_gotchard)レインボーガッチャード$(/l)変身時に使用すると$(l:gotchard/riders/gotcharbrothers#platina)プラチナガッチャーブラザーズ$(/l)に変身または召喚できます。"
+      },
+      {
+        "type": "patchouli:crafting",
+        "recipe": "kamenridercraft:gotchard/tenliner_ride_chemy_card"
+      },
+      {
+        "type": "patchouli:text",
+        "anchor": "crosshopper_ride_chemy_card",
+        "title": "クロスホッパー",
+        "text": "登場作品:$(li)仮面ライダーガッチャード (2023年TV放送)$(br2)$(l:gotchard/devices/gotchardriver)ガッチャードライバー$(/l)装備時に使用すると$(l:gotchard/riders/gotchard#platina_gotchard)プラチナガッチャード$(/l)に変身できます。$(br2)$(l:gotchard/devices/gotchardriver_brother)ブラザーガッチャードライバー$(/l)装備時及び$(l:gotchard/riders/gotchard#rainbow_gotchard)レインボーガッチャード$(/l)変身時に使用すると$(l:gotchard/riders/gotcharbrothers#platina)プラチナガッチャーブラザーズ$(/l)に変身または召喚できます。"
+      },
+      {
+        "type": "patchouli:spotlight",
+        "link_recipe": true,
+        "item": "kamenridercraft:crosshopper_ride_chemy_card",
+        "title": " ",
+        "text": "ドロップするmob:$(li)$(l:gotchard/mobs/dread)仮面ライダードレッド$(/l) ($(l:gotchard/items/ride_chemy_cards#tenliner_ride_chemy_card)テンライナー$(/l)を所持している状態でのみドロップ)"
+      },
+      {
+        "type": "patchouli:text",
+        "anchor": "hopper1_ride_chemy_card_ultima",
+        "title": "アルティマホッパー1",
+        "text": "登場作品:$(li)仮面ライダーガッチャード (2023年TV放送)$(br2)$(l:gotchard/devices/gotchardriver)ガッチャードライバー$(/l)装備時に使用すると$(l:gotchard/riders/gotchard#ultima_steamhopper)アルティマスチームホッパー$(/l)に変身できます。"
+      },
+      {
+        "type": "patchouli:spotlight",
+        "link_recipe": true,
+        "item": "kamenridercraft:hopper1_ride_chemy_card_ultima",
+        "title": " ",
+        "text": "ドロップするmob:$(li)$(l:gotchard/mobs/eld)仮面ライダーエルド$(/l) ($(l:gotchard/items/ride_chemy_cards#hopper1_ride_chemy_card)ホッパー1$(/l)を所持している状態でのみドロップ)"
+      },
+      {
+        "type": "patchouli:text",
+        "anchor": "steamliner_ride_chemy_card_ultima",
+        "title": "アルティマスチームライナー",
+        "text": "登場作品:$(li)仮面ライダーガッチャード (2023年TV放送)$(br2)$(l:gotchard/devices/gotchardriver)ガッチャードライバー$(/l)装備時に使用すると$(l:gotchard/riders/gotchard#ultima_steamhopper)アルティマスチームホッパー$(/l)に変身できます。"
+      },
+      {
+        "type": "patchouli:spotlight",
+        "link_recipe": true,
+        "item": "kamenridercraft:steamliner_ride_chemy_card_ultima",
+        "title": " ",
+        "text": "ドロップするmob:$(li)$(l:gotchard/mobs/eld)仮面ライダーエルド$(/l) ($(l:gotchard/items/ride_chemy_cards#steamliner_ride_chemy_card)スチームホッパー$(/l)を所持している状態でのみドロップ)"
+      },
+      {
+        "type": "patchouli:text",
+        "anchor": "twilight_the_sun_ride_chemy_card",
+        "title": "トワイライトザ・サン",
+        "text": "登場作品:$(li)仮面ライダーガッチャード (2023年TV放送)$(br2)$(l:gotchard/devices/alchemisdriver)アルケミスドライバー$(/l)装備時に使用すると$(l:gotchard/riders/majade#twilight)トワイライトマジェード$(/l)に変身できます。"
+      },
+      {
+        "type": "patchouli:crafting",
+        "recipe": "kamenridercraft:gotchard/twilight_the_sun_ride_chemy_card"
+      },
+      {
+        "type": "patchouli:text",
+        "anchor": "twilight_unicon_ride_chemy_card",
+        "title": "トワイライトユニコン",
+        "text": "登場作品:$(li)仮面ライダーガッチャード (2023年TV放送)$(br2)$(l:gotchard/devices/alchemisdriver)アルケミスドライバー$(/l)装備時に使用すると$(l:gotchard/riders/majade#twilight)トワイライトマジェード$(/l)に変身できます。"
+      },
+      {
+        "type": "patchouli:crafting",
+        "recipe": "kamenridercraft:gotchard/twilight_unicon_ride_chemy_card"
+      },
+      {
+        "type": "patchouli:text",
+        "anchor": "metal_machwheel_ride_chemy_card",
+        "title": "メタルマッハウィール",
+        "text": "登場作品:$(li)仮面ライダーガッチャード (2023年TV放送)$(br2)$(l:gotchard/devices/valvaradriver)ヴァルバラドライバー$(/l)装備時に使用すると$(l:gotchard/riders/valvarad_rider#kurogane)ヴァルバラド黒鋼$(/l)に変身できます。"
+      },
+      {
+        "type": "patchouli:spotlight",
+        "link_recipe": true,
+        "item": "kamenridercraft:metal_machwheel_ride_chemy_card",
+        "title": " ",
+        "text": "ドロップするmob:$(li)$(l:gotchard/mobs/gigist)冥黒王ギギストス$(/l) ($(l:gotchard/items/ride_chemy_cards#machwheel_ride_chemy_card)マッハウィール$(/l)と$(l:gotchard/items/ride_chemy_cards#daiohni_ride_chemy_card)ダイオーニ$(/l)を所持している状態でのみドロップ)"
+      },
+      {
+        "type": "patchouli:text",
+        "anchor": "metal_daiohni_ride_chemy_card",
+        "title": "メタルダイオーニ",
+        "text": "登場作品:$(li)仮面ライダーガッチャード (2023年TV放送)$(br2)$(l:gotchard/devices/valvaradriver)ヴァルバラドライバー$(/l)装備時に使用すると$(l:gotchard/riders/valvarad_rider#kurogane)ヴァルバラド黒鋼$(/l)に変身できます。"
+      },
+      {
+        "type": "patchouli:spotlight",
+        "link_recipe": true,
+        "item": "kamenridercraft:metal_daiohni_ride_chemy_card",
+        "title": " ",
+        "text": "ドロップするmob:$(li)$(l:gotchard/mobs/gigist)冥黒王ギギストス$(/l) ($(l:gotchard/items/ride_chemy_cards#machwheel_ride_chemy_card)マッハウィール$(/l)と$(l:gotchard/items/ride_chemy_cards#daiohni_ride_chemy_card)ダイオーニ$(/l)を所持している状態でのみドロップ)"
+      },
+		{
+			"type": "patchouli:text",
+			"anchor": "x_assemble_ride_chemy_card",
+			"title": "Xアッセンブル",
+			"text": "登場作品:$(li)仮面ライダー THE WINTER MOVIE ガッチャード＆ギーツ 最強ケミー★ガッチャ大作戦 (2023年劇場公開)$(br2)$(l:gotchard/devices/gotchardriver)ガッチャードライバー$(/l)装備時に使用すると$(l:gotchard/riders/gotchard#star_gotchard)スターガッチャード$(/l)に変身できます。"
+		},
+      {
+        "type": "patchouli:crafting",
+        "recipe": "kamenridercraft:gotchard/x_assemble_ride_chemy_card"
+      },
+      {
+        "type": "patchouli:text",
+        "anchor": "hopper101_ride_chemy_card",
+        "title": "ホッパー101",
+        "text": "登場作品:$(li)仮面ライダーガッチャード ザ・フューチャー・デイブレイク (2024年劇場公開)$(br2)$(l:gotchard/devices/gotchardriver)ガッチャードライバー$(/l)装備時に使用すると$(l:gotchard/riders/gotchard#miracle_gotchard)ミラクルガッチャード$(/l)に変身できます。"
+      },
+      {
+        "type": "patchouli:crafting",
+        "recipe": "kamenridercraft:gotchard/hopper101_ride_chemy_card"
+      },
+      {
+        "type": "patchouli:text",
+        "anchor": "gigantliner_ride_chemy_card",
+        "title": "ギガントライナー",
+        "text": "登場作品:$(li)仮面ライダーガッチャード ザ・フューチャー・デイブレイク (2024年劇場公開)$(br2)$(l:gotchard/devices/gotchardriver)ガッチャードライバー$(/l)装備時に使用すると$(l:gotchard/riders/gotchard#miracle_gotchard)ミラクルガッチャード$(/l)に変身できます。"
+      },
+      {
+        "type": "patchouli:crafting",
+        "recipe": "kamenridercraft:gotchard/gigantliner_ride_chemy_card"
+      },
+      {
+        "type": "patchouli:text",
+        "anchor": "gigantliner_ride_chemy_card_fs",
+        "title": "ギガントライナー(ファイナルステージver.)",
+        "text": "登場作品:$(li)仮面ライダーガッチャード ファイナルステージ (2024年上演)$(br2)$(l:gotchard/devices/gotchardriver)ガッチャードライバー$(/l)装備時に使用すると$(l:gotchard/riders/gotchard#legendliner)レジェンドライナー$(/l)に変身できます。$(br2)"
+      },
+      {
+        "type": "patchouli:crafting",
+        "recipe": "kamenridercraft:gotchard/gigantliner_ride_chemy_card_fs"
+      },
+      {
+        "type": "patchouli:text",
+        "anchor": "legendary_legend_ride_chemy_card_fs",
+        "title": "レジェンダリーレジェンド(ファイナルステージver.)",
+        "text": "登場作品:$(li)仮面ライダーガッチャード ファイナルステージ (2024年上演)$(br2)$(l:gotchard/devices/gotchardriver)ガッチャードライバー$(/l)装備時に使用すると$(l:gotchard/riders/gotchard#legendliner)レジェンドライナー$(/l)に変身できます。"
+      },
+      {
+        "type": "patchouli:crafting",
+        "recipe": "kamenridercraft:gotchard/legendary_legend_ride_chemy_card_fs"
+      },
+		{
+			"type": "patchouli:text",
+			"anchor": "firemars_ride_chemy_card_televikun",
+			"title": "ファイヤマルス(てれびくんver.)",
+			"text": "登場作品:$(li)仮面ライダーガッチャード どうする！？宝太郎とりんねがいれかわっちゃった！！ (2024年OV発売)$(br2)$(l:gotchard/devices/gotchardriver)ガッチャードライバー$(/l)装備時に使用すると$(l:gotchard/riders/gotchard#marsphoenix)マーズフェニックス$(/l)に変身できます。$(br2)$(l:gotchard/devices/gotchardriver_brother)ブラザーガッチャードライバー$(/l)装備時及び$(l:gotchard/riders/gotchard#rainbow_gotchard)レインボーガッチャード$(/l)変身時に使用すると$(l:gotchard/riders/gotcharbrothers#marsphoenix)ガッチャーブラザーズマーズフェニックス$(/l)に変身または召喚できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:gotchard/firemars_ride_chemy_card_televikun",
+          "text": "$(l:misc/items/gashapon_capsules#valentine_gashapon_capsule)バレンタインガシャポンカプセル$(/l)を開封することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "inphoenix_ride_chemy_card_televikun",
+			"title": "インフェニックス(てれびくんver.)",
+			"text": "登場作品:$(li)仮面ライダーガッチャード どうする！？宝太郎とりんねがいれかわっちゃった！！ (2024年OV発売)$(br2)$(l:gotchard/devices/gotchardriver)ガッチャードライバー$(/l)装備時に使用すると$(l:gotchard/riders/gotchard#marsphoenix)マーズフェニックス$(/l)に変身できます。$(br2)$(l:gotchard/devices/gotchardriver_brother)ブラザーガッチャードライバー$(/l)装備時及び$(l:gotchard/riders/gotchard#rainbow_gotchard)レインボーガッチャード$(/l)変身時に使用すると$(l:gotchard/riders/gotcharbrothers#marsphoenix)ガッチャーブラザーズマーズフェニックス$(/l)に変身または召喚できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:gotchard/inphoenix_ride_chemy_card_televikun",
+          "text": "$(l:misc/items/gashapon_capsules#valentine_gashapon_capsule)バレンタインガシャポンカプセル$(/l)を開封することで入手可能。"
+		},
+      {
+        "type": "patchouli:text",
+        "anchor": "daiohni_gt_ride_chemy_card",
+        "title": "ダイオーニGT",
+        "text": "登場作品:$(li)仮面ライダーガッチャード GRADUATIONS (2025年Vシネマ発売)$(br2)$(l:gotchard/devices/valvaradriver)ヴァルバラドライバー$(/l)装備時に使用すると$(l:gotchard/riders/valvarad_rider#gt)ヴァルバラドGT$(/l)に変身できます。"
+      },
+      {
+        "type": "patchouli:crafting",
+        "recipe": "kamenridercraft:gotchard/daiohni_gt_ride_chemy_card"
+      },
+      {
+        "type": "patchouli:text",
+        "anchor": "gigantliner_gt_ride_chemy_card",
+        "title": "ギガントライナーGT",
+        "text": "登場作品:$(li)仮面ライダーガッチャード GRADUATIONS (2025年Vシネマ発売)$(br2)$(l:gotchard/devices/valvaradriver)ヴァルバラドライバー$(/l)装備時に使用すると$(l:gotchard/riders/valvarad_rider#gt)ヴァルバラドGT$(/l)に変身できます。"
+      },
+      {
+        "type": "patchouli:crafting",
+        "recipe": "kamenridercraft:gotchard/gigantliner_gt_ride_chemy_card"
+      },
+      {
+        "type": "patchouli:text",
+        "anchor": "daybreak_hopper1_ride_chemy_card",
+        "title": "デイブレイクホッパー1",
+        "text": "登場作品:$(li)仮面ライダーガッチャード (2023年TV放送)$(br2)$(l:gotchard/devices/gotchardriver_daybreak)ガッチャードライバー(デイブレイクVer.)$(/l)の作成に使用されます。$(br2)$(l:gotchard/devices/gotchardriver_daybreak)ガッチャードライバー(デイブレイクVer.)$(/l)装備時に使用すると$(l:gotchard/riders/gotchard_daybreak#steamhopper)スチームホッパー$(/l)に変身できます。"
+      },
+      {
+        "type": "patchouli:spotlight",
+        "link_recipe": true,
+        "item": "kamenridercraft:daybreak_hopper1_ride_chemy_card",
+        "title": " ",
+        "text": "ネザー内で$(l:gotchard/arsenal/chemy_riser)ケミーライザー$(/l)または$(l:gotchard/arsenal/chemy_riser_supana)ケミーライザー(黒鋼スパナVer.)$(/l)に$(l:gotchard/items/blank_ride_chemy_card)ブランクカード$(/l)と$(l:gotchard/items/alchemist_rings#alchemist_ring_blue)アルケミストリング$(/l)を装填した状態で使用することで入手可能。"
+      },
+		{
+			"type": "patchouli:text",
+			"anchor": "daybreak_steamliner_ride_chemy_card",
+			"title": "デイブレイクスチームライナー",
+			"text": "登場作品:$(li)仮面ライダーガッチャード (2023年TV放送)$(br2)$(l:gotchard/devices/gotchardriver_daybreak)ガッチャードライバー(デイブレイクVer.)$(/l)の作成に使用されます。$(br2)$(l:gotchard/devices/gotchardriver_daybreak)ガッチャードライバー(デイブレイクVer.)$(/l)装備時に使用すると$(l:gotchard/riders/gotchard_daybreak#steamhopper)スチームホッパー$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:daybreak_steamliner_ride_chemy_card",
+			"title": " ",
+			"text": "ネザー内で$(l:gotchard/arsenal/chemy_riser)ケミーライザー$(/l)または$(l:gotchard/arsenal/chemy_riser_supana)ケミーライザー(黒鋼スパナVer.)$(/l)に$(l:gotchard/items/blank_ride_chemy_card)ブランクカード$(/l)と$(l:gotchard/items/alchemist_rings#alchemist_ring_blue)アルケミストリング$(/l)を装填した状態で使用することで入手可能。"
+		},
+      {
+        "type": "patchouli:text",
+        "anchor": "timelord_daybreak_chemy_card",
+        "title": "デイブレイクタイムロード",
+        "text": "登場作品:$(li)仮面ライダーガッチャード (2023年TV放送)"
+      },
+      {
+        "type": "patchouli:spotlight",
+        "link_recipe": true,
+        "item": "kamenridercraft:timelord_daybreak_chemy_card",
+        "title": " ",
+        "text": "ネザー内で$(l:gotchard/arsenal/chemy_riser)ケミーライザー$(/l)または$(l:gotchard/arsenal/chemy_riser_supana)ケミーライザー(黒鋼スパナVer.)$(/l)に$(l:gotchard/items/blank_ride_chemy_card)ブランクカード$(/l)と$(l:gotchard/items/alchemist_rings#alchemist_ring_blue)アルケミストリング$(/l)を装填した状態で使用することで入手可能。"
+      },
+      {
+        "type": "patchouli:text",
+        "anchor": "golddash_daybreak_chemy_card",
+        "title": "デイブレイクゴルドダッシュ",
+        "text": "登場作品:$(li)仮面ライダーガッチャード (2023年TV放送)"
+      },
+      {
+        "type": "patchouli:spotlight",
+        "link_recipe": true,
+        "item": "kamenridercraft:golddash_daybreak_chemy_card",
+        "title": " ",
+        "text": "ネザー内で$(l:gotchard/arsenal/chemy_riser)ケミーライザー$(/l)または$(l:gotchard/arsenal/chemy_riser_supana)ケミーライザー(黒鋼スパナVer.)$(/l)に$(l:gotchard/items/blank_ride_chemy_card)ブランクカード$(/l)と$(l:gotchard/items/alchemist_rings#alchemist_ring_blue)アルケミストリング$(/l)を装填した状態で使用することで入手可能。"
+      },
+      {
+        "type": "patchouli:text",
+        "anchor": "apparebushido_daybreak_chemy_card",
+        "title": "デイブレイクアッパレブシドー",
+        "text": "登場作品:$(li)仮面ライダーガッチャード (2023年TV放送)"
+      },
+      {
+        "type": "patchouli:spotlight",
+        "link_recipe": true,
+        "item": "kamenridercraft:apparebushido_daybreak_chemy_card",
+        "title": " ",
+        "text": "ネザー内で$(l:gotchard/arsenal/chemy_riser)ケミーライザー$(/l)または$(l:gotchard/arsenal/chemy_riser_supana)ケミーライザー(黒鋼スパナVer.)$(/l)に$(l:gotchard/items/blank_ride_chemy_card)ブランクカード$(/l)と$(l:gotchard/items/alchemist_rings#alchemist_ring_blue)アルケミストリング$(/l)を装填した状態で使用することで入手可能。"
+      },
+      {
+        "type": "patchouli:text",
+        "anchor": "bulletbaang_daybreak_chemy_card",
+        "title": "デイブレイクバレットバーン",
+        "text": "登場作品:$(li)仮面ライダーガッチャード (2023年TV放送)"
+      },
+      {
+        "type": "patchouli:spotlight",
+        "link_recipe": true,
+        "item": "kamenridercraft:bulletbaang_daybreak_chemy_card",
+        "title": " ",
+        "text": "ネザー内で$(l:gotchard/arsenal/chemy_riser)ケミーライザー$(/l)または$(l:gotchard/arsenal/chemy_riser_supana)ケミーライザー(黒鋼スパナVer.)$(/l)に$(l:gotchard/items/blank_ride_chemy_card)ブランクカード$(/l)と$(l:gotchard/items/alchemist_rings#alchemist_ring_blue)アルケミストリング$(/l)を装填した状態で使用することで入手可能。"
+      },
+      {
+        "type": "patchouli:text",
+        "anchor": "skebows_daybreak_chemy_card",
+        "title": "デイブレイクスケボーズ",
+        "text": "登場作品:$(li)仮面ライダーガッチャード (2023年TV放送)"
+      },
+      {
+        "type": "patchouli:spotlight",
+        "link_recipe": true,
+        "item": "kamenridercraft:skebows_daybreak_chemy_card",
+        "title": " ",
+        "text": "ネザー内で$(l:gotchard/arsenal/chemy_riser)ケミーライザー$(/l)または$(l:gotchard/arsenal/chemy_riser_supana)ケミーライザー(黒鋼スパナVer.)$(/l)に$(l:gotchard/items/blank_ride_chemy_card)ブランクカード$(/l)と$(l:gotchard/items/alchemist_rings#alchemist_ring_blue)アルケミストリング$(/l)を装填した状態で使用することで入手可能。"
+      },
+      {
+        "type": "patchouli:text",
+        "anchor": "mechanichani_daybreak_chemy_card",
+        "title": "デイブレイクメカニッカニ",
+        "text": "登場作品:$(li)仮面ライダーガッチャード (2023年TV放送)"
+      },
+      {
+        "type": "patchouli:spotlight",
+        "link_recipe": true,
+        "item": "kamenridercraft:mechanichani_daybreak_chemy_card",
+        "title": " ",
+        "text": "ネザー内で$(l:gotchard/arsenal/chemy_riser)ケミーライザー$(/l)または$(l:gotchard/arsenal/chemy_riser_supana)ケミーライザー(黒鋼スパナVer.)$(/l)に$(l:gotchard/items/blank_ride_chemy_card)ブランクカード$(/l)と$(l:gotchard/items/alchemist_rings#alchemist_ring_blue)アルケミストリング$(/l)を装填した状態で使用することで入手可能。"
+      },
+      {
+        "type": "patchouli:text",
+        "anchor": "junglejan_daybreak_chemy_card",
+        "title": "デイブレイクジャングルジャン",
+        "text": "登場作品:$(li)仮面ライダーガッチャード (2023年TV放送)"
+      },
+      {
+        "type": "patchouli:spotlight",
+        "link_recipe": true,
+        "item": "kamenridercraft:junglejan_daybreak_chemy_card",
+        "title": " ",
+        "text": "ネザー内で$(l:gotchard/arsenal/chemy_riser)ケミーライザー$(/l)または$(l:gotchard/arsenal/chemy_riser_supana)ケミーライザー(黒鋼スパナVer.)$(/l)に$(l:gotchard/items/blank_ride_chemy_card)ブランクカード$(/l)と$(l:gotchard/items/alchemist_rings#alchemist_ring_blue)アルケミストリング$(/l)を装填した状態で使用することで入手可能。"
+      },
+      {
+        "type": "patchouli:text",
+        "anchor": "raidenji_daybreak_chemy_card",
+        "title": "デイブレイクライデンジ",
+        "text": "登場作品:$(li)仮面ライダーガッチャード (2023年TV放送)"
+      },
+      {
+        "type": "patchouli:spotlight",
+        "link_recipe": true,
+        "item": "kamenridercraft:raidenji_daybreak_chemy_card",
+        "title": " ",
+        "text": "ネザー内で$(l:gotchard/arsenal/chemy_riser)ケミーライザー$(/l)または$(l:gotchard/arsenal/chemy_riser_supana)ケミーライザー(黒鋼スパナVer.)$(/l)に$(l:gotchard/items/blank_ride_chemy_card)ブランクカード$(/l)と$(l:gotchard/items/alchemist_rings#alchemist_ring_blue)アルケミストリング$(/l)を装填した状態で使用することで入手可能。"
+      },
+      {
+        "type": "patchouli:text",
+        "anchor": "the_sun_daybreak_chemy_card",
+        "title": "デイブレイクザ・サン",
+        "text": "登場作品:$(li)仮面ライダーガッチャード (2023年TV放送)"
+      },
+      {
+        "type": "patchouli:spotlight",
+        "link_recipe": true,
+        "item": "kamenridercraft:the_sun_daybreak_chemy_card",
+        "title": " ",
+        "text": "ネザー内で$(l:gotchard/arsenal/chemy_riser)ケミーライザー$(/l)または$(l:gotchard/arsenal/chemy_riser_supana)ケミーライザー(黒鋼スパナVer.)$(/l)に$(l:gotchard/items/blank_ride_chemy_card)ブランクカード$(/l)と$(l:gotchard/items/alchemist_rings#alchemist_ring_blue)アルケミストリング$(/l)を装填した状態で使用することで入手可能。"
+      },
+      {
+        "type": "patchouli:text",
+        "anchor": "shining_hopper1_ride_chemy_card",
+        "title": "シャイニングホッパー1",
+        "text": "登場作品:$(li)仮面ライダーガッチャード ザ・フューチャー・デイブレイク (2024年劇場公開)$(br2)$(l:gotchard/devices/gotchardriver_daybreak)ガッチャードライバー(デイブレイクVer.)$(/l)装備時に使用すると$(l:gotchard/riders/gotchard_daybreak#shining)シャイニングデイブレイク$(/l)に変身できます。"
+      },
+      {
+        "type": "patchouli:crafting",
+        "recipe": "kamenridercraft:gotchard/shining_hopper1_ride_chemy_card"
+      },
+      {
+        "type": "patchouli:text",
+        "anchor": "shining_steamliner_ride_chemy_card",
+        "title": "シャイニングスチームライナー",
+        "text": "登場作品:$(li)仮面ライダーガッチャード ザ・フューチャー・デイブレイク (2024年劇場公開)$(br2)$(l:gotchard/devices/gotchardriver_daybreak)ガッチャードライバー(デイブレイクVer.)$(/l)装備時に使用すると$(l:gotchard/riders/gotchard_daybreak#shining)シャイニングデイブレイクk$(/l)に変身できます。"
+      },
+      {
+        "type": "patchouli:crafting",
+        "recipe": "kamenridercraft:gotchard/shining_steamliner_ride_chemy_card"
+      },
+		{
+			"type": "patchouli:text",
+			"anchor": "legend_ride_chemy_card",
+			"title": "仮面ライダーレジェンド",
+			"text": "登場作品:$(li)仮面ライダーガッチャードVS仮面ライダーレジェンド (2023年配信開始)$(br2)$(l:gotchard/devices/legendriver)レジェンドライバー$(/l)の作成に使用されます。$(br2)$(l:gotchard/devices/legendriver)レジェンドライバー$(/l)装備時に使用すると$(l:gotchard/riders/legend#legend)基本フォーム$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:legend_ride_chemy_card",
+			"title": " ",
+			"text": "Cityディメンション内で$(l:gotchard/arsenal/chemy_riser)ケミーライザー$(/l)または$(l:gotchard/arsenal/chemy_riser_supana)ケミーライザー(黒鋼スパナVer.)$(/l)に$(l:gotchard/items/blank_ride_chemy_card)ブランクカード$(/l)と$(l:gotchard/items/alchemist_rings#alchemist_ring_blue)アルケミストリング$(/l)を装填した状態で使用することで一定確率で入手可能。"
+		},
+      {
+        "type": "patchouli:text",
+        "anchor": "legendary_legend_ride_chemy_card",
+        "title": "仮面ライダーレジェンダリーレジェンド",
+        "text": "登場作品:$(li)仮面ライダーガッチャード (2023年TV放送)$(br2)$(l:gotchard/devices/legendriver)レジェンドライバー$(/l)装備時に使用すると$(l:gotchard/riders/legend#legendary)レジェンダリーレジェンド$(/l)に変身できます。"
+      },
+      {
+        "type": "patchouli:crafting",
+        "recipe": "kamenridercraft:gotchard/legendary_legend_ride_chemy_card"
+      },
+      {
+        "type": "patchouli:text",
+        "anchor": "dark_ether_chemy_card",
+        "title": "ダークエーテル",
+        "text": "登場作品:$(li)仮面ライダーガッチャード ザ・フューチャー・デイブレイク (2024年劇場公開)$(br2)$(l:gotchard/devices/eldoradriver)エルドラドライバー$(/l)の作成に使用されます。"
+      },
+      {
+        "type": "patchouli:spotlight",
+        "link_recipe": true,
+        "item": "kamenridercraft:dark_ether_chemy_card",
+        "title": " ",
+        "text": "ドロップするmob:$(li)$(l:gotchard/mobs/dorado)仮面ライダードラド$(/l)"
+      },
+      {
+        "type": "patchouli:text",
+        "anchor": "eldragon_chemy_card",
+        "title": "エルドラゴン",
+        "text": "登場作品:$(li)仮面ライダーガッチャード (2023年TV放送)$(br2)$(l:gotchard/devices/eldoradriver#eldoradriver_eld)エルドラドライバー(エルド)$(/l)の作成に使用されます。"
+      },
+      {
+        "type": "patchouli:spotlight",
+        "link_recipe": true,
+        "item": "kamenridercraft:eldragon_chemy_card",
+        "title": " ",
+        "text": "ドロップするmob:$(li)$(l:gotchard/mobs/eld)仮面ライダーエルド$(/l)"
+      },
+		{
+			"type": "patchouli:text",
+			"anchor": "santaclaus_ride_chemy_card",
+			"title": "サンタクロース",
+			"text": "登場作品:$(li)キャラデコクリスマス 仮面ライダーガッチャード (2023年発売)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:santaclaus_ride_chemy_card",
+			"title": " ",
+			"text": "$(l:misc/items/gift)プレゼント$(/l)を開封することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "tonakailiner_ride_chemy_card",
+			"title": "トナカイライナー",
+			"text": "登場作品:$(li)キャラデコクリスマス 仮面ライダーガッチャード (2023年発売)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:tonakailiner_ride_chemy_card",
+			"title": " ",
+			"text": "$(l:misc/items/gift)プレゼント$(/l)を開封することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "kuuga_ride_chemy_card",
+			"title": "仮面ライダークウガ",
+			"text": "登場作品:$(li)仮面ライダーガッチャードVS仮面ライダーレジェンド (2023年配信開始)$(br2)$(l:gotchard/devices/gotchardriver)ガッチャードライバー$(/l)装備時に使用すると$(l:gotchard/riders/gotchard#exceed_mighty)エクシードマイティ$(/l)に変身できます。$(br2)$(l:gotchard/devices/gotchardriver_brother)ブラザーガッチャードライバー$(/l)装備時及び$(l:gotchard/riders/gotchard#rainbow_gotchard)レインボーガッチャード$(/l)変身時に使用すると$(l:gotchard/riders/gotcharbrothers#exceed_mighty)ガッチャーブラザーズエクシードマイティ$(/l)に変身または召喚できます。$(br2)$(l:gotchard/devices/legendriver)レジェンドライバー$(/l)装備時に使用すると$(l:gotchard/riders/legend#kuuga)ゴージャスクウガ$(/l)に変身できます。$(br2)$(l:gotchard/riders/legend)仮面ライダーレジェンド$(/l)に変身した状態で$(l:gotchard/arsenal/legend_ride_magnum)レジェンドライドマグナム$(/l)に装填し発射することで$(l:kuuga/riders/kuuga)仮面ライダークウガ$(/l)を召喚できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:kuuga_ride_chemy_card",
+			"title": " ",
+			"text": "Cityディメンション内で$(l:gotchard/arsenal/chemy_riser)ケミーライザー$(/l)または$(l:gotchard/arsenal/chemy_riser_supana)ケミーライザー(黒鋼スパナVer.)$(/l)に$(l:gotchard/items/blank_ride_chemy_card)ブランクカード$(/l)と$(l:gotchard/items/alchemist_rings#alchemist_ring_blue)アルケミストリング$(/l)を装填した状態で使用することで一定確率で入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "agito_ride_chemy_card",
+			"title": "仮面ライダーアギト",
+			"text": "登場作品:$(li)仮面ライダーガッチャードVS仮面ライダーレジェンド (2023年配信開始)$(br2)$(l:gotchard/devices/legendriver)レジェンドライバー$(/l)装備時に使用すると$(l:gotchard/riders/legend#agito)ゴージャスアギト$(/l)に変身できます。$(br2)$(l:gotchard/riders/legend)仮面ライダーレジェンド$(/l)に変身した状態で$(l:gotchard/arsenal/legend_ride_magnum)レジェンドライドマグナム$(/l)に装填し発射することで$(l:agito/riders/agito)仮面ライダーアギト$(/l)を召喚できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:agito_ride_chemy_card",
+			"title": " ",
+			"text": "Cityディメンション内で$(l:gotchard/arsenal/chemy_riser)ケミーライザー$(/l)または$(l:gotchard/arsenal/chemy_riser_supana)ケミーライザー(黒鋼スパナVer.)$(/l)に$(l:gotchard/items/blank_ride_chemy_card)ブランクカード$(/l)と$(l:gotchard/items/alchemist_rings#alchemist_ring_blue)アルケミストリング$(/l)を装填した状態で使用することで一定確率で入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "ryuki_ride_chemy_card",
+			"title": "仮面ライダー龍騎",
+			"text": "登場作品:$(li)仮面ライダーガッチャードVS仮面ライダーレジェンド (2023年配信開始)$(br2)$(l:gotchard/devices/legendriver)レジェンドライバー$(/l)装備時に使用すると$(l:gotchard/riders/legend#ryuki)ゴージャス龍騎$(/l)に変身できます。$(br2)$(l:gotchard/riders/legend)仮面ライダーレジェンド$(/l)に変身した状態で$(l:gotchard/arsenal/legend_ride_magnum)レジェンドライドマグナム$(/l)に装填し発射することで$(l:ryuki/riders/ryuki)仮面ライダー龍騎$(/l)を召喚できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:ryuki_ride_chemy_card",
+			"title": " ",
+			"text": "Cityディメンション内で$(l:gotchard/arsenal/chemy_riser)ケミーライザー$(/l)または$(l:gotchard/arsenal/chemy_riser_supana)ケミーライザー(黒鋼スパナVer.)$(/l)に$(l:gotchard/items/blank_ride_chemy_card)ブランクカード$(/l)と$(l:gotchard/items/alchemist_rings#alchemist_ring_blue)アルケミストリング$(/l)を装填した状態で使用することで一定確率で入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "faiz_ride_chemy_card",
+			"title": "仮面ライダーファイズ",
+			"text": "登場作品:$(li)仮面ライダーガッチャードVS仮面ライダーレジェンド (2023年配信開始)$(br2)$(l:gotchard/devices/gotchardriver)ガッチャードライバー$(/l)装備時に使用すると$(l:gotchard/riders/gotchard#exceed_mighty)エクシードマイティ$(/l)に変身できます。$(br2)$(l:gotchard/devices/gotchardriver_brother)ブラザーガッチャードライバー$(/l)装備時及び$(l:gotchard/riders/gotchard#rainbow_gotchard)レインボーガッチャード$(/l)変身時に使用すると$(l:gotchard/riders/gotcharbrothers#exceed_mighty)ガッチャーブラザーズエクシードマイティ$(/l)に変身または召喚できます。$(br2)$(l:gotchard/devices/legendriver)レジェンドライバー$(/l)装備時に使用すると$(l:gotchard/riders/legend#faiz)ゴージャスファイズ$(/l)に変身できます。$(br2)$(l:gotchard/riders/legend)仮面ライダーレジェンド$(/l)に変身した状態で$(l:gotchard/arsenal/legend_ride_magnum)レジェンドライドマグナム$(/l)に装填し発射することで$(l:faiz/riders/faiz)仮面ライダーファイズ$(/l)を召喚できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:faiz_ride_chemy_card",
+			"title": " ",
+			"text": "Cityディメンション内で$(l:gotchard/arsenal/chemy_riser)ケミーライザー$(/l)または$(l:gotchard/arsenal/chemy_riser_supana)ケミーライザー(黒鋼スパナVer.)$(/l)に$(l:gotchard/items/blank_ride_chemy_card)ブランクカード$(/l)と$(l:gotchard/items/alchemist_rings#alchemist_ring_blue)アルケミストリング$(/l)を装填した状態で使用することで一定確率で入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "blade_ride_chemy_card",
+			"title": "仮面ライダーブレイド",
+			"text": "登場作品:$(li)仮面ライダーガッチャードVS仮面ライダーレジェンド (2023年配信開始)$(br2)$(l:gotchard/devices/legendriver)レジェンドライバー$(/l)装備時に使用すると$(l:gotchard/riders/legend#blade)ゴージャスブレイド$(/l)に変身できます。$(br2)$(l:gotchard/riders/legend)仮面ライダーレジェンド$(/l)に変身した状態で$(l:gotchard/arsenal/legend_ride_magnum)レジェンドライドマグナム$(/l)に装填し発射することで$(l:blade/riders/blade)仮面ライダーブレイド$(/l)を召喚できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:blade_ride_chemy_card",
+			"title": " ",
+			"text": "Cityディメンション内で$(l:gotchard/arsenal/chemy_riser)ケミーライザー$(/l)または$(l:gotchard/arsenal/chemy_riser_supana)ケミーライザー(黒鋼スパナVer.)$(/l)に$(l:gotchard/items/blank_ride_chemy_card)ブランクカード$(/l)と$(l:gotchard/items/alchemist_rings#alchemist_ring_blue)アルケミストリング$(/l)を装填した状態で使用することで一定確率で入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "hibiki_ride_chemy_card",
+			"title": "仮面ライダー響鬼",
+			"text": "登場作品:$(li)仮面ライダーガッチャードVS仮面ライダーレジェンド (2023年配信開始)$(br2)$(l:gotchard/devices/legendriver)レジェンドライバー$(/l)装備時に使用すると$(l:gotchard/riders/legend#hibiki)ゴージャス響鬼$(/l)に変身できます。$(br2)$(l:gotchard/riders/legend)仮面ライダーレジェンド$(/l)に変身した状態で$(l:gotchard/arsenal/legend_ride_magnum)レジェンドライドマグナム$(/l)に装填し発射することで$(l:hibiki/riders/hibiki)仮面ライダー響鬼$(/l)を召喚できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:hibiki_ride_chemy_card",
+			"title": " ",
+			"text": "Cityディメンション内で$(l:gotchard/arsenal/chemy_riser)ケミーライザー$(/l)または$(l:gotchard/arsenal/chemy_riser_supana)ケミーライザー(黒鋼スパナVer.)$(/l)に$(l:gotchard/items/blank_ride_chemy_card)ブランクカード$(/l)と$(l:gotchard/items/alchemist_rings#alchemist_ring_blue)アルケミストリング$(/l)を装填した状態で使用することで一定確率で入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "kabuto_ride_chemy_card",
+			"title": "仮面ライダーカブト",
+			"text": "登場作品:$(li)仮面ライダーガッチャードVS仮面ライダーレジェンド (2023年配信開始)$(br2)$(l:gotchard/devices/legendriver)レジェンドライバー$(/l)装備時に使用すると$(l:gotchard/riders/legend#kabuto)ゴージャスカブト$(/l)に変身できます。$(br2)$(l:gotchard/riders/legend)仮面ライダーレジェンド$(/l)に変身した状態で$(l:gotchard/arsenal/legend_ride_magnum)レジェンドライドマグナム$(/l)に装填し発射することで$(l:kabuto/riders/kabuto)仮面ライダー仮面ライダーカブト$(/l)を召喚できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:kabuto_ride_chemy_card",
+			"title": " ",
+			"text": "Cityディメンション内で$(l:gotchard/arsenal/chemy_riser)ケミーライザー$(/l)または$(l:gotchard/arsenal/chemy_riser_supana)ケミーライザー(黒鋼スパナVer.)$(/l)に$(l:gotchard/items/blank_ride_chemy_card)ブランクカード$(/l)と$(l:gotchard/items/alchemist_rings#alchemist_ring_blue)アルケミストリング$(/l)を装填した状態で使用することで一定確率で入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "den_o_ride_chemy_card",
+			"title": "仮面ライダー電王",
+			"text": "登場作品:$(li)仮面ライダーガッチャードVS仮面ライダーレジェンド (2023年配信開始)$(br2)$(l:gotchard/devices/legendriver)レジェンドライバー$(/l)装備時に使用すると$(l:gotchard/riders/legend#den-o)ゴージャス電王$(/l)に変身できます。$(br2)$(l:gotchard/riders/legend)仮面ライダーレジェンド$(/l)に変身した状態で$(l:gotchard/arsenal/legend_ride_magnum)レジェンドライドマグナム$(/l)に装填し発射することで$(l:den_o/riders/den_o)仮面ライダー電王$(/l)を召喚できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:den_o_ride_chemy_card",
+			"title": " ",
+			"text": "Cityディメンション内で$(l:gotchard/arsenal/chemy_riser)ケミーライザー$(/l)または$(l:gotchard/arsenal/chemy_riser_supana)ケミーライザー(黒鋼スパナVer.)$(/l)に$(l:gotchard/items/blank_ride_chemy_card)ブランクカード$(/l)と$(l:gotchard/items/alchemist_rings#alchemist_ring_blue)アルケミストリング$(/l)を装填した状態で使用することで一定確率で入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "kiva_ride_chemy_card",
+			"title": "仮面ライダーキバ",
+			"text": "登場作品:$(li)仮面ライダーガッチャードVS仮面ライダーレジェンド (2023年配信開始)$(br2)$(l:gotchard/devices/legendriver)レジェンドライバー$(/l)装備時に使用すると$(l:gotchard/riders/legend#kiva)ゴージャスキバ$(/l)に変身できます。$(br2)$(l:gotchard/riders/legend)仮面ライダーレジェンド$(/l)に変身した状態で$(l:gotchard/arsenal/legend_ride_magnum)レジェンドライドマグナム$(/l)に装填し発射することで$(l:kiva/riders/kiva)仮面ライダーキバ$(/l)を召喚できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:kiva_ride_chemy_card",
+			"title": " ",
+			"text": "Cityディメンション内で$(l:gotchard/arsenal/chemy_riser)ケミーライザー$(/l)または$(l:gotchard/arsenal/chemy_riser_supana)ケミーライザー(黒鋼スパナVer.)$(/l)に$(l:gotchard/items/blank_ride_chemy_card)ブランクカード$(/l)と$(l:gotchard/items/alchemist_rings#alchemist_ring_blue)アルケミストリング$(/l)を装填した状態で使用することで一定確率で入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "decade_ride_chemy_card",
+			"title": "仮面ライダーディケイド",
+			"text": "登場作品:$(li)仮面ライダーガッチャードVS仮面ライダーレジェンド (2023年配信開始)$(br2)$(l:gotchard/devices/legendriver)レジェンドライバー$(/l)装備時に使用すると$(l:gotchard/riders/legend#decade)ゴージャスディケイド$(/l)に変身できます。$(br2)$(l:gotchard/riders/legend)仮面ライダーレジェンド$(/l)に変身した状態で$(l:gotchard/arsenal/legend_ride_magnum)レジェンドライドマグナム$(/l)に装填し発射することで$(l:decade/riders/decade)仮面ライダーディケイド$(/l)を召喚できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:decade_ride_chemy_card",
+			"title": " ",
+			"text": "Cityディメンション内で$(l:gotchard/arsenal/chemy_riser)ケミーライザー$(/l)または$(l:gotchard/arsenal/chemy_riser_supana)ケミーライザー(黒鋼スパナVer.)$(/l)に$(l:gotchard/items/blank_ride_chemy_card)ブランクカード$(/l)と$(l:gotchard/items/alchemist_rings#alchemist_ring_blue)アルケミストリング$(/l)を装填した状態で使用することで一定確率で入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "w_ride_chemy_card",
+			"title": "仮面ライダーW",
+			"text": "登場作品:$(li)仮面ライダーガッチャードVS仮面ライダーレジェンド (2023年配信開始)$(br2)$(l:gotchard/devices/gotchardriver)ガッチャードライバー$(/l)装備時に使用すると$(l:gotchard/riders/gotchard#cyclone_tatoba)サイクロンタトバ$(/l)に変身できます。$(br2)$(l:gotchard/devices/gotchardriver_brother)ブラザーガッチャードライバー$(/l)装備時及び$(l:gotchard/riders/gotchard#rainbow_gotchard)レインボーガッチャード$(/l)変身時に使用すると$(l:gotchard/riders/gotcharbrothers#cyclone_tatoba)ガッチャーブラザーズサイクロンタトバ$(/l)に変身または召喚できます。$(br2)$(l:gotchard/devices/legendriver)レジェンドライバー$(/l)装備時に使用すると$(l:gotchard/riders/legend#double)ゴージャスW$(/l)に変身できます。$(br2)$(l:gotchard/riders/legend)仮面ライダーレジェンド$(/l)に変身した状態で$(l:gotchard/arsenal/legend_ride_magnum)レジェンドライドマグナム$(/l)に装填し発射することで$(l:w/riders/double)仮面ライダーW$(/l)を召喚できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:w_ride_chemy_card",
+			"title": " ",
+			"text": "Cityディメンション内で$(l:gotchard/arsenal/chemy_riser)ケミーライザー$(/l)または$(l:gotchard/arsenal/chemy_riser_supana)ケミーライザー(黒鋼スパナVer.)$(/l)に$(l:gotchard/items/blank_ride_chemy_card)ブランクカード$(/l)と$(l:gotchard/items/alchemist_rings#alchemist_ring_blue)アルケミストリング$(/l)を装填した状態で使用することで一定確率で入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "ooo_ride_chemy_card",
+			"title": "仮面ライダーオーズ",
+			"text": "登場作品:$(li)仮面ライダーガッチャードVS仮面ライダーレジェンド (2023年配信開始)$(br2)$(l:gotchard/devices/gotchardriver)ガッチャードライバー$(/l)装備時に使用すると$(l:gotchard/riders/gotchard#cyclone_tatoba)サイクロンタトバ$(/l)に変身できます。$(br2)$(l:gotchard/devices/gotchardriver_brother)ブラザーガッチャードライバー$(/l)装備時及び$(l:gotchard/riders/gotchard#rainbow_gotchard)レインボーガッチャード$(/l)変身時に使用すると$(l:gotchard/riders/gotcharbrothers#cyclone_tatoba)ガッチャーブラザーズサイクロンタトバ$(/l)に変身または召喚できます。$(br2)$(l:gotchard/devices/legendriver)レジェンドライバー$(/l)装備時に使用すると$(l:gotchard/riders/legend#ooo)ゴージャスオーズ$(/l)に変身できます。$(br2)$(l:gotchard/riders/legend)仮面ライダーレジェンド$(/l)に変身した状態で$(l:gotchard/arsenal/legend_ride_magnum)レジェンドライドマグナム$(/l)に装填し発射することで$(l:ooo/riders/ooo)仮面ライダーオーズ$(/l)を召喚できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:ooo_ride_chemy_card",
+			"title": " ",
+			"text": "Cityディメンション内で$(l:gotchard/arsenal/chemy_riser)ケミーライザー$(/l)または$(l:gotchard/arsenal/chemy_riser_supana)ケミーライザー(黒鋼スパナVer.)$(/l)に$(l:gotchard/items/blank_ride_chemy_card)ブランクカード$(/l)と$(l:gotchard/items/alchemist_rings#alchemist_ring_blue)アルケミストリング$(/l)を装填した状態で使用することで一定確率で入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "fourze_ride_chemy_card",
+			"title": "仮面ライダーフォーゼ",
+			"text": "登場作品:$(li)仮面ライダーガッチャードVS仮面ライダーレジェンド (2023年配信開始)$(br2)$(l:gotchard/devices/gotchardriver)ガッチャードライバー$(/l)装備時に使用すると$(l:gotchard/riders/gotchard#fullfull_rocket)フルフルロケット$(/l)に変身できます。$(br2)$(l:gotchard/devices/gotchardriver_brother)ブラザーガッチャードライバー$(/l)装備時及び$(l:gotchard/riders/gotchard#rainbow_gotchard)レインボーガッチャード$(/l)変身時に使用すると$(l:gotchard/riders/gotcharbrothers#fullfull_rocket)ガッチャーブラザーズフルフルロケット$(/l)に変身または召喚できます。$(br2)$(l:gotchard/devices/legendriver)レジェンドライバー$(/l)装備時に使用すると$(l:gotchard/riders/legend#fourze)ゴージャスフォーゼ$(/l)に変身できます。$(br2)$(l:gotchard/riders/legend)仮面ライダーレジェンド$(/l)に変身した状態で$(l:gotchard/arsenal/legend_ride_magnum)レジェンドライドマグナム$(/l)に装填し発射することで$(l:fourze/riders/fourze)仮面ライダーフォーゼ$(/l)を召喚できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:fourze_ride_chemy_card",
+			"title": " ",
+			"text": "Cityディメンション内で$(l:gotchard/arsenal/chemy_riser)ケミーライザー$(/l)または$(l:gotchard/arsenal/chemy_riser_supana)ケミーライザー(黒鋼スパナVer.)$(/l)に$(l:gotchard/items/blank_ride_chemy_card)ブランクカード$(/l)と$(l:gotchard/items/alchemist_rings#alchemist_ring_blue)アルケミストリング$(/l)を装填した状態で使用することで一定確率で入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "wizard_ride_chemy_card",
+			"title": "仮面ライダーウィザード",
+			"text": "登場作品:$(li)仮面ライダーガッチャードVS仮面ライダーレジェンド (2023年配信開始)$(br2)$(l:gotchard/devices/legendriver)レジェンドライバー$(/l)装備時に使用すると$(l:gotchard/riders/legend#wizard)ゴージャスウィザード$(/l)に変身できます。$(br2)$(l:gotchard/riders/legend)仮面ライダーレジェンド$(/l)に変身した状態で$(l:gotchard/arsenal/legend_ride_magnum)レジェンドライドマグナム$(/l)に装填し発射することで$(l:wizard/riders/wizard)仮面ライダーウィザード$(/l)を召喚できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:wizard_ride_chemy_card",
+			"title": " ",
+			"text": "Cityディメンション内で$(l:gotchard/arsenal/chemy_riser)ケミーライザー$(/l)または$(l:gotchard/arsenal/chemy_riser_supana)ケミーライザー(黒鋼スパナVer.)$(/l)に$(l:gotchard/items/blank_ride_chemy_card)ブランクカード$(/l)と$(l:gotchard/items/alchemist_rings#alchemist_ring_blue)アルケミストリング$(/l)を装填した状態で使用することで一定確率で入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "gaim_ride_chemy_card",
+			"title": "仮面ライダー鎧武",
+			"text": "登場作品:$(li)仮面ライダーガッチャードVS仮面ライダーレジェンド (2023年配信開始)$(br2)$(l:gotchard/devices/legendriver)レジェンドライバー$(/l)装備時に使用すると$(l:gotchard/riders/legend#gaim)ゴージャス鎧武$(/l)に変身できます。$(br2)$(l:gotchard/riders/legend)仮面ライダーレジェンド$(/l)に変身した状態で$(l:gotchard/arsenal/legend_ride_magnum)レジェンドライドマグナム$(/l)に装填し発射することで$(l:gaim/riders/gaim)仮面ライダー鎧武$(/l)を召喚できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:gaim_ride_chemy_card",
+			"title": " ",
+			"text": "Cityディメンション内で$(l:gotchard/arsenal/chemy_riser)ケミーライザー$(/l)または$(l:gotchard/arsenal/chemy_riser_supana)ケミーライザー(黒鋼スパナVer.)$(/l)に$(l:gotchard/items/blank_ride_chemy_card)ブランクカード$(/l)と$(l:gotchard/items/alchemist_rings#alchemist_ring_blue)アルケミストリング$(/l)を装填した状態で使用することで一定確率で入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "drive_ride_chemy_card",
+			"title": "仮面ライダードライブ",
+			"text": "登場作品:$(li)仮面ライダーガッチャードVS仮面ライダーレジェンド (2023年配信開始)$(br2)$(l:gotchard/devices/legendriver)レジェンドライバー$(/l)装備時に使用すると$(l:gotchard/riders/legend#drive)ゴージャスドライブ$(/l)に変身できます。$(br2)$(l:gotchard/riders/legend)仮面ライダーレジェンド$(/l)に変身した状態で$(l:gotchard/arsenal/legend_ride_magnum)レジェンドライドマグナム$(/l)に装填し発射することで$(l:drive/riders/drive)仮面ライダードライブ$(/l)を召喚できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:drive_ride_chemy_card",
+			"title": " ",
+			"text": "Cityディメンション内で$(l:gotchard/arsenal/chemy_riser)ケミーライザー$(/l)または$(l:gotchard/arsenal/chemy_riser_supana)ケミーライザー(黒鋼スパナVer.)$(/l)に$(l:gotchard/items/blank_ride_chemy_card)ブランクカード$(/l)と$(l:gotchard/items/alchemist_rings#alchemist_ring_blue)アルケミストリング$(/l)を装填した状態で使用することで一定確率で入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "ghost_ride_chemy_card",
+			"title": "仮面ライダーゴースト",
+			"text": "登場作品:$(li)仮面ライダーガッチャードVS仮面ライダーレジェンド (2023年配信開始)$(br2)$(l:gotchard/devices/legendriver)レジェンドライバー$(/l)装備時に使用すると$(l:gotchard/riders/legend#ghost)ゴージャスゴースト$(/l)に変身できます。$(br2)$(l:gotchard/riders/legend)仮面ライダーレジェンド$(/l)に変身した状態で$(l:gotchard/arsenal/legend_ride_magnum)レジェンドライドマグナム$(/l)に装填し発射することで$(l:ghost/riders/ghost)仮面ライダーゴースト$(/l)を召喚できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:ghost_ride_chemy_card",
+			"title": " ",
+			"text": "Cityディメンション内で$(l:gotchard/arsenal/chemy_riser)ケミーライザー$(/l)または$(l:gotchard/arsenal/chemy_riser_supana)ケミーライザー(黒鋼スパナVer.)$(/l)に$(l:gotchard/items/blank_ride_chemy_card)ブランクカード$(/l)と$(l:gotchard/items/alchemist_rings#alchemist_ring_blue)アルケミストリング$(/l)を装填した状態で使用することで一定確率で入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "ex_aid_ride_chemy_card",
+			"title": "仮面ライダーエグゼイド",
+			"text": "登場作品:$(li)仮面ライダーガッチャードVS仮面ライダーレジェンド (2023年配信開始)$(br2)$(l:gotchard/devices/legendriver)レジェンドライバー$(/l)装備時に使用すると$(l:gotchard/riders/legend#ex-aid)ゴージャスエグゼイド$(/l)に変身できます。$(br2)$(l:gotchard/riders/legend)仮面ライダーレジェンド$(/l)に変身した状態で$(l:gotchard/arsenal/legend_ride_magnum)レジェンドライドマグナム$(/l)に装填し発射することで$(l:ex_aid/riders/ex_aid)仮面ライダーエグゼイド$(/l)を召喚できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:ex_aid_ride_chemy_card",
+			"title": " ",
+			"text": "Cityディメンション内で$(l:gotchard/arsenal/chemy_riser)ケミーライザー$(/l)または$(l:gotchard/arsenal/chemy_riser_supana)ケミーライザー(黒鋼スパナVer.)$(/l)に$(l:gotchard/items/blank_ride_chemy_card)ブランクカード$(/l)と$(l:gotchard/items/alchemist_rings#alchemist_ring_blue)アルケミストリング$(/l)を装填した状態で使用することで一定確率で入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "build_ride_chemy_card",
+			"title": "仮面ライダービルド",
+			"text": "登場作品:$(li)仮面ライダーガッチャードVS仮面ライダーレジェンド (2023年配信開始)$(br2)$(l:gotchard/devices/gotchardriver)ガッチャードライバー$(/l)装備時に使用すると$(l:gotchard/riders/gotchard#fullfull_rocket)フルフルロケット$(/l)に変身できます。$(br2)$(l:gotchard/devices/gotchardriver_brother)ブラザーガッチャードライバー$(/l)装備時及び$(l:gotchard/riders/gotchard#rainbow_gotchard)レインボーガッチャード$(/l)変身時に使用すると$(l:gotchard/riders/gotcharbrothers#fullfull_rocket)ガッチャーブラザーズフルフルロケット$(/l)に変身または召喚できます。$(br2)$(l:gotchard/devices/legendriver)レジェンドライバー$(/l)装備時に使用すると$(l:gotchard/riders/legend#build)ゴージャスビルド$(/l)に変身できます。$(br2)$(l:gotchard/riders/legend)仮面ライダーレジェンド$(/l)に変身した状態で$(l:gotchard/arsenal/legend_ride_magnum)レジェンドライドマグナム$(/l)に装填し発射することで$(l:build/riders/build)仮面ライダービルド$(/l)を召喚できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:build_ride_chemy_card",
+			"title": " ",
+			"text": "Cityディメンション内で$(l:gotchard/arsenal/chemy_riser)ケミーライザー$(/l)または$(l:gotchard/arsenal/chemy_riser_supana)ケミーライザー(黒鋼スパナVer.)$(/l)に$(l:gotchard/items/blank_ride_chemy_card)ブランクカード$(/l)と$(l:gotchard/items/alchemist_rings#alchemist_ring_blue)アルケミストリング$(/l)を装填した状態で使用することで一定確率で入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "zi_o_ride_chemy_card",
+			"title": "仮面ライダージオウ",
+			"text": "登場作品:$(li)仮面ライダーガッチャードVS仮面ライダーレジェンド (2023年配信開始)$(br2)$(l:gotchard/devices/legendriver)レジェンドライバー$(/l)装備時に使用すると$(l:gotchard/riders/legend#zi-o)ゴージャスジオウ$(/l)に変身できます。$(br2)$(l:gotchard/riders/legend)仮面ライダーレジェンド$(/l)に変身した状態で$(l:gotchard/arsenal/legend_ride_magnum)レジェンドライドマグナム$(/l)に装填し発射することで$(l:zi_o/riders/zi_o)仮面ライダージオウ$(/l)を召喚できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:zi_o_ride_chemy_card",
+			"title": " ",
+			"text": "Cityディメンション内で$(l:gotchard/arsenal/chemy_riser)ケミーライザー$(/l)または$(l:gotchard/arsenal/chemy_riser_supana)ケミーライザー(黒鋼スパナVer.)$(/l)に$(l:gotchard/items/blank_ride_chemy_card)ブランクカード$(/l)と$(l:gotchard/items/alchemist_rings#alchemist_ring_blue)アルケミストリング$(/l)を装填した状態で使用することで一定確率で入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "zero_one_ride_chemy_card",
+			"title": "仮面ライダーゼロワン",
+			"text": "登場作品:$(li)仮面ライダーガッチャードVS仮面ライダーレジェンド (2023年配信開始)$(br2)$(l:gotchard/devices/legendriver)レジェンドライバー$(/l)装備時に使用すると$(l:gotchard/riders/legend#zero-one)ゴージャスゼロワン$(/l)に変身できます。$(br2)$(l:gotchard/riders/legend)仮面ライダーレジェンド$(/l)に変身した状態で$(l:gotchard/arsenal/legend_ride_magnum)レジェンドライドマグナム$(/l)に装填し発射することで$(l:zero_one/riders/zero_one)仮面ライダーゼロワン$(/l)を召喚できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:zero_one_ride_chemy_card",
+			"title": " ",
+			"text": "Cityディメンション内で$(l:gotchard/arsenal/chemy_riser)ケミーライザー$(/l)または$(l:gotchard/arsenal/chemy_riser_supana)ケミーライザー(黒鋼スパナVer.)$(/l)に$(l:gotchard/items/blank_ride_chemy_card)ブランクカード$(/l)と$(l:gotchard/items/alchemist_rings#alchemist_ring_blue)アルケミストリング$(/l)を装填した状態で使用することで一定確率で入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "saber_ride_chemy_card",
+			"title": "仮面ライダーセイバー",
+			"text": "登場作品:$(li)仮面ライダーガッチャードVS仮面ライダーレジェンド (2023年配信開始)$(br2)$(l:gotchard/devices/legendriver)レジェンドライバー$(/l)装備時に使用すると$(l:gotchard/riders/legend#saber)ゴージャスセイバー$(/l)に変身できます。$(br2)$(l:gotchard/riders/legend)仮面ライダーレジェンド$(/l)に変身した状態で$(l:gotchard/arsenal/legend_ride_magnum)レジェンドライドマグナム$(/l)に装填し発射することで$(l:saber/riders/saber)仮面ライダーセイバー$(/l)を召喚できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:saber_ride_chemy_card",
+			"title": " ",
+			"text": "Cityディメンション内で$(l:gotchard/arsenal/chemy_riser)ケミーライザー$(/l)または$(l:gotchard/arsenal/chemy_riser_supana)ケミーライザー(黒鋼スパナVer.)$(/l)に$(l:gotchard/items/blank_ride_chemy_card)ブランクカード$(/l)と$(l:gotchard/items/alchemist_rings#alchemist_ring_blue)アルケミストリング$(/l)を装填した状態で使用することで一定確率で入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "revi_ride_chemy_card",
+			"title": "仮面ライダーリバイ",
+			"text": "登場作品:$(li)仮面ライダーガッチャードVS仮面ライダーレジェンド (2023年配信開始)$(br2)$(l:gotchard/devices/legendriver)レジェンドライバー$(/l)装備時に使用すると$(l:gotchard/riders/legend#revi)ゴージャスリバイ$(/l)に変身できます。$(br2)$(l:gotchard/riders/legend)仮面ライダーレジェンド$(/l)に変身した状態で$(l:gotchard/arsenal/legend_ride_magnum)レジェンドライドマグナム$(/l)に装填し発射することで$(l:revice/riders/revi)仮面ライダーリバイ$(/l)を召喚できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:revi_ride_chemy_card",
+			"title": " ",
+			"text": "Cityディメンション内で$(l:gotchard/arsenal/chemy_riser)ケミーライザー$(/l)または$(l:gotchard/arsenal/chemy_riser_supana)ケミーライザー(黒鋼スパナVer.)$(/l)に$(l:gotchard/items/blank_ride_chemy_card)ブランクカード$(/l)と$(l:gotchard/items/alchemist_rings#alchemist_ring_blue)アルケミストリング$(/l)を装填した状態で使用することで一定確率で入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "vice_ride_chemy_card",
+			"title": "仮面ライダーバイス",
+			"text": "登場作品:$(li)仮面ライダーガッチャードVS仮面ライダーレジェンド (2023年配信開始)$(br2)$(l:gotchard/devices/legendriver)レジェンドライバー$(/l)装備時に使用すると$(l:gotchard/riders/legend#vice)ゴージャスバイス$(/l)に変身できます。$(br2)$(l:gotchard/riders/legend)仮面ライダーレジェンド$(/l)に変身した状態で$(l:gotchard/arsenal/legend_ride_magnum)レジェンドライドマグナム$(/l)に装填し発射することで$(l:revice/riders/vice)仮面ライダーバイス$(/l)を召喚できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:vice_ride_chemy_card",
+			"title": " ",
+			"text": "Cityディメンション内で$(l:gotchard/arsenal/chemy_riser)ケミーライザー$(/l)または$(l:gotchard/arsenal/chemy_riser_supana)ケミーライザー(黒鋼スパナVer.)$(/l)に$(l:gotchard/items/blank_ride_chemy_card)ブランクカード$(/l)と$(l:gotchard/items/alchemist_rings#alchemist_ring_blue)アルケミストリング$(/l)を装填した状態で使用することで一定確率で入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "geats_ride_chemy_card",
+			"title": "仮面ライダーギーツ",
+			"text": "登場作品:$(li)仮面ライダーガッチャードVS仮面ライダーレジェンド (2023年配信開始)$(br2)$(l:gotchard/devices/legendriver)レジェンドライバー$(/l)装備時に使用すると$(l:gotchard/riders/legend#geats)ゴージャスギーツs$(/l)に変身できます。$(br2)$(l:gotchard/riders/legend)仮面ライダーレジェンド$(/l)に変身した状態で$(l:gotchard/arsenal/legend_ride_magnum)レジェンドライドマグナム$(/l)に装填し発射することで$(l:geats/riders/geats)仮面ライダーギーツ$(/l)に変身または召喚できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:geats_ride_chemy_card",
+			"title": " ",
+			"text": "Cityディメンション内で$(l:gotchard/arsenal/chemy_riser)ケミーライザー$(/l)または$(l:gotchard/arsenal/chemy_riser_supana)ケミーライザー(黒鋼スパナVer.)$(/l)に$(l:gotchard/items/blank_ride_chemy_card)ブランクカード$(/l)と$(l:gotchard/items/alchemist_rings#alchemist_ring_blue)アルケミストリング$(/l)を装填した状態で使用することで一定確率で入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "gotchard_ride_chemy_card",
+			"title": "ガッチャード",
+			"text": "登場作品:$(li)仮面ライダーガッチャードVS仮面ライダーレジェンド (2023年配信開始)$(br2)$(l:gotchard/devices/legendriver)レジェンドライバー$(/l)装備時に使用すると$(l:gotchard/riders/legend#gotchard)ゴージャスガッチャード$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:gotchard_ride_chemy_card",
+			"title": " ",
+			"text": "Cityディメンション内で$(l:gotchard/arsenal/chemy_riser)ケミーライザー$(/l)または$(l:gotchard/arsenal/chemy_riser_supana)ケミーライザー(黒鋼スパナVer.)$(/l)に$(l:gotchard/items/blank_ride_chemy_card)ブランクカード$(/l)と$(l:gotchard/items/alchemist_rings#alchemist_ring_blue)アルケミストリング$(/l)を装填した状態で使用することで一定確率で入手可能。"
+		},
+      {
+        "type": "patchouli:text",
+        "anchor": "kuuga_ultimate_ride_chemy_card",
+        "title": "仮面ライダークウガ アルティメットフォーム",
+        "text": "登場作品:$(li)ライドケミートレカ PHASE:04 (2024年玩具収録)$(br2)$(l:gotchard/devices/legendriver)レジェンドライバー$(/l)装備時に使用すると$(l:gotchard/riders/legend#kuuga_ultimate)ゴージャスクウガアルティメットフォーム$(/l)に変身できます。$(br2)$(l:gotchard/riders/legend#kuuga_ultimate)ゴージャスクウガアルティメットフォーム$(/l)変身時にスニークしながら右クリックすると$(l:kuuga/riders/kuuga#mighty)マイティフォーム$(/l)と$(l:kuuga/riders/kuuga#amazing_mighty)アメイジングマイティフォーム$(/l)を召喚できます。"
+      },
+      {
+        "type": "patchouli:crafting",
+        "title": " ",
+        "recipe": "kamenridercraft:gotchard/kuuga_ultimate_ride_chemy_card"
+      },
+      {
+        "type": "patchouli:text",
+        "anchor": "agito_shining_ride_chemy_card",
+        "title": "仮面ライダーアギト シャイニングフォーム",
+        "text": "登場作品:$(li)ライドケミートレカ PHASE:03 (2024年玩具収録)$(br2)$(l:gotchard/devices/legendriver)レジェンドライバー$(/l)装備時に使用すると$(l:gotchard/riders/legend#agito_shining)ゴージャスアギトシャイニングフォーム$(/l)に変身できます。$(br2)$(l:gotchard/riders/legend#agito_shining)ゴージャスアギトシャイニングフォーム$(/l)変身時にスニークしながら右クリックすると$(l:agito/riders/agito#ground)グランドフォーム$(/l)と$(l:agito/riders/agito#burning)バーニングフォーム$(/l)を召喚できます。"
+      },
+      {
+        "type": "patchouli:crafting",
+        "title": " ",
+        "recipe": "kamenridercraft:gotchard/agito_shining_ride_chemy_card"
+      },
+      {
+        "type": "patchouli:text",
+        "anchor": "ryuki_survive_ride_chemy_card",
+        "title": "仮面ライダー龍騎 サバイブ",
+        "text": "登場作品:$(li)ライドケミートレカ PHASE:04 (2024年玩具収録)$(br2)$(l:gotchard/devices/legendriver)レジェンドライバー$(/l)装備時に使用すると$(l:gotchard/riders/legend#ryuki_survive)ゴージャス龍騎サバイブ$(/l)に変身できます。$(br2)$(l:gotchard/riders/legend#ryuki_survive)ゴージャス龍騎サバイブ$(/l)変身時にスニークしながら右クリックすると$(l:ryuki/riders/ryuki#ryuki)龍騎基本フォーム$(/l)と$(l:ryuki/riders/ryuki#dragshield)龍騎ガードベント状態$(/l)を召喚できます。"
+      },
+      {
+        "type": "patchouli:crafting",
+        "title": " ",
+        "recipe": "kamenridercraft:gotchard/ryuki_survive_ride_chemy_card"
+      },
+      {
+        "type": "patchouli:text",
+        "anchor": "faiz_blaster_ride_chemy_card",
+        "title": "仮面ライダーファイズ ブラスターフォーム",
+        "text": "登場作品:$(li)ライドケミートレカ PHASE:04 (2024年玩具収録)$(br2)$(l:gotchard/devices/legendriver)レジェンドライバー$(/l)装備時に使用すると$(l:gotchard/riders/legend#faiz_blaster)ゴージャスファイズブラスターフォーム$(/l)に変身できます。$(br2)$(l:gotchard/riders/legend#faiz_blaster)ゴージャスファイズブラスターフォーム$(/l)変身時にスニークしながら右クリックすると$(l:faiz/riders/faiz#faiz)ファイズ基本フォーム$(/l)と$(l:faiz/riders/faiz#axel)アクセルフォーム$(/l)を召喚できます。"
+      },
+      {
+        "type": "patchouli:crafting",
+        "title": " ",
+        "recipe": "kamenridercraft:gotchard/faiz_blaster_ride_chemy_card"
+      },
+      {
+        "type": "patchouli:text",
+        "anchor": "blade_king_ride_chemy_card",
+        "title": "仮面ライダーブレイド キングフォーム",
+        "text": "登場作品:$(li)ライドケミートレカ PHASE:03 (2024年玩具収録)$(br2)$(l:gotchard/devices/legendriver)レジェンドライバー$(/l)装備時に使用すると$(l:gotchard/riders/legend#blade_king)ゴージャスブレイドキングフォーム$(/l)に変身できます。$(br2)$(l:gotchard/riders/legend#blade_king)ゴージャスブレイドキングフォーム$(/l)変身時にスニークしながら右クリックすると$(l:blade/riders/blade#blade)ブレイド基本フォーム$(/l)と$(l:blade/riders/blade#jack)ジャックフォーム$(/l)を召喚できます。"
+      },
+      {
+        "type": "patchouli:crafting",
+        "title": " ",
+        "recipe": "kamenridercraft:gotchard/blade_king_ride_chemy_card"
+      },
+      {
+        "type": "patchouli:text",
+        "anchor": "armed_hibiki_ride_chemy_card",
+        "title": "仮面ライダー装甲響鬼",
+        "text": "登場作品:$(li)ライドケミートレカ PHASE:03 (2024年玩具収録)$(br2)$(l:gotchard/devices/legendriver)レジェンドライバー$(/l)装備時に使用すると$(l:gotchard/riders/legend#armed_hibiki)ゴージャス装甲響鬼$(/l)に変身できます。$(br2)$(l:gotchard/riders/legend#armed_hibiki)ゴージャス装甲響鬼$(/l)変身時にスニークしながら右クリックすると$(l:hibiki/riders/hibiki#hibiki)響鬼基本フォーム$(/l)と$(l:hibiki/riders/hibiki#kurenai)響鬼紅$(/l)を召喚できます。"
+      },
+      {
+        "type": "patchouli:crafting",
+        "title": " ",
+        "recipe": "kamenridercraft:gotchard/armed_hibiki_ride_chemy_card"
+      },
+      {
+        "type": "patchouli:text",
+        "anchor": "kabuto_hyper_ride_chemy_card",
+        "title": "仮面ライダーカブト ハイパーフォーム",
+        "text": "登場作品:$(li)ライドケミートレカ PHASE:04 (2024年玩具収録)$(br2)$(l:gotchard/devices/legendriver)レジェンドライバー$(/l)装備時に使用すると$(l:gotchard/riders/legend#kabuto_hyper)ゴージャスカブトハイパーフォーム$(/l)に変身できます。$(br2)$(l:gotchard/riders/legend#kabuto_hyper)ゴージャスカブトハイパーフォーム$(/l)変身時にスニークしながら右クリックすると$(l:kabuto/riders/kabuto#masked)マスクドフォーム$(/l)と$(l:kabuto/riders/kabuto#rider)ライダーフォーム$(/l)を召喚できます。"
+      },
+      {
+        "type": "patchouli:crafting",
+        "title": " ",
+        "recipe": "kamenridercraft:gotchard/kabuto_hyper_ride_chemy_card"
+      },
+      {
+        "type": "patchouli:text",
+        "anchor": "den_o_liner_ride_chemy_card",
+        "title": "仮面ライダー電王 ライナーフォーム",
+        "text": "登場作品:$(li)ライドケミートレカ PHASE:03 (2024年玩具収録)$(br2)$(l:gotchard/devices/legendriver)レジェンドライバー$(/l)装備時に使用すると$(l:gotchard/riders/legend#den_o_liner)ゴージャス電王ライナーフォーム$(/l)に変身できます。$(br2)$(l:gotchard/riders/legend#den_o_liner)ゴージャス電王ライナーフォーム$(/l)変身時にスニークしながら右クリックすると$(l:den_o/riders/den_o#sword)ソードフォーム$(/l)と$(l:den_o/riders/den_o#climax)クライマックスフォーム$(/l)を召喚できます。"
+      },
+      {
+        "type": "patchouli:crafting",
+        "title": " ",
+        "recipe": "kamenridercraft:gotchard/den_o_liner_ride_chemy_card"
+      },
+      {
+        "type": "patchouli:text",
+        "anchor": "kiva_emperor_ride_chemy_card",
+        "title": "仮面ライダーキバ エンペラーフォーム",
+        "text": "登場作品:$(li)ライドケミートレカ PHASE:04 (2024年玩具収録)$(br2)$(l:gotchard/devices/legendriver)レジェンドライバー$(/l)装備時に使用すると$(l:gotchard/riders/legend#kiva_emperor)ゴージャスキバエンペラーフォーム$(/l)に変身できます。$(br2)$(l:gotchard/riders/legend#kiva_emperor)ゴージャスキバエンペラーフォーム$(/l)変身時にスニークしながら右クリックすると$(l:kiva/riders/kiva#kiva)キバフォーム$(/l)と$(l:kiva/riders/kiva#dogabaki)ドガバキフォーム$(/l)を召喚できます。"
+      },
+      {
+        "type": "patchouli:crafting",
+        "title": " ",
+        "recipe": "kamenridercraft:gotchard/kiva_emperor_ride_chemy_card"
+      },
+      {
+        "type": "patchouli:text",
+        "anchor": "decade_complete_ride_chemy_card",
+        "title": "仮面ライダーディケイド コンプリートフォーム",
+        "text": "登場作品:$(li)仮面ライダーガッチャード (2023年TV放送)$(br2)$(l:gotchard/devices/legendriver)レジェンドライバー$(/l)装備時に使用すると$(l:gotchard/riders/legend#decade_complete)ゴージャスディケイドコンプリートフォーム$(/l)に変身できます。$(br2)$(l:gotchard/riders/legend#decade_complete)ゴージャスディケイドコンプリートフォーム$(/l)変身時にスニークしながら右クリックすると$(l:decade/riders/decade#decade)基本フォーム$(/l)と$(l:decade/riders/decade#neo_decade)ネオディケイドライバーフォーム$(/l)を召喚できます。"
+      },
+      {
+        "type": "patchouli:crafting",
+        "title": " ",
+        "recipe": "kamenridercraft:gotchard/decade_complete_ride_chemy_card"
+      },
+      {
+        "type": "patchouli:text",
+        "anchor": "w_cyclone_joker_xtreme_ride_chemy_card",
+        "title": "仮面ライダーW サイクロンジョーカーエクストリーム",
+        "text": "登場作品:$(li)ライドケミートレカ PHASE:04 (2024年玩具収録)$(br2)$(l:gotchard/devices/legendriver)レジェンドライバー$(/l)装備時に使用すると$(l:gotchard/riders/legend#double_cyclonejokerxtreme)ゴージャスダブルサイクロンジョーカーエクストリーム$(/l)に変身できます。$(br2)$(l:gotchard/riders/legend#double_cyclonejokerxtreme)ゴージャスダブルサイクロンジョーカーエクストリーム$(/l)変身時にスニークしながら右クリックすると$(l:w/riders/double#cyclonejoker)サイクロンジョーカー$(/l)と$(l:w/riders/double#fangjoker)ファングジョーカー$(/l)を召喚できます。"
+      },
+      {
+        "type": "patchouli:crafting",
+        "title": " ",
+        "recipe": "kamenridercraft:gotchard/w_cyclone_joker_xtreme_ride_chemy_card"
+      },
+      {
+        "type": "patchouli:text",
+        "anchor": "ooo_putotyra_ride_chemy_card",
+        "title": "仮面ライダーオーズ プトティラコンボ",
+        "text": "登場作品:$(li)ライドケミートレカ PHASE:04 (2024年玩具収録)$(br2)$(l:gotchard/devices/legendriver)レジェンドライバー$(/l)装備時に使用すると$(l:gotchard/riders/legend#ooo_putotyra)ゴージャスオーズプトティラコンボ$(/l)に変身できます。$(br2)$(l:gotchard/riders/legend#ooo_putotyra)ゴージャスオーズプトティラコンボ$(/l)変身時にスニークしながら右クリックすると$(l:ooo/riders/ooo#tatoba)タトバコンボ$(/l)と$(l:ooo/riders/ooo#tajadol)タジャドルコンボ$(/l)を召喚できます。"
+      },
+      {
+        "type": "patchouli:crafting",
+        "title": " ",
+        "recipe": "kamenridercraft:gotchard/ooo_putotyra_ride_chemy_card"
+      },
+      {
+        "type": "patchouli:text",
+        "anchor": "fourze_cosmic_ride_chemy_card",
+        "title": "仮面ライダーフォーゼ コズミックステイツ",
+        "text": "登場作品:$(li)ライドケミートレカ PHASE:03 (2024年玩具収録)$(br2)$(l:gotchard/devices/legendriver)レジェンドライバー$(/l)装備時に使用すると$(l:gotchard/riders/legend#fourze_cosmic)ゴージャスフォーゼコズミックステイツ$(/l)に変身できます。$(br2)$(l:gotchard/riders/legend#fourze_cosmic)ゴージャスフォーゼコズミックステイツ$(/l)変身時にスニークしながら右クリックすると$(l:fourze/riders/fourze#basestates)ベースステイツ$(/l)と$(l:fourze/riders/fourze#magnetstates)マグネットステイツ$(/l)を召喚できます。"
+      },
+      {
+        "type": "patchouli:crafting",
+        "title": " ",
+        "recipe": "kamenridercraft:gotchard/fourze_cosmic_ride_chemy_card"
+      },
+      {
+        "type": "patchouli:text",
+        "anchor": "wizard_infinity_ride_chemy_card",
+        "title": "仮面ライダーウィザード インフィニティスタイル",
+        "text": "登場作品:$(li)ライドケミートレカ PHASE:04 (2024年玩具収録)$(br2)$(l:gotchard/devices/legendriver)レジェンドライバー$(/l)装備時に使用すると$(l:gotchard/riders/legend#wizard_infinity)ゴージャスウィザードインフィニティスタイル$(/l)に変身できます。$(br2)$(l:gotchard/riders/legend#wizard_infinity)ゴージャスウィザードインフィニティスタイル$(/l)変身時にスニークしながら右クリックすると$(l:wizard/riders/wizard#flame)フレイムスタイル$(/l)と$(l:wizard/riders/wizard#all_dragon)オールドラゴンフォーム$(/l)を召喚できます。"
+      },
+      {
+        "type": "patchouli:crafting",
+        "title": " ",
+        "recipe": "kamenridercraft:gotchard/wizard_infinity_ride_chemy_card"
+      },
+      {
+        "type": "patchouli:text",
+        "anchor": "gaim_kiwami_ride_chemy_card",
+        "title": "仮面ライダー鎧武 極アームズ",
+        "text": "登場作品:$(li)ライドケミートレカ PHASE:03 (2024年玩具収録)$(br2)$(l:gotchard/devices/legendriver)レジェンドライバー$(/l)装備時に使用すると$(l:gotchard/riders/legend#gaim_kiwami)ゴージャス鎧武極アームズ$(/l)に変身できます。$(br2)$(l:gotchard/riders/legend#gaim_kiwami)ゴージャス鎧武極アームズ$(/l)変身時にスニークしながら右クリックすると$(l:gaim/riders/gaim#orange)オレンジアームズ$(/l)と$(l:gaim/riders/gaim#kachidoki)カチドキアームズ$(/l)を召喚できます。"
+      },
+      {
+        "type": "patchouli:crafting",
+        "title": " ",
+        "recipe": "kamenridercraft:gotchard/gaim_kiwami_ride_chemy_card"
+      },
+      {
+        "type": "patchouli:text",
+        "anchor": "drive_tridoron_ride_chemy_card",
+        "title": "仮面ライダードライブ タイプトライドロン",
+        "text": "登場作品:$(li)ライドケミートレカ PHASE:03 (2024年玩具収録)$(br2)$(l:gotchard/devices/legendriver)レジェンドライバー$(/l)装備時に使用すると$(l:gotchard/riders/legend#drive_tridoron)ゴージャスドライブタイプトライドロン$(/l)に変身できます。$(br2)$(l:gotchard/riders/legend#drive_tridoron)ゴージャスドライブタイプトライドロン$(/l)変身時にスニークしながら右クリックすると$(l:drive/riders/drive#speed)タイプスピード$(/l)と$(l:drive/riders/drive#formula)タイプフォーミュラ$(/l)を召喚できます。"
+      },
+      {
+        "type": "patchouli:crafting",
+        "title": " ",
+        "recipe": "kamenridercraft:gotchard/drive_tridoron_ride_chemy_card"
+      },
+      {
+        "type": "patchouli:text",
+        "anchor": "ghost_mugen_ride_chemy_card",
+        "title": "仮面ライダーゴースト ムゲン魂",
+        "text": "登場作品:$(li)ライドケミートレカ PHASE:04 (2024年玩具収録)$(br2)$(l:gotchard/devices/legendriver)レジェンドライバー$(/l)装備時に使用すると$(l:gotchard/riders/legend#ghost_mugen)ゴージャスゴーストムゲン魂$(/l)に変身できます。$(br2)$(l:gotchard/riders/legend#ghost_mugen)ゴージャスゴーストムゲン魂$(/l)変身時にスニークしながら右クリックすると$(l:ghost/riders/ghost#ore)オレ魂$(/l)と$(l:ghost/riders/ghost#grateful)グレイトフル魂$(/l)を召喚できます。"
+      },
+      {
+        "type": "patchouli:crafting",
+        "title": " ",
+        "recipe": "kamenridercraft:gotchard/ghost_mugen_ride_chemy_card"
+      },
+      {
+        "type": "patchouli:text",
+        "anchor": "ex_aid_muteki_ride_chemy_card",
+        "title": "仮面ライダーエグゼイド ムテキゲーマー",
+        "text": "登場作品:$(li)ライドケミートレカ PHASE:03 (2024年玩具収録)$(br2)$(l:gotchard/devices/legendriver)レジェンドライバー$(/l)装備時に使用すると$(l:gotchard/riders/legend#ex_aid_muteki)ゴージャスエグゼイドムテキゲーマー$(/l)に変身できます。$(br2)$(l:gotchard/riders/legend#ex_aid_muteki)ゴージャスエグゼイドムテキゲーマー$(/l)変身時にスニークしながら右クリックすると$(l:ex_aid/riders/ex_aid#action_2)アクションゲーマー レベル2$(/l)と$(l:ex_aid/riders/ex_aid#maximum)マキシマムゲーマー レベル99$(/l)を召喚できます。"
+      },
+      {
+        "type": "patchouli:crafting",
+        "title": " ",
+        "recipe": "kamenridercraft:gotchard/ex_aid_muteki_ride_chemy_card"
+      },
+      {
+        "type": "patchouli:text",
+        "anchor": "build_genius_ride_chemy_card",
+        "title": "仮面ライダービルド ジーニアス",
+        "text": "登場作品:$(li)仮面ライダーガッチャード (2023年TV放送)$(br2)$(l:gotchard/devices/legendriver)レジェンドライバー$(/l)装備時に使用すると$(l:gotchard/riders/legend#build_genius)ゴージャスビルドジーニアスフォーム$(/l)に変身できます。$(br2)$(l:gotchard/riders/legend#build_genius)ゴージャスビルドジーニアスフォーム$(/l)変身時にスニークしながら右クリックすると$(l:build/riders/build#rabbittank)ラビットタンク$(/l)と$(l:build/riders/build#rabbitrabbit)ラビットラビット$(/l)を召喚できます。"
+      },
+      {
+        "type": "patchouli:crafting",
+        "title": " ",
+        "recipe": "kamenridercraft:gotchard/build_genius_ride_chemy_card"
+      },
+      {
+        "type": "patchouli:text",
+        "anchor": "grand_zi_o_ride_chemy_card",
+        "title": "仮面ライダーグランドジオウ ",
+        "text": "登場作品:$(li)仮面ライダーガッチャード (2023年TV放送)$(br2)$(l:gotchard/devices/legendriver)レジェンドライバー$(/l)装備時に使用すると$(l:gotchard/riders/legend#grandzi_o)ゴージャスグランドジオウ$(/l)に変身できます。$(br2)$(l:gotchard/riders/legend#grandzi_o)ゴージャスグランドジオウ$(/l)変身時にスニークしながら右クリックすると$(l:zi_o/riders/zi_o#zi_o)ジオウ基本フォーム$(/l)と$(l:zi_o/riders/zi_o#ii)ジオウII$(/l)を召喚できます。"
+      },
+      {
+        "type": "patchouli:crafting",
+        "title": " ",
+        "recipe": "kamenridercraft:gotchard/grand_zi_o_ride_chemy_card"
+      },
+      {
+        "type": "patchouli:text",
+        "anchor": "zero_two_ride_chemy_card",
+        "title": "仮面ライダーゼロツー",
+        "text": "登場作品:$(li)仮面ライダーガッチャード (2023年TV放送)$(br2)$(l:gotchard/devices/legendriver)レジェンドライバー$(/l)装備時に使用すると$(l:gotchard/riders/legend#zero_two)ゴージャスゼロツー$(/l)に変身できます。$(br2)$(l:gotchard/riders/legend#zero_two)ゴージャスゼロツー$(/l)変身時にスニークしながら右クリックすると$(l:zero_one/riders/zero_one#rising_hopper)ライジングホッパー$(/l)と$(l:zero_one/riders/zero_one#metalcluster_hopper)メタルクラスタホッパー$(/l)を召喚できます。"
+      },
+      {
+        "type": "patchouli:crafting",
+        "title": " ",
+        "recipe": "kamenridercraft:gotchard/zero_two_ride_chemy_card"
+      },
+      {
+        "type": "patchouli:text",
+        "anchor": "xross_saber_ride_chemy_card",
+        "title": "仮面ライダークロスセイバー",
+        "text": "登場作品:$(li)ライドケミートレカ PHASE:04 (2024年玩具収録)$(br2)$(l:gotchard/devices/legendriver)レジェンドライバー$(/l)装備時に使用すると$(l:gotchard/riders/legend#xross_saber)ゴージャスクロスセイバー$(/l)に変身できます。$(br2)$(l:gotchard/riders/legend#xross_saber)ゴージャスクロスセイバー$(/l)変身時にスニークしながら右クリックすると$(l:saber/riders/saber#brave_dragon)ブレイブドラゴン$(/l)と$(l:saber/riders/saber#elemental_primitive_dragon)エレメンタルプリミティブドラゴン$(/l)を召喚できます。"
+      },
+      {
+        "type": "patchouli:crafting",
+        "title": " ",
+        "recipe": "kamenridercraft:gotchard/xross_saber_ride_chemy_card"
+      },
+      {
+        "type": "patchouli:text",
+        "anchor": "ultimate_revi_ride_chemy_card",
+        "title": "仮面ライダーアルティメットリバイ",
+        "text": "登場作品:$(li)ライドケミートレカ PHASE:03 (2024年玩具収録)$(br2)$(l:gotchard/devices/legendriver)レジェンドライバー$(/l)装備時に使用すると$(l:gotchard/riders/legend#ultimate_revi)ゴージャスアルティメットリバイ$(/l)に変身できます。$(br2)$(l:gotchard/riders/legend#ultimate_revi)ゴージャスアルティメットリバイ$(/l)変身時にスニークしながら右クリックすると$(l:revice/riders/revi#rex)レックスゲノム$(/l)と$(l:revice/riders/revi#thunder_gale)リバイス$(/l)を召喚できます。"
+      },
+      {
+        "type": "patchouli:crafting",
+        "title": " ",
+        "recipe": "kamenridercraft:gotchard/ultimate_revi_ride_chemy_card"
+      },
+      {
+        "type": "patchouli:text",
+        "anchor": "ultimate_vice_ride_chemy_card",
+        "title": "仮面ライダーアルティメットバイス",
+        "text": "登場作品:$(li)ライドケミートレカ PHASE:03 (2024年玩具収録)$(br2)$(l:gotchard/devices/legendriver)レジェンドライバー$(/l)装備時に使用すると$(l:gotchard/riders/legend#ultimate_vice)ゴージャスアルティメットバイス$(/l)に変身できます。$(br2)$(l:gotchard/riders/legend#ultimate_vice)ゴージャスアルティメットバイス$(/l)変身時にスニークしながら右クリックすると$(l:revice/riders/vice#rex)レックスゲノム$(/l)と$(l:revice/riders/vice#barid_rex)バリッドレックスゲノム$(/l)を召喚できます。"
+      },
+      {
+        "type": "patchouli:crafting",
+        "title": " ",
+        "recipe": "kamenridercraft:gotchard/ultimate_vice_ride_chemy_card"
+      },
+      {
+        "type": "patchouli:text",
+        "anchor": "geats_ix_ride_chemy_card",
+        "title": "仮面ライダーギーツIX",
+        "text": "登場作品:$(li)仮面ライダーガッチャード (2023年TV放送)$(br2)$(l:gotchard/devices/legendriver)レジェンドライバー$(/l)装備時に使用すると$(l:gotchard/riders/legend#geatsix)ゴージャスギーツIX$(/l)に変身できます。$(br2)$(l:gotchard/riders/legend#geatsix)ゴージャスギーツIX$(/l)変身時にスニークしながら右クリックすると$(l:geats/riders/geats#magnumboost)マグナムブースト$(/l)と$(l:geats/riders/geats#laserboost)レーザーブースト$(/l)を召喚できます。"
+      },
+      {
+        "type": "patchouli:crafting",
+        "title": " ",
+        "recipe": "kamenridercraft:gotchard/geats_ix_ride_chemy_card"
+      },
+		{
+			"type": "patchouli:text",
+			"anchor": "ark_zero_ride_chemy_card",
+			"title": "仮面ライダーアークゼロ",
+			"text": "登場作品:$(li)仮面ライダーガッチャード (2023年TV放送)$(br2)$(l:zero_one/devices/ark_driver_zero#ark_driver_zero)アークドライバーゼロ$(/l)装備時に使用すると$(l:zero_one/riders/ark_zero#outsiders)アークゼロ(アウトサイダーズ/ガッチャードver.)$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:ark_zero_ride_chemy_card",
+			"title": " ",
+			"text": "サバイバルでの入手は現時点で不可能です。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "ark_one_ride_chemy_card",
+			"title": "仮面ライダーアークワン",
+			"text": "登場作品:$(li)仮面ライダーガッチャード (2023年TV放送)$(br2)$(l:zero_one/devices/ark_driver_zero#ark_driver_zero)アークドライバーゼロ$(/l)装備時に使用すると$(l:zero_one/riders/ark_zero#gotchard)アークゼロ(ガッチャードver.)$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:ark_one_ride_chemy_card",
+			"title": " ",
+			"text": "サバイバルでの入手は現時点で不可能です。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "eternal_ride_chemy_card",
+			"title": "仮面ライダーエターナル",
+			"text": "登場作品:$(li)仮面ライダーガッチャード (2023年TV放送)$(br2)$(l:w/devices/lostdriver#lostdriver_eternal)ロストドライバー(エターナル)$(/l)装備時に使用すると$(l:w/riders/eternal#yellowed)ブルーブレア(ガッチャードver.)$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:eternal_ride_chemy_card",
+			"title": " ",
+			"text": "サバイバルでの入手は現時点で不可能です。"
+		}
+	]
+}

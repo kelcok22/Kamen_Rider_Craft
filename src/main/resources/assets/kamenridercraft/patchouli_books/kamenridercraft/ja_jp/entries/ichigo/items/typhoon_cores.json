@@ -1,0 +1,136 @@
+{
+	"name": "タイフーンコア",
+	"icon": "kamenridercraft:typhoon_core",
+	"category": "kamenridercraft:ichigo/items",
+	"sortnum": 0,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"anchor": "typhoon_core",
+			"text": "登場作品:$(li)仮面ライダー (1971年TV放送)$(br2)$(l:ichigo/devices/typhoon#typhoon_ichigo)タイフーン$(/l)の作成に使用されます。$(br2)$(l:ichigo/devices/typhoon#typhoon_ichigo)タイフーン$(/l)装備時に使用すると$(l:ichigo/riders/ichigo#new_ichigo)新1号$(/l)に変身できます。$(l:ichigo/devices/shocker_belt)ショッカーベルト$(/l)装備時に使用すると$(l:ichigo/riders/shocker_combatman#chinese_grasshopper_man)ショウリョウバッタ男$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:typhoon_core",
+			"text": "ドロップするmob:$(li)$(l:ichigo/mobs/shocker_combatman)ショッカー戦闘員$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "original_typhoon_core",
+			"title": "タイフーンコア(旧1号)",
+			"text": "登場作品:$(li)仮面ライダー (1971年TV放送)$(br)$(li)$(l:ichigo/devices/typhoon#typhoon_ichigo)タイフーン$(/l)装備時に使用すると$(l:ichigo/riders/ichigo#original_ichigo)旧1号$(/l)に変身できます。$(li)$(l:ichigo/devices/typhoon#typhoon_nigo)タイフーン(2号)$(/l)装備時に使用すると$(l:ichigo/riders/nigo#original_nigo)旧2号$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:original_typhoon_core",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:ichigo/mobs/shocker_combatman)ショッカー戦闘員$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "sakurajima_typhoon_core",
+			"title": "タイフーンコア(桜島)",
+			"text": "登場作品:$(li)仮面ライダー (1971年TV放送)$(br2)$(l:ichigo/devices/typhoon#typhoon_ichigo)タイフーン$(/l)装備時に使用すると$(l:ichigo/riders/ichigo#sakurajima_ichigo)桜島1号$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:sakurajima_typhoon_core",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:ichigo/mobs/shocker_combatman)ショッカー戦闘員$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "new_typhoon_core",
+			"title": "パワーアップタイフーンコア",
+			"text": "登場作品:$(li)仮面ライダー1号 (2016年劇場公開)$(br2)$(l:ichigo/devices/typhoon#typhoon_ichigo)タイフーン$(/l)装備時に使用すると$(l:ichigo/riders/ichigo#power_up_ichigo)ネオ1号$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:new_typhoon_core",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:ichigo/mobs/shocker_riders)ショッカーライダー$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "typhoon_core_nigo",
+			"title": "タイフーンコア(2号)",
+			"text": "登場作品:$(li)仮面ライダー (1971年TV放送)$(br2)$(l:ichigo/devices/typhoon#typhoon_nigo)タイフーン(2号)$(/l)の作成に使用されます。$(br2)$(l:ichigo/devices/typhoon#typhoon_nigo)タイフーン(2号)$(/l)装備時に使用すると$(l:ichigo/riders/nigo#new_nigo)新2号$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:typhoon_core_nigo",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:ichigo/mobs/shocker_combatman)ショッカー戦闘員$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "typhoon_core_sango",
+			"title": "タイフーンコア(3号)",
+			"text": "登場作品:$(li)スーパーヒーロー大戦GP 仮面ライダー3号(2015年劇場公開)$(br2)$(l:ichigo/devices/typhoon#typhoon_sango)タイフーン(3号)$(/l)の作成に使用されます。$(br2)$(l:ichigo/devices/typhoon#typhoon_sango)タイフーン(3号)$(/l)装備時に使用すると$(l:ichigo/riders/sango#movie_sango)基本フォーム$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:typhoon_core_sango",
+			"title": " ",
+			"text": "$(l:misc/city/centers#shocker_base)ショッカー秘密基地$(/l)内のチェストにて入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "typhoon_core_yongo",
+			"title": "タイフーンコア(Yongo)",
+			"text": "登場作品:$(li)dビデオスペシャル 仮面ライダー4号(2015年配信開始)$(br2)$(l:ichigo/devices/typhoon#typhoon_yongo)タイフーン(4号)$(/l)の作成に使用されます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:typhoon_core_yongo",
+			"title": " ",
+			"text": "$(l:misc/city/centers#shocker_base)ショッカー秘密基地$(/l)内のチェストにて入手可能。$(br2)ドロップするmob:$(li)$(l:faiz/mobs/faiz)仮面ライダーファイズ$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "shocker_rider_typhoon_core",
+			"title": "ショッカーライダータイフーンコア",
+			"text": "登場作品:$(li)仮面ライダー (1971年TV放送)$(br2)$(l:ichigo/devices/typhoon#typhoon_shocker_rider_1)タイフーン(ショッカーライダーNo.1)$(/l)装備時に使用すると$(l:ichigo/riders/shocker_riders#shocker_rider_no_1)基本フォーム$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:shocker_rider_typhoon_core",
+			"title": " ",
+			"text": "サバイバルでの入手は現時点で不可能です。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "saikyo_kaijin_typhoon_core",
+			"title": "最強怪人タイフーンコア",
+			"text": "登場作品:$(li)仮面ライダー(PS1) (1998年ゲーム発売)$(br2)$(l:ichigo/devices/typhoon#typhoon_shocker_rider_1)タイフーン(ショッカーライダーNo.1)$(/l)装備時に使用すると$(l:ichigo/riders/shocker_riders#saikyo_kaijin)最強怪人$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:saikyo_kaijin_typhoon_core",
+			"title": " ",
+			"text": "サバイバルでの入手は現時点で不可能です。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "shocker_rider_typhoon_core",
+			"title": "ウルトラマンタイフーンコア",
+			"text": "登場作品:$(li)ウルトラマンVS仮面ライダー (1993年OV発売)"
+		},
+      {
+        "type": "patchouli:spotlight",
+        "link_recipe": true,
+        "item": "kamenridercraft:ultraman_typhoon_core",
+        "title": " ",
+        "text": "サバイバルでの入手は現時点で不可能です。"
+      }
+	]
+}

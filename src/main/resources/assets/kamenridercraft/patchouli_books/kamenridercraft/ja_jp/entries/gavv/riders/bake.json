@@ -1,0 +1,21 @@
+{
+	"name": "仮面ライダーベイク",
+	"icon": "kamenridercraft:breacookie_gochizo",
+	"category": "kamenridercraft:gavv/riders",
+	"sortnum": 4,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:bakebuckle\",Count:1b},{id:\"kamenridercraft:gavv_legs\",Count:1b},{id:\"kamenridercraft:gavv_troso\",Count:1b},{id:\"kamenridercraft:gavv_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": " ",
+			"text": ""
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーベイク",
+			"text": "登場作品:$(li)仮面ライダーガヴ (2024年TV放送)$(br2)$(l:gavv/arsenal/bakemagnum)ベイクマグナム$(/l)と$(l:gavv/devices/bakebuckle)ベイクバックル$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)耐性 II$(li)攻撃力上昇 III"
+		}
+	]
+}

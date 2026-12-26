@@ -1,0 +1,41 @@
+{
+	"name": "スクラッシュドライバー",
+	"icon": "kamenridercraft:sclash_driver",
+	"category": "kamenridercraft:build/devices",
+	"sortnum": 2,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"anchor": "sclash_driver",
+			"text": "登場作品:$(li)仮面ライダービルド (2017年TV放送)$(br2)$(l:build/devices/armor)ビルド装備一式$(/l)と共に装備すると$(l:build/riders/cross-z#charge)仮面ライダークローズ$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:build/sclash_driver"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "sclash_driver_grease",
+			"title": "スクラッシュドライバー(グリス)",
+			"text": "登場作品:$(li)仮面ライダービルド (2017年TV放送)$(br2)$(l:build/devices/armor)ビルド装備一式$(/l)と共に装備すると$(l:build/riders/grease)仮面ライダーグリス$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:build/sclash_driver_grease",
+          "text": "ドロップするmob:$(li)$(l:build/mobs/grease)仮面ライダーローグ$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "sclash_driver_rogue",
+			"title": "スクラッシュドライバー(ローグ)",
+			"text": "登場作品:$(li)仮面ライダービルド (2017年TV放送)$(br2)$(l:build/devices/armor)ビルド装備一式$(/l)と共に装備すると$(l:build/riders/rogue)仮面ライダーローグ$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:build/sclash_driver_rogue"
+		}
+	]
+}

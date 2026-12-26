@@ -1,0 +1,19 @@
+{
+	"name": "ラブコフのぬいぐるみ",
+	"icon": "kamenridercraft:lovekov_plush",
+	"category": "kamenridercraft:misc/blocks",
+	"sortnum": 52,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "頭に装備出来ます。"
+		},
+      {
+        "type": "patchouli:spotlight",
+        "link_recipe": true,
+        "item": "kamenridercraft:lovekov_plush",
+        "title": " ",
+        "text": "$(l:misc/items/gashapon_capsules#valentine_gashapon_capsule)バレンタインガシャポンカプセル$(/l)を開封することで入手可能。"
+      }
+    ]
+}

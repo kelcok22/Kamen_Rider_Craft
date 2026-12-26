@@ -1,0 +1,7 @@
+{
+    "parent": "kamenridercraft:main/other",
+    "name": "シン・仮面ライダー",
+    "description": "シン・仮面ライダーに関連するカテゴリー一覧です。",
+    "icon": "kamenridercraft:shin_ichigohead",
+    "sortnum": 4
+}

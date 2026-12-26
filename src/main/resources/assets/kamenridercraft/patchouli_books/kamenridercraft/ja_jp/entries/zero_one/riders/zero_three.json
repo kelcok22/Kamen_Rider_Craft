@@ -1,0 +1,21 @@
+{
+	"name": "仮面ライダーゼロスリー",
+	"icon": "kamenridercraft:hiden_zero_three_driver",
+	"category": "kamenridercraft:zero_one/riders",
+	"sortnum": 2,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:hiden_zero_three_driver\",components:{custom_data:{slot_tex1:\"kamenridercraft:rising_hopper_progrisekey\"}},Count:1b},{id:\"kamenridercraft:zero_onelegs\",Count:1b},{id:\"kamenridercraft:zero_onetroso\",Count:1b},{id:\"kamenridercraft:zero_onehead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": " ",
+			"text": ""
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーゼロスリー",
+			"text": "登場作品:$(li)仮面ライダーアウトサイダーズ (2022年配信開始)$(br2)$(l:zero_one/devices/hiden_zero_three_driver)飛電ゼロスリードライバー$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)パンチ IX$(li)攻撃力上昇 XII (素手状態のみ)$(li)攻撃力上昇 VI (武器装備時)$(li)移動速度上昇 VII$(li)耐性 IV$(li)暗視$(li)採掘速度上昇 V$(li)跳躍力上昇 VII$(li)火炎耐性"
+		}
+	]
+}

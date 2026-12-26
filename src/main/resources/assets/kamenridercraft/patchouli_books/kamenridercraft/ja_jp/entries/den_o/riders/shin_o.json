@@ -1,0 +1,21 @@
+{
+	"name": "仮面ライダーしん王",
+	"icon": "kamenridercraft:shin_o_belt",
+	"category": "kamenridercraft:den_o/riders",
+	"sortnum": 8,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:shin_o_belt\",Count:1b},{id:\"kamenridercraft:den_olegs\",Count:1b},{id:\"kamenridercraft:den_otroso\",Count:1b},{id:\"kamenridercraft:den_ohead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": " ",
+			"text": ""
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーしん王",
+			"text": "登場作品:$(li)仮面ライダー電王+しん王 (2007年TV放送)$(br2)$(l:den_o/devices/shin_o_belt)シンオウベルト$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)シュリンク V$(li)採掘速度上昇$(li)フラット$(li)ハッピーモード V$(li)攻撃力上昇 II"
+		}
+	]
+}

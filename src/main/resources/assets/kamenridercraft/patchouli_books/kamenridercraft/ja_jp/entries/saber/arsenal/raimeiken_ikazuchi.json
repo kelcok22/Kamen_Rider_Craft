@@ -1,0 +1,16 @@
+{
+	"name": "雷鳴剣黄雷",
+	"icon": "kamenridercraft:raimeiken_ikazuchi",
+	"category": "kamenridercraft:saber/arsenal",
+	"sortnum": 3,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダーセイバー (2020年TV放送)$(br2)$(l:saber/riders/espada)仮面ライダーエスパーダ$(/l)の使用する武器として登場しました。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:saber/raimeiken_ikazuchi"
+		}
+	]
+}

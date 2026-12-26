@@ -1,0 +1,36 @@
+{
+	"name": "仮面ライダー幽汽",
+	"icon": "kamenridercraft:rider_ticket_yuuki",
+	"category": "kamenridercraft:den_o/riders",
+	"sortnum": 5,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"anchor": "skull",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:yuuki_belt\",components:{custom_data:{slot_tex1:\"kamenridercraft:rider_ticket_yuuki\"}},Count:1b},{id:\"kamenridercraft:den_olegs\",Count:1b},{id:\"kamenridercraft:den_otroso\",Count:1b},{id:\"kamenridercraft:den_ohead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "スカルフォーム",
+			"text": "$(l:den_o/items/rider_tickets#rider_ticket_yuuki)ライダーチケット ゴーストイマジン$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダー幽汽",
+			"text": "登場作品:$(li)劇場版 さらば仮面ライダー電王 ファイナル・カウントダウン (2008年劇場公開)$(br2)$(l:den_o/devices/yuuki_belt)ユウキベルト$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度低下$(li)耐性 IV$(li)再生能力 III$(li)火炎耐性$(li)攻撃力上昇 IV"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "hijack",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:yuuki_belt\",components:{custom_data:{slot_tex1:\"kamenridercraft:rider_ticket_yuuki_hijack\"}},Count:1b},{id:\"kamenridercraft:den_olegs\",Count:1b},{id:\"kamenridercraft:den_otroso\",Count:1b},{id:\"kamenridercraft:den_ohead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ハイジャックフォーム",
+			"text": "$(l:den_o/items/rider_tickets#rider_ticket_yuuki)ライダーチケット ゴーストイマジン$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダー幽汽",
+			"text": "登場作品:$(li)劇場版 さらば仮面ライダー電王 ファイナル・カウントダウン (2008年劇場公開)$(br2)$(l:den_o/devices/yuuki_belt)ユウキベルト$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度低下$(li)耐性 IV$(li)再生能力 III$(li)火炎耐性$(li)攻撃力上昇 IV"
+		}
+	]
+}

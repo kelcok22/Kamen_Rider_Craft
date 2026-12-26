@@ -1,0 +1,21 @@
+{
+	"name": "グロッタ・ストマック",
+	"icon": "kamenridercraft:glotta_mimic_key",
+	"category": "kamenridercraft:gavv/riders",
+	"sortnum": 9,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:glotta_mimicdeviser\",Count:1b},{id:\"kamenridercraft:gavv_legs\",Count:1b},{id:\"kamenridercraft:gavv_troso\",Count:1b},{id:\"kamenridercraft:gavv_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": " ",
+			"text": ""
+		},
+		{
+			"type": "patchouli:text",
+			"title": "グロッタ・ストマック",
+			"text": "登場作品:$(li)仮面ライダーガヴ (2024年TV放送)$(br2)$(l:gavv/devices/mimicdeviser#glotta_mimicdeviser)ミミックデバイザー(グロッタ)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)スラッシュ II$(li)耐性 III$(li)攻撃力上昇 II"
+		}
+	]
+}

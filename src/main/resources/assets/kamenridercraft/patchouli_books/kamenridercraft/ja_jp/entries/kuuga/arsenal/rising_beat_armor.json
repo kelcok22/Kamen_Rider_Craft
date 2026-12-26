@@ -1,0 +1,16 @@
+{
+	"name": "ライジングビートアーマー",
+	"icon": "kamenridercraft:rising_beat_armor",
+	"category": "kamenridercraft:kuuga/arsenal",
+	"sortnum": 3,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)DXビートゴウラム (2000年玩具収録)$(br2)$(l:kuuga/riders/kuuga#rising_mighty)ライジングマイティーフォーム$(/l)が使用する武器として登場しました。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:kuuga/rising_beat_armor"
+		}
+	]
+}

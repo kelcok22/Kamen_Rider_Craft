@@ -1,0 +1,16 @@
+{
+	"name": "聖剣サイコウドライバー",
+	"icon": "kamenridercraft:seiken_saikou_driver",
+	"category": "kamenridercraft:saber/devices",
+	"sortnum": 4,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダーセイバー (2020年TV放送)$(br2)$(l:saber/devices/armor)セイバー装備一式$(/l)と共に装備すると$(l:saber/riders/saikou)仮面ライダー最光$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:saber/seiken_saikou_driver"
+		}
+	]
+}

@@ -1,0 +1,17 @@
+{
+	"name": "ウラタロス",
+	"icon": "kamenridercraft:rider_ticket_rod",
+	"category": "kamenridercraft:den_o/mobs",
+	"sortnum": 4,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"entity": "kamenridercraft:urataros",
+			"text": "登場作品:$(li)仮面ライダー電王 (2007年TV放送)$(br)体力: 30"
+		},
+		{
+			"type": "patchouli:text",
+			"text": "$(l:den_o/structures/denliner_isurugi)デンライナーイルスギ$(/l)内部にスポーンします。$(br2)$(l:misc/items/foods#vienna_coffee)ウイーンコーヒー$(/l)を与えることで仲間にできます。$(br2)仲間にした状態で$(l:den_o/arsenal/rider_pass)ライダーパス$(/l)を使用することで$(l:den_o/riders/den_o#rod)仮面ライダー電王 ロッドフォーム$(/l)$(br2)ドロップ品$(li)1-3 $(l:den_o/items/imagin_sand)イマジン砂$(/l)$(li)1 $(l:den_o/items/rider_tickets#rider_ticket_rod)ライダーチケット ウラタロス$(/l) (10%)"
+		}
+	]
+}

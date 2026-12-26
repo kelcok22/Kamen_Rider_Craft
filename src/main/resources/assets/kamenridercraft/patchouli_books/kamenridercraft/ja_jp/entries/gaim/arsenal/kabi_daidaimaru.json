@@ -1,0 +1,16 @@
+{
+	"name": "カビ大橙丸",
+	"icon": "kamenridercraft:kabi_daidaimaru",
+	"category": "kamenridercraft:gaim/arsenal",
+	"sortnum": 44,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダー鎧武 ファイナルステージ＆番組キャストトークショー (2014年上演)$(br2)$(l:gaim/riders/gaim#kabi_orange)オレンジアームズ(記憶喪失)$(/l)の使用する武器として登場しました。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:gaim/kabi_daidaimaru"
+		}
+	]
+}

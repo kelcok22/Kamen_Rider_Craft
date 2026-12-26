@@ -92,39 +92,27 @@ public class AbilityHudOverlay implements LayeredDraw.Layer {
 
         if (shouldShowIcons(player)) {
             if (player.getItemBySlot(EquipmentSlot.FEET).getItem() instanceof RiderDriverItem driverItem) {
-                ABILITY_ONE = null;
-                ABILITY_TWO = null;
-                if (driverItem.isTransformed(player)) {
-                    if (!(driverItem.cachedAbilityOne == null)) {
-                        ABILITY_ONE = driverItem.cachedAbilityOne;
-                    } else {
-                        if (!clientGetAbility(1).isEmpty()) {
-                            driverItem.cachedAbilityOne = returnAbilityIcon(clientGetAbility(1).getFirst().toLowerCase().substring(1));
-                        }
-                    }
-                    if (!(driverItem.cachedAbilityTwo == null)) {
-                        ABILITY_TWO = driverItem.cachedAbilityTwo;
-                    } else {
-                        if (!clientGetAbility(2).isEmpty()) {
-                            driverItem.cachedAbilityTwo = returnAbilityIcon(clientGetAbility(2).getFirst().toLowerCase().substring(1));
-                        }
-                    }
+                if (!clientGetAbility(1).isEmpty()) {
+                    ABILITY_ONE = returnAbilityIcon(clientGetAbility(1).getFirst().toLowerCase().substring(1));
+                }
+                if (!clientGetAbility(2).isEmpty()) {
+                    ABILITY_TWO = returnAbilityIcon(clientGetAbility(2).getFirst().toLowerCase().substring(1));
                 }
             }
+        }
 
-            if (ABILITY_ONE != null && ABILITY_TWO != null) {
-                guiGraphics.blit(ABILITY_HOLDER, ((int) (screenXCenter * 0.2) + 30), (screenYCenter + (int) (screenYCenter * .65) + 10), 0, 0, 18, 18, 18, 18);
-                guiGraphics.blit(ABILITY_ONE, ((int) (screenXCenter * 0.2) + 32), (screenYCenter + (int) (screenYCenter * .65) + 12), 0, 0, 14, 14, 14, 14);
+        if (ABILITY_ONE != null && ABILITY_TWO != null) {
+            guiGraphics.blit(ABILITY_HOLDER, ((int) (screenXCenter * 0.2) + 30), (screenYCenter + (int) (screenYCenter * .65) + 10), 0, 0, 18, 18, 18, 18);
+            guiGraphics.blit(ABILITY_ONE, ((int) (screenXCenter * 0.2) + 32), (screenYCenter + (int) (screenYCenter * .65) + 12), 0, 0, 14, 14, 14, 14);
 
-                guiGraphics.blit(ABILITY_HOLDER, ((int) (screenXCenter * 0.2)), (screenYCenter + (int) (screenYCenter * .65) + 10), 0, 0, 18, 18, 18, 18);
-                guiGraphics.blit(ABILITY_TWO, ((int) (screenXCenter * 0.2) + 2), (screenYCenter + (int) (screenYCenter * .65) + 12), 0, 0, 14, 14, 14, 14);
-            } else if (ABILITY_ONE != null || ABILITY_TWO != null) {
-                guiGraphics.blit(ABILITY_HOLDER, ((int) (screenXCenter * 0.2) + 15), (screenYCenter + (int) (screenYCenter * .65) + 10), 0, 0, 18, 18, 18, 18);
-                if (ABILITY_ONE != null) {
-                    guiGraphics.blit(ABILITY_ONE, ((int) (screenXCenter * 0.2) + 17), (screenYCenter + (int) (screenYCenter * .65) + 12), 0, 0, 14, 14, 14, 14);
-                } else if (ABILITY_TWO != null) {
-                    guiGraphics.blit(ABILITY_TWO, ((int) (screenXCenter * 0.2) + 17), (screenYCenter + (int) (screenYCenter * .65) + 12), 0, 0, 14, 14, 14, 14);
-                }
+            guiGraphics.blit(ABILITY_HOLDER, ((int) (screenXCenter * 0.2)), (screenYCenter + (int) (screenYCenter * .65) + 10), 0, 0, 18, 18, 18, 18);
+            guiGraphics.blit(ABILITY_TWO, ((int) (screenXCenter * 0.2) + 2), (screenYCenter + (int) (screenYCenter * .65) + 12), 0, 0, 14, 14, 14, 14);
+        } else if (ABILITY_ONE != null || ABILITY_TWO != null) {
+            guiGraphics.blit(ABILITY_HOLDER, ((int) (screenXCenter * 0.2) + 15), (screenYCenter + (int) (screenYCenter * .65) + 10), 0, 0, 18, 18, 18, 18);
+            if (ABILITY_ONE != null) {
+                guiGraphics.blit(ABILITY_ONE, ((int) (screenXCenter * 0.2) + 17), (screenYCenter + (int) (screenYCenter * .65) + 12), 0, 0, 14, 14, 14, 14);
+            } else if (ABILITY_TWO != null) {
+                guiGraphics.blit(ABILITY_TWO, ((int) (screenXCenter * 0.2) + 17), (screenYCenter + (int) (screenYCenter * .65) + 12), 0, 0, 14, 14, 14, 14);
             }
         }
     }

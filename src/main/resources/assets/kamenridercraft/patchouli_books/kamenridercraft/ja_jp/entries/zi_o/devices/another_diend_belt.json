@@ -1,0 +1,16 @@
+{
+	"name": "アナザーディエンドベルト",
+	"icon": "kamenridercraft:another_diendriver",
+	"category": "kamenridercraft:zi_o/devices",
+	"sortnum": 13,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダージオウ NEXT TIME ゲイツ、マジェスティ (2020年Vシネマ発売)$(br2)$(l:zi_o/devices/armor)ジオウ装備一式$(/l)と共に装備すると$(l:zi_o/riders/another_diend)アナザーディエンド$(/l)に変身できます。"
+		},
+		{
+          "type": "patchouli:crafting",
+          "recipe": "kamenridercraft:zi_o/another_diend_belt"
+		}
+	]
+}

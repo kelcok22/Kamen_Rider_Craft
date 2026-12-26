@@ -1,0 +1,17 @@
+{
+	"name": "ボッカ・ジャルダック",
+	"icon": "kamenridercraft:gavv_logo",
+	"category": "kamenridercraft:gavv/mobs",
+	"sortnum": 7,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"entity": "kamenridercraft:bocca_jaldak",
+			"text": "登場作品:$(li)仮面ライダーガヴ (2024年TV放送)$(br)体力: 200"
+		},
+		{
+			"type": "patchouli:text",
+			"text": "$(l:misc/blocks/boss_blocks#bocca_boss_block)ボッカ・ジャルダックボスブロック$(/l)を破壊することで召喚可能。$(br2)ドロップ品$(li)1 $(l:gavv/items/mimic_keys#bocca_mimic_key)ボッカのミミックキー$(/l)$(li)1 $(l:gavv/items/gochizo#ope_dummy_gochizo)ダミーゴチゾウ:OPE$(/l) (50%)$(li)1 $(l:gavv/items/gochizo#ple_dummy_gochizo)ダミーゴチゾウ:PLE$(/l) (50%)$(li)1-3 $(l:gavv/items/heatpress)ヒトプレス$(/l) (50%)$(li)3-5 $(l:gavv/items/granute_tooth)グラニュートの歯$(/l) (50%)$(li)1 $(l:gavv/items/gochizo#amazingummy_gochizo)アメイジングミゴチゾウ$(/l) (満タンの$(l:gavv/items/gochipod)ゴチポッド$(/l)を所持した状態のみ)"
+		}
+	]
+}

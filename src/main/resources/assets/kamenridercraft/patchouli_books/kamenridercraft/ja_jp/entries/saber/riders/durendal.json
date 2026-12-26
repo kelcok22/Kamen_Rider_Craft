@@ -1,0 +1,21 @@
+{
+	"name": "仮面ライダーデュランダル",
+	"icon": "kamenridercraft:royal_sword_of_logos_buckle_durendal",
+	"category": "kamenridercraft:saber/riders",
+	"sortnum": 9,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:royal_sword_of_logos_buckle_durendal\",Count:1b},{id:\"kamenridercraft:saberlegs\",Count:1b},{id:\"kamenridercraft:sabertroso\",Count:1b},{id:\"kamenridercraft:saberhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": " ",
+			"text": ""
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーデュランダル",
+			"text": "登場作品:$(li)仮面ライダーセイバー (2020年TV放送)$(br2)$(l:saber/devices/royal_sword_of_logos_buckle#royal_sword_of_logos_buckle_durendal)ロイヤルソードオブロゴスバックル(デュランダル)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)スラッシュ$(li)移動速度上昇 IV$(li)耐性 III$(li)採掘速度上昇 III$(li)跳躍力上昇 IV$(li)攻撃力上昇 IV"
+		}
+	]
+}

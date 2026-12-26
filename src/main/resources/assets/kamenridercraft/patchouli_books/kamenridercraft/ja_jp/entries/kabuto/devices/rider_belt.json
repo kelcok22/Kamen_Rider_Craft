@@ -1,0 +1,39 @@
+{
+	"name": "ライダーベルト",
+	"icon": "kamenridercraft:kabuto_rider_belt",
+	"category": "kamenridercraft:kabuto/devices",
+	"sortnum": 1,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"anchor": "kabuto_rider_belt",
+			"text": "登場作品:$(li)仮面ライダーカブト (2006年TV放送)$(br2)$(l:kabuto/devices/armor)カブト装備一式$(/l)と共に装備すると$(l:kabuto/riders/kabuto)仮面ライダーカブト$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:kabuto/kabuto_rider_belt"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "gatack_rider_belt",
+			"title": "ライダーベルト(ガタック)",
+			"text": "登場作品:$(li)仮面ライダーカブト (2006年TV放送)$(br2)$(l:kabuto/devices/armor)カブト装備一式$(/l)と共に装備すると$(l:kabuto/riders/gatack)仮面ライダーガタック$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:kabuto/gatack_rider_belt"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "dark_kabuto_rider_belt",
+			"title": "ライダーベルト(ダークカブト)",
+			"text": "登場作品:$(li)仮面ライダーカブト (2006年TV放送)$(br2)$(l:kabuto/devices/armor)カブト装備一式$(/l)と共に装備すると$(l:kabuto/riders/dark_kabuto)仮面ライダーダークカブト$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:kabuto/dark_kabuto_rider_belt"
+		}
+	]
+}

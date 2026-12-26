@@ -1,0 +1,19 @@
+{
+	"name": "アクアコア",
+	"icon": "kamenridercraft:aqua_core",
+	"category": "kamenridercraft:ooo/items",
+	"sortnum": 9,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダー×仮面ライダー フォーゼ&オーズ MOVIE大戦MEGA MAX (2011年劇場公開)$(br2)$(l:ooo/devices/aqua_driver)アクアドライバー$(/l)の作成に使用されます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:aqua_core",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:ooo/mobs/poseidon)仮面ライダーポセイドン$(/l)"
+		}
+	]
+}

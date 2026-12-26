@@ -1,0 +1,16 @@
+{
+	"name": "ドラド鎌",
+	"icon": "kamenridercraft:dorado_scythe",
+	"category": "kamenridercraft:gotchard/arsenal",
+	"sortnum": 14,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダーガッチャード ザ・フューチャー・デイブレイク (2024年劇場公開)$(br2)$(l:gotchard/riders/dorado)仮面ライダードラド$(/l)の使用する武器として登場しました。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:gotchard/dorado_scythe"
+		}
+	]
+}

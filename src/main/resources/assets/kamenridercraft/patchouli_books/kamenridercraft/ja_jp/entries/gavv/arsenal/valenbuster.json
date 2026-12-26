@@ -1,0 +1,16 @@
+{
+	"name": "ヴァレンバスター",
+	"icon": "kamenridercraft:valenbuster",
+	"category": "kamenridercraft:gavv/arsenal",
+	"sortnum": 10,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダーガヴ (2024年TV放送)$(br2)$(l:gavv/riders/valen#chocodon)仮面ライダーヴァレン$(/l)の使用する武器として登場しました。$(br2)$(l:gavv/devices/valenbuckle)ヴァレンバックル$(/l)の入手に使用されます。$(br2)オフハンドに持った状態で$(l:gavv/items/heatpress)ヒトプレス$(/l)を使用すると村人を解放できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:gavv/valenbuster"
+		}
+	]
+}

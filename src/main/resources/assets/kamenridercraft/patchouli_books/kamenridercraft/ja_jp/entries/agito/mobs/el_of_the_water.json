@@ -1,0 +1,17 @@
+{
+	"name": "水のエル",
+	"icon": "kamenridercraft:agito_logo",
+	"category": "kamenridercraft:agito/mobs",
+	"sortnum": 1,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"entity": "kamenridercraft:el_of_the_water",
+			"text": "登場作品:$(li)仮面ライダーアギト (2001年TVシリーズ)$(br)体力: 60"
+		},
+		{
+			"type": "patchouli:text",
+			"text": "$(l:agito/mobs/pantheras_luteus)パンテラス・ルテウス$(/l)を撃破した際に10％の確率で出現します。$(br2)ドロップ品$(li)2-4 $(l:agito/items/agito_of_seed)アギトの種子$(/l)$(li)1 $(l:agito/items/agito_of_seed)アギトの種子$(/l) (80%)$(li)1 $(l:agito/items/philosophers_stones#agito_burning)アギトバーニング賢者の石$(/l) (20%)"
+		}
+	]
+}

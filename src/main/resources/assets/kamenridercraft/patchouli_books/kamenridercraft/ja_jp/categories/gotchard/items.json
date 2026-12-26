@@ -1,0 +1,7 @@
+{
+	"parent": "kamenridercraft:gotchard/main",
+    "name": "アイテム",
+    "description": "武器や装備、道具以外の仮面ライダーガッチャードに関連するアイテム一覧です。",
+    "icon": "kamenridercraft:hopper1_ride_chemy_card",
+    "sortnum": 2
+}

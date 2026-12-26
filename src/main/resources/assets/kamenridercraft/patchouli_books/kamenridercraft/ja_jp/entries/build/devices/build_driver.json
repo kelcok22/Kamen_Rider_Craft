@@ -1,0 +1,97 @@
+{
+	"name": "ビルドドライバー",
+	"icon": "kamenridercraft:build_driver",
+	"category": "kamenridercraft:build/devices",
+	"sortnum": 1,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"anchor": "build_driver",
+			"text": "登場作品:$(li)仮面ライダービルド (2017年TV放送)$(br2)$(l:build/devices/armor)ビルド装備一式$(/l)と共に装備すると$(l:build/riders/build)仮面ライダービルド$(/l)に変身できます。$(br2)フルボトルを3スタックまで収納できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:build/build_driver",
+          "text": "ドロップするmob:$(li)$(l:build/mobs/build)仮面ライダービルド(葛城忍ver)$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "build_driver_cross_z",
+			"title": "ビルドドライバー(クローズ)",
+			"text": "登場作品:$(li)仮面ライダービルド (2017年TV放送)$(br2)$(l:build/devices/armor)ビルド装備一式$(/l)と共に装備すると$(l:build/riders/cross-z)仮面ライダークローズ$(/l)に変身できます。$(br2)フルボトルを3スタックまで収納できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:build/build_driver_cross_z"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "build_driver_grease",
+			"title": "ビルドドライバー(グリス)",
+			"text": "登場作品:$(li)仮面ライダービルド (2017年TV放送)$(br2)$(l:build/devices/armor)ビルド装備一式$(/l)と共に装備すると$(l:build/riders/grease)仮面ライダーグリス$(/l)に変身できます。$(br2)フルボトルを3スタックまで収納できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:build/build_driver_grease"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "build_driver_rogue",
+			"title": "ビルドドライバー(ローグ)",
+			"text": "登場作品:$(li)仮面ライダープライムローグ (2018年OV発売)$(br2)$(l:build/devices/armor)ビルド装備一式$(/l)と共に装備すると$(l:build/riders/rogue#prime)仮面ライダーローグ$(/l)に変身できます。$(br2)フルボトルを3スタックまで収納できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:build/build_driver_rogue"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "build_driver_blood",
+			"title": "ビルドドライバー(ブラッド)",
+			"text": "登場作品:$(li)劇場版 仮面ライダービルド Be The One (2018年劇場公開)$(br2)$(l:build/devices/armor)ビルド装備一式$(/l)と共に装備すると$(l:build/riders/blood)仮面ライダーブラッド$(/l)に変身できます。$(br2)フルボトルを3スタックまで収納できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:build/build_driver_blood"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "build_driver_killbus",
+			"title": "ビルドドライバー(キルバス)",
+			"text": "登場作品:$(li)ビルド NEW WORLD 仮面ライダークローズ (2019年Vシネマ発売)$(br2)$(l:build/devices/armor)ビルド装備一式$(/l)と共に装備すると$(l:build/riders/killbus)仮面ライダーキルバス$(/l)に変身できます。$(br2)フルボトルを3スタックまで収納できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:build/build_driver_killbus",
+          "text": "ドロップするmob:$(li)$(l:build/mobs/killbus)仮面ライダーキルバス$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "build_driver_metal",
+			"title": "ビルドドライバー(メタルビルド)",
+			"text": "登場作品:$(li)ビルド NEW WORLD 仮面ライダーグリス (2019年Vシネマ発売)$(br2)$(l:build/devices/armor)ビルド装備一式$(/l)と共に装備すると$(l:build/riders/metal_build)仮面ライダーメタルビルド$(/l)に変身できます。$(br2)フルボトルを3スタックまで収納できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:build/build_driver_metal"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "build_driver_phantom",
+			"title": "ビルドドライバー(ファントムビルド)",
+			"text": "登場作品:$(li)ビルド NEW WORLD 仮面ライダーグリス (2019年Vシネマ発売)$(br2)$(l:build/devices/armor)ビルド装備一式$(/l)と共に装備すると$(l:build/riders/metal_build#phantom)仮面ライダーファントムビルド$(/l)に変身できます。$(br2)フルボトルを3スタックまで収納できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:build/build_driver_phantom"
+		}
+	]
+}

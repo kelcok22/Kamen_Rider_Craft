@@ -1,0 +1,16 @@
+{
+	"name": "メテオストームシャフト",
+	"icon": "kamenridercraft:meteor_storm_shaft",
+	"category": "kamenridercraft:fourze/arsenal",
+	"sortnum": 5,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダーフォーゼ (2011年TV放送)$(br2)$(l:fourze/riders/meteor#meteor_storm)仮面ライダーメテオストーム$(/l)の使用する武器として登場しました。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:fourze/meteor_storm_shaft"
+		}
+	]
+}

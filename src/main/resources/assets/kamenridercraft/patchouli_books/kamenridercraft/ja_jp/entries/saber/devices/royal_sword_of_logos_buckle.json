@@ -1,0 +1,33 @@
+{
+	"name": "ロイヤルソードオブロゴスバックル",
+	"icon": "kamenridercraft:royal_sword_of_logos_buckle_sabela",
+	"category": "kamenridercraft:saber/devices",
+	"sortnum": 7,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"anchor": "royal_sword_of_logos_buckle_sabela",
+			"text": "登場作品:$(li)仮面ライダーセイバー (2020年TV放送)$(br2)$(l:saber/devices/armor)セイバー装備一式$(/l)と共に装備すると$(l:saber/riders/sabela)仮面ライダーサーベラ$(/l)に変身できます。$(br2)聖剣を1スタック、ワンダーライドブックを1スタック分まで収納できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:royal_sword_of_logos_buckle_sabela",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:saber/mobs/sabela)仮面ライダーサーベラ$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "royal_sword_of_logos_buckle_durendal",
+			"title": "ロイヤルソードオブロゴスバックル (デュランダル)",
+			"text": "登場作品:$(li)仮面ライダーセイバー (2020年TV放送)$(br2)$(l:saber/devices/armor)セイバー装備一式$(/l)と共に装備すると$(l:saber/riders/durendal)仮面ライダーデュランダル$(/l)に変身できます。$(br2)聖剣を1スタック、ワンダーライドブックを1スタック分まで収納できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:royal_sword_of_logos_buckle_durendal",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:saber/mobs/durendal)仮面ライダーデュランダル$(/l)"
+		}
+	]
+}

@@ -1,0 +1,17 @@
+{
+	"name": "ガイアメモリ破片",
+	"icon": "kamenridercraft:gaiamemory",
+	"category": "kamenridercraft:w/items",
+	"sortnum": 0,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダーW (2009年TV放送)$(br2)仮面ライダーWに関連するほとんどの武器と装備の作成、修理に使われます。$(br2)ドロップするブロック、mob:$(li)$(l:misc/blocks/gaiamemoryblock)ガイアメモリ鉱石$(/l)$(li)$(l:misc/blocks/deepslate_gaiamemoryblock)深層ガイアメモリ鉱石$(/l)$(li)$(l:w/mobs/masquerade)マスカレイド・ドーパント$(/l)$(li)$(l:w/mobs/foundation_x_masquerade)マスカレイド・ドーパント(財団X)$(/l)$(li)$(l:w/mobs/commander_dopant)コマンダー・ドーパントt$(/l)$(li)$(l:w/mobs/claydoll_dopant)クレイドール・ドーパント$(/l)"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:w/gaiamemory",
+			"text": "$(li)$(l:w/mobs/taboo_dopant)タブー・ドーパント$(/l)$(li)$(l:w/mobs/nazca_dopant)ナスカ・ドーパント$(/l)$(li)$(l:w/mobs/smilodon_dopant)スミドロン・ドーパント$(/l)$(li)$(l:w/mobs/weather_dopant)ウェザー・ドーパント$(/l)$(li)$(l:ooo/mobs/core)仮面ライダーコア$(/l)"
+		}
+	]
+}

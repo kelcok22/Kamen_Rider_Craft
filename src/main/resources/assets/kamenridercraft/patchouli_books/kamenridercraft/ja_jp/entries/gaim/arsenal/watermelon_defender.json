@@ -1,0 +1,16 @@
+{
+	"name": "ウォーターメロンディフェンダー",
+	"icon": "kamenridercraft:watermelon_defender",
+	"category": "kamenridercraft:gaim/arsenal",
+	"sortnum": 42,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)鎧武外伝 仮面ライダー斬月 (2015年Vシネマ発売)$(br2)$(l:gaim/riders/zangetsu#watermelon)ウォーターメロンアームズ$(/l)の使用する武器として登場しました。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:gaim/watermelon_defender"
+		}
+	]
+}

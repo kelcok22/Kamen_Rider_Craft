@@ -1,0 +1,19 @@
+{
+	"name": "深層フエッスル鉱石",
+	"icon": "kamenridercraft:deepslate_stone_kiva",
+	"category": "kamenridercraft:misc/blocks",
+	"sortnum": 16,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "採掘することで$(l:kiva/items/fuestles#wakeupfuestle)フエッスル$(/l)を入手できます。$(br2)鉄のツルハシかそれ以上のグレードのツルハシで採掘可能。$(br2)ドロップ品:$(li)$(l:kiva/items/fuestle)フエッスル$(/l) (20%)$(li)$(l:kiva/items/fuestles#wakeupfuestle)ウェイクアップフエッスル(キバ)$(/l) (11.4%)$(li)$(l:kiva/items/fuestles#garulufuestle)ガルルフエッスル$(/l) (8.6%)$(li)$(l:kiva/items/fuestles#basshaafuestle)バッシャーフエッスル$(/l) (8.6%)$(li)$(l:kiva/items/fuestles#doggafuestle)ドッガフエッスル$(/l) (8.6%)$(li)$(l:kiva/items/fuestles#tatsulot)タツロット$(/l) (2.9%)$(li)$(l:kiva/items/fuestles#kiva_says_fuestle)キバッテフエッスル$(/l) (2.9%)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:deepslate_stone_kiva",
+			"title": " ",
+			"text": "$(li)$(l:kiva/items/fuestlefake)フェイクフエッスル$(/l) (12%)$(li)$(l:kiva/items/fuestles#knucklefuestle)ナックルフエッスル$(/l) (11.4%)$(li)$(l:kiva/items/fuestles#caliburfuestle)カリバーフエッスル$(/l) (8.6%)$(li)$(l:kiva/items/fuestles#risingfuestle)ライザーフエッスル$(/l) (2.9%)"
+		}
+	]
+}

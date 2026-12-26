@@ -1,0 +1,17 @@
+{
+	"name": "アポロガイスト",
+	"icon": "kamenridercraft:apollogeist_core",
+	"category": "kamenridercraft:x/mobs",
+	"sortnum": 1,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"entity": "kamenridercraft:apollogeist",
+			"text": "登場作品:$(li)仮面ライダーX (1974年TV放送)$(br)体力: 45"
+		},
+		{
+			"type": "patchouli:text",
+			"text": "$(l:x/mobs/god_warfare_agent)GOD戦闘工作員$(/l)を撃破した際に10％の確率で出現します。$(br2)ドロップ品$(li)4-6 $(l:misc/items/rider_circuit)ライダーサーキット$(/l)$(li)1 $(l:x/items/apollogeist_core)アポロガイストコア$(/l) (83.3%)$(li)1 $(l:x/items/apollogeist_reborn_core)再生アポロガイストコア$(/l) (16.6%)"
+        }
+	]
+}

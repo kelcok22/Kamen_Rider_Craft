@@ -1,0 +1,16 @@
+{
+	"name": "スラップスイッチ",
+	"icon": "kamenridercraft:clock_up_pad",
+	"category": "kamenridercraft:kabuto/arsenal",
+	"sortnum": 0,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダーカブト (2006年TV放送)$(br2)カブトに登場するすべての$(l:kabuto/riders)ライダー$(/l)変身時に使用することで少しの間強力な移動速度上昇のステータス効果を得られます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:kabuto/clock_up_pad"
+		}
+	]
+}

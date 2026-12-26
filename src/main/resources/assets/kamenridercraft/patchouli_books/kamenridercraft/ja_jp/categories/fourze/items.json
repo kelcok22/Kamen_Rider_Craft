@@ -1,0 +1,7 @@
+{
+	"parent": "kamenridercraft:fourze/main",
+    "name": "アイテム",
+    "description": "武器や装備、道具やマシン以外の仮面ライダーフォーゼに関連するアイテム一覧です。",
+    "icon": "kamenridercraft:rocket_switch",
+    "sortnum": 2
+}

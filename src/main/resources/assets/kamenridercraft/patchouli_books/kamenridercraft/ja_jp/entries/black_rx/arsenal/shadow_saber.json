@@ -1,0 +1,16 @@
+{
+	"name": "シャドーサーベル",
+	"icon": "kamenridercraft:shadow_saber",
+	"category": "kamenridercraft:black_rx/arsenal",
+	"sortnum": 3,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダーBLACK RX (1988年TV放送)$(br2)$(l:black/riders/shadow_moon)シャドームーン$(/l)の使用する武器として登場しました。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:rx/shadow_saber"
+		}
+	]
+}

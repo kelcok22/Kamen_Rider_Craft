@@ -1,0 +1,16 @@
+{
+	"name": "アークル(漫画)",
+	"icon": "kamenridercraft:manga_arcle",
+	"category": "kamenridercraft:kuuga/devices",
+	"sortnum": 2,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダークウガ (2015年漫画連載)$(li)劇場版 仮面ライダージオウ Over Quartzer (2019年劇場公開)$(br2)$(l:kuuga/devices/armor)クウガ装備一式$(/l)と共に装備すると$(l:kuuga/riders/manga_kuuga)仮面ライダークウガ(漫画)$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:kuuga/manga_arcle"
+		}
+	]
+}

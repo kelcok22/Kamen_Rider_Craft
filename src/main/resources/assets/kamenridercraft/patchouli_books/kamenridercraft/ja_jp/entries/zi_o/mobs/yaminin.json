@@ -1,0 +1,17 @@
+{
+	"name": "闇忍",
+	"icon": "kamenridercraft:zi_o_logo",
+	"category": "kamenridercraft:zi_o/mobs",
+	"sortnum": 3,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"entity": "kamenridercraft:yaminin",
+			"text": "$(l:misc/blocks/boss_blocks#yaminin_boss_block)闇忍ボスブロック$(/l)を破壊することで召喚可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダーシノビ $(m)(2022年TV放送)/$ (2019年配信開始)$(br2)体力: 60$(br2)ドロップ品$(li)2-4 $(l:zi_o/items/blank_watch)ブランクライドウォッチ$(/l)$(li)1 $(l:zi_o/items/shuriken_starter_yaminin)メンキョカイデンプレート(闇忍)$(/l)$(li)1 $(l:zi_o/items/shuriken_starter)メンキョカイデンプレート(シノビ)$(/l)または$(l:zi_o/items/shuriken_starter_hattari)メンキョカイデンプレート(ハッタリ)$(/l)"
+		}
+	]
+}

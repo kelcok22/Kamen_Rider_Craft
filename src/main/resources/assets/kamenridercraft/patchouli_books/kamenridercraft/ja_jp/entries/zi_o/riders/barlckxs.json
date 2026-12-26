@@ -1,0 +1,36 @@
+{
+	"name": "仮面ライダーバールクス",
+	"icon": "kamenridercraft:ziku_driver_barlckxs",
+	"category": "kamenridercraft:zi_o/riders",
+	"sortnum": 6,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"anchor": "barlckxs",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:ziku_driver_barlckxs\",components:{custom_data:{slot_tex1:\"kamenridercraft:barlckxs_ridewatch\"}},Count:1b},{id:\"kamenridercraft:zi_o_legs\",Count:1b},{id:\"kamenridercraft:zi_o_troso\",Count:1b},{id:\"kamenridercraft:zi_o_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": " ",
+			"text": "$(l:zi_o/items/ridewatches#barlckxs_ridewatch)バールクスライドウォッチ$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーバールクス",
+			"text": "登場作品:$(li)劇場版 仮面ライダージオウ Over Quartzer (2019年劇場公開)$(br2)$(l:zi_o/devices/ziku_driver#ziku_driver_barlckxs)ジクウドライバー(バールクス)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 IV$(li)採掘速度上昇 II$(li)攻撃力上昇 III"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "giant",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:ziku_driver_barlckxs\",components:{custom_data:{slot_tex1:\"kamenridercraft:bio_rider_ridewatch\"}},Count:1b},{id:\"kamenridercraft:zi_o_legs\",Count:1b},{id:\"kamenridercraft:zi_o_troso\",Count:1b},{id:\"kamenridercraft:zi_o_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "巨大化バールクス",
+			"text": "$(l:zi_o/items/ridewatches#bio_rider_ridewatch)バイオライダーライドウォッチ$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーバールクス",
+			"text": "登場作品:$(li)劇場版 仮面ライダージオウ Over Quartzer (2019年劇場公開)$(br2)$(l:zi_o/devices/ziku_driver#ziku_driver_barlckxs)ジクウドライバー(バールクス)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)ジャイアント III$(li)採掘速度上昇 II$(li)攻撃力上昇"
+		}
+	]
+}

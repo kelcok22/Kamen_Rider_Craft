@@ -1,0 +1,16 @@
+{
+	"name": "セル合金インゴット",
+	"icon": "kamenridercraft:cell_alloy_ingot",
+	"category": "kamenridercraft:ooo/items",
+	"sortnum": 1,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダーオーズ (2010年TV放送)$(br2)$(l:ooo/riders/birth)仮面ライダーバース$(/l)に関連するアイテムの作成に使用されます。"
+		},
+		{
+			"type": "patchouli:smelting",
+			"recipe": "kamenridercraft:ooo/cell_alloy_ingot"
+		}
+	]
+}

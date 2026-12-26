@@ -1,0 +1,16 @@
+{
+	"name": "ガッチャージガン",
+	"icon": "kamenridercraft:gotcharge_gun",
+	"category": "kamenridercraft:gotchard/arsenal",
+	"sortnum": 0,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダーガッチャード (2023年TV放送)$(br2)$(l:gotchard/riders/gotchard)仮面ライダーガッチャード$(/l)の使用する武器として登場しました。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:gotchard/gotcharge_gun"
+		}
+	]
+}

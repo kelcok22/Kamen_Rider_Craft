@@ -1,0 +1,42 @@
+{
+	"name": "ライドル",
+	"icon": "kamenridercraft:ridol",
+	"category": "kamenridercraft:x/devices",
+	"sortnum": 1,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"anchor": "ridol",
+			"text": "登場作品:$(li)仮面ライダーX (1974年TV放送)$(br2) $(l:x/devices/armor)X装備一式$(/l)と共に装備すると$(l:x/riders/x)仮面ライダーX$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:x/ridol"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "dark_ridol",
+			"title": "ライドル(闇のX)",
+			"text": "登場作品:$(li)CRぱちんこ仮面ライダー フルスロットル (2015年導入)$(br2) $(l:x/devices/armor)X装備一式$(/l)と共に装備すると$(l:x/riders/dark_x)闇のX$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:x/dark_ridol"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "fake_ridol",
+			"title": "にせライドル",
+			"text": "登場作品:$(li)仮面ライダーX (1974年TV放送)$(br2) $(l:x/devices/armor)X装備一式$(/l)と共に装備すると$(l:x/riders/fake_x)にせX$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:fake_ridol",
+			"title": " ",
+			"text": "サバイバルでの入手は現時点で不可能です。"
+		}
+	]
+}

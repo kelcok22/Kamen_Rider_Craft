@@ -1,0 +1,19 @@
+{
+	"name": "Hiden Metal(飛電メタル)",
+	"icon": "kamenridercraft:hiden_metal",
+	"category": "kamenridercraft:zero_one/items",
+	"sortnum": 0,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダーゼロワン (2019年TV放送)$(br2)仮面ライダーゼロワンに関連するほとんどの武器と装備の作成、修理に使われます。$(br2)ドロップするmob:$(li)$(l:zero_one/mobs/trilobite_magia)トリロバイトマギア$(/l)$(li)$(l:zero_one/mobs/dodo_magia_chick)ドードーマギア・ヒナ$(/l)$(li)$(l:zero_one/mobs/battle_raider)通称バトルレイダー$(/l)$(li)$(l:zero_one/mobs/abaddon)仮面ライダーアバドン$(/l)$(li)$(l:zero_one/mobs/magia)マギア$(/l)$(li)$(l:zero_one/mobs/horobi)仮面ライダー滅$(/l)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:hiden_metal",
+			"title": " ",
+			"text": "$(li)$(l:zero_one/mobs/jin)仮面ライダー迅$(/l)$(li)$(l:zero_one/mobs/ikazuchi)仮面ライダー雷$(/l)$(li)$(l:zero_one/mobs/naki)仮面ライダー亡$(/l)$(li)$(l:zero_one/mobs/dodo_magia)ドードーマギア$(/l)$(li)$(l:zero_one/mobs/raider)レイダー$(/l)$(li)$(l:zero_one/mobs/ark_zero)仮面ライダーアークゼロ$(/l)$(li)$(l:zero_one/mobs/abaddon_commander)仮面ライダーアバドン(指揮官仕様)$(/l)$(li)$(l:zero_one/mobs/zaia)仮面ライダーザイア$(/l)$(li)$(l:zero_one/mobs/dire_wolf_sold_magia)ダイアウルフソルドマギア$(/l)$(li)$(l:zero_one/mobs/serval_tiger_sold_magia)サーバルタイガーソルドマギア$(/l)"
+		}
+	]
+}

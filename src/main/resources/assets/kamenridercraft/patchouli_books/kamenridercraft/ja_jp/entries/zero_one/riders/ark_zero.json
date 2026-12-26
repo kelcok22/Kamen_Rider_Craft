@@ -1,0 +1,64 @@
+{
+	"name": "仮面ライダーアークゼロ",
+	"icon": "kamenridercraft:ark_driver_zero",
+	"category": "kamenridercraft:zero_one/riders",
+	"sortnum": 13,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"anchor": "ark_zero",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:ark_driver_zero\",components:{custom_data:{slot_tex1:\"kamenridercraft:ark_zero_progrisekey\"}},Count:1b},{id:\"kamenridercraft:zero_onelegs\",Count:1b},{id:\"kamenridercraft:zero_onetroso\",Count:1b},{id:\"kamenridercraft:zero_onehead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": " ",
+			"text": "$(l:zero_one/items/progrisekeys#ark_one_progrisekey)アークワンプログライズキ$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーアークゼロ",
+			"text": "登場作品:$(li)仮面ライダーゼロワン (2019年TV放送)$(br2)$(l:zero_one/devices/ark_driver_zero#ark_driver_zero)アークドライバーゼロ(アークゼロ)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 V$(li)耐性 II$(li)暗視$(li)採掘速度上昇$(li)跳躍力上昇 II$(li)攻撃力上昇 III"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "ark_one",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:ark_driver_zero\",components:{custom_data:{slot_tex1:\"kamenridercraft:ark_one_progrisekey\"}},Count:1b},{id:\"kamenridercraft:zero_onelegs\",Count:1b},{id:\"kamenridercraft:zero_onetroso\",Count:1b},{id:\"kamenridercraft:zero_onehead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": " ",
+			"text": "$(l:zero_one/items/progrisekeys#ark_one_progrisekey)アークワンプログライズキ$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーアークワン",
+			"text": "登場作品:$(li)仮面ライダーゼロワン (2019年TV放送)$(br2)$(l:zero_one/devices/ark_driver_zero#ark_driver_zero)アークドライバーゼロ(アークゼロ)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 V$(li)耐性 IV$(li)暗視$(li)採掘速度上昇 IV$(li)跳躍力上昇 V$(li)攻撃力上昇 V"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "outsiders",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:ark_driver_zero\",components:{custom_data:{slot_tex1:\"kamenridercraft:ark_zero_ride_chemy_card\"}},Count:1b},{id:\"kamenridercraft:zero_onelegs\",Count:1b},{id:\"kamenridercraft:zero_onetroso\",Count:1b},{id:\"kamenridercraft:zero_onehead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "アウトサイダーズ/ガッチャードVer.",
+			"text": "$(l:gotchard/items/ride_chemy_cards#ark_zero_ride_chemy_card)アークゼロライドケミーカード$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーアークゼロ",
+			"text": "登場作品:$(li)仮面ライダーアウトサイダーズ (2022年配信開始)$(li)仮面ライダーガッチャード (2023年TV放送)$(br2)$(l:zero_one/devices/ark_driver_zero#ark_driver_zero)アークドライバーゼロ(アークゼロ)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 V$(li)耐性 II$(li)暗視$(li)採掘速度上昇$(li)跳躍力上昇 II$(li)攻撃力上昇 III"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "gotchard",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:ark_driver_zero\",components:{custom_data:{slot_tex1:\"kamenridercraft:ark_one_ride_chemy_card\"}},Count:1b},{id:\"kamenridercraft:zero_onelegs\",Count:1b},{id:\"kamenridercraft:zero_onetroso\",Count:1b},{id:\"kamenridercraft:zero_onehead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ガッチャードVer.",
+			"text": "$(l:gotchard/items/ride_chemy_cards#ark_one_ride_chemy_card)アークワンライドケミーカード$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーアークワン",
+			"text": "登場作品:$(li)仮面ライダーガッチャード (2023年TV放送)$(br2)$(l:zero_one/devices/ark_driver_zero#ark_driver_zero)アークドライバーゼロ(アークゼロ)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 V$(li)耐性 IV$(li)暗視$(li)採掘速度上昇 IV$(li)跳躍力上昇 V$(li)攻撃力上昇 V"
+		}
+	]
+}

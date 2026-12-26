@@ -1,0 +1,19 @@
+{
+	"name": "シドロックシード",
+	"icon": "kamenridercraft:sid_lockseed",
+	"category": "kamenridercraft:gaim/arsenal",
+	"sortnum": 0,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダー鎧武 (2013年TV放送)$(br2)$(l:gaim/mobs/sigurd)シド$(/l)の使用する道具として登場しました。$(br2)$(l:gaim/devices/sengoku_driver)戦極ドライバー$(/l)を装備した状態で右クリックすると$(l:misc/blocks/helheim_crack)ヘルヘイムクラック$(/l)を召喚できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:sid_lockseed",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:gaim/mobs/sigurd)仮面ライダーシグルド$(/l)"
+		}
+	]
+}

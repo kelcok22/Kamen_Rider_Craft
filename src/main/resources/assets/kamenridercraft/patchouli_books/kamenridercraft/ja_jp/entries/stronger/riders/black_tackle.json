@@ -1,0 +1,20 @@
+{
+	"name": "電波人間ブラックタックル",
+	"icon": "kamenridercraft:black_tackle_belt",
+	"category": "kamenridercraft:stronger/riders",
+	"sortnum": 3,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:black_tackle_belt\",Count:1b},{id:\"kamenridercraft:strongerlegs\",Count:1b},{id:\"kamenridercraft:strongertroso\",Count:1b},{id:\"kamenridercraft:strongerhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": " "
+		},
+		{
+			"type": "patchouli:text",
+			"title": "電波人間ブラックタックル",
+			"text": "登場作品:$(li)仮面ライダージャンヌ＆仮面ライダーアギレラ withガールズリミックス (2022年配信開始)$(br2)$(l:stronger/devices/tackle_belt#black_tackle_belt)ブラックタックルベルト$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 III$(li)跳躍力上昇 II$(li)火炎耐性 II$(li)攻撃力上昇 II"
+		}
+	]
+}

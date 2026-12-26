@@ -1,0 +1,17 @@
+{
+	"name": "ブラックサタン戦闘員",
+	"icon": "kamenridercraft:stronger_logo",
+	"category": "kamenridercraft:stronger/mobs",
+	"sortnum": 0,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"entity": "kamenridercraft:black_satan_soldier",
+			"text": "登場作品:$(li)仮面ライダーストロンガー (1975年TV放送)$(br)体力: 30"
+		},
+		{
+			"type": "patchouli:text",
+			"text": "出現場所:平原、ヒマワリ平原、吹きさらしの丘、沼地、マングローブの沼地、凍った海、凍った深海、凍った川、雪原、ジャングル、シラカバの森、暗い森、吹きさらしの森、サバンナ、サバンナの高原、吹きさらしのサバンナ、荒野、侵食された荒野、森のある荒野$(br2)ドロップ品$(li)2-4 $(l:misc/items/rider_circuit)ライダーサーキット$(/l)$(li)1 $(l:misc/items/rider_circuit)ライダーサーキット$(/l) (40%)$(li)1 $(l:stronger/items/electrer_core)エレクタラーコア$(/l) (40%)$(li)1 $(l:stronger/items/charge_up)超電子ダイナモ$(/l) (4%)$(li)1 $(l:stronger/items/tackle_core)タックルコア$(/l) (16%)"
+		}
+	]
+}

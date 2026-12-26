@@ -1,0 +1,21 @@
+{
+	"name": "ユグドラシルの研究キャンプ",
+	"icon": "kamenridercraft:gaim_logo",
+	"category": "kamenridercraft:gaim/structures",
+	"sortnum": 0,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"title": "ユグドラシルの研究キャンプ",
+			"text": "登場作品:$(li)仮面ライダー鎧武 (2013年TV放送)$(br2)ヘルヘイムの森全域に出現します。$(br2)内部に$(l:gaim/mobs/kurokage_trooper)黒影トルーパー$(/l)のスポナーが生成されます。"
+		},
+		{
+			"type": "patchouli:image",
+			"border": true,
+			"images": [
+				"kamenridercraft:patchouli_books/kamenridercraft/images/yggdrasil_base.png"
+			],
+			"title": " "
+		}
+	]
+}

@@ -1,0 +1,512 @@
+{
+	"name": "仮面ライダーセイバー",
+	"icon": "kamenridercraft:seiken_swordriver_saber",
+	"category": "kamenridercraft:saber/riders",
+	"sortnum": 0,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"anchor": "brave_dragon",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:seiken_swordriver_saber\",components:{custom_data:{slot_tex1:\"kamenridercraft:brave_dragon_wonder_ride_book\",slot_tex2:\"kamenridercraft:saber_blank_2\",slot_tex3:\"kamenridercraft:saber_blank_3\"}},Count:1b},{id:\"kamenridercraft:saberlegs\",Count:1b},{id:\"kamenridercraft:sabertroso\",Count:1b},{id:\"kamenridercraft:saberhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ブレイブドラゴン",
+			"text": "$(l:saber/items/wonder_ride_books#brave_dragon_wonder_ride_book)ブレイブドラゴン$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーセイバー",
+			"text": "登場作品:$(li)仮面ライダーセイバー (2020年TV放送)$(br2)$(l:saber/devices/seiken_swordriver#seiken_swordriver_saber)聖剣ソードライバー(セイバー)$(/l)を装備することで変身可能。$(br2)ブレイブドラゴンのステータス効果:$(li)スラッシュ$(li)攻撃力上昇 (武器装備時)$(li)採掘速度上昇$(li)火炎耐性"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "storm_eagle",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:seiken_swordriver_saber\",components:{custom_data:{slot_tex1:\"kamenridercraft:brave_dragon_wonder_ride_book\",slot_tex2:\"kamenridercraft:storm_eagle_wonder_ride_book\",slot_tex3:\"kamenridercraft:saber_blank_3\"}},Count:1b},{id:\"kamenridercraft:saberlegs\",Count:1b},{id:\"kamenridercraft:sabertroso\",Count:1b},{id:\"kamenridercraft:saberhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ドラゴンイーグル",
+			"text": "$(l:saber/items/wonder_ride_books#storm_eagle_wonder_ride_book)ストームイーグル$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーセイバー",
+			"text": "登場作品:$(li)仮面ライダーセイバー (2020年TV放送)$(br2)$(l:saber/devices/seiken_swordriver#seiken_swordriver_saber)聖剣ソードライバー(セイバー)$(/l)を装備することで変身可能。$(br2)ブレイブドラゴンのステータス効果:$(li)スラッシュ$(li)攻撃力上昇 (武器装備時)$(li)採掘速度上昇$(li)火炎耐性$(br2)ストームイーグルのステータス効果:$(li)暗視$(li)飛行"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "saiyuu_journey",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:seiken_swordriver_saber\",components:{custom_data:{slot_tex1:\"kamenridercraft:brave_dragon_wonder_ride_book\",slot_tex2:\"kamenridercraft:saber_blank_2\",slot_tex3:\"kamenridercraft:saiyuu_journey_wonder_ride_book\"}},Count:1b},{id:\"kamenridercraft:saberlegs\",Count:1b},{id:\"kamenridercraft:sabertroso\",Count:1b},{id:\"kamenridercraft:saberhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "西遊ドラゴン",
+			"text": "$(l:saber/items/wonder_ride_books#saiyuu_journey_wonder_ride_book)西遊ジャーニー$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーセイバー",
+			"text": "登場作品:$(li)仮面ライダーセイバー (2020年TV放送)$(br2)$(l:saber/devices/seiken_swordriver#seiken_swordriver_saber)聖剣ソードライバー(セイバー)$(/l)を装備することで変身可能。$(br2)ブレイブドラゴンのステータス効果:$(li)スラッシュ$(li)攻撃力上昇 (武器装備時)$(li)採掘速度上昇$(li)火炎耐性$(br2)西遊ジャーニーのステータス効果:$(li)跳躍力上昇 III$(li)攻撃力上昇 II"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "crimson_dragon",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:seiken_swordriver_saber\",components:{custom_data:{slot_tex1:\"kamenridercraft:brave_dragon_wonder_ride_book\",slot_tex2:\"kamenridercraft:storm_eagle_wonder_ride_book\",slot_tex3:\"kamenridercraft:saiyuu_journey_wonder_ride_book\"}},Count:1b},{id:\"kamenridercraft:saberlegs\",Count:1b},{id:\"kamenridercraft:sabertroso\",Count:1b},{id:\"kamenridercraft:saberhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "クリムゾンドラゴン",
+			"text": "$(l:saber/items/wonder_ride_books#storm_eagle_wonder_ride_book)ストームイーグル$(/l)と$(l:saber/items/wonder_ride_books#saiyuu_journey_wonder_ride_book)西遊ジャーニー$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーセイバー",
+			"text": "登場作品:$(li)仮面ライダーセイバー (2020年TV放送)$(br2)$(l:saber/devices/seiken_swordriver#seiken_swordriver_saber)聖剣ソードライバー(セイバー)$(/l)を装備することで変身可能。$(br2)ブレイブドラゴンのステータス効果:$(li)スラッシュ$(li)攻撃力上昇 (武器装備時)$(li)採掘速度上昇$(li)火炎耐性$(br2)ストームイーグルのステータス効果:$(li)暗視$(li)飛行$(br2)西遊ジャーニーのステータス効果:$(li)跳躍力上昇 III$(li)攻撃力上昇 II"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "dragonic_knight",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:seiken_swordriver_saber\",components:{custom_data:{slot_tex1:\"kamenridercraft:dragonic_knight_wonder_ride_book\",slot_tex2:\"kamenridercraft:saber_blank_2\",slot_tex3:\"kamenridercraft:saber_blank_3\"}},Count:1b},{id:\"kamenridercraft:saberlegs\",Count:1b},{id:\"kamenridercraft:sabertroso\",Count:1b},{id:\"kamenridercraft:saberhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ドラゴニックナイト",
+			"text": "$(l:saber/items/wonder_ride_books#dragonic_knight_wonder_ride_book)ドラゴニックナイト$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーセイバー",
+			"text": "登場作品:$(li)仮面ライダーセイバー (2020年TV放送)$(br2)$(l:saber/devices/seiken_swordriver#seiken_swordriver_saber)聖剣ソードライバー(セイバー)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)スラッシュ$(li)移動速度上昇 IV$(li)採掘速度上昇 II$(li)跳躍力上昇 V$(li)火炎耐性$(li)攻撃力上昇 II"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "emotional_dragon",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:seiken_swordriver_saber\",components:{custom_data:{slot_tex1:\"kamenridercraft:emotional_dragon_wonder_ride_book\",slot_tex2:\"kamenridercraft:saber_blank_2\",slot_tex3:\"kamenridercraft:saber_blank_3\"}},Count:1b},{id:\"kamenridercraft:saberlegs\",Count:1b},{id:\"kamenridercraft:sabertroso\",Count:1b},{id:\"kamenridercraft:saberhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "エモーショナルドラゴン",
+			"text": "$(l:saber/items/wonder_ride_books#emotional_dragon_wonder_ride_book)エモーショナルドラゴン$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーセイバー",
+			"text": "登場作品:$(li)劇場短編 仮面ライダーセイバー 不死鳥の剣士と破滅の本 (2020年劇場公開)$(br2)$(l:saber/devices/seiken_swordriver#seiken_swordriver_saber)聖剣ソードライバー(セイバー)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)スラッシュ$(li)移動速度上昇 IV$(li)耐性 III$(li)跳躍力上昇 VI$(li)火炎耐性$(li)攻撃力上昇 (武器装備時)"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "primitive_dragon",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:seiken_swordriver_saber\",components:{custom_data:{slot_tex1:\"kamenridercraft:primitive_dragon_wonder_ride_book\",slot_tex2:\"kamenridercraft:saber_blank_2\",slot_tex3:\"kamenridercraft:saber_blank_3\"}},Count:1b},{id:\"kamenridercraft:saberlegs\",Count:1b},{id:\"kamenridercraft:sabertroso\",Count:1b},{id:\"kamenridercraft:saberhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "プリミティブドラゴン",
+			"text": "$(l:saber/items/wonder_ride_books#primitive_dragon_wonder_ride_book)プリミティブドラゴン$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーセイバー",
+			"text": "登場作品:$(li)仮面ライダーセイバー (2020年TV放送)$(br2)$(l:saber/devices/seiken_swordriver#seiken_swordriver_saber)聖剣ソードライバー(セイバー)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)スラッシュ$(li)移動速度上昇 V$(li)採掘速度上昇 III$(li)跳躍力上昇 V$(li)火炎耐性$(li)攻撃力上昇 V"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "elemental_primitive_dragon",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:seiken_swordriver_saber\",components:{custom_data:{slot_tex1:\"kamenridercraft:elemental_dragon_wonder_ride_book\",slot_tex2:\"kamenridercraft:saber_blank_2\",slot_tex3:\"kamenridercraft:saber_blank_3\"}},Count:1b},{id:\"kamenridercraft:saberlegs\",Count:1b},{id:\"kamenridercraft:sabertroso\",Count:1b},{id:\"kamenridercraft:saberhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "エレメンタルプリミティブドラゴンドラゴン",
+			"text": "$(l:saber/items/wonder_ride_books#elemental_dragon_wonder_ride_book)エレメンタルドラゴン$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーセイバー",
+			"text": "登場作品:$(li)仮面ライダーセイバー (2020年TV放送)$(br2)$(l:saber/devices/seiken_swordriver#seiken_swordriver_saber)聖剣ソードライバー(セイバー)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)スラッシュ$(li)移動速度上昇 V$(li)耐性 IV$(li)水中呼吸$(li)採掘速度上昇 IV$(li)跳躍力上昇 V$(li)火炎耐性$(li)攻撃力上昇 IV"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "xross_saber",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:seiken_swordriver_saber\",components:{custom_data:{slot_tex1:\"kamenridercraft:brave_dragon_wonder_ride_book_xross\",slot_tex2:\"kamenridercraft:saber_blank_2\",slot_tex3:\"kamenridercraft:saber_blank_3\"}},Count:1b},{id:\"kamenridercraft:saberlegs\",Count:1b},{id:\"kamenridercraft:sabertroso\",Count:1b},{id:\"kamenridercraft:saberhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "クロスセイバー",
+			"text": "$(l:saber/arsenal/haouken_xross_saber)刃王剣十聖刃$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーセイバー",
+			"text": "登場作品:$(li)仮面ライダーセイバー (2020年TV放送)$(br2)$(l:saber/devices/seiken_swordriver#seiken_swordriver_saber)聖剣ソードライバー(セイバー)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)スラッシュ$(li)移動速度上昇 V$(li)耐性 IV$(li)水中呼吸$(li)採掘速度上昇 IV$(li)跳躍力上昇 V$(li)火炎耐性$(li)攻撃力上昇 VI"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "crimson_saber",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:seiken_swordriver_saber\",components:{custom_data:{slot_tex1:\"kamenridercraft:brave_dragon_wonder_ride_book_xross\",slot_tex2:\"kamenridercraft:storm_eagle_wonder_ride_book_xross\",slot_tex3:\"kamenridercraft:saiyuu_journey_wonder_ride_book_xross\"}},Count:1b},{id:\"kamenridercraft:saberlegs\",Count:1b},{id:\"kamenridercraft:sabertroso\",Count:1b},{id:\"kamenridercraft:saberhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "クリムゾンセイバー",
+			"text": "$(l:saber/arsenal/haouken_xross_saber)刃王剣十聖刃$(/l)使用後に$(l:saber/items/wonder_ride_books#storm_eagle_wonder_ride_book)ストームイーグル$(/l)と$(l:saber/items/wonder_ride_books#saiyuu_journey_wonder_ride_book)西遊ジャーニー$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーセイバー",
+			"text": "登場作品:$(li)仮面ライダーセイバー (2020年TV放送)$(br2)$(l:saber/devices/seiken_swordriver#seiken_swordriver_saber)聖剣ソードライバー(セイバー)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)スラッシュ$(li)移動速度上昇 V$(li)耐性 IV$(li)水中呼吸$(li)暗視$(li)採掘速度上昇 IV$(li)跳躍力上昇 VII$(li)火炎耐性$(li)攻撃力上昇 VII$(li)飛行"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "featuring_saber",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:seiken_swordriver_saber\",components:{custom_data:{slot_tex1:\"kamenridercraft:brave_dragon_wonder_ride_book_xross\",slot_tex2:\"kamenridercraft:lion_senki_wonder_ride_book_xross\",slot_tex3:\"kamenridercraft:lamp_do_alngina_wonder_ride_book_xross\"}},Count:1b},{id:\"kamenridercraft:saberlegs\",Count:1b},{id:\"kamenridercraft:sabertroso\",Count:1b},{id:\"kamenridercraft:saberhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "フィーチャリングセイバー",
+			"text": "$(l:saber/arsenal/haouken_xross_saber)刃王剣十聖刃$(/l)使用後に$(l:saber/items/wonder_ride_books#lion_senki_wonder_ride_book)ライオン戦記$(/l)と$(l:saber/items/wonder_ride_books#lamp_do_alngina_wonder_ride_book)ランプドアランジーナ$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーセイバー",
+			"text": "登場作品:$(li)仮面ライダーセイバー (2020年TV放送)$(br2)$(l:saber/devices/seiken_swordriver#seiken_swordriver_saber)聖剣ソードライバー(セイバー)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)スラッシュ$(li)移動速度上昇 V$(li)耐性 IV$(li)水中呼吸$(li)暗視$(li)採掘速度上昇 V$(li)跳躍力上昇 V$(li)火炎耐性$(li)攻撃力上昇 VI"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "almighty_saber",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:seiken_swordriver_saber\",components:{custom_data:{slot_tex1:\"kamenridercraft:wonder_almighty_wonder_ride_book\",slot_tex2:\"kamenridercraft:saber_blank_2\",slot_tex3:\"kamenridercraft:saber_blank_3\"}},Count:1b},{id:\"kamenridercraft:saberlegs\",Count:1b},{id:\"kamenridercraft:sabertroso\",Count:1b},{id:\"kamenridercraft:saberhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ワンダーオールマイティ",
+			"text": "$(l:saber/items/wonder_ride_books#wonder_almighty_wonder_ride_book)ワンダーオールマイティ$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーセイバー",
+			"text": "登場作品:$(li)仮面ライダーセイバー (2020年TV放送)$(br2)$(l:saber/devices/seiken_swordriver#seiken_swordriver_saber)聖剣ソードライバー(セイバー)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)スラッシュ$(li)移動速度上昇 VII$(li)耐性 IV$(li)水中呼吸$(li)採掘速度上昇 VI$(li)跳躍力上昇 VII$(li)火炎耐性$(li)攻撃力上昇 VII$(li)飛行"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "ultimate_bahamut",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:seiken_swordriver_saber\",components:{custom_data:{slot_tex1:\"kamenridercraft:ultimate_bahamut_wonder_ride_book\",slot_tex2:\"kamenridercraft:saber_blank_2\",slot_tex3:\"kamenridercraft:saber_blank_3\"}},Count:1b},{id:\"kamenridercraft:saberlegs\",Count:1b},{id:\"kamenridercraft:sabertroso\",Count:1b},{id:\"kamenridercraft:saberhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "アルティメットバハムート",
+			"text": "$(l:saber/items/wonder_ride_books#ultimate_bahamut_wonder_ride_book)アルティメットバハムート$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーセイバー",
+			"text": "登場作品:$(li)仮面ライダーセイバー ファイナルステージ＆番組キャストトークショー (2021年上演)$(br2)$(l:saber/devices/seiken_swordriver#seiken_swordriver_saber)聖剣ソードライバー(セイバー)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)スラッシュ$(li)攻撃力上昇 (武器装備時)$(li)移動速度上昇 IV$(li)耐性 IV$(li)採掘速度上昇 VI$(li)跳躍力上昇 VI$(li)火炎耐性"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "ghost_ijinroku",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:seiken_swordriver_saber\",components:{custom_data:{slot_tex1:\"kamenridercraft:ghost_ijinroku_wonder_ride_book\",slot_tex2:\"kamenridercraft:saber_blank_2\",slot_tex3:\"kamenridercraft:saber_blank_3\"}},Count:1b},{id:\"kamenridercraft:saberlegs\",Count:1b},{id:\"kamenridercraft:sabertroso\",Count:1b},{id:\"kamenridercraft:saberhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ゴースト偉人録",
+			"text": "$(l:saber/items/wonder_ride_books#ghost_ijinroku_wonder_ride_book)ゴースト偉人録$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーセイバー",
+			"text": "登場作品:$(li)仮面ライダーセイバー×ゴースト (2021年配信開始)$(br2)$(l:saber/devices/seiken_swordriver#seiken_swordriver_saber)聖剣ソードライバー(セイバー)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)スラッシュ$(li)攻撃力上昇 (武器装備時)$(li)ゴースト$(li)跳躍力上昇 III$(li)火炎耐性"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "super_hero_senki",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:seiken_swordriver_saber\",components:{custom_data:{slot_tex1:\"kamenridercraft:super_hero_senki_wonder_ride_book\",slot_tex2:\"kamenridercraft:saber_blank_2\",slot_tex3:\"kamenridercraft:saber_blank_3\"}},Count:1b},{id:\"kamenridercraft:saberlegs\",Count:1b},{id:\"kamenridercraft:sabertroso\",Count:1b},{id:\"kamenridercraft:saberhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "スーパーヒーロー戦記",
+			"text": "$(l:saber/items/wonder_ride_books#super_hero_senki_wonder_ride_book)スーパーヒーロー戦記$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーセイバー",
+			"text": "登場作品:$(li)セイバー+ゼンカイジャー スーパーヒーロー戦記 (2021年劇場公開)$(br2)$(l:saber/devices/seiken_swordriver#seiken_swordriver_saber)聖剣ソードライバー(セイバー)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)スラッシュ$(li)移動速度上昇 VII$(li)耐性 IV$(li)水中呼吸$(li)採掘速度上昇 IV$(li)跳躍力上昇 VII$(li)火炎耐性$(li)攻撃力上昇 VI"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "televi_kun",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:seiken_swordriver_saber\",components:{custom_data:{slot_tex1:\"kamenridercraft:brave_dragon_wonder_ride_book\",slot_tex2:\"kamenridercraft:saber_blank_2\",slot_tex3:\"kamenridercraft:televi_kun_wonder_ride_book\"}},Count:1b},{id:\"kamenridercraft:saberlegs\",Count:1b},{id:\"kamenridercraft:sabertroso\",Count:1b},{id:\"kamenridercraft:saberhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ドラゴンてれびくん",
+			"text": "$(l:saber/items/wonder_ride_books#televi_kun_wonder_ride_book)てれびくん$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーセイバー",
+			"text": "登場作品:$(li)仮面ライダーバー集合絵!ヒーロー!!爆誕ドラゴンてれびくん (2021年OV発売)$(br2)$(l:saber/devices/seiken_swordriver#seiken_swordriver_saber)聖剣ソードライバー(セイバー)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)スラッシュ$(li)移動速度上昇 III$(li)採掘速度上昇 III$(li)火炎耐性$(li)攻撃力上昇 III"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "lion_senki",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:seiken_swordriver_saber\",components:{custom_data:{slot_tex1:\"kamenridercraft:brave_dragon_wonder_ride_book\",slot_tex2:\"kamenridercraft:lion_senki_wonder_ride_book\",slot_tex3:\"kamenridercraft:saber_blank_3\"}},Count:1b},{id:\"kamenridercraft:saberlegs\",Count:1b},{id:\"kamenridercraft:sabertroso\",Count:1b},{id:\"kamenridercraft:saberhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ドラゴンライオン",
+			"text": "$(l:saber/items/wonder_ride_books#lion_senki_wonder_ride_book)ライオン戦記$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーセイバー",
+			"text": "登場作品:$(li)抜刀！聖剣ソードライバー大図鑑 (2020年公開)$(br2)$(l:saber/devices/seiken_swordriver#seiken_swordriver_saber)聖剣ソードライバー(セイバー)$(/l)を装備することで変身可能。$(br2)ブレイブドラゴンのステータス効果:$(li)スラッシュ$(li)攻撃力上昇 (武器装備時)$(li)採掘速度上昇$(li)火炎耐性$(br2)ライオン戦記のステータス効果:$(li)スラッシュ$(li)攻撃力上昇 (武器装備時)$(li)水中呼吸$(li)採掘速度上昇"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "needle_hedgehog",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:seiken_swordriver_saber\",components:{custom_data:{slot_tex1:\"kamenridercraft:brave_dragon_wonder_ride_book\",slot_tex2:\"kamenridercraft:needle_hedgehog_wonder_ride_book\",slot_tex3:\"kamenridercraft:saber_blank_3\"}},Count:1b},{id:\"kamenridercraft:saberlegs\",Count:1b},{id:\"kamenridercraft:sabertroso\",Count:1b},{id:\"kamenridercraft:saberhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ドラゴンヘッジホッグ",
+			"text": "$(l:saber/items/wonder_ride_books#needle_hedgehog_wonder_ride_book)ニードルヘッジホッグ$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーセイバー",
+			"text": "登場作品:$(li)仮面ライダーセイバー (2020年TV放送)$(br2)$(l:saber/devices/seiken_swordriver#seiken_swordriver_saber)聖剣ソードライバー(セイバー)$(/l)を装備することで変身可能。$(br2)ブレイブドラゴンのステータス効果:$(li)スラッシュ$(li)攻撃力上昇 (武器装備時)$(li)採掘速度上昇$(li)火炎耐性$(br2)ニードルヘッジホッグのステータス効果:$(li)移動速度上昇 II$(li)耐性"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "jackun_to_domamenoki",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:seiken_swordriver_saber\",components:{custom_data:{slot_tex1:\"kamenridercraft:brave_dragon_wonder_ride_book\",slot_tex2:\"kamenridercraft:saber_blank_2\",slot_tex3:\"kamenridercraft:jackun_to_domamenoki_wonder_ride_book\"}},Count:1b},{id:\"kamenridercraft:saberlegs\",Count:1b},{id:\"kamenridercraft:sabertroso\",Count:1b},{id:\"kamenridercraft:saberhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ドラゴンジャッ君",
+			"text": "$(l:saber/items/wonder_ride_books#jackun_to_domamenoki_wonder_ride_book)ジャッ君と土豆の木$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーセイバー",
+			"text": "登場作品:$(li)仮面ライダーセイバー (2020年TV放送)$(br2)$(l:saber/devices/seiken_swordriver#seiken_swordriver_saber)聖剣ソードライバー(セイバー)$(/l)を装備することで変身可能。$(br2)ブレイブドラゴンのステータス効果:$(li)スラッシュ$(li)攻撃力上昇 (武器装備時)$(li)採掘速度上昇$(li)火炎耐性$(br2)ジャッ君と土豆の木のステータス効果:$(li)採掘速度上昇$(li)満腹度回復"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "peter_fantasista",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:seiken_swordriver_saber\",components:{custom_data:{slot_tex1:\"kamenridercraft:brave_dragon_wonder_ride_book\",slot_tex2:\"kamenridercraft:saber_blank_2\",slot_tex3:\"kamenridercraft:peter_fantasista_wonder_ride_book\"}},Count:1b},{id:\"kamenridercraft:saberlegs\",Count:1b},{id:\"kamenridercraft:sabertroso\",Count:1b},{id:\"kamenridercraft:saberhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ドラゴンピーター",
+			"text": "$(l:saber/items/wonder_ride_books#peter_fantasista_wonder_ride_book)ピーターファンタシスタ$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーセイバー",
+			"text": "登場作品:$(li)仮面ライダーセイバー (2020年TV放送)$(br2)$(l:saber/devices/seiken_swordriver#seiken_swordriver_saber)聖剣ソードライバー(セイバー)$(/l)を装備することで変身可能。$(br2)ブレイブドラゴンのステータス効果:$(li)スラッシュ$(li)攻撃力上昇 (武器装備時)$(li)採掘速度上昇$(li)火炎耐性$(br2)ピーターファンタシスタのステータス効果:$(li)移動速度上昇 III"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "king_of_arthur",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:seiken_swordriver_saber\",components:{custom_data:{slot_tex1:\"kamenridercraft:brave_dragon_wonder_ride_book\",slot_tex2:\"kamenridercraft:saber_blank_2\",slot_tex3:\"kamenridercraft:king_of_arthur_wonder_ride_book\"}},Count:1b},{id:\"kamenridercraft:saberlegs\",Count:1b},{id:\"kamenridercraft:sabertroso\",Count:1b},{id:\"kamenridercraft:saberhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ドラゴンアーサー",
+			"text": "$(l:saber/items/wonder_ride_books#king_of_arthur_wonder_ride_book)キングオブアーサー$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーセイバー",
+			"text": "登場作品:$(li)仮面ライダーセイバー (2020年TV放送)$(br2)$(l:saber/devices/seiken_swordriver#seiken_swordriver_saber)聖剣ソードライバー(セイバー)$(/l)を装備することで変身可能。$(br2)ブレイブドラゴンのステータス効果:$(li)スラッシュ$(li)攻撃力上昇 (武器装備時)$(li)採掘速度上昇$(li)火炎耐性$(br2)キングオブアーサーのステータス効果:$(li)移動速度上昇 III$(li)攻撃力上昇 II"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "bremen_no_rock_band",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:seiken_swordriver_saber\",components:{custom_data:{slot_tex1:\"kamenridercraft:brave_dragon_wonder_ride_book\",slot_tex2:\"kamenridercraft:saber_blank_2\",slot_tex3:\"kamenridercraft:bremen_no_rock_band_wonder_ride_book\"}},Count:1b},{id:\"kamenridercraft:saberlegs\",Count:1b},{id:\"kamenridercraft:sabertroso\",Count:1b},{id:\"kamenridercraft:saberhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ドラゴンブレーメン",
+			"text": "$(l:saber/items/wonder_ride_books#bremen_no_rock_band_wonder_ride_book)ブレーメンのロックバンド$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーセイバー",
+			"text": "登場作品:$(li)仮面ライダーセイバー (2020年TV放送)$(br2)$(l:saber/devices/seiken_swordriver#seiken_swordriver_saber)聖剣ソードライバー(セイバー)$(/l)を装備することで変身可能。$(br2)ブレイブドラゴンのステータス効果:$(li)スラッシュ$(li)攻撃力上昇 (武器装備時)$(li)採掘速度上昇$(li)火炎耐性$(br2)ブレーメンのロックバンド:$(li)移動速度上昇 V$(li)採掘速度上昇 V"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "lamp_do_alangina",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:seiken_swordriver_saber\",components:{custom_data:{slot_tex1:\"kamenridercraft:brave_dragon_wonder_ride_book\",slot_tex2:\"kamenridercraft:saber_blank_2\",slot_tex3:\"kamenridercraft:lamp_do_alngina_wonder_ride_book\"}},Count:1b},{id:\"kamenridercraft:saberlegs\",Count:1b},{id:\"kamenridercraft:sabertroso\",Count:1b},{id:\"kamenridercraft:saberhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ドラゴンアランジーナ",
+			"text": "$(l:saber/items/wonder_ride_books#lamp_do_alngina_wonder_ride_book)ランプドアランジーナ$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーセイバー",
+			"text": "登場作品:$(li)仮面ライダーセイバー (2020年TV放送)$(br2)$(l:saber/devices/seiken_swordriver#seiken_swordriver_saber)聖剣ソードライバー(セイバー)$(/l)を装備することで変身可能。$(br2)ブレイブドラゴンのステータス効果:$(li)スラッシュ$(li)攻撃力上昇 (武器装備時)$(li)採掘速度上昇$(li)火炎耐性$(br2)ランプドアランジーナのステータス効果:$(li)スラッシュ$(li)攻撃力上昇 (武器装備時)$(li)暗視$(li)採掘速度上昇 II"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "sarutobi_ninjaden",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:seiken_swordriver_saber\",components:{custom_data:{slot_tex1:\"kamenridercraft:brave_dragon_wonder_ride_book\",slot_tex2:\"kamenridercraft:saber_blank_2\",slot_tex3:\"kamenridercraft:sarutobi_ninjaden_wonder_ride_book\"}},Count:1b},{id:\"kamenridercraft:saberlegs\",Count:1b},{id:\"kamenridercraft:sabertroso\",Count:1b},{id:\"kamenridercraft:saberhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ドラゴン忍者",
+			"text": "$(l:saber/items/wonder_ride_books#sarutobi_ninjaden_wonder_ride_book)猿飛忍者伝$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーセイバー",
+			"text": "登場作品:$(li)抜刀！聖剣ソードライバー大図鑑 (2020年公開)$(br2)$(l:saber/devices/seiken_swordriver#seiken_swordriver_saber)聖剣ソードライバー(セイバー)$(/l)を装備することで変身可能。$(br2)ブレイブドラゴンのステータス効果:$(li)スラッシュ$(li)攻撃力上昇 (武器装備時)$(li)採掘速度上昇$(li)火炎耐性$(br2)猿飛忍者伝のステータス効果:$(li)移動速度上昇 III$(li)跳躍力上昇 VII"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "kobuta_3_kyoudai",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:seiken_swordriver_saber\",components:{custom_data:{slot_tex1:\"kamenridercraft:brave_dragon_wonder_ride_book\",slot_tex2:\"kamenridercraft:saber_blank_2\",slot_tex3:\"kamenridercraft:kobuta_3_kyoudai_wonder_ride_book\"}},Count:1b},{id:\"kamenridercraft:saberlegs\",Count:1b},{id:\"kamenridercraft:sabertroso\",Count:1b},{id:\"kamenridercraft:saberhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ドラゴンぶた3",
+			"text": "$(l:saber/items/wonder_ride_books#kobuta_3_kyoudai_wonder_ride_book)こぶた3兄弟$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーセイバー",
+			"text": "登場作品:$(li)抜刀！聖剣ソードライバー大図鑑 (2020年公開)$(br2)$(l:saber/devices/seiken_swordriver#seiken_swordriver_saber)聖剣ソードライバー(セイバー)$(/l)を装備することで変身可能。$(br2)ブレイブドラゴンのステータス効果:$(li)スラッシュ$(li)攻撃力上昇 (武器装備時)$(li)採掘速度上昇$(li)火炎耐性$(br2)こぶた3兄弟のステータス効果:$(li)耐性 II"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "hanselnuts_to_gretel",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:seiken_swordriver_saber\",components:{custom_data:{slot_tex1:\"kamenridercraft:brave_dragon_wonder_ride_book\",slot_tex2:\"kamenridercraft:saber_blank_2\",slot_tex3:\"kamenridercraft:hanselnuts_to_gretel_wonder_ride_book\"}},Count:1b},{id:\"kamenridercraft:saberlegs\",Count:1b},{id:\"kamenridercraft:sabertroso\",Count:1b},{id:\"kamenridercraft:saberhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ドラゴンヘンゼル",
+			"text": "$(l:saber/items/wonder_ride_books#hanselnuts_to_gretel_wonder_ride_book)ヘンゼルナッツとグレーテル$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーセイバー",
+			"text": "登場作品:$(li)抜刀！聖剣ソードライバー大図鑑 (2020年公開)$(br2)$(l:saber/devices/seiken_swordriver#seiken_swordriver_saber)聖剣ソードライバー(セイバー)$(/l)を装備することで変身可能。$(br2)ブレイブドラゴンのステータス効果:$(li)スラッシュ$(li)攻撃力上昇 (武器装備時)$(li)採掘速度上昇$(li)火炎耐性$(br2)ヘンゼルナッツとグレーテルのステータス効果:$(li)移動速度上昇 II$(li)採掘速度上昇 III$(li)満腹度回復"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "kirin_no_ongaeshi",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:seiken_swordriver_saber\",components:{custom_data:{slot_tex1:\"kamenridercraft:brave_dragon_wonder_ride_book\",slot_tex2:\"kamenridercraft:saber_blank_2\",slot_tex3:\"kamenridercraft:kirin_no_ongaeshi_wonder_ride_book\"}},Count:1b},{id:\"kamenridercraft:saberlegs\",Count:1b},{id:\"kamenridercraft:sabertroso\",Count:1b},{id:\"kamenridercraft:saberhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ドラゴンキリン",
+			"text": "$(l:saber/items/wonder_ride_books#kirin_no_ongaeshi_wonder_ride_book)キリンの恩返し$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーセイバー",
+			"text": "登場作品:$(li)DX キリンの恩返しワンダーライドブック (2020年玩具収録)$(br2)$(l:saber/devices/seiken_swordriver#seiken_swordriver_saber)聖剣ソードライバー(セイバー)$(/l)を装備することで変身可能。$(br2)ブレイブドラゴンのステータス効果:$(li)スラッシュ$(li)攻撃力上昇 (武器装備時)$(li)採掘速度上昇$(li)火炎耐性$(br2)キリンの恩返しのステータス効果:$(li)移動速度上昇 III$(li)採掘速度上昇 III"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "sarukani_wars",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:seiken_swordriver_saber\",components:{custom_data:{slot_tex1:\"kamenridercraft:brave_dragon_wonder_ride_book\",slot_tex2:\"kamenridercraft:saber_blank_2\",slot_tex3:\"kamenridercraft:sarukani_wars_wonder_ride_book\"}},Count:1b},{id:\"kamenridercraft:saberlegs\",Count:1b},{id:\"kamenridercraft:sabertroso\",Count:1b},{id:\"kamenridercraft:saberhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ドラゴンさるかに",
+			"text": "$(l:saber/items/wonder_ride_books#sarukani_wars_wonder_ride_book)さるかにウォーズ$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーセイバー",
+			"text": "登場作品:$(li)SUPERてれびくん (2020年12月号)$(br2)$(l:saber/devices/seiken_swordriver#seiken_swordriver_saber)聖剣ソードライバー(セイバー)$(/l)を装備することで変身可能。$(br2)ブレイブドラゴンのステータス効果:$(li)スラッシュ$(li)攻撃力上昇 (武器装備時)$(li)採掘速度上昇$(li)火炎耐性$(br2)さるかにウォーズのステータス効果:$(li)耐性 II$(li)攻撃力上昇 II"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "bakusou_usagi_to_kame",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:seiken_swordriver_saber\",components:{custom_data:{slot_tex1:\"kamenridercraft:brave_dragon_wonder_ride_book\",slot_tex2:\"kamenridercraft:saber_blank_2\",slot_tex3:\"kamenridercraft:bakusou_usagi_to_kame_wonder_ride_book\"}},Count:1b},{id:\"kamenridercraft:saberlegs\",Count:1b},{id:\"kamenridercraft:sabertroso\",Count:1b},{id:\"kamenridercraft:saberhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ドラゴンうさかめ",
+			"text": "$(l:saber/items/wonder_ride_books#bakusou_usagi_to_kame_wonder_ride_book)爆走うさぎとかめ$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーセイバー",
+			"text": "登場作品:$(li)抜刀！聖剣ソードライバー大図鑑 (2020年公開)$(br2)$(l:saber/devices/seiken_swordriver#seiken_swordriver_saber)聖剣ソードライバー(セイバー)$(/l)を装備することで変身可能。$(br2)ブレイブドラゴンのステータス効果:$(li)スラッシュ$(li)攻撃力上昇 (武器装備時)$(li)採掘速度上昇$(li)火炎耐性$(br2)爆走うさぎとかめのステータス効果:$(li)移動速度上昇 VI"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "houshin_kamen_engi",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:seiken_swordriver_saber\",components:{custom_data:{slot_tex1:\"kamenridercraft:brave_dragon_wonder_ride_book\",slot_tex2:\"kamenridercraft:saber_blank_2\",slot_tex3:\"kamenridercraft:houshin_kamen_engi_wonder_ride_book\"}},Count:1b},{id:\"kamenridercraft:saberlegs\",Count:1b},{id:\"kamenridercraft:sabertroso\",Count:1b},{id:\"kamenridercraft:saberhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ドラゴン封神演技",
+			"text": "$(l:saber/items/wonder_ride_books#houshin_kamen_engi_wonder_ride_book)封神仮面演技$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーセイバー",
+			"text": "登場作品:$(li)DX 封神仮面演技ワンダーライドブック (2020年玩具収録)$(br2)$(l:saber/devices/seiken_swordriver#seiken_swordriver_saber)聖剣ソードライバー(セイバー)$(/l)を装備することで変身可能。$(br2)ブレイブドラゴンのステータス効果:$(li)スラッシュ$(li)攻撃力上昇 (武器装備時)$(li)採掘速度上昇$(li)火炎耐性$(br2)封神仮面演技のステータス効果:$(li)移動速度上昇 II$(li)跳躍力上昇 IV"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "tsuki_no_hime_kaguyan",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:seiken_swordriver_saber\",components:{custom_data:{slot_tex1:\"kamenridercraft:brave_dragon_wonder_ride_book\",slot_tex2:\"kamenridercraft:saber_blank_2\",slot_tex3:\"kamenridercraft:tsuki_no_hime_kaguyan_wonder_ride_book\"}},Count:1b},{id:\"kamenridercraft:saberlegs\",Count:1b},{id:\"kamenridercraft:sabertroso\",Count:1b},{id:\"kamenridercraft:saberhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ドラゴンかぐやん",
+			"text": "$(l:saber/items/wonder_ride_books#tsuki_no_hime_kaguyan_wonder_ride_book)月の姫かぐやん$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーセイバー",
+			"text": "登場作品:$(li)抜刀！聖剣ソードライバー大図鑑 (2020年公開)$(br2)$(l:saber/devices/seiken_swordriver#seiken_swordriver_saber)聖剣ソードライバー(セイバー)$(/l)を装備することで変身可能。$(br2)ブレイブドラゴンのステータス効果:$(li)スラッシュ$(li)攻撃力上昇 (武器装備時)$(li)採掘速度上昇$(li)火炎耐性$(br2)月の姫かぐやんのステータス効果:$(li)暗視 II$(li)採掘速度上昇 III$(li)移動速度上昇 II"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "osha_jizou_san",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:seiken_swordriver_saber\",components:{custom_data:{slot_tex1:\"kamenridercraft:brave_dragon_wonder_ride_book\",slot_tex2:\"kamenridercraft:saber_blank_2\",slot_tex3:\"kamenridercraft:osha_jizou_san_wonder_ride_book\"}},Count:1b},{id:\"kamenridercraft:saberlegs\",Count:1b},{id:\"kamenridercraft:sabertroso\",Count:1b},{id:\"kamenridercraft:saberhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ドラゴンじぞう",
+			"text": "$(l:saber/items/wonder_ride_books#osha_jizou_san_wonder_ride_book)おしゃじぞうさん$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーセイバー",
+			"text": "登場作品:$(li)抜刀！聖剣ソードライバー大図鑑 (2020年公開)$(br2)$(l:saber/devices/seiken_swordriver#seiken_swordriver_saber)聖剣ソードライバー(セイバー)$(/l)を装備することで変身可能。$(br2)ブレイブドラゴンのステータス効果:$(li)スラッシュ$(li)攻撃力上昇 (武器装備時)$(li)採掘速度上昇$(li)火炎耐性$(br2)おしゃじぞうさんのステータス効果:$(li)満腹度回復 II$(li)幸運 III"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "issun_bushi",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:seiken_swordriver_saber\",components:{custom_data:{slot_tex1:\"kamenridercraft:brave_dragon_wonder_ride_book\",slot_tex2:\"kamenridercraft:saber_blank_2\",slot_tex3:\"kamenridercraft:issun_bushi_wonder_ride_book\"}},Count:1b},{id:\"kamenridercraft:saberlegs\",Count:1b},{id:\"kamenridercraft:sabertroso\",Count:1b},{id:\"kamenridercraft:saberhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ドラゴン一寸",
+			"text": "$(l:saber/items/wonder_ride_books#issun_bushi_wonder_ride_book)一寸武士$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーセイバー",
+			"text": "登場作品:$(li)抜刀！聖剣ソードライバー大図鑑 (2020年公開)$(br2)$(l:saber/devices/seiken_swordriver#seiken_swordriver_saber)聖剣ソードライバー(セイバー)$(/l)を装備することで変身可能。$(br2)ブレイブドラゴンのステータス効果:$(li)スラッシュ$(li)攻撃力上昇 (武器装備時)$(li)採掘速度上昇$(li)火炎耐性$(br2)一寸武士のステータス効果:$(li)採掘速度上昇 V$(li)移動速度上昇 V"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "daishougun_momoichirou",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:seiken_swordriver_saber\",components:{custom_data:{slot_tex1:\"kamenridercraft:brave_dragon_wonder_ride_book\",slot_tex2:\"kamenridercraft:saber_blank_2\",slot_tex3:\"kamenridercraft:daishougun_momoichirou_wonder_ride_book\"}},Count:1b},{id:\"kamenridercraft:saberlegs\",Count:1b},{id:\"kamenridercraft:sabertroso\",Count:1b},{id:\"kamenridercraft:saberhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ドラゴン桃一郎",
+			"text": "$(l:saber/items/wonder_ride_books#daishougun_momoichirou_wonder_ride_book)大将軍桃一郎$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーセイバー",
+			"text": "登場作品:$(li)抜刀！聖剣ソードライバー大図鑑 (2020年公開)$(br2)$(l:saber/devices/seiken_swordriver#seiken_swordriver_saber)聖剣ソードライバー(セイバー)$(/l)を装備することで変身可能。$(br2)ブレイブドラゴンのステータス効果:$(li)スラッシュ$(li)攻撃力上昇 (武器装備時)$(li)採掘速度上昇$(li)火炎耐性$(br2)大将軍桃一郎のステータス効果:$(li)満腹度回復 III$(li)採掘速度上昇 II$(li)移動速度上昇 II"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "daikengou_urashimajirou",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:seiken_swordriver_saber\",components:{custom_data:{slot_tex1:\"kamenridercraft:brave_dragon_wonder_ride_book\",slot_tex2:\"kamenridercraft:saber_blank_2\",slot_tex3:\"kamenridercraft:daikengou_urashimajirou_wonder_ride_book\"}},Count:1b},{id:\"kamenridercraft:saberlegs\",Count:1b},{id:\"kamenridercraft:sabertroso\",Count:1b},{id:\"kamenridercraft:saberhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ドラゴン浦島二郎",
+			"text": "$(l:saber/items/wonder_ride_books#daikengou_urashimajirou_wonder_ride_book)大剣豪浦島二郎$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーセイバー",
+			"text": "登場作品:$(li)抜刀！聖剣ソードライバー大図鑑 (2020年公開)$(br2)$(l:saber/devices/seiken_swordriver#seiken_swordriver_saber)聖剣ソードライバー(セイバー)$(/l)を装備することで変身可能。$(br2)ブレイブドラゴンのステータス効果:$(li)スラッシュ$(li)攻撃力上昇 (武器装備時)$(li)採掘速度上昇$(li)火炎耐性$(br2)大剣豪浦島二郎のステータス効果:$(li)満腹度回復 III$(li)耐性 II$(li)移動速度上昇 II"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "daiyokozuna_kinzaburou",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:seiken_swordriver_saber\",components:{custom_data:{slot_tex1:\"kamenridercraft:brave_dragon_wonder_ride_book\",slot_tex2:\"kamenridercraft:saber_blank_2\",slot_tex3:\"kamenridercraft:daiyokozuna_kinzaburou_wonder_ride_book\"}},Count:1b},{id:\"kamenridercraft:saberlegs\",Count:1b},{id:\"kamenridercraft:sabertroso\",Count:1b},{id:\"kamenridercraft:saberhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ドラゴン金三郎",
+			"text": "$(l:saber/items/wonder_ride_books#daiyokozuna_kinzaburou_wonder_ride_book)大横綱金三郎$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーセイバー",
+			"text": "登場作品:$(li)抜刀！聖剣ソードライバー大図鑑 (2020年公開)$(br2)$(l:saber/devices/seiken_swordriver#seiken_swordriver_saber)聖剣ソードライバー(セイバー)$(/l)を装備することで変身可能。$(br2)ブレイブドラゴンのステータス効果:$(li)スラッシュ$(li)攻撃力上昇 (武器装備時)$(li)採掘速度上昇$(li)火炎耐性$(br2)大横綱金三郎のステータス効果:$(li)採掘速度上昇 II$(li)攻撃力上昇 II"
+		}
+	]
+}

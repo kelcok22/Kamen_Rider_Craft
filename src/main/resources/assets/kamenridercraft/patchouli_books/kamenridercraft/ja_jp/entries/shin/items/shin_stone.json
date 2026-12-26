@@ -1,0 +1,19 @@
+{
+	"name": "真の石",
+	"icon": "kamenridercraft:shin_stone",
+	"category": "kamenridercraft:shin/items",
+	"sortnum": 1,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)真・仮面ライダー 序章 (1992年劇場公開)$(br2)$(l:shin/devices/grasshopper_dna)バッタDNA$(/l)の作成に使用されます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:shin_stone",
+			"title": " ",
+			"text": "$(l:misc/villagers#shocker_villager)ショッカー(村人)$(/l)との取引で入手可能。"
+		}
+	]
+}

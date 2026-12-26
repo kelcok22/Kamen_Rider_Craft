@@ -1,0 +1,176 @@
+{
+	"name": "仮面ライダースナイプ",
+	"icon": "kamenridercraft:gamer_driver_snipe",
+	"category": "kamenridercraft:ex_aid/riders",
+	"sortnum": 2,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"anchor": "shooting_1",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:gamer_driver_snipe\",components:{custom_data:{slot_tex1:\"kamenridercraft:bang_bang_shooting_gashat_lv_1\",slot_tex2:\"kamenridercraft:blank_form\"}},Count:1b},{id:\"kamenridercraft:ex_aidlegs\",Count:1b},{id:\"kamenridercraft:ex_aidtroso\",Count:1b},{id:\"kamenridercraft:ex_aidhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "シューティングゲーマーレベル1",
+			"text": "$(l:ex_aid/items/rider_gashats#bang_bang_shooting_gashat)バンバンシューティングガシャット$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダースナイプ",
+			"text": "登場作品:$(li)仮面ライダーエグゼイド (2016年TV放送)$(br2)$(l:ex_aid/devices/gamer_driver#gamer_driver_snipe)ゲーマドライバー(スナイプ)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)暗視$(li)跳躍力上昇 IV"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "shooting_2",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:gamer_driver_snipe\",components:{custom_data:{slot_tex1:\"kamenridercraft:bang_bang_shooting_gashat\",slot_tex2:\"kamenridercraft:blank_form\"}},Count:1b},{id:\"kamenridercraft:ex_aidlegs\",Count:1b},{id:\"kamenridercraft:ex_aidtroso\",Count:1b},{id:\"kamenridercraft:ex_aidhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "シューティングゲーマーレベル2",
+			"text": "$(l:ex_aid/items/rider_gashats#bang_bang_shooting_gashat)バンバンシューティングガシャット$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダースナイプ",
+			"text": "登場作品:$(li)仮面ライダーエグゼイド (2016年TV放送)$(br2)$(l:ex_aid/devices/gamer_driver#gamer_driver_snipe)ゲーマドライバー(スナイプ)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)暗視$(li)移動速度上昇"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "combat",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:gamer_driver_snipe\",components:{custom_data:{slot_tex1:\"kamenridercraft:bang_bang_shooting_gashat\",slot_tex2:\"kamenridercraft:jet_combat_gashat\"}},Count:1b},{id:\"kamenridercraft:ex_aidlegs\",Count:1b},{id:\"kamenridercraft:ex_aidtroso\",Count:1b},{id:\"kamenridercraft:ex_aidhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "コンバットシューティングゲーマーレベル3",
+			"text": "$(l:ex_aid/items/rider_gashats#jet_combat_gashat)ジェットコンバットガシャット$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダースナイプ",
+			"text": "登場作品:$(li)仮面ライダーエグゼイド (2016年TV放送)$(br2)$(l:ex_aid/devices/gamer_driver#gamer_driver_snipe)ゲーマドライバー(スナイプ)$(/l)を装備することで変身可能。$(br2)このフォームは$(l:ex_aid/riders/ex_aid)エグゼイド$(/l)、$(l:ex_aid/riders/brave)ブレイブ$(/l)、$(l:ex_aid/riders/snipe)スナイプ$(/l)、$(l:ex_aid/riders/genm)ゲンム$(/l)が変身できます。$(br2)ステータス効果:$(li)暗視$(li)移動速度上昇$(li)ブースト II"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "hunter_full",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:gamer_driver_snipe\",components:{custom_data:{slot_tex1:\"kamenridercraft:bang_bang_shooting_gashat\",slot_tex2:\"kamenridercraft:drago_knight_hunter_z_gashat\"}},Count:1b},{id:\"kamenridercraft:ex_aidlegs\",Count:1b},{id:\"kamenridercraft:ex_aidtroso\",Count:1b},{id:\"kamenridercraft:ex_aidhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ハンターシューティングゲーマーレベル5 (フルドラゴン)",
+			"text": "$(l:ex_aid/items/rider_gashats#drago_knight_hunter_z_gashat)ドラゴナイトハンターZガシャット$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダースナイプ",
+			"text": "登場作品:$(li)仮面ライダーエグゼイド (2016年TV放送)$(br2)$(l:ex_aid/devices/gamer_driver#gamer_driver_snipe)ゲーマドライバー(スナイプ)$(/l)を装備することで変身可能。$(br2)このフォームは$(l:ex_aid/riders/ex_aid)エグゼイド$(/l)、$(l:ex_aid/riders/brave)ブレイブ$(/l)、$(l:ex_aid/riders/snipe)スナイプ$(/l)、$(l:ex_aid/riders/genm)ゲンム$(/l)が変身できます。$(br2)ステータス効果:$(li)暗視$(li)移動速度上昇 II$(li)採掘速度上昇 II"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "hunter",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:gamer_driver_snipe\",components:{custom_data:{slot_tex1:\"kamenridercraft:bang_bang_shooting_gashat\",slot_tex2:\"kamenridercraft:drago_knight_hunter_z_gashat_gun\"}},Count:1b},{id:\"kamenridercraft:ex_aidlegs\",Count:1b},{id:\"kamenridercraft:ex_aidtroso\",Count:1b},{id:\"kamenridercraft:ex_aidhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ハンターシューティングゲーマーレベル5 (ドラゴンガン)",
+			"text": "スニークしながら$(l:ex_aid/items/rider_gashats#drago_knight_hunter_z_gashat)ドラゴナイトハンターZガシャット$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダースナイプ",
+			"text": "登場作品:$(li)仮面ライダーエグゼイド (2016年TV放送)$(br2)$(l:ex_aid/devices/gamer_driver#gamer_driver_snipe)ゲーマドライバー(スナイプ)$(/l)を装備することで変身可能。$(br2)このフォームは$(l:ex_aid/riders/ex_aid)エグゼイド$(/l)、$(l:ex_aid/riders/brave)ブレイブ$(/l)、$(l:ex_aid/riders/snipe)スナイプ$(/l)、$(l:ex_aid/riders/lazer)レーザー$(/l)、$(l:ex_aid/riders/genm)ゲンム$(/l)が変身できます。$(br2)ステータス効果:$(li)移動速度上昇 III$(li)暗視$(li)攻撃力上昇 III"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "simulation",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:gamer_driver_snipe\",components:{custom_data:{slot_tex1:\"kamenridercraft:bang_bang_shooting_gashat\",slot_tex2:\"kamenridercraft:bang_bang_simulation_gashat\"}},Count:1b},{id:\"kamenridercraft:ex_aidlegs\",Count:1b},{id:\"kamenridercraft:ex_aidtroso\",Count:1b},{id:\"kamenridercraft:ex_aidhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "シミュレーションゲーマーレベル50",
+			"text": "$(l:ex_aid/items/rider_gashats#bang_bang_simulation_gashat)バンバンシミュレーションガシャット$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダースナイプ",
+			"text": "登場作品:$(li)仮面ライダーエグゼイド (2016年TV放送)$(br2)$(l:ex_aid/devices/gamer_driver#gamer_driver_snipe)ゲーマドライバー(スナイプ)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 II$(li)耐性 III$(li)暗視$(li)採掘速度上昇 III$(li)攻撃力上昇 IV"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "xevious",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:gamer_driver_snipe\",components:{custom_data:{slot_tex1:\"kamenridercraft:bang_bang_shooting_gashat\",slot_tex2:\"kamenridercraft:xevious_gashat\"}},Count:1b},{id:\"kamenridercraft:ex_aidlegs\",Count:1b},{id:\"kamenridercraft:ex_aidtroso\",Count:1b},{id:\"kamenridercraft:ex_aidhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ゼビウスシューティングゲーマー",
+			"text": "$(l:ex_aid/items/rider_gashats#xevious_gashat)ゼビウスガシャット$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダースナイプ",
+			"text": "登場作品:$(li)仮面ライダーエグゼイド [裏技] 仮面ライダーゲンム (2016年配信開始)$(br2)$(l:ex_aid/devices/gamer_driver#gamer_driver_snipe)ゲーマドライバー(スナイプ)$(/l)を装備することで変身可能。$(br2)このフォームは$(l:ex_aid/riders/ex_aid)エグゼイド$(/l)、$(l:ex_aid/riders/brave)ブレイブ$(/l)、$(l:ex_aid/riders/snipe)スナイプ$(/l)、$(l:ex_aid/riders/genm)ゲンム$(/l)が変身できます。$(br2)ステータス効果:$(li)暗視$(li)移動速度上昇$(li)飛行"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "tank",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:gamer_driver_snipe\",components:{custom_data:{slot_tex1:\"kamenridercraft:bang_bang_shooting_gashat\",slot_tex2:\"kamenridercraft:bang_bang_tank_gashat\"}},Count:1b},{id:\"kamenridercraft:ex_aidlegs\",Count:1b},{id:\"kamenridercraft:ex_aidtroso\",Count:1b},{id:\"kamenridercraft:ex_aidhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "タンクシューティングゲーマーレベル4",
+			"text": "$(l:ex_aid/items/rider_gashats#bang_bang_tank_gashat)バンバンタンクガシャット$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダースナイプ",
+			"text": "登場作品:$(li)DXマイティノベルXガシャット＆バンバンタンクガシャット (2022年玩具収録)$(br2)$(l:ex_aid/devices/gamer_driver#gamer_driver_snipe)ゲーマドライバー(スナイプ)$(/l)を装備することで変身可能。$(br2)このフォームは$(l:ex_aid/riders/ex_aid)エグゼイド$(/l)、$(l:ex_aid/riders/brave)ブレイブ$(/l)、$(l:ex_aid/riders/snipe)スナイプ$(/l)、$(l:ex_aid/riders/genm)ゲンム$(/l)が変身できます。$(br2)ステータス効果:$(li)移動速度上昇 II$(li)暗視"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "proto_combat",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:gamer_driver_snipe\",components:{custom_data:{slot_tex1:\"kamenridercraft:bang_bang_shooting_gashat\",slot_tex2:\"kamenridercraft:proto_jet_combat_gashat\"}},Count:1b},{id:\"kamenridercraft:ex_aidlegs\",Count:1b},{id:\"kamenridercraft:ex_aidtroso\",Count:1b},{id:\"kamenridercraft:ex_aidhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "プロトコンバットシューティングゲーマーレベル0",
+			"text": "$(l:ex_aid/items/rider_gashats#proto_jet_combat_gashat)プロトジェットコンバットガシャット$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダースナイプ",
+			"text": "登場作品:$(li)仮面ライダーバトル ガンバライジング (2013年アーケード初登場)$(br2)$(l:ex_aid/devices/gamer_driver#gamer_driver_snipe)ゲーマドライバー(スナイプ)$(/l)を装備することで変身可能。$(br2)このフォームは$(l:ex_aid/riders/ex_aid)エグゼイド$(/l)、$(l:ex_aid/riders/brave)ブレイブ$(/l)、$(l:ex_aid/riders/snipe)スナイプ$(/l)、$(l:ex_aid/riders/genm)ゲンム$(/l)が変身できます。$(br2)ステータス効果:$(li)暗視$(li)移動速度上昇$(li)ブースト II$(li)バグスターウィルス II$(li)攻撃力上昇 II"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "proto_hunter",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:gamer_driver_snipe\",components:{custom_data:{slot_tex1:\"kamenridercraft:bang_bang_shooting_gashat\",slot_tex2:\"kamenridercraft:proto_drago_knight_hunter_z_gashat_gun\"}},Count:1b},{id:\"kamenridercraft:ex_aidlegs\",Count:1b},{id:\"kamenridercraft:ex_aidtroso\",Count:1b},{id:\"kamenridercraft:ex_aidhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "プロトハンターシューティングゲーマーレベル0",
+			"text": "スニークしながら$(l:ex_aid/items/rider_gashats#proto_drago_knight_hunter_z_gashat)プロトドラゴナイトハンターZガシャット$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダースナイプ",
+			"text": "登場作品:$(li)仮面ライダーバトル ガンバライジング (2013年アーケード初登場)$(br2)$(l:ex_aid/devices/gamer_driver#gamer_driver_snipe)ゲーマドライバー(スナイプ)$(/l)を装備することで変身可能。$(br2)このフォームは$(l:ex_aid/riders/ex_aid)エグゼイド$(/l)、$(l:ex_aid/riders/brave)ブレイブ$(/l)、$(l:ex_aid/riders/snipe)スナイプ$(/l)、$(l:ex_aid/riders/lazer)レーザー$(/l)、$(l:ex_aid/riders/genm)ゲンム$(/l)が変身できます。$(br2)ステータス効果:$(li)暗視$(li)移動速度上昇 III$(li)バグスターウィルス III$(li)攻撃力上昇 III"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "proto_shooting_1",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:gamer_driver_snipe\",components:{custom_data:{slot_tex1:\"kamenridercraft:proto_bang_bang_shooting_gashat_lv_1\",slot_tex2:\"kamenridercraft:blank_form\"}},Count:1b},{id:\"kamenridercraft:ex_aidlegs\",Count:1b},{id:\"kamenridercraft:ex_aidtroso\",Count:1b},{id:\"kamenridercraft:ex_aidhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "シューティングゲーマーレベル1 (プロト)",
+			"text": "$(l:ex_aid/items/rider_gashats#proto_bang_bang_shooting_gashat)プロトバンバンシューティングガシャット$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダースナイプ",
+			"text": "登場作品:$(li)【裏技】仮面ライダースナイプ エピソードZERO (2017年配信開始)$(br2)$(l:ex_aid/devices/gamer_driver#gamer_driver_snipe)ゲーマドライバー(スナイプ)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)暗視$(li)バグスターウィルス$(li)跳躍力上昇 IV"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "proto_shooting_2",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:gamer_driver_snipe\",components:{custom_data:{slot_tex1:\"kamenridercraft:proto_bang_bang_shooting_gashat\",slot_tex2:\"kamenridercraft:blank_form\"}},Count:1b},{id:\"kamenridercraft:ex_aidlegs\",Count:1b},{id:\"kamenridercraft:ex_aidtroso\",Count:1b},{id:\"kamenridercraft:ex_aidhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "シューティングゲーマーレベル2 (プロト)",
+			"text": "$(l:ex_aid/items/rider_gashats#proto_bang_bang_shooting_gashat)プロトバンバンシューティングガシャット$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダースナイプ",
+			"text": "登場作品:$(li)仮面ライダーバトル ガンバライジング (2013年アーケード初登場)$(br2)$(l:ex_aid/devices/gamer_driver#gamer_driver_snipe)ゲーマドライバー(スナイプ)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)暗視$(li)移動速度上昇$(li)バグスターウィルス"
+		}
+	]
+}

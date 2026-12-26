@@ -1,0 +1,19 @@
+{
+	"name": "賢者の石",
+	"icon": "kamenridercraft:philosophers_stone",
+	"category": "kamenridercraft:wizard/items",
+	"sortnum": 1,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダーウィザード (2012年TV放送)$(br2)$(l:wizard/items/wizard_rings#hope_ring)ホープウィザードリング$(/l)の作成に使用されます。$(br2)※注意：この石は錬金術やアギトの力には使えません。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:philosophers_stone",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:wizard/mobs/wiseman)仮面ライダーワイズマン$(/l)"
+		}
+	]
+}

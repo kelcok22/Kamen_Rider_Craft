@@ -1,0 +1,21 @@
+{
+	"name": "仮面ライダーキメラ",
+	"icon": "kamenridercraft:chimera_driver",
+	"category": "kamenridercraft:revice/riders",
+	"sortnum": 17,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:chimera_driver\",Count:1b},{id:\"kamenridercraft:revice_legs\",Count:1b},{id:\"kamenridercraft:revice_troso\",Count:1b},{id:\"kamenridercraft:revice_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": " ",
+			"text": ""
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーキメラ",
+			"text": "登場作品:$(li)「劇場版 仮面ライダーリバイス」スピンオフ配信ドラマ「Birth of Chimera」 (2022年配信開始)$(br2)$(l:revice/devices/chimera_driver#chimera_driver)キメラドライバー(キメラ)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 VI$(li)耐性 III$(li)暗視$(li)攻撃力上昇 IV"
+		}
+	]
+}

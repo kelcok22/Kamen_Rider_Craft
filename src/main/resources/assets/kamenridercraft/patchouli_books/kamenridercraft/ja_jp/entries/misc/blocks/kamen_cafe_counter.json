@@ -1,0 +1,16 @@
+{
+	"name": "仮面カフェカウンター",
+	"icon": "kamenridercraft:kamen_cafe_counter",
+	"category": "kamenridercraft:misc/blocks",
+	"sortnum": 44,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "$(l:misc/villagers#kamen_cafe_butler)仮面カフェ執事$(/l)が職業ブロックとして使用します。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:ride_kamens/kamen_cafe_counter"
+		}
+	]
+}

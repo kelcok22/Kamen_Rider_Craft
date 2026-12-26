@@ -1,0 +1,19 @@
+{
+	"name": "ネビュラガス管",
+	"icon": "kamenridercraft:nebula_gas_sample",
+	"category": "kamenridercraft:build/items",
+	"sortnum": 0,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダービルド (2017年TV放送)$(br2)$(l:build/items/smash_bottle)スマッシュボトル$(/l)と$(l:misc/blocks/machine_blocks#fullbottle_purifier)フルボトル浄化機$(/l)の作成に使用されます。$(br2)飲むと$(l:misc/effects#hazard_level)ハザードレベル$(/l)の効果を付与します。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:nebula_gas_sample",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:build/mobs/touto_guardian)ガーディアン(東都ver.)$(/l)$(li)$(l:build/mobs/hokuto_guardian)ガーディアン(北都ver.)$(/l)$(li)$(l:build/mobs/seito_guardian)ガーディアン(西都ver.)$(/l)$(li)$(l:build/mobs/blood_stalk)ブラッドスターク$(/l)$(li)$(l:build/mobs/killbus)仮面ライダーキルバス$(/l)$(li)$(l:build/mobs/downfall_guardian)ガーディアン(ダウンフォールver.)$(/l)"
+		}
+	]
+}

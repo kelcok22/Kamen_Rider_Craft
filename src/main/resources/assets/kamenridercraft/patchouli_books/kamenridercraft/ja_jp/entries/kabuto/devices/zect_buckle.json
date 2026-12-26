@@ -1,0 +1,124 @@
+{
+	"name": "ZECTバックル",
+	"icon": "kamenridercraft:thebee_rider_belt",
+	"category": "kamenridercraft:kabuto/devices",
+	"sortnum": 2,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"anchor": "thebee_rider_belt",
+			"text": "登場作品:$(li)仮面ライダーカブト (2006年TV放送)$(br2)$(l:kabuto/devices/armor)カブト装備一式$(/l)と共に装備すると$(l:kabuto/riders/thebee)仮面ライダーザビー$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:kabuto/thebee_rider_belt"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "drake_rider_belt",
+			"title": "ZECTバックル(ドレイク)",
+			"text": "登場作品:$(li)仮面ライダーカブト (2006年TV放送)$(br2)$(l:kabuto/devices/armor)カブト装備一式$(/l)と共に装備すると$(l:kabuto/riders/drake)仮面ライダードレイク$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:drake_rider_belt",
+			"title": " ",
+			"text": "足に何も装備していない状態で$(l:kabuto/arsenal/drake_grip)ドレイクグリップ$(/l)を撃つことで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "sasword_rider_belt",
+			"title": "ZECTバックル(サソード)",
+			"text": "登場作品:$(li)仮面ライダーカブト (2006年TV放送)$(br2)$(l:kabuto/devices/armor)カブト装備一式$(/l)と共に装備すると$(l:kabuto/riders/sasword)仮面ライダーサソード$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:sasword_rider_belt",
+			"title": " ",
+			"text": "足に何も装備していない状態で$(l:kabuto/arsenal/sasword_yaiver)サソードヤイバー$(/l)を持って右クリックすることで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "kickhopper_rider_belt",
+			"title": "ZECTバックル(キックホッパー)",
+			"text": "登場作品:$(li)仮面ライダーカブト (2006年TV放送)$(br2)$(l:kabuto/devices/armor)カブト装備一式$(/l)と共に装備すると$(l:kabuto/riders/kickhopper)仮面ライダーキックホッパー$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:kabuto/kickhopper_rider_belt"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "punchhopper_rider_belt",
+			"title": "ZECTバックル(パンチホッパー)",
+			"text": "登場作品:$(li)仮面ライダーカブト (2006年TV放送)$(br2)$(l:kabuto/devices/armor)カブト装備一式$(/l)と共に装備すると$(l:kabuto/riders/punchhopper)仮面ライダーパンチホッパー$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:kabuto/puchhopper_rider_belt"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "caucasus_rider_belt",
+			"title": "ZECTバックル(コーカサス)",
+			"text": "登場作品:$(li)劇場版 仮面ライダーカブト GOD SPEED LOVE (2006年劇場公開)$(br2)$(l:kabuto/devices/armor)カブト装備一式$(/l)と共に装備すると$(l:kabuto/riders/caucasus)仮面ライダーコーカサス$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:kabuto/caucasus_rider_belt",
+          "text": "ドロップするmob:$(li)$(l:kabuto/mobs/caucasus)仮面ライダーコーカサス$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "hercus_rider_belt",
+			"title": "ZECTバックル(ヘラクス)",
+			"text": "登場作品:$(li)劇場版 仮面ライダーカブト GOD SPEED LOVE (2006年劇場公開)$(br2)$(l:kabuto/devices/armor)カブト装備一式$(/l)と共に装備すると$(l:kabuto/riders/hercus)仮面ライダーヘラクス$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:kabuto/hercus_rider_belt"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "ketaros_rider_belt",
+			"title": "ZECTバックル(ケタロス)",
+			"text": "登場作品:$(li)劇場版 仮面ライダーカブト GOD SPEED LOVE (2006年劇場公開)$(br2)$(l:kabuto/devices/armor)カブト装備一式$(/l)と共に装備すると$(l:kabuto/riders/ketaros)仮面ライダーケタロス$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:kabuto/ketaros_rider_belt"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "lady_rider_belt",
+			"title": "ZECTバックル(レディー)",
+			"text": "登場作品:$(li)仮面ライダーカブト スペシャルショー (2006年上演)$(br2)$(l:kabuto/devices/armor)カブト装備一式$(/l)と共に装備すると$(l:kabuto/riders/lady)仮面ライダーレディー$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:kabuto/lady_rider_belt"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "chophopper_rider_belt",
+			"title": "ZECTバックル(チョップホッパー)",
+			"text": "登場作品:$(li)仮面ライダーカブト スペシャルショー (2006年上演)$(br2)$(l:kabuto/devices/armor)カブト装備一式$(/l)と共に装備すると$(l:kabuto/riders/chophopper)仮面ライダーチョップホッパー$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:chophopper_rider_belt",
+			"title": " ",
+			"text": "$(l:kabuto/structures/god_speed_love)GOD SPEED LOVE$(/l)内部の試練のスポナーから入手できます。"
+		}
+	]
+}

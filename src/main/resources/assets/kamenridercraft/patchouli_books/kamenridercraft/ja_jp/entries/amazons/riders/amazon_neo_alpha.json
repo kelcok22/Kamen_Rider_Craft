@@ -1,0 +1,20 @@
+{
+	"name": "仮面ライダーアマゾンネオアルファ",
+	"icon": "kamenridercraft:amazon_injector_neo_alpha",
+	"category": "kamenridercraft:amazons/riders",
+	"sortnum": 5,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:neo_amazons_driver_neo_alpha\",Count:1b},{id:\"kamenridercraft:amazonslegs\",Count:1b},{id:\"kamenridercraft:amazonstroso\",Count:1b},{id:\"kamenridercraft:amazonshead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": " "
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーアマゾンネオアルファ",
+			"text": "登場作品:$(li)仮面ライダーアマゾンズ THE MOVIE 最後ノ審判 (2018年劇場公開)$(br2)$(l:amazons/devices/neo_amazons_driver#neo_amazons_driver_neo_alpha)ネオアマゾンズドライバー(アルファ)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)パンチ VIII$(li)移動速度上昇 II$(li)耐性 II$(li)再生能力 III$(li)跳躍力上昇$(li)攻撃力上昇 XI (素手状態のみ)"
+		}
+	]
+}

@@ -1,0 +1,17 @@
+{
+	"name": "仮面ライダーダークゴースト",
+	"icon": "kamenridercraft:ghost_logo",
+	"category": "kamenridercraft:ghost/mobs",
+	"sortnum": 4,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"entity": "kamenridercraft:dark_ghost",
+			"text": "登場作品:$(li)劇場版 仮面ライダーゴースト 100の眼魂とゴースト運命の瞬間 (2016年劇場公開)$(br)体力: 100"
+		},
+		{
+			"type": "patchouli:text",
+			"text": "$(l:ghost/mobs/dark_necrom)仮面ライダーダークネクロム$(/l)を撃破した際に10％の確率で出現します。$(br2)特殊行動:$(li)体力が60を下回ると$(l:ghost/riders/dark_ghost#napoleon)ナポレオン魂$(/l)、$(l:ghost/riders/dark_ghost#ikkyu)一休魂$(/l)、$(l:ghost/riders/dark_ghost#pythagoras)ピタゴラス魂$(/l)に変身します。$(br2)ドロップ品$(li)2-4 $(l:ghost/items/blank_ghost_eyecon)ブランクゴースト眼魂$(/l)$(li)1 $(l:ghost/items/ghost_eyecons#dark_ghost_eyecon)ダークゴースト眼魂$(/l)$(li)1 $(l:ghost/items/ghost_eyecons#napoleon_ghost_eyecon)ナポレオンゴースト眼魂$(/l) (40%)$(li)1 $(l:ghost/items/ghost_eyecons#ikkyu_ghost_eyecon)一休ゴースト眼魂$(/l) (20%)$(li)1 $(l:ghost/items/ghost_eyecons#pythagoras_ghost_eyecon)ピタゴラスゴースト眼魂$(/l) (20%)$(li)1 $(l:ghost/items/ghost_eyecons#dark_necrom_pink_ghost_eyecon)ダークネクロムPゴースト眼魂$(/l) (20%)$(li)1 $(l:ghost/items/ghost_eyecons#darwin_ghost_eyecon)ダーウィンゴースト眼魂$(/l) ($(l:ghost/riders/ghost)仮面ライダーゴースト$(/l)に変身している状態でのみドロップ)"
+		}
+	]
+}

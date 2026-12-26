@@ -1,0 +1,16 @@
+{
+	"name": "シュラウドの銃",
+	"icon": "kamenridercraft:bomb_magnum",
+	"category": "kamenridercraft:w/arsenal",
+	"sortnum": 7,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダーW (2009年TV放送)$(br2)シュラウドの使用する武器として登場しました。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:w/bombmagnum"
+		}
+	]
+}

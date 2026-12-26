@@ -1,0 +1,21 @@
+{
+	"name": "仮面ライダーZX",
+	"icon": "kamenridercraft:zx_belt_core",
+	"category": "kamenridercraft:zx/riders",
+	"sortnum": 0,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:zx_belt\",Count:1b},{id:\"kamenridercraft:zxlegs\",Count:1b},{id:\"kamenridercraft:zxtroso\",Count:1b},{id:\"kamenridercraft:zxhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": " ",
+			"text": ""
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーZX",
+			"text": "登場作品:$(li)10号誕生!仮面ライダー全員集合!! (1984年TV放送)$(br2)$(l:zx/devices/zx_belt)ZXベルト$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 III$(li)再生能力$(li)跳躍力上昇 II$(li)攻撃力上昇 II"
+		}
+	]
+}

@@ -1,0 +1,17 @@
+{
+	"name": "仮面ライダーアークゼロ",
+	"icon": "kamenridercraft:zero_one_logo",
+	"category": "kamenridercraft:zero_one/mobs",
+	"sortnum": 12,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"entity": "kamenridercraft:ark_zero",
+			"text": "登場作品:$(li)仮面ライダーゼロワン (2019年TV放送)$(br)体力: 200"
+		},
+		{
+			"type": "patchouli:text",
+			"text": "$(l:misc/blocks/boss_blocks#ark_one_boss_block)仮面ライダーアークゼロ/アークワンボスブロック$(/l)を破壊することで召喚可能。$(br2)特殊行動:$(li)体力が150を下回るとゼロワンに関連する様々な武器を1つ召喚します。$(br2)ドロップ品$(li)12-20 $(l:zero_one/items/hiden_metal)Hiden Metal(飛電メタル)$(/l)$(li)6-10 $(l:zero_one/items/blank_progrisekey)ブランクプログライズキー$(/l)$(li)1 $(l:zero_one/items/progrisekeys#ark_one_progrisekey)アークワンプログライズキー$(/l)$(li)1 $(l:zero_one/devices/ark_driver_zero#ark_driver_zero)アークドライバーゼロ(アークゼロ)$(/l)$(li)1 $(l:zero_one/items/progrisekeys#ark_zero_one_progrisekey)アークゼロワンプログライズキー$(/l) (25%)$(li)1 $(l:zero_one/items/progrisekeys#ark_scorpion_progrisekey)アークスコーピオンプログライズキー$(/l) (25%)$(li)1 $(l:saber/items/wonder_ride_books#gaikotsu_ninjaden_wonder_ride_book)骸骨忍者伝$(/l) ($(l:saber/items/alter_ride_books#desast_alter_ride_book)デザスト(アルターライドブック)$(/l)を所持している状態でのみドロップ)"
+		}
+	]
+}

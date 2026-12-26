@@ -1,0 +1,21 @@
+{
+	"name": "仮面ライダードラド",
+	"icon": "kamenridercraft:eldoradriver",
+	"category": "kamenridercraft:gotchard/riders",
+	"sortnum": 10,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:eldoradriver\",Count:1b},{id:\"kamenridercraft:gotchard_legs\",Count:1b},{id:\"kamenridercraft:gotchard_torso\",Count:1b},{id:\"kamenridercraft:gotchard_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": " ",
+			"text": ""
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダードラド",
+			"text": "登場作品:$(li)仮面ライダーガッチャード ザ・フューチャー・デイブレイク (2024年劇場公開)$(br2)$(l:gotchard/devices/eldoradriver)エルドラドライバー$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 IV$(li)跳躍力上昇 II$(li)火炎耐性$(li)攻撃力上昇 III"
+		}
+	]
+}

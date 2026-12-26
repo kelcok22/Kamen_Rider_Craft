@@ -1,0 +1,16 @@
+{
+	"name": "改造兵士レベル3細胞瓶",
+	"icon": "kamenridercraft:cyborg_soldier_level_3_cell_sample",
+	"category": "kamenridercraft:shin/items",
+	"sortnum": 2,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)真・仮面ライダー 序章 (1992年劇場公開)$(br2)$(l:shin/devices/cyborg_soldier_level_3_dna)改造兵士レベル3のDNA$(/l)の作成に使用されます。"
+		},
+      {
+        "type": "patchouli:crafting",
+        "recipe": "kamenridercraft:shin/cyborg_soldier_level_3_cell_sample"
+      }
+	]
+}

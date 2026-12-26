@@ -1,0 +1,17 @@
+{
+	"name": "古代王 仮面ライダーオーズ",
+	"icon": "kamenridercraft:ooo_logo",
+	"category": "kamenridercraft:ooo/mobs",
+	"sortnum": 15,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"entity": "kamenridercraft:ancient_ooo",
+			"text": "登場作品:$(li)仮面ライダーオーズ 10th 復活のコアメダル (2022年Vシネマ発売)"
+		},
+		{
+			"type": "patchouli:text",
+			"text": "体力: 300$(br2)$(l:misc/blocks/boss_blocks#ancient_ooo_boss_block)古代王 仮面ライダーオーズボスブロック$(/l)を破壊することで召喚可能。$(br2)特殊行動:$(li)一度に3発の火の玉を発射します。$(li)体力が150を下回ると$(l:ooo/riders/ancient_ooo#greeed_absorption)グリード吸収態$(/l)に変身します。$(br2)ドロップ品$(li)115 $(l:ooo/items/cellmedal)セルメダル$(/l)$(li)1 $(l:ooo/items/core_medals#ancient_taka_medal)古代タカメダル$(/l)$(li)1 $(l:ooo/items/core_medals#ancient_tora_medal)古代トラメダル$(/l)$(li)1 $(l:ooo/items/core_medals#ancient_batta_medal)古代バッタメダル$(/l)$(li)1 $(l:ooo/items/greeed_absorption_core)グリード吸収コア$(/l)$(li)1 $(l:ooo/arsenal/ancient_ooo_greeed_sword)古代オーズのグリードソード$(/l)"
+		}
+	]
+}

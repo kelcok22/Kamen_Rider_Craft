@@ -1,0 +1,16 @@
+{
+	"name": "ウラタロッド",
+	"icon": "kamenridercraft:uratarod",
+	"category": "kamenridercraft:den_o/arsenal",
+	"sortnum": 22,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダー電王 (2007年TV放送)$(br2)$(l:den_o/mobs/urataros)ウラタロス$(/l)の使用する武器として登場しました。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:den_o/uratarod"
+		}
+	]
+}

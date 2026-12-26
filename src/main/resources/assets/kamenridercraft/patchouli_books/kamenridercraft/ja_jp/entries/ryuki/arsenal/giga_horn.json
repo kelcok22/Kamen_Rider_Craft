@@ -1,0 +1,19 @@
+{
+	"name": "ギガホーン",
+	"icon": "kamenridercraft:giga_horn",
+	"category": "kamenridercraft:ryuki/arsenal",
+	"sortnum": 17,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダー龍騎(PS1) (2002年発売)$(br2)$(l:ryuki/riders/zolda)仮面ライダーゾルダ$(/l)の使用する武器として登場しました。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:giga_horn",
+			"title": " ",
+			"text": "$(l:ryuki/arsenal/strike_vent_cards#giga_horn_vent)ストライクベント(ゾルダ)$(/l)を使用することで入手可能。"
+		}
+	]
+}

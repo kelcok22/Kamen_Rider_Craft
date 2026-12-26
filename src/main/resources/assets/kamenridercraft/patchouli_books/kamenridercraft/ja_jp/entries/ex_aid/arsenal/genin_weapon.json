@@ -1,0 +1,16 @@
+{
+	"name": "ゲニンウエポン",
+	"icon": "kamenridercraft:genin_weapon",
+	"category": "kamenridercraft:ex_aid/arsenal",
+	"sortnum": 14,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)劇場版 仮面ライダーエグゼイド トゥルー・エンディング (2017年劇場公開)$(br2)$(l:ex_aid/riders/ninja_player)忍者プレイヤー$(/l)の使用する武器として登場しました。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:exaid/genin_weapon"
+		}
+	]
+}

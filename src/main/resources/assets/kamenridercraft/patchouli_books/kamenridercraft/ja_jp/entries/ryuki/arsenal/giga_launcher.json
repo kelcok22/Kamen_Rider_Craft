@@ -1,0 +1,19 @@
+{
+	"name": "ギガランチャー",
+	"icon": "kamenridercraft:giga_launcher",
+	"category": "kamenridercraft:ryuki/arsenal",
+	"sortnum": 18,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダー龍騎 (2002年TV放送)$(br2)$(l:ryuki/riders/zolda)仮面ライダーゾルダ$(/l)の使用する武器として登場しました。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:giga_launcher",
+			"title": " ",
+			"text": "$(l:ryuki/arsenal/shoot_vent_cards#giga_launcher_vent)シュートベント(ゾルダ ギガランチャー)$(/l)を使用することで入手可能。"
+		}
+	]
+}

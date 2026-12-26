@@ -1,0 +1,17 @@
+{
+	"name": "仮面ライダーエターナル",
+	"icon": "kamenridercraft:w_logo",
+	"category": "kamenridercraft:w/mobs",
+	"sortnum": 9,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"entity": "kamenridercraft:eternal_mob",
+			"text": "登場作品:$(li)仮面ライダーW FOREVER AtoZ/運命のガイアメモリ (2010年劇場公開)"
+		},
+		{
+			"type": "patchouli:text",
+			"text": "体力: 200$(br2)$(l:w/mobs/foundation_x_masquerade)マスカレイド・ドーパント(財団X)$(/l)を撃破した際に3.3％の確率で出現します。$(br2)ドロップ品$(li)2-4 $(l:w/items/unrefined_memory_t2)未精製メモリ(T2)$(/l)$(li)1 $(l:w/items/gaia_memories#eternal_memory)エターナルメモリ$(/l) (33%)$(li)1 $(l:w/items/gaia_memories#eternal_t2_memory)エターナルメモリ(T2)$(/l) (33%)$(li)1 $(l:w/items/dopant_memories#utopia_memory)ユートピアメモリ$(/l) (33%)"
+		}
+	]
+}

@@ -1,0 +1,84 @@
+{
+	"name": "ギジメモリ",
+	"icon": "kamenridercraft:stag_memory",
+	"category": "kamenridercraft:w/items",
+	"sortnum": 6,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"anchor": "stag_memory",
+			"text": "登場作品:$(li)仮面ライダーW (2009年TV放送)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:stag_memory",
+			"text": "サバイバルでの入手は現時点で不可能です。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "spider_memory",
+			"title": "ギジメモリ〈スパイダー〉",
+			"text": "登場作品:$(li)仮面ライダーW (2009年TV放送)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:spider_memory",
+			"title": " ",
+			"text": "サバイバルでの入手は現時点で不可能です。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "bat_memory",
+			"title": "ギジメモリ〈バット〉",
+			"text": "登場作品:$(li)仮面ライダーW (2009年TV放送)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:bat_memory",
+			"title": " ",
+			"text": "サバイバルでの入手は現時点で不可能です。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "beetle_memory",
+			"title": "ギジメモリ〈ビートル〉",
+			"text": "登場作品:$(li)仮面ライダーW (2009年TV放送)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:beetle_memory",
+			"title": " ",
+			"text": "サバイバルでの入手は現時点で不可能です。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "frog_memory",
+			"title": "ギジメモリ〈フロッグ〉",
+			"text": "登場作品:$(li)仮面ライダーW (2009年TV放送)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:frog_memory",
+			"title": " ",
+			"text": "サバイバルでの入手は現時点で不可能です。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "denden_memory",
+			"title": "ギジメモリ〈デンデン〉",
+			"text": "登場作品:$(li)仮面ライダーW (2009年TV放送)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:denden_memory",
+			"title": " ",
+			"text": "サバイバルでの入手は現時点で不可能です。"
+		}
+	]
+}

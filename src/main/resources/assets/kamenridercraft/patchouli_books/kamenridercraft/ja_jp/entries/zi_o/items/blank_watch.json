@@ -1,0 +1,17 @@
+{
+	"name": "ブランクライドウォッチ",
+	"icon": "kamenridercraft:blank_watch",
+	"category": "kamenridercraft:zi_o/items",
+	"sortnum": 0,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダージオウ (2018年TV放送)$(br2)仮面ライダージオウに関連するほとんどの武器と装備の作成、修理に使われます。$(br2)使用すると様々なライドウォッチを入手できます。$(br2)ドロップ品:$(li)$(l:zi_o/items/ridewatches#zi_o_ridewatch)ジオウライドウォッチ$(/l) (58.8%)$(li)$(l:zi_o/items/ridewatches#geiz_ridewatch)ゲイツライドウォッチ$(/l) (39.2%)$(li)$(l:zi_o/items/ridewatches#tsukuyomi_ridewatch)ツクヨミライドウォッチ$(/l) (2%)"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:zi_o/blank_watch",
+			"text": "ドロップするmob:$(li)$(l:zi_o/mobs/kasshine)カッシーン$(/l)$(li)$(l:ryuki/mobs/mirror_rider#mirror_zi_o)仮面ライダージオウ(ミラーワールドバージョン)$(/l)$(li)$(l:zi_o/mobs/another_zi_o)アナザージオウ$(/l)$(li)$(l:zi_o/mobs/woz)仮面ライダーウォズ(白ウォズ)$(/l)$(li)$(l:zi_o/mobs/yaminin)闇忍$(/l)$(li)$(l:zi_o/mobs/barlckxs)仮面ライダーバールクス$(/l)$(li)$(l:zi_o/mobs/zonjis)仮面ライダーゾンジス$(/l)$(li)$(l:zi_o/mobs/zamonas)仮面ライダーザモナス$(/l)"
+		}
+	]
+}

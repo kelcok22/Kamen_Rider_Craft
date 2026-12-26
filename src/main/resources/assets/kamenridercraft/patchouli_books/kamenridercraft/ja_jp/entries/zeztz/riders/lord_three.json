@@ -1,0 +1,36 @@
+{
+	"name": "ロードスリー",
+	"icon": "kamenridercraft:extra_capsem",
+	"category": "kamenridercraft:zeztz/riders",
+	"sortnum": 5,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"anchor": "extra",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:lord_invoker_three\",components:{custom_data:{slot_tex1:\"kamenridercraft:extra_capsem\"}},Count:1b},{id:\"kamenridercraft:zeztz_legs\",Count:1b},{id:\"kamenridercraft:zeztz_troso\",Count:1b},{id:\"kamenridercraft:zeztz_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": " ",
+			"text": "$(l:zeztz/items/capsems#extra_capsem)エクストラカプセム$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "ロードスリー",
+			"text": "登場作品:$(li)仮面ライダーゼッツ (2025年TV放送)$(br2)$(l:zeztz/devices/lord_invoker#lord_invoker_three)ロードインヴォーカー(ロードスリー)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)パンチ III$(li)攻撃力上昇 VI (素手状態のみ)$(li)攻撃力上昇 (武器装備時)"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "booster",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:lord_invoker_three\",components:{custom_data:{slot_tex1:\"kamenridercraft:lord_booster_capsem\"}},Count:1b},{id:\"kamenridercraft:zeztz_legs\",Count:1b},{id:\"kamenridercraft:zeztz_troso\",Count:1b},{id:\"kamenridercraft:zeztz_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ブースター",
+			"text": "$(l:zeztz/items/capsems#lord_booster_capsem)ロードブースターカプセム$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "ロードスリー",
+			"text": "登場作品:$(li)仮面ライダーゼッツ (2025年TV放送)$(br2)$(l:zeztz/devices/lord_invoker#lord_invoker_three)ロードインヴォーカー(ロードスリー)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)パンチ IV$(li)攻撃力上昇 VII (素手状態のみ)$(li)攻撃力上昇 III (武器装備時)$(li)移動速度上昇 III$(li)ブースト"
+		}
+	]
+}

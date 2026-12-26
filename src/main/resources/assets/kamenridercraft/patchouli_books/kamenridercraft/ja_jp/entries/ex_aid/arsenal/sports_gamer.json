@@ -1,0 +1,18 @@
+{
+  "name": "スポーツゲーマー",
+  "icon": "kamenridercraft:sports_gamer_spawn_egg",
+  "category": "kamenridercraft:ex_aid/arsenal",
+  "sortnum": 99,
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "kamenridercraft:exaid/sports_gamer_spawn_egg",
+      "text": "登場作品:$(li)仮面ライダーエグゼイド (2016年TV放送)$(br2)ブロックに対して使用すると仮面ライダーレーザー スポーツゲーマー レベル3を召喚できます。"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "kamenridercraft:sports_gamer",
+      "text": "$(l:ex_aid/riders/genm)仮面ライダーゲンム$(/l)の使用するマシンとして登場しました。"
+    }
+  ]
+}

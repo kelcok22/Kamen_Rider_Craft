@@ -1,0 +1,24 @@
+{
+	"name": "W装備一式",
+	"icon": "kamenridercraft:whead",
+	"category": "kamenridercraft:w/devices",
+	"sortnum": 0,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "W系ライダーのベルトと共に装備することで、該当するライダーや怪人に変身することができます。$(br2)ドロップするmob:$(li)$(l:w/mobs/eternal_mob)仮面ライダーエターナル$(/l)"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:w/whead"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:w/wtroso"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:w/wlegs"
+		}
+	]
+}

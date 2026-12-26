@@ -1,0 +1,162 @@
+{
+	"name": "アーマードライダー斬月",
+	"icon": "kamenridercraft:sengoku_driver_zangetsu",
+	"category": "kamenridercraft:gaim/riders",
+	"sortnum": 3,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"anchor": "melon",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:sengoku_driver_zangetsu\",components:{custom_data:{slot_tex1:\"kamenridercraft:melon_lockseed\",slot_tex2:\"kamenridercraft:basic_zangetsu_core\"}},Count:1b},{id:\"kamenridercraft:gaimlegs\",Count:1b},{id:\"kamenridercraft:gaimtroso\",Count:1b},{id:\"kamenridercraft:gaimhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "メロンアームズ",
+			"text": "$(l:gaim/items/lockseeds#melon_lockseed)メロンロックシード$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "アーマードライダー斬月",
+			"text": "登場作品:$(li)仮面ライダー鎧武 (2013年TV放送)$(br2)$(l:gaim/devices/sengoku_driver#sengoku_driver_zangetsu)戦極ドライバー(斬月)$(/l)を装備することで変身可能。$(br2)このフォームはすべての戦極ドライバー使用者が変身できます。$(br2)ステータス効果:$(li)移動速度上昇$(li)耐性$(li)満腹度回復"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "ichigo",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:sengoku_driver_zangetsu\",components:{custom_data:{slot_tex1:\"kamenridercraft:ichigo_lockseed\",slot_tex2:\"kamenridercraft:basic_zangetsu_core\"}},Count:1b},{id:\"kamenridercraft:gaimlegs\",Count:1b},{id:\"kamenridercraft:gaimtroso\",Count:1b},{id:\"kamenridercraft:gaimhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "イチゴアームズ",
+			"text": "$(l:gaim/items/lockseeds#ichigo_lockseed)イチゴロックシード$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "アーマードライダー斬月",
+			"text": "登場作品:$(li)仮面ライダー鎧武 フレッシュオレンジアームズ誕生！～君もつかめ！フレッシュの力～ (2014年OV発売)$(br2)$(l:gaim/devices/sengoku_driver#sengoku_driver_zangetsu)戦極ドライバー(斬月)$(/l)を装備することで変身可能。$(br2)このフォームはすべての戦極ドライバー使用者が変身できます。$(br2)ステータス効果:$(li)移動速度上昇$(li)満腹度回復$(li)跳躍力上昇"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "budou",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:sengoku_driver_zangetsu\",components:{custom_data:{slot_tex1:\"kamenridercraft:budou_lockseed\",slot_tex2:\"kamenridercraft:basic_zangetsu_core\"}},Count:1b},{id:\"kamenridercraft:gaimlegs\",Count:1b},{id:\"kamenridercraft:gaimtroso\",Count:1b},{id:\"kamenridercraft:gaimhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ブドウアームズ",
+			"text": "$(l:gaim/items/lockseeds#budou_lockseed)ブドウロックシード$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "アーマードライダー斬月",
+			"text": "登場作品:$(li)仮面ライダー鎧武 フレッシュオレンジアームズ誕生！～君もつかめ！フレッシュの力～ (2014年OV発売)$(br2)$(l:gaim/devices/sengoku_driver#sengoku_driver_zangetsu)戦極ドライバー(斬月)$(/l)を装備することで変身可能。$(br2)このフォームはすべての戦極ドライバー使用者が変身できます。$(br2)ステータス効果:$(li)移動速度上昇$(li)暗視$(li)満腹度回復"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "mango",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:sengoku_driver_zangetsu\",components:{custom_data:{slot_tex1:\"kamenridercraft:mango_lockseed\",slot_tex2:\"kamenridercraft:basic_zangetsu_core\"}},Count:1b},{id:\"kamenridercraft:gaimlegs\",Count:1b},{id:\"kamenridercraft:gaimtroso\",Count:1b},{id:\"kamenridercraft:gaimhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "マンゴーアームズ",
+			"text": "$(l:gaim/items/lockseeds#mango_lockseed)マンゴーロックシード$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "アーマードライダー斬月",
+			"text": "登場作品:$(li)仮面ライダー鎧武 フレッシュオレンジアームズ誕生！～君もつかめ！フレッシュの力～ (2014年OV発売)$(br2)$(l:gaim/devices/sengoku_driver#sengoku_driver_zangetsu)戦極ドライバー(斬月)$(/l)を装備することで変身可能。$(br2)このフォームはすべての戦極ドライバー使用者が変身できます。$(br2)ステータス効果:$(li)耐性$(li)満腹度回復$(li)攻撃力上昇 II"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "watermelon",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:sengoku_driver_zangetsu\",components:{custom_data:{slot_tex1:\"kamenridercraft:watermelon_lockseed\",slot_tex2:\"kamenridercraft:basic_zangetsu_core\"}},Count:1b},{id:\"kamenridercraft:gaimlegs\",Count:1b},{id:\"kamenridercraft:gaimtroso\",Count:1b},{id:\"kamenridercraft:gaimhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ウォーターメロンアームズ",
+			"text": "$(l:gaim/items/lockseeds#watermelon_lockseed)ウォーターメロンロックシード$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "アーマードライダー斬月",
+			"text": "登場作品:$(li)鎧武外伝 仮面ライダー斬月 (2015年Vシネマ発売)$(br2)$(l:gaim/devices/sengoku_driver#sengoku_driver_zangetsu)戦極ドライバー(斬月)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 II$(li)耐性 IV$(li)暗視$(li)採掘速度上昇 II$(li)満腹度回復$(li)攻撃力上昇 II"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "suika",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:sengoku_driver_zangetsu\",components:{custom_data:{slot_tex1:\"kamenridercraft:suika_lockseed\",slot_tex2:\"kamenridercraft:basic_zangetsu_core\"}},Count:1b},{id:\"kamenridercraft:gaimlegs\",Count:1b},{id:\"kamenridercraft:gaimtroso\",Count:1b},{id:\"kamenridercraft:gaimhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "スイカアームズ",
+			"text": "$(l:gaim/items/lockseeds#suika_lockseed)スイカロックシード$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "アーマードライダー斬月",
+			"text": "登場作品:$(li)小説 仮面ライダー鎧武 (2016年小説刊行)$(br2)$(l:gaim/devices/sengoku_driver#sengoku_driver_zangetsu)戦極ドライバー(斬月)$(/l)を装備することで変身可能。$(br2)このフォームはすべての戦極ドライバー使用者が変身できます。$(br2)ステータス効果:$(li)ジャイアント II$(li)採掘速度低下 II$(li)耐性 III$(li)満腹度回復$(li)跳躍力上昇 IV$(li)攻撃力上昇 II"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "jimber_melon",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:sengoku_driver_zangetsu\",components:{custom_data:{slot_tex1:\"kamenridercraft:jimber_melon_energy\",slot_tex2:\"kamenridercraft:jimber_gaim_core\"}},Count:1b},{id:\"kamenridercraft:gaimlegs\",Count:1b},{id:\"kamenridercraft:gaimtroso\",Count:1b},{id:\"kamenridercraft:gaimhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ジンバーメロンアームズ",
+			"text": "$(l:gaim/items/energy_lockseeds#melon_energy_lockseed)メロンエナジーロックシード$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "アーマードライダー斬月",
+			"text": "登場作品:$(li)小説 仮面ライダー鎧武 (2016年小説刊行)$(br2)$(l:gaim/devices/sengoku_driver#sengoku_driver_zangetsu)戦極ドライバー(斬月)$(/l)を装備することで変身可能。$(br2)このフォームは$(l:gaim/riders/gaim)鎧武$(/l)、$(l:gaim/riders/ryugen)龍玄$(/l)、$(l:gaim/riders/zangetsu)斬月$(/l)、$(l:gaim/riders/bravo)ブラーボ$(/l)、$(l:gaim/riders/knuckle)ナックル$(/l)が変身できます。$(br2)ステータス効果:$(li)移動速度上昇$(li)耐性$(li)暗視$(li)採掘速度上昇 II$(li)満腹度回復$(li)攻撃力上昇 II"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "kachidoki",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:sengoku_driver_zangetsu\",components:{custom_data:{slot_tex1:\"kamenridercraft:zangetsu_kachidoki_lockseed\",slot_tex2:\"kamenridercraft:basic_zangetsu_core\"}},Count:1b},{id:\"kamenridercraft:gaimlegs\",Count:1b},{id:\"kamenridercraft:gaimtroso\",Count:1b},{id:\"kamenridercraft:gaimhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "カチドキアームズ",
+			"text": "$(l:gaim/items/lockseeds#zangetsu_kachidoki_lockseed)シン・カチドキロックシード$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "アーマードライダー斬月",
+			"text": "登場作品:$(li)『仮面ライダー斬月』 -鎧武外伝- (2019年上演)$(br2)$(l:gaim/devices/sengoku_driver#sengoku_driver_zangetsu)戦極ドライバー(斬月)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇$(li)耐性 III$(li)満腹度回復$(li)攻撃力上昇 III"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "kabuto",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:sengoku_driver_zangetsu\",components:{custom_data:{slot_tex1:\"kamenridercraft:kabuto_lockseed\",slot_tex2:\"kamenridercraft:basic_zangetsu_core\"}},Count:1b},{id:\"kamenridercraft:gaimlegs\",Count:1b},{id:\"kamenridercraft:gaimtroso\",Count:1b},{id:\"kamenridercraft:gaimhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "カブトアームズ",
+			"text": "$(l:gaim/items/lockseeds#kabuto_lockseed)カブトロックシード$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "アーマードライダー斬月",
+			"text": "登場作品:$(li)仮面ライダーバトル ガンバライジング (2013年アーケード初登場)$(br2)$(l:gaim/devices/sengoku_driver#sengoku_driver_zangetsu)戦極ドライバー(斬月)$(/l)を装備することで変身可能。$(br2)このフォームはすべてのアーマードライダーが変身できます。$(br2)ステータス効果:$(li)移動速度上昇 IV$(li)採掘速度上昇 IV$(li)満腹度回復"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "decade",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:sengoku_driver_zangetsu\",components:{custom_data:{slot_tex1:\"kamenridercraft:decade_lockseed\",slot_tex2:\"kamenridercraft:basic_zangetsu_core\"}},Count:1b},{id:\"kamenridercraft:gaimlegs\",Count:1b},{id:\"kamenridercraft:gaimtroso\",Count:1b},{id:\"kamenridercraft:gaimhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ディケイドアームズ",
+			"text": "$(l:gaim/items/lockseeds#decade_lockseed)ディケイドロックシード$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "アーマードライダー斬月",
+			"text": "登場作品:$(li)仮面ライダーバトル ガンバライジング (2013年アーケード初登場)$(br2)$(l:gaim/devices/sengoku_driver#sengoku_driver_zangetsu)戦極ドライバー(斬月)$(/l)を装備することで変身可能。$(br2)このフォームはすべてのアーマードライダーが変身できます。$(br2)ステータス効果:$(li)採掘速度上昇 III$(li)満腹度回復$(li)攻撃力上昇"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "fourze",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:sengoku_driver_zangetsu\",components:{custom_data:{slot_tex1:\"kamenridercraft:fourze_lockseed\",slot_tex2:\"kamenridercraft:basic_zangetsu_core\"}},Count:1b},{id:\"kamenridercraft:gaimlegs\",Count:1b},{id:\"kamenridercraft:gaimtroso\",Count:1b},{id:\"kamenridercraft:gaimhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "フォーゼアームズ",
+			"text": "$(l:gaim/items/lockseeds#fourze_lockseed)フォーゼロックシード$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "アーマードライダー斬月",
+			"text": "登場作品:$(li)仮面ライダー×仮面ライダー 鎧武&ウィザード 天下分け目の戦国MOVIE大合戦 (2013年劇場公開)$(br2)$(l:gaim/devices/sengoku_driver#sengoku_driver_zangetsu)戦極ドライバー(斬月)$(/l)を装備することで変身可能。$(br2)このフォームはすべてのアーマードライダーが変身できます。$(br2)ステータス効果:$(li)移動速度上昇$(li)満腹度回復$(li)跳躍力上昇 II"
+		}
+	]
+}

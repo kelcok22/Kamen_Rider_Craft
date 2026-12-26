@@ -1,0 +1,17 @@
+{
+	"name": "仮面ライダーオーガ",
+	"icon": "kamenridercraft:faiz_logo",
+	"category": "kamenridercraft:faiz/mobs",
+	"sortnum": 1,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"entity": "kamenridercraft:orga",
+			"text": "登場作品:$(li)仮面ライダー555 (2003年TV放送)$(li)劇場版 仮面ライダー555 パラダイス・ロスト (2003年劇場公開)"
+		},
+		{
+			"type": "patchouli:text",
+			"text": "体力: 100$(br2)$(l:faiz/mobs/riotrooper)ライオトルーパー$(/l)を撃破した際に5％の確率で出現します。$(br2)特殊行動:$(li)最初はホースオルフェノクとして出現し、体力が50を下回ると仮面ライダーオーガに変身します。$(br2)ドロップ品$(li)19-21 $(l:faiz/items/blank_mission_memory)ブランクミッションメモリー$(/l)$(li)1 $(l:faiz/items/mission_memories#orga_mission_memory)オーガミッションメモリー$(/l)$(li)1 $(l:faiz/items/mission_memories#faiz_blaster_mission_memory)ファイズブラスターミッションメモリー$(/l)"
+		}
+	]
+}

@@ -1,0 +1,66 @@
+{
+	"name": "滅亡迅雷フォースライザー",
+	"icon": "kamenridercraft:forceriser_horobi",
+	"category": "kamenridercraft:zero_one/devices",
+	"sortnum": 4,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"anchor": "forceriser_horobi",
+			"text": "登場作品:$(li)仮面ライダーゼロワン (2019年TV放送)$(br2)$(l:zero_one/devices/armor)ゼロワン装備一式$(/l)と共に装備すると$(l:zero_one/riders/horobi)仮面ライダー滅$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:zero_one/forceriser_horobi",
+          "text": "ドロップするmob:$(li)$(l:zero_one/mobs/horobi)仮面ライダー滅$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "forceriser_naki",
+			"title": "滅亡迅雷フォースライザー (亡)",
+			"text": "登場作品:$(li)仮面ライダーゼロワン (2019年TV放送)$(br2)$(l:zero_one/devices/armor)ゼロワン装備一式$(/l)と共に装備すると$(l:zero_one/riders/naki)仮面ライダー亡$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:zero_one/forceriser_naki",
+          "text": "ドロップするmob:$(li)$(l:zero_one/mobs/naki)仮面ライダー亡$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "forceriser_jin",
+			"title": "滅亡迅雷フォースライザー (迅)",
+			"text": "登場作品:$(li)仮面ライダーゼロワン (2019年TV放送)$(br2)$(l:zero_one/devices/armor)ゼロワン装備一式$(/l)と共に装備すると$(l:zero_one/riders/jin)仮面ライダー迅$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:zero_one/forceriser_jin",
+          "text": "ドロップするmob:$(li)$(l:zero_one/mobs/jin)仮面ライダー迅$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "forceriser_ikazuchi",
+			"title": "滅亡迅雷フォースライザー (雷)",
+			"text": "登場作品:$(li)仮面ライダーゼロワン (2019年TV放送)$(br2)$(l:zero_one/devices/armor)ゼロワン装備一式$(/l)と共に装備すると$(l:zero_one/riders/ikazuchi)仮面ライダー雷$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:zero_one/forceriser_ikazuchi",
+          "text": "ドロップするmob:$(li)$(l:zero_one/mobs/ikazuchi)仮面ライダー雷$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "forceriser_001",
+			"title": "滅亡迅雷フォースライザー (001)",
+			"text": "登場作品:$(li)仮面ライダー 令和 ザ・ファースト・ジェネレーション (2019年劇場公開)$(br2)$(l:zero_one/devices/armor)ゼロワン装備一式$(/l)と共に装備すると$(l:zero_one/riders/zerozero-one)仮面ライダー001$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:zero_one/forceriser_001"
+		}
+	]
+}

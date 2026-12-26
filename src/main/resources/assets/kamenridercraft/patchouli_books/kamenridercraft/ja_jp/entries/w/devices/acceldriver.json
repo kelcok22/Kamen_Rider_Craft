@@ -1,0 +1,16 @@
+{
+	"name": "アクセルドライバー",
+	"icon": "kamenridercraft:acceldriver",
+	"category": "kamenridercraft:w/devices",
+	"sortnum": 2,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダーW (2009年TV放送)$(br2)$(l:w/devices/armor)W装備一式$(/l)と共に装備すると$(l:w/riders/accel)仮面ライダーアクセル$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:w/acceldriver"
+		}
+	]
+}

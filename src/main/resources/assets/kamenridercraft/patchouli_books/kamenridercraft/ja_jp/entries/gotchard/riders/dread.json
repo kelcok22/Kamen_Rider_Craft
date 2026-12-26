@@ -1,0 +1,78 @@
+{
+	"name": "仮面ライダードレッド",
+	"icon": "kamenridercraft:dreadriver",
+	"category": "kamenridercraft:gotchard/riders",
+	"sortnum": 5,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"anchor": "type_zero",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:dreadriver\",components:{custom_data:{slot_tex1:\"kamenridercraft:steamliner_repli_chemy_card\"}},Count:1b},{id:\"kamenridercraft:gotchard_legs\",Count:1b},{id:\"kamenridercraft:gotchard_torso\",Count:1b},{id:\"kamenridercraft:gotchard_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "零式",
+			"text": "$(l:gotchard/items/replichemy_cards#steamliner_repli_chemy_card)レプリスチームライナー$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダードレッド",
+			"text": "登場作品:$(li)仮面ライダーガッチャード (2023年TV放送)$(br2)$(l:gotchard/devices/dreadriver)ドレッドライバー$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇$(li)跳躍力上昇$(li)攻撃力上昇 II"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "type_one",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:dreadriver\",components:{custom_data:{slot_tex1:\"kamenridercraft:unicon_repli_chemy_card\"}},Count:1b},{id:\"kamenridercraft:gotchard_legs\",Count:1b},{id:\"kamenridercraft:gotchard_torso\",Count:1b},{id:\"kamenridercraft:gotchard_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "壱式",
+			"text": "$(l:gotchard/items/replichemy_cards#unicon_repli_chemy_card)レプリユニコン$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダードレッド",
+			"text": "登場作品:$(li)仮面ライダーガッチャード (2023年TV放送)$(br2)$(l:gotchard/devices/dreadriver)ドレッドライバー$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 III$(li)跳躍力上昇 II$(li)攻撃力上昇 II"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "type_two",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:dreadriver\",components:{custom_data:{slot_tex1:\"kamenridercraft:daiohni_repli_chemy_card\"}},Count:1b},{id:\"kamenridercraft:gotchard_legs\",Count:1b},{id:\"kamenridercraft:gotchard_torso\",Count:1b},{id:\"kamenridercraft:gotchard_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "弐式",
+			"text": "$(l:gotchard/items/replichemy_cards#daiohni_repli_chemy_card)レプリダイオーニ$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダードレッド",
+			"text": "登場作品:$(li)仮面ライダーガッチャード (2023年TV放送)$(br2)$(l:gotchard/devices/dreadriver)ドレッドライバー$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 II$(li)耐性$(li)暗視$(li)跳躍力上昇$(li)攻撃力上昇 II"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "type_three",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:dreadriver\",components:{custom_data:{slot_tex1:\"kamenridercraft:dread_type_three_cards\"}},Count:1b},{id:\"kamenridercraft:gotchard_legs\",Count:1b},{id:\"kamenridercraft:gotchard_torso\",Count:1b},{id:\"kamenridercraft:gotchard_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "参式",
+			"text": "$(l:gotchard/items/replichemy_cards#unicon_repli_chemy_card)レプリユニコン$(/l)と$(l:gotchard/items/replichemy_cards#daiohni_repli_chemy_card)レプリダイオーニ$(/l)を所持した状態でスニークしながらどちらか片方を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダードレッド",
+			"text": "登場作品:$(li)仮面ライダーガッチャード (2023年TV放送)$(br2)$(l:gotchard/devices/dreadriver)ドレッドライバー$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 III$(li)耐性$(li)跳躍力上昇 II$(li)攻撃力上昇 III"
+		},
+      {
+        "type": "patchouli:entity",
+        "anchor": "type_final",
+        "entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:dreadriver\",components:{custom_data:{slot_tex1:\"kamenridercraft:gigantliner_repli_chemy_card\"}},Count:1b},{id:\"kamenridercraft:gotchard_legs\",Count:1b},{id:\"kamenridercraft:gotchard_torso\",Count:1b},{id:\"kamenridercraft:gotchard_head\",Count:1b}]}",
+        "scale": -1,
+        "offset": 0.1,
+        "name": "終式",
+        "text": "$(l:gotchard/items/replichemy_cards#gigantliner_repli_chemy_card)レプリギガントライナー$(/l)を使用することで変身可能。"
+      },
+      {
+        "type": "patchouli:text",
+        "title": "仮面ライダードレッド",
+        "text": "登場作品:$(li)仮面ライダーガッチャード ファイナルステージ (2024年上演)$(br2)$(l:gotchard/devices/dreadriver)ドレッドライバー$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)パンチ VI$(li)攻撃力上昇 IX (素手状態のみ)$(li)攻撃力上昇 VI (武器装備時)$(li)移動速度上昇 VI$(li)耐性 VI$(li)水中呼吸$(li)暗視$(li)再生能力$(li)採掘速度上昇 V$(li)満腹度回復$(li)跳躍力上昇 VI$(li)火炎耐性"
+      }
+    ]
+}

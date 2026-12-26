@@ -1,0 +1,19 @@
+{
+	"name": "深層鬼鉱石",
+	"icon": "kamenridercraft:deepslate_stone_hibiki",
+	"category": "kamenridercraft:misc/blocks",
+	"sortnum": 14,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "採掘することで鬼石を入手できます。$(br2)鉄のツルハシかそれ以上のグレードのツルハシで採掘可能。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:deepslate_stone_hibiki",
+			"title": " ",
+            "text": "ドロップ品:$(li)$(l:hibiki/items/oni_ore)赤色の鬼石$(/l) (60%)$(li)$(l:hibiki/items/oni_orehell)緑の鬼石$(/l) (40%)"
+		}
+	]
+}

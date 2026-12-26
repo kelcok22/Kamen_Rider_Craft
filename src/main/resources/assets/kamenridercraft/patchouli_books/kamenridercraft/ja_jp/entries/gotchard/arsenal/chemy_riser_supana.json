@@ -1,0 +1,17 @@
+{
+	"name": "ケミーライザー(黒鋼スパナVer.)",
+	"icon": "kamenridercraft:chemy_riser_supana",
+	"category": "kamenridercraft:gotchard/arsenal",
+	"sortnum": 5,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダーガッチャード (2023年TV放送)$(br2)黒鋼スパナの使用する道具として登場しました。$(br2)$(l:gotchard/items/blank_ride_chemy_card)ブランクカード$(/l)と$(l:gotchard/items/alchemist_rings)アルケミストリング$(/l)を装填した状態で使用すると様々なケミーカードを入手できます。以下のアルケミストリングの色に対応したカテゴリーのケミーカードが入手できます。$(li)青: ビークル$(li)緑: ジョブ$(li)赤: エンジェル$(li)紫: オカルト$(li)オレンジ: コズミック"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:gotchard/chemy_riser_supana",
+			"text": "ネザーで使用するとデイブレイク系ケミーカードを入手できます。$(br2)Cityディメンションで使用するとレジェンドライダーケミーカードを入手できます。(27%の確率で$(l:gotchard/items/ride_chemy_cards#legend_ride_chemy_card)仮面ライダーレジェンド$(/l)、2.7%の確率でそれ以外のレジェンドライダーカードを入手できます。)"
+		}
+	]
+}

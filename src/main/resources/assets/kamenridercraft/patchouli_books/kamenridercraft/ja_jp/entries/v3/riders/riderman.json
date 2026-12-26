@@ -1,0 +1,50 @@
+{
+	"name": "ライダーマン",
+	"icon": "kamenridercraft:riderman_belt_core",
+	"category": "kamenridercraft:v3/riders",
+	"sortnum": 1,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"anchor": "riderman",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:riderman_belt\",components:{custom_data:{slot_tex1:\"kamenridercraft:riderman_belt_core\"}},Count:1b},{id:\"kamenridercraft:v3legs\",Count:1b},{id:\"kamenridercraft:v3troso\",Count:1b},{id:\"kamenridercraft:v3head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": " ",
+			"text": "$(l:v3/items/riderman_belt_core)ライダーバックルコア$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "ライダーマン",
+			"text": "登場作品:$(li)仮面ライダーV3 (1973年TV放送)$(br2)$(l:v3/devices/rider_buckle#riderman_belt)ライダーバックル$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)再生能力$(li)採掘速度上昇 III$(li)攻撃力上昇 II"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "perfecter",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:riderman_belt\",components:{custom_data:{slot_tex1:\"kamenridercraft:perfecter\"}},Count:1b},{id:\"kamenridercraft:v3legs\",Count:1b},{id:\"kamenridercraft:v3troso\",Count:1b},{id:\"kamenridercraft:v3head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "パーフェクター装着",
+			"text": "$(l:x/items/perfecter)パーフェクター$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "ライダーマン",
+			"text": "登場作品:$(li)S.I.C. HERO SAGA MASKED RIDER V3 & RIDERMAN EDITION -RIDERMAN ANOTHER AFTER- (2003年小説刊行)$(br2)$(l:v3/devices/rider_buckle#riderman_belt)ライダーバックル$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 III$(li)再生能力$(li)跳躍力上昇 III$(li)攻撃力上昇 II"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "artist_color",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:riderman_belt\",components:{custom_data:{slot_tex1:\"kamenridercraft:riderman_belt_core_artist\"}},Count:1b},{id:\"kamenridercraft:v3legs\",Count:1b},{id:\"kamenridercraft:v3troso\",Count:1b},{id:\"kamenridercraft:v3head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "基本フォーム(S.I.C.アーティストシリーズ)",
+			"text": "$(l:misc/items/kuuga_amazing_mighty_artist)S.I.C.ヒーローサーガ$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "ライダーマン",
+			"text": "登場作品:$(li)S.I.C. 匠魂VOL.10 (2008年玩具収録)$(br2)$(l:v3/devices/rider_buckle#riderman_belt)ライダーバックル$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)再生能力$(li)採掘速度上昇 III$(li)攻撃力上昇 II"
+		}
+	]
+}

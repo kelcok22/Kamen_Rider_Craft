@@ -1,0 +1,17 @@
+{
+	"name": "仮面ライダーコア",
+	"icon": "kamenridercraft:ooo_logo",
+	"category": "kamenridercraft:ooo/mobs",
+	"sortnum": 13,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"entity": "kamenridercraft:core",
+			"text": "登場作品:$(li)仮面ライダー×仮面ライダー オーズ&ダブル feat.スカル MOVIE大戦CORE (2010年劇場公開)"
+		},
+		{
+			"type": "patchouli:text",
+			"text": "体力: 180$(br2)$(l:misc/blocks/boss_blocks#core_boss_block)仮面ライダーコアボスブロック$(/l)を破壊することで召喚可能。$(br2)ドロップ品$(li)3-6 $(l:ooo/items/cellmedal)セルメダル$(/l)$(li)3-6 $(l:w/items/gaiamemory)ガイアメモリ破片$(/l)$(li)1 $(l:ooo/items/core_medals#ebi_medal)エビメダル$(/l)$(li)1 $(l:ooo/items/core_medals#kani_medal)カニメダル$(/l)$(li)1 $(l:ooo/items/core_medals#sasori_medal)サソリメダル$(/l)$(li)1 $(l:w/items/dopant_memories#memory_memory)メモリメモリ$(/l)$(li)1 $(l:ooo/devices/gaia_core_typhoon#core_driver)ガイアコアタイフーン$(/l)"
+		}
+	]
+}

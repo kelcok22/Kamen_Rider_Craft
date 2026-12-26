@@ -1,0 +1,16 @@
+{
+	"name": "黒乱剣漆黒",
+	"icon": "kamenridercraft:kokuranken_shikkoku",
+	"category": "kamenridercraft:saber/arsenal",
+	"sortnum": 20,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダーアウトサイダーズ (2022年配信開始)$(br2)$(l:saber/riders/desast)仮面ライダーデザスト$(/l)の使用する武器として登場しました。"
+		},
+      {
+        "type": "patchouli:crafting",
+        "recipe": "kamenridercraft:saber/kokuranken_shikkoku"
+      }
+	]
+}

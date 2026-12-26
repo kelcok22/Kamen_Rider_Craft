@@ -1,0 +1,21 @@
+{
+	"name": "地球の記憶の泉",
+	"icon": "kamenridercraft:w_logo",
+	"category": "kamenridercraft:w/structures",
+	"sortnum": 0,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"title": "地球の記憶の泉",
+			"text": "登場作品:$(li)仮面ライダー×仮面ライダー オーズ&ダブル feat.スカル MOVIE大戦CORE (2010年劇場公開)$(br2)出現場所: 繁茂した洞窟、鍾乳洞、ディープダーク$(br2)内部に$(l:misc/blocks/boss_blocks#core_boss_block)仮面ライダーコアボスブロック$(/l)が生成されます。"
+		},
+		{
+			"type": "patchouli:image",
+			"border": true,
+			"images": [
+				"kamenridercraft:patchouli_books/kamenridercraft/images/earths_core.png"
+			],
+			"title": " "
+		}
+	]
+}

@@ -1,0 +1,16 @@
+{
+	"name": "ガンガンセイバー ライフルモード",
+	"icon": "kamenridercraft:gan_gun_saber_rifle",
+	"category": "kamenridercraft:ghost/arsenal",
+	"sortnum": 6,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダーゴースト (2015年TV放送)$(br2)$(l:ghost/riders/ghost#billy_the_kid)ビリー・ザ・キッド魂$(/l)の使用する武器として登場しました。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:ghost/gan_gun_saber_rifle"
+		}
+	]
+}

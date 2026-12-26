@@ -1,0 +1,52 @@
+{
+	"name": "コンドラーコア",
+	"icon": "kamenridercraft:condorer_core_omega",
+	"category": "kamenridercraft:amazons/items",
+	"sortnum": 2,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"anchor": "condorer_core_omega",
+			"text": "登場作品:$(li)仮面ライダーアマゾンズ シーズン1 (2016年配信開始)$(br2)$(l:amazons/devices/amazons_driver#amazons_driver_omega)アマゾンズドライバー(オメガ)$(/l)の作成に使用されます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:amazons/condorer_core_omega"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "condorer_core_alpha",
+			"title": "コンドラーコア(アルファ)",
+			"text": "登場作品:$(li)仮面ライダーアマゾンズ シーズン1 (2016年配信開始)$(br2)$(l:amazons/devices/amazons_driver#amazons_driver_alpha)アマゾンズドライバー(アルファ)$(/l)の作成に使用されます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:amazons/condorer_core_alpha"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "condorer_core_alpha_blind",
+			"title": "コンドラーコア(アルファシーズン2)",
+			"text": "登場作品:$(li)仮面ライダーアマゾンズ シーズン1 (2016年配信開始)$(br2)$(l:amazons/devices/amazons_driver#amazons_driver_alpha)アマゾンズドライバー(アルファ)$(/l)装備時に使用すると$(l:amazons/riders/amazon_alpha#blind_alpha)盲目状態$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:condorer_core_alpha_blind",
+			"title": " ",
+			"text": "サバイバルでの入手は現時点で不可能です。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "condorer_core_sigma",
+			"title": "コンドラーコア(シグマ)",
+			"text": "登場作品:$(li)仮面ライダーアマゾンズ シーズン1 (2016年配信開始)$(br2)$(l:amazons/devices/amazons_driver#amazons_driver_sigma)アマゾンズドライバー(シグマ)$(/l)の作成に使用されます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:amazons/condorer_core_sigma"
+		}
+	]
+}

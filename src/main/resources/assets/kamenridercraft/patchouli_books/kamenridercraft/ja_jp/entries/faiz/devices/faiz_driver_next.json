@@ -1,0 +1,16 @@
+{
+	"name": "ファイズドライバーNEXT",
+	"icon": "kamenridercraft:faiz_driver_next",
+	"category": "kamenridercraft:faiz/devices",
+	"sortnum": 7,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダー555 20th パラダイス・リゲインド (2024年劇場公開)$(br2)$(l:faiz/devices/armor)ファイズ装備一式$(/l)と共に装備すると$(l:faiz/riders/next_faiz)仮面ライダーネクストファイズ$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:faiz/faiz_driver_next"
+		}
+	]
+}

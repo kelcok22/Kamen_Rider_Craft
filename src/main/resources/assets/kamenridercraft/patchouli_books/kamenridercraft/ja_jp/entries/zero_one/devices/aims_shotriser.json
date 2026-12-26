@@ -1,0 +1,29 @@
+{
+	"name": "エイムズショットライザー",
+	"icon": "kamenridercraft:shotriser_vulcan",
+	"category": "kamenridercraft:zero_one/devices",
+	"sortnum": 2,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"anchor": "shotriser_vulcan",
+			"text": "登場作品:$(li)仮面ライダーゼロワン (2019年TV放送)$(br2)$(l:zero_one/devices/armor)ゼロワン装備一式$(/l)と共に装備すると$(l:zero_one/riders/vulcan)仮面ライダーバルカン$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:zero_one/shotriser_vulcan"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "shotriser_valkyrie",
+			"title": "エイムズショットライザー (バルキリー)",
+			"text": "登場作品:$(li)仮面ライダーゼロワン (2019年TV放送)$(br2)$(l:zero_one/devices/armor)ゼロワン装備一式$(/l)と共に装備すると$(l:zero_one/riders/valkyrie)仮面ライダーバルキリー$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:zero_one/shotriser_valkyrie"
+		}
+	]
+}

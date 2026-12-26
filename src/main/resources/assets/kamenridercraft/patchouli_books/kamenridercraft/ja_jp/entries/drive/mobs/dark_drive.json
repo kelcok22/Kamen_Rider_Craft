@@ -1,0 +1,17 @@
+{
+	"name": "仮面ライダーダークドライブ",
+	"icon": "kamenridercraft:drive_logo",
+	"category": "kamenridercraft:drive/mobs",
+	"sortnum": 7,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"entity": "kamenridercraft:dark_drive",
+			"text": "登場作品:$(li)劇場版 仮面ライダードライブ サプライズ・フューチャー (2015年劇場公開)$(br)体力: 130"
+		},
+		{
+			"type": "patchouli:text",
+			"text": "$(l:drive/mobs/reaper_legion)死神部隊員$(/l)を撃破した際に5％の確率で出現します。$(br2)ドロップ品$(li)4-6 $(l:drive/items/shift_alloy)シフト合金$(/l)$(li)1 $(l:drive/items/roidmude_cores#roidmude_core_108)ロイミュードコア108$(/l) (75%)$(li)3-5 $(l:drive/items/next_system_car)NEXTシステムカー$(/l) (25%)$(li)1 $(l:drive/items/shift_cars#nextshift)シフトネクスト$(/l)"
+		}
+	]
+}

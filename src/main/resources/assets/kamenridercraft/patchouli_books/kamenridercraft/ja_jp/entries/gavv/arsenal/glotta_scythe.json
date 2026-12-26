@@ -1,0 +1,17 @@
+{
+  "name": "グロッタの鎌",
+  "icon": "kamenridercraft:glotta_scythe",
+  "category": "kamenridercraft:gavv/arsenal",
+  "sortnum": 20,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "登場作品:$(li)仮面ライダーガヴ (2024年TV放送)$(br2)$(l:gavv/mobs/glotta_stomach)グロッタ・ストマック$(/l)の使用する武器として登場しました。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "kamenridercraft:gavv/glotta_scythe",
+      "text": "ドロップするmob:$(li)$(l:gavv/mobs/glotta_stomach)グロッタ・ストマック$(/l)"
+    }
+  ]
+}

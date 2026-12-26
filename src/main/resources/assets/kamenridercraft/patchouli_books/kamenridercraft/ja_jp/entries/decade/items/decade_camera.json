@@ -1,0 +1,16 @@
+{
+	"name": "ブラックバードフライ",
+	"icon": "kamenridercraft:decade_camera",
+	"category": "kamenridercraft:decade/items",
+	"sortnum": 0,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダーディケイド (2009年TV放送)$(br2)ブランクカードの作成に使用されます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:decade/decade_camera"
+		}
+	]
+}

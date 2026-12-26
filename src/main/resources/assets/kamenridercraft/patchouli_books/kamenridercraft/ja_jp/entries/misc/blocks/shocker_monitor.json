@@ -1,0 +1,16 @@
+{
+	"name": "ショッカーモニター",
+	"icon": "kamenridercraft:shocker_monitor",
+	"category": "kamenridercraft:misc/blocks",
+	"sortnum": 2,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)メガブロック BASIC STANDARD 3500 仮面ライダーショッカー基地セット (2004年玩具収録)$(br2)$(l:misc/villagers#shocker_villager)ショッカー(村人)$(/l)が職業ブロックとして使用します。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:ichigo/shocker_monitor"
+		}
+	]
+}

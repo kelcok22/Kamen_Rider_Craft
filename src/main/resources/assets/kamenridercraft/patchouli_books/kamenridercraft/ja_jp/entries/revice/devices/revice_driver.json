@@ -1,0 +1,40 @@
+{
+	"name": "リバイスドライバー",
+	"icon": "kamenridercraft:revice_driver",
+	"category": "kamenridercraft:revice/devices",
+	"sortnum": 1,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"anchor": "revice_driver",
+			"text": "登場作品:$(li)仮面ライダーリバイス (2021年TV放送)$(br2)$(l:revice/devices/armor)リバイス装備一式$(/l)と共に装備すると$(l:revice/riders/revi)仮面ライダーリバイ$(/l)に変身できます。$(br2)バイスタンプを2スタック分まで収納できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:revice/revice_driver"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "revice_driver_live",
+			"title": "リバイスドライバー(ライブ)",
+			"text": "登場作品:$(li)リバイスForward 仮面ライダーライブ&エビル&デモンズ (2023年Vシネマ発売)$(br2)$(l:revice/devices/armor)リバイス装備一式$(/l)と共に装備すると$(l:revice/riders/live#marvelous)仮面ライダーライブマーベラス$(/l)に変身できます。$(br2)バイスタンプを2スタック分まで収納できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:revice/revice_driver_live"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "revice_driver_evil",
+			"title": "リバイスドライバー(エビル)",
+			"text": "登場作品:$(li)リバイスForward 仮面ライダーライブ&エビル&デモンズ (2023年Vシネマ発売)$(br2)$(l:revice/devices/armor)リバイス装備一式$(/l)と共に装備すると$(l:revice/riders/evil#marvelous)仮面ライダーエビルマーベラス$(/l)に変身できます。$(br2)バイスタンプを2スタック分まで収納できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:revice/revice_driver_evil"
+		}
+	]
+}

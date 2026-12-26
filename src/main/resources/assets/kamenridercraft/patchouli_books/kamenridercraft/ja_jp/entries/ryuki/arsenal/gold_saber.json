@@ -1,0 +1,19 @@
+{
+	"name": "ゴルドセイバー",
+	"icon": "kamenridercraft:gold_saber",
+	"category": "kamenridercraft:ryuki/arsenal",
+	"sortnum": 29,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダー龍騎 (2002年TV放送)$(br2)$(l:ryuki/riders/odin)仮面ライダーオーディン$(/l)の使用する武器として登場しました。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:gold_saber",
+			"title": " ",
+			"text": "$(l:ryuki/arsenal/sword_vent_cards#gold_saber_vent)ソードベント(オーディン)$(/l)の使用する武器として登場しました。"
+		}
+	]
+}

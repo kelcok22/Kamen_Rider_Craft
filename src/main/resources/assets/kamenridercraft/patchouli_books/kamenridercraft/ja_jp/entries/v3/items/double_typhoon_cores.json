@@ -1,0 +1,32 @@
+{
+	"name": "ダブルタイフーンコア",
+	"icon": "kamenridercraft:double_typhoon_core",
+	"category": "kamenridercraft:v3/items",
+	"sortnum": 0,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"anchor": "double_typhoon_core",
+			"text": "登場作品:$(li)仮面ライダーV3 (1973年TV放送)$(br2)$(l:v3/devices/double_typhoon#double_typhoon)ダブルタイフーン$(/l)の作成に使用されます。$(br2)$(l:v3/devices/double_typhoon#double_typhoon)ダブルタイフーン$(/l)装備時に使用すると$(l:v3/riders/v3#v3)基本フォーム$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:double_typhoon_core",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:v3/mobs/destron_combatman)デストロン戦闘員$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "blue_double_typhoon_core",
+			"text": "登場作品:$(li)仮面ライダーSPIRITS (2001年漫画連載)$(br2)$(l:v3/devices/double_typhoon#double_typhoon)ダブルタイフーン$(/l)装備時に使用すると$(l:v3/riders/v3#blue_version)バーサーカー状態$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:blue_double_typhoon_core",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:v3/mobs/destron_combatman)デストロン戦闘員$(/l)"
+		}
+	]
+}

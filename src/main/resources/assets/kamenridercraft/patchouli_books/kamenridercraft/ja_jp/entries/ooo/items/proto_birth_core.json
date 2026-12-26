@@ -1,0 +1,16 @@
+{
+	"name": "プロトタイプ・バースコア",
+	"icon": "kamenridercraft:proto_birth_core",
+	"category": "kamenridercraft:ooo/items",
+	"sortnum": 6,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダーオーズ (2010年TV放送)$(br2)$(l:ooo/devices/birth_driver#proto_birth_driver)バースドライバー(バース・プロトタイプ)$(/l)"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:ooo/proto_birth_core"
+		}
+	]
+}

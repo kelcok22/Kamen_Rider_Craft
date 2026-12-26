@@ -1,0 +1,21 @@
+{
+	"name": "仮面ライダーメイジ(近衛兵)",
+	"icon": "kamenridercraft:magewizardriver_foot_soldiers",
+	"category": "kamenridercraft:wizard/riders",
+	"sortnum": 4,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:magewizardriver_foot_soldiers\",Count:1b},{id:\"kamenridercraft:wizard_legs\",Count:1b},{id:\"kamenridercraft:wizard_troso\",Count:1b},{id:\"kamenridercraft:wizard_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": " ",
+			"text": ""
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーメイジ",
+			"text": "登場作品:$(li)劇場版 仮面ライダーウィザード IN MAGIC LAND (2013年劇場公開)$(br2)$(l:wizard/devices/mages_belt#magewizardriver_foot_soldiers)メイジのベルト(近衛兵)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 II$(li)跳躍力上昇$(li)攻撃力上昇"
+		}
+	]
+}

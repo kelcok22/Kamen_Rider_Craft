@@ -1,0 +1,19 @@
+{
+	"name": "メタマテリアムベルト",
+	"icon": "kamenridercraft:metamateriam_belt",
+	"category": "kamenridercraft:zeztz/devices",
+	"sortnum": 7,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダーゼッツ (2025年TV放送)$(br2)$(l:zeztz/devices/armor)ゼッツ装備一式$(/l)と共に装備すると$(l:zeztz/riders/metamateriam)メタマテリアム$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:metamateriam_belt",
+			"title": " ",
+			"text": "サバイバルでの入手は現時点で不可能です。"
+		}
+	]
+}

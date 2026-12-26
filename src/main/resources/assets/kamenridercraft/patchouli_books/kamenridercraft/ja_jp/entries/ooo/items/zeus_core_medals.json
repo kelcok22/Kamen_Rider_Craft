@@ -1,0 +1,279 @@
+{
+	"name": "コアメダル(ゼウス製)",
+	"icon": "kamenridercraft:zeus_taka_medal",
+	"category": "kamenridercraft:ooo/items",
+	"sortnum": 4,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"anchor": "zeus_taka_medal",
+			"text": "登場作品:$(li)KAMEN RIDER: memory of heroez (2020年発売)$(br2)$(l:ooo/devices/ooo_driver#ooodriver)オーズドライバー(オーズ)$(/l)装備時に使用すると$(l:ooo/riders/ooo#tatoba)タカ$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:zeus_taka_medal",
+			"text": "サバイバルでの入手は現時点で不可能です。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "zeus_kujaku_medal",
+			"title": "クジャクメダル(ゼウス製)",
+			"text": "登場作品:$(li)KAMEN RIDER: memory of heroez (2020年発売)$(br2)$(l:ooo/devices/ooo_driver#ooodriver)オーズドライバー(オーズ)$(/l)装備時に使用すると$(l:ooo/riders/ooo#tajadol)クジャク$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:zeus_kujaku_medal",
+			"title": " ",
+			"text": "サバイバルでの入手は現時点で不可能です。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "zeus_condor_medal",
+			"title": "コンドルメダル(ゼウス製)",
+			"text": "登場作品:$(li)KAMEN RIDER: memory of heroez (2020年発売)$(br2)$(l:ooo/devices/ooo_driver#ooodriver)オーズドライバー(オーズ)$(/l)装備時に使用すると$(l:ooo/riders/ooo#tajadol)コンドル$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:zeus_condor_medal",
+			"title": " ",
+			"text": "サバイバルでの入手は現時点で不可能です。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "zeus_lion_medal",
+			"title": "ライオンメダル(ゼウス製)",
+			"text": "登場作品:$(li)KAMEN RIDER: memory of heroez (2020年発売)$(br2)$(l:ooo/devices/ooo_driver#ooodriver)オーズドライバー(オーズ)$(/l)装備時に使用すると$(l:ooo/riders/ooo#latorartar)ライオン$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:zeus_lion_medal",
+			"title": " ",
+			"text": "サバイバルでの入手は現時点で不可能です。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "zeus_tora_medal",
+			"title": "トラメダル(ゼウス製)",
+			"text": "登場作品:$(li)KAMEN RIDER: memory of heroez (2020年発売)$(br2)$(l:ooo/devices/ooo_driver#ooodriver)オーズドライバー(オーズ)$(/l)装備時に使用すると$(l:ooo/riders/ooo#tatoba)トラ$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:zeus_tora_medal",
+			"title": " ",
+			"text": "サバイバルでの入手は現時点で不可能です。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "zeus_cheetah_medal",
+			"title": "チーターメダル(ゼウス製)",
+			"text": "登場作品:$(li)KAMEN RIDER: memory of heroez (2020年発売)$(br2)$(l:ooo/devices/ooo_driver#ooodriver)オーズドライバー(オーズ)$(/l)装備時に使用すると$(l:ooo/riders/ooo#latorartar)チーター$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:zeus_cheetah_medal",
+			"title": " ",
+			"text": "サバイバルでの入手は現時点で不可能です。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "zeus_kuwagata_medal",
+			"title": "クワガタメダル(ゼウス製)",
+			"text": "登場作品:$(li)KAMEN RIDER: memory of heroez (2020年発売)$(br2)$(l:ooo/devices/ooo_driver#ooodriver)オーズドライバー(オーズ)$(/l)装備時に使用すると$(l:ooo/riders/ooo#gatakiriba)クワガタ$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:zeus_kuwagata_medal",
+			"title": " ",
+			"text": "サバイバルでの入手は現時点で不可能です。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "zeus_kamakiri_medal",
+			"title": "カマキリメダル(ゼウス製)",
+			"text": "登場作品:$(li)KAMEN RIDER: memory of heroez (2020年発売)$(br2)$(l:ooo/devices/ooo_driver#ooodriver)オーズドライバー(オーズ)$(/l)装備時に使用すると$(l:ooo/riders/ooo#gatakiriba)カマキリ$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:zeus_kamakiri_medal",
+			"title": " ",
+			"text": "サバイバルでの入手は現時点で不可能です。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "zeus_batta_medal",
+			"title": "バッタメダル(ゼウス製)",
+			"text": "登場作品:$(li)KAMEN RIDER: memory of heroez (2020年発売)$(br2)$(l:ooo/devices/ooo_driver#ooodriver)オーズドライバー(オーズ)$(/l)装備時に使用すると$(l:ooo/riders/ooo#tatoba)バッタ$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:zeus_batta_medal",
+			"title": " ",
+			"text": "サバイバルでの入手は現時点で不可能です。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "zeus_sai_medal",
+			"title": "サイメダル(ゼウス製)",
+			"text": "登場作品:$(li)KAMEN RIDER: memory of heroez (2020年発売)$(br2)$(l:ooo/devices/ooo_driver#ooodriver)オーズドライバー(オーズ)$(/l)装備時に使用すると$(l:ooo/riders/ooo#sagohzo)サイ$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:zeus_sai_medal",
+			"title": " ",
+			"text": "サバイバルでの入手は現時点で不可能です。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "zeus_gorilla_medal",
+			"title": "ゴリラメダル(ゼウス製)",
+			"text": "登場作品:$(li)KAMEN RIDER: memory of heroez (2020年発売)$(br2)$(l:ooo/devices/ooo_driver#ooodriver)オーズドライバー(オーズ)$(/l)装備時に使用すると$(l:ooo/riders/ooo#sagohzo)ゴリラ$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:zeus_gorilla_medal",
+			"title": " ",
+			"text": "サバイバルでの入手は現時点で不可能です。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "zeus_zou_medal",
+			"title": "ゾウメダル(ゼウス製)",
+			"text": "登場作品:$(li)KAMEN RIDER: memory of heroez (2020年発売)$(br2)$(l:ooo/devices/ooo_driver#ooodriver)オーズドライバー(オーズ)$(/l)装備時に使用すると$(l:ooo/riders/ooo#sagohzo)ゾウ$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:zeus_zou_medal",
+			"title": " ",
+			"text": "サバイバルでの入手は現時点で不可能です。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "zeus_shachi_medal",
+			"title": "シャチメダル(ゼウス製)",
+			"text": "登場作品:$(li)KAMEN RIDER: memory of heroez (2020年発売)$(br2)$(l:ooo/devices/ooo_driver#ooodriver)オーズドライバー(オーズ)$(/l)装備時に使用すると$(l:ooo/riders/ooo#shauta)シャチ$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:zeus_shachi_medal",
+			"title": " ",
+			"text": "サバイバルでの入手は現時点で不可能です。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "zeus_unagi_medal",
+			"title": "ウナギメダル(ゼウス製)",
+			"text": "登場作品:$(li)KAMEN RIDER: memory of heroez (2020年発売)$(br2)$(l:ooo/devices/ooo_driver#ooodriver)オーズドライバー(オーズ)$(/l)装備時に使用すると$(l:ooo/riders/ooo#shauta)ウナギ$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:zeus_unagi_medal",
+			"title": " ",
+			"text": "サバイバルでの入手は現時点で不可能です。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "zeus_tako_medal",
+			"title": "タコメダル(ゼウス製)",
+			"text": "登場作品:$(li)KAMEN RIDER: memory of heroez (2020年発売)$(br2)$(l:ooo/devices/ooo_driver#ooodriver)オーズドライバー(オーズ)$(/l)装備時に使用すると$(l:ooo/riders/ooo#shauta)タコ$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:zeus_tako_medal",
+			"title": " ",
+			"text": "サバイバルでの入手は現時点で不可能です。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "zeus_ptera_medal",
+			"title": "プテラメダル(ゼウス製)",
+			"text": "登場作品:$(li)KAMEN RIDER: memory of heroez (2020年発売)$(br2)$(l:ooo/devices/ooo_driver#ooodriver)オーズドライバー(オーズ)$(/l)装備時に使用すると$(l:ooo/riders/ooo#putotyra)プテラ$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:zeus_ptera_medal",
+			"title": " ",
+			"text": "サバイバルでの入手は現時点で不可能です。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "zeus_tricera_medal",
+			"title": "トリケラメダル(ゼウス製)",
+			"text": "登場作品:$(li)KAMEN RIDER: memory of heroez (2020年発売)$(br2)$(l:ooo/devices/ooo_driver#ooodriver)オーズドライバー(オーズ)$(/l)装備時に使用すると$(l:ooo/riders/ooo#putotyra)トリケラ$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:zeus_tricera_medal",
+			"title": " ",
+			"text": "サバイバルでの入手は現時点で不可能です。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "zeus_tyranno_medal",
+			"title": "ティラノメダル(ゼウス製)",
+			"text": "登場作品:$(li)KAMEN RIDER: memory of heroez (2020年発売)$(br2)$(l:ooo/devices/ooo_driver#ooodriver)オーズドライバー(オーズ)$(/l)装備時に使用すると$(l:ooo/riders/ooo#putotyra)ティラノ$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:zeus_tyranno_medal",
+			"title": " ",
+			"text": "サバイバルでの入手は現時点で不可能です。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "zeus_mukade_medal",
+			"title": "ムカデメダル(ゼウス製)",
+			"text": "登場作品:$(li)KAMEN RIDER: memory of heroez (2020年発売)$(br2)$(l:ooo/devices/ooo_driver#ooodriver)オーズドライバー(オーズ)$(/l)装備時に使用すると$(l:ooo/riders/ooo#mukachiri)ムカデ$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:zeus_mukade_medal",
+			"title": " ",
+			"text": "サバイバルでの入手は現時点で不可能です。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "zeus_hachi_medal",
+			"title": "ハチメダル(ゼウス製)",
+			"text": "登場作品:$(li)KAMEN RIDER: memory of heroez (2020年発売)$(br2)$(l:ooo/devices/ooo_driver#ooodriver)オーズドライバー(オーズ)$(/l)装備時に使用すると$(l:ooo/riders/ooo#mukachiri)ハチ$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:zeus_hachi_medal",
+			"title": " ",
+			"text": "サバイバルでの入手は現時点で不可能です。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "zeus_ari_medal",
+			"title": "アリメダル(ゼウス製)",
+			"text": "登場作品:$(li)KAMEN RIDER: memory of heroez (2020年発売)$(br2)$(l:ooo/devices/ooo_driver#ooodriver)オーズドライバー(オーズ)$(/l)装備時に使用すると$(l:ooo/riders/ooo#mukachiri)アリ$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:zeus_ari_medal",
+			"title": " ",
+			"text": "サバイバルでの入手は現時点で不可能です。"
+		}
+	]
+}

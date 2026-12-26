@@ -1,0 +1,21 @@
+{
+	"name": "アーマードライダー鎧武ナツミカンアームズ",
+	"icon": "kamenridercraft:sengoku_driver_gaim_natsumikan",
+	"category": "kamenridercraft:gaim/riders",
+	"sortnum": 19,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:sengoku_driver_gaim_natsumikan\",components:{custom_data:{slot_tex1:\"kamenridercraft:natsumikan_lockseed\",slot_tex2:\"kamenridercraft:basic_gaim_core\"}},Count:1b},{id:\"kamenridercraft:gaimlegs\",Count:1b},{id:\"kamenridercraft:gaimtroso\",Count:1b},{id:\"kamenridercraft:gaimhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ナツミカンアームズ",
+			"text": "$(l:gaim/items/lockseeds#natsumikan_lockseed)ナツミカンロックシード$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "アーマードライダー鎧武",
+			"text": "登場作品:$(li)S.I.C. HERO SAGA MASKED RIDER DECADE EDITION -オーズの世界- (2015年小説刊行)$(br2)$(l:gaim/devices/sengoku_driver#sengoku_driver_gaim_natsumikan)戦極ドライバー(鎧武ナツミカン)$(/l)を装備することで変身可能。$(br2)このフォームはすべての戦極ドライバー使用者が変身できます。$(br2)ステータス効果:$(li)移動速度上昇$(li)採掘速度上昇$(li)満腹度回復"
+		}
+	]
+}

@@ -1,0 +1,95 @@
+{
+	"name": "Gバックル",
+	"icon": "kamenridercraft:g3_belt",
+	"category": "kamenridercraft:agito/devices",
+	"sortnum": 4,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"anchor": "g3_belt",
+			"text": "登場作品:$(li)仮面ライダーアギト (2001年TV放送)$(br2)$(l:agito/devices/armor)アギト装備一式$(/l)と共に装備すると$(l:agito/riders/g3)仮面ライダーG3$(/l)に変身できます。$(br2)金床で$(l:agito/items/g3core)ブランクGシステムチップ$(/l)を使用することで修理をすることが可能です。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:agito/g3_belt"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "g3_x_belt",
+			"title": "Gバックル(G3-X)",
+			"text": "登場作品:$(li)仮面ライダーアギト (2001年TV放送)$(br2)$(l:agito/devices/armor)アギト装備一式$(/l)と共に装備すると$(l:agito/riders/g3-x)仮面ライダーG3-X$(/l)に変身できます。$(br2)金床で$(l:agito/items/g3core)ブランクGシステムチップ$(/l)を使用することで修理をすることが可能です。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:agito/g3_x_belt"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "g3_mild_belt",
+			"title": "Gバックル(G3マイルド)",
+			"text": "登場作品:$(li)仮面ライダーアギトスペシャル 新たなる変身 (2001年TV放送)$(br2)$(l:agito/devices/armor)アギト装備一式$(/l)と共に装備すると$(l:agito/riders/g3_mild)仮面ライダーG3マイルド$(/l)に変身できます。$(br2)金床で$(l:agito/items/g3core)ブランクGシステムチップ$(/l)を使用することで修理をすることが可能です。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:agito/g3_mild_belt"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "g4_belt",
+			"title": "Gバックル(G4)",
+			"text": "登場作品:$(li)劇場版 仮面ライダーアギト PROJECT G4 (2001年劇場公開)$(br2)$(l:agito/devices/armor)アギト装備一式$(/l)と共に装備すると$(l:agito/riders/g4)仮面ライダーG4$(/l)に変身できます。$(br2)金床で$(l:agito/items/g3core)ブランクGシステムチップ$(/l)を使用することで修理をすることが可能です。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:agito/g4_belt"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "g4_x_belt",
+			"title": "Gバックル(G4-X)",
+			"text": "登場作品:$(li)S.I.C. HERO SAGA MASKED RIDER AGITΩ EDITION -PROJECT G1- (2007年小説刊行)$(br2)$(l:agito/devices/armor)アギト装備一式$(/l)と共に装備すると$(l:agito/riders/g4-x)仮面ライダーG4-X$(/l)に変身できます。$(br2)金床で$(l:agito/items/g3core)ブランクGシステムチップ$(/l)を使用することで修理をすることが可能です。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:agito/g4_x_belt"
+		},
+      {
+        "type": "patchouli:text",
+        "anchor": "g6_belt",
+        "title": "Gバックル(G6)",
+        "text": "登場作品:$(li)アギトー超能力戦争ー (2026年劇場公開)$(br2)$(l:agito/devices/armor)アギト装備一式$(/l)と共に装備すると$(l:agito/riders/g6)仮面ライダーG6$(/l)に変身できます。$(br2)金床で$(l:agito/items/g3core)ブランクGシステムチップ$(/l)を使用することで修理をすることが可能です。"
+      },
+      {
+        "type": "patchouli:crafting",
+        "title": " ",
+        "recipe": "kamenridercraft:agito/g6_belt"
+      },
+		{
+			"type": "patchouli:text",
+			"anchor": "g7_belt",
+			"title": "Gバックル Mark 7",
+			"text": "登場作品:$(li)アギトー超能力戦争ー (2026年劇場公開)$(br2)$(l:agito/devices/armor)アギト装備一式$(/l)と共に装備すると$(l:agito/riders/g7)仮面ライダーG7$(/l)に変身できます。$(br2)金床で$(l:agito/items/g3core)ブランクGシステムチップ$(/l)を使用することで修理をすることが可能です。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:agito/g7_belt"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "g1_belt",
+			"title": "Gバックル(G1)",
+			"text": "登場作品:$(li)S.I.C. HERO SAGA MASKED RIDER AGITΩ EDITION -PROJECT G1- (2007年小説刊行)$(br2)$(l:agito/devices/armor)アギト装備一式$(/l)と共に装備すると$(l:agito/riders/g1)仮面ライダーG1$(/l)$(br2)金床で$(l:agito/items/g3core)ブランクGシステムチップ$(/l)を使用することで修理をすることが可能です。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:agito/g1_belt"
+		}
+	]
+}

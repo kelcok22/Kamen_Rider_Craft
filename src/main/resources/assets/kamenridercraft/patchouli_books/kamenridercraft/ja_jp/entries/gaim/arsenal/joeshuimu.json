@@ -1,0 +1,19 @@
+{
+	"name": "ジョエシュイム",
+	"icon": "kamenridercraft:joeshuimu",
+	"category": "kamenridercraft:gaim/arsenal",
+	"sortnum": 11,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダー鎧武 (2013年TV放送)$(br2)$(l:gaim/mobs/rosyuo)ロシュオ$(/l)の使用する武器として登場しました。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:joeshuimu",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:gaim/mobs/rosyuo)ロシュオ$(/l)"
+		}
+	]
+}

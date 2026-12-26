@@ -1,0 +1,21 @@
+{
+	"name": "ニェルブ・ストマック",
+	"icon": "kamenridercraft:nyelv_mimic_key",
+	"category": "kamenridercraft:gavv/riders",
+	"sortnum": 8,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:nyelv_mimicdeviser\",Count:1b},{id:\"kamenridercraft:gavv_legs\",Count:1b},{id:\"kamenridercraft:gavv_troso\",Count:1b},{id:\"kamenridercraft:gavv_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": " ",
+			"text": ""
+		},
+		{
+			"type": "patchouli:text",
+			"title": "ニェルブ・ストマック",
+			"text": "登場作品:$(li)仮面ライダーガヴ (2024年TV放送)$(br2)$(l:gavv/devices/mimicdeviser#nyelv_mimicdeviser)ミミックデバイザー(ニェルブ)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)ライダー毒手! II$(li)耐性 III$(li)跳躍力上昇 II"
+		}
+	]
+}

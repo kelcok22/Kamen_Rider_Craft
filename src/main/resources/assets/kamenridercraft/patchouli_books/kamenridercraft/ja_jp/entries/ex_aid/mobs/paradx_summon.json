@@ -1,0 +1,17 @@
+{
+	"name": "パラドクス召喚",
+	"icon": "kamenridercraft:ex_aid_logo",
+	"category": "kamenridercraft:ex_aid/mobs",
+	"sortnum": 8,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"entity": "kamenridercraft:paradx_summon",
+			"text": "登場作品:$(li)仮面ライダーエグゼイド (2016年TV放送)$(br)体力: 20"
+		},
+		{
+			"type": "patchouli:text",
+			"text": "$(l:ex_aid/items/rider_gashats#mighty_brothers_xx_gashat)マイティブラザーズXXガシャット$(/l)または$(l:ex_aid/items/rider_gashats#knock_out_fighter_2_gashat)ノックアウトファイター2ガシャット$(/l)を使用し変身することで召喚可能。$(br2)他のガシャットを使用すると消滅します。$(br2)プレイヤーについていき、戦闘をサポートしてくれます。"
+		}
+	]
+}

@@ -1,0 +1,19 @@
+{
+	"name": "煙叡剣狼煙",
+	"icon": "kamenridercraft:eneiken_noroshi",
+	"category": "kamenridercraft:saber/arsenal",
+	"sortnum": 13,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダーセイバー (2020年TV放送)$(br2)$(l:saber/riders/sabela)仮面ライダーサーベラ$(/l)の使用する武器として登場しました。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:eneiken_noroshi",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:saber/mobs/sabela)仮面ライダーサーベラ$(/l)"
+		}
+	]
+}

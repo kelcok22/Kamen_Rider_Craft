@@ -1,0 +1,22 @@
+{
+	"name": "GOD SPEED LOVE",
+	"icon": "kamenridercraft:kabuto_logo",
+	"category": "kamenridercraft:kabuto/structures",
+	"sortnum": 0,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"title": "GOD SPEED LOVE",
+			"text": "登場作品:$(li)劇場版 仮面ライダーカブト GOD SPEED LOVE (2006年劇場公開)$(br2)出現場所: ネザー$(br2)内部に$(l:kabuto/mobs/zectrooper)ゼクトルーパー$(/l)、$(l:kabuto/mobs/shadow_trooper)ゼクトルーパー(シャドウ隊員)$(/l)、$(l:kabuto/mobs/neotrooper)ネオトルーパー$(/l)の出現する試練のスポナーが生成されます。$(br2)試練のスポナーからのドロップ品:$(li)1 $(l:kabuto/items/zecters#lady_zecter)レディーゼクター$(/l) (28.6%)$(li)1 $(l:misc/blocks/decor_blocks#blue_rose)青い薔薇$(/l) (28.6%)"
+		},
+		{
+			"type": "patchouli:image",
+			"border": true,
+			"images": [
+				"kamenridercraft:patchouli_books/kamenridercraft/images/god_speed_love.png"
+			],
+			"title": " ",
+			"text": "$(li)1 $(l:kabuto/devices/zect_buckle#chophopper_rider_belt)ZECTバックル(チョップホッパー)$(/l) (28.6%)$(li)1 $(l:misc/items/music_discs#next_level_music_disc)『NEXT LEVEL』レコード$(/l) (14.3%)"
+		}
+	]
+}

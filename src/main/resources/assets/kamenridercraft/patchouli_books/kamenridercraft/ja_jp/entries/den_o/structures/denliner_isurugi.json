@@ -1,0 +1,22 @@
+{
+	"name": "デンライナーイルスギ",
+	"icon": "kamenridercraft:den_o_logo",
+	"category": "kamenridercraft:den_o/structures",
+	"sortnum": 1,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"title": "デンライナーイルスギ",
+			"text": "登場作品:$(li)仮面ライダー電王 (2007年TV放送)$(br2)時の砂漠の様々な場所に出現します。$(br2)内部に$(l:den_o/mobs/urataros)ウラタロス$(/l)がスポーンする可能性があります。$(br2)チェストからの入手アイテム:$(li)1 $(l:den_o/items/rider_tickets#rider_ticket_rod)ライダーチケット ウラタロス$(/l)$(li)4-6 $(l:den_o/items/imagin_sand)イマジン砂$(/l) (15%)$(li)3-7 $(l:den_o/items/rider_tickets#rider_ticket)ブランクチケット$(/l) (50%)"
+		},
+		{
+			"type": "patchouli:image",
+			"border": true,
+			"images": [
+				"kamenridercraft:patchouli_books/kamenridercraft/images/denliner_isurugi.png"
+			],
+			"title": " ",
+			"text": "$(li)1 $(l:den_o/items/rider_tickets#rider_ticket_rod)ライダーチケット ウラタロス$(/l) (30%)$(li)1 $(l:den_o/items/rider_tickets#rider_ticket_pudding)ライダーチケット プリン$(/l) (5%)"
+		}
+	]
+}

@@ -1,0 +1,17 @@
+{
+	"name": "恐竜グリード",
+	"icon": "kamenridercraft:ooo_logo",
+	"category": "kamenridercraft:ooo/mobs",
+	"sortnum": 10,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"entity": "kamenridercraft:kyoryu_greeed_mob",
+			"text": "登場作品:$(li)仮面ライダーオーズ (2010年TV放送)$(br)体力: 100"
+		},
+		{
+			"type": "patchouli:text",
+			"text": "エンド内で$(l:ooo/mobs/yummy_mob)屑ヤミー$(/l)を撃破した際に10%の確率で出現します。$(br2)特殊行動:$(li)飛行することができます。$(br2)ドロップ品$(li)3-6 $(l:ooo/items/cellmedal)セルメダル$(/l)$(li)1 $(l:ooo/items/cellmedal)セルメダル$(/l) (90%)$(li)1 $(l:ooo/devices/greeed_belt#greeed_blet_kyoryu)グリードベルト(恐竜グリード)$(/l) (10%)$(li)1 $(l:ooo/items/core_medals#ptera_medal)プテラメダル$(/l) (33.3%)$(li)1 $(l:ooo/items/core_medals#tricera_medal)トリケラメダル$(/l) (33.3%)$(li)1 $(l:ooo/items/core_medals#tyranno_medal)ティラノメダル$(/l) (33.3%)"
+		}
+	]
+}

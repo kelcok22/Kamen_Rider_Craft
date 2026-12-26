@@ -1,0 +1,19 @@
+{
+	"name": "クリアベント(ベルデ)",
+	"icon": "kamenridercraft:clear_vent",
+	"category": "kamenridercraft:ryuki/arsenal",
+	"sortnum": 62,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダー龍騎スペシャル 13RIDERS (2002年TV放送)$(br2)$(l:ryuki/riders/verde)仮面ライダーベルデ$(/l)に変身し、$(l:ryuki/arsenal/bio_visor)バイオバイザー$(/l)を所持した状態で使用することで自身に透明化 IIIを10秒間付与します。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:clear_vent",
+			"title": " ",
+			"text": "ドロップするmob$(li)$(l:ryuki/mobs/mirror_rider#verde)仮面ライダーベルデ$(/l)"
+		}
+	]
+}

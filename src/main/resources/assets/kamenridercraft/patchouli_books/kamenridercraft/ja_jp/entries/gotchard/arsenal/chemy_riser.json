@@ -1,0 +1,17 @@
+{
+	"name": "ケミーライザー",
+	"icon": "kamenridercraft:chemy_riser",
+	"category": "kamenridercraft:gotchard/arsenal",
+	"sortnum": 4,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダーガッチャード (2023年TV放送)$(br2)錬金アカデミーに所属する錬金術師の使用する武器として登場しました。$(br2)$(l:gotchard/items/blank_ride_chemy_card)ブランクカード$(/l)と$(l:gotchard/items/alchemist_rings)アルケミストリング$(/l)を装填した状態で使用すると様々なケミーカードを入手できます。以下のアルケミストリングの色に対応したカテゴリーのケミーカードが入手できます。$(li)青: インセクト$(li)緑: プラント$(li)赤: アニマル$(li)紫: アーティファクト$(li)オレンジ: ファンタスティック"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:gotchard/chemy_riser",
+			"text": "ネザーで使用するとデイブレイク系ケミーカードを入手できます。$(br2)Cityディメンションで使用するとレジェンドライダーケミーカードを入手できます。(27%の確率で$(l:gotchard/items/ride_chemy_cards#legend_ride_chemy_card)仮面ライダーレジェンド$(/l)、2.7%の確率でそれ以外のレジェンドライダーカードを入手できます。)"
+		}
+	]
+}

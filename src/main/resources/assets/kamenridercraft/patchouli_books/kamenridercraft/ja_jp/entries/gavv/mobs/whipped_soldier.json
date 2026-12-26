@@ -1,0 +1,17 @@
+{
+	"name": "ホイップ兵",
+	"icon": "kamenridercraft:gavv_logo",
+	"category": "kamenridercraft:gavv/mobs",
+	"sortnum": 8,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"entity": "kamenridercraft:whipped_soldier",
+			"text": "登場作品:$(li)仮面ライダーガヴ (2024年TV放送)$(br)体力: 45"
+		},
+		{
+			"type": "patchouli:text",
+			"text": "$(l:gavv/arsenal/gavvwhipir)ガヴホイッピア$(/l)を使用することで召喚可能。$(br2)$(l:gavv/items/gochizo#zakuzakuchips_gochizo)ザクザクチップスゴチゾウ$(/l)を使用することでザクザクチップスラッシャーを装備させられます。$(br2)$(l:gavv/items/gochizo#chocodan_gochizo)チョコダンゴチゾウ$(/l)を使用することでチョコダンガンを装備させられます。"
+		}
+	]
+}

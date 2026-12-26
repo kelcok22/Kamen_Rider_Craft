@@ -1,0 +1,7 @@
+{
+	"parent": "kamenridercraft:kuuga/main",
+    "name": "武器と道具",
+    "description": "仮面ライダークウガに関連するすべての武器と道具の一覧です。また、このカテゴリ内の武器や道具は$(l:kuuga/items/kuuga_growing)クウガグローイングアマダム$(/l)を使い金床で修理することが可能です。",
+    "icon": "kamenridercraft:dragon_rod",
+    "sortnum": 3
+}

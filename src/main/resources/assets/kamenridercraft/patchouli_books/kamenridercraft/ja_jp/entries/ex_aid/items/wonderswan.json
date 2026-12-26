@@ -1,0 +1,19 @@
+{
+	"name": "ワンダースワン",
+	"icon": "kamenridercraft:wonderswan",
+	"category": "kamenridercraft:ex_aid/items",
+	"sortnum": 5,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "所持していると、バグスターウイルスに感染していてもバグスターが出現しなくなります。"
+		},
+      {
+        "type": "patchouli:spotlight",
+        "link_recipe": true,
+        "item": "kamenridercraft:wonderswan",
+        "title": " ",
+        "text": "$(l:misc/city/centers#seito_u_hospital)聖都大学附属病院$(/l)内部にて入手可能。"
+      }
+	]
+}

@@ -1,0 +1,19 @@
+{
+	"name": "ワンダーストーリー",
+	"icon": "kamenridercraft:wonder_story",
+	"category": "kamenridercraft:saber/items",
+	"sortnum": 9,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダーセイバー (2020年TV放送)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:wonder_story",
+			"title": " ",
+			"text": "$(l:misc/city/suburban_area#fantastic_bookstore_kamiyama)ファンタジック本屋かみやま$(/l)内部にて入手可能。"
+		}
+	]
+}

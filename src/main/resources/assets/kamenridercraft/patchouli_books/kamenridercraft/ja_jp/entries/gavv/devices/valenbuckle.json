@@ -1,0 +1,19 @@
+{
+	"name": "ヴァレンバックル",
+	"icon": "kamenridercraft:valenbuckle",
+	"category": "kamenridercraft:gavv/devices",
+	"sortnum": 2,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダーガヴ (2024年TV放送)$(br2)$(l:gavv/devices/armor)ガヴ装備一式$(/l)と共に装備すると$(l:gavv/riders/valen)仮面ライダーヴァレン$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:valenbuckle",
+			"title": " ",
+			"text": "足に何も装備していない状態で$(l:gavv/arsenal/valenbuster)ヴァレンバスター$(/l)を撃つことで入手可能。"
+		}
+	]
+}

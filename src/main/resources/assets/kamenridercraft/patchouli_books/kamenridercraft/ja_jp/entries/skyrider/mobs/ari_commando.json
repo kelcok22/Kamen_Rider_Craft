@@ -1,0 +1,17 @@
+{
+	"name": "アリコマンド",
+	"icon": "kamenridercraft:skyrider_logo",
+	"category": "kamenridercraft:skyrider/mobs",
+	"sortnum": 0,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"entity": "kamenridercraft:ari_commando",
+			"text": "登場作品:$(li)仮面ライダー(新) (1979年TV放送)$(br)体力: 30"
+		},
+		{
+			"type": "patchouli:text",
+			"text": "出現場所: 吹きさらしの丘、雪原、砂漠、森林、雪の斜面、暗い森、マツの原生林、吹きさらしの森、荒野、侵食された荒野、森のある荒野$(br2)ドロップ品$(li)2-4 $(l:misc/items/rider_circuit)ライダーサーキット$(/l)$(li)1 $(l:misc/items/rider_circuit)ライダーサーキット$(/l) (50%)$(li)1 $(l:skyrider/items/tornado_cores)トルネードコア$(/l) (50%)"
+		}
+	]
+}

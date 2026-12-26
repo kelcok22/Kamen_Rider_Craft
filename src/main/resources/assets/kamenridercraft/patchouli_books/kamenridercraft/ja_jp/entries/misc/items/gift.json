@@ -1,0 +1,27 @@
+{
+	"name": "プレゼント",
+	"icon": "kamenridercraft:gift",
+	"category": "kamenridercraft:misc/items",
+	"sortnum": 13,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "開けるとクリスマス関連のアイテムをランダムに入手できます。$(br2)ドロップするmob:$(li)$(l:ichigo/mobs/shocker_combatman)ショッカー戦闘員$(/l) (12月22日～12月28日のみドロップ)$(br2)「メリークリスマス」効果を受けているとき、4分20秒ごとに入手できます。$(br2)ドロップ品:$(li)石炭 (13%)$(li)ケーキ (4.3%)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:gift",
+			"title": " ",
+			"text": "$(li)$(l:fourze/items/astroswitches#rocket_switch_christmas_ver)No.1 ロケットスイッチクリアーバージョン$(/l) (4.3%)$(li)$(l:wizard/arsenal/wizard_rings#merry_christmas_ring)メリークリスマスウィザードリング$(/l) (4.3%)$(li)$(l:gaim/items/lockseeds#christmas_lockseed)クリスマスロックシード$(/l) (4.3%)$(li)$(l:drive/items/shift_cars#holy_christmas)シフトホーリークリスマス$(/l) (4.3%)$(li)$(l:ghost/items/ghost_eyecons#santa_ghost_eyecon)サンタゴースト眼魂$(/l) (4.3%)$(li)$(l:ex_aid/arsenal/energy_items#christmas_energy_item)クリスマスエナジーアイテム$(/l) (4.3%)$(li)$(l:build/items/fullbottles#santa_claus_full_bottle)サンタクロースフルボトル$(/l) (4.3%)$(li)$(l:build/items/fullbottles#cake_full_bottle)ケーキフルボトル$(/l) (4.3%)"
+		},
+      {
+        "type": "patchouli:text",
+        "text": "$(li)$(l:zi_o/items/ridewatches#christmas_ridewatch)ジオウライドウォッチ(クリスマスVer.)$(/l) (4.3%)$(li)$(l:misc/items/music_discs#p_a_r_t_y_universe_festival_music_disc)『P. A. R. T. Y. ~ユニバースフェスティバル~』レコード$(/l) (4.3%)$(li)$(l:zero_one/items/progrisekeys#merry_hopper_progrisekey)クリスマスライジングホッパープログライズキー$(/l) (4.3%)$(li)$(l:saber/items/wonder_ride_books#happy_brave_dragon_wonder_ride_book)ハッピーブレイブドラゴン$(/l) (4.3%)$(li)$(l:revice/items/vistamps#rex_vistamp_christmas)レックスバイスタンプ(クリスマス)$(/l) (4.3%)$(li)$(l:geats/items/raise_buckles#christmas_buckle)クリスマスバックル$(/l) (4.3%)$(li)$(l:gotchard/items/ride_chemy_cards#santaclaus_ride_chemy_card)サンタクロースライドケミーカード$(/l) (4.3%)$(li)$(l:gotchard/items/ride_chemy_cards#tonakailiner_ride_chemy_card)トナカイライナーライドケミーカード$(/l) (4.3%)"
+      },
+		{
+			"type": "patchouli:text",
+			"text": "$(li)$(l:gavv/items/gochizo#poppingummy_gochizo_charadeco)ポッピングミゴチゾウ(キャラデコVer.)$(/l) (4.3%)$(li)$(l:gavv/items/gochizo#merrychristmas_gochizo)メリクリゴチゾウ$(/l) (4.3%)$(li)$(l:zeztz/items/capsems#charadeco_capsem)ゼッツカプセム(キャラデコVer.)$(/l) (4.3%)"
+		}
+	]
+}

@@ -1,0 +1,21 @@
+{
+	"name": "仮面ライダーダークウィザード",
+	"icon": "kamenridercraft:dark_wizardriver",
+	"category": "kamenridercraft:wizard/riders",
+	"sortnum": 7,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:dark_wizardriver\",Count:1b},{id:\"kamenridercraft:wizard_legs\",Count:1b},{id:\"kamenridercraft:wizard_troso\",Count:1b},{id:\"kamenridercraft:wizard_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": " ",
+			"text": ""
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーダークウィザード",
+			"text": "登場作品:$(li)仮面ライダーウィザード ファイナルステージ＆番組キャストトークショー (2013年上演)$(br2)$(l:wizard/devices/wizardriver#dark_wizardriver)ウィザードライバー(ダークウィザード)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇$(li)火炎耐性"
+		}
+	]
+}

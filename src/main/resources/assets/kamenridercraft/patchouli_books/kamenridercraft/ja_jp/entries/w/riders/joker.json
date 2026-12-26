@@ -1,0 +1,21 @@
+{
+	"name": "仮面ライダージョーカー",
+	"icon": "kamenridercraft:joker_t2_memory",
+	"category": "kamenridercraft:w/riders",
+	"sortnum": 2,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:lostdriver_joker\",Count:1b},{id:\"kamenridercraft:wlegs\",Count:1b},{id:\"kamenridercraft:wtroso\",Count:1b},{id:\"kamenridercraft:whead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": " ",
+			"text": ""
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダージョーカー",
+			"text": "登場作品:$(li)仮面ライダーW FOREVER AtoZ/運命のガイアメモリ (2010年劇場公開)$(br2)$(l:w/devices/lostdriver#lostdriver_joker)ロストドライバー(ジョーカー)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)パンチ$(li)跳躍力上昇 II$(li)攻撃力上昇 IV (素手状態のみ)$(li)攻撃力上昇 II (武器装備時)"
+		}
+	]
+}

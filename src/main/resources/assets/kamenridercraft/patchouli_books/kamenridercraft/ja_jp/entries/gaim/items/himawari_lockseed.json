@@ -1,0 +1,19 @@
+{
+	"name": "ヒマワリロックシード",
+	"icon": "kamenridercraft:himawari_lockseed",
+	"category": "kamenridercraft:gaim/items",
+	"sortnum": 1,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダー鎧武 (2013年TV放送)$(br2)仮面ライダー鎧武に関連するほとんどの武器と装備の作成、修理に使われます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:himawari_lockseed",
+			"title": " ",
+			"text": "$(l:misc/city/centers#yggdrasil_tower)ユグドラシルタワー$(/l)と$(l:misc/stageshow)ステージショー$(/l)、$(l:gaim/structures/rosyuo_helheim_city)ロシュオの廃都市$(/l)、$(l:gaim/structures/redyue_helheim_city)レデュエの遺跡$(/l)、$(l:gaim/structures/demushu_helheim_city)デェムシュの洞窟$(/l)内部にて入手可能。$(br2)ドロップするブロック:$(li)$(l:misc/blocks/helheim_vine)ヘルヘイムのねじれツタ$(/l)$(li)$(l:gaim/mobs/elementary_inves_red)初級インベス$(/l)$(li)$(l:gaim/mobs/kurokage_trooper)黒影トルーパー$(/l)$(li)$(l:gaim/mobs/zangetsu_shin)仮面ライダー斬月・真$(/l)$(li)$(l:gaim/mobs/marika)仮面ライダーマリカ$(/l)$(li)$(l:gaim/mobs/duke)仮面ライダーデューク$(/l)$(li)$(l:gaim/mobs/sigurd)仮面ライダーシグルド$(/l)$(li)$(l:gaim/mobs/megahex)メガヘクス$(/l)"
+		}
+	]
+}

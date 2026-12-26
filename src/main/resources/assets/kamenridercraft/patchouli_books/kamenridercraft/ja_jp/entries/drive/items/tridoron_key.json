@@ -1,0 +1,16 @@
+{
+	"name": "トライドロンキー",
+	"icon": "kamenridercraft:tridoron_key",
+	"category": "kamenridercraft:drive/items",
+	"sortnum": 7,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)劇場版 仮面ライダードライブ サプライズ・フューチャー (2015年劇場公開)$(br2)$(l:drive/devices/mach_driver_honoh#mach_driver_honoh_drive)マッハドライバー炎(ドライブ)$(/l)装備時に使用すると$(l:drive/riders/drive#chou_dead_heat)超デッドヒートドライブ$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:drive/tridoron_key"
+		}
+	]
+}

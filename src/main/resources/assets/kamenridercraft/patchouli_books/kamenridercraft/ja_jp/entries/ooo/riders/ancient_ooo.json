@@ -1,0 +1,50 @@
+{
+	"name": "古代オーズ",
+	"icon": "kamenridercraft:ancient_ooodriver",
+	"category": "kamenridercraft:ooo/riders",
+	"sortnum": 7,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"anchor": "tatoba",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:ooodriver\",components:{custom_data:{slot_tex1:\"kamenridercraft:ancient_taka_medal\",slot_tex2:\"kamenridercraft:ancient_tora_medal\",slot_tex3:\"kamenridercraft:ancient_batta_medal\"}},Count:1b},{id:\"kamenridercraft:ooolegs\",Count:1b},{id:\"kamenridercraft:oootroso\",Count:1b},{id:\"kamenridercraft:ooohead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "タトバコンボ",
+			"text": "$(l:ooo/items/core_medals#ancient_taka_medal)古代タカメダル$(/l)と$(l:ooo/items/core_medals#ancient_tora_medal)古代トラメダル$(/l)と$(l:ooo/items/core_medals#ancient_batta_medal)古代バッタメダル$(/l)をそれぞれ使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "古代オーズ",
+			"text": "登場作品:$(li)仮面ライダーオーズ (2010年TV放送)$(br2)$(l:ooo/devices/ooo_driver#ooodriver)オーズドライバー$(/l)を装備することで変身可能。$(br2)古代タカメダルのステータス効果:$(li)暗視$(li)攻撃力上昇 VII$(li)飛行 VII$(br2)古代トラメダルのステータス効果:$(li)採掘速度上昇 II$(li)耐性 IV$(br2)古代バッタメダルのステータス効果:$(li)移動速度上昇 IV$(li)跳躍力上昇 III"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "ancient_tatoba",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:ancient_ooodriver\",components:{custom_data:{slot_tex2:\"kamenridercraft:ancient_tora_medal\"}},Count:1b},{id:\"kamenridercraft:ooolegs\",Count:1b},{id:\"kamenridercraft:oootroso\",Count:1b},{id:\"kamenridercraft:ooohead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": " ",
+			"text": "$(l:ooo/items/core_medals#ancient_tora_medal)古代トラメダル$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "古代オーズ",
+			"text": "登場作品:$(li)仮面ライダーオーズ 10th 復活のコアメダル (2022年Vシネマ発売)$(br2)$(l:ooo/devices/ooo_driver#ancient_ooodriver)オーズドライバー(古代オーズ)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)暗視$(li)攻撃力上昇 VII$(li)飛行 VII$(li)採掘速度上昇 II$(li)耐性 IV$(li)移動速度上昇 IV$(li)跳躍力上昇 III"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "greeed_absorption",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:ancient_ooodriver\",components:{custom_data:{slot_tex2:\"kamenridercraft:greeed_absorption_core\"}},Count:1b},{id:\"kamenridercraft:ooolegs\",Count:1b},{id:\"kamenridercraft:oootroso\",Count:1b},{id:\"kamenridercraft:ooohead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "グリード吸収態",
+			"text": "$(l:ooo/items/greeed_absorption_core)グリード吸収コア$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "古代オーズ",
+			"text": "登場作品:$(li)仮面ライダーオーズ 10th 復活のコアメダル (2022年Vシネマ発売)$(br2)$(l:ooo/devices/ooo_driver#ancient_ooodriver)オーズドライバー(古代オーズ)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)暗視$(li)攻撃力上昇 VII$(li)飛行 VII$(li)移動速度上昇 IV$(li)跳躍力上昇 III"
+		}
+	]
+}

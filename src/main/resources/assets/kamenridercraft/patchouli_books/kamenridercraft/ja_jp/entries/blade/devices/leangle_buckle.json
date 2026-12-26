@@ -1,0 +1,16 @@
+{
+	"name": "レンゲルバックル",
+	"icon": "kamenridercraft:leangle_buckle",
+	"category": "kamenridercraft:blade/devices",
+	"sortnum": 4,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダーブレイド (2004年TV放送)$(br2)$(l:blade/devices/armor)ブレイド装備一式$(/l)と共に装備すると$(l:blade/riders/leangle)仮面ライダーレンゲル$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:blade/leangle_buckle"
+		}
+	]
+}

@@ -1,0 +1,19 @@
+{
+	"name": "フリーズベント(タイガ)",
+	"icon": "kamenridercraft:freeze_vent",
+	"category": "kamenridercraft:ryuki/arsenal",
+	"sortnum": 59,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダー龍騎 (2002年TV放送)$(br2)$(l:ryuki/riders/tiger)仮面ライダータイガ$(/l)に変身し、$(l:ryuki/arsenal/dest_visor)デストバイザー$(/l) を所持した状態で使用することで周囲のmobやプレイヤーに低速落下 VI、採掘速度低下 VI、移動速度低下 VIを10秒間付与します。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:freeze_vent",
+			"title": " ",
+          "text": "ドロップするmob:$(li)$(l:ryuki/mobs/mirror_rider#tiger)仮面ライダータイガ$(/l)"
+		}
+	]
+}

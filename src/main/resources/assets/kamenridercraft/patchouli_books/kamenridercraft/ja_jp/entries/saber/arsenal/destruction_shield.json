@@ -1,0 +1,16 @@
+{
+	"name": "破滅の盾",
+	"icon": "kamenridercraft:destruction_shield",
+	"category": "kamenridercraft:saber/arsenal",
+	"sortnum": 18,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)劇場短編 仮面ライダーセイバー 不死鳥の剣士と破滅の本 (2020年劇場公開)$(br2)$(l:saber/riders/saber#emotional_dragon)エモーショナルドラゴン$(/l)の使用する武器として登場しました。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:saber/destruction_shield"
+		}
+	]
+}

@@ -1,0 +1,19 @@
+{
+	"name": "アギトの種子",
+	"icon": "kamenridercraft:agito_of_seed",
+	"category": "kamenridercraft:agito/items",
+	"sortnum": 0,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダーアギト (2001年TV放送)$(br2)仮面ライダーアギトに関連するほとんどの武器と装備の作成、修理に使われます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:agito_of_seed",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:agito/mobs/pantheras_luteus)パンテラス・ルテウス$(/l)$(li)$(l:agito/mobs/el_of_the_water)水のエル$(/l)$(li)$(l:agito/mobs/anguis_masculus)アングィス・マルクルス$(/l)$(li)$(l:agito/mobs/another_agito)アナザーアギト$(/l)"
+		}
+	]
+}

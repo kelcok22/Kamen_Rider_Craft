@@ -1,0 +1,64 @@
+{
+	"name": "仮面ライダーアクセル",
+	"icon": "kamenridercraft:accel_memory",
+	"category": "kamenridercraft:w/riders",
+	"sortnum": 1,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"anchor": "accel",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:acceldriver\",components:{custom_data:{slot_tex1:\"kamenridercraft:accel_memory\"}},Count:1b},{id:\"kamenridercraft:wlegs\",Count:1b},{id:\"kamenridercraft:wtroso\",Count:1b},{id:\"kamenridercraft:whead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": " ",
+			"text": "$(l:w/items/gaia_memories#accel_memory)アクセルメモリ$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーアクセル",
+			"text": "登場作品:$(li)仮面ライダーW (2009年TV放送)$(br2)$(l:w/devices/acceldriver)アクアドライバー$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)パンチ$(li)移動速度上昇 III$(li)耐性$(li)暗視$(li)攻撃力上昇 IV (素手状態のみ)$(li)攻撃力上昇 II (武器装備時)"
+		},
+      {
+        "type": "patchouli:entity",
+        "anchor": "bikeform",
+        "entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:acceldriver\",components:{custom_data:{slot_tex1:\"kamenridercraft:accel_memory_bike\"}},Count:1b},{id:\"kamenridercraft:wlegs\",Count:1b},{id:\"kamenridercraft:wtroso\",Count:1b},{id:\"kamenridercraft:whead\",Count:1b}]}",
+        "scale": -1,
+        "offset": 0.1,
+        "name": "バイクフォーム",
+        "text": "$(l:w/items/gaia_memories#accel_memory)アクセルメモリ$(/l)を使用することで変身可能。"
+      },
+      {
+        "type": "patchouli:text",
+        "title": "仮面ライダーアクセル",
+        "text": "登場作品:$(li)仮面ライダーW (2009年TV放送)$(br2)$(l:w/devices/acceldriver)アクアドライバー$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 X$(li)採掘速度低下$(li)ステップ$(li)暗視"
+      },
+		{
+			"type": "patchouli:entity",
+			"anchor": "trial",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:acceldriver\",components:{custom_data:{slot_tex1:\"kamenridercraft:trial_memory\"}},Count:1b},{id:\"kamenridercraft:wlegs\",Count:1b},{id:\"kamenridercraft:wtroso\",Count:1b},{id:\"kamenridercraft:whead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "アクセルトライアル",
+			"text": "$(l:w/items/gaia_memories#trial_memory)トライアルメモリ$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーアクセル",
+			"text": "登場作品:$(li)仮面ライダーW (2009年TV放送)$(br2)$(l:w/devices/acceldriver)アクアドライバー$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)パンチ$(li)移動速度上昇 V$(li)耐性$(li)暗視$(li)火炎耐性$(li)攻撃力上昇 IV (素手状態のみ)$(li)攻撃力上昇 II (武器装備時)"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "booster",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:acceldriver\",components:{custom_data:{slot_tex1:\"kamenridercraft:accel_booster_memory\"}},Count:1b},{id:\"kamenridercraft:wlegs\",Count:1b},{id:\"kamenridercraft:wtroso\",Count:1b},{id:\"kamenridercraft:whead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "アクセルブースター",
+			"text": "$(l:w/items/gaia_memories#accel_booster_memory)アクセルブースターメモリ$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーアクセル",
+			"text": "登場作品:$(li)面ライダーW RETURNS 仮面ライダーアクセル (2011年Vシネマ発売)$(br2)$(l:w/devices/acceldriver)アクアドライバー$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)パンチ$(li)移動速度上昇 V$(li)耐性$(li)暗視$(li)ブースト$(li)火炎耐性$(li)攻撃力上昇 IV (素手状態のみ)$(li)攻撃力上昇 II (武器装備時)"
+		}
+	]
+}

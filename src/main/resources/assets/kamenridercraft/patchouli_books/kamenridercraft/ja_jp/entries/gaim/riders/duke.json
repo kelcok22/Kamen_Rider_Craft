@@ -1,0 +1,64 @@
+{
+	"name": "アーマードライダーデューク",
+	"icon": "kamenridercraft:genesis_driver_duke",
+	"category": "kamenridercraft:gaim/riders",
+	"sortnum": 26,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"anchor": "lemon_energy",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:genesis_driver_duke\",components:{custom_data:{slot_tex1:\"kamenridercraft:lemon_energy_lockseed\",slot_tex2:\"kamenridercraft:genesis_core\"}},Count:1b},{id:\"kamenridercraft:gaimlegs\",Count:1b},{id:\"kamenridercraft:gaimtroso\",Count:1b},{id:\"kamenridercraft:gaimhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "レモンエナジーアームズ",
+			"text": "$(l:gaim/items/energy_lockseeds#lemon_energy_lockseed)レモンエナジーロックシード$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "アーマードライダーデューク",
+			"text": "登場作品:$(li)仮面ライダー鎧武 (2013年TV放送)$(br2)$(l:gaim/devices/genesis_driver#genesis_driver_duke)ゲネシスドライバー(デューク)$(/l)を装備することで変身可能。$(br2)このフォームはすべてのゲネシスドライバー使用者が変身できます。$(br2)ステータス効果:$(li)採掘速度上昇 II$(li)満腹度回復$(li)攻撃力上昇 II"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "dragon_energy",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:genesis_driver_duke\",components:{custom_data:{slot_tex1:\"kamenridercraft:dragon_fruits_energy_lockseed\",slot_tex2:\"kamenridercraft:genesis_core\"}},Count:1b},{id:\"kamenridercraft:gaimlegs\",Count:1b},{id:\"kamenridercraft:gaimtroso\",Count:1b},{id:\"kamenridercraft:gaimhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ドラゴンエナジーアームズ",
+			"text": "$(l:gaim/items/energy_lockseeds#dragon_fruits_energy_lockseed)ドラゴンフルーツエナジー$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "アーマードライダーデューク",
+			"text": "登場作品:$(li)仮面ライダー×仮面ライダー ドライブ&鎧武 MOVIE大戦フルスロットル (2014年劇場公開)$(br2)$(l:gaim/devices/genesis_driver#genesis_driver_duke)ゲネシスドライバー(デューク)$(/l)を装備することで変身可能。$(br2)このフォームはすべてのゲネシスドライバー使用者が変身できます。$(br2)ステータス効果:$(li)耐性 III$(li)採掘速度上昇 II$(li)満腹度回復$(li)攻撃力上昇 IV"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "lemon",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:sengoku_driver_duke\",components:{custom_data:{slot_tex1:\"kamenridercraft:lemon_lockseed\",slot_tex2:\"kamenridercraft:basic_duke_core\"}},Count:1b},{id:\"kamenridercraft:gaimlegs\",Count:1b},{id:\"kamenridercraft:gaimtroso\",Count:1b},{id:\"kamenridercraft:gaimhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "レモンアームズ",
+			"text": "$(l:gaim/items/lockseeds#lemon_lockseed)レモンロックシード$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "アーマードライダーデューク",
+			"text": "登場作品:$(li)鎧武外伝 仮面ライダーデューク (2015年Vシネマ発売)$(br2)$(l:gaim/devices/sengoku_driver#sengoku_driver_duke)戦極ドライバー(デューク)$(/l)を装備することで変身可能。$(br2)このフォームはすべての戦極ドライバー使用者が変身できます。$(br2)ステータス効果:$(li)採掘速度上昇$(li)満腹度回復$(li)攻撃力上昇"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "wizard",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:genesis_driver_duke\",components:{custom_data:{slot_tex1:\"kamenridercraft:wizard_lockseed\",slot_tex2:\"kamenridercraft:genesis_core\"}},Count:1b},{id:\"kamenridercraft:gaimlegs\",Count:1b},{id:\"kamenridercraft:gaimtroso\",Count:1b},{id:\"kamenridercraft:gaimhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ウィザードアームズ",
+			"text": "$(l:gaim/items/lockseeds#wizard_lockseed)ウィザードロックシード$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "アーマードライダーデューク",
+			"text": "登場作品:$(li)仮面ライダーバトル ガンバライジング (2013年アーケード初登場)$(br2)$(l:gaim/devices/genesis_driver#genesis_driver_duke)ゲネシスドライバー(デューク)$(/l)を装備することで変身可能。$(br2)このフォームはすべてのアーマードライダーが変身できます。$(br2)ステータス効果:$(li)移動速度上昇$(li)満腹度回復$(li)火炎耐性"
+		}
+	]
+}

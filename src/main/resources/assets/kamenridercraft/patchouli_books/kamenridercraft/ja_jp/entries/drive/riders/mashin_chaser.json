@@ -1,0 +1,36 @@
+{
+	"name": "魔進チェイサー",
+	"icon": "kamenridercraft:break_gunner_belt",
+	"category": "kamenridercraft:drive/riders",
+	"sortnum": 4,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"anchor": "mashin_chaser",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:break_gunner_belt\",components:{custom_data:{slot_tex1:\"kamenridercraft:protozero_core\"}},Count:1b},{id:\"kamenridercraft:drive_legs\",Count:1b},{id:\"kamenridercraft:drive_troso\",Count:1b},{id:\"kamenridercraft:drive_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": " ",
+			"text": "$(l:drive/items/roidmude_cores#protozero_core)ロイミュードコア000$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "魔進チェイサー",
+			"text": "登場作品:$(li)仮面ライダードライブ (2014年TV放送)$(br2)$(l:drive/arsenal/break_gunner)ブレイクガンナー$(/l)と$(l:drive/devices/break_gunner_belt)ブレイクガンナー(ベルト)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)攻撃力上昇 II"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "super",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:break_gunner_belt\",components:{custom_data:{slot_tex1:\"kamenridercraft:rhino_super_viral_core\"}},Count:1b},{id:\"kamenridercraft:drive_legs\",Count:1b},{id:\"kamenridercraft:drive_troso\",Count:1b},{id:\"kamenridercraft:drive_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "スーパー魔進チェイサー",
+			"text": "$(l:drive/items/viral_cores#rhino_super_viral_core)ライノスーパーバイラルコア$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "魔進チェイサー",
+			"text": "登場作品:$(li)ドライブサーガ 仮面ライダーチェイサー (2016年Vシネマ発売)$(br2)$(l:drive/arsenal/break_gunner)ブレイクガンナー$(/l)と$(l:drive/devices/break_gunner_belt)ブレイクガンナー(ベルト)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇$(li)耐性 III$(li)攻撃力上昇 V"
+		}
+	]
+}

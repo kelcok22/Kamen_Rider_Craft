@@ -1,0 +1,16 @@
+{
+	"name": "ニンジャデュアラー",
+	"icon": "kamenridercraft:ninja_dueler",
+	"category": "kamenridercraft:geats/arsenal",
+	"sortnum": 7,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダーギーツ (2022年TV放送)$(br2)$(l:geats/riders/tycoon#ninja)ニンジャフォーム$(/l)の使用する武器として登場しました。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:geats/ninja_dueler3"
+		}
+	]
+}

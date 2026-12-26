@@ -1,0 +1,20 @@
+{
+	"name": "仮面ライダークウガ(漫画)",
+	"icon": "kamenridercraft:kuuga_manga",
+	"category": "kamenridercraft:kuuga/riders",
+	"sortnum": 1,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:manga_arcle\",Count:1b},{id:\"kamenridercraft:kuugalegs\",Count:1b},{id:\"kamenridercraft:kuugatroso\",Count:1b},{id:\"kamenridercraft:kuugahead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name":"仮面ライダークウガ(漫画)"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "マイティーフォーム(漫画)",
+			"text": "登場作品:$(li)仮面ライダークウガ (2015年漫画連載)$(li)劇場版 仮面ライダージオウ Over Quartzer (2019年劇場公開)$(br2)$(l:kuuga/devices/manga_arcle)アークル (漫画)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)パンチ III$(li)フラット$(li)攻撃力上昇 VI (素手状態のみ)"
+		}
+	]
+}

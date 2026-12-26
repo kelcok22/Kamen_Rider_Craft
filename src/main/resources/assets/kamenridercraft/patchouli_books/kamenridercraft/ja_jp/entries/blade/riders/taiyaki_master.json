@@ -1,0 +1,21 @@
+{
+	"name": "タイ焼き名人アルティメットフォーム",
+	"icon": "kamenridercraft:taiyaki",
+	"category": "kamenridercraft:blade/riders",
+	"sortnum": 8,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:taiyaki_secret_weapon\",Count:1b},{id:\"kamenridercraft:bladelegs\",Count:1b},{id:\"kamenridercraft:bladetroso\",Count:1b},{id:\"kamenridercraft:bladehead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": " ",
+			"text": ""
+		},
+		{
+			"type": "patchouli:text",
+			"title": "タイ焼き名人アルティメットフォーム",
+			"text": "登場作品:$(li)仮面ライダーブレイド (2004年TV放送)$(br2)$(l:blade/devices/taiyaki_secret_weapon)タイ焼き秘密兵器$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度低下$(li)火炎耐性$(li)耐性$(li)ファイアスラッシュ II$(li)攻撃力上昇 II"
+		}
+	]
+}

@@ -1,0 +1,50 @@
+{
+	"name": "ブロス",
+	"icon": "kamenridercraft:nebula_steam_gun_hell_bros",
+	"category": "kamenridercraft:build/riders",
+	"sortnum": 12,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"anchor": "remocon",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:nebula_steam_gun_hell_bros\",components:{custom_data:{slot_tex1:\"kamenridercraft:gear_remocon\"}},Count:1b},{id:\"kamenridercraft:buildlegs\",Count:1b},{id:\"kamenridercraft:buildtroso\",Count:1b},{id:\"kamenridercraft:buildhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": " ",
+			"text": "$(l:build/items/gears#gear_remocon)ギアリモコン(緑)$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "リモコンブロス",
+			"text": "登場作品:$(li)仮面ライダービルド (2017年TV放送)$(br2)$(l:build/arsenal/nebulasteam_gun)ネビュラスチームガン$(/l)と$(l:build/devices/nebulasteam_gun#nebula_steam_gun_hell_bros)ネビュラスチームガン(ベルト)(ブロス)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 IV$(li)耐性 II$(li)採掘速度上昇 II$(li)攻撃力上昇 III"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "engine",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:nebula_steam_gun_hell_bros\",components:{custom_data:{slot_tex1:\"kamenridercraft:gear_engine\"}},Count:1b},{id:\"kamenridercraft:buildlegs\",Count:1b},{id:\"kamenridercraft:buildtroso\",Count:1b},{id:\"kamenridercraft:buildhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": " ",
+			"text": "$(l:build/items/gears#gear_engine)ギアエンジン(白)$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "エンジンブロス",
+			"text": "登場作品:$(li)仮面ライダービルド (2017年TV放送)$(br2)$(l:build/arsenal/nebulasteam_gun)ネビュラスチームガン$(/l)と$(l:build/devices/nebulasteam_gun#nebula_steam_gun_hell_bros)ネビュラスチームガン(ベルト)(ブロス)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 II$(li)耐性 II$(li)跳躍力上昇 III$(li)攻撃力上昇 IV"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "hell",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:nebula_steam_gun_hell_bros\",components:{custom_data:{slot_tex1:\"kamenridercraft:gear_hell_bros\"}},Count:1b},{id:\"kamenridercraft:buildlegs\",Count:1b},{id:\"kamenridercraft:buildtroso\",Count:1b},{id:\"kamenridercraft:buildhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": " ",
+			"text": "$(l:build/items/gears#gear_engine)ギアエンジン(白)$(/l)と$(l:build/items/gears#gear_remocon)ギアリモコン(緑)$(/l)両方を所持した状態で片方をスニークしながら使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "ヘルブロス",
+			"text": "登場作品:$(li)仮面ライダービルド (2017年TV放送)$(br2)$(l:build/arsenal/nebulasteam_gun)ネビュラスチームガン$(/l)と$(l:build/devices/nebulasteam_gun#nebula_steam_gun_hell_bros)ネビュラスチームガン(ベルト)(ブロス)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 III$(li)耐性 III$(li)採掘速度上昇 III$(li)跳躍力上昇 IV$(li)攻撃力上昇 IV"
+		}
+	]
+}

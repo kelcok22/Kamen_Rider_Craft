@@ -1,0 +1,24 @@
+{
+	"name": "エグゼイド装備一式",
+	"icon": "kamenridercraft:ex_aidhead",
+	"category": "kamenridercraft:ex_aid/devices",
+	"sortnum": 0,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "エグゼイド系ライダーのベルトと共に装備することで、該当するライダーと疑似ライダー、怪人に変身することができます。$(br2)ドロップするmob:$(li)$(l:ex_aid/mobs/rideplayer)ライドプレイヤー$(/l)$(li)$(l:ex_aid/mobs/genm_mob)仮面ライダーゲンム$(/l)$(li)$(l:ex_aid/mobs/poppy_red_mob)仮面ライダーポッピー$(/l)$(li)$(l:ex_aid/mobs/para-dx)仮面ライダーパラドクス$(/l)$(li)$(l:ex_aid/mobs/cronus)仮面ライダークロノス$(/l)"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:exaid/ex_aidhead"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:exaid/ex_aidtroso"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:exaid/ex_aidlegs"
+		}
+	]
+}

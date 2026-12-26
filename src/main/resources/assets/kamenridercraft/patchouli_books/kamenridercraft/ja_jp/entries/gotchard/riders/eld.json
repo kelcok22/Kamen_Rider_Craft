@@ -1,0 +1,21 @@
+{
+	"name": "仮面ライダーエルド",
+	"icon": "kamenridercraft:eldoradriver",
+	"category": "kamenridercraft:gotchard/riders",
+	"sortnum": 11,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:eldoradriver_eld\",Count:1b},{id:\"kamenridercraft:gotchard_legs\",Count:1b},{id:\"kamenridercraft:gotchard_torso\",Count:1b},{id:\"kamenridercraft:gotchard_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": " ",
+			"text": ""
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーエルド",
+			"text": "登場作品:$(li)仮面ライダーガッチャード (2023年TV放送)$(br2)$(l:gotchard/devices/eldoradriver#eldoradriver_eld)エルドラドライバー(エルド)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)パンチ VI$(li)攻撃力上昇 IX (素手状態のみ)$(li)攻撃力上昇 VI (武器装備時)$(li)移動速度上昇 VI$(li)耐性 VI$(li)水中呼吸$(li)暗視$(li)再生能力$(li)採掘速度上昇 V$(li)満腹度回復$(li)跳躍力上昇 VI$(li)火炎耐性$(li)飛行"
+		}
+	]
+}

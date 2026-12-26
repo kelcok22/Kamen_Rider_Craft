@@ -1,0 +1,16 @@
+{
+	"name": "影松・真",
+	"icon": "kamenridercraft:kagematsu_shin",
+	"category": "kamenridercraft:gaim/arsenal",
+	"sortnum": 30,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)劇場版 仮面ライダー鎧武 サッカー大決戦!黄金の果実争奪杯! (2014年劇場公開)$(br2)$(l:gaim/riders/kurokage_shin)アーマードライダー黒影・真$(/l)の使用する武器として登場しました。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:gaim/kagematsu_shin"
+		}
+	]
+}

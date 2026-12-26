@@ -1,0 +1,33 @@
+{
+	"name": "トランスチームガン(ベルト)",
+	"icon": "kamenridercraft:transteam_gun_night_rogue",
+	"category": "kamenridercraft:build/devices",
+	"sortnum": 4,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"anchor": "transteam_gun_night_rogue",
+			"text": "登場作品:$(li)仮面ライダービルド (2017年TV放送)$(br2)$(l:build/devices/armor)ビルド装備一式$(/l)と共に装備すると$(l:build/riders/night_rogue)ナイトローグ$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:transteam_gun_night_rogue",
+			"title": " ",
+			"text": "足に何も装備していない状態で$(l:build/arsenal/transteam_gun)トランスチームガン$(/l)を持って右クリックすることで入手可能。$(br2)ドロップするmob:$(li)$(l:build/mobs/night_rogue)ナイトローグ$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "transteam_gun_blood_stalk",
+			"title": "トランスチームガン(ブラッドスターク)",
+			"text": "登場作品:$(li)仮面ライダービルド (2017年TV放送)$(br2)$(l:build/devices/armor)ビルド装備一式$(/l)と共に装備すると$(l:build/riders/blood_stalk)ブラッドスターク$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:transteam_gun_blood_stalk",
+			"title": " ",
+			"text": "$(l:build/items/fullbottles#lost_cobra_full_bottle)ロストコブラフルボトル$(/l)をオフハンドに持ち足に何も装備していない状態で$(l:build/arsenal/transteam_gun)トランスチームガン$(/l)を持って右クリックすることで入手可能。$(br2)ドロップするmob:$(li)$(l:build/mobs/blood_stalk)ブラッドスターク$(/l)"
+		}
+	]
+}

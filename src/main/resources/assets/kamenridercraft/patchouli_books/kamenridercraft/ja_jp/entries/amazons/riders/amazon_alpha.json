@@ -1,0 +1,49 @@
+{
+	"name": "仮面ライダーアマゾンアルファ",
+	"icon": "kamenridercraft:condorer_core_alpha",
+	"category": "kamenridercraft:amazons/riders",
+	"sortnum": 1,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:amazons_driver_alpha\",components:{custom_data:{slot_tex1:\"kamenridercraft:condorer_core_alpha\"}},Count:1b},{id:\"kamenridercraft:amazonslegs\",Count:1b},{id:\"kamenridercraft:amazonstroso\",Count:1b},{id:\"kamenridercraft:amazonshead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": " ",
+			"text": "$(l:amazons/items/condorer_cores#condorer_core_alpha)コンドラーコア(アルファ)$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーアマゾンアルファ",
+			"text": "登場作品:$(li)仮面ライダーアマゾンズ シーズン1 (2016年配信開始)$(br2)$(l:amazons/devices/amazons_driver#amazons_driver_alpha)アマゾンズドライバー(アルファ)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)パンチ V$(li)移動速度上昇 II$(li)耐性 II$(li)跳躍力上昇 II$(li)攻撃力上昇 VIII (素手状態のみ)"
+		},
+      {
+        "type": "patchouli:entity",
+        "anchor": "alpha_amazon_cell_vial",
+        "entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:amazons_driver_alpha\",components:{custom_data:{slot_tex1:\"kamenridercraft:alpha_amazon_cell_vial\"}},Count:1b},{id:\"kamenridercraft:amazonslegs\",Count:1b},{id:\"kamenridercraft:amazonstroso\",Count:1b},{id:\"kamenridercraft:amazonshead\",Count:1b}]}",
+        "scale": -1,
+        "offset": 0.1,
+        "name": "アマゾン素体",
+        "text": "$(l:amazons/items/amazon_cell_vials#alpha_amazon_cell_vial)アマゾン細胞瓶(アルファ)$(/l)を使用することで変身可能。"
+      },
+      {
+        "type": "patchouli:text",
+        "title": "アマゾン素体",
+        "text": "登場作品:$(li)仮面ライダーアマゾンズ シーズン1 (2016年配信開始)$(br2)$(l:amazons/devices/amazons_driver#amazons_driver_alpha)アマゾンズドライバー(アルファ)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)パンチ III$(li)移動速度上昇 II$(li)耐性 II$(li)跳躍力上昇 II$(li)攻撃力上昇 VI (素手状態のみ)"
+      },
+		{
+			"type": "patchouli:entity",
+			"anchor": "blind_alpha",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:amazons_driver_alpha\",components:{custom_data:{slot_tex1:\"kamenridercraft:condorer_core_alpha_blind\"}},Count:1b},{id:\"kamenridercraft:amazonslegs\",Count:1b},{id:\"kamenridercraft:amazonstroso\",Count:1b},{id:\"kamenridercraft:amazonshead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "盲目状態",
+			"text": "$(l:amazons/items/condorer_cores#condorer_core_alpha_blind)コンドラーコア(アルファシーズン2)$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーアマゾンアルファ",
+			"text": "登場作品:$(li)仮面ライダーアマゾンズ シーズン1 (2016年配信開始)$(br2)$(l:amazons/devices/amazons_driver#amazons_driver_alpha)アマゾンズドライバー(アルファ)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)パンチ VII$(li)盲目$(li)移動速度上昇$(li)耐性 III$(li)跳躍力上昇$(li)攻撃力上昇 X (素手状態のみ)"
+		}
+	]
+}

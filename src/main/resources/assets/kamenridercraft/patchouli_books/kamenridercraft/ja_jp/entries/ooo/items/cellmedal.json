@@ -1,0 +1,23 @@
+{
+	"name": "セルメダル",
+	"icon": "kamenridercraft:cellmedal",
+	"category": "kamenridercraft:ooo/items",
+	"sortnum": 0,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダーオーズ (2010年TV放送)$(br2)仮面ライダーオーズに関連するほとんどの武器と装備の作成、修理に使われます。$(br2)$(l:misc/blocks/machine_blocks#cell_medal_programer)セルメダルプログラマー$(/l)に対して使用すると様々なバースCLAWs関連アイテムを入手できます。$(br2)1スタック所持するごとにグリードのステータス効果が1レベル文付与されます。ただし、$(l:ooo/items/tomorrows_underwear_on_a_stick)明日のパンツ付きの棒$(/l)を所持していると無効化されます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:cellmedal",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:ooo/mobs/yummy_mob)屑ヤミー$(/l)$(li)$(l:ooo/mobs/knight_soldier_mob)ナイト兵$(/l)$(li)$(l:ooo/mobs/ankh_mob)アンク$(/l)$(li)$(l:ooo/mobs/ankh_complete_mob)アンク(完全体)$(/l)$(li)$(l:ooo/mobs/ankh_lost_mob)アンク(ロスト)$(/l)$(li)$(l:ooo/mobs/uva_mob)ウヴァ$(/l)$(li)$(l:ooo/mobs/kazari_mob)カザリ$(/l)$(li)$(l:ooo/mobs/mezool_mob)メズール$(/l)$(li)$(l:ooo/mobs/gamel_mob)ガメル$(/l)$(li)$(l:ooo/mobs/muchiri_mob)ムチリ$(/l)$(li)$(l:ooo/mobs/kyoryu_greeed_mob)恐竜グリード$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"text": "$(li)$(l:ooo/mobs/poseidon)仮面ライダーポセイドンn$(/l)$(li)$(l:ooo/mobs/core)仮面ライダーコア$(/l)$(li)$(l:ooo/mobs/powered_up_core)仮面ライダーコア(強化形態)$(/l)$(li)$(l:ooo/mobs/ancient_ooo)古代王仮面ライダーオーズ$(/l)$(li)$(l:ooo/mobs/goda)仮面ライダーゴーダ$(/l)"
+		}
+	]
+}

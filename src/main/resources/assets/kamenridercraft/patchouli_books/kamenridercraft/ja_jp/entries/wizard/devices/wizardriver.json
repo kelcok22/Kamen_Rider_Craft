@@ -1,0 +1,40 @@
+{
+	"name": "ウィザードライバー",
+	"icon": "kamenridercraft:wizardriver",
+	"category": "kamenridercraft:wizard/devices",
+	"sortnum": 1,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"anchor": "wizardriver",
+			"text": "登場作品:$(li)仮面ライダーウィザード (2012年TV放送)$(br2)$(l:wizard/devices/armor)ウィザード装備一式$(/l)と共に装備すると$(l:wizard/riders/wizard#flame)仮面ライダーウィザード$(/l)に変身できます。$(br2)ウィザードリングを7スタックまで収納できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:wizard/wizardriver"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "dark_wizardriver",
+			"title": "ウィザードライバー(ダークウィザード)",
+			"text": "登場作品:$(li)仮面ライダーウィザード ファイナルステージ＆番組キャストトークショー (2013年上演)$(br2)$(l:wizard/devices/armor)ウィザード装備一式$(/l)と共に装備すると$(l:wizard/riders/dark_wizard)仮面ライダーダークウィザード$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:wizard/dark_wizardriver"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "black_wizardriver",
+			"title": "ウィザードライバー(ブラックウィザード)",
+			"text": "登場作品:$(li)小説 仮面ライダーウィザード (2014年小説刊行)$(li)S.I.C. HERO SAGA KAMEN RIDER WIZARD EDITION -魔法使いの弟子- (2014年小説刊行)$(br2)$(l:wizard/devices/armor)ウィザード装備一式$(/l)と共に装備すると$(l:wizard/riders/black_wizard)仮面ライダーブラックウィザード$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:wizard/black_wizardriver"
+		}
+	]
+}

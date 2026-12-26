@@ -1,0 +1,19 @@
+{
+	"name": "ダンオウベルト",
+	"icon": "kamenridercraft:dan_o_belt",
+	"category": "kamenridercraft:den_o/devices",
+	"sortnum": 8,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)りさいくるずー まもれ! もくようびは資源ごみの日 (2020年上映)$(br2)$(l:den_o/devices/armor)電王装備一式$(/l)と共に装備すると$(l:den_o/riders/dan_o)仮面ライダーダン王$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:dan_o_belt",
+			"title": " ",
+			"text": "サバイバルでの入手は現時点で不可能です。"
+		}
+	]
+}

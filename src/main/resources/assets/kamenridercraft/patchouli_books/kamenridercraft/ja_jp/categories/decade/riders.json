@@ -1,0 +1,7 @@
+{
+	"parent": "kamenridercraft:decade/main",
+    "name": "ライダー",
+    "description": "仮面ライダーディケイドに関連するプレイヤーが変身可能なライダー一覧です。",
+    "icon": "kamenridercraft:decadehead",
+    "sortnum": 0
+}

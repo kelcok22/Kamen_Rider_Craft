@@ -1,0 +1,92 @@
+{
+	"name": "アーマードライダーフィフティーン",
+	"icon": "kamenridercraft:sengoku_driver_fifteen",
+	"category": "kamenridercraft:gaim/riders",
+	"sortnum": 9,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"anchor": "fifteen",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:sengoku_driver_fifteen\",components:{custom_data:{slot_tex1:\"kamenridercraft:fifteen_lockseed\",slot_tex2:\"kamenridercraft:basic_fifteen_core\"}},Count:1b},{id:\"kamenridercraft:gaimlegs\",Count:1b},{id:\"kamenridercraft:gaimtroso\",Count:1b},{id:\"kamenridercraft:gaimhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "フィフティーンアームズ",
+			"text": "$(l:gaim/items/lockseeds#fifteen_lockseed)フィフティーンロックシード$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "アーマードライダーフィフティーン",
+			"text": "登場作品:$(li)平成ライダー対昭和ライダー 仮面ライダー大戦 feat.スーパー戦隊 (2014年劇場公開)$(br2)$(l:gaim/devices/sengoku_driver#sengoku_driver_fifteen)戦極ドライバー(フィフティーン)$(/l)を装備することで変身可能。$(br2)このフォームはすべての戦極ドライバー使用者が変身できます。$(br2)ステータス効果:$(li)移動速度上昇 II$(li)耐性 II$(li)採掘速度上昇 II$(li)満腹度回復$(li)攻撃力上昇 III"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "decade",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:sengoku_driver_fifteen\",components:{custom_data:{slot_tex1:\"kamenridercraft:decade_lockseed\",slot_tex2:\"kamenridercraft:basic_fifteen_core\"}},Count:1b},{id:\"kamenridercraft:gaimlegs\",Count:1b},{id:\"kamenridercraft:gaimtroso\",Count:1b},{id:\"kamenridercraft:gaimhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ディケイドアームズ",
+			"text": "$(l:gaim/items/lockseeds#decade_lockseed)ディケイドロックシード$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "アーマードライダーフィフティーン",
+			"text": "登場作品:$(li)平成ライダー対昭和ライダー 仮面ライダー大戦 feat.スーパー戦隊 (2014年劇場公開)$(br2)$(l:gaim/devices/sengoku_driver#sengoku_driver_fifteen)戦極ドライバー(フィフティーン)$(/l)を装備することで変身可能。$(br2)このフォームはすべてのアーマードライダーが変身できます。$(br2)ステータス効果:$(li)採掘速度上昇 III$(li)満腹度回復$(li)攻撃力上昇"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "fourze",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:sengoku_driver_fifteen\",components:{custom_data:{slot_tex1:\"kamenridercraft:fourze_lockseed\",slot_tex2:\"kamenridercraft:basic_fifteen_core\"}},Count:1b},{id:\"kamenridercraft:gaimlegs\",Count:1b},{id:\"kamenridercraft:gaimtroso\",Count:1b},{id:\"kamenridercraft:gaimhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "フォーゼアームズ",
+			"text": "$(l:gaim/items/lockseeds#fourze_lockseed)フォーゼロックシード$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "アーマードライダーフィフティーン",
+			"text": "登場作品:$(li)平成ライダー対昭和ライダー 仮面ライダー大戦 feat.スーパー戦隊 (2014年劇場公開)$(br2)$(l:gaim/devices/sengoku_driver#sengoku_driver_fifteen)戦極ドライバー(フィフティーン)$(/l)を装備することで変身可能。$(br2)このフォームはすべてのアーマードライダーが変身できます。$(br2)ステータス効果:$(li)移動速度上昇$(li)満腹度回復$(li)跳躍力上昇 II"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "wizard",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:sengoku_driver_fifteen\",components:{custom_data:{slot_tex1:\"kamenridercraft:wizard_lockseed\",slot_tex2:\"kamenridercraft:basic_fifteen_core\"}},Count:1b},{id:\"kamenridercraft:gaimlegs\",Count:1b},{id:\"kamenridercraft:gaimtroso\",Count:1b},{id:\"kamenridercraft:gaimhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ウィザードアームズ",
+			"text": "$(l:gaim/items/lockseeds#wizard_lockseed)ウィザードロックシード$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "アーマードライダーフィフティーン",
+			"text": "登場作品:$(li)平成ライダー対昭和ライダー 仮面ライダー大戦 feat.スーパー戦隊 (2014年劇場公開)$(br2)$(l:gaim/devices/sengoku_driver#sengoku_driver_fifteen)戦極ドライバー(フィフティーン)$(/l)を装備することで変身可能。$(br2)このフォームはすべてのアーマードライダーが変身できます。$(br2)ステータス効果:$(li)移動速度上昇$(li)満腹度回復$(li)火炎耐性"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "gaim",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:sengoku_driver_fifteen\",components:{custom_data:{slot_tex1:\"kamenridercraft:gaim_lockseed\",slot_tex2:\"kamenridercraft:basic_fifteen_core\"}},Count:1b},{id:\"kamenridercraft:gaimlegs\",Count:1b},{id:\"kamenridercraft:gaimtroso\",Count:1b},{id:\"kamenridercraft:gaimhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "鎧武アームズ",
+			"text": "$(l:gaim/items/lockseeds#gaim_lockseed)鎧武ロックシード$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "アーマードライダーフィフティーン",
+			"text": "登場作品:$(li)平成ライダー対昭和ライダー 仮面ライダー大戦 feat.スーパー戦隊 (2014年劇場公開)$(br2)$(l:gaim/devices/sengoku_driver#sengoku_driver_fifteen)戦極ドライバー(フィフティーン)$(/l)を装備することで変身可能。$(br2)このフォームはすべてのアーマードライダーが変身できます。$(br2)ステータス効果:$(li)移動速度上昇$(li)採掘速度上昇$(li)満腹度回復"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "gaim_special",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:sengoku_driver_fifteen\",components:{custom_data:{slot_tex1:\"kamenridercraft:heisei_rider_lockseed\",slot_tex2:\"kamenridercraft:basic_fifteen_core\"}},Count:1b},{id:\"kamenridercraft:gaimlegs\",Count:1b},{id:\"kamenridercraft:gaimtroso\",Count:1b},{id:\"kamenridercraft:gaimhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "鎧武アームズ",
+			"text": "$(l:gaim/items/lockseeds#heisei_rider_lockseed)平成十五ライダーロックシード$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "アーマードライダーフィフティーン",
+			"text": "登場作品:$(li)平成ライダー対昭和ライダー 仮面ライダー大戦 feat.スーパー戦隊 (2014年劇場公開)$(br2)$(l:gaim/devices/sengoku_driver#sengoku_driver_fifteen)戦極ドライバー(フィフティーン)$(/l)を装備することで変身可能。$(br2)このフォームはすべてのアーマードライダーが変身できます。$(br2)ステータス効果:$(li)移動速度上昇 II$(li)満腹度回復$(li)跳躍力上昇 III$(li)攻撃力上昇 II"
+		}
+	]
+}

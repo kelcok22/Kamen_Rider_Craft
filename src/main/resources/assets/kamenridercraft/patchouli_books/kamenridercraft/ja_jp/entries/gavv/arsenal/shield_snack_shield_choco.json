@@ -1,0 +1,16 @@
+{
+	"name": "シールドスナックシールド(チョコティーアシスト)",
+	"icon": "kamenridercraft:shield_snack_shield_choco",
+	"category": "kamenridercraft:gavv/arsenal",
+	"sortnum": 7,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダーガヴ お菓子なグルメで Woo! マイ ワカメーン！ (2025年OV発売)$(br2)$(l:gavv/riders/gavv#choco_t)チョコティーアシスト$(/l)の使用する武器として登場しました。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:gavv/shield_snack_shield_choco"
+		}
+	]
+}

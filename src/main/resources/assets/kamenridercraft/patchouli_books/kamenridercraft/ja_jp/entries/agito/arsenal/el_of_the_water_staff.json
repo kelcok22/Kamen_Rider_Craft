@@ -1,0 +1,19 @@
+{
+	"name": "怨嗟のドゥ・サンガ",
+	"icon": "kamenridercraft:el_of_the_water_staff",
+	"category": "kamenridercraft:agito/arsenal",
+	"sortnum": 19,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダーアギト (2001年TV放送)$(br2)$(l:agito/mobs/el_of_the_water)水のエル$(/l)の使用する武器として登場しました。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:el_of_the_water_staff",
+			"title": " ",
+          "text": "ドロップするmob:$(li)$(l:agito/mobs/el_of_the_water)水のエル$(/l)"
+		}
+	]
+}

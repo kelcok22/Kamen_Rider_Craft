@@ -1,0 +1,7 @@
+{
+	"parent": "kamenridercraft:den_o/main",
+    "name": "アイテム",
+    "description": "武器や装備、道具やマシン以外の仮面ライダー電王に関連するアイテム一覧です。",
+    "icon": "kamenridercraft:rider_ticket_sword",
+    "sortnum": 2
+}

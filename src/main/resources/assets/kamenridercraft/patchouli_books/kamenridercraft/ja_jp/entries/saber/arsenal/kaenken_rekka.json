@@ -1,0 +1,16 @@
+{
+	"name": "火炎剣烈火",
+	"icon": "kamenridercraft:kaenken_rekka",
+	"category": "kamenridercraft:saber/arsenal",
+	"sortnum": 0,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダーセイバー (2020年TV放送)$(br2)$(l:saber/riders/saber)仮面ライダーセイバー$(/l)の使用する武器として登場しました。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:saber/kaenken_rekka"
+		}
+	]
+}

@@ -1,0 +1,50 @@
+{
+	"name": "仮面ライダーゾルダ",
+	"icon": "kamenridercraft:magnugiga_advent",
+	"category": "kamenridercraft:ryuki/riders",
+	"sortnum": 3,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"anchor": "zolda",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:v_buckle_zolda\",components:{custom_data:{slot_tex1:\"kamenridercraft:magnugiga_advent\"}},Count:1b},{id:\"kamenridercraft:ryukilegs\",Count:1b},{id:\"kamenridercraft:ryukitroso\",Count:1b},{id:\"kamenridercraft:ryukihead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": " ",
+			"text": "$(l:ryuki/items/contract_advent_cards#magnugiga_advent)アドベント(ゾルダ)$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーゾルダ",
+			"text": "登場作品:$(li)仮面ライダー龍騎 (2002年TV放送)$(br2)$(l:ryuki/devices/v_buckle#v_buckle_zolda)Vバックル(ゾルダ)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇$(li)暗視$(li)攻撃力上昇"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "gigacannon",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:v_buckle_zolda\",components:{custom_data:{slot_tex1:\"kamenridercraft:giga_cannon_vent\"}},Count:1b},{id:\"kamenridercraft:ryukilegs\",Count:1b},{id:\"kamenridercraft:ryukitroso\",Count:1b},{id:\"kamenridercraft:ryukihead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "シュートベント状態",
+			"text": "$(l:ryuki/items/other_form_advent_cards#giga_cannon_vent)シュートベント(ゾルダキャノン)$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーゾルダ",
+			"text": "登場作品:$(li)仮面ライダー龍騎 (2002年TV放送)$(br2)$(l:ryuki/devices/v_buckle#v_buckle_zolda)Vバックル(ゾルダ)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇$(li)暗視$(li)攻撃力上昇"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "gigatector",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:v_buckle_zolda\",components:{custom_data:{slot_tex1:\"kamenridercraft:giga_tector_vent\"}},Count:1b},{id:\"kamenridercraft:ryukilegs\",Count:1b},{id:\"kamenridercraft:ryukitroso\",Count:1b},{id:\"kamenridercraft:ryukihead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ガードベント状態",
+			"text": "$(l:ryuki/items/other_form_advent_cards#giga_tector_vent)ガードベント(ゾルダギガテクター)$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーゾルダ",
+			"text": "登場作品:$(li)仮面ライダー龍騎 (2002年TV放送)$(br2)$(l:ryuki/devices/v_buckle#v_buckle_zolda)Vバックル(ゾルダ)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇$(li)耐性$(li)暗視$(li)攻撃力上昇"
+		}
+	]
+}

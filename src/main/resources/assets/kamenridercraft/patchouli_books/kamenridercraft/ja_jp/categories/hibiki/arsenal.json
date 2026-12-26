@@ -1,0 +1,7 @@
+{
+	"parent": "kamenridercraft:hibiki/main",
+    "name": "武器",
+    "description": "仮面ライダー響鬼に関連するすべての武器の一覧です。また、このカテゴリ内の武器は$(l:hibiki/items/oni_ore)茜鷹ディスクアニマル$(/l)を使い金床で修理することが可能です。",
+    "icon": "kamenridercraft:ongekibo_rekka",
+    "sortnum": 3
+}

@@ -1,0 +1,16 @@
+{
+	"name": "デンガッシャー ロッドモード",
+	"icon": "kamenridercraft:den_gasher_rod",
+	"category": "kamenridercraft:den_o/arsenal",
+	"sortnum": 4,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダー電王 (2007年TV放送)$(br2)$(l:den_o/riders/den_o#rod)ロッドフォーム$(/l)の使用する武器として登場しました。$(br2)釣竿として使用できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:den_o/den_gasher_rod"
+		}
+	]
+}

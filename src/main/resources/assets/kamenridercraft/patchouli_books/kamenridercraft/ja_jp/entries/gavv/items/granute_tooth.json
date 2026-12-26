@@ -1,0 +1,19 @@
+{
+	"name": "グラニュートの歯",
+	"icon": "kamenridercraft:granute_tooth",
+	"category": "kamenridercraft:gavv/items",
+	"sortnum": 3,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダーガヴ (2024年TV放送)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:granute_tooth",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:gavv/mobs/nyelv_stomach)ニェルブ・ストマック$(/l)$(li)$(l:gavv/mobs/glotta_stomach)グロッタ・ストマック$(/l)$(li)$(l:gavv/mobs/jeeb_stomach)ジープ・ストマック$(/l)$(li)$(l:gavv/mobs/shiita_stomach)シータ・ストマック$(/l)$(li)$(l:gavv/mobs/lango_stomach)ランゴ・ストマック$(/l)$(li)$(l:gavv/mobs/bocca_jaldak)ボッカ・ジャルダック$(/l)"
+		}
+	]
+}

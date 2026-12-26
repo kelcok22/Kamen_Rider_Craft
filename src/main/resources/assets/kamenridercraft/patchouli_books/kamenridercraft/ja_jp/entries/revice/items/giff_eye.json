@@ -1,0 +1,16 @@
+{
+	"name": "ギフの目",
+	"icon": "kamenridercraft:giff_eye",
+	"category": "kamenridercraft:revice/items",
+	"sortnum": 3,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)劇場版 仮面ライダーリバイス バトルファミリア (2022年劇場公開)"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:revice/giff_eye"
+		}
+	]
+}

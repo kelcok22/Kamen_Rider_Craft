@@ -1,0 +1,16 @@
+{
+	"name": "デンガッシャー 十手モード",
+	"icon": "kamenridercraft:g_den_gasher_jitte",
+	"category": "kamenridercraft:den_o/arsenal",
+	"sortnum": 14,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダー×仮面ライダー×仮面ライダー THE MOVIE 超・電王トリロジー EPISODE YELLOW お宝DEエンド・パイレーツ (2010年劇場公開)$(br2)$(l:den_o/riders/g_den_o)仮面ライダーG電王$(/l)の使用する武器として登場しました。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:den_o/g_den_gasher_jitte"
+		}
+	]
+}

@@ -1,0 +1,21 @@
+{
+	"name": "ガーディアン(西都ver.)",
+	"icon": "kamenridercraft:build_logo",
+	"category": "kamenridercraft:build/mobs",
+	"sortnum": 2,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"entity": "kamenridercraft:seito_guardian",
+			"text": "登場作品:$(li)仮面ライダービルド (2017年TV放送)$(br)体力: 30"
+		},
+		{
+			"type": "patchouli:text",
+			"text": "出現場所: $(l:build/structures/pandora_tower)パンドラタワー$(/l)、荒野、竹林、砂漠、浸食された荒野、ジャングル、マングローブの沼地、サバンナ、サバンナの高原、まばらなジャングル、石だらけの山頂、沼地、暖かい海、吹きさらしのサバンナ、森のある荒野$(br2)ドロップ品$(li)2-4 $(l:build/items/full_bottle)エンプティボトル$(/l)$(li)1 $(l:build/items/nebula_gas_sample)ネビュラガス管$(/l) (71.4%)$(li)1 $(l:build/items/fullbottles#tora_full_bottle)トラフルボトル$(/l) (14.2%)$(li)1 $(l:build/items/fullbottles#ufo_full_bottle)UFOフルボトル$(/l) (14.2%)$(br2)撃破時に出現するmobは次のページに記載"
+		},
+		{
+			"type": "patchouli:text",
+			"text": "撃破時に出現$(li)$(l:build/mobs/build)仮面ライダービルド(葛城忍ver)$(/l) (5%)$(li)$(l:build/mobs/needle_smash)ニードルスマッシュ$(/l) (5%)"
+		}
+	]
+}

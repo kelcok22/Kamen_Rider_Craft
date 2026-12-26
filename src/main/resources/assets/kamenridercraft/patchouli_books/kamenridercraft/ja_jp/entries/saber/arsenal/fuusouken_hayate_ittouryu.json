@@ -1,0 +1,20 @@
+{
+	"name": "風双剣翠風(一刀流モード)",
+	"icon": "kamenridercraft:fuusouken_hayate_ittouryu",
+	"category": "kamenridercraft:saber/arsenal",
+	"sortnum": 8,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダーセイバー (2020年TV放送)$(br2)$(l:saber/riders/kenzan)仮面ライダー剣斬$(/l)の使用する武器として登場しました。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:saber/fuusouken_hayate_ittouryu"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:saber/fuusouken_hayate_ittouryu2"
+		}
+	]
+}

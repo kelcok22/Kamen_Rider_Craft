@@ -1,0 +1,17 @@
+{
+	"name": "GMライダー",
+	"icon": "kamenridercraft:geats_logo",
+	"category": "kamenridercraft:geats/mobs",
+	"sortnum": 2,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"entity": "kamenridercraft:gmrider",
+			"text": "登場作品:$(li)仮面ライダーギーツ (2022年TV放送)$(br)体力: 30"
+		},
+		{
+			"type": "patchouli:text",
+			"text": "出現場所: ネザーの荒地$(br2)ドロップ品$(li)2-4 $(l:geats/items/blank_rider_core_id)ブランクライダーのコアID$(/l)$(li)1 $(l:geats/items/rider_core_ids#chuta_rider_core_id)仮面ライダーチュータのコアID$(/l) (10%)$(li)1 $(l:geats/items/rider_core_ids#gesshi_rider_core_id)仮面ライダーゲッシーのコアID$(/l) (10%)$(li)1 $(l:geats/items/raise_buckles#command_twin_buckle_jet)コマンドジェットバックル$(/l) (20%)$(li)1 $(l:geats/items/raise_buckles#command_twin_buckle_cannon)コマンドキャノンバックル$(/l) (20%)$(li)1 $(l:geats/devices/desire_driver#desire_driver_gm)デザイアドライバー(GM)$(/l) (8%)$(li)1 $(l:geats/items/gigant_mission_box)サポートミッションボックス タイプギーツ$(/l) (12%)$(li)1 $(l:geats/items/hatena_mission_box)ハテナミッションボックス002$(/l) (20%)$(br2)撃破時に出現$(li)$(l:geats/mobs/glare)仮面ライダーグレア$(/l) (3.3%)$(li)$(l:geats/mobs/gazer)仮面ライダーゲイザー$(/l) (3.3%)$(li)$(l:geats/mobs/glare2)仮面ライダーグレア2$(/l) (3.3%)"
+		}
+	]
+}

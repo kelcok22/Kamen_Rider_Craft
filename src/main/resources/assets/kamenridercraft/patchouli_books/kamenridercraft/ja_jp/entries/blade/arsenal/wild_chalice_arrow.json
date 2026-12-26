@@ -1,0 +1,16 @@
+{
+	"name": "ワイルドスラッシャー 醒弓モード",
+	"icon": "kamenridercraft:wild_chalice_arrow",
+	"category": "kamenridercraft:blade/arsenal",
+	"sortnum": 9,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダーブレイド (2004年TV放送)$(br2)$(l:blade/riders/chalice#wild)ワイルドカリス$(/l)の使用する武器として登場しました。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:blade/wild_chalice_arrow"
+		}
+	]
+}

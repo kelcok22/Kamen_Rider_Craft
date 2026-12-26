@@ -1,0 +1,16 @@
+{
+	"name": "スカルマグナム",
+	"icon": "kamenridercraft:skull_magnum",
+	"category": "kamenridercraft:w/arsenal",
+	"sortnum": 5,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダー×仮面ライダー W&ディケイド MOVIE大戦2010 (2009年劇場公開)$(br2)$(l:w/riders/skull)仮面ライダースカル$(/l)の使用する武器として登場しました。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:w/skullmagnum"
+		}
+	]
+}

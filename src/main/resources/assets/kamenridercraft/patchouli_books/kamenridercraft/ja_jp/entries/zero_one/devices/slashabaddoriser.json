@@ -1,0 +1,43 @@
+{
+	"name": "スラッシュアバドライザー",
+	"icon": "kamenridercraft:slash_abaddo_riser",
+	"category": "kamenridercraft:zero_one/devices",
+	"sortnum": 11,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"anchor": "slash_abaddo_riser",
+			"text": "登場作品:$(li)劇場版 仮面ライダーゼロワン REAL×TIME (2020年劇場公開)$(br2)$(l:zero_one/devices/armor)ゼロワン装備一式$(/l)と共に装備すると$(l:zero_one/riders/abaddon)仮面ライダーアバドン$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:zero_one/slash_abaddo_riser",
+          "text": "ドロップするmob:$(li)$(l:zero_one/mobs/abaddon)仮面ライダーアバドン$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "slash_abaddo_riser_r",
+			"title": "スラッシュアバドライザー (アバドンベル)",
+			"text": "登場作品:$(li)劇場版 仮面ライダーゼロワン REAL×TIME (2020年劇場公開)$(br2)$(l:zero_one/devices/armor)ゼロワン装備一式$(/l)と共に装備すると$(l:zero_one/riders/abaddon#behru)仮面ライダーアバドンベル$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:zero_one/slash_abaddo_riser_r",
+          "text": "ドロップするmob:$(li)$(l:zero_one/mobs/abaddon_commander)仮面ライダーアバドン(指揮官仕様)$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "slash_abaddo_riser_o",
+			"title": "スラッシュアバドライザー (アバドンブガ)",
+			"text": "登場作品:$(li)劇場版 仮面ライダーゼロワン REAL×TIME (2020年劇場公開)$(br2)$(l:zero_one/devices/armor)ゼロワン装備一式$(/l)と共に装備すると$(l:zero_one/riders/abaddon#buga)仮面ライダーアバドンブガ$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:zero_one/slash_abaddo_riser_o",
+          "text": "ドロップするmob:$(li)$(l:zero_one/mobs/abaddon_commander)仮面ライダーアバドン(指揮官仕様)$(/l)"
+		}
+	]
+}

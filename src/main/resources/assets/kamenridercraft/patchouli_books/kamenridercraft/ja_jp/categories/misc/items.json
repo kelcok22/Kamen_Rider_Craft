@@ -1,0 +1,7 @@
+{
+	"parent": "kamenridercraft:misc/misc",
+    "name": "その他のライダーアイテム",
+    "description": "この説明書内でカテゴリー分けされている複数のライダーシリーズに関連するアイテム、及びどのシリーズにも属さないアイテムの一覧。",
+    "icon": "kamenridercraft:card_warrior_kamen_rider_manga",
+    "sortnum": 0
+}

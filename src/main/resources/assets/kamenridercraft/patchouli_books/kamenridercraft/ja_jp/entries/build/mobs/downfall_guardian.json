@@ -1,0 +1,17 @@
+{
+	"name": "ガーディアン(ダウンフォールver.)",
+	"icon": "kamenridercraft:build_logo",
+	"category": "kamenridercraft:build/mobs",
+	"sortnum": 11,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"entity": "kamenridercraft:downfall_guardian",
+			"text": "登場作品:$(li)ビルド NEW WORLD 仮面ライダーグリス (2019年Vシネマ発売)$(br)体力: 30"
+		},
+		{
+			"type": "patchouli:text",
+			"text": "出現場所: $(l:build/structures/build_warehouse)ダウンフォールの倉庫$(/l)$(br2)ドロップ品$(li)2-4 $(l:build/items/full_bottle)エンプティボトル$(/l)$(li)1 $(l:build/items/nebula_gas_sample)ネビュラガス管$(/l) (71.4%)$(li)1 $(l:build/items/fullbottles#tank_full_bottle)タンクフルボトル$(/l) (14.2%)$(li)1 $(l:build/items/fullbottles#robot_full_bottle)ロボットフルボトル$(/l) (14.2%)$(br2)撃破時に出現$(li)$(l:build/mobs/phantom_crusher)ファントムクラッシャー$(/l) (5%)$(li)$(l:build/mobs/killbus)仮面ライダーキルバス$(/l) (5%)"
+		}
+	]
+}

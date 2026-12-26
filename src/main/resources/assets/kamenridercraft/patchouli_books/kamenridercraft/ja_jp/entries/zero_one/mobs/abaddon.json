@@ -1,0 +1,17 @@
+{
+	"name": "仮面ライダーアバドン",
+	"icon": "kamenridercraft:zero_one_logo",
+	"category": "kamenridercraft:zero_one/mobs",
+	"sortnum": 3,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"entity": "kamenridercraft:abaddon",
+			"text": "登場作品:$(li)劇場版 仮面ライダーゼロワン REAL×TIME (2020年劇場公開)$(br)体力: 30"
+		},
+		{
+			"type": "patchouli:text",
+			"text": "出現場所:玄武岩の三角州$(br2)ドロップ品$(li)1-3 $(l:zero_one/items/hiden_metal)Hiden Metal(飛電メタル)$(/l)$(li)1 $(l:zero_one/items/blank_progrisekey)ブランクヒューマギアプログライズキー$(/l)$(br2)撃破時に出現$(li)$(l:zero_one/mobs/abaddon_commander)仮面ライダーアバドン(指揮官仕様)$(/l) (5%)$(li)$(l:zero_one/mobs/eden)仮面ライダーエデン$(/l) (5%)"
+		}
+	]
+}

@@ -1,0 +1,25 @@
+{
+	"name": "仮面ライダーエボル",
+	"icon": "kamenridercraft:build_logo",
+	"category": "kamenridercraft:build/mobs",
+	"sortnum": 9,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"entity": "kamenridercraft:evol",
+			"text": "登場作品:$(li)仮面ライダービルド (2017年TV放送)$(br)体力: 200"
+		},
+		{
+			"type": "patchouli:text",
+			"text": "$(l:misc/blocks/boss_blocks#evol_boss_block)仮面ライダーエボルボスブロック$(/l)を破壊することで召喚可能。$(br2)特殊行動:$(li)$(l:misc/blocks/machine_blocks#pandora_box)パンドラボックス$(/l)をプレイヤーが所持している状態で体力が100を下回ると$(l:build/riders/evol#black_hole)ブラックホールフォーム$(/l)に変身します。$(li)$(l:build/arsenal/last_pandora_panel_black)パンドラパネル(黒)$(/l)をプレイヤーが所持している状態で体力が50を下回ると$(l:build/riders/evol#phantom_state)エボルト怪人態$(/l)に変身します。$(li)ブラックホールフォームおよびエボルト怪人態に変身すると飛行することができます。$(br2)ドロップ品は次のページに記載"
+		},
+		{
+			"type": "patchouli:text",
+			"text": "ドロップ品$(li)2-4 $(l:build/items/full_bottle)エンプティボトル$(/l)$(li)1 $(l:build/items/evolbottles#cobra_evol_bottle)コブラエボルボトル$(/l) (75%)$(li)1 $(l:build/items/evolbottles#rider_system_evol_bottle)ライダーシステムエボルボトル$(/l) (25%)$(li)1 $(l:build/items/evol_trigger)エボルトリガー$(/l) ($(l:misc/blocks/machine_blocks#pandora_box)パンドラボックス$(/l)を所持している状態でのみドロップ)$(li)1 $(l:build/arsenal/last_pandora_panel_black)パンドラパネル(黒)$(/l) ($(l:build/items/evol_trigger)エボルトリガー$(/l)を所持している状態でのみドロップ)$(li)1 $(l:build/items/fullbottles#silver_dragon_full_bottle)シルバードラゴンフルボトル$(/l) (50%) ($(l:build/arsenal/last_pandora_panel_black)パンドラパネル(黒)$(/l)を所持している状態でのみドロップ)"
+		},
+		{
+			"type": "patchouli:text",
+			"text": "$(li)1 $(l:build/items/fullbottles#gold_rabbit_full_bottle)ゴールドラビットフルボトル$(/l) (50%) ($(l:build/arsenal/last_pandora_panel_black)パンドラパネル(黒)$(/l)を所持している状態でのみドロップ)"
+		}
+	]
+}

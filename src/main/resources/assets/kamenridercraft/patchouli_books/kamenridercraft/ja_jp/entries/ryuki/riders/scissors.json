@@ -1,0 +1,21 @@
+{
+	"name": "仮面ライダーシザース",
+	"icon": "kamenridercraft:volcancer_advent",
+	"category": "kamenridercraft:ryuki/riders",
+	"sortnum": 2,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:v_buckle_scissors\",Count:1b},{id:\"kamenridercraft:ryukilegs\",Count:1b},{id:\"kamenridercraft:ryukitroso\",Count:1b},{id:\"kamenridercraft:ryukihead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": " ",
+			"text": ""
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーシザース",
+			"text": "登場作品:$(li)仮面ライダー龍騎 (2002年TV放送)$(br2)$(l:ryuki/devices/v_buckle#v_buckle_scissors)Vバックル(シザース)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度低下$(li)耐性$(li)攻撃力上昇 II"
+		}
+	]
+}

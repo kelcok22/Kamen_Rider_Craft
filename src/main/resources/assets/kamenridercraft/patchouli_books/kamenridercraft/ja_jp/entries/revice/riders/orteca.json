@@ -1,0 +1,21 @@
+{
+	"name": "仮面ライダーオルテカ",
+	"icon": "kamenridercraft:demons_driver_orteca",
+	"category": "kamenridercraft:revice/riders",
+	"sortnum": 21,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:demons_driver_orteca\",Count:1b},{id:\"kamenridercraft:revice_legs\",Count:1b},{id:\"kamenridercraft:revice_troso\",Count:1b},{id:\"kamenridercraft:revice_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": " ",
+			"text": ""
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーオルテカ",
+			"text": "登場作品:$(li)仮面ライダージュウガVS仮面ライダーオルテカ (2023年配信開始)$(br2)$(l:revice/devices/demons_driver#demons_driver_orteca)デモンズドライバー(オルテカ)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 III$(li)耐性 II$(li)水中呼吸$(li)攻撃力上昇 II"
+		}
+	]
+}

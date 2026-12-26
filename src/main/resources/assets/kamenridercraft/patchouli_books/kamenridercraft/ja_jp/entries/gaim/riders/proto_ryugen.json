@@ -1,0 +1,21 @@
+{
+	"name": "アーマードライダープロト龍玄",
+	"icon": "kamenridercraft:sengoku_driver_proto_ryugen",
+	"category": "kamenridercraft:gaim/riders",
+	"sortnum": 22,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:sengoku_driver_proto_ryugen\",components:{custom_data:{slot_tex1:\"kamenridercraft:proto_budou_lockseed\",slot_tex2:\"kamenridercraft:basic_proto_ryugen_core\"}},Count:1b},{id:\"kamenridercraft:gaimlegs\",Count:1b},{id:\"kamenridercraft:gaimtroso\",Count:1b},{id:\"kamenridercraft:gaimhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ブドウアームズ",
+			"text": "$(l:gaim/items/lockseeds#proto_budou_lockseed)プロトブドウロックシード$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "アーマードライダープロト龍玄",
+			"text": "登場作品:$(li)『仮面ライダー斬月』 -鎧武外伝- (2019年上演)$(br2)$(l:gaim/devices/sengoku_driver#sengoku_driver_proto_ryugen)戦極ドライバー(プロト龍玄)$(/l)を装備することで変身可能。$(br2)このフォームはすべての戦極ドライバー使用者が変身できます。$(br2)ステータス効果:$(li)移動速度上昇$(li)暗視$(li)満腹度回復"
+		}
+	]
+}

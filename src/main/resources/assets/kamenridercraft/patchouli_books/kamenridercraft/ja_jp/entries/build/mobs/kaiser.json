@@ -1,0 +1,17 @@
+{
+	"name": "カイザー",
+	"icon": "kamenridercraft:build_logo",
+	"category": "kamenridercraft:build/mobs",
+	"sortnum": 19,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"entity": "kamenridercraft:kaiser",
+			"text": "登場作品:$(li)仮面ライダー平成ジェネレーションズ FINAL ビルド&エグゼイドwithレジェンドライダー (2017年劇場公開)$(br)体力: 60"
+		},
+		{
+			"type": "patchouli:text",
+			"text": "$(l:ex_aid/mobs/nebula_bugstervirus_mob)ネビュラバグスター$(/l)をcityディメンション以外の場所で撃破すると10％の確率で出現します。$(br2)ドロップ品$(li)2-3 $(l:build/items/full_bottle)エンプティボトル$(/l)$(li)1 $(l:build/items/gears#gear_remocon_blue)ギアリモコン(青)$(/l)$(li)1 $(l:ooo/items/foundation_x_core_medals#foundation_x_taka_medal)タカメダル(財団X製)$(/l) (20%)$(li)1 $(l:ooo/items/foundation_x_core_medals#foundation_x_kuwagata_medal)クワガタメダル(財団X製)$(/l) (20%)$(li)1 $(l:ooo/items/foundation_x_core_medals#foundation_x_lion_medal)ライオンメダル(財団X製)$(/l) (20%)$(li)1 $(l:ooo/items/foundation_x_core_medals#foundation_x_sai_medal)サイメダル(財団X製)$(/l) (20%)$(li)1 $(l:ooo/items/foundation_x_core_medals#foundation_x_shachi_medal)シャチメダル(財団X製)$(/l) (20%)$(li)1 $(l:build/items/fullbottles#fourze_full_bottle)フォーゼフルボトル$(/l) (50%)$(li)1 $(l:build/items/fullbottles#gaim_full_bottle)鎧武フルボトル$(/l) (50%)"
+		}
+	]
+}

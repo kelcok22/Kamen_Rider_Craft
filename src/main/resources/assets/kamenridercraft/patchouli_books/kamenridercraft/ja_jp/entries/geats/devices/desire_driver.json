@@ -1,0 +1,330 @@
+{
+	"name": "デザイアドライバー",
+	"icon": "kamenridercraft:desire_driver_geats",
+	"category": "kamenridercraft:geats/devices",
+	"sortnum": 1,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"anchor": "desire_driver_geats",
+			"text": "登場作品:$(li)仮面ライダーギーツ (2022年TV放送)$(br2)$(l:geats/devices/armor)ギーツ装備一式$(/l)と共に装備すると$(l:geats/riders/geats)仮面ライダーギーツ$(/l)に変身できます。$(br2)レイズバックルを2スタックまで収納できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:geats/desire_driver_geats"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "desire_driver_tycoon",
+			"title": "デザイアドライバー (タイクーン)",
+			"text": "登場作品:$(li)仮面ライダーギーツ (2022年TV放送)$(br2)$(l:geats/devices/armor)ギーツ装備一式$(/l)と共に装備すると$(l:geats/riders/tycoon)仮面ライダータイクーン$(/l)に変身できます。$(br2)レイズバックルを2スタックまで収納できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:geats/desire_driver_tycoon"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "desire_driver_na_go",
+			"title": "デザイアドライバー (ナーゴ)",
+			"text": "登場作品:$(li)仮面ライダーギーツ (2022年TV放送)$(br2)$(l:geats/devices/armor)ギーツ装備一式$(/l)と共に装備すると$(l:geats/riders/na_go)仮面ライダーナーゴ$(/l)に変身できます。$(br2)レイズバックルを2スタックまで収納できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:geats/desire_driver_na_go"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "desire_driver_buffa",
+			"title": "デザイアドライバー (バッファ)",
+			"text": "登場作品:$(li)仮面ライダーギーツ (2022年TV放送)$(br2)$(l:geats/devices/armor)ギーツ装備一式$(/l)と共に装備すると$(l:geats/riders/buffa)仮面ライダーバッファ$(/l)に変身できます。$(br2)レイズバックルを2スタックまで収納できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:geats/desire_driver_buffa"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "desire_driver_punkjack",
+			"title": "デザイアドライバー (パンクジャック)",
+			"text": "登場作品:$(li)仮面ライダーギーツ (2022年TV放送)$(br2)$(l:geats/devices/armor)ギーツ装備一式$(/l)と共に装備すると$(l:geats/riders/punkjack)仮面ライダーパンクジャック$(/l)に変身できます。$(br2)レイズバックルを2スタックまで収納できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:geats/desire_driver_punkjack"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "desire_driver_nudge_sparrow",
+			"title": "デザイアドライバー (ナッジスパロウ)",
+			"text": "登場作品:$(li)仮面ライダーギーツ (2022年TV放送)$(br2)$(l:geats/devices/armor)ギーツ装備一式$(/l)と共に装備すると$(l:geats/riders/nadge_sparrow)仮面ライダーナッジスパロウ$(/l)に変身できます。$(br2)レイズバックルを2スタックまで収納できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:geats/desire_driver_nudge_sparrow"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "desire_driver_shirowe",
+			"title": "デザイアドライバー (シロー)",
+			"text": "登場作品:$(li)仮面ライダーギーツ (2022年TV放送)$(br2)$(l:geats/devices/armor)ギーツ装備一式$(/l)と共に装備すると$(l:geats/riders/shirowe)仮面ライダーシロー$(/l)に変身できます。$(br2)レイズバックルを2スタックまで収納できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:geats/desire_driver_shirowe"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "desire_driver_ginpen",
+			"title": "デザイアドライバー (ギンペン)",
+			"text": "登場作品:$(li)仮面ライダーギーツ (2022年TV放送)$(br2)$(l:geats/devices/armor)ギーツ装備一式$(/l)と共に装備すると$(l:geats/riders/ginpen)仮面ライダーギンペン$(/l)に変身できます。$(br2)レイズバックルを2スタックまで収納できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:geats/desire_driver_ginpen"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "desire_driver_mary",
+			"title": "デザイアドライバー (メリー)",
+			"text": "登場作品:$(li)仮面ライダーギーツ (2022年TV放送)$(br2)$(l:geats/devices/armor)ギーツ装備一式$(/l)と共に装備すると$(l:geats/riders/mary)仮面ライダーメリー$(/l)に変身できます。$(br2)レイズバックルを2スタックまで収納できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:geats/desire_driver_mary"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "desire_driver_da_paan",
+			"title": "デザイアドライバー (ダパーン)",
+			"text": "登場作品:$(li)仮面ライダーギーツ (2022年TV放送)$(br2)$(l:geats/devices/armor)ギーツ装備一式$(/l)と共に装備すると$(l:geats/riders/da_paan)仮面ライダーダパーン$(/l)に変身できます。$(br2)レイズバックルを2スタックまで収納できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:geats/desire_driver_da_paan"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "desire_driver_keirou",
+			"title": "デザイアドライバー (ケイロウ)",
+			"text": "登場作品:$(li)仮面ライダーギーツ (2022年TV放送)$(br2)$(l:geats/devices/armor)ギーツ装備一式$(/l)と共に装備すると$(l:geats/riders/keilow)仮面ライダーケイロウ$(/l)に変身できます。$(br2)レイズバックルを2スタックまで収納できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:geats/desire_driver_keirou"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "desire_driver_letter",
+			"title": "デザイアドライバー (レター)",
+			"text": "登場作品:$(li)仮面ライダーギーツ (2022年TV放送)$(br2)$(l:geats/devices/armor)ギーツ装備一式$(/l)と共に装備すると$(l:geats/riders/letter)仮面ライダーレター$(/l)に変身できます。$(br2)レイズバックルを2スタックまで収納できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:geats/desire_driver_letter"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "desire_driver_lopo",
+			"title": "デザイアドライバー (ロポ)",
+			"text": "登場作品:$(li)仮面ライダーギーツ (2022年TV放送)$(br2)$(l:geats/devices/armor)ギーツ装備一式$(/l)と共に装備すると$(l:geats/riders/lopo)仮面ライダーロポ$(/l)に変身できます。$(br2)レイズバックルを2スタックまで収納できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:geats/desire_driver_lopo"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "desire_driver_groovy",
+			"title": "デザイアドライバー (グルービー)",
+			"text": "登場作品:$(li)仮面ライダーギーツ (2022年TV放送)$(br2)$(l:geats/devices/armor)ギーツ装備一式$(/l)と共に装備すると$(l:geats/riders/groovy)仮面ライダーグルービー$(/l)に変身できます。$(br2)レイズバックルを2スタックまで収納できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:geats/desire_driver_groovy"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "desire_driver_hakubi",
+			"title": "デザイアドライバー (ハクビ)",
+			"text": "登場作品:$(li)仮面ライダーギーツ (2022年TV放送)$(br2)$(l:geats/devices/armor)ギーツ装備一式$(/l)と共に装備すると$(l:geats/riders/hakubi)仮面ライダーハクビ$(/l)に変身できます。$(br2)レイズバックルを2スタックまで収納できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:geats/desire_driver_hakubi"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "desire_driver_turbon",
+			"title": "デザイアドライバー (ターボン)",
+			"text": "登場作品:$(li)仮面ライダーギーツ (2022年TV放送)$(br2)$(l:geats/devices/armor)ギーツ装備一式$(/l)と共に装備すると$(l:geats/riders/turbon)仮面ライダーターボン$(/l)に変身できます。$(br2)レイズバックルを2スタックまで収納できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:geats/desire_driver_turbon"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "desire_driver_brali",
+			"title": "デザイアドライバー (ブラーリ)",
+			"text": "登場作品:$(li)仮面ライダーギーツ (2022年TV放送)$(br2)$(l:geats/devices/armor)ギーツ装備一式$(/l)と共に装備すると$(l:geats/riders/brali)仮面ライダーブラーリ$(/l)に変身できます。$(br2)レイズバックルを2スタックまで収納できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:geats/desire_driver_brali"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "desire_driver_gya_go",
+			"title": "デザイアドライバー (ギャーゴ)",
+			"text": "登場作品:$(li)仮面ライダーギーツ (2022年TV放送)$(br2)$(l:geats/devices/armor)ギーツ装備一式$(/l)と共に装備すると$(l:geats/riders/gya_go)仮面ライダーギャーゴ$(/l)に変身できます。$(br2)レイズバックルを2スタックまで収納できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:geats/desire_driver_gya_go"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "desire_driver_seeker",
+			"title": "デザイアドライバー (シーカー)",
+			"text": "登場作品:$(li)仮面ライダーギーツ×リバイス MOVIEバトルロワイヤル (2022年劇場公開)$(br2)$(l:geats/devices/armor)ギーツ装備一式$(/l)と共に装備すると$(l:geats/riders/seeker)仮面ライダーシーカー$(/l)に変身できます。$(br2)レイズバックルを2スタックまで収納できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:geats/desire_driver_seeker"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "desire_driver_butchi",
+			"title": "デザイアドライバー (ブッチー)",
+			"text": "登場作品:$(li)ギーツエクストラ 仮面ライダーパンクジャック (2023年配信開始)$(br2)$(l:geats/devices/armor)ギーツ装備一式$(/l)と共に装備すると$(l:geats/riders/butchi)仮面ライダーブッチー$(/l)に変身できます。$(br2)レイズバックルを2スタックまで収納できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:geats/desire_driver_butchi"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "desire_driver_revi",
+			"title": "デザイアドライバー (リバイ)",
+			"text": "登場作品:$(li)仮面ライダーギーツ×リバイス MOVIEバトルロワイヤル (2022年劇場公開)$(br2)$(l:geats/devices/armor)ギーツ装備一式$(/l)と共に装備すると$(l:geats/riders/revi)仮面ライダーリバイ$(/l)に変身できます。$(br2)レイズバックルを2スタックまで収納できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:geats/desire_driver_revi"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "desire_driver_vice",
+			"title": "デザイアドライバー (バイス)",
+			"text": "登場作品:$(li)仮面ライダーギーツ×リバイス MOVIEバトルロワイヤル (2022年劇場公開)$(br2)$(l:geats/devices/armor)ギーツ装備一式$(/l)と共に装備すると$(l:geats/riders/vice)仮面ライダーバイス$(/l)に変身できます。$(br2)レイズバックルを2スタックまで収納できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:geats/desire_driver_vice"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "desire_driver_jyamato",
+			"title": "デザイアドライバー (ジャマト)",
+			"text": "登場作品:$(li)仮面ライダーギーツ (2022年TV放送)$(br2)$(l:geats/devices/armor)ギーツ装備一式$(/l)と共に装備すると$(l:geats/riders/jyamato_rider)ジャマトライダー$(/l)に変身できます。$(br2)レイズバックルを2スタックまで収納できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:geats/desire_driver_jyamato",
+          "text": "ドロップするmob:$(li)$(l:geats/mobs/jyamatorider)ジャマトライダー$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "desire_driver_gm",
+			"title": "デザイアドライバー (GM)",
+			"text": "登場作品:$(li)仮面ライダーギーツ (2022年TV放送)$(br2)$(l:geats/devices/armor)ギーツ装備一式$(/l)と共に装備すると$(l:geats/riders/gm_rider)GMライダー$(/l)に変身できます。$(br2)レイズバックルを2スタックまで収納できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:geats/desire_driver_gm",
+          "text": "ドロップするmob:$(li)$(l:geats/mobs/gmrider)GMライダー$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "desire_driver_gm_chirami",
+			"title": "デザイアドライバー (GMグレア2)",
+			"text": "登場作品:$(li)仮面ライダーギーツ (2022年TV放送)$(br2)$(l:geats/devices/armor)ギーツ装備一式$(/l)と共に装備すると$(l:geats/riders/gm_rider_chirami)GMライダー(グレア2)$(/l)に変身できます。$(br2)レイズバックルを2スタックまで収納できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:geats/desire_driver_gm_chirami",
+          "text": "ドロップするmob:$(li)$(l:geats/mobs/gmrider)GMライダー$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "desire_driver_keibi_riders",
+			"title": "デザイアドライバー (警備ライダー)",
+			"text": "登場作品:$(li)ギーツエクストラ 仮面ライダーパンクジャック (2023年配信開始)$(br2)$(l:geats/devices/armor)ギーツ装備一式$(/l)と共に装備すると$(l:geats/riders/keibi_rider)警備ライダー$(/l)に変身できます。$(br2)レイズバックルを2スタックまで収納できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:geats/desire_driver_keibi_riders"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "desire_driver_the_end_riders",
+			"title": "デザイアドライバー (ジエンドライダー)",
+			"text": "登場作品:$(li)仮面ライダーギーツ (2022年TV放送)$(br2)$(l:geats/devices/armor)ギーツ装備一式$(/l)と共に装備すると$(l:geats/riders/the_end_rider)ジエンドライダー$(/l)に変身できます。$(br2)レイズバックルを2スタックまで収納できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:geats/desire_driver_the_end_riders",
+			"text": "ドロップするmob:$(li)$(l:geats/mobs/end_rider)ジエンドライダー$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "desire_driver_x_geats",
+			"title": "デザイアドライバー (Xギーツ)",
+			"text": "登場作品:$(li)映画 仮面ライダーギーツ 4人のエースと黒狐 (2023年劇場公開)$(br2)$(l:geats/devices/armor)ギーツ装備一式$(/l)と共に装備すると$(l:geats/riders/xgeats)仮面ライダーXギーツ$(/l)に変身できます。$(br2)レイズバックルを2スタックまで収納できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:geats/desire_driver_x_geats"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "desire_driver_dooms_geats",
+			"title": "デザイアドライバー (ドゥームズギーツ)",
+			"text": "登場作品:$(li)仮面ライダーギーツ ジャマト・アウェイキング (2024年Vシネマ発売)$(br2)$(l:geats/devices/armor)ギーツ装備一式$(/l)と共に装備すると$(l:geats/riders/dooms_geats)仮面ライダードゥームズギーツ$(/l)に変身できます。$(br2)レイズバックルを2スタックまで収納できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:geats/desire_driver_dooms_geats"
+		}
+	]
+}

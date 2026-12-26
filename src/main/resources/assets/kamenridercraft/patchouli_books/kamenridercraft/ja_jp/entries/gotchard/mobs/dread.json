@@ -1,0 +1,17 @@
+{
+	"name": "仮面ライダードレッド",
+	"icon": "kamenridercraft:gotchard_logo",
+	"category": "kamenridercraft:gotchard/mobs",
+	"sortnum": 1,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"entity": "kamenridercraft:dread",
+			"text": "登場作品:$(li)仮面ライダーガッチャード (2023年TV放送)$(br)体力: 100"
+		},
+		{
+			"type": "patchouli:text",
+			"text": "$(l:gotchard/mobs/malgam)マルガム$(/l)を撃破した際に10％の確率で出現します。$(br2)特殊行動:$(li)$(l:gotchard/items/ride_chemy_cards#tenliner_ride_chemy_card)テンライナー$(/l)をプレイヤーが所持している状態で体力が75を下回ると$(l:gotchard/riders/dread#type_three)参式$(/l)に変身します。$(br2)ドロップ品$(li)3-5 $(l:gotchard/items/blank_ride_chemy_card)ブランクカード$(/l)$(li)1 $(l:gotchard/items/replichemy_cards#steamliner_repli_chemy_card)レプリスチームライナー$(/l) (33%)$(li)1 $(l:gotchard/items/replichemy_cards#unicon_repli_chemy_card)レプリユニコン$(/l) (33%)$(li)1 $(l:gotchard/items/replichemy_cards#daiohni_repli_chemy_card)レプリダイオーニ$(/l) (33%)$(li)1 $(l:gotchard/items/replichemy_cards#madwheel_repli_chemy_card)レプリマッドウィール$(/l) (20%)$(li)1 $(l:gotchard/items/replichemy_cards#bulletbaang_repli_chemy_card)レプリバレットバーン$(/l) (20%)$(li)1 $(l:gotchard/items/replichemy_cards#apparebushido_repli_chemy_card)レプリアッパレブシドー$(/l) (20%)$(li)1 $(l:gotchard/items/replichemy_cards#kamantis_repli_chemy_card)レプリカマンティス$(/l) (20%)$(li)1 $(l:gotchard/items/glion_gold_cube)グリオンの金のキューブ$(/l) (20%)$(li)1 $(l:gotchard/items/ride_chemy_cards#crosshopper_ride_chemy_card)クロスホッパー$(/l) ($(l:gotchard/items/ride_chemy_cards#tenliner_ride_chemy_card)テンライナー$(/l)を所持している状態でのみドロップ)"
+		}
+	]
+}

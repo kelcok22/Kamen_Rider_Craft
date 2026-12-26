@@ -1,0 +1,17 @@
+{
+	"name": "超銀河王",
+	"icon": "kamenridercraft:fourze_logo",
+	"category": "kamenridercraft:fourze/mobs",
+	"sortnum": 0,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"entity": "kamenridercraft:super_gingaoh",
+			"text": "$(l:misc/blocks/boss_blocks#super_gingaoh_boss_block)超銀河王ボスブロック$(/l)を破壊することで召喚可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダー×仮面ライダー フォーゼ&オーズ MOVIE大戦MEGA MAX (2011年劇場公開)$(br2)体力: 300$(br2)特殊行動:$(li)飛行することができます。$(br2)ドロップ品$(li)9 $(l:ooo/items/cellmedal)セルメダル$(/l)$(li)9 $(l:fourze/items/astroswitch)ブランクスイッチ$(/l)$(li)1 $(l:fourze/items/astroswitches#nadeshiko_switch)なでしこスイッチ$(/l)$(li)1 $(l:fourze/devices/nadeshiko_driver)なでしこドライバー$(/l)$(li)1 $(l:fourze/devices/ginga_oh_driver)ギンガオードライバー$(/l)"
+		}
+	]
+}

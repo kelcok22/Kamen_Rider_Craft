@@ -1,0 +1,21 @@
+{
+	"name": "仮面ライダーカノンスペクター",
+	"icon": "kamenridercraft:kanon_specter_driver",
+	"category": "kamenridercraft:ghost/riders",
+	"sortnum": 6,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:kanon_specter_driver\",components:{custom_data:{slot_tex1:\"kamenridercraft:kanon_specter_ghost_eyecon\",slot_tex2:\"kamenridercraft:kanon_specter_damashii\"}},Count:1b},{id:\"kamenridercraft:ghost_legs\",Count:1b},{id:\"kamenridercraft:ghost_troso\",Count:1b},{id:\"kamenridercraft:ghost_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "カノンスペクター魂",
+			"text": "$(l:ghost/items/ghost_eyecons#kanon_specter_ghost_eyecon)カノンスペクターゴースト眼魂$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーカノンスペクター",
+			"text": "登場作品:$(li)仮面ライダースペクター×ブレイズ (2021年配信開始)$(br2)$(l:ghost/devices/ghost_driver#kanon_specter_driver)ゴーストドライバー(カノンスペクター)$(/l)を装備することで変身可能。$(br2)このフォームは全てのゴーストドライバー、メガウルオウダー使用者が変身できます。$(br2)ステータス効果:$(li)移動速度上昇"
+		}
+	]
+}

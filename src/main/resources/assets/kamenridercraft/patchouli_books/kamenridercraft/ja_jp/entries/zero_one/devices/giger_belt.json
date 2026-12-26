@@ -1,0 +1,17 @@
+{
+	"name": "ギーガーベルト",
+	"icon": "kamenridercraft:giger_belt",
+	"category": "kamenridercraft:zero_one/devices",
+	"sortnum": 17,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダーゼロワン (2019年TV放送)$(br2)$(l:zero_one/devices/armor)ゼロワン装備一式$(/l)と共に装備すると$(l:zero_one/riders/giger)ギーガー$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:zero_one/giger_belt",
+          "text": "ドロップするmob:$(li)$(l:zero_one/mobs/giger)ギーガー$(/l)"
+		}
+	]
+}

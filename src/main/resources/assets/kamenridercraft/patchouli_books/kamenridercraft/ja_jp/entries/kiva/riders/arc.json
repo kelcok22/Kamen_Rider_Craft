@@ -1,0 +1,36 @@
+{
+	"name": "仮面ライダーアーク",
+	"icon": "kamenridercraft:keyfuestle",
+	"category": "kamenridercraft:kiva/riders",
+	"sortnum": 8,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"anchor": "arc",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:arcdriver\",components:{custom_data:{slot_tex1:\"kamenridercraft:keyfuestle\"}},Count:1b},{id:\"kamenridercraft:kivalegs\",Count:1b},{id:\"kamenridercraft:kivatroso\",Count:1b},{id:\"kamenridercraft:kivahead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": " ",
+			"text": "$(l:kiva/items/fuestles#keyfuestle)ウェイクアップフエッスル(レイ/アーク)$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーアーク",
+			"text": "登場作品:$(li)劇場版 仮面ライダーキバ 魔界城の王 (2008年劇場公開)$(br2)$(l:kiva/devices/arcdriver)アークキバットベルト$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)ジャイアント II$(li)移動速度上昇 II$(li)耐性 IV$(li)採掘速度上昇$(li)攻撃力上昇 III"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "legend",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:arcdriver\",components:{custom_data:{slot_tex1:\"kamenridercraft:keyfuestle_arc_legend\"}},Count:1b},{id:\"kamenridercraft:kivalegs\",Count:1b},{id:\"kamenridercraft:kivatroso\",Count:1b},{id:\"kamenridercraft:kivahead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "レジェンドフォーム",
+			"text": "$(l:kiva/riders/arc)基本フォーム$(/l)に変身した状態で$(l:fourze/dimensions/the_moon)月$(/l)に行くことで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーアーク",
+			"text": "登場作品:$(li)劇場版 仮面ライダーキバ 魔界城の王 (2008年劇場公開)$(br2)$(l:kiva/devices/arcdriver)アークキバットベルト$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)飛行$(li)ジャイアント II$(li)移動速度上昇 II$(li)耐性 IV$(li)採掘速度上昇$(li)攻撃力上昇 III"
+		}
+	]
+}

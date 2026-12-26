@@ -1,0 +1,21 @@
+{
+	"name": "滝ライダー",
+	"icon": "kamenridercraft:taki_vampire_core",
+	"category": "kamenridercraft:ichigo/riders",
+	"sortnum": 10,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:taki_belt\",Count:1b},{id:\"kamenridercraft:ichigolegs\",Count:1b},{id:\"kamenridercraft:ichigotroso\",Count:1b},{id:\"kamenridercraft:ichigohead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": " ",
+			"text": ""
+		},
+		{
+			"type": "patchouli:text",
+			"title": "滝ライダー",
+			"text": "登場作品:$(li)仮面ライダーSPIRITS (2001年漫画連載)$(br2)$(l:ichigo/devices/taki_belt)滝ライダーベルト$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 II$(li)跳躍力上昇 III$(li)攻撃力上昇"
+		}
+	]
+}

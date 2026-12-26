@@ -1,0 +1,17 @@
+{
+	"name": "仮面ライダーゾンジス",
+	"icon": "kamenridercraft:zi_o_logo",
+	"category": "kamenridercraft:zi_o/mobs",
+	"sortnum": 6,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"entity": "kamenridercraft:zonjis",
+			"text": "体力: 60$(br2)$(l:misc/blocks/boss_blocks#quartzer_boss_block)クォーツァーボスブロック$(/l)を破壊することで召喚可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)劇場版 仮面ライダージオウ Over Quartzer (2019年劇場公開)$(br2)体力: 60$(br2)ドロップ品$(li)4-6 $(l:zi_o/items/blank_watch)ブランクライドウォッチ$(/l)$(li)1 $(l:zi_o/items/ridewatches#zonjis_ridewatch)ゾンジスライドウォッチ$(/l)$(li)1 $(l:zi_o/items/ridewatches#shin_ridewatch)シンライドウォッチ$(/l) (33%)$(li)1 $(l:zi_o/items/ridewatches#zo_ridewatch)ZOライドウォッチ$(/l) (33%)$(li)1 $(l:zi_o/items/ridewatches#j_ridewatch)Jライドウォッチ$(/l) (33%)"
+		}
+	]
+}

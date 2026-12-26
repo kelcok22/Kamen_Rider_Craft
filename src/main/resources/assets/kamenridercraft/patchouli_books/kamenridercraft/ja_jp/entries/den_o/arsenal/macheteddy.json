@@ -1,0 +1,16 @@
+{
+	"name": "マチェーテディ",
+	"icon": "kamenridercraft:macheteddy",
+	"category": "kamenridercraft:den_o/arsenal",
+	"sortnum": 15,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)劇場版 さらば仮面ライダー電王 ファイナル・カウントダウン (2008年劇場公開)$(br2)$(l:den_o/riders/new_den_o)仮面ライダーNEW電王$(/l)の使用する武器として登場しました。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:den_o/macheteddy"
+		}
+	]
+}

@@ -1,0 +1,19 @@
+{
+	"name": "シミーロット",
+	"icon": "kamenridercraft:shimi_lot",
+	"category": "kamenridercraft:saber/arsenal",
+	"sortnum": 21,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダーセイバー (2020年TV放送)$(br2)$(l:saber/mobs/shimi)シミー$(/l)の使用する武器として登場しました。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:shimi_lot",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:saber/mobs/shimi)シミー$(/l)"
+		}
+	]
+}

@@ -1,0 +1,16 @@
+{
+	"name": "ミューズフォン バーストモード",
+	"icon": "kamenridercraft:muez_phone_burst",
+	"category": "kamenridercraft:faiz/arsenal",
+	"sortnum": 19,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダー555 20th パラダイス・リゲインド (2024年劇場公開)$(br2)$(l:faiz/riders/muez)仮面ライダーミューズ$(/l)の使用する武器として登場しました。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:faiz/muez_phone_burst"
+		}
+	]
+}

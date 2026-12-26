@@ -1,0 +1,36 @@
+{
+	"name": "仮面ライダーファルシオン",
+	"icon": "kamenridercraft:haken_bladriver_falchion",
+	"category": "kamenridercraft:saber/riders",
+	"sortnum": 10,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"anchor": "eternal_phoenix",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:haken_bladriver_falchion\",components:{custom_data:{slot_tex1:\"kamenridercraft:eternal_phoenix_wonder_ride_book_falchion\"}},Count:1b},{id:\"kamenridercraft:saberlegs\",Count:1b},{id:\"kamenridercraft:sabertroso\",Count:1b},{id:\"kamenridercraft:saberhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "エターナルフェニックス",
+			"text": "$(l:saber/items/wonder_ride_books#eternal_phoenix_wonder_ride_book)エターナルフェニックス$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーファルシオン",
+			"text": "登場作品:$(li)劇場短編 仮面ライダーセイバー 不死鳥の剣士と破滅の本 (2020年劇場公開)$(br2)$(l:saber/devices/haken_bladriver#haken_bladriver_falchion)覇剣ブレードライバー(ファルシオン)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)スラッシュ$(li)攻撃力上昇 (武器装備時)$(li)再生能力$(li)採掘速度上昇 III$(li)飛行"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "amazing_siren",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:haken_bladriver_falchion\",components:{custom_data:{slot_tex1:\"kamenridercraft:amazing_siren_wonder_ride_book\"}},Count:1b},{id:\"kamenridercraft:saberlegs\",Count:1b},{id:\"kamenridercraft:sabertroso\",Count:1b},{id:\"kamenridercraft:saberhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "アメイジングセイレーン",
+			"text": "$(l:saber/items/wonder_ride_books#amazing_siren_wonder_ride_book)アメイジングセイレーン$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーファルシオン",
+			"text": "登場作品:$(li)仮面ライダーセイバー 深罪の三重奏 (2022年Vシネマ発売)$(br2)$(l:saber/devices/haken_bladriver#haken_bladriver_falchion)覇剣ブレードライバー(ファルシオン)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)スラッシュ$(li)移動速度上昇 VII$(li)耐性 IV$(li)再生能力$(li)採掘速度上昇 III$(li)跳躍力上昇 VII$(li)攻撃力上昇 III$(li)飛行"
+		}
+	]
+}

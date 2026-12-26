@@ -1,0 +1,33 @@
+{
+	"name": "ドゥームズドライバー",
+	"icon": "kamenridercraft:dooms_driver_buckle_solomon",
+	"category": "kamenridercraft:saber/devices",
+	"sortnum": 5,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"anchor": "dooms_driver_buckle_solomon",
+			"text": "登場作品:$(li)仮面ライダーセイバー (2020年TV放送)$(br2)$(l:saber/devices/armor)セイバー装備一式$(/l)と共に装備すると$(l:saber/riders/solomon)仮面ライダーソロモン$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:dooms_driver_buckle_solomon",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:saber/mobs/solomon)仮面ライダーソロモン$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "dooms_driver_buckle_storious",
+			"title": "ドゥームズドライバー (ストリウス)",
+			"text": "登場作品:$(li)仮面ライダーセイバー (2020年TV放送)$(br2)$(l:saber/devices/armor)セイバー装備一式$(/l)と共に装備すると$(l:saber/riders/storious)仮面ライダーストリウス$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:dooms_driver_buckle_storious",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:saber/mobs/storious_rider)仮面ライダーストリウス$(/l)"
+		}
+	]
+}

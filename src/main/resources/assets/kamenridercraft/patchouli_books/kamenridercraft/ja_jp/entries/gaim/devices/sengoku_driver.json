@@ -1,0 +1,308 @@
+{
+	"name": "戦極ドライバー",
+	"icon": "kamenridercraft:sengoku_driver_gaim",
+	"category": "kamenridercraft:gaim/devices",
+	"sortnum": 1,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"anchor": "sengoku_driver_gaim",
+			"text": "登場作品:$(li)仮面ライダー鎧武 (2013年TV放送)$(br2)$(l:gaim/devices/armor)鎧武装備一式$(/l)と共に装備すると$(l:gaim/riders/gaim#orange)アーマードライダー鎧武$(/l)に変身できます。$(br2)ロックシードを3スタックまで収納できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:gaim/sengoku_driver_gaim"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "sengoku_driver_baron",
+			"title": "戦極ドライバー(バロン)",
+			"text": "登場作品:$(li)仮面ライダー鎧武 (2013年TV放送)$(br2)$(l:gaim/devices/armor)鎧武装備一式$(/l)と共に装備すると$(l:gaim/riders/baron#banana)アーマードライダーバロン$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:gaim/sengoku_driver_baron"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "sengoku_driver_ryugen",
+			"title": "戦極ドライバー(龍玄)",
+			"text": "登場作品:$(li)仮面ライダー鎧武 (2013年TV放送)$(br2)$(l:gaim/devices/armor)鎧武装備一式$(/l)と共に装備すると$(l:gaim/riders/ryugen#budou)アーマードライダー龍玄$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:gaim/sengoku_driver_ryugen"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "sengoku_driver_zangetsu",
+			"title": "戦極ドライバー(斬月)",
+			"text": "登場作品:$(li)仮面ライダー鎧武 (2013年TV放送)$(br2)$(l:gaim/devices/armor)鎧武装備一式$(/l)と共に装備すると$(l:gaim/riders/zangetsu#melon)アーマードライダー斬月$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:gaim/sengoku_driver_zangetsu"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "sengoku_driver_gridon",
+			"title": "戦極ドライバー(グリドン)",
+			"text": "登場作品:$(li)仮面ライダー鎧武 (2013年TV放送)$(br2)$(l:gaim/devices/armor)鎧武装備一式$(/l)と共に装備すると$(l:gaim/riders/gridon#donguri)アーマードライダーグリドン$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:gaim/sengoku_driver_gridon"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "sengoku_driver_kurokage",
+			"title": "戦極ドライバー(黒影)",
+			"text": "登場作品:$(li)仮面ライダー鎧武 (2013年TV放送)$(br2)$(l:gaim/devices/armor)鎧武装備一式$(/l)と共に装備すると$(l:gaim/riders/kurokage#matsubokkuri)アーマードライダー黒影$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:gaim/sengoku_driver_kurokage"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "sengoku_driver_bravo",
+			"title": "戦極ドライバー(ブラーボ)",
+			"text": "登場作品:$(li)仮面ライダー鎧武 (2013年TV放送)$(br2)$(l:gaim/devices/armor)鎧武装備一式$(/l)と共に装備すると$(l:gaim/riders/bravo#durian)アーマードライダーブラーボ$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:gaim/sengoku_driver_bravo"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "sengoku_driver_knuckle",
+			"title": "戦極ドライバー(ナックル)",
+			"text": "登場作品:$(li)仮面ライダー鎧武 (2013年TV放送)$(br2)$(l:gaim/devices/armor)鎧武装備一式$(/l)と共に装備すると$(l:gaim/riders/knuckle#kurumi)アーマードライダーナックル$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:gaim/sengoku_driver_knuckle"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "sengoku_driver_bujin_gaim",
+			"title": "戦極ドライバー(武神鎧武)",
+			"text": "登場作品:$(li)仮面ライダー×仮面ライダー 鎧武&ウィザード 天下分け目の戦国MOVIE大合戦 (2013年劇場公開)$(br2)$(l:gaim/devices/armor)鎧武装備一式$(/l)と共に装備すると$(l:gaim/riders/bujin_gaim#blood_orange)アーマードライダー武神鎧武$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:gaim/sengoku_driver_bujin_gaim"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "sengoku_driver_fifteen",
+			"title": "戦極ドライバー(フィフティーン)",
+			"text": "登場作品:$(li)平成ライダー対昭和ライダー 仮面ライダー大戦 feat.スーパー戦隊 (2014年劇場公開)$(br2)$(l:gaim/devices/armor)鎧武装備一式$(/l)と共に装備すると$(l:gaim/riders/fifteen)アーマードライダーフィフティーン$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:gaim/sengoku_driver_fifteen"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "sengoku_driver_mars",
+			"title": "戦極ドライバー(マルス)",
+			"text": "登場作品:$(li)劇場版 仮面ライダー鎧武 サッカー大決戦!黄金の果実争奪杯! (2014年劇場公開)$(br2)$(l:gaim/devices/armor)鎧武装備一式$(/l)と共に装備すると$(l:gaim/riders/mars)アーマードライダーマルス$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:gaim/sengoku_driver_mars"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "sengoku_driver_kamuro",
+			"title": "戦極ドライバー(冠)",
+			"text": "登場作品:$(li)劇場版 仮面ライダー鎧武 サッカー大決戦!黄金の果実争奪杯! (2014年劇場公開)$(br2)$(l:gaim/devices/armor)鎧武装備一式$(/l)と共に装備すると$(l:gaim/riders/kamuro)アーマードライダー冠$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:gaim/sengoku_driver_kamuro"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "sengoku_driver_jam",
+			"title": "戦極ドライバー(邪武)",
+			"text": "登場作品:$(li)仮面ライダー鎧武 (2013年TV放送)$(br2)$(l:gaim/devices/armor)鎧武装備一式$(/l)と共に装備すると$(l:gaim/riders/jam)アーマードライダー邪武$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:gaim/sengoku_driver_jam"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "sengoku_driver_kurokage_troopers",
+			"title": "戦極ドライバー(黒影トルーパー)",
+			"text": "登場作品:$(li)仮面ライダー鎧武 (2013年TV放送)$(br2)$(l:gaim/devices/armor)鎧武装備一式$(/l)と共に装備するとa $(l:gaim/riders/kurokage_trooper)黒影トルーパー$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:sengoku_driver_kurokage_troopers",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:gaim/mobs/kurokage_trooper)黒影トルーパー$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "sengoku_driver_idunn",
+			"title": "戦極ドライバー(イドゥン)",
+			"text": "登場作品:$(li)鎧武外伝 仮面ライダー斬月 (2015年Vシネマ発売)$(br2)$(l:gaim/devices/armor)鎧武装備一式$(/l)と共に装備すると$(l:gaim/riders/idunn)アーマードライダーイドゥン$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:gaim/sengoku_driver_idunn"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "sengoku_driver_duke",
+			"title": "戦極ドライバー(デューク)",
+			"text": "登場作品:$(li)鎧武外伝 仮面ライダーデューク (2015年Vシネマ発売)$(br2)$(l:gaim/devices/armor)鎧武装備一式$(/l)と共に装備すると$(l:gaim/riders/duke#lemon)アーマードライダーデューク$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:gaim/sengoku_driver_duke"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "sengoku_driver_black_baron",
+			"title": "戦極ドライバー(ブラックバロン)",
+			"text": "登場作品:$(li)鎧武外伝 仮面ライダーナックル (2015年Vシネマ発売)$(br2)$(l:gaim/devices/armor)鎧武装備一式$(/l)と共に装備すると$(l:gaim/riders/black_baron)アーマードライダーブラックバロン$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:sengoku_driver_black_baron",
+			"title": " ",
+			"text": "サバイバルでの入手は現時点で不可能です。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "sengoku_driver_saver",
+			"title": "戦極ドライバー(セイヴァー)",
+			"text": "登場作品:$(li)鎧武外伝 仮面ライダーデューク (2015年Vシネマ発売)$(br2)$(l:gaim/devices/armor)鎧武装備一式$(/l)と共に装備すると$(l:gaim/riders/saver)アーマードライダーセイヴァー$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:gaim/sengoku_driver_saver"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "sengoku_driver_maja",
+			"title": "戦極ドライバー(魔邪)",
+			"text": "登場作品:$(li)仮面ライダー鎧武 ファイナルステージ＆番組キャストトークショー (2014年上演)$(br2)$(l:gaim/devices/armor)鎧武装備一式$(/l)と共に装備すると$(l:gaim/riders/maja)アーマードライダー魔邪$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:gaim/sengoku_driver_maja"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "sengoku_driver_sylphi",
+			"title": "戦極ドライバー(シルフィー)",
+			"text": "登場作品:$(li)鎧武外伝 仮面ライダーグリドンVS仮面ライダーブラーボ (2020年公開)$(br2)$(l:gaim/devices/armor)鎧武装備一式$(/l)と共に装備すると$(l:gaim/riders/sylphi)アーマードライダーシルフィー$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:gaim/sengoku_driver_sylphi"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "sengoku_driver_gaim_natsumikan",
+			"title": "戦極ドライバー(鎧武ナツミカン)",
+			"text": "登場作品:$(li)S.I.C. HERO SAGA MASKED RIDER DECADE EDITION -オーズの世界- (2015年小説刊行)$(br2)$(l:gaim/devices/armor)鎧武装備一式$(/l)と共に装備すると$(l:gaim/riders/gaim_natsumikan)アーマードライダー鎧武ナツミカンアームズ$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:gaim/sengoku_driver_gaim_natsumikan"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "sengoku_driver_proto_gaim",
+			"title": "戦極ドライバー(プロト鎧武)",
+			"text": "登場作品:$(li)『仮面ライダー斬月』 -鎧武外伝- (2019年上演)$(br2)$(l:gaim/devices/armor)鎧武装備一式$(/l)と共に装備すると$(l:gaim/riders/proto_gaim)アーマードライダープロト鎧武$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:gaim/sengoku_driver_proto_gaim"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "sengoku_driver_proto_baron",
+			"title": "戦極ドライバー(プロトバロン)",
+			"text": "登場作品:$(li)『仮面ライダー斬月』 -鎧武外伝- (2019年上演)$(br2)$(l:gaim/devices/armor)鎧武装備一式$(/l)と共に装備すると$(l:gaim/riders/proto_baron)アーマードライダープロトバロン$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:gaim/sengoku_driver_proto_baron"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "sengoku_driver_proto_ryugen",
+			"title": "戦極ドライバー(プロト龍玄)",
+			"text": "登場作品:$(li)『仮面ライダー斬月』 -鎧武外伝- (2019年上演)$(br2)$(l:gaim/devices/armor)鎧武装備一式$(/l)と共に装備すると$(l:gaim/riders/proto_ryugen)アーマードライダープロト龍玄$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:gaim/sengoku_driver_proto_ryugen"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "sengoku_driver_proto_gridon",
+			"title": "戦極ドライバー(プロトグリドン)",
+			"text": "登場作品:$(li)『仮面ライダー斬月』 -鎧武外伝- (2019年上演)$(br2)$(l:gaim/devices/armor)鎧武装備一式$(/l)と共に装備すると$(l:gaim/riders/proto_gridon)アーマードライダープロトグリドン$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:gaim/sengoku_driver_proto_gridon"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "sengoku_driver_proto_bravo",
+			"title": "戦極ドライバー(プロトブラーボ)",
+			"text": "登場作品:$(li)『仮面ライダー斬月』 -鎧武外伝- (2019年上演)$(br2)$(l:gaim/devices/armor)鎧武装備一式$(/l)と共に装備すると$(l:gaim/riders/proto_bravo)アーマードライダープロトブラーボ$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:gaim/sengoku_driver_proto_bravo"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "sengoku_driver_incomplete",
+			"title": "未完成戦極ドライバー",
+			"text": "登場作品:$(li)仮面ライダー鎧武 (2013年TV放送)$(br2)"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:gaim/sengoku_driver_incomplete"
+		}
+	]
+}

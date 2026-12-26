@@ -1,0 +1,16 @@
+{
+	"name": "Gソムリエナイフ",
+	"icon": "kamenridercraft:g_sommelier_knife",
+	"category": "kamenridercraft:g/arsenal",
+	"sortnum": 1,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダーG (2009年TV放送)$(br2)$(l:g/riders/g)仮面ライダーG$(/l)の使用する武器として登場しました。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:g/g_sommelier_knife"
+		}
+	]
+}

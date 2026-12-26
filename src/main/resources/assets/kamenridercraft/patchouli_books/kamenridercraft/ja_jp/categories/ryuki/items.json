@@ -1,0 +1,7 @@
+{
+	"parent": "kamenridercraft:ryuki/main",
+    "name": "アドベントカード",
+    "description": "武器召喚や能力発動以外の効果をもったアドベントカードの一覧です。",
+    "icon": "kamenridercraft:dragreder_advent",
+    "sortnum": 2
+}

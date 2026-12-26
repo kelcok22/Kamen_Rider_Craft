@@ -1,0 +1,21 @@
+{
+	"name": "仮面ライダーザイア",
+	"icon": "kamenridercraft:zaia_thousandriver_zaia",
+	"category": "kamenridercraft:zero_one/riders",
+	"sortnum": 6,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:zaia_thousandriver_zaia\",Count:1b},{id:\"kamenridercraft:zero_onelegs\",Count:1b},{id:\"kamenridercraft:zero_onetroso\",Count:1b},{id:\"kamenridercraft:zero_onehead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": " ",
+			"text": ""
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーザイア",
+			"text": "登場作品:$(li)ゼロワン Others 仮面ライダー滅亡迅雷 (2021年Vシネマ発売)$(br2)$(l:zero_one/devices/zaia_thousandriver#zaia_thousandriver_zaia)ザイアサウザンドライバー(ザイア)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 II$(li)耐性 II$(li)跳躍力上昇 II$(li)攻撃力上昇 III"
+		}
+	]
+}

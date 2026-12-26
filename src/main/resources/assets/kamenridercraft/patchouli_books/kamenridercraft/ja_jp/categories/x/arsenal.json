@@ -1,0 +1,7 @@
+{
+	"parent": "kamenridercraft:x/main",
+    "name": "武器",
+    "description": "仮面ライダーXに関連するすべての武器の一覧です。また、このカテゴリ内の武器は$(l:misc/items/rider_circuit)ライダーサーキット$(/l)を使い金床で修理することが可能です。",
+    "icon": "kamenridercraft:ridol_stick",
+    "sortnum": 3
+}

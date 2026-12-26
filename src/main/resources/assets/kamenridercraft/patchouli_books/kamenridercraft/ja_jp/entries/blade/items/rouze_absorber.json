@@ -1,0 +1,16 @@
+{
+	"name": "ラウズアブゾーバー",
+	"icon": "kamenridercraft:rouze_absorber",
+	"category": "kamenridercraft:blade/items",
+	"sortnum": 2,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダーブレイド (2004年TV放送)$(br2)$(l:blade/devices/blay_buckle)ブレイバックル$(/l)装備時に所持していると$(l:blade/riders/blade#jack)ジャックフォーム$(/l)と$(l:blade/riders/blade#king)キングフォーム$(/l)に変身できます。$(br2)$(l:blade/devices/garren_buckle)ギャレンバックル$(/l)装備時に所持していると$(l:blade/riders/garren#jack)ジャックフォーム$(/l)と$(l:blade/riders/garren#king)キングフォーム$(/l)に変身できます。$(br2)$(l:blade/devices/leangle_buckle)レンゲルバックル$(/l)装備時に所持していると$(l:blade/riders/leangle#jack)ジャックフォーム$(/l)と$(l:blade/riders/leangle#king)キングフォーム$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:blade/rouze_absorber"
+		}
+	]
+}

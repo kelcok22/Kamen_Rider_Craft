@@ -1,0 +1,7 @@
+{
+	"parent": "kamenridercraft:gotchard/main",
+    "name": "ライダー",
+    "description": "仮面ライダーガッチャードに関連するプレイヤーが変身可能なライダーと擬似ライダー一覧です。",
+    "icon": "kamenridercraft:gotchard_head",
+    "sortnum": 0
+}

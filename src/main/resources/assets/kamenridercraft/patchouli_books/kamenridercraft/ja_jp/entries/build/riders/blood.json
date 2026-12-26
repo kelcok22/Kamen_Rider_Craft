@@ -1,0 +1,21 @@
+{
+	"name": "仮面ライダーブラッド",
+	"icon": "kamenridercraft:build_driver_blood",
+	"category": "kamenridercraft:build/riders",
+	"sortnum": 4,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:build_driver_blood\",Count:1b},{id:\"kamenridercraft:buildlegs\",Count:1b},{id:\"kamenridercraft:buildtroso\",Count:1b},{id:\"kamenridercraft:buildhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": " ",
+			"text": ""
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーブラッド",
+			"text": "登場作品:$(li)劇場版 仮面ライダービルド Be The One (2018年劇場公開)$(br2)$(l:build/devices/build_driver#build_driver_blood)ビルドドライバー(ブラッド)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 III$(li)耐性 II$(li)暗視$(li)採掘速度上昇 II$(li)跳躍力上昇 II$(li)攻撃力上昇 IV$(li)飛行"
+		}
+	]
+}

@@ -1,0 +1,7 @@
+{
+    "parent": "kamenridercraft:main/reiwa",
+    "name": "仮面ライダーゼッツ",
+    "description": "仮面ライダーゼッツに関連するカテゴリー一覧です。",
+    "icon": "kamenridercraft:zeztz_logo",
+    "sortnum": 6
+}

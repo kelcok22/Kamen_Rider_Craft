@@ -1,0 +1,24 @@
+{
+	"name": "カブト装備一式",
+	"icon": "kamenridercraft:kabutohead",
+	"category": "kamenridercraft:kabuto/devices",
+	"sortnum": 0,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "クウガ系ライダーのベルトと共に装備することで、該当するライダーや疑似ライダーに変身することができます。$(br2)ドロップするmob:$(li)$(l:kabuto/mobs/zectrooper)ゼクトルーパー(一般隊員)$(/l)$(li)$(l:kabuto/mobs/shadow_trooper)ゼクトルーパー(シャドウ隊員)$(/l)$(li)$(l:kabuto/mobs/neotrooper)ネオトルーパー$(/l)$(li)$(l:kabuto/mobs/caucasus)仮面ライダーコーカサス$(/l)"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:kabuto/kabutohead"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:kabuto/kabutotroso"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:kabuto/kabutolegs"
+		}
+	]
+}

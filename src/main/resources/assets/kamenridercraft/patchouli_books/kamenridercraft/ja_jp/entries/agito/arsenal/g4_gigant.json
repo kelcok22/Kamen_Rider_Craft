@@ -1,0 +1,16 @@
+{
+	"name": "ギガント",
+	"icon": "kamenridercraft:g4_gigant",
+	"category": "kamenridercraft:agito/arsenal",
+	"sortnum": 16,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)劇場版 仮面ライダーアギト PROJECT G4 (2001年劇場公開)$(br2)$(l:agito/riders/g4)仮面ライダーG4$(/l)の使用する武器として登場しました。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:agito/g4_gigant"
+		}
+	]
+}

@@ -1,0 +1,7 @@
+{
+	"parent": "kamenridercraft:den_o/main",
+    "name": "構造物",
+    "description": "仮面ライダー電王に関連するすべての構造物の一覧です。",
+    "icon": "kamenridercraft:denliner_side_with_line",
+    "sortnum": 6
+}

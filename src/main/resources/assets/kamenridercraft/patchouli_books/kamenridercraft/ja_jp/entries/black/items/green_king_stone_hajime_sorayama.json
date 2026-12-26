@@ -1,0 +1,19 @@
+{
+	"name": "キングストーン〈月の石〉(空山基 Ver.)",
+	"icon": "kamenridercraft:green_king_stone_hajime_sorayama",
+	"category": "kamenridercraft:black/items",
+	"sortnum": 6,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)MEDICOM TOY 25th ANNIVERSARY EXHIBITION (2021年開催)$(br2)$(l:black/devices/shadow_charger)シャドーチャージャー$(/l)装備時に使用すると$(l:black/riders/shadow_moon#hajime_sorayama)基本フォーム(空山基 Ver.)$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:green_king_stone_hajime_sorayama",
+			"title": " ",
+			"text": "サバイバルでの入手は現時点で不可能です。"
+		}
+	]
+}

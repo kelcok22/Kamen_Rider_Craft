@@ -1,0 +1,16 @@
+{
+	"name": "ガッチャーイグナイター",
+	"icon": "kamenridercraft:gotchar_igniter",
+	"category": "kamenridercraft:gotchard/items",
+	"sortnum": 3,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダーガッチャード (2023年TV放送)$(br2)$(l:gotchard/devices/valvaradriver)ヴァルバラドライバー$(/l)の作成に使用されます。$(br2)$(l:gotchard/devices/gotchardriver)ガッチャードライバー$(/l)装備時に使用すると$(l:gotchard/riders/gotchard#fire_steamhopper)ファイヤーガッチャード$(/l)に変身できます。$(br2)$(l:gotchard/devices/gotchardriver_daybreak)ガッチャードライバー(デイブレイクVer.)$(/l)装備時に使用すると$(l:gotchard/riders/gotchard_daybreak#fire)ファイヤーガッチャードデイブレイク$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:gotchard/gotchar_igniter"
+		}
+	]
+}

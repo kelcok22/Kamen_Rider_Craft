@@ -1,0 +1,7 @@
+{
+    "parent": "kamenridercraft:main/other",
+    "name": "仮面ライダーアマゾンズ",
+    "description": "仮面ライダーアマゾンズに関連するカテゴリー一覧です。",
+    "icon": "kamenridercraft:amazonshead",
+    "sortnum": 0
+}

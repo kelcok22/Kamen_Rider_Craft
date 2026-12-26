@@ -1,0 +1,24 @@
+{
+	"name": "スーパー1装備一式",
+	"icon": "kamenridercraft:super_1head",
+	"category": "kamenridercraft:super-1/devices",
+	"sortnum": 0,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "$(l:super_1/devices/cyclode)サイクロード$(/l)と共に装備すると$(l:super_1/riders/super_1)スーパー1$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:super_1/super_1head"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:super_1/super_1troso"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:super_1/super_1legs"
+		}
+	]
+}

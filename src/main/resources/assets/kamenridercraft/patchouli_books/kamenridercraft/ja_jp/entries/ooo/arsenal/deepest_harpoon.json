@@ -1,0 +1,19 @@
+{
+	"name": "ディーペストハープーン",
+	"icon": "kamenridercraft:deepest_harpoon",
+	"category": "kamenridercraft:ooo/arsenal",
+	"sortnum": 5,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダー×仮面ライダー フォーゼ&オーズ MOVIE大戦MEGA MAX (2011年劇場公開)$(br2)$(l:ooo/riders/poseidon)仮面ライダーポセイドン$(/l)の使用する武器として登場しました。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:deepest_harpoon",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:ooo/mobs/poseidon)仮面ライダーポセイドン$(/l)"
+		}
+	]
+}

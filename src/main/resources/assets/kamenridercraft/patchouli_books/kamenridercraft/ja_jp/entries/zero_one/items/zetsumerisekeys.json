@@ -1,0 +1,266 @@
+{
+	"name": "ゼツメライズキー",
+	"icon": "kamenridercraft:dire_wolf_zetsumerisekey",
+	"category": "kamenridercraft:zero_one/items",
+	"sortnum": 4,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"anchor": "dire_wolf_zetsumerisekey",
+			"text": "登場作品:$(li)ゼロワン Others 仮面ライダーバルカン & バルキリー (2021年Vシネマ発売)$(br2)$(l:zero_one/devices/aims_shotriser#shotriser_vulcan)エイムズショットライザー(バルカン)$(/l)装備時に使用すると$(l:zero_one/riders/vulcan#lone_wolf)ローンウルフ$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:dire_wolf_zetsumerisekey",
+			"text": "ドロップするmob:$(li)$(l:zero_one/mobs/dire_wolf_sold_magia)ダイアウルフソルドマギア$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "serval_tiger_zetsumerisekey",
+			"title": "サーバルタイガーゼツメライズキー",
+			"text": "登場作品:$(li)ゼロワン Others 仮面ライダーバルカン & バルキリー (2021年Vシネマ発売)$(br2)$(l:zero_one/devices/aims_shotriser#shotriser_valkyrie)エイムズショットライザー(バルキリー)$(/l)装備時に使用すると$(l:zero_one/riders/valkyrie#justice_serval)ジャスティスサーバル$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:serval_tiger_zetsumerisekey",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:zero_one/mobs/serval_tiger_sold_magia)サーバルタイガーソルドマギア$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "awaking_arsino_zetsumerisekey",
+			"title": "アウェイキングアルシノゼツメライズキー",
+			"text": "登場作品:$(li)仮面ライダーゼロワン (2019年TV放送)$(br2)$(l:zero_one/devices/zaia_thousandriver#zaia_thousandriver)ザイアサウザンドライバー(サウザー)$(/l)の作成に使用されます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:awaking_arsino_zetsumerisekey",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#zaia_3d_printer)ザイア3dプリンター$(/l)に$(l:zero_one/items/blank_progrisekey)ブランクプログライズキー$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "eden_zetsumerisekey",
+			"title": "エデンゼツメライズキー",
+			"text": "登場作品:$(li)劇場版 仮面ライダーゼロワン REAL×TIME (2020年劇場公開)$(br2)$(l:zero_one/devices/eden_driver#eden_driver)エデンドライバー(エデン)$(/l)の作成に使用されます。$(br2)$(l:zero_one/devices/eden_driver#eden_driver_lucifer)エデンドライバー(ルシファー)$(/l)の作成に使用されます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:eden_zetsumerisekey",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:zero_one/mobs/eden)仮面ライダーエデン$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "triceratops_zetsumerisekey",
+			"title": "トリケラトプスゼツメライズキー",
+			"text": "登場作品:$(li)ゼロワン Others 仮面ライダー滅亡迅雷 (2021年Vシネマ発売)$(br2)$(l:zero_one/devices/zaia_thousandriver#zaia_thousandriver_zaia)ザイアサウザンドライバー(ザイア)$(/l)の作成に使用されます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:triceratops_zetsumerisekey",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:zero_one/mobs/zaia)仮面ライダーザイア$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "carnotaurus_zetsumerisekey",
+			"title": "カルノタウルスゼツメライズキー",
+			"text": "登場作品:$(li)ゼロワン Others 仮面ライダー滅亡迅雷 (2021年Vシネマ発売)$(br2)$(l:zero_one/devices/zaia_thousandriver#zaia_thousandriver_zaia)ザイアサウザンドライバー(ザイア)$(/l)の作成に使用されます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:carnotaurus_zetsumerisekey",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:zero_one/mobs/zaia)仮面ライダーザイア$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "massbrain_zetsumerisekey",
+			"title": "マスブレインゼツメライズキー",
+			"text": "登場作品:$(li)ゼロワン Others 仮面ライダー滅亡迅雷 (2021年Vシネマ発売)$(br2)$(l:zero_one/devices/metsuboujinrai_driver)滅亡迅雷ドライバー$(/l)の作成に使用されます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:massbrain_zetsumerisekey",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:zero_one/mobs/zaia)仮面ライダーザイア$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "berotha_zetsumerisekey",
+			"title": "ベローサゼツメライズキー",
+			"text": "登場作品:$(li)仮面ライダーゼロワン (2019年TV放送)$(br2)$(l:zero_one/devices/zetsumeriser#zetsumeriser_berotha)ゼツメライザー(ベローサマギア)$(/l)の作成に使用されます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:berotha_zetsumerisekey",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:zero_one/mobs/magia)マギア$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "kuehne_zetsumerisekey",
+			"title": "クエネゼツメライズキー",
+			"text": "登場作品:$(li)仮面ライダーゼロワン (2019年TV放送)$(br2)$(l:zero_one/devices/zetsumeriser#zetsumeriser_kuehne)ゼツメライザー(クエネマギア)$(/l)の作成に使用されます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:kuehne_zetsumerisekey",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:zero_one/mobs/magia)マギア$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "ekal_zetsumerisekey",
+			"title": "エカルゼツメライズキー",
+			"text": "登場作品:$(li)仮面ライダーゼロワン (2019年TV放送)$(br2)$(l:zero_one/devices/zetsumeriser#zetsumeriser_ekal)ゼツメライザー(エカルマギア)$(/l)の作成に使用されます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:ekal_zetsumerisekey",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:zero_one/mobs/magia)マギア$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "neohi_zetsumerisekey",
+			"title": "ネオヒゼツメライズキー",
+			"text": "登場作品:$(li)仮面ライダーゼロワン (2019年TV放送)$(br2)$(l:zero_one/devices/zetsumeriser#zetsumeriser_neohi)ゼツメライザー(ネオヒマギア)$(/l)の作成に使用されます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:neohi_zetsumerisekey",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:zero_one/mobs/magia)マギア$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "onycho_zetsumerisekey",
+			"title": "オニコゼツメライズキー",
+			"text": "登場作品:$(li)仮面ライダーゼロワン (2019年TV放送)$(br2)$(l:zero_one/devices/zetsumeriser#zetsumeriser_onycho)ゼツメライザー(オニコマギア)$(/l)の作成に使用されます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:onycho_zetsumerisekey",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:zero_one/mobs/magia)マギア$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "vicarya_zetsumerisekey",
+			"title": "ビカリアゼツメライズキー",
+			"text": "登場作品:$(li)仮面ライダーゼロワン (2019年TV放送)$(br2)$(l:zero_one/devices/zetsumeriser#zetsumeriser_vicarya)ゼツメライザー(ビカリアマギア)$(/l)の作成に使用されます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:vicarya_zetsumerisekey",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:zero_one/mobs/magia)マギア$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "gaeru_zetsumerisekey",
+			"title": "ガエルゼツメライズキー",
+			"text": "登場作品:$(li)仮面ライダーゼロワン (2019年TV放送)$(br2)$(l:zero_one/devices/zetsumeriser#zetsumeriser_gaeru)ゼツメライザー(ガエルマギア)$(/l)の作成に使用されます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:gaeru_zetsumerisekey",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:zero_one/mobs/magia)マギア$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "mammoth_zetsumerisekey",
+			"title": "マンモスゼツメライズキー",
+			"text": "登場作品:$(li)仮面ライダーゼロワン (2019年TV放送)$(br2)$(l:zero_one/devices/zetsumeriser#zetsumeriser_mammoth)ゼツメライザー(マンモスマギア)$(/l)の作成に使用されます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:mammoth_zetsumerisekey",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:zero_one/mobs/magia)マギア$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "dodo_zetsumerisekey",
+			"title": "ドードーゼツメライズキー",
+			"text": "登場作品:$(li)仮面ライダーゼロワン (2019年TV放送)$(br2)$(l:zero_one/devices/zetsumeriser#zetsumeriser_dodo)ゼツメライザー(ドードーマギア)$(/l)の作成に使用されます。$(br2)$(l:zero_one/devices/zetsumeriser#zetsumeriser_dodo_custom)ゼツメライザー(ドードーマギア改)$(/l)の作成に使用されます。$(br2)$(l:zero_one/devices/zetsumeriser#zetsumeriser_dodo_custom_two)ゼツメライザー(ドードーマギア改[#12~])$(/l)の作成に使用されます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:dodo_zetsumerisekey",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:zero_one/mobs/dodo_magia)ドードーマギア$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "arsino_zetsumerisekey",
+			"title": "アルシノゼツメライズキー",
+			"text": "登場作品:$(li)仮面ライダーゼロワン (2019年TV放送)$(br2)$(l:zero_one/devices/zetsumeriser#zetsumeriser_arsino)ゼツメライザー(アルシノマギア)$(/l)の作成に使用されます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:arsino_zetsumerisekey",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:zero_one/mobs/magia)マギア$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "unknown_zetsumerisekey",
+			"title": "不明ゼツメライズキー",
+			"text": "登場作品:$(li)仮面ライダーゼロワン カンガルーからナニが飛び出す？ソンナの自分でカンガルー！ はい、或人じゃないと！！ (2019年OV発売)$(br2)$(l:zero_one/devices/zetsumeriser#zetsumeriser_onycho)ゼツメライザー(オニコマギア)$(/l)の作成に使用されます。$(br2)$(l:zero_one/devices/zetsumeriser#zetsumeriser_vicarya)ゼツメライザー(ビカリアマギア)$(/l)の作成に使用されます。$(br2)$(l:zero_one/devices/zetsumeriser#zetsumeriser_gaeru)ゼツメライザー(ガエルマギア)$(/l)の作成に使用されます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:unknown_zetsumerisekey",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:zero_one/mobs/magia)マギア$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "japanese_wolf_zetsumerisekey",
+			"title": "ジャパニーズウルフゼツメライズキー",
+			"text": "登場作品:$(li)仮面ライダーゼロワン (2019年TV放送)$(br2)$(l:zero_one/devices/metsuboujinrai_forceriser#forceriser_naki)滅亡迅雷フォースライザー(亡)$(/l)の作成に使用されます。$(br2)$(l:zero_one/devices/aims_shotriser#shotriser_vulcan)エイムズショットライザー(バルカン)$(/l)装備時に使用すると$(l:zero_one/riders/vulcan#orthros)オルトロスバルカン$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:japanese_wolf_zetsumerisekey",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:zero_one/mobs/naki)仮面ライダー亡$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "rocking_hopper_zetsumerisekey",
+			"title": "ロッキングホッパーゼツメライズキー",
+			"text": "登場作品:$(li)仮面ライダー 令和 ザ・ファースト・ジェネレーション (2019年劇場公開)$(br2)$(l:zero_one/devices/cycloneriser)サイクロンライザー$(/l)の作成に使用されます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:rocking_hopper_zetsumerisekey",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:zero_one/mobs/dodo_magia_chick)ドードーマギア・ヒナ$(/l)"
+		}
+	]
+}

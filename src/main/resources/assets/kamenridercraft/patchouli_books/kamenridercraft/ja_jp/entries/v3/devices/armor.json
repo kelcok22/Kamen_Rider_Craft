@@ -1,0 +1,24 @@
+{
+	"name": "V3装備一式",
+	"icon": "kamenridercraft:v3head",
+	"category": "kamenridercraft:v3/devices",
+	"sortnum": 0,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "V3系ライダーのベルトと共に装備することで、該当するライダーや擬似ライダーに変身することができます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:v3/v3head"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:v3/v3troso"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:v3/v3legs"
+		}
+	]
+}

@@ -1,0 +1,16 @@
+{
+	"name": "ファイズアクセル",
+	"icon": "kamenridercraft:faiz_axel",
+	"category": "kamenridercraft:faiz/arsenal",
+	"sortnum": 4,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダー555 (2003年TV放送)$(br2)$(l:faiz/devices/faiz_driver)ファイズドライバー$(/l)装備時に使用すると$(l:faiz/riders/faiz#axel)アクセルフォーム$(/l)に変身できます。$(br2)$(l:faiz/devices/faiz_driver_next)ファイズドライバーNEXT$(/l)装備時に使用すると$(l:faiz/riders/next_faiz#axel)アクセルフォーム$(/l)に変身できます。$(br2)$(l:faiz/devices/kaixa_driver#next_kaixa_driver)カイザドライバー(NEXT)$(/l)装備時に使用すると$(l:faiz/riders/next_kaixa#axel)アクセルフォーム$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:faiz/faiz_axel"
+		}
+	]
+}

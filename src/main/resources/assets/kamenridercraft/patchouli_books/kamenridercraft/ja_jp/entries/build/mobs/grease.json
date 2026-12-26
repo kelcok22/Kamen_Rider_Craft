@@ -1,0 +1,17 @@
+{
+	"name": "仮面ライダーグリス",
+	"icon": "kamenridercraft:build_logo",
+	"category": "kamenridercraft:build/mobs",
+	"sortnum": 7,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"entity": "kamenridercraft:grease",
+			"text": "登場作品:$(li)仮面ライダービルド (2017年TV放送)$(br)体力: 100"
+		},
+		{
+			"type": "patchouli:text",
+			"text": "$(l:build/mobs/hokuto_guardian)ガーディアン(北都ver.)$(/l)を撃破した際に5％の確率で出現します。$(br2)ドロップ品$(li)3-5 $(l:build/items/full_bottle)エンプティボトル$(/l)$(li)1 $(l:build/items/sclash_jelly)エンプティスクラッシュゼリー$(/l) (54.5%)$(li)1 $(l:build/arsenal/pandora_panel_hokuto)パンドラパネル(北都)$(/l) (18.2%)$(li)1 $(l:build/items/fullbottles#lost_castle_full_bottle)キャッスルフルボトル$(/l) (9.1%)$(li)1 $(l:build/items/fullbottles#lost_kuwagata_full_bottle)クワガタフルボトル$(/l) (9.1%)$(li)1 $(l:build/items/fullbottles#lost_fukurou_full_bottle)フクロウフルボトル$(/l) (9.1%)"
+		}
+	]
+}

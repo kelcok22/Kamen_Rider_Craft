@@ -1,0 +1,17 @@
+{
+	"name": "アノマロカリス・デッドマン",
+	"icon": "kamenridercraft:revice_logo",
+	"category": "kamenridercraft:revice/mobs",
+	"sortnum": 4,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"entity": "kamenridercraft:anomalocaris_deadman",
+			"text": "登場作品:$(li)仮面ライダーリバイス (2021年TV放送)$(br)体力: 120"
+		},
+		{
+			"type": "patchouli:text",
+			"text": "条件を満たした状態で$(l:revice/mobs/daiouika_deadman)ダイオウイカ・デッドマン$(/l)を撃破することで出現$(br2)ドロップ品$(li)2-4 $(l:revice/items/proto_vistamp)ブランクバイスタンプ$(/l)$(li)1 $(l:revice/items/vistamps#anomalocaris_vistamp)アノマロカリスバイスタンプ$(/l)$(li)1 $(l:revice/items/vistamps#thunder_gale_vistamp)サンダーゲイルバイスタンプ$(/l) (20%)$(li)1 $(l:revice/items/vistamps#proto_planarian_vistamp)プラナリアプロトバイスタンプ$(/l) (60%)$(li)1 $(l:revice/arsenal/paranegro)パラネグロ$(/l) (20%)"
+		}
+	]
+}

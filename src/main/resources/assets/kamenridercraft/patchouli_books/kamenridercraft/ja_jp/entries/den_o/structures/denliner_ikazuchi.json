@@ -1,0 +1,22 @@
+{
+	"name": "デンライナーイカヅチ",
+	"icon": "kamenridercraft:den_o_logo",
+	"category": "kamenridercraft:den_o/structures",
+	"sortnum": 3,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"title": "デンライナーイカヅチ",
+			"text": "登場作品:$(li)仮面ライダー電王 (2007年TV放送)$(br2)時の砂漠の様々な場所に出現します。$(br2)内部に$(l:den_o/mobs/ryutaros)リュウタロス$(/l)がスポーンする可能性があります。$(br2)チェストからの入手アイテム:$(li)1 $(l:den_o/items/rider_tickets#rider_ticket_gun)ライダーチケット リュウタロス$(/l)$(li)4-6 $(l:den_o/items/imagin_sand)イマジン砂$(/l) (16%)$(li)3-7 $(l:den_o/items/rider_tickets#rider_ticket)ブランクチケット$(/l) (53%)"
+		},
+		{
+			"type": "patchouli:image",
+			"border": true,
+			"images": [
+				"kamenridercraft:patchouli_books/kamenridercraft/images/denliner_ikazuchi.png"
+			],
+			"title": " ",
+			"text": "$(li)1 $(l:den_o/items/rider_tickets#rider_ticket_gun)ライダーチケット リュウタロス$(/l) (31%)"
+		}
+	]
+}

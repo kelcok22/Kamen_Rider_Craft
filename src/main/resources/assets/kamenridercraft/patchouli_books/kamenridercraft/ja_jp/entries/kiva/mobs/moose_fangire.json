@@ -1,0 +1,17 @@
+{
+  "name": "ムースファンガイア",
+  "icon": "kamenridercraft:moose_fangire_belt",
+  "category": "kamenridercraft:kiva/mobs",
+  "sortnum": 4,
+  "pages": [
+    {
+      "type": "patchouli:entity",
+      "entity": "kamenridercraft:moose_fangire",
+      "text": "登場作品:$(li)仮面ライダーキバ (2008年TV放送)$(br)体力: 10"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "出現場所: $(l:kiva/structures/castle_doran)キャッスルドラン$(/l)、$(l:kiva/structures/shoodoran)シュードラン$(/l)$(br2)ドロップ品$(li)2-4 $(l:kiva/items/fuestle)フエッスル$(/l)$(li)1 $(l:kiva/items/fuestle)フエッスル$(/l) (20%)$(li)1 $(l:kiva/items/fuestles#wakeupfuestle)ウェイクアップフエッスル$(/l) (20%)$(li)1 $(l:kiva/items/fuestles#garulufuestle)ガルルフエッスル$(/l) (20%)$(li)1 $(l:kiva/items/fuestles#basshaafuestle)バッシャーフエッスル$(/l) (20%)$(li)1 $(l:kiva/items/fuestles#doggafuestle)ドッガフエッスル$(/l) (20%)"
+    }
+  ]
+}

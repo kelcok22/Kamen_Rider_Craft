@@ -1,0 +1,16 @@
+{
+	"name": "モニター",
+	"icon": "kamenridercraft:monitor",
+	"category": "kamenridercraft:misc/blocks",
+	"sortnum": 1,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "様々なマシンブロックの作成に使用されます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:misc/monitor"
+		}
+	]
+}

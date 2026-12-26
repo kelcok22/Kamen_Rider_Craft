@@ -1,0 +1,7 @@
+{
+	"parent": "kamenridercraft:ex_aid/main",
+    "name": "武器と道具",
+    "description": "仮面ライダーエグゼイドに関連するすべての武器と道具、マシンの一覧です。また、このカテゴリ内の武器は$(l:ex_aid/items/blank_gashat)未完成のガシャット$(/l)を使い金床で修理することが可能です。",
+    "icon": "kamenridercraft:gashacon_breaker",
+    "sortnum": 3
+}

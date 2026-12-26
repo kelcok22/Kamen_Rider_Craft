@@ -1,0 +1,7 @@
+{
+    "parent": "kamenridercraft:main/reiwa",
+    "name": "仮面ライダーセイバー",
+    "description": "仮面ライダーセイバーに関連するカテゴリー一覧です。",
+    "icon": "kamenridercraft:saber_logo",
+    "sortnum": 1
+}

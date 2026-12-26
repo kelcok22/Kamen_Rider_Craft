@@ -1,0 +1,16 @@
+{
+	"name": "ドッガハンマー(タツロット)",
+	"icon": "kamenridercraft:dogga_hammer_tatsulot",
+	"category": "kamenridercraft:kiva/arsenal",
+	"sortnum": 5,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダーキバ (2008年TV放送)$(br2)$(l:kiva/riders/kiva#emperor)エンペラーフォーム$(/l)および$(l:kiva/riders/kiva#dogabaki_emperor)ドガバキエンペラー$(/l)の使用する武器として登場しました。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:kiva/dogga_hammer_tatsulot"
+		}
+	]
+}

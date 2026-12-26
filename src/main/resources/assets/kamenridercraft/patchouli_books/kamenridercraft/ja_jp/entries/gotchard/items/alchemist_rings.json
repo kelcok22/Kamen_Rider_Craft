@@ -1,0 +1,90 @@
+{
+	"name": "アルケミストリング",
+	"icon": "kamenridercraft:alchemist_ring_blue",
+	"category": "kamenridercraft:gotchard/items",
+	"sortnum": 4,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"anchor": "alchemist_ring_blue",
+			"text": "登場作品:$(li)仮面ライダーガッチャード (2023年TV放送)$(br2)$(l:gotchard/arsenal/chemy_riser)ケミーライザー$(/l)に装填して使用するとインセクト属性のケミーカードを入手できます。$(br2)$(l:gotchard/arsenal/chemy_riser_supana)ケミーライザー(黒鋼スパナVer.)$(/l)に装填して使用するとビークル属性のケミーカードを入手できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:gotchard/alchemist_ring_blue"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "alchemist_ring_green",
+			"title": "アルケミストリング(緑)",
+			"text": "登場作品:$(li)仮面ライダーガッチャード (2023年TV放送)$(br2)$(l:gotchard/arsenal/chemy_riser)ケミーライザー$(/l)に装填して使用するとプラント属性のケミーカードを入手できます。$(br2)$(l:gotchard/arsenal/chemy_riser_supana)ケミーライザー(黒鋼スパナVer.)$(/l)に装填して使用するとジョブ属性のケミーカードを入手できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:gotchard/alchemist_ring_green"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "alchemist_ring_red",
+			"title": "アルケミストリング(赤)",
+			"text": "登場作品:$(li)仮面ライダーガッチャード (2023年TV放送)$(br2)$(l:gotchard/arsenal/chemy_riser)ケミーライザー$(/l)に装填して使用するとアニマル属性のケミーカードを入手できます。$(br2)$(l:gotchard/arsenal/chemy_riser_supana)ケミーライザー(黒鋼スパナVer.)$(/l)に装填して使用するとエンジェル属性のケミーカードを入手できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:gotchard/alchemist_ring_red"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "alchemist_ring_orange",
+			"title": "アルケミストリング(オレンジ)",
+			"text": "登場作品:$(li)仮面ライダーガッチャード (2023年TV放送)$(br2)$(l:gotchard/arsenal/chemy_riser)ケミーライザー$(/l)に装填して使用するとファンタスティック属性のケミーカードを入手できます。$(br2)$(l:gotchard/arsenal/chemy_riser_supana)ケミーライザー(黒鋼スパナVer.)$(/l)に装填して使用するとコズミック属性のケミーカードを入手できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:gotchard/alchemist_ring_orange"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "alchemist_ring_purple",
+			"title": "アルケミストリング(紫)",
+			"text": "登場作品:$(li)仮面ライダーガッチャード (2023年TV放送)$(br2)$(l:gotchard/arsenal/chemy_riser)ケミーライザー$(/l)に装填して使用するとアーティファクト属性のケミーカードを入手できます。$(br2)$(l:gotchard/arsenal/chemy_riser_supana)ケミーライザー(黒鋼スパナVer.)$(/l)に装填して使用するとオカルト属性のケミーカードを入手できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:gotchard/alchemist_ring_purple"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "alchemist_ring_gold",
+			"title": "アルケミストリング(金)",
+			"text": "登場作品:$(li)仮面ライダーガッチャード (2023年TV放送)"
+		},
+      {
+        "type": "patchouli:crafting",
+        "recipe": "kamenridercraft:gotchard/alchemist_ring_gold"
+      },
+		{
+			"type": "patchouli:text",
+			"anchor": "alchemist_ring_black",
+			"title": "アルケミストリング(黒)",
+			"text": "登場作品:$(li)仮面ライダーガッチャード (2023年TV放送)"
+		},
+		{
+          "type": "patchouli:crafting",
+          "recipe": "kamenridercraft:gotchard/alchemist_ring_black"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "alchemist_ring_no_gem",
+			"title": "アルケミストリング(空)",
+			"text": "登場作品:$(li)仮面ライダーガッチャード (2023年TV放送)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:alchemist_ring_no_gem",
+			"title": " ",
+			"text": "$(l:misc/villagers#cleric)聖職者$(/l)との取引で入手可能。"
+		}
+	]
+}

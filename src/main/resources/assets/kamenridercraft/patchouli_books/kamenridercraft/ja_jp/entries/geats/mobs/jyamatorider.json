@@ -1,0 +1,17 @@
+{
+	"name": "ジャマトライダー",
+	"icon": "kamenridercraft:geats_logo",
+	"category": "kamenridercraft:geats/mobs",
+	"sortnum": 1,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"entity": "kamenridercraft:jyamatorider",
+			"text": "登場作品:$(li)仮面ライダーギーツ (2022年TV放送)$(br)体力: 60"
+		},
+		{
+			"type": "patchouli:text",
+			"text": "$(l:geats/mobs/pawnjyamato_mob)ポーンジャマト$(/l)を撃破した際に10％の確率で出現します。$(br2)ドロップ品$(li)2-4 $(l:geats/items/blank_rider_core_id)ブランクライダーのコアID$(/l) (50%)$(li)1 $(l:geats/items/hatena_mission_box)ハテナミッションボックス002$(/l) (50%)$(li)1 $(l:geats/items/raise_buckles#fever_slot_raise_buckle)フィーバースロットバックル$(/l) (44.4%)$(li)1 $(l:geats/items/raise_buckles#jyamato_buckle)ジャマトバックル$(/l) (16.7%)$(li)1 $(l:geats/items/rider_core_ids#discore_id)ディスコアID$(/l) (16.7%)$(li)1 $(l:geats/items/desire_cards#boost_mkii_wish_card)ブーストマークIIデザイアカード$(/l) (11.1%)$(li)1 $(l:geats/items/gigant_mission_box)サポートミッションボックス タイプギーツ$(/l) (11.1%)"
+		}
+	]
+}

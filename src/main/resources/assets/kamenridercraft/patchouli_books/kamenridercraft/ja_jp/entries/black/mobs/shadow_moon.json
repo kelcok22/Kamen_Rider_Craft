@@ -1,0 +1,17 @@
+{
+	"name": "シャドームーン",
+	"icon": "kamenridercraft:black_logo",
+	"category": "kamenridercraft:black/mobs",
+	"sortnum": 0,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"entity": "kamenridercraft:shadowmoon",
+			"text": "登場作品:$(li)仮面ライダーBLACK (1987年TV放送)$(br)体力: 45"
+		},
+		{
+			"type": "patchouli:text",
+			"text": "$(l:black_rx/mobs/chap)チャップ$(/l)を撃破した際に10％の確率で出現します。$(br2)ドロップ品$(li)4-6 $(l:misc/items/rider_circuit)ライダーサーキット$(/l)$(li)1 $(l:black/items/green_king_stone)キングストーン〈月の石〉$(/l) (91%)$(li)1 $(l:black_rx/items/moon_rx_core)アナザーRXコア$(/l) (9%)$(li)1 $(l:misc/items/music_discs#masked_rider_music_disc)『Masked Rider(アメリカ版RX)』レコード$(/l) (エイプリルフール期間中限定)"
+		}
+	]
+}

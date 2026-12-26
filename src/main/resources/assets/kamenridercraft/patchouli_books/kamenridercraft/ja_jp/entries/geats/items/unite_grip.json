@@ -1,0 +1,16 @@
+{
+	"name": "ユナイトグリップ",
+	"icon": "kamenridercraft:unite_grip",
+	"category": "kamenridercraft:geats/items",
+	"sortnum": 6,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダーギーツ (2022年TV放送)$(br2)$(l:geats/devices/desire_driver#desire_driver_geats)デザイアドライバー(ギーツ)$(/l)装備時に使用すると$(l:geats/riders/geats#laserboost)レーザーブーストフォーム$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:geats/unite_grip"
+		}
+	]
+}

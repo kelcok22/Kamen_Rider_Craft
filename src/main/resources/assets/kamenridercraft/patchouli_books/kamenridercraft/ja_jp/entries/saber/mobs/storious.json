@@ -1,0 +1,17 @@
+{
+	"name": "ストリウス",
+	"icon": "kamenridercraft:saber_logo",
+	"category": "kamenridercraft:saber/mobs",
+	"sortnum": 11,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"entity": "kamenridercraft:storious",
+			"text": "登場作品:$(li)仮面ライダーセイバー (2020年TV放送)$(br)体力: 100"
+		},
+		{
+			"type": "patchouli:text",
+			"text": "$(l:saber/mobs/shimi)シミー$(/l)を撃破した際に2％の確率で出現します。$(br2)ドロップ品$(li)4-6 $(l:saber/items/blank_wonder_ride_book)ブランクワンダーライドブックブランク$(/l)$(li)1 $(l:saber/items/blank_wonder_world_story_wonder_ride_book)ブランクワンダーワールド物語ワンダーライドブック$(/l)$(li)1 $(l:saber/items/forbidden_tome)禁断の事$(/l)$(li)1 $(l:saber/items/alter_ride_books#storious_alter_ride_book)ストリウス(EX)$(/l)"
+		}
+	]
+}

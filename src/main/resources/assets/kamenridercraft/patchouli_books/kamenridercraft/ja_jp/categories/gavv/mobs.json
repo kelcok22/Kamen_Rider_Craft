@@ -1,0 +1,7 @@
+{
+	"parent": "kamenridercraft:gavv/main",
+    "name": "モブ",
+    "description": "仮面ライダーガヴに関連するすべてのモブの一覧です。",
+    "icon": "kamenridercraft:gavv_logo",
+    "sortnum": 4
+}

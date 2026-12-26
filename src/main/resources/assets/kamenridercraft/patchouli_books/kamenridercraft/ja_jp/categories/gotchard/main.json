@@ -1,0 +1,7 @@
+{
+    "parent": "kamenridercraft:main/reiwa",
+    "name": "仮面ライダーガッチャード",
+    "description": "仮面ライダーガッチャードに関連するカテゴリー一覧です。",
+    "icon": "kamenridercraft:gotchard_logo",
+    "sortnum": 4
+}

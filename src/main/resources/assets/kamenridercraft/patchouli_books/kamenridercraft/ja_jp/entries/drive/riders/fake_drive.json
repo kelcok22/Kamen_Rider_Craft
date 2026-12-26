@@ -1,0 +1,36 @@
+{
+  "name": "にせドライブ",
+  "icon": "kamenridercraft:fake_drivedriver",
+  "category": "kamenridercraft:drive/riders",
+  "sortnum": 12,
+  "pages": [
+    {
+      "type": "patchouli:entity",
+      "anchor": "speed",
+      "entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:fake_drivedriver\",components:{custom_data:{slot_tex1:\"kamenridercraft:speedshift\"}},Count:1b},{id:\"kamenridercraft:drive_legs\",Count:1b},{id:\"kamenridercraft:drive_troso\",Count:1b},{id:\"kamenridercraft:drive_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+      "name": "タイプスピード",
+      "text": "$(l:drive/items/shift_cars#speedshift)シフトスピード$(/l)を使用することで変身可能。"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "仮面ライダードライブ",
+      "text": "登場作品:$(li)仮面ライダードライブ シークレットミッション type HIGH SPEED! ホンモノの力! タイプハイスピード誕生！ (2015年OV発売)$(br2)$(l:drive/devices/drive_driver#fake_drivedriver)ドライブドライバー(にせドライブ)$(/l)を装備することで変身可能。$(br2)タイプのステータス効果:$(li)移動速度上昇$(li)跳躍力上昇 II"
+    },
+    {
+      "type": "patchouli:entity",
+      "anchor": "max_flare",
+      "entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:fake_drivedriver\",components:{custom_data:{slot_tex1:\"kamenridercraft:speedshift\",slot_tex2:\"kamenridercraft:maxflare\"}},Count:1b},{id:\"kamenridercraft:drive_legs\",Count:1b},{id:\"kamenridercraft:drive_troso\",Count:1b},{id:\"kamenridercraft:drive_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+      "name": "タイプスピードフレア",
+      "text": "$(l:drive/items/shift_cars#maxflare)マックスフレア$(/l)を使用することで変身可能。"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "仮面ライダードライブ",
+      "text": "登場作品:$(li)仮面ライダードライブ シークレットミッション type HIGH SPEED! ホンモノの力! タイプハイスピード誕生！ (2015年OV発売)$(br2)$(l:drive/devices/drive_driver#fake_drivedriver)ドライブドライバー(にせドライブ)$(/l)を装備することで変身可能。$(br2)タイプのステータス効果:$(li)移動速度上昇$(li)跳躍力上昇 II$(br2)タイヤのステータス効果:$(li)火炎耐性"
+    }
+  ]
+}

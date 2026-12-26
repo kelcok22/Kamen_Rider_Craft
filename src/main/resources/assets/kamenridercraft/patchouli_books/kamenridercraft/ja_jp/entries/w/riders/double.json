@@ -1,0 +1,148 @@
+{
+	"name": "仮面ライダーW",
+	"icon": "kamenridercraft:wdriver",
+	"category": "kamenridercraft:w/riders",
+	"sortnum": 0,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"anchor": "cyclonejoker",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:wdriver\",components:{custom_data:{slot_tex1:\"kamenridercraft:cyclone_memory\",slot_tex2:\"kamenridercraft:joker_memory\"}},Count:1b},{id:\"kamenridercraft:wlegs\",Count:1b},{id:\"kamenridercraft:wtroso\",Count:1b},{id:\"kamenridercraft:whead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "サイクロンジョーカー",
+			"text": "$(l:w/items/gaia_memories#cyclone_memory)サイクロンメモリ$(/l)と$(l:w/items/gaia_memories#joker_memory)ジョーカーメモリ$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーW",
+			"text": "登場作品:$(li)仮面ライダーW (2009年TV放送)$(br2)$(l:w/devices/wdriver)ダブルドライバー$(/l)を装備することで変身可能。$(br2)サイクロンメモリのステータス効果:$(li)移動速度上昇 II$(li)落下速度低下$(br2)ジョーカーメモリのステータス効果:$(li)パンチ$(li)攻撃力上昇 IV (素手状態のみ)"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "heatmetal",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:wdriver\",components:{custom_data:{slot_tex1:\"kamenridercraft:heat_memory\",slot_tex2:\"kamenridercraft:metal_memory\"}},Count:1b},{id:\"kamenridercraft:wlegs\",Count:1b},{id:\"kamenridercraft:wtroso\",Count:1b},{id:\"kamenridercraft:whead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ヒートメタル",
+			"text": "$(l:w/items/gaia_memories#heat_memory)ヒートメモリ$(/l)と$(l:w/items/gaia_memories#metal_memory)メタルメモリ$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーW",
+			"text": "登場作品:$(li)仮面ライダーW (2009年TV放送)$(br2)$(l:w/devices/wdriver)ダブルドライバー$(/l)を装備することで変身可能。$(br2)ヒートメモリのステータス効果:$(li)火炎耐性$(li)ファイアボディー$(br2)メタルメモリのステータス効果:$(li)耐性 II"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "lunatrigger",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:wdriver\",components:{custom_data:{slot_tex1:\"kamenridercraft:luna_memory\",slot_tex2:\"kamenridercraft:trigger_memory\"}},Count:1b},{id:\"kamenridercraft:wlegs\",Count:1b},{id:\"kamenridercraft:wtroso\",Count:1b},{id:\"kamenridercraft:whead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ルナトリガー",
+			"text": "$(l:w/items/gaia_memories#luna_memory)ルナメモリ$(/l)と$(l:w/items/gaia_memories#trigger_memory)トリガーメモリ$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーW",
+			"text": "登場作品:$(li)仮面ライダーW (2009年TV放送)$(br2)$(l:w/devices/wdriver)ダブルドライバー$(/l)を装備することで変身可能。$(br2)ルナメモリのステータス効果:$(li)暗視$(li)再生能力$(br2)トリガーメモリのステータス効果:$(li)採掘速度上昇 II"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "fangjoker",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:wdriver\",components:{custom_data:{slot_tex1:\"kamenridercraft:fang_memory\",slot_tex2:\"kamenridercraft:joker_memory\"}},Count:1b},{id:\"kamenridercraft:wlegs\",Count:1b},{id:\"kamenridercraft:wtroso\",Count:1b},{id:\"kamenridercraft:whead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ファングジョーカー",
+			"text": "$(l:w/items/gaia_memories#fang_memory)ファングメモリ$(/l)と$(l:w/items/gaia_memories#joker_memory)ジョーカーメモリ$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーW",
+			"text": "登場作品:$(li)仮面ライダーW (2009年TV放送)$(br2)$(l:w/devices/wdriver)ダブルドライバー$(/l)を装備することで変身可能。$(br2)ファングメモリのステータス効果:$(li)攻撃力上昇 III$(li)移動速度上昇 III$(li)採掘速度上昇 II$(li)吐き気$(br2)ジョーカーメモリのステータス効果:$(li)パンチ$(li)攻撃力上昇 IV (素手状態のみ)$(li)攻撃力上昇 II (武器装備時)"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "xtreme",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:wdriver\",components:{custom_data:{slot_tex1:\"kamenridercraft:xtreme_memory\",slot_tex2:\"kamenridercraft:joker_memory\"}},Count:1b},{id:\"kamenridercraft:wlegs\",Count:1b},{id:\"kamenridercraft:wtroso\",Count:1b},{id:\"kamenridercraft:whead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "サイクロンジョーカーエクストリーム",
+			"text": "$(l:w/items/gaia_memories#xtreme_memory)エクストリームメモリ$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーW",
+			"text": "登場作品:$(li)仮面ライダーW (2009年TV放送)$(br2)$(l:w/devices/wdriver)ダブルドライバー$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)パンチ IV$(li)移動速度上昇 III$(li)耐性 IV$(li)暗視$(li)再生能力 II$(li)採掘速度上昇 II$(li)攻撃力上昇 VII (素手状態のみ)$(li)攻撃力上昇 IV (武器装備時)"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "gold_xtreme",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:wdriver\",components:{custom_data:{slot_tex1:\"kamenridercraft:xtreme_gold_memory\",slot_tex2:\"kamenridercraft:joker_memory\"}},Count:1b},{id:\"kamenridercraft:wlegs\",Count:1b},{id:\"kamenridercraft:wtroso\",Count:1b},{id:\"kamenridercraft:whead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "サイクロンジョーカーゴールドエクストリーム",
+			"text": "$(l:w/riders/double#xtreme)サイクロンジョーカーエクストリーム$(/l)変身後に10ブロック上から落下するか$(l:w/items/gaia_memories#xtreme_gold_memory)ゴールドエクストリームメモリ$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーW",
+			"text": "登場作品:$(li)仮面ライダーW FOREVER AtoZ/運命のガイアメモリ (2010年劇場公開)$(br2)$(l:w/devices/wdriver)ダブルドライバー$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)パンチ V$(li)飛行 V$(li)移動速度上昇 III$(li)耐性 IV$(li)暗視$(li)再生能力 II$(li)採掘速度上昇 II$(li)攻撃力上昇 VIII (素手状態のみ)$(li)攻撃力上昇 IV (武器装備時)"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "accel_xtreme",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:wdriver\",components:{custom_data:{slot_tex1:\"kamenridercraft:xtreme_accel_memory\",slot_tex2:\"kamenridercraft:joker_memory\"}},Count:1b},{id:\"kamenridercraft:wlegs\",Count:1b},{id:\"kamenridercraft:wtroso\",Count:1b},{id:\"kamenridercraft:whead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "サイクロンアクセルエクストリーム",
+			"text": "$(l:w/items/gaia_memories#xtreme_accel_memory)サイクロンアクセルエクストリームメモリ$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーW",
+			"text": "登場作品:$(li)仮面ライダーW (2009年TV放送)$(li)仮面ライダー クライマックスヒーローズ オーズ (2010年発売)$(br2)$(l:w/devices/wdriver)ダブルドライバー$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)パンチ IV$(li)移動速度上昇 III$(li)耐性 IV$(li)暗視$(li)再生能力 II$(li)採掘速度上昇 II$(li)攻撃力上昇 VII (素手状態のみ)$(li)攻撃力上昇 IV (武器装備時)"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "cyclonecyclone",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:wdriver\",components:{custom_data:{slot_tex1:\"kamenridercraft:cyclone_memory\",slot_tex2:\"kamenridercraft:cyclone_cyclone_memory\"}},Count:1b},{id:\"kamenridercraft:wlegs\",Count:1b},{id:\"kamenridercraft:wtroso\",Count:1b},{id:\"kamenridercraft:whead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "サイクロンサイクロン",
+			"text": "$(l:w/items/gaia_memories#cyclone_memory)サイクロンメモリ$(/l)と$(l:w/items/gaia_memories#cyclone_cyclone_memory)サイクロンサイクロンメモリ$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーW",
+			"text": "登場作品:$(li)仮面ライダー×仮面ライダー W&ディケイド MOVIE大戦2010 (2009年劇場公開)$(br2)$(l:w/devices/wdriver)ダブルドライバー$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 II$(li)跳躍力上昇"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "jokerjoker",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:wdriver\",components:{custom_data:{slot_tex1:\"kamenridercraft:joker_joker_memory\",slot_tex2:\"kamenridercraft:joker_memory\"}},Count:1b},{id:\"kamenridercraft:wlegs\",Count:1b},{id:\"kamenridercraft:wtroso\",Count:1b},{id:\"kamenridercraft:whead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ジョーカージョーカー",
+			"text": "$(l:w/items/gaia_memories#joker_joker_memory)ジョーカージョーカーメモリ$(/l)と$(l:w/items/gaia_memories#joker_memory)ジョーカーメモリ$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーW",
+			"text": "登場作品:$(li)仮面ライダー×仮面ライダー W&ディケイド MOVIE大戦2010 (2009年劇場公開)$(br2)$(l:w/devices/wdriver)ダブルドライバー$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)パンチ$(li)攻撃力上昇 IV (素手状態のみ)$(li)攻撃力上昇 II (武器装備時)"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "cycloneskull",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:wdriver\",components:{custom_data:{slot_tex1:\"kamenridercraft:cyclone_memory\",slot_tex2:\"kamenridercraft:skull_cyclone_memory\"}},Count:1b},{id:\"kamenridercraft:wlegs\",Count:1b},{id:\"kamenridercraft:wtroso\",Count:1b},{id:\"kamenridercraft:whead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "サイクロンスカル",
+			"text": "$(l:w/items/gaia_memories#cyclone_memory)サイクロンメモリ$(/l)と$(l:w/items/gaia_memories#skull_memory)スカルメモリ$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーW",
+			"text": "登場作品:$(li)風都探偵 仮面ライダースカルの肖像 (2024年劇場公開)$(br2)$(l:w/devices/wdriver)ダブルドライバー$(/l)を装備することで変身可能。$(br2)サイクロンメモリのステータス効果:$(li)移動速度上昇 II$(li)跳躍力上昇$(br2)スカルメモリのステータス効果:$(li)パンチ$(li)耐性$(li)跳躍力上昇 III$(li)攻撃力上昇 IV (素手状態のみ)$(li)攻撃力上昇 II (武器装備時)"
+		}
+	]
+}

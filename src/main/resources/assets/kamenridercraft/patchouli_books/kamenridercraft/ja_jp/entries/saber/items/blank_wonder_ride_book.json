@@ -1,0 +1,21 @@
+{
+	"name": "ブランクワンダーライドブック",
+	"icon": "kamenridercraft:blank_wonder_ride_book",
+	"category": "kamenridercraft:saber/items",
+	"sortnum": 0,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダーセイバー (2020年TV放送)$(br2)仮面ライダーセイバーに関連するほとんどの武器と装備の作成、修理に使われます。$(br2)$(l:misc/blocks/machine_blocks#sword_of_logos_book_analyzer)ソードオブロゴスブック分析器$(/l)に対して使用すると様々なワンダーライドブックを入手できます。$(br2)$(l:saber/structures/northern_base)ノーザンベース$(/l)内部にて入手可能。$(br2)ドロップするmob:$(li)$(l:saber/mobs/shimi)シミー$(/l)"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:saber/blank_wonder_ride_book",
+			"text": "$(li)$(l:saber/mobs/calibur)仮面ライダーカリバー$(/l)$(li)$(l:saber/mobs/falchion)仮面ライダーファルシオン$(/l)$(li)$(l:saber/mobs/sabela)仮面ライダーサーベラ$(/l)$(li)$(l:saber/mobs/durendal)仮面ライダーデュランダル$(/l)$(li)$(l:saber/mobs/solomon)仮面ライダーソロモン$(/l)$(li)$(l:saber/mobs/storious_rider)仮面ライダーストリウス$(/l)$(li)$(l:saber/mobs/legeiel)レジエル$(/l)$(li)$(l:saber/mobs/legeiel_forbidden)レジエル・フォビドゥン$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"text": "$(li)$(l:saber/mobs/zooous)ズオス$(/l)$(li)$(l:saber/mobs/zooous_predator)ズオス・プレデター$(/l)$(li)$(l:saber/mobs/storious)ストリウス$(/l)$(li)$(l:saber/mobs/desast)デザスト$(/l)$(li)$(l:saber/mobs/charybdis)カリュブディス$(/l)$(li)$(l:saber/mobs/charybdis_hercules)カリュブディス・ハーキュリス$(/l)"
+		}
+	]
+}

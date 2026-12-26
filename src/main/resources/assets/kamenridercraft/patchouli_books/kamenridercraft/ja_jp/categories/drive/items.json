@@ -1,0 +1,7 @@
+{
+	"parent": "kamenridercraft:drive/main",
+    "name": "アイテム",
+    "description": "武器や装備以外の仮面ライダードライブに関連するアイテム一覧です。",
+    "icon": "kamenridercraft:speedshift",
+    "sortnum": 2
+}

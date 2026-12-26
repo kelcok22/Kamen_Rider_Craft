@@ -1,0 +1,16 @@
+{
+	"name": "ラルクバックル",
+	"icon": "kamenridercraft:larc_buckle",
+	"category": "kamenridercraft:blade/devices",
+	"sortnum": 6,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)劇場版 仮面ライダー剣 MISSING ACE (2004年劇場公開)$(br2)$(l:blade/devices/armor)ブレイド装備一式$(/l)と共に装備すると$(l:blade/riders/larc)仮面ライダーラルク$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:blade/larc_buckle"
+		}
+	]
+}

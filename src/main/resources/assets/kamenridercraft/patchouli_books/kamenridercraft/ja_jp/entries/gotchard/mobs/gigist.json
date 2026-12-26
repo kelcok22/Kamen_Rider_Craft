@@ -1,0 +1,17 @@
+{
+	"name": "冥黒王ギギストス",
+	"icon": "kamenridercraft:gotchard_logo",
+	"category": "kamenridercraft:gotchard/mobs",
+	"sortnum": 3,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"entity": "kamenridercraft:gigist",
+			"text": "登場作品:$(li)仮面ライダーガッチャード (2023年TV放送)$(br)体力: 100"
+		},
+		{
+			"type": "patchouli:text",
+			"text": "$(l:gotchard/mobs/golem)ゴーレム$(/l)を撃破した際に3.3％の確率で出現します。$(br2)ドロップ品$(li)5-10 $(l:gotchard/items/blank_ride_chemy_card)ブランクカード$(/l)$(li)1 $(l:gotchard/items/philosophers_stone_fragment)賢者の石の断片$(/l) (20%)$(li)1 $(l:gotchard/items/ride_chemy_cards#metal_machwheel_ride_chemy_card)メタルマッハウィール$(/l)、$(l:gotchard/items/ride_chemy_cards#metal_daiohni_ride_chemy_card)メタルダイオーニ$(/l)(撃破した際に所持している$(l:gotchard/items/ride_chemy_cards#machwheel_ride_chemy_card)マッハウィール$(/l)と$(l:gotchard/items/ride_chemy_cards#daiohni_ride_chemy_card)ダイオーニ$(/l)が変化します。)"
+		}
+	]
+}

@@ -1,0 +1,50 @@
+{
+	"name": "ジャマトライダー",
+	"icon": "kamenridercraft:desire_driver_jyamato",
+	"category": "kamenridercraft:geats/riders",
+	"sortnum": 22,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"anchor": "jyamato",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:desire_driver_jyamato\",components:{custom_data:{slot_tex1:\"kamenridercraft:discore_id\",slot_tex2:\"kamenridercraft:blank_form\",slot_tex3:\"kamenridercraft:jyamato_buckle\"}},Count:1b},{id:\"kamenridercraft:geatslegs\",Count:1b},{id:\"kamenridercraft:geatstroso\",Count:1b},{id:\"kamenridercraft:geatshead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": " ",
+			"text": "$(l:geats/items/raise_buckles#jyamato_buckle)ジャマトバックル$(/l)を使用することで変身可能。 (メインハンドで使用すると右スロットに、オフハンドで使用すると左スロットに装填します)"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "ジャマトライダー",
+			"text": "登場作品:$(li)仮面ライダーギーツ (2022年TV放送)$(br2)$(l:geats/devices/desire_driver#desire_driver_jyamato)デザイアドライバー(ジャマト)$(/l)を装備することで変身可能。$(br2)コアIDのステータス効果:$(li)耐性 II$(br2)ジャマトバックルのステータス効果:$(li)耐性 II$(li)攻撃力上昇 IV"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "boost",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:desire_driver_jyamato\",components:{custom_data:{slot_tex1:\"kamenridercraft:discore_id\",slot_tex2:\"kamenridercraft:boost_raise_buckle_fever\",slot_tex3:\"kamenridercraft:jyamato_buckle\"}},Count:1b},{id:\"kamenridercraft:geatslegs\",Count:1b},{id:\"kamenridercraft:geatstroso\",Count:1b},{id:\"kamenridercraft:geatshead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ブーストジャマトフォーム",
+			"text": "$(l:geats/items/raise_buckles#fever_slot_raise_buckle)フィーバースロットバックル$(/l)をメインハンドに、$(l:geats/items/raise_buckles#jyamato_buckle)ジャマトバックル$(/l)をオフハンドに持って使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "ジャマトライダー",
+			"text": "登場作品:$(li)仮面ライダーギーツ (2022年TV放送)$(br2)$(l:geats/devices/desire_driver#desire_driver_jyamato)デザイアドライバー(ジャマト)$(/l)を装備することで変身可能。$(br2)コアIDのステータス効果:$(li)耐性 II$(br2)ブーストバックルのステータス効果:$(li)ブースト$(br2)ジャマトバックルのステータス効果:$(li)耐性 II$(li)攻撃力上昇 IV"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "monster",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:desire_driver_jyamato\",components:{custom_data:{slot_tex1:\"kamenridercraft:discore_id\",slot_tex2:\"kamenridercraft:monster_raise_buckle_fever\",slot_tex3:\"kamenridercraft:jyamato_buckle\"}},Count:1b},{id:\"kamenridercraft:geatslegs\",Count:1b},{id:\"kamenridercraft:geatstroso\",Count:1b},{id:\"kamenridercraft:geatshead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "モンスタージャマトフォーム",
+			"text": "$(l:geats/items/raise_buckles#fever_slot_raise_buckle)フィーバースロットバックル$(/l)をメインハンドに、$(l:geats/items/raise_buckles#jyamato_buckle)ジャマトバックル$(/l)をオフハンドに持って使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "ジャマトライダー",
+			"text": "登場作品:$(li)仮面ライダーギーツ (2022年TV放送)$(br2)$(l:geats/devices/desire_driver#desire_driver_jyamato)デザイアドライバー(ジャマト)$(/l)を装備することで変身可能。$(br2)コアIDのステータス効果:$(li)耐性 II$(br2)モンスターバックルのステータス効果:$(li)パンチ V$(li)攻撃力上昇 VIII (素手状態のみ)$(li)耐性 II$(br2)ジャマトバックルのステータス効果:$(li)耐性 II$(li)攻撃力上昇 IV"
+		}
+	]
+}

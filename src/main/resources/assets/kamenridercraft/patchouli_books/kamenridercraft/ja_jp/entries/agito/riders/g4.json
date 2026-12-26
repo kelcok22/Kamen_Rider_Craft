@@ -1,0 +1,21 @@
+{
+	"name": "仮面ライダーG4",
+	"icon": "kamenridercraft:g4",
+	"category": "kamenridercraft:agito/riders",
+	"sortnum": 6,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:g4_belt\",Count:1b},{id:\"kamenridercraft:agitolegs\",Count:1b},{id:\"kamenridercraft:agitotroso\",Count:1b},{id:\"kamenridercraft:agitohead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": " ",
+			"text": ""
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーG4",
+			"text": "登場作品:$(li)劇場版 仮面ライダーアギト PROJECT G4 (2001年劇場公開)$(br2)$(l:agito/devices/g_buckle#g4_belt)Gバックル(G4)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 III$(li)毒$(li)耐性 II"
+		}
+	]
+}

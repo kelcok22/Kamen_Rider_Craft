@@ -1,0 +1,16 @@
+{
+	"name": "タイ焼き器",
+	"icon": "kamenridercraft:taiyaki_mold",
+	"category": "kamenridercraft:blade/arsenal",
+	"sortnum": 17,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダーブレイド (2004年TV放送)$(br2)$(l:misc/items/foods#taiyaki)たい焼き$(/l)の作成に使用されます。$(br2)$(l:blade/devices/taiyaki_secret_weapon)タイ焼き秘密兵器$(/l)の作成に使用されます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:blade/taiyaki_mold"
+		}
+	]
+}

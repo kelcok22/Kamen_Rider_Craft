@@ -1,0 +1,24 @@
+{
+	"name": "ガッチャード装備一式",
+	"icon": "kamenridercraft:gotchard_head",
+	"category": "kamenridercraft:gotchard/devices",
+	"sortnum": 0,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "ガッチャード系ライダーのベルトと共に装備することで、該当するライダーや擬似ライダーに変身することができます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:gotchard/gotchard_head"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:gotchard/gotchard_torso"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:gotchard/gotchard_legs"
+		}
+	]
+}

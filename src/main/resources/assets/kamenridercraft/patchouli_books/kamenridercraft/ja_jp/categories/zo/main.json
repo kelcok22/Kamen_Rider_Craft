@@ -1,0 +1,7 @@
+{
+    "parent": "kamenridercraft:main/showa",
+    "name": "仮面ライダーZO",
+    "description": "仮面ライダーZOに関連するカテゴリー一覧です。",
+    "icon": "kamenridercraft:zo_logo",
+    "sortnum": 13
+}

@@ -1,0 +1,24 @@
+{
+	"name": "ガヴ装備一式",
+	"icon": "kamenridercraft:gavv_head",
+	"category": "kamenridercraft:gavv/devices",
+	"sortnum": 0,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "ガヴ系ライダーのベルトと共に装備することで、該当するライダーや怪人に変身することができます。$(br2)ドロップするmob:$(li)$(l:gavv/mobs/bitter_gavv)仮面ライダービターガヴ$(/l)$(li)$(l:gavv/mobs/jeeb_stomach)ジープ・ストマック$(/l)$(li)$(l:gavv/mobs/shiita_stomach)シータ・ストマック$(/l)$(li)$(l:gavv/mobs/nyelv_stomach)ニェルブ・ストマック$(/l)$(li)$(l:gavv/mobs/glotta_stomach)グロッタ・ストマック$(/l)$(li)$(l:gavv/mobs/lango_stomach)ランゴ・ストマック$(/l)"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:gavv/gavv_head"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:gavv/gavv_troso"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:gavv/gavv_legs"
+		}
+	]
+}

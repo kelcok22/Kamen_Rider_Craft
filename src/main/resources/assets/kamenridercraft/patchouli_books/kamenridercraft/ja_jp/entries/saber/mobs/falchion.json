@@ -1,0 +1,21 @@
+{
+	"name": "仮面ライダーファルシオン",
+	"icon": "kamenridercraft:saber_logo",
+	"category": "kamenridercraft:saber/mobs",
+	"sortnum": 2,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"entity": "kamenridercraft:falchion",
+			"text": "登場作品:$(li)劇場短編 仮面ライダーセイバー 不死鳥の剣士と破滅の本 (2020年劇場公開)"
+		},
+		{
+			"type": "patchouli:text",
+			"text": "体力: 70$(br2)$(l:saber/items/book_of_ruin)破滅の本$(/l)を使用することで召喚可能。$(br2)特殊行動:$(li)$(l:saber/items/wonder_ride_books#emotional_dragon_wonder_ride_book)エモーショナルドラゴン$(/l)を持っていないと耐性 IVの効果を得ます。$(li)$(l:saber/items/wonder_ride_books#wonder_world_story_of_raimeiken_ikazuchi_wonder_ride_book)ワンダーワールド物語 雷鳴剣黄雷$(/l) を所持した状態で攻撃すると$(l:saber/riders/falchion#amazing_siren)アメイジングセイレーン$(/l)フォームに変身します。$(li)エターナルフェニックスに変身している状態でのみ飛行することが可能です。$(br2)ドロップ品は次のページに記載"
+		},
+		{
+			"type": "patchouli:text",
+			"text": "ドロップ品$(li)4-6 $(l:saber/items/blank_wonder_ride_book)ブランクワンダーライドブック$(/l)$(li)1 $(l:saber/items/blank_wonder_world_story_wonder_ride_book)ブランクワンダーワールド物語ワンダーライドブック$(/l)$(li)1 $(l:saber/items/wonder_ride_books#eternal_phoenix_wonder_ride_book)エターナルフェニックス$(/l)$(li)1 $(l:saber/items/wonder_ride_books#emotional_dragon_wonder_ride_book)エモーショナルドラゴン$(/l) ($(l:saber/items/wonder_ride_books#brave_dragon_wonder_ride_book)ブレイブドラゴン$(/l)を所持している状態でのみドロップ)$(li)1 $(l:saber/arsenal/haouken_xross_saber)刃王剣十聖刃$(/l) (インベントリ内に虚無と漆黒を除く全ての聖剣を所持している状態でのみドロップ。翠風は一刀流モードでなければならない)$(li)1 $(l:saber/items/wonder_ride_books#arabiana_night_wonder_ride_book)アラビアーナナイト$(/l) (撃破した際に所持している$(l:saber/items/wonder_ride_books#lamp_do_alngina_wonder_ride_book)ランプドアランジーナ$(/l)と$(l:saber/items/wonder_ride_books#wonder_world_story_of_raimeiken_ikazuchi_wonder_ride_book)ワンダーワールド物語 雷鳴剣黄雷$(/l)が変化します)$(li)1 $(l:saber/items/wonder_ride_books#amazing_siren_wonder_ride_book)アメイジングセイレーン$(/l) ($(l:saber/items/wonder_ride_books#arabiana_night_wonder_ride_book)アラビアーナナイト$(/l)を所持している状態でのみドロップ)"
+		}
+	]
+}

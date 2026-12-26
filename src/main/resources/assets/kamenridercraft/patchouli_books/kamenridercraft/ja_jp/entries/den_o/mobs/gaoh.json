@@ -1,0 +1,17 @@
+{
+	"name": "仮面ライダーガオウ",
+	"icon": "kamenridercraft:den_o_logo",
+	"category": "kamenridercraft:den_o/mobs",
+	"sortnum": 2,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"entity": "kamenridercraft:gaoh",
+			"text": "登場作品:$(li)劇場版 仮面ライダー電王 俺、誕生! (2007年劇場公開)$(br)体力: 30"
+		},
+		{
+			"type": "patchouli:text",
+			"text": "$(l:misc/blocks/boss_blocks#gaoh_boss_block)仮面ライダーガオウボスブロック$(/l)を破壊することで召喚可能。$(br2)ドロップ品$(li)6-10 $(l:den_o/items/rider_tickets#rider_ticket)ブランクチケット$(/l)$(li)1 $(l:den_o/items/rider_tickets#rider_ticket_gaoh)ライダーチケット ガオウ$(/l)$(li)1 $(l:den_o/devices/gaoh_belt)ガオウベルト$(/l)$(li)1 $(l:den_o/arsenal/gaoh_gasher)ガオウデンガッシャー$(/l)$(li)1 $(l:den_o/arsenal/master_pass)マスターパス$(/l)"
+		}
+	]
+}

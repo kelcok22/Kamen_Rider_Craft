@@ -1,0 +1,19 @@
+{
+	"name": "キングストーン〈月の石〉",
+	"icon": "kamenridercraft:green_king_stone",
+	"category": "kamenridercraft:black/items",
+	"sortnum": 3,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダーBLACK (1987年TV放送)$(br2)$(l:black/devices/shadow_charger)シャドーチャージャー$(/l)の作成に使用されます。$(br2)$(l:black/devices/shadow_charger)シャドーチャージャー$(/l)装備時に使用すると$(l:black/riders/shadow_moon#shadow_moon)基本フォーム$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:green_king_stone",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:black/mobs/shadow_moon)シャドームーン$(/l)"
+		}
+	]
+}

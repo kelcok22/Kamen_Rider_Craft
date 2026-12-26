@@ -1,0 +1,19 @@
+{
+	"name": "キングストーン〈太陽の石〉",
+	"icon": "kamenridercraft:red_king_stone",
+	"category": "kamenridercraft:black/items",
+	"sortnum": 1,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダーBLACK (1987年TV放送)$(br2)$(l:black/devices/vital_charger)キングストーン$(/l)の作成に使用されます。$(br2)$(l:black/devices/vital_charger)キングストーン$(/l)装備時に使用すると$(l:black/riders/black#black)基本フォーム$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:red_king_stone",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:black_rx/mobs/chap)チャップ$(/l)"
+		}
+	]
+}

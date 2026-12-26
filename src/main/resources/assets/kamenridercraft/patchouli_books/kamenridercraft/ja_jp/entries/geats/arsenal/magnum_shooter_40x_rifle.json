@@ -1,0 +1,16 @@
+{
+	"name": "マグナムシューター40X (ライフルモード)",
+	"icon": "kamenridercraft:magnum_shooter_40x_rifle",
+	"category": "kamenridercraft:geats/arsenal",
+	"sortnum": 1,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダーギーツ (2022年TV放送)$(br2)$(l:geats/riders/geats#magnum)マグナムフォーム$(/l)の使用する武器として登場しました。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:geats/magnum_shooter_40x_rifle"
+		}
+	]
+}

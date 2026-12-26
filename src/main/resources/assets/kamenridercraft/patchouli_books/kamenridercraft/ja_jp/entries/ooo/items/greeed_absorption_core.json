@@ -1,0 +1,19 @@
+{
+	"name": "グリード吸収コア",
+	"icon": "kamenridercraft:greeed_absorption_core",
+	"category": "kamenridercraft:ooo/items",
+	"sortnum": 8,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダーオーズ 10th 復活のコアメダル (2022年Vシネマ発売)$(br2)$(l:ooo/devices/ooo_driver#ancient_ooodriver)オーズドライバー(古代オーズ)$(/l)装備時に使用すると$(l:ooo/riders/ancient_ooo#greeed_absorption)グリード吸収態$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:greeed_absorption_core",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:ooo/mobs/ancient_ooo)古代王仮面ライダーオーズ$(/l)"
+		}
+	]
+}

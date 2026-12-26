@@ -1,0 +1,19 @@
+{
+  "name": "バイス自転車",
+  "icon": "kamenridercraft:vice_bike_spawn_egg",
+  "category": "kamenridercraft:revice/arsenal",
+  "sortnum": 99,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "登場作品:$(li)仮面ライダーリバイス (2021年TV放送)$(br2)$(l:revice/riders/revi)仮面ライダーリバイ$(/l)の使用するマシンとして登場しました。"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "link_recipe": true,
+      "item": "kamenridercraft:vice_bike_spawn_egg",
+      "title": " ",
+      "text": "$(l:misc/items/bicycle_spawn_egg)自転車$(/l)を使用し召喚した後$(l:revice/items/vistamps#rex_vistamp)レックスバイスタンプ$(/l)を使用することで召喚可能。"
+    }
+  ]
+}

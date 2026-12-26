@@ -1,0 +1,14 @@
+{
+	"name": "ショッカーエンブレム",
+	"icon": "kamenridercraft:shocker_emblem",
+	"category": "kamenridercraft:ichigo/items",
+	"sortnum": 7,
+	"pages": [
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:shocker_emblem",
+			"text": "ドロップするmob:$(li)$(l:ichigo/mobs/shocker_riders)ショッカーライダー$(/l)"
+		}
+	]
+}

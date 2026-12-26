@@ -1,0 +1,7 @@
+{
+    "parent": "kamenridercraft:main/showa",
+    "name": "仮面ライダーBLACK",
+    "description": "仮面ライダーBLACKに関連するカテゴリー一覧です。",
+    "icon": "kamenridercraft:black_logo",
+    "sortnum": 9
+}

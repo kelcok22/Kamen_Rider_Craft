@@ -1,0 +1,7 @@
+{
+    "parent": "kamenridercraft:main/heisei",
+    "name": "仮面ライダーカブト",
+    "description": "仮面ライダーカブトに関連するカテゴリー一覧です。",
+    "icon": "kamenridercraft:kabuto_logo",
+    "sortnum": 21
+}

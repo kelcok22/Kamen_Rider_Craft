@@ -1,0 +1,253 @@
+{
+	"name": "ドーパントメモリ",
+	"icon": "kamenridercraft:terror_memory",
+	"category": "kamenridercraft:w/items",
+	"sortnum": 5,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"anchor": "terror_memory",
+			"text": "登場作品:$(li)仮面ライダーW (2009年TV放送)$(br2)$(l:w/devices/gaia_driver#gaia_driver_terror)ガイアドライバー(テラー・ドーパント)$(/l)の作成に使用されます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:terror_memory",
+			"text": "サバイバルでの入手は現時点で不可能です。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "taboo_memory",
+			"title": "タブーメモリ",
+			"text": "登場作品:$(li)仮面ライダーW (2009年TV放送)$(br2)$(l:w/devices/gaia_driver#gaia_driver_taboo)ガイアドライバー(タブー・ドーパント)$(/l)の作成に使用されます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:taboo_memory",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:w/mobs/taboo_dopant)タブー・ドーパント$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "claydoll_memory",
+			"title": "クレイドールメモリ",
+			"text": "登場作品:$(li)仮面ライダーW (2009年TV放送)$(br2)$(l:w/devices/gaia_driver#gaia_driver_claydoll)ガイアドライバー(クレイドール・ドーパント)$(/l)の作成に使用されます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:claydoll_memory",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:w/mobs/claydoll_dopant)クレイドール・ドーパント$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "nasca_memory",
+			"title": "ナスカメモリ",
+			"text": "登場作品:$(li)仮面ライダーW (2009年TV放送)$(br2)$(l:w/devices/gaia_driver#gaia_driver_nasca)ガイアドライバー(ナスカ・ドーパント)$(/l)の作成に使用されます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:nasca_memory",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:w/mobs/nazca_dopant)ナスカ・ドーパント$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "smilodon_memory",
+			"title": "スミドロンメモリ",
+			"text": "登場作品:$(li)仮面ライダーW (2009年TV放送)$(br2)$(l:w/devices/gaia_driver#gaia_driver_smilodon)ガイアドライバー(スミドロン・ドーパント)$(/l)の作成に使用されます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:smilodon_memory",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:w/mobs/smilodon_dopant)スミドロン・ドーパントt$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "weather_memory",
+			"title": "ウェザーメモリ",
+			"text": "登場作品:$(li)仮面ライダーW (2009年TV放送)$(br2)$(l:w/mobs/weather_dopant)ウェザー・ドーパント$(/l)の使用するメモリとして登場しました。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:weather_memory",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:w/mobs/weather_dopant)ウェザー・ドーパント$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "quetzalcoatlus_memory",
+			"title": "ケツァルコアトルスメモリ",
+			"text": "登場作品:$(li)仮面ライダーW (2009年TV放送)$(br2)ケツァルコアトルス・ドーパントの使用するメモリとして登場しました。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:quetzalcoatlus_memory",
+			"title": " ",
+			"text": "サバイバルでの入手は現時点で不可能です。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "quetzalcoatlus_memory_prototype",
+			"title": "ケツァルコアトルスメモリ(複製)",
+			"text": "登場作品:$(li)仮面ライダーW (2009年TV放送)$(br2)ケツァルコアトルス・ドーパントの使用するメモリとして登場しました。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:quetzalcoatlus_memory_prototype",
+			"title": " ",
+			"text": "サバイバルでの入手は現時点で不可能です。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "utopia_memory",
+			"title": "ユートピアメモリ",
+			"text": "登場作品:$(li)仮面ライダーW (2009年TV放送)$(br2)ユートピア・ドーパントの使用するメモリとして登場しました。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:utopia_memory",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:w/mobs/eternal_mob)仮面ライダーエターナル$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "unicorn_memory",
+			"title": "ユニコーンメモリ",
+			"text": "登場作品:$(li)面ライダーW RETURNS 仮面ライダーアクセル (2011年Vシネマ発売)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:unicorn_memory",
+			"title": " ",
+			"text": "サバイバルでの入手は現時点で不可能です。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "unicorn_memory_enhancing_adapter",
+			"title": "ユニコーンメモリ(強化アダプター)",
+			"text": "登場作品:$(li)面ライダーW RETURNS 仮面ライダーアクセル (2011年Vシネマ発売)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:unicorn_memory_enhancing_adapter",
+			"title": " ",
+			"text": "サバイバルでの入手は現時点で不可能です。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "magma_memory",
+			"title": "マグマメモリ",
+			"text": "登場作品:$(li)仮面ライダーW (2009年TV放送)$(br2)マグマ・ドーパントの使用するメモリとして登場しました。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:magma_memory",
+			"title": " ",
+			"text": "サバイバルでの入手は現時点で不可能です。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "commander_memory",
+			"title": "コマンダーメモリ",
+			"text": "登場作品:$(li)面ライダーW RETURNS 仮面ライダーアクセル (2011年Vシネマ発売)$(br2)コマンダー・ドーパントの使用するメモリとして登場しました。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:commander_memory",
+			"title": " ",
+			"text": "$(l:w/items/gaia_memories#accel_booster_memory)アクセルブースターメモリ$(/l)作成時に入手できます。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "commander_memory_enhancing_adapter",
+			"title": "コマンダーメモリ(強化アダプター)",
+			"text": "登場作品:$(li)面ライダーW RETURNS 仮面ライダーアクセル (2011年Vシネマ発売)$(br2)コマンダー・ドーパントの使用するメモリとして登場しました。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:commander_memory_enhancing_adapter",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:w/mobs/commander_dopant)コマンダー・ドーパント$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "memory_memory",
+			"title": "メモリメモリ",
+			"text": "登場作品:$(li)仮面ライダー×仮面ライダー オーズ&ダブル feat.スカル MOVIE大戦CORE (2010年劇場公開)$(br2)$(l:ooo/mobs/core)仮面ライダーコア$(/l)の使用するメモリとして登場しました。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:memory_memory",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:ooo/mobs/core)仮面ライダーコア$(/l)"
+		},
+      {
+        "type": "patchouli:text",
+        "anchor": "joker_dopant_memory_broken",
+        "title": "ジョーカーメモリ(破損状態)",
+        "text": "登場作品:$(li)風都探偵 (2017年漫画連載、2022年アニメ放送)$(br2)ジョーカー・ドーパントの使用するメモリとして登場しました。"
+      },
+      {
+        "type": "patchouli:spotlight",
+        "link_recipe": true,
+        "item": "kamenridercraft:joker_dopant_memory_broken",
+        "title": " ",
+        "text": "サバイバルでの入手は現時点で不可能です。"
+      },
+      {
+        "type": "patchouli:text",
+        "anchor": "joker_dopant_memory",
+        "title": "ジョーカーメモリ",
+        "text": "登場作品:$(li)風都探偵 (2017年漫画連載、2022年アニメ放送)$(br2)ジョーカー・ドーパントの使用するメモリとして登場しました。"
+      },
+      {
+        "type": "patchouli:spotlight",
+        "link_recipe": true,
+        "item": "kamenridercraft:joker_dopant_memory",
+        "title": " ",
+        "text": "サバイバルでの入手は現時点で不可能です。"
+      },
+		{
+			"type": "patchouli:text",
+			"anchor": "egg_chicken_memory",
+			"title": "エッグアンドチキンメモリ",
+			"text": "登場作品:$(li)仮面ライダーＷ 超バトルDVD 丼のα／さらば愛しのレシピよ (2010年OV発売)$(br2)オヤコドン・ドーパントの使用するメモリとして登場しました。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:egg_chicken_memory",
+			"title": " ",
+			"text": "ドロップするmob:$(li)ニワトリ"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "masquerade_memory",
+			"title": "マスカレイドメモリ",
+			"text": "登場作品:$(li)仮面ライダーW (2009年TV放送)$(br2)$(l:w/mobs/masquerade)マスカレイド・ドーパント$(/l)の使用するメモリとして登場しました。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:masquerade_memory",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:w/mobs/masquerade)マスカレイド・ドーパント$(/l)"
+		}
+    ]
+}

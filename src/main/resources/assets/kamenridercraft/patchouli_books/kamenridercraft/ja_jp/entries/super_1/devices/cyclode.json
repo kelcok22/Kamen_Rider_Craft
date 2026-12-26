@@ -1,0 +1,31 @@
+{
+	"name": "サイクロード",
+	"icon": "kamenridercraft:cyclode",
+	"category": "kamenridercraft:super-1/devices",
+	"sortnum": 1,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"anchor": "cyclode",
+			"text": "登場作品:$(li)仮面ライダースーパー1 (1980年TV放送)$(br2)$(l:super_1/devices/armor)スーパー1装備一式$(/l)と共に装備すると$(l:super_1/riders/super_1)仮面ライダースーパー1$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:super_1/cyclode"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "robot_cyclode",
+			"title": "サイクロード(ロボットスーパー1)",
+			"text": "登場作品:$(li)仮面ライダーX (1974年TV放送)$(br2)$(l:super_1/devices/armor)スーパー1装備一式$(/l)と共に装備すると$(l:super_1/riders/robot_super_1)ロボットスーパー1$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:robot_cyclode",
+			"title": " ",
+			"text": "サバイバルでの入手は現時点で不可能です。"
+		}
+	]
+}

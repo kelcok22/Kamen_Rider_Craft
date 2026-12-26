@@ -1,0 +1,16 @@
+{
+	"name": "アクアドライバー",
+	"icon": "kamenridercraft:aqua_driver",
+	"category": "kamenridercraft:ooo/devices",
+	"sortnum": 4,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダー×仮面ライダー フォーゼ&オーズ MOVIE大戦MEGA MAX (2011年劇場公開)$(br2)$(l:ooo/devices/armor)オーズ装備一式$(/l)と共に装備すると$(l:ooo/riders/aqua)仮面ライダーアクア$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:ooo/aqua_driver"
+		}
+	]
+}

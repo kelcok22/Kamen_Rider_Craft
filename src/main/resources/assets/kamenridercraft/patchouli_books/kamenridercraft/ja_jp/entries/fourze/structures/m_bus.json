@@ -1,0 +1,21 @@
+{
+	"name": "M-BUS",
+	"icon": "kamenridercraft:fourze_logo",
+	"category": "kamenridercraft:fourze/structures",
+	"sortnum": 0,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"title": "M-BUS",
+			"text": "登場作品:$(li)仮面ライダーフォーゼ (2011年TV放送)$(br2)月ディメンションに生成されます。$(br2)内部に$(l:misc/blocks/machine_blocks#astroswitch_programmer)アストロスイッチプログラマー$(/l)が生成されます。$(br2)チェストからの入手アイテム:$(li)14 $(l:fourze/items/astroswitch)ブランクスイッチ$(/l)$(li)1 $(l:fourze/items/astroswitches#meteor_switch)メテオスイッチ$(/l)$(li)3 $(l:misc/items/rider_circuit)ライダーサーキット$(/l)"
+		},
+		{
+			"type": "patchouli:image",
+			"border": true,
+			"images": [
+				"kamenridercraft:patchouli_books/kamenridercraft/images/m_bus.png"
+			],
+			"title": " "
+		}
+	]
+}

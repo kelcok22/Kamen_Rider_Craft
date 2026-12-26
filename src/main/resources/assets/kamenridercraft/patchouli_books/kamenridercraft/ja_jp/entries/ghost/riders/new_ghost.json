@@ -1,0 +1,21 @@
+{
+	"name": "仮面ライダーニューゴースト",
+	"icon": "kamenridercraft:new_ghost_driver",
+	"category": "kamenridercraft:ghost/riders",
+	"sortnum": 11,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:new_ghost_driver\",components:{custom_data:{slot_tex1:\"kamenridercraft:dark_ghost_eyecon\",slot_tex2:\"kamenridercraft:new_ore_damashii\"}},Count:1b},{id:\"kamenridercraft:ghost_legs\",Count:1b},{id:\"kamenridercraft:ghost_troso\",Count:1b},{id:\"kamenridercraft:ghost_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ニューオレ魂",
+			"text": "$(l:ghost/items/ghost_eyecons#new_ore_ghost_eyecon)ニューオレゴースト眼魂$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーニューゴースト",
+			"text": "登場作品:$(li)仮面ライダーゴースト ファイナルステージ＆番組キャストトークショー (2017年上演)$(br2)$(l:ghost/devices/ghost_driver#new_ghost_driver)ゴーストドライバー(ニューゴースト)$(/l)を装備することで変身可能。$(br2)このフォームは全てのゴーストドライバー、メガウルオウダー使用者が変身できます。$(br2)ステータス効果:$(li)移動速度上昇$(li)耐性 IV$(li)攻撃力上昇 V"
+		}
+	]
+}

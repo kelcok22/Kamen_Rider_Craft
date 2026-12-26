@@ -1,0 +1,16 @@
+{
+	"name": "コンプリートカード(ディケイド21)",
+	"icon": "kamenridercraft:complete_card_decade_21",
+	"category": "kamenridercraft:decade/items",
+	"sortnum": 8,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)RIDER TIME 仮面ライダージオウ VS ディケイド／7人のジオウ！ (2021年公開)$(br2)$(l:decade/items/k_touch_21)ファイナルカメン端末 ケータッチ21$(/l)の作成に使用されます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:decade/complete_card_decade_21"
+		}
+	]
+}

@@ -1,0 +1,50 @@
+{
+	"name": "仮面ライダースラッシュ",
+	"icon": "kamenridercraft:sword_of_logos_buckle_slash",
+	"category": "kamenridercraft:saber/riders",
+	"sortnum": 5,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"anchor": "hanselnuts_to_gretel",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:sword_of_logos_buckle_slash\",components:{custom_data:{slot_tex1:\"kamenridercraft:hanselnuts_to_gretel_wonder_ride_book_slash\"}},Count:1b},{id:\"kamenridercraft:saberlegs\",Count:1b},{id:\"kamenridercraft:sabertroso\",Count:1b},{id:\"kamenridercraft:saberhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ヘンゼルナッツとグレーテル",
+			"text": "$(l:saber/items/wonder_ride_books#hanselnuts_to_gretel_wonder_ride_book)ヘンゼルナッツとグレーテル$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダースラッシュ",
+			"text": "登場作品:$(li)仮面ライダーセイバー (2020年TV放送)$(br2)$(l:saber/devices/sword_of_logos_buckle#sword_of_logos_buckle_slash)ソードオブロゴスバックル(スラッシュ)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)スラッシュ$(li)攻撃力上昇 (武器装備時)$(li)移動速度上昇 II$(li)採掘速度上昇 III$(li)満腹度回復"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "bremen_no_rock_band",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:sword_of_logos_buckle_slash\",components:{custom_data:{slot_tex1:\"kamenridercraft:bremen_no_rock_band_wonder_ride_book_slash\"}},Count:1b},{id:\"kamenridercraft:saberlegs\",Count:1b},{id:\"kamenridercraft:sabertroso\",Count:1b},{id:\"kamenridercraft:saberhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ブレーメンのロックバンド",
+			"text": "$(l:saber/items/wonder_ride_books#bremen_no_rock_band_wonder_ride_book)ブレーメンのロックバンド$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダースラッシュ",
+			"text": "登場作品:$(li)仮面ライダーセイバー (2020年TV放送)$(br2)$(l:saber/devices/sword_of_logos_buckle#sword_of_logos_buckle_slash)ソードオブロゴスバックル(スラッシュ)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)スラッシュ$(li)攻撃力上昇 (武器装備時)$(li)移動速度上昇 V$(li)採掘速度上昇 V$(li)満腹度回復"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "kobuta_3_kyoudai",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:sword_of_logos_buckle_slash\",components:{custom_data:{slot_tex1:\"kamenridercraft:kobuta_3_kyoudai_wonder_ride_book_slash\"}},Count:1b},{id:\"kamenridercraft:saberlegs\",Count:1b},{id:\"kamenridercraft:sabertroso\",Count:1b},{id:\"kamenridercraft:saberhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "こぶた3兄弟",
+			"text": "$(l:saber/items/wonder_ride_books#kobuta_3_kyoudai_wonder_ride_book)こぶた3兄弟$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダースラッシュ",
+			"text": "登場作品:$(li)仮面ライダーセイバー (2020年TV放送)$(br2)$(l:saber/devices/sword_of_logos_buckle#sword_of_logos_buckle_slash)ソードオブロゴスバックル(スラッシュ)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)スラッシュ$(li)攻撃力上昇 (武器装備時)$(li)移動速度上昇 II$(li)耐性 II$(li)採掘速度上昇 III$(li)満腹度回復"
+		}
+	]
+}

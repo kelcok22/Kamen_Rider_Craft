@@ -1,0 +1,7 @@
+{
+    "parent": "kamenridercraft:main/reiwa",
+    "name": "仮面ライダーギーツ",
+    "description": "仮面ライダーギーツに関連するカテゴリー一覧です。",
+    "icon": "kamenridercraft:geats_logo",
+    "sortnum": 3
+}

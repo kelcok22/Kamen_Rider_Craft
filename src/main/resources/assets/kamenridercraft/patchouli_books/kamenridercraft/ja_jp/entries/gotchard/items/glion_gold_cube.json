@@ -1,0 +1,19 @@
+{
+	"name": "グリオンの金のキューブ",
+	"icon": "kamenridercraft:glion_gold_cube",
+	"category": "kamenridercraft:gotchard/items",
+	"sortnum": 5,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダーガッチャード (2023年TV放送)"
+		},
+      {
+        "type": "patchouli:spotlight",
+        "link_recipe": true,
+        "item": "kamenridercraft:glion_gold_cube",
+        "title": " ",
+        "text": "ドロップするmob:$(li)$(l:gotchard/mobs/dread)仮面ライダードレッド$(/l)"
+      }
+    ]
+}

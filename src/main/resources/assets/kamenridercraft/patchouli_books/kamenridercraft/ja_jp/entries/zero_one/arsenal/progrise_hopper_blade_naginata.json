@@ -1,0 +1,16 @@
+{
+	"name": "プログライズホッパーブレード(アタッシュカリバー合体)",
+	"icon": "kamenridercraft:progrise_hopper_blade_naginata",
+	"category": "kamenridercraft:zero_one/arsenal",
+	"sortnum": 5,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダーゼロワン (2019年TV放送)$(br2)$(l:zero_one/riders/zero_one#metalcluster_hopper)メタルクラスタホッパー$(/l)の使用する武器として登場しました。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:zero_one/progrise_hopper_blade_naginata"
+		}
+	]
+}

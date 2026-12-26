@@ -1,0 +1,19 @@
+{
+	"name": "ブランクライダーのコアID",
+	"icon": "kamenridercraft:blank_rider_core_id",
+	"category": "kamenridercraft:geats/items",
+	"sortnum": 3,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダーギーツ (2022年TV放送)$(br2)仮面ライダーギーツに関連するほとんどの武器と装備の作成、修理に使われます。$(br2)$(l:geats/riders/keibi_rider)警備ライダー$(/l)変身時に使用するとエントリーフォームに変身できます。$(br2)$(l:geats/riders/the_end_rider)ジエンドライダー$(/l)変身時に使用するとエントリーフォームに変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:blank_rider_core_id",
+			"title": " ",
+			"text": "$(l:geats/structures/jamar_garden)ジャマーガーデン$(/l)または$(l:misc/stageshow)ステージショー$(/l)内部にて入手可能。$(br2)ドロップするmob:$(li)$(l:geats/mobs/pawnjyamato_mob)ポーンジャマト$(/l)$(li)$(l:geats/mobs/jyamatorider)ジャマトライダー$(/l)$(li)$(l:geats/mobs/gmrider)GMライダー$(/l)$(li)$(l:geats/mobs/glare)仮面ライダーグレア$(/l)$(li)$(l:geats/mobs/gazer)仮面ライダーゲイザー$(/l)$(li)$(l:geats/mobs/glare2)仮面ライダーグレア2$(/l)$(li)$(l:geats/mobs/end_rider)ジエンドライダー$(/l)$(li)$(l:geats/mobs/premium_kekera)プレミアムケケラ$(/l)$(li)$(l:geats/mobs/premium_beroba)プレミアムベロバ$(/l)"
+		}
+	]
+}

@@ -1,0 +1,316 @@
+{
+	"name": "仮面ライダーウィザード",
+	"icon": "kamenridercraft:wizardriver",
+	"category": "kamenridercraft:wizard/riders",
+	"sortnum": 0,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"anchor": "flame",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:wizardriver\",components:{custom_data:{slot_tex1:\"kamenridercraft:flame_ring\"}},Count:1b},{id:\"kamenridercraft:wizard_legs\",Count:1b},{id:\"kamenridercraft:wizard_troso\",Count:1b},{id:\"kamenridercraft:wizard_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "フレイムスタイル",
+			"text": "$(l:wizard/items/wizard_rings#flame_ring)フレイムウィザードリング$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーウィザード",
+			"text": "登場作品:$(li)仮面ライダーウィザード (2012年TV放送)$(br2)$(l:wizard/devices/wizardriver#wizardriver)ウィザードライバー(ウィザード)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇$(li)火炎耐性"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "water",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:wizardriver\",components:{custom_data:{slot_tex1:\"kamenridercraft:water_ring\"}},Count:1b},{id:\"kamenridercraft:wizard_legs\",Count:1b},{id:\"kamenridercraft:wizard_troso\",Count:1b},{id:\"kamenridercraft:wizard_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ウォータースタイル",
+			"text": "$(l:wizard/items/wizard_rings#water_ring)ウォーターウィザードリング$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーウィザード",
+			"text": "登場作品:$(li)仮面ライダーウィザード (2012年TV放送)$(br2)$(l:wizard/devices/wizardriver#wizardriver)ウィザードライバー(ウィザード)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇$(li)水中呼吸"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "hurricane",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:wizardriver\",components:{custom_data:{slot_tex1:\"kamenridercraft:hurricane_ring\"}},Count:1b},{id:\"kamenridercraft:wizard_legs\",Count:1b},{id:\"kamenridercraft:wizard_troso\",Count:1b},{id:\"kamenridercraft:wizard_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ハリケーンスタイル",
+			"text": "$(l:wizard/items/wizard_rings#hurricane_ring)ハリケーンウィザードリング$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーウィザード",
+			"text": "登場作品:$(li)仮面ライダーウィザード (2012年TV放送)$(br2)$(l:wizard/devices/wizardriver#wizardriver)ウィザードライバー(ウィザード)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇$(li)跳躍力上昇 VI"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "land",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:wizardriver\",components:{custom_data:{slot_tex1:\"kamenridercraft:land_ring\"}},Count:1b},{id:\"kamenridercraft:wizard_legs\",Count:1b},{id:\"kamenridercraft:wizard_troso\",Count:1b},{id:\"kamenridercraft:wizard_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ランドスタイル",
+			"text": "$(l:wizard/items/wizard_rings#land_ring)ランドウィザードリング$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーウィザード",
+			"text": "登場作品:$(li)仮面ライダーウィザード (2012年TV放送)$(br2)$(l:wizard/devices/wizardriver#wizardriver)ウィザードライバー(ウィザード)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇$(li)耐性"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "flame_dragon",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:wizardriver\",components:{custom_data:{slot_tex1:\"kamenridercraft:flame_ring_dragon\"}},Count:1b},{id:\"kamenridercraft:wizard_legs\",Count:1b},{id:\"kamenridercraft:wizard_troso\",Count:1b},{id:\"kamenridercraft:wizard_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "フレイムドラゴン",
+			"text": "$(l:wizard/items/wizard_rings#flame_ring_dragon)フレイムドラゴンウィザードリング$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーウィザード",
+			"text": "登場作品:$(li)仮面ライダーウィザード (2012年TV放送)$(br2)$(l:wizard/devices/wizardriver#wizardriver)ウィザードライバー(ウィザード)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 II$(li)火炎耐性$(li)攻撃力上昇$(li)耐性"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "water_dragon",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:wizardriver\",components:{custom_data:{slot_tex1:\"kamenridercraft:water_ring_dragon\"}},Count:1b},{id:\"kamenridercraft:wizard_legs\",Count:1b},{id:\"kamenridercraft:wizard_troso\",Count:1b},{id:\"kamenridercraft:wizard_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ウォータードラゴン",
+			"text": "$(l:wizard/items/wizard_rings#water_ring_dragon)ウォータードラゴンウィザードリング$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーウィザード",
+			"text": "登場作品:$(li)仮面ライダーウィザード (2012年TV放送)$(br2)$(l:wizard/devices/wizardriver#wizardriver)ウィザードライバー(ウィザード)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 II$(li)水中呼吸 II$(li)攻撃力上昇$(li)耐性"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "hurricane_dragon",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:wizardriver\",components:{custom_data:{slot_tex1:\"kamenridercraft:hurricane_ring_dragon\"}},Count:1b},{id:\"kamenridercraft:wizard_legs\",Count:1b},{id:\"kamenridercraft:wizard_troso\",Count:1b},{id:\"kamenridercraft:wizard_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ハリケーンドラゴン",
+			"text": "$(l:wizard/items/wizard_rings#hurricane_ring_dragon)ハリケーンドラゴンウィザードリング$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーウィザード",
+			"text": "登場作品:$(li)仮面ライダーウィザード (2012年TV放送)$(br2)$(l:wizard/devices/wizardriver#wizardriver)ウィザードライバー(ウィザード)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 II$(li)跳躍力上昇 VII$(li)攻撃力上昇$(li)耐性"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "land_dragon",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:wizardriver\",components:{custom_data:{slot_tex1:\"kamenridercraft:land_ring_dragon\"}},Count:1b},{id:\"kamenridercraft:wizard_legs\",Count:1b},{id:\"kamenridercraft:wizard_troso\",Count:1b},{id:\"kamenridercraft:wizard_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ランドドラゴン",
+			"text": "$(l:wizard/items/wizard_rings#land_ring_dragon)ランドドラゴンウィザードリング$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーウィザード",
+			"text": "登場作品:$(li)仮面ライダーウィザード (2012年TV放送)$(br2)$(l:wizard/devices/wizardriver#wizardriver)ウィザードライバー(ウィザード)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇$(li)跳躍力上昇 II$(li)耐性 III$(li)パンチ VI$(li)攻撃力上昇 IX (素手状態のみ)$(li)攻撃力上昇 II (武器装備時)"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "flame_dragon_special",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:wizardriver\",components:{custom_data:{slot_tex1:\"kamenridercraft:special_ring\"}},Count:1b},{id:\"kamenridercraft:wizard_legs\",Count:1b},{id:\"kamenridercraft:wizard_troso\",Count:1b},{id:\"kamenridercraft:wizard_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "フレイムドラゴンスペシャル",
+			"text": "$(l:wizard/riders/wizard#flame_dragon)フレイムドラゴン$(/l)変身後に$(l:wizard/items/wizard_rings#special_ring)スペシャルウィザードリング$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーウィザード",
+			"text": "登場作品:$(li)仮面ライダーウィザード (2012年TV放送)$(br2)$(l:wizard/devices/wizardriver#wizardriver)ウィザードライバー(ウィザード)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 II$(li)火炎耐性$(li)攻撃力上昇$(li)耐性$(li)ファイアボディー III"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "water_dragon_special",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:wizardriver\",components:{custom_data:{slot_tex1:\"kamenridercraft:water_ring_dragon_special_ring\"}},Count:1b},{id:\"kamenridercraft:wizard_legs\",Count:1b},{id:\"kamenridercraft:wizard_troso\",Count:1b},{id:\"kamenridercraft:wizard_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ウォータードラゴンスペシャル",
+			"text": "$(l:wizard/riders/wizard#water_dragon)ウォータードラゴン$(/l)変身後に$(l:wizard/items/wizard_rings#special_ring)スペシャルウィザードリング$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーウィザード",
+			"text": "登場作品:$(li)仮面ライダーウィザード (2012年TV放送)$(br2)$(l:wizard/devices/wizardriver#wizardriver)ウィザードライバー(ウィザード)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 II$(li)水中呼吸 II$(li)攻撃力上昇$(li)耐性$(li)イルカの好意"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "hurricane_dragon_special",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:wizardriver\",components:{custom_data:{slot_tex1:\"kamenridercraft:hurricane_ring_dragon_special_ring\"}},Count:1b},{id:\"kamenridercraft:wizard_legs\",Count:1b},{id:\"kamenridercraft:wizard_troso\",Count:1b},{id:\"kamenridercraft:wizard_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ハリケーンドラゴンスペシャル",
+			"text": "$(l:wizard/riders/wizard#hurricane_dragon)ハリケーンドラゴン$(/l)変身後に$(l:wizard/items/wizard_rings#special_ring)スペシャルウィザードリング$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーウィザード",
+			"text": "登場作品:$(li)仮面ライダーウィザード (2012年TV放送)$(br2)$(l:wizard/devices/wizardriver#wizardriver)ウィザードライバー(ウィザード)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 II$(li)跳躍力上昇 VII$(li)攻撃力上昇$(li)耐性$(li)飛行"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "land_dragon_special",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:wizardriver\",components:{custom_data:{slot_tex1:\"kamenridercraft:land_ring_dragon_special_ring\"}},Count:1b},{id:\"kamenridercraft:wizard_legs\",Count:1b},{id:\"kamenridercraft:wizard_troso\",Count:1b},{id:\"kamenridercraft:wizard_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ランドドラゴンスペシャル",
+			"text": "$(l:wizard/riders/wizard#land_dragon)ランドドラゴン$(/l)変身後に$(l:wizard/items/wizard_rings#special_ring)スペシャルウィザードリング$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーウィザード",
+			"text": "登場作品:$(li)仮面ライダーウィザード (2012年TV放送)$(br2)$(l:wizard/devices/wizardriver#wizardriver)ウィザードライバー(ウィザード)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 II$(li)跳躍力上昇 VII$(li)耐性$(li)パンチ VI$(li)攻撃力上昇 IX (素手状態のみ)$(li)攻撃力上昇 (武器装備時)"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "all_dragon",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:wizardriver\",components:{custom_data:{slot_tex1:\"kamenridercraft:drago_timer\"}},Count:1b},{id:\"kamenridercraft:wizard_legs\",Count:1b},{id:\"kamenridercraft:wizard_troso\",Count:1b},{id:\"kamenridercraft:wizard_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "オールドラゴン",
+			"text": "$(l:wizard/riders/wizard#flame_dragon)フレイムドラゴン$(/l)変身後に$(l:wizard/items/drago_timer)ドラゴタイマー$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーウィザード",
+			"text": "登場作品:$(li)仮面ライダーウィザード (2012年TV放送)$(br2)$(l:wizard/devices/wizardriver#wizardriver)ウィザードライバー(ウィザード)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 II$(li)火炎耐性$(li)耐性$(li)ファイアボディー VI$(li)飛行$(li)イルカの好意$(li)パンチ VI$(li)攻撃力上昇 IX (素手状態のみ)$(li)攻撃力上昇 (武器装備時)"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "special_rush",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:wizardriver\",components:{custom_data:{slot_tex1:\"kamenridercraft:special_rush_ring\"}},Count:1b},{id:\"kamenridercraft:wizard_legs\",Count:1b},{id:\"kamenridercraft:wizard_troso\",Count:1b},{id:\"kamenridercraft:wizard_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "スペシャルラッシュ",
+			"text": "$(l:wizard/riders/wizard#flame_dragon)フレイムドラゴン$(/l)変身後に$(l:wizard/items/wizard_rings#special_rush_ring)スペシャルラッシュウィザードリング$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーウィザード",
+			"text": "登場作品:$(li)仮面ライダー×仮面ライダー ウィザード&フォーゼ MOVIE大戦アルティメイタム (2012年劇場公開)$(br2)$(l:wizard/devices/wizardriver#wizardriver)ウィザードライバー(ウィザード)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 II$(li)火炎耐性$(li)耐性$(li)ファイアボディー VI$(li)飛行$(li)イルカの好意$(li)パンチ VI$(li)攻撃力上昇 IX (素手状態のみ)$(li)攻撃力上昇 (武器装備時)"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "infinity",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:wizardriver\",components:{custom_data:{slot_tex1:\"kamenridercraft:infinity_ring\"}},Count:1b},{id:\"kamenridercraft:wizard_legs\",Count:1b},{id:\"kamenridercraft:wizard_troso\",Count:1b},{id:\"kamenridercraft:wizard_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "インフィニティースタイル",
+			"text": "$(l:wizard/items/wizard_rings#infinity_ring)インフィニティーウィザードリング$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーウィザード",
+			"text": "登場作品:$(li)仮面ライダーウィザード (2012年TV放送)$(br2)$(l:wizard/devices/wizardriver#wizardriver)ウィザードライバー(ウィザード)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 IV$(li)火炎耐性$(li)耐性 IV$(li)パンチ VI$(li)攻撃力上昇 IX (素手状態のみ)$(li)攻撃力上昇 V (武器装備時)"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "infinity_dragon",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:wizardriver\",components:{custom_data:{slot_tex1:\"kamenridercraft:finish_strike_ring_no_hope\"}},Count:1b},{id:\"kamenridercraft:wizard_legs\",Count:1b},{id:\"kamenridercraft:wizard_troso\",Count:1b},{id:\"kamenridercraft:wizard_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "インフィニティードラゴン",
+			"text": "$(l:wizard/riders/wizard#infinity)インフィニティースタイル$(/l)変身後に$(l:wizard/items/wizard_rings#finish_strike_ring)フィニッシュストライクウィザードリング$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーウィザード",
+			"text": "登場作品:$(li)劇場版 仮面ライダーウィザード IN MAGIC LAND (2013年劇場公開)$(br2)$(l:wizard/devices/wizardriver#wizardriver)ウィザードライバー(ウィザード)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 IV$(li)火炎耐性$(li)耐性 IV$(li)ファイアボディー$(li)飛行$(li)イルカの好意$(li)パンチ VI$(li)攻撃力上昇 IX (素手状態のみ)$(li)攻撃力上昇 VI (武器装備時)"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "infinity_dragon_gold",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:wizardriver\",components:{custom_data:{slot_tex1:\"kamenridercraft:finish_strike_ring\"}},Count:1b},{id:\"kamenridercraft:wizard_legs\",Count:1b},{id:\"kamenridercraft:wizard_troso\",Count:1b},{id:\"kamenridercraft:wizard_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "インフィニティードラゴンゴールド",
+			"text": "$(l:wizard/riders/wizard#infinity)インフィニティースタイル$(/l)変身後に$(l:wizard/items/wizard_rings#hope_ring)ホープウィザードリング$(/l)を所持している状態で$(l:wizard/items/wizard_rings#finish_strike_ring)フィニッシュストライクウィザードリング$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーウィザード",
+			"text": "登場作品:$(li)仮面ライダー×仮面ライダー 鎧武&ウィザード 天下分け目の戦国MOVIE大合戦 (2013年劇場公開)$(br2)$(l:wizard/devices/wizardriver#wizardriver)ウィザードライバー(ウィザード)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 IV$(li)火炎耐性$(li)耐性 IV$(li)ファイアボディー$(li)飛行$(li)イルカの好意$(li)パンチ VI$(li)攻撃力上昇 IX (素手状態のみ)$(li)攻撃力上昇 V (武器装備時)"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "falco",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:wizardriver\",components:{custom_data:{slot_tex1:\"kamenridercraft:falco_ring_wizard\"}},Count:1b},{id:\"kamenridercraft:wizard_legs\",Count:1b},{id:\"kamenridercraft:wizard_troso\",Count:1b},{id:\"kamenridercraft:wizard_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ビーストスタイル(ファルコ)",
+			"text": "$(l:wizard/riders/wizard#flame_dragon)フレイムドラゴン$(/l)変身後に$(l:wizard/items/wizard_rings#falco_ring)ファルコウィザードリング$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーウィザード",
+			"text": "登場作品:$(li)仮面ライダーウィザード ダンスリングでショータイム!! (2013年OV発売)$(br2)$(l:wizard/devices/wizardriver#wizardriver)ウィザードライバー(ウィザード)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 II$(li)火炎耐性$(li)攻撃力上昇$(li)耐性$(li)飛行"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "beast",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:wizardriver\",components:{custom_data:{slot_tex1:\"kamenridercraft:buffa_ring_wizard\"}},Count:1b},{id:\"kamenridercraft:wizard_legs\",Count:1b},{id:\"kamenridercraft:wizard_troso\",Count:1b},{id:\"kamenridercraft:wizard_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ビーストスタイル(バッファ)",
+			"text": "$(l:wizard/riders/wizard#falco)ビーストスタイル(ファルコ)$(/l)変身後に$(l:wizard/items/wizard_rings#buffa_ring)バッファウィザードリング$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーウィザード",
+			"text": "登場作品:$(li)仮面ライダーウィザード ダンスリングでショータイム!! (2013年OV発売)$(br2)$(l:wizard/devices/wizardriver#wizardriver)ウィザードライバー(ウィザード)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 II$(li)火炎耐性$(li)攻撃力上昇 II$(li)耐性$(li)飛行"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "dress_up",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:wizardriver\",components:{custom_data:{slot_tex1:\"kamenridercraft:dress_up_ring\"}},Count:1b},{id:\"kamenridercraft:wizard_legs\",Count:1b},{id:\"kamenridercraft:wizard_troso\",Count:1b},{id:\"kamenridercraft:wizard_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "フレイムスタイル(ドレスアップ)",
+			"text": "$(l:wizard/items/wizard_rings#dress_up_ring)ドレスアップウィザードリング$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーウィザード",
+			"text": "登場作品:$(li)仮面ライダーウィザード (2012年TV放送)$(br2)$(l:wizard/devices/wizardriver#wizardriver)ウィザードライバー(ウィザード)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇$(li)火炎耐性"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "garuda",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:wizardriver\",components:{custom_data:{slot_tex1:\"kamenridercraft:garuda_ring_color_ver\"}},Count:1b},{id:\"kamenridercraft:wizard_legs\",Count:1b},{id:\"kamenridercraft:wizard_troso\",Count:1b},{id:\"kamenridercraft:wizard_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ガルーダスタイル",
+			"text": "$(l:wizard/riders/wizard#flame)フレイムスタイル$(/l)変身後に$(l:wizard/items/wizard_rings#garuda_ring_color_ver)ガルーダウィザードリング(オリジナルカラーVer.)$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーウィザード",
+			"text": "登場作品:$(li)S.I.C. Vol. 70 仮面ライダーウィザード フレイムスタイル (2014年玩具収録)$(br2)$(l:wizard/devices/wizardriver#wizardriver)ウィザードライバー(ウィザード)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇$(li)暗視$(li)火炎耐性$(li)飛行"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "kraken",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:wizardriver\",components:{custom_data:{slot_tex1:\"kamenridercraft:kraken_ring_color_ver\"}},Count:1b},{id:\"kamenridercraft:wizard_legs\",Count:1b},{id:\"kamenridercraft:wizard_troso\",Count:1b},{id:\"kamenridercraft:wizard_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "クラーケンスタイル",
+			"text": "$(l:wizard/riders/wizard#water)ウォータースタイル$(/l)変身後に$(l:wizard/items/wizard_rings#kraken_ring_color_ver)クラーケンウィザードリング(オリジナルカラーVer.)$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーウィザード",
+			"text": "登場作品:$(li)S.I.C. 仮面ライダーウィザード ウォータースタイル (2015年玩具収録)$(br2)$(l:wizard/devices/wizardriver#wizardriver)ウィザードライバー(ウィザード)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇$(li)イルカの好意$(li)水中呼吸$(li)暗視"
+		}
+	]
+}

@@ -1,0 +1,50 @@
+{
+	"name": "電波人間タックル",
+	"icon": "kamenridercraft:tackle_core",
+	"category": "kamenridercraft:stronger/riders",
+	"sortnum": 1,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"anchor": "tackle",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:tackle_belt\",components:{custom_data:{slot_tex1:\"kamenridercraft:tackle_core\"}},Count:1b},{id:\"kamenridercraft:strongerlegs\",Count:1b},{id:\"kamenridercraft:strongertroso\",Count:1b},{id:\"kamenridercraft:strongerhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": " ",
+			"text": "$(l:stronger/items/tackle_core)タックルコア$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "電波人間タックル",
+			"text": "登場作品:$(li)仮面ライダーストロンガー (1975年TV放送)$(br2)$(l:stronger/devices/tackle_belt)タックルベルト$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 III$(li)跳躍力上昇 II$(li)火炎耐性 II$(li)攻撃力上昇 II"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "white_color",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:tackle_belt\",components:{custom_data:{slot_tex1:\"kamenridercraft:tackle_core_artist\"}},Count:1b},{id:\"kamenridercraft:strongerlegs\",Count:1b},{id:\"kamenridercraft:strongertroso\",Count:1b},{id:\"kamenridercraft:strongerhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "基本フォーム(S.I.C.アーティストシリーズ)",
+			"text": "$(l:misc/items/kuuga_amazing_mighty_artist)S.I.C.ヒーローサーガ$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "電波人間タックル",
+			"text": "登場作品:$(li)S.I.C. 匠魂VOL.4 (2004年玩具収録)$(br2)$(l:stronger/devices/tackle_belt)タックルベルト$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 III$(li)跳躍力上昇 II$(li)火炎耐性 II$(li)攻撃力上昇 II"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "perfecter",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:tackle_belt\",components:{custom_data:{slot_tex1:\"kamenridercraft:perfecter_tackle\"}},Count:1b},{id:\"kamenridercraft:strongerlegs\",Count:1b},{id:\"kamenridercraft:strongertroso\",Count:1b},{id:\"kamenridercraft:strongerhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "パーフェクター装着",
+			"text": "$(l:x/items/perfecter)パーフェクター$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "電波人間タックル",
+			"text": "登場作品:$(li)S.I.C. HERO SAGA MASKED RIDER DECADE EDITION -ストロンガーの世界- (2010年小説刊行)$(br2)$(l:stronger/devices/tackle_belt)タックルベルト$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 III$(li)再生能力$(li)跳躍力上昇 III$(li)攻撃力上昇 II"
+		}
+	]
+}

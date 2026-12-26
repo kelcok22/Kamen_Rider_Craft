@@ -1,0 +1,106 @@
+{
+	"name": "仮面ライダービースト",
+	"icon": "kamenridercraft:beastdriver",
+	"category": "kamenridercraft:wizard/riders",
+	"sortnum": 1,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"anchor": "beast",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:beastdriver\",components:{custom_data:{slot_tex1:\"kamenridercraft:beast_ring\"}},Count:1b},{id:\"kamenridercraft:wizard_legs\",Count:1b},{id:\"kamenridercraft:wizard_troso\",Count:1b},{id:\"kamenridercraft:wizard_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": " ",
+			"text": "$(l:wizard/items/wizard_rings#beast_ring)ビーストウィザードリング$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダービースト",
+			"text": "登場作品:$(li)仮面ライダーウィザード (2012年TV放送)$(br2)$(l:wizard/devices/beastdriver)ビーストドライバー$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 II$(li)跳躍力上昇 II$(li)耐性$(li)攻撃力上昇"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "falco",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:beastdriver\",components:{custom_data:{slot_tex1:\"kamenridercraft:falco_ring\"}},Count:1b},{id:\"kamenridercraft:wizard_legs\",Count:1b},{id:\"kamenridercraft:wizard_troso\",Count:1b},{id:\"kamenridercraft:wizard_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ファルコマント",
+			"text": "$(l:wizard/items/wizard_rings#falco_ring)ファルコウィザードリング$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダービースト",
+			"text": "登場作品:$(li)仮面ライダーウィザード (2012年TV放送)$(br2)$(l:wizard/devices/beastdriver)ビーストドライバー$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 II$(li)跳躍力上昇 II$(li)耐性$(li)攻撃力上昇$(li)飛行"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "chameleo",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:beastdriver\",components:{custom_data:{slot_tex1:\"kamenridercraft:chameleo_ring\"}},Count:1b},{id:\"kamenridercraft:wizard_legs\",Count:1b},{id:\"kamenridercraft:wizard_troso\",Count:1b},{id:\"kamenridercraft:wizard_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "カメレオマント",
+			"text": "$(l:wizard/items/wizard_rings#chameleo_ring)カメレオウィザードリング$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダービースト",
+			"text": "登場作品:$(li)仮面ライダーウィザード (2012年TV放送)$(br2)$(l:wizard/devices/beastdriver)ビーストドライバー$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 II$(li)跳躍力上昇 V$(li)耐性$(li)攻撃力上昇"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "buffa",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:beastdriver\",components:{custom_data:{slot_tex1:\"kamenridercraft:buffa_ring\"}},Count:1b},{id:\"kamenridercraft:wizard_legs\",Count:1b},{id:\"kamenridercraft:wizard_troso\",Count:1b},{id:\"kamenridercraft:wizard_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "バッファマント",
+			"text": "$(l:wizard/items/wizard_rings#buffa_ring)バッファウィザードリング$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダービースト",
+			"text": "登場作品:$(li)仮面ライダーウィザード (2012年TV放送)$(br2)$(l:wizard/devices/beastdriver)ビーストドライバー$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 II$(li)跳躍力上昇 II$(li)耐性$(li)攻撃力上昇 II"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "dolphi",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:beastdriver\",components:{custom_data:{slot_tex1:\"kamenridercraft:dolphi_ring\"}},Count:1b},{id:\"kamenridercraft:wizard_legs\",Count:1b},{id:\"kamenridercraft:wizard_troso\",Count:1b},{id:\"kamenridercraft:wizard_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ドルフィマント",
+			"text": "$(l:wizard/items/wizard_rings#dolphi_ring)ドルフィウィザードリング$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダービースト",
+			"text": "登場作品:$(li)仮面ライダーウィザード (2012年TV放送)$(br2)$(l:wizard/devices/beastdriver)ビーストドライバー$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 II$(li)跳躍力上昇 II$(li)水中呼吸$(li)イルカの好意$(li)アンチ毒"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "hyper",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:beastdriver\",components:{custom_data:{slot_tex1:\"kamenridercraft:hyper_ring\"}},Count:1b},{id:\"kamenridercraft:wizard_legs\",Count:1b},{id:\"kamenridercraft:wizard_troso\",Count:1b},{id:\"kamenridercraft:wizard_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ビーストハイパー",
+			"text": "$(l:wizard/items/wizard_rings#hyper_ring)ハイパーウィザードリング$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダービースト",
+			"text": "登場作品:$(li)仮面ライダーウィザード (2012年TV放送)$(br2)$(l:wizard/devices/beastdriver)ビーストドライバー$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 VI$(li)採掘速度上昇 III$(li)跳躍力上昇 VI$(li)耐性 III$(li)攻撃力上昇 IV"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "wizard",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:beastdriver\",components:{custom_data:{slot_tex1:\"kamenridercraft:land_ring_dragon_beast\"}},Count:1b},{id:\"kamenridercraft:wizard_legs\",Count:1b},{id:\"kamenridercraft:wizard_troso\",Count:1b},{id:\"kamenridercraft:wizard_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ウィザードマント",
+			"text": "$(l:wizard/items/wizard_rings#land_ring_dragon)ランドドラゴンウィザードリング$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダービースト",
+			"text": "登場作品:$(li)てれびくん超バトルDVD 仮面ライダーウィザード ダンスリングでショータイム!! (2012年OV発売)$(br2)$(l:wizard/devices/beastdriver)ビーストドライバー$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)パンチ VI$(li)移動速度上昇 II$(li)耐性 II$(li)跳躍力上昇 II$(li)攻撃力上昇 II"
+		}
+	]
+}

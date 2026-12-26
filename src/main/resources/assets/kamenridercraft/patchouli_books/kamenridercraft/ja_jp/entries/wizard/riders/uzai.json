@@ -1,0 +1,21 @@
+{
+	"name": "仮面ライダーウザーイ",
+	"icon": "kamenridercraft:uzai_belt",
+	"category": "kamenridercraft:wizard/riders",
+	"sortnum": 9,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:uzai_belt\",Count:1b},{id:\"kamenridercraft:wizard_legs\",Count:1b},{id:\"kamenridercraft:wizard_troso\",Count:1b},{id:\"kamenridercraft:wizard_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": " ",
+			"text": ""
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーウザーイ",
+			"text": "登場作品:$(li)仮面ライダーウィザード キャラクターショー$(br2)$(l:wizard/devices/uzai_belt)ウザーイベルト$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇$(li)火炎耐性"
+		}
+	]
+}

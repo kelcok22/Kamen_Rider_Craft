@@ -1,0 +1,17 @@
+{
+	"name": "なでしこドライバー",
+	"icon": "kamenridercraft:nadeshiko_driver",
+	"category": "kamenridercraft:fourze/devices",
+	"sortnum": 3,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダー×仮面ライダー フォーゼ&オーズ MOVIE大戦MEGA MAX (2011年劇場公開)$(br2)$(l:fourze/devices/armor)フォーゼ装備一式$(/l)と共に装備すると$(l:fourze/riders/nadeshiko)仮面ライダーなでしこ$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:fourze/nadeshiko_driver",
+            "text": "ドロップするmob:$(li)$(l:fourze/mobs/super_gingaoh)超銀河王$(/l)"
+		}
+	]
+}

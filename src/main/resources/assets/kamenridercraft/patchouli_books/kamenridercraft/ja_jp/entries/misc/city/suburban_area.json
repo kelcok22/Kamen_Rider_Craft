@@ -1,0 +1,56 @@
+{
+	"name": "郊外エリアの建造物",
+	"icon": "kamenridercraft:woz_time_majin_ridewatch",
+	"category": "kamenridercraft:misc/city",
+	"sortnum": 2,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "郊外エリアは、低層で比較的小規模な建物で構成されています。$(br2)この項目では、ライダーシリーズに登場する建物について詳しく解説しています。"
+		},
+		{
+			"type": "patchouli:image",
+			"border": true,
+			"images": [
+              "kamenridercraft:patchouli_books/kamenridercraft/images/houses.png",
+              "kamenridercraft:patchouli_books/kamenridercraft/images/house_1.png",
+              "kamenridercraft:patchouli_books/kamenridercraft/images/house_3.png",
+              "kamenridercraft:patchouli_books/kamenridercraft/images/park_1.png",
+              "kamenridercraft:patchouli_books/kamenridercraft/images/playground_1.png",
+              "kamenridercraft:patchouli_books/kamenridercraft/images/shop_warehouse.png"
+			],
+			"title": " "
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "cous_coussier",
+			"title": "多国籍料理店クスクシエ",
+			"text": "登場作品:$(li)仮面ライダーオーズ (2010年TV放送)$(br2)入手アイテム:$(li)1 $(l:misc/items/music_discs#anything_goes_music_disc)『Anything Goes!』レコード$(/l) (チェスト内から入手)"
+		},
+		{
+			"type": "patchouli:image",
+			"border": true,
+			"images": [
+			  "kamenridercraft:patchouli_books/kamenridercraft/images/cous_coussier.png",
+			  "kamenridercraft:patchouli_books/kamenridercraft/images/cous_coussier_2.png",
+              "kamenridercraft:patchouli_books/kamenridercraft/images/cous_coussier_3.png"
+			],
+			"title": " "
+		},
+      {
+        "type": "patchouli:text",
+        "anchor": "fantastic_bookstore_kamiyama",
+        "title": "ファンタジック本屋かみやま",
+        "text": "登場作品:$(li)仮面ライダーセイバー (2020年TV放送)$(br2)入手アイテム:$(li)1 $(l:misc/items/music_discs#almighty_music_disc)『ALMIGHTY ～仮面の約束～』レコード$(/l)、1 $(l:saber/items/wonder_story)ワンダーストーリー$(/l) (カウンターの上)$(li)1 $(l:saber/arsenal/book_gate_wonder_ride_book)ブックゲート$(/l) (本棚の隠し扉の先から入手)"
+      },
+      {
+        "type": "patchouli:image",
+        "border": true,
+        "images": [
+          "kamenridercraft:patchouli_books/kamenridercraft/images/fantastic_bookstore_kamiyama.png",
+          "kamenridercraft:patchouli_books/kamenridercraft/images/fantastic_bookstore_kamiyama_2.png"
+        ],
+        "title": " "
+      }
+	]
+}

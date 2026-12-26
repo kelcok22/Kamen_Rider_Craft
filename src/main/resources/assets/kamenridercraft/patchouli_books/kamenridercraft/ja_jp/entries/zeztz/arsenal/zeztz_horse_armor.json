@@ -1,0 +1,23 @@
+{
+	"name": "ゼッツ馬鎧",
+	"icon": "kamenridercraft:zeztz_horse_armor",
+	"category": "kamenridercraft:zeztz/arsenal",
+	"sortnum": 14,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダー公式チャンネル 【公式】  NEW YEAR COUNTDOWN 2026 (2025年配信開始)$(br2)馬に装備させることができます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:zeztz_horse_armor",
+			"title": " ",
+			"text": "$(l:misc/items/gashapon_capsules)ガシャポンカプセル$(/l)を開封することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"text": "ZoRsE!? :kelco_bucket:"
+		}
+	]
+}

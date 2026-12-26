@@ -1,0 +1,36 @@
+{
+	"name": "仮面ライダーカリエス",
+	"icon": "kamenridercraft:terror_gochizo",
+	"category": "kamenridercraft:gavv/riders",
+	"sortnum": 5,
+	"pages": [
+      {
+        "type": "patchouli:entity",
+        "anchor": "c1",
+        "entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:henshin_belt_caries_gavv\",components:{custom_data:{slot_tex1:\"kamenridercraft:terror_gochizo\"}},Count:1b},{id:\"kamenridercraft:gavv_legs\",Count:1b},{id:\"kamenridercraft:gavv_troso\",Count:1b},{id:\"kamenridercraft:gavv_head\",Count:1b}]}",
+        "scale": -1,
+        "offset": 0.1,
+        "name": "C1",
+        "text": "$(l:gavv/items/gochizo#terror_gochizo)テラーゴチゾウ$(/l)を使用することで変身可能。"
+      },
+      {
+        "type": "patchouli:text",
+        "title": "仮面ライダーカリエス",
+        "text": "登場作品:$(li)仮面ライダーガヴ お菓子の家の侵略者 (2025年劇場公開)$(br2)$(l:gavv/devices/henshin_belt_caries_gavv)ブリードガヴ$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)耐性 II$(li)攻撃力上昇 III"
+      },
+      {
+        "type": "patchouli:entity",
+        "anchor": "c3",
+        "entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:henshin_belt_caries_gavv\",components:{custom_data:{slot_tex1:\"kamenridercraft:terror_gochizo_c3\"}},Count:1b},{id:\"kamenridercraft:gavv_legs\",Count:1b},{id:\"kamenridercraft:gavv_troso\",Count:1b},{id:\"kamenridercraft:gavv_head\",Count:1b}]}",
+        "scale": -1,
+        "offset": 0.1,
+        "name": "C3",
+        "text": "$(l:gavv/items/gochizo#terror_gochizo)テラーゴチゾウ$(/l)を使用することで変身可能。"
+      },
+      {
+        "type": "patchouli:text",
+        "title": "仮面ライダーカリエス",
+        "text": "登場作品:$(li)仮面ライダーガヴ お菓子の家の侵略者 (2025年劇場公開)$(br2)$(l:gavv/devices/henshin_belt_caries_gavv)ブリードガヴ$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 II$(li)耐性 III$(li)攻撃力上昇 IV"
+      }
+	]
+}

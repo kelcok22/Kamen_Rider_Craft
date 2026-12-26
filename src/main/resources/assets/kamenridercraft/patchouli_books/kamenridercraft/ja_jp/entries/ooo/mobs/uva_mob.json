@@ -1,0 +1,17 @@
+{
+	"name": "ウヴァ",
+	"icon": "kamenridercraft:ooo_logo",
+	"category": "kamenridercraft:ooo/mobs",
+	"sortnum": 5,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"entity": "kamenridercraft:uva_mob",
+			"text": "登場作品:$(li)仮面ライダーオーズ (2010年TV放送)$(br2)体力: 60"
+		},
+		{
+			"type": "patchouli:text",
+			"text": "$(l:ooo/mobs/yummy_mob)屑ヤミー$(/l)を撃破した際に2％の確率で出現します。$(br2)ドロップ品$(li)3-5 $(l:ooo/items/cellmedal)セルメダル$(/l)$(li)1 $(l:ooo/items/cellmedal)セルメダル$(/l) (90%)$(li)1 $(l:ooo/devices/greeed_belt#greeed_blet_uva)グリードベルト(ウヴァ)$(/l) (10%)$(li)1 $(l:ooo/items/core_medals#kuwagata_medal)クワガタメダル$(/l) (40%)$(li)1 $(l:ooo/items/core_medals#kamakiri_medal)カマキリメダル$(/l) (40%)$(li)1 $(l:ooo/items/core_medals#batta_medal)バッタメダル$(/l) (20%)"
+		}
+	]
+}

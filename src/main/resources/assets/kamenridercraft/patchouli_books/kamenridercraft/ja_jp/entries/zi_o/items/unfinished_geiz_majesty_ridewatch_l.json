@@ -1,0 +1,16 @@
+{
+	"name": "未完成のゲイツマジェスティライドウォッチ半分",
+	"icon": "kamenridercraft:unfinished_geiz_majesty_ridewatch_l",
+	"category": "kamenridercraft:zi_o/items",
+	"sortnum": 6,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダージオウ NEXT TIME ゲイツ、マジェスティ (2020年Vシネマ発売)$(br2)$(l:zi_o/items/ridewatches#geiz_majesty_ridewatch)ゲイツマジェスティライドウォッチ$(/l)の作成に使用されます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:zi_o/unfinished_geiz_majesty_ridewatch_l"
+		}
+	]
+}

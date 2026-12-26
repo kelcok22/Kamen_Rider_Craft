@@ -1,0 +1,42 @@
+{
+	"name": "ダブルタイフーン",
+	"icon": "kamenridercraft:double_typhoon",
+	"category": "kamenridercraft:v3/devices",
+	"sortnum": 1,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"anchor": "double_typhoon",
+			"text": "登場作品:$(li)仮面ライダーV3 (1973年TV放送)$(br2)$(l:v3/devices/armor)V3装備一式$(/l)と共に装備すると$(l:v3/riders/v3#v3)仮面ライダーV3$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:v3/double_typhoon"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "dark_double_typhoon",
+			"title": "ダブルタイフーン(闇のV3)",
+			"text": "登場作品:$(li)CRぱちんこ仮面ライダー フルスロットル (2015年導入)$(br2)$(l:v3/devices/armor)V3装備一式$(/l)と共に装備すると$(l:v3/riders/dark_v3)闇のV3$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:v3/dark_double_typhoon"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "fake_double_typhoon",
+			"title": "にせダブルタイフーン",
+			"text": "登場作品:$(li)仮面ライダーフォーゼ スペシャルイベント 天ノ川学園高等学校 春の学園祭スペシャル (2012年上演)$(br2)$(l:v3/devices/armor)V3装備一式$(/l)と共に装備すると$(l:v3/riders/fake_v3)にせV3$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:fake_double_typhoon",
+			"title": " ",
+			"text": "サバイバルでの入手は現時点で不可能です。"
+		}
+	]
+}

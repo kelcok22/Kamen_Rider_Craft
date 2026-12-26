@@ -1,0 +1,24 @@
+{
+	"name": "龍騎装備一式",
+	"icon": "kamenridercraft:ryukihead",
+	"category": "kamenridercraft:ryuki/devices",
+	"sortnum": 0,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "龍騎系ライダーのベルトと共に装備することで、該当するライダーや擬似ライダーに変身することができます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:ryuki/ryukihead"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:ryuki/ryukitroso"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:ryuki/ryukilegs"
+		}
+	]
+}

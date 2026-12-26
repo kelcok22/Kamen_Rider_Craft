@@ -1,0 +1,30 @@
+{
+	"name": "ライドプレイヤーバックル",
+	"icon": "kamenridercraft:rideplayerbelt",
+	"category": "kamenridercraft:ex_aid/devices",
+	"sortnum": 5,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"anchor": "rideplayerbelt",
+			"text": "登場作品:$(li)仮面ライダーエグゼイド (2016年TV放送)$(br2)$(l:ex_aid/devices/armor)エグゼイド装備一式$(/l)と共に装備すると$(l:ex_aid/riders/ride_player)ライドプレイヤー$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:exaid/rideplayerbelt",
+          "text": "ドロップするmob:$(li)$(l:ex_aid/mobs/rideplayer)ライドプレイヤー$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "rideplayerbelt_nico",
+			"title": "ライドプレイヤーバックル(ニコ)",
+			"text": "登場作品:$(li)仮面ライダーエグゼイド (2016年TV放送)$(br2)$(l:ex_aid/devices/armor)エグゼイド装備一式$(/l)と共に装備すると$(l:ex_aid/riders/ride_player_nico)ライドプレイヤーニコ$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:exaid/rideplayerbelt_nico"
+		}
+	]
+}

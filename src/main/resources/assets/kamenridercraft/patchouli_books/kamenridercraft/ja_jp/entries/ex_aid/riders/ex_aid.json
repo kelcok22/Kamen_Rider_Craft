@@ -1,0 +1,442 @@
+{
+	"name": "仮面ライダーエグゼイド",
+	"icon": "kamenridercraft:gamer_driver_ex_aid",
+	"category": "kamenridercraft:ex_aid/riders",
+	"sortnum": 0,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"anchor": "action_1",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:gamer_driver_ex_aid\",components:{custom_data:{slot_tex1:\"kamenridercraft:mighty_action_x_gashat_lv_1\",slot_tex2:\"kamenridercraft:blank_form\"}},Count:1b},{id:\"kamenridercraft:ex_aidlegs\",Count:1b},{id:\"kamenridercraft:ex_aidtroso\",Count:1b},{id:\"kamenridercraft:ex_aidhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "アクションゲーマーレベル1",
+			"text": "$(l:ex_aid/items/rider_gashats#mighty_action_x_gashat)マイティアクションXガシャット$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーエグゼイド",
+			"text": "登場作品:$(li)仮面ライダーエグゼイド (2016年TV放送)$(br2)$(l:ex_aid/devices/gamer_driver#gamer_driver_ex_aid)ゲーマドライバー(エグゼイド)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 II$(li)採掘速度上昇$(li)跳躍力上昇 IV"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "action_2",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:gamer_driver_ex_aid\",components:{custom_data:{slot_tex1:\"kamenridercraft:mighty_action_x_gashat\",slot_tex2:\"kamenridercraft:blank_form\"}},Count:1b},{id:\"kamenridercraft:ex_aidlegs\",Count:1b},{id:\"kamenridercraft:ex_aidtroso\",Count:1b},{id:\"kamenridercraft:ex_aidhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "アクションゲーマーレベル2",
+			"text": "$(l:ex_aid/items/rider_gashats#mighty_action_x_gashat)マイティアクションXガシャット$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーエグゼイド",
+			"text": "登場作品:$(li)仮面ライダーエグゼイド (2016年TV放送)$(br2)$(l:ex_aid/devices/gamer_driver#gamer_driver_ex_aid)ゲーマドライバー(エグゼイド)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇$(li)採掘速度上昇"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "robot",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:gamer_driver_ex_aid\",components:{custom_data:{slot_tex1:\"kamenridercraft:mighty_action_x_gashat\",slot_tex2:\"kamenridercraft:gekitotsu_robots_gashat\"}},Count:1b},{id:\"kamenridercraft:ex_aidlegs\",Count:1b},{id:\"kamenridercraft:ex_aidtroso\",Count:1b},{id:\"kamenridercraft:ex_aidhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ロボットアクションゲーマーレベル3",
+			"text": "$(l:ex_aid/items/rider_gashats#gekitotsu_robots_gashat)ゲキトツロボッツガシャット$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーエグゼイド",
+			"text": "登場作品:$(li)仮面ライダーエグゼイド (2016年TV放送)$(br2)$(l:ex_aid/devices/gamer_driver#gamer_driver_ex_aid)ゲーマドライバー(エグゼイド)$(/l)を装備することで変身可能。$(br2)このフォームは$(l:ex_aid/riders/ex_aid)エグゼイド$(/l)、$(l:ex_aid/riders/brave)ブレイブ$(/l)、$(l:ex_aid/riders/snipe)スナイプ$(/l)、$(l:ex_aid/riders/genm)ゲンム$(/l)が変身できます。$(br2)ステータス効果:$(li)移動速度上昇$(li)採掘速度上昇$(li)攻撃力上昇 II"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "sports",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:gamer_driver_ex_aid\",components:{custom_data:{slot_tex1:\"kamenridercraft:mighty_action_x_gashat\",slot_tex2:\"kamenridercraft:shakariki_sports_gashat\"}},Count:1b},{id:\"kamenridercraft:ex_aidlegs\",Count:1b},{id:\"kamenridercraft:ex_aidtroso\",Count:1b},{id:\"kamenridercraft:ex_aidhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "スポーツアクションゲーマーレベル3",
+			"text": "$(l:ex_aid/items/rider_gashats#shakariki_sports_gashat)シャカリキスポーツガシャット$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーエグゼイド",
+			"text": "登場作品:$(li)仮面ライダーエグゼイド (2016年TV放送)$(br2)$(l:ex_aid/devices/gamer_driver#gamer_driver_ex_aid)ゲーマドライバー(エグゼイド)$(/l)を装備することで変身可能。$(br2)このフォームは$(l:ex_aid/riders/ex_aid)エグゼイド$(/l)、$(l:ex_aid/riders/brave)ブレイブ$(/l)、$(l:ex_aid/riders/snipe)スナイプ$(/l)、$(l:ex_aid/riders/genm)ゲンム$(/l)が変身できます。$(br2)ステータス効果:$(li)移動速度上昇 II$(li)採掘速度上昇 II"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "burger",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:gamer_driver_ex_aid\",components:{custom_data:{slot_tex1:\"kamenridercraft:mighty_action_x_gashat\",slot_tex2:\"kamenridercraft:ju_ju_burger_gashat\"}},Count:1b},{id:\"kamenridercraft:ex_aidlegs\",Count:1b},{id:\"kamenridercraft:ex_aidtroso\",Count:1b},{id:\"kamenridercraft:ex_aidhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "バーガーアクションゲーマーレベル4",
+			"text": "$(l:ex_aid/items/rider_gashats#ju_ju_burger_gashat)ジュージューバーガーガシャット$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーエグゼイド",
+			"text": "登場作品:$(li)仮面ライダーエグゼイド (2016年TV放送)$(br2)$(l:ex_aid/devices/gamer_driver#gamer_driver_ex_aid)ゲーマドライバー(エグゼイド)$(/l)を装備することで変身可能。$(br2)このフォームは$(l:ex_aid/riders/ex_aid)エグゼイド$(/l)、$(l:ex_aid/riders/brave)ブレイブ$(/l)、$(l:ex_aid/riders/snipe)スナイプ$(/l)、$(l:ex_aid/riders/genm)ゲンム$(/l)が変身できます。$(br2)ステータス効果:$(li)移動速度上昇 V$(li)採掘速度上昇"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "hunter_full",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:gamer_driver_ex_aid\",components:{custom_data:{slot_tex1:\"kamenridercraft:mighty_action_x_gashat\",slot_tex2:\"kamenridercraft:drago_knight_hunter_z_gashat\"}},Count:1b},{id:\"kamenridercraft:ex_aidlegs\",Count:1b},{id:\"kamenridercraft:ex_aidtroso\",Count:1b},{id:\"kamenridercraft:ex_aidhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ハンターアクションゲーマーレベル5 (フルドラゴン)",
+			"text": "$(l:ex_aid/items/rider_gashats#drago_knight_hunter_z_gashat)ドラゴナイトハンターZガシャット$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーエグゼイド",
+			"text": "登場作品:$(li)仮面ライダーエグゼイド (2016年TV放送)$(br2)$(l:ex_aid/devices/gamer_driver#gamer_driver_ex_aid)ゲーマドライバー(エグゼイド)$(/l)を装備することで変身可能。$(br2)このフォームは$(l:ex_aid/riders/ex_aid)エグゼイド$(/l)、$(l:ex_aid/riders/brave)ブレイブ$(/l)、$(l:ex_aid/riders/snipe)スナイプ$(/l)、$(l:ex_aid/riders/genm)ゲンム$(/l)が変身できます。$(br2)ステータス効果:$(li)移動速度上昇 II$(li)採掘速度上昇 II"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "hunter",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:gamer_driver_ex_aid\",components:{custom_data:{slot_tex1:\"kamenridercraft:mighty_action_x_gashat\",slot_tex2:\"kamenridercraft:drago_knight_hunter_z_gashat_fang\"}},Count:1b},{id:\"kamenridercraft:ex_aidlegs\",Count:1b},{id:\"kamenridercraft:ex_aidtroso\",Count:1b},{id:\"kamenridercraft:ex_aidhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ハンターアクションゲーマーレベル5 (ドラゴンファング)",
+			"text": "スニークしながら$(l:ex_aid/items/rider_gashats#drago_knight_hunter_z_gashat)ドラゴナイトハンターZガシャット$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーエグゼイド",
+			"text": "登場作品:$(li)仮面ライダーエグゼイド (2016年TV放送)$(br2)$(l:ex_aid/devices/gamer_driver#gamer_driver_ex_aid)ゲーマドライバー(エグゼイド)$(/l)を装備することで変身可能。$(br2)このフォームは$(l:ex_aid/riders/ex_aid)エグゼイド$(/l)、$(l:ex_aid/riders/brave)ブレイブ$(/l)、$(l:ex_aid/riders/snipe)スナイプ$(/l)、$(l:ex_aid/riders/lazer)レーザー$(/l)、$(l:ex_aid/riders/genm)ゲンム$(/l)が変身できます。$(br2)ステータス効果:$(li)移動速度上昇$(li)採掘速度上昇$(li)跳躍力上昇 III$(li)攻撃力上昇 III"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "double_action_x",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:gamer_driver_ex_aid\",components:{custom_data:{slot_tex1:\"kamenridercraft:mighty_brothers_xx_gashat\",slot_tex2:\"kamenridercraft:blank_form\"}},Count:1b},{id:\"kamenridercraft:ex_aidlegs\",Count:1b},{id:\"kamenridercraft:ex_aidtroso\",Count:1b},{id:\"kamenridercraft:ex_aidhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ダブルアクションゲーマーレベルX",
+			"text": "$(l:ex_aid/items/rider_gashats#mighty_brothers_xx_gashat)マイティブラザーズXXガシャット$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーエグゼイド",
+			"text": "登場作品:$(li)仮面ライダーエグゼイド (2016年TV放送)$(br2)$(l:ex_aid/devices/gamer_driver#gamer_driver_ex_aid)ゲーマドライバー(エグゼイド)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 II$(li)耐性 III$(li)暗視$(li)採掘速度上昇 II$(li)攻撃力上昇 III"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "double_action_xx_l",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:gamer_driver_ex_aid\",components:{custom_data:{slot_tex1:\"kamenridercraft:mighty_brothers_xx_gashat_l\",slot_tex2:\"kamenridercraft:blank_form\"}},Count:1b},{id:\"kamenridercraft:ex_aidlegs\",Count:1b},{id:\"kamenridercraft:ex_aidtroso\",Count:1b},{id:\"kamenridercraft:ex_aidhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ダブルアクションゲーマーレベルXXL",
+			"text": "スニークしながら$(l:ex_aid/items/rider_gashats#mighty_brothers_xx_gashat)マイティブラザーズXXガシャット$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーエグゼイド",
+			"text": "登場作品:$(li)仮面ライダーエグゼイド (2016年TV放送)$(br2)$(l:ex_aid/devices/gamer_driver#gamer_driver_ex_aid)ゲーマドライバー(エグゼイド)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 II$(li)耐性 III$(li)暗視$(li)採掘速度上昇 II$(li)攻撃力上昇 III$(br2)変身時に$(l:ex_aid/mobs/paradx_summon)パラドクス召喚$(/l)がスポーンします。"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "double_action_xx_r",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:gamer_driver_ex_aid\",components:{custom_data:{slot_tex1:\"kamenridercraft:mighty_brothers_xx_gashat_r\",slot_tex2:\"kamenridercraft:blank_form\"}},Count:1b},{id:\"kamenridercraft:ex_aidlegs\",Count:1b},{id:\"kamenridercraft:ex_aidtroso\",Count:1b},{id:\"kamenridercraft:ex_aidhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ダブルアクションゲーマーレベルXXR",
+			"text": "スニークしながら$(l:ex_aid/items/rider_gashats#mighty_brothers_xx_gashat)マイティブラザーズXXガシャット$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーエグゼイド",
+			"text": "登場作品:$(li)仮面ライダーエグゼイド (2016年TV放送)$(br2)$(l:ex_aid/devices/gamer_driver#gamer_driver_ex_aid)ゲーマドライバー(エグゼイド)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 II$(li)耐性 III$(li)暗視$(li)採掘速度上昇 II$(li)攻撃力上昇 III$(br2)変身時に$(l:ex_aid/mobs/paradx_summon)パラドクス召喚$(/l)がスポーンします。"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "maximum",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:gamer_driver_ex_aid\",components:{custom_data:{slot_tex1:\"kamenridercraft:maximum_mighty_x_gashat\",slot_tex2:\"kamenridercraft:blank_form\"}},Count:1b},{id:\"kamenridercraft:ex_aidlegs\",Count:1b},{id:\"kamenridercraft:ex_aidtroso\",Count:1b},{id:\"kamenridercraft:ex_aidhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "マキシマムゲーマーレベル99",
+			"text": "$(l:ex_aid/items/rider_gashats#maximum_mighty_x_gashat)マキシマムマイティXガシャット$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーエグゼイド",
+			"text": "登場作品:$(li)仮面ライダーエグゼイド (2016年TV放送)$(br2)$(l:ex_aid/devices/gamer_driver#gamer_driver_ex_aid)ゲーマドライバー(エグゼイド)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度低下 II$(li)耐性 IV$(li)暗視$(li)採掘速度上昇 II$(li)攻撃力上昇 V"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "maximum_unequipped",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:gamer_driver_ex_aid\",components:{custom_data:{slot_tex1:\"kamenridercraft:maximum_mighty_x_gashat_lv_2\",slot_tex2:\"kamenridercraft:blank_form\"}},Count:1b},{id:\"kamenridercraft:ex_aidlegs\",Count:1b},{id:\"kamenridercraft:ex_aidtroso\",Count:1b},{id:\"kamenridercraft:ex_aidhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "マキシマムゲーマーレベル99 (未装備)",
+			"text": "$(l:ex_aid/items/rider_gashats#maximum_mighty_x_gashat)マキシマムマイティXガシャット$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーエグゼイド",
+			"text": "登場作品:$(li)仮面ライダーエグゼイド (2016年TV放送)$(br2)$(l:ex_aid/devices/gamer_driver#gamer_driver_ex_aid)ゲーマドライバー(エグゼイド)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 II$(li)耐性 II$(li)採掘速度上昇 II$(li)攻撃力上昇 IV"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "muteki",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:gamer_driver_ex_aid\",components:{custom_data:{slot_tex1:\"kamenridercraft:hyper_muteki_gashat\",slot_tex2:\"kamenridercraft:blank_form\"}},Count:1b},{id:\"kamenridercraft:ex_aidlegs\",Count:1b},{id:\"kamenridercraft:ex_aidtroso\",Count:1b},{id:\"kamenridercraft:ex_aidhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ムテキゲーマー",
+			"text": "$(l:ex_aid/riders/ex_aid#maximum)マキシマムゲーマーレベル99$(/l)変身後に$(l:ex_aid/items/rider_gashats#hyper_muteki_gashat)ハイパームテキガシャット$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーエグゼイド",
+			"text": "登場作品:$(li)仮面ライダーエグゼイド (2016年TV放送)$(br2)$(l:ex_aid/devices/gamer_driver#gamer_driver_ex_aid)ゲーマドライバー(エグゼイド)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 IV$(li)耐性 VII$(li)暗視$(li)採掘速度上昇 V$(li)満腹度回復 III$(li)跳躍力上昇 IV$(li)火炎耐性$(li)攻撃力上昇 V$(li)セイブ"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "pac",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:gamer_driver_ex_aid\",components:{custom_data:{slot_tex1:\"kamenridercraft:mighty_action_x_gashat\",slot_tex2:\"kamenridercraft:pac_adventure_gashat\"}},Count:1b},{id:\"kamenridercraft:ex_aidlegs\",Count:1b},{id:\"kamenridercraft:ex_aidtroso\",Count:1b},{id:\"kamenridercraft:ex_aidhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "パックアクションゲーマー",
+			"text": "$(l:ex_aid/items/rider_gashats#pac_adventure_gashat)パックアドベンチャーガシャット$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーエグゼイド",
+			"text": "登場作品:$(li)仮面ライダーエグゼイド [裏技] 仮面ライダーゲンム (2016年配信開始)$(br2)$(l:ex_aid/devices/gamer_driver#gamer_driver_ex_aid)ゲーマドライバー(エグゼイド)$(/l)を装備することで変身可能。$(br2)このフォームは$(l:ex_aid/riders/ex_aid)エグゼイド$(/l)、$(l:ex_aid/riders/brave)ブレイブ$(/l)、$(l:ex_aid/riders/snipe)スナイプ$(/l)、$(l:ex_aid/riders/genm)ゲンム$(/l)が変身できます。$(br2)ステータス効果:$(li)移動速度上昇$(li)採掘速度上昇$(li)攻撃力上昇 III"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "bike_0",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:gamer_driver_ex_aid\",components:{custom_data:{slot_tex1:\"kamenridercraft:proto_bakusou_bike_combi_fukkatsu_gashat\",slot_tex2:\"kamenridercraft:blank_form\"}},Count:1b},{id:\"kamenridercraft:ex_aidlegs\",Count:1b},{id:\"kamenridercraft:ex_aidtroso\",Count:1b},{id:\"kamenridercraft:ex_aidhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "バイクアクションゲーマーレベル0",
+			"text": "$(l:ex_aid/items/rider_gashats#proto_bakusou_bike_combi_fukkatsu_gashat)プロト爆走バイクガシャット コンビ復活ver.$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーエグゼイド",
+			"text": "登場作品:$(li)仮面ライダーエグゼイド [裏技] 仮面ライダーレーザー (2016年OV発売)$(br2)$(l:ex_aid/devices/gamer_driver#gamer_driver_ex_aid)ゲーマドライバー(エグゼイド)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 III$(li)耐性$(li)採掘速度上昇 II$(li)バグスターウィルス II$(li)攻撃力上昇 II"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "creator",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:gamer_driver_ex_aid\",components:{custom_data:{slot_tex1:\"kamenridercraft:mighty_creator_vrx_gashat\",slot_tex2:\"kamenridercraft:blank_form\"}},Count:1b},{id:\"kamenridercraft:ex_aidlegs\",Count:1b},{id:\"kamenridercraft:ex_aidtroso\",Count:1b},{id:\"kamenridercraft:ex_aidhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "クリエイターゲーマー",
+			"text": "$(l:ex_aid/items/rider_gashats#mighty_creator_vrx_gashat)マイティクリエイターVRXガシャット$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーエグゼイド",
+			"text": "登場作品:$(li)劇場版 仮面ライダーエグゼイド トゥルー・エンディング (2017年劇場公開)$(br2)$(l:ex_aid/devices/gamer_driver#gamer_driver_ex_aid)ゲーマドライバー(エグゼイド)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 V$(li)耐性 IV$(li)暗視 III$(li)採掘速度上昇 V$(li)攻撃力上昇 III"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "double_fighter",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:gamer_driver_ex_aid\",components:{custom_data:{slot_tex1:\"kamenridercraft:knock_out_fighter_2_gashat\",slot_tex2:\"kamenridercraft:blank_form\"}},Count:1b},{id:\"kamenridercraft:ex_aidlegs\",Count:1b},{id:\"kamenridercraft:ex_aidtroso\",Count:1b},{id:\"kamenridercraft:ex_aidhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ダブルファイタ―ゲーマーレベル39",
+			"text": "$(l:ex_aid/items/rider_gashats#knock_out_fighter_2_gashat)ノックアウトファイター2ガシャット$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーエグゼイド",
+			"text": "登場作品:$(li)仮面ライダーエグゼイド [裏技] 仮面ライダーパラドクス (2017年OV発売)$(br2)$(l:ex_aid/devices/gamer_driver#gamer_driver_ex_aid)ゲーマドライバー(エグゼイド)$(/l)を装備することで変身可能。$(br2)このフォームは$(l:ex_aid/riders/ex_aid)エグゼイド$(/l)、$(l:ex_aid/riders/para_dx)パラドクス$(/l)が変身できます。$(br2)ステータス効果:$(li)移動速度上昇 V$(li)耐性 IV$(li)暗視 III$(li)採掘速度上昇 V$(li)攻撃力上昇 III$(br2)変身時に$(l:ex_aid/mobs/paradx_summon)パラドクス召喚$(/l)がスポーンします。"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "novel",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:gamer_driver_ex_aid\",components:{custom_data:{slot_tex1:\"kamenridercraft:mighty_novel_x_gashat\",slot_tex2:\"kamenridercraft:blank_form\"}},Count:1b},{id:\"kamenridercraft:ex_aidlegs\",Count:1b},{id:\"kamenridercraft:ex_aidtroso\",Count:1b},{id:\"kamenridercraft:ex_aidhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ノベルゲーマーレベルX",
+			"text": "$(l:ex_aid/items/rider_gashats#mighty_novel_x_gashat)マイティノベルXガシャット$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーエグゼイド",
+			"text": "登場作品:$(li)小説　仮面ライダーエグゼイド　～マイティノベルＸ～ (2018年小説刊行)$(br2)$(l:ex_aid/devices/gamer_driver#gamer_driver_ex_aid)ゲーマドライバー(エグゼイド)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 V$(li)耐性 IV$(li)暗視 III$(li)採掘速度上昇 V$(li)攻撃力上昇 III"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "proto_robot",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:gamer_driver_ex_aid\",components:{custom_data:{slot_tex1:\"kamenridercraft:mighty_action_x_gashat\",slot_tex2:\"kamenridercraft:proto_gekitotsu_robots_gashat\"}},Count:1b},{id:\"kamenridercraft:ex_aidlegs\",Count:1b},{id:\"kamenridercraft:ex_aidtroso\",Count:1b},{id:\"kamenridercraft:ex_aidhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "プロトロボットアクションゲーマーレベル0",
+			"text": "$(l:ex_aid/items/rider_gashats#proto_gekitotsu_robots_gashat)プロトゲキトツロボッツガシャット$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーエグゼイド",
+			"text": "登場作品:$(li)仮面ライダーバトル ガンバライジング (2013年アーケード初登場)$(br2)$(l:ex_aid/devices/gamer_driver#gamer_driver_ex_aid)ゲーマドライバー(エグゼイド)$(/l)を装備することで変身可能。$(br2)このフォームは$(l:ex_aid/riders/ex_aid)エグゼイド$(/l)、$(l:ex_aid/riders/brave)ブレイブ$(/l)、$(l:ex_aid/riders/snipe)スナイプ$(/l)、$(l:ex_aid/riders/genm)ゲンム$(/l)が変身できます。$(br2)ステータス効果:$(li)移動速度上昇$(li)採掘速度上昇$(li)バグスターウィルス II$(li)攻撃力上昇 III"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "proto_hunter",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:gamer_driver_ex_aid\",components:{custom_data:{slot_tex1:\"kamenridercraft:mighty_action_x_gashat\",slot_tex2:\"kamenridercraft:proto_drago_knight_hunter_z_gashat\"}},Count:1b},{id:\"kamenridercraft:ex_aidlegs\",Count:1b},{id:\"kamenridercraft:ex_aidtroso\",Count:1b},{id:\"kamenridercraft:ex_aidhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "プロトハンターアクションゲーマーレベル0",
+			"text": "スニークしながら$(l:ex_aid/items/rider_gashats#proto_drago_knight_hunter_z_gashat)プロトドラゴナイトハンターZガシャット$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーエグゼイド",
+			"text": "登場作品:$(li)仮面ライダーバトル ガンバライジング (2013年アーケード初登場)$(br2)$(l:ex_aid/devices/gamer_driver#gamer_driver_ex_aid)ゲーマドライバー(エグゼイド)$(/l)を装備することで変身可能。$(br2)このフォームは$(l:ex_aid/riders/ex_aid)エグゼイド$(/l)、$(l:ex_aid/riders/brave)ブレイブ$(/l)、$(l:ex_aid/riders/snipe)スナイプ$(/l)、$(l:ex_aid/riders/lazer)レーザー$(/l)、$(l:ex_aid/riders/genm)ゲンム$(/l)が変身できます。$(br2)ステータス効果:$(li)移動速度上昇$(li)採掘速度上昇$(li)バグスターウィルス III"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "ichigo",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:gamer_driver_ex_aid\",components:{custom_data:{slot_tex1:\"kamenridercraft:lets_go_ichigou_gashat\",slot_tex2:\"kamenridercraft:blank_form\"}},Count:1b},{id:\"kamenridercraft:ex_aidlegs\",Count:1b},{id:\"kamenridercraft:ex_aidtroso\",Count:1b},{id:\"kamenridercraft:ex_aidhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "1号ゲーマーレベル2",
+			"text": "$(l:ex_aid/items/rider_gashats#lets_go_ichigou_gashat)レッツゴー1号ガシャット$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーエグゼイド",
+			"text": "登場作品:$(li)仮面ライダーバトル ガンバライジング (2013年アーケード初登場)$(br2)$(l:ex_aid/devices/gamer_driver#gamer_driver_ex_aid)ゲーマドライバー(エグゼイド)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 II$(li)跳躍力上昇 III$(li)攻撃力上昇 II"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "kuuga",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:gamer_driver_ex_aid\",components:{custom_data:{slot_tex1:\"kamenridercraft:adventure_guy_kuuga_gashat\",slot_tex2:\"kamenridercraft:blank_form\"}},Count:1b},{id:\"kamenridercraft:ex_aidlegs\",Count:1b},{id:\"kamenridercraft:ex_aidtroso\",Count:1b},{id:\"kamenridercraft:ex_aidhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "クウガゲーマーレベル2",
+			"text": "$(l:ex_aid/items/rider_gashats#adventure_guy_kuuga_gashat)冒険野郎クウガガシャット$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーエグゼイド",
+			"text": "登場作品:$(li)仮面ライダーバトル ガンバライジング (2013年アーケード初登場)$(br2)$(l:ex_aid/devices/gamer_driver#gamer_driver_ex_aid)ゲーマドライバー(エグゼイド)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)パンチ III$(li)攻撃力上昇 VI (素手状態のみ)"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "ryuki",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:gamer_driver_ex_aid\",components:{custom_data:{slot_tex1:\"kamenridercraft:mirror_labryinth_ryuki_gashat\",slot_tex2:\"kamenridercraft:blank_form\"}},Count:1b},{id:\"kamenridercraft:ex_aidlegs\",Count:1b},{id:\"kamenridercraft:ex_aidtroso\",Count:1b},{id:\"kamenridercraft:ex_aidhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "龍騎ゲーマーレベル2",
+			"text": "$(l:ex_aid/items/rider_gashats#mirror_labryinth_ryuki_gashat)ミラーラビリンス龍騎ガシャット$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーエグゼイド",
+			"text": "登場作品:$(li)仮面ライダーバトル ガンバライジング (2013年アーケード初登場)$(br2)$(l:ex_aid/devices/gamer_driver#gamer_driver_ex_aid)ゲーマドライバー(エグゼイド)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇$(li)採掘速度上昇$(li)火炎耐性"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "kabuto",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:gamer_driver_ex_aid\",components:{custom_data:{slot_tex1:\"kamenridercraft:insect_wars_kabuto_gashat\",slot_tex2:\"kamenridercraft:blank_form\"}},Count:1b},{id:\"kamenridercraft:ex_aidlegs\",Count:1b},{id:\"kamenridercraft:ex_aidtroso\",Count:1b},{id:\"kamenridercraft:ex_aidhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "カブトゲーマーレベル2",
+			"text": "$(l:ex_aid/items/rider_gashats#insect_wars_kabuto_gashat)昆虫大戦争カブトガシャット$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーエグゼイド",
+			"text": "登場作品:$(li)仮面ライダーバトル ガンバライジング (2013年アーケード初登場)$(br2)$(l:ex_aid/devices/gamer_driver#gamer_driver_ex_aid)ゲーマドライバー(エグゼイド)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 IV$(li)採掘速度上昇 IV"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "kiva",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:gamer_driver_ex_aid\",components:{custom_data:{slot_tex1:\"kamenridercraft:dokidoki_makai_castle_kiva_gashat\",slot_tex2:\"kamenridercraft:blank_form\"}},Count:1b},{id:\"kamenridercraft:ex_aidlegs\",Count:1b},{id:\"kamenridercraft:ex_aidtroso\",Count:1b},{id:\"kamenridercraft:ex_aidhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "キバゲーマーレベル2",
+			"text": "$(l:ex_aid/items/rider_gashats#dokidoki_makai_castle_kiva_gashat)ドキドキ魔界城キバガシャット$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーエグゼイド",
+			"text": "登場作品:$(li)仮面ライダーバトル ガンバライジング (2013年アーケード初登場)$(br2)$(l:ex_aid/devices/gamer_driver#gamer_driver_ex_aid)ゲーマドライバー(エグゼイド)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇$(li)耐性$(li)攻撃力上昇"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "decade",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:gamer_driver_ex_aid\",components:{custom_data:{slot_tex1:\"kamenridercraft:barcode_warrior_decade_gashat\",slot_tex2:\"kamenridercraft:blank_form\"}},Count:1b},{id:\"kamenridercraft:ex_aidlegs\",Count:1b},{id:\"kamenridercraft:ex_aidtroso\",Count:1b},{id:\"kamenridercraft:ex_aidhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ディケイドゲーマーレベル2",
+			"text": "$(l:ex_aid/items/rider_gashats#barcode_warrior_decade_gashat)バーコードウォリアディケイドガシャット$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーエグゼイド",
+			"text": "登場作品:$(li)仮面ライダーバトル ガンバライジング (2013年アーケード初登場)$(br2)$(l:ex_aid/devices/gamer_driver#gamer_driver_ex_aid)ゲーマドライバー(エグゼイド)$(/l)を装備することで変身可能。$(br2)このフォームは$(l:ex_aid/riders/ex_aid)エグゼイド$(/l)、$(l:ex_aid/riders/genm)ゲンム$(/l)が変身できます。$(br2)ステータス効果:$(li)採掘速度上昇 III$(li)攻撃力上昇"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "double",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:gamer_driver_ex_aid\",components:{custom_data:{slot_tex1:\"kamenridercraft:detective_double_gashat\",slot_tex2:\"kamenridercraft:blank_form\"}},Count:1b},{id:\"kamenridercraft:ex_aidlegs\",Count:1b},{id:\"kamenridercraft:ex_aidtroso\",Count:1b},{id:\"kamenridercraft:ex_aidhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ダブルゲーマーレベル2",
+			"text": "$(l:ex_aid/items/rider_gashats#detective_double_gashat)名探偵ダブルガシャット$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーエグゼイド",
+			"text": "登場作品:$(li)仮面ライダーバトル ガンバライジング (2013年アーケード初登場)$(br2)$(l:ex_aid/devices/gamer_driver#gamer_driver_ex_aid)ゲーマドライバー(エグゼイド)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)パンチ$(li)攻撃力上昇 IV (素手状態のみ)$(li)攻撃力上昇 II (武器装備時)$(li)移動速度上昇 II$(li)跳躍力上昇"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "gaim",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:gamer_driver_ex_aid\",components:{custom_data:{slot_tex1:\"kamenridercraft:toukenden_gaim_gashat\",slot_tex2:\"kamenridercraft:blank_form\"}},Count:1b},{id:\"kamenridercraft:ex_aidlegs\",Count:1b},{id:\"kamenridercraft:ex_aidtroso\",Count:1b},{id:\"kamenridercraft:ex_aidhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "鎧武ゲーマーレベル2",
+			"text": "$(l:ex_aid/items/rider_gashats#toukenden_gaim_gashat)刀剣伝鎧武ガシャット$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーエグゼイド",
+			"text": "登場作品:$(li)仮面ライダーバトル ガンバライジング (2013年アーケード初登場)$(br2)$(l:ex_aid/devices/gamer_driver#gamer_driver_ex_aid)ゲーマドライバー(エグゼイド)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇$(li)採掘速度上昇"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "drive",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:gamer_driver_ex_aid\",components:{custom_data:{slot_tex1:\"kamenridercraft:full_throttle_drive_gashat\",slot_tex2:\"kamenridercraft:blank_form\"}},Count:1b},{id:\"kamenridercraft:ex_aidlegs\",Count:1b},{id:\"kamenridercraft:ex_aidtroso\",Count:1b},{id:\"kamenridercraft:ex_aidhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ドライブゲーマーレベル2",
+			"text": "$(l:ex_aid/items/rider_gashats#full_throttle_drive_gashat)フルスロットルドライブガシャット$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーエグゼイド",
+			"text": "登場作品:$(li)仮面ライダーバトル ガンバライジング (2013年アーケード初登場)$(br2)$(l:ex_aid/devices/gamer_driver#gamer_driver_ex_aid)ゲーマドライバー(エグゼイド)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇$(li)跳躍力上昇 II"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "ghost_1",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:gamer_driver_ex_aid\",components:{custom_data:{slot_tex1:\"kamenridercraft:kaigan_ghost_gashat_lv_1\",slot_tex2:\"kamenridercraft:blank_form\"}},Count:1b},{id:\"kamenridercraft:ex_aidlegs\",Count:1b},{id:\"kamenridercraft:ex_aidtroso\",Count:1b},{id:\"kamenridercraft:ex_aidhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ゴーストゲーマーレベル1",
+			"text": "$(l:ex_aid/items/rider_gashats#kaigan_ghost_gashat)カイガンゴーストガシャット$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーエグゼイド",
+			"text": "登場作品:$(li)仮面ライダー平成ジェネレーションズ Dr.パックマン対エグゼイド&ゴーストwithレジェンドライダー (2016年劇場公開)$(br2)$(l:ex_aid/devices/gamer_driver#gamer_driver_ex_aid)ゲーマドライバー(エグゼイド)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)ゴースト$(li)跳躍力上昇 IV"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "ghost_2",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:gamer_driver_ex_aid\",components:{custom_data:{slot_tex1:\"kamenridercraft:kaigan_ghost_gashat\",slot_tex2:\"kamenridercraft:blank_form\"}},Count:1b},{id:\"kamenridercraft:ex_aidlegs\",Count:1b},{id:\"kamenridercraft:ex_aidtroso\",Count:1b},{id:\"kamenridercraft:ex_aidhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ゴーストゲーマーレベル2",
+			"text": "$(l:ex_aid/items/rider_gashats#kaigan_ghost_gashat)カイガンゴーストガシャット$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーエグゼイド",
+			"text": "登場作品:$(li)仮面ライダー平成ジェネレーションズ Dr.パックマン対エグゼイド&ゴーストwithレジェンドライダー (2016年劇場公開)$(br2)$(l:ex_aid/devices/gamer_driver#gamer_driver_ex_aid)ゲーマドライバー(エグゼイド)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇$(li)ゴースト$(li)跳躍力上昇 II"
+		}
+	]
+}

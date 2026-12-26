@@ -1,0 +1,17 @@
+{
+	"name": "死神部隊員",
+	"icon": "kamenridercraft:drive_logo",
+	"category": "kamenridercraft:drive/mobs",
+	"sortnum": 4,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"entity": "kamenridercraft:reaper_legion",
+			"text": "登場作品:$(li)仮面ライダードライブ (2014年TV放送)$(br)体力: 30"
+		},
+		{
+			"type": "patchouli:text",
+			"text": "出現場所: ソウルサンドの谷$(br2)ドロップ品$(li)1 $(l:drive/items/shift_alloy)シフト合金$(/l) (62.5%)$(li)1-2 $(l:drive/items/next_system_bike)NEXTシステムバイク$(/l) (37.5%)$(li)2-4 $(l:drive/items/viral_cores#viral_core_cobara)コブラバイラルコア$(/l) (33.3%)$(li)2-4 $(l:drive/items/viral_cores#viral_core_spider)スパイダーバイラルコア$(/l) (33.3%)$(li)2-4 $(l:drive/items/viral_cores#viral_core_bat)バットバイラルコア$(/l) (33.3%)$(br2)撃破時に出現$(li)$(l:drive/mobs/medic_roidmude)メディックロイミュード$(/l) (5%)$(li)$(l:drive/mobs/dark_drive)仮面ライダーダークドライブ$(/l) (5%)"
+		}
+	]
+}

@@ -1,0 +1,17 @@
+{
+	"name": "仮面ライダー雷",
+	"icon": "kamenridercraft:zero_one_logo",
+	"category": "kamenridercraft:zero_one/mobs",
+	"sortnum": 8,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"entity": "kamenridercraft:ikazuchi",
+			"text": "登場作品:$(li)仮面ライダーゼロワン (2019年TV放送)$(br)体力: 80"
+		},
+		{
+			"type": "patchouli:text",
+			"text": "$(l:misc/blocks/boss_blocks#ikazuchi_boss_block)仮面ライダー雷ボスブロック$(/l)を破壊することで召喚可能。$(br2)ドロップ品$(li)3-6 $(l:zero_one/items/hiden_metal)Hiden Metal(飛電メタル)$(/l)$(li)2-4 $(l:zero_one/items/blank_progrisekey)ブランクプログライズキー$(/l)$(li)1 $(l:zero_one/items/zetsumerisekeys#dodo_zetsumerisekey)ドードーゼツメライズキー$(/l)$(li)1 $(l:zero_one/items/progrisekeys#ikazuchi_progrisekey)雷のプログライズキー$(/l)"
+		}
+	]
+}

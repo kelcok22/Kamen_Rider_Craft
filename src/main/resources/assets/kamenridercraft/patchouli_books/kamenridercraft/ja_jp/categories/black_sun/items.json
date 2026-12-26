@@ -1,0 +1,7 @@
+{
+	"parent": "kamenridercraft:black_sun/main",
+    "name": "アイテム",
+    "description": "武器や装備以外の仮面ライダーBLACK SUNに関連するアイテム一覧です。",
+    "icon": "kamenridercraft:king_stone_sun",
+    "sortnum": 2
+}

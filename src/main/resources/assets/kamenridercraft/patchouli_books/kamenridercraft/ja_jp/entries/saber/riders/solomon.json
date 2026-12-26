@@ -1,0 +1,21 @@
+{
+	"name": "仮面ライダーソロモン",
+	"icon": "kamenridercraft:dooms_driver_buckle_solomon",
+	"category": "kamenridercraft:saber/riders",
+	"sortnum": 11,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:dooms_driver_buckle_solomon\",Count:1b},{id:\"kamenridercraft:saberlegs\",Count:1b},{id:\"kamenridercraft:sabertroso\",Count:1b},{id:\"kamenridercraft:saberhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": " ",
+			"text": ""
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーソロモン",
+			"text": "登場作品:$(li)仮面ライダーセイバー (2020年TV放送)$(br2)$(l:saber/devices/dooms_driver_buckle#dooms_driver_buckle_solomon)ドゥームズドライバーバックル(ソロモン)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)スラッシュ$(li)移動速度上昇 VI$(li)耐性 IV$(li)採掘速度上昇 III$(li)跳躍力上昇 VI$(li)攻撃力上昇 VI"
+		}
+	]
+}

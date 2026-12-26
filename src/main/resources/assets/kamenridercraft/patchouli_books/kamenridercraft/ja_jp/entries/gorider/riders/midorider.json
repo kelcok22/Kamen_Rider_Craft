@@ -1,0 +1,21 @@
+{
+	"name": "ミドライダー",
+	"icon": "kamenridercraft:typhoon_midorider",
+	"category": "kamenridercraft:gorider/riders",
+	"sortnum": 4,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:typhoon_midorider\",Count:1b},{id:\"kamenridercraft:akariderlegs\",Count:1b},{id:\"kamenridercraft:akaridertroso\",Count:1b},{id:\"kamenridercraft:akariderhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": " ",
+			"text": ""
+		},
+		{
+			"type": "patchouli:text",
+			"title": "ミドライダー",
+			"text": "登場作品:$(li)仮面ライダー×スーパー戦隊 超スーパーヒーロー大戦 (2017年劇場公開)$(li)仮面戦隊ゴライダー (2017年配信開始)$(br2)$(l:gorider/devices/typhoon_midorider)タイフーン(ミドライダー)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)パンチ V$(li)移動速度上昇 II$(li)跳躍力上昇 III$(li)攻撃力上昇 VIII (素手状態のみ)$(li)攻撃力上昇 II (武器装備時)"
+		}
+	]
+}

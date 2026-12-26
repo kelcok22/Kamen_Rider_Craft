@@ -1,0 +1,21 @@
+{
+	"name": "偽ブレイド",
+	"icon": "kamenridercraft:change_beetle",
+	"category": "kamenridercraft:blade/riders",
+	"sortnum": 7,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:blay_buckle_fake\",Count:1b},{id:\"kamenridercraft:bladelegs\",Count:1b},{id:\"kamenridercraft:bladetroso\",Count:1b},{id:\"kamenridercraft:bladehead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": " ",
+			"text": ""
+		},
+		{
+			"type": "patchouli:text",
+			"title": "偽ブレイド",
+			"text": "登場作品:$(li)仮面ライダー剣VSブレイド (2004年OV発売)$(br2)$(l:blade/devices/blay_buckle#blay_buckle_fake)ブレイバックル(偽ブレイド)$(/l)を使用することで変身可能。$(br2)ステータス効果:$(li)採掘速度上昇 II$(li)攻撃力上昇 II"
+		}
+	]
+}

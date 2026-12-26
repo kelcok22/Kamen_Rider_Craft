@@ -1,0 +1,17 @@
+{
+	"name": "眼魔コマンド",
+	"icon": "kamenridercraft:ghost_logo",
+	"category": "kamenridercraft:ghost/mobs",
+	"sortnum": 0,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"entity": "kamenridercraft:gamma_commandos",
+			"text": "登場作品:$(li)仮面ライダーゴースト (2015年TV放送)$(br)体力: 30"
+		},
+		{
+			"type": "patchouli:text",
+			"text": "出現場所: 平原、ヒマワリ平原、石だらけの海岸、雪の砂浜$(br2)ドロップ品$(li)2-4 $(l:ghost/items/blank_ghost_eyecon)ブランンクゴースト眼魂$(/l)$(li)1 $(l:ghost/items/blank_ghost_eyecon)ブランクゴースト眼魂$(/l) (40%)$(li)1 $(l:ghost/items/ghost_eyecons#ore_ghost_eyecon)オレゴースト眼魂$(/l) (20%)$(li)1 $(l:ghost/items/ghost_eyecons#specter_ghost_eyecon)スペクターゴースト眼魂$(/l) (20%)$(li)1 $(l:ghost/items/ghost_eyecons#musashi_ghost_eyecon)ムサシゴースト眼魂$(/l) (5%)$(li)1 $(l:ghost/items/ghost_eyecons#edison_ghost_eyecon)エジソンゴースト眼魂$(/l) (5%)$(li)1 $(l:ghost/items/ghost_eyecons#robin_ghost_eyecon)ロビンゴースト眼魂$(/l) (5%)$(li)1 $(l:ghost/items/ghost_eyecons#newton_ghost_eyecon)ニュートンゴースト眼魂$(/l) (5%)$(br2)撃破時に出現$(li)$(l:ghost/mobs/igor)イゴール$(/l) (5%)$(li)$(l:ghost/mobs/necrom)仮面ライダーネクロム$(/l) (5%)"
+		}
+	]
+}

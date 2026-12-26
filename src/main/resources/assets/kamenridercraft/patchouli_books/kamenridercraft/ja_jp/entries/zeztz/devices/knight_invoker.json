@@ -1,0 +1,29 @@
+{
+	"name": "ナイトインヴォーカー",
+	"icon": "kamenridercraft:knight_invoker",
+	"category": "kamenridercraft:zeztz/devices",
+	"sortnum": 5,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"anchor": "knight_invoker",
+			"text": "登場作品:$(li)仮面ライダーゼッツ (2025年TV放送)$(br2)$(l:zeztz/devices/armor)ゼッツ装備一式$(/l)と共に装備すると$(l:zeztz/riders/nox_knight)ノクスナイト$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:zeztz/knight_invoker"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "knight_invoker_seventeen",
+			"title": "ナイトインヴォーカー(ナイトセブンティーン)",
+			"text": "登場作品:$(li)仮面ライダーゼッツ SERIES OF SISTER'S SUBSTORY エージェント美浪 (2025年配信開始)$(br2)$(l:zeztz/devices/armor)ゼッツ装備一式$(/l)と共に装備すると$(l:zeztz/riders/knight_seventeen)ナイトセブンティーン$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:zeztz/knight_invoker_seventeen"
+		}
+	]
+}

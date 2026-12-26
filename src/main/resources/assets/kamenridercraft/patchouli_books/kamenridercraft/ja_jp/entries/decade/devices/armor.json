@@ -1,0 +1,24 @@
+{
+	"name": "ディケイド装備一式",
+	"icon": "kamenridercraft:decadehead",
+	"category": "kamenridercraft:decade/devices",
+	"sortnum": 0,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "ディケイド系ライダーのベルトと共に装備することで、該当するライダーに変身することができます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:decade/decadehead"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:decade/decadetroso"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:decade/decadelegs"
+		}
+	]
+}

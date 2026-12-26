@@ -1,0 +1,16 @@
+{
+	"name": "カッターアーム",
+	"icon": "kamenridercraft:cutter_arm",
+	"category": "kamenridercraft:v3/arsenal",
+	"sortnum": 4,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダーV3 (1973年TV放送)$(br2)$(l:v3/riders/riderman)ライダーマン$(/l)の使用する武器として登場しました。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:v3/cutter_arm"
+		}
+	]
+}

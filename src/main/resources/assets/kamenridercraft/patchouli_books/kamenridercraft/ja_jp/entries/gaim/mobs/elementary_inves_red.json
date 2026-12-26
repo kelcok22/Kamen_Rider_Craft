@@ -1,0 +1,17 @@
+{
+	"name": "初級インベス",
+	"icon": "kamenridercraft:gaim_logo",
+	"category": "kamenridercraft:gaim/mobs",
+	"sortnum": 0,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"entity": "kamenridercraft:elementary_inves_red",
+			"text": "登場作品:$(li)仮面ライダー鎧武 (2013年TV放送)$(br)体力: 45"
+		},
+		{
+			"type": "patchouli:text",
+			"text": "出現場所: $(l:gaim/dimensions/helheim)ヘルヘイムの森$(/l)、$(l:misc/city/centers#yggdrasil_tower)ユグドラシルタワー$(/l)周辺$(br2)赤、青、緑の3種類が存在します。$(br2)ドロップ品$(li)1-3 $(l:gaim/items/himawari_lockseed)ヒマワリロックシード$(/l)$(li)1 $(l:gaim/items/lockseeds#orange_lockseed)オレンジロックシード$(/l) (6.7%)$(li)1 $(l:gaim/items/lockseeds#ichigo_lockseed)イチゴロックシード$(/l) (6.7%)$(li)1 $(l:gaim/items/lockseeds#pine_lockseed)パインロックシード$(/l) (6.7%)"
+		}
+	]
+}

@@ -1,0 +1,7 @@
+{
+	"parent": "kamenridercraft:saber/main",
+    "name": "アイテム",
+    "description": "武器や装備、道具以外の仮面ライダーセイバーに関連するアイテム一覧です。",
+    "icon": "kamenridercraft:brave_dragon_wonder_ride_book",
+    "sortnum": 2
+}

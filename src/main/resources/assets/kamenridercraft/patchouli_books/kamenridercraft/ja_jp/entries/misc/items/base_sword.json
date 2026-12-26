@@ -1,0 +1,16 @@
+{
+	"name": "ベースウェポン",
+	"icon": "kamenridercraft:base_sword",
+	"category": "kamenridercraft:misc/items",
+	"sortnum": 4,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "仮面ライダーに関連する殆どの武器の作成に使用されます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:misc/base_sword"
+		}
+	]
+}

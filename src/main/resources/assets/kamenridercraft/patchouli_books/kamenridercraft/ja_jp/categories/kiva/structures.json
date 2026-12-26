@@ -1,0 +1,7 @@
+{
+	"parent": "kamenridercraft:kiva/main",
+    "name": "構造物",
+    "description": "仮面ライダーキバに関連するすべての構造物の一覧です。",
+    "icon": "kamenridercraft:fangire_glass",
+    "sortnum": 5
+}

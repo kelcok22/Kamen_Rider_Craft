@@ -1,0 +1,21 @@
+{
+	"name": "仮面ライダーダークアギレラ",
+	"icon": "kamenridercraft:dark_week_endriver",
+	"category": "kamenridercraft:revice/riders",
+	"sortnum": 16,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:dark_week_endriver\",Count:1b},{id:\"kamenridercraft:revice_legs\",Count:1b},{id:\"kamenridercraft:revice_troso\",Count:1b},{id:\"kamenridercraft:revice_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": " ",
+			"text": ""
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーダークアギレラ",
+			"text": "登場作品:$(li)仮面ライダージャンヌ&仮面ライダーアギレラ withガールズリミックス (2022年配信開始)$(br2)$(l:revice/devices/week_endriver#dark_week_endriver)ウィークエンドライバー(ダークアギレラ)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)パンチ VI$(li)攻撃力上昇 IX (素手状態のみ)$(li)移動速度上昇 II$(li)アンチ毒$(li)採掘速度上昇 II$(li)飛行"
+		}
+	]
+}

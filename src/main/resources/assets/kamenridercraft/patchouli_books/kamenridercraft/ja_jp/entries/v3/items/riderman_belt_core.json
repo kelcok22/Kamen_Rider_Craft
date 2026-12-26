@@ -1,0 +1,19 @@
+{
+	"name": "ライダーバックルコア",
+	"icon": "kamenridercraft:riderman_belt_core",
+	"category": "kamenridercraft:v3/items",
+	"sortnum": 1,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダーV3 (1973年TV放送)$(br2)$(l:v3/devices/rider_buckle#riderman_belt)ライダーバックル$(/l)の作成に使用されます。$(br2)$(l:v3/devices/rider_buckle#riderman_belt)ライダーバックル$(/l)装備時に使用すると$(l:v3/riders/riderman#riderman)基本フォーム$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:riderman_belt_core",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:v3/mobs/destron_combatman)デストロン戦闘員$(/l)"
+		}
+	]
+}

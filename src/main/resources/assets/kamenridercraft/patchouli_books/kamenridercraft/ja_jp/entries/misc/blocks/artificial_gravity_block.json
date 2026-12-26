@@ -1,0 +1,19 @@
+{
+	"name": "人工重力ブロック",
+	"icon": "kamenridercraft:artificial_gravity_block",
+	"category": "kamenridercraft:misc/blocks",
+	"sortnum": 28,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "レッドストーン信号を入力すると重力 IVのステータス効果を周囲のエンティティ、プレイヤーに付与します。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:artificial_gravity_block",
+			"title": " ",
+			"text": "$(l:fourze/structures/rabbit_hutch)ラビットハッチ$(/l)内部で入手可能。"
+		}
+	]
+}

@@ -1,0 +1,64 @@
+{
+	"name": "シャドームーン",
+	"icon": "kamenridercraft:green_king_stone",
+	"category": "kamenridercraft:black/riders",
+	"sortnum": 0,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"anchor": "shadow_moon",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:shadow_charger\",components:{custom_data:{slot_tex1:\"kamenridercraft:green_king_stone\"}},Count:1b},{id:\"kamenridercraft:blacklegs\",Count:1b},{id:\"kamenridercraft:blacktorso\",Count:1b},{id:\"kamenridercraft:blackhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": " ",
+			"text": "$(l:black/items/green_king_stone)キングストーン〈月の石〉$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "シャドームーン",
+			"text": "登場作品:$(li)仮面ライダーBLACK (1987年TV放送)$(br2)$(l:black/devices/shadow_charger)シャドーチャージャー$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)採掘速度上昇$(li)跳躍力上昇 II$(li)攻撃力上昇 II"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "red_shadow_moon",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:shadow_charger\",components:{custom_data:{slot_tex1:\"kamenridercraft:creation_king_stone\"}},Count:1b},{id:\"kamenridercraft:blacklegs\",Count:1b},{id:\"kamenridercraft:blacktorso\",Count:1b},{id:\"kamenridercraft:blackhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "レッドシャドームーン",
+			"text": "$(l:black/items/creation_king_stone)創世キングストーン$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "シャドームーン",
+			"text": "登場作品:$(li)仮面ライダー3Dバトル FROM ガンバライジング ドライブ登場Ver. (2014年上映)$(br2)$(l:black/devices/shadow_charger)シャドーチャージャー$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)採掘速度上昇$(li)跳躍力上昇 II$(li)攻撃力上昇 II"
+		},
+      {
+        "type": "patchouli:entity",
+        "anchor": "another_shadow_moon",
+        "entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:shadow_charger\",components:{custom_data:{slot_tex1:\"kamenridercraft:another_king_stone\"}},Count:1b},{id:\"kamenridercraft:blacklegs\",Count:1b},{id:\"kamenridercraft:blacktorso\",Count:1b},{id:\"kamenridercraft:blackhead\",Count:1b}]}",
+        "scale": -1,
+        "offset": 0.1,
+        "name": "創世王アナザーシャドームーン",
+        "text": "$(l:black/items/another_king_stone)アナザーキングストーン$(/l)を使用することで変身可能。"
+      },
+      {
+        "type": "patchouli:text",
+        "title": "シャドームーン",
+        "text": "登場作品:$(li)MASKED RIDER BLACK RX EDITION -After 0- (2002年小説刊行)$(br2)$(l:black/devices/shadow_charger)シャドーチャージャー$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)採掘速度上昇 II$(li)跳躍力上昇 V$(li)攻撃力上昇 IV"
+      },
+		{
+			"type": "patchouli:entity",
+			"anchor": "hajime_sorayama",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:shadow_charger\",components:{custom_data:{slot_tex1:\"kamenridercraft:green_king_stone_hajime_sorayama\"}},Count:1b},{id:\"kamenridercraft:blacklegs\",Count:1b},{id:\"kamenridercraft:blacktorso\",Count:1b},{id:\"kamenridercraft:blackhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "基本フォーム(空山基 Ver.)",
+			"text": "$(l:black/items/green_king_stone_hajime_sorayama)キングストーン〈月の石〉(空山基 Ver.)$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "シャドームーン",
+			"text": "登場作品:$(li)MEDICOM TOY 25th ANNIVERSARY EXHIBITION (2021年開催)$(br2)$(l:black/devices/shadow_charger)シャドーチャージャー$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)採掘速度上昇$(li)跳躍力上昇 II$(li)攻撃力上昇 II"
+		}
+	]
+}

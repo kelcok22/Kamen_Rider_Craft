@@ -1,0 +1,40 @@
+{
+	"name": "オルタリング",
+	"icon": "kamenridercraft:alter_ring",
+	"category": "kamenridercraft:agito/devices",
+	"sortnum": 1,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"anchor": "alter_ring",
+			"text": "登場作品:$(li)仮面ライダーアギト (2001年TV放送)$(br2)$(l:agito/devices/armor)アギト装備一式$(/l)と共に装備すると$(l:agito/riders/agito#ground)仮面ライダーアギト$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:agito/alter_ring"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "alter_ring_reiko",
+			"title": "オルタリング(高野玲子)",
+			"text": "登場作品:$(li)仮面ライダークウガ (2015年漫画連載)$(br2)$(l:agito/devices/armor)アギト装備一式$(/l)と共に装備すると$(l:agito/riders/agito_reiko)仮面ライダーアギト(高野玲子)$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:agito/alter_ring_reiko"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "alter_ring_miracle",
+			"title": "オルタリング(ミラージュアギト)",
+			"text": "登場作品:$(li)S.I.C. HERO SAGA MASKED RIDER AGITΩ EDITION -HEAVEN'S DOOR- (2003年小説刊行)$(br2)$(l:agito/devices/armor)アギト装備一式$(/l)と共に装備すると$(l:agito/riders/mirage_agito)ミラージュアギト$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:agito/alter_ring_miracle"
+		}
+	]
+}

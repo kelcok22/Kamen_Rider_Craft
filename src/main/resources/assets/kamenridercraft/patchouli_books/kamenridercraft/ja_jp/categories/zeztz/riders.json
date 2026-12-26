@@ -1,0 +1,7 @@
+{
+	"parent": "kamenridercraft:zeztz/main",
+    "name": "ライダー",
+    "description": "仮面ライダーゼッツに関連するプレイヤーが変身可能なライダーと擬似ライダー、怪人一覧です。",
+    "icon": "kamenridercraft:zeztz_head",
+    "sortnum": 0
+}

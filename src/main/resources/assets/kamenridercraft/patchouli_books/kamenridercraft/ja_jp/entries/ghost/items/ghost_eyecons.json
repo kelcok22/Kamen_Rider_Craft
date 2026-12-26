@@ -1,0 +1,889 @@
+{
+	"name": "ゴースト眼魂",
+	"icon": "kamenridercraft:ore_ghost_eyecon",
+	"category": "kamenridercraft:ghost/items",
+	"sortnum": 1,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"anchor": "ore_ghost_eyecon",
+			"text": "登場作品:$(li)仮面ライダーゴースト (2015年TV放送)$(br2)$(l:ghost/devices/ghost_driver#ghost_driver)ゴーストドライバー(ゴースト)$(/l)の作成に使用されます。$(br2)$(l:ghost/devices/ghost_driver)ゴーストドライバー$(/l)装備時に使用すると$(l:ghost/riders/ghost#ore)オレ魂$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:ore_ghost_eyecon",
+			"text": "ドロップするアイテム、mob:$(li)$(l:ghost/items/blank_ghost_eyecon)ブランクゴースト眼魂$(/l)$(li)$(l:ghost/mobs/gamma_commandos)眼魔コマンド$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "boost_ghost_eyecon",
+			"title": "闘魂ブーストゴースト眼魂",
+			"text": "登場作品:$(li)仮面ライダーゴースト (2015年TV放送)$(br2)$(l:ghost/devices/ghost_driver#ghost_driver)ゴーストドライバー(ゴースト)$(/l)装備時に使用すると$(l:ghost/riders/ghost#toucon_boost)闘魂ブースト魂$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:boost_ghost_eyecon",
+			"title": " ",
+			"text": "ドロップするアイテム:$(li)$(l:ghost/items/blank_ghost_eyecon)ブランクゴースト眼魂$(/l) (15の英雄眼魂を所持している状態でのみドロップ)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "mugen_ghost_eyecon",
+			"title": "ムゲンゴースト眼魂",
+			"text": "登場作品:$(li)仮面ライダーゴースト (2015年TV放送)$(br2)$(l:ghost/devices/ghost_driver#ghost_driver)ゴーストドライバー(ゴースト)$(/l)装備時に使用すると$(l:ghost/riders/ghost#mugen)ムゲン魂$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:mugen_ghost_eyecon",
+			"title": " ",
+			"text": "ドロップするアイテム:$(li)$(l:ghost/items/blank_ghost_eyecon)ブランクゴースト眼魂$(/l) (15の英雄眼魂と$(l:ghost/items/ghost_eyecons#boost_ghost_eyecon)闘魂ブーストゴースト眼魂$(/l)、$(l:ghost/devices/eyecon_driver_g)アイコンドライバーG$(/l)を所持している状態でのみドロップ)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "specter_ghost_eyecon",
+			"title": "スペクターゴースト眼魂",
+			"text": "登場作品:$(li)仮面ライダーゴースト (2015年TV放送)$(br2)$(l:ghost/devices/ghost_driver#specter_driver)ゴーストドライバー(スペクター)$(/l)の作成に使用されます。$(br2)$(l:ghost/devices/ghost_driver)ゴーストドライバー$(/l)装備時に使用すると$(l:ghost/riders/specter#specter)スペクター魂$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:specter_ghost_eyecon",
+			"title": " ",
+			"text": "ドロップするアイテム、mob:$(li)$(l:ghost/items/blank_ghost_eyecon)ブランクゴースト眼魂$(/l)$(li)$(l:ghost/mobs/gamma_commandos)眼魔コマンド$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "deep_specter_ghost_eyecon",
+			"title": "ディープスペクターゴースト眼魂",
+			"text": "登場作品:$(li)仮面ライダーゴースト (2015年TV放送)$(br2)$(l:ghost/devices/ghost_driver#specter_driver)ゴーストドライバー(スペクター)$(/l)装備時に使用すると$(l:ghost/riders/specter#deep_specter)ディープスペクター$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:deep_specter_ghost_eyecon",
+			"title": " ",
+			"text": "ドロップするアイテム:$(li)$(l:ghost/items/blank_ghost_eyecon)ブランクゴースト眼魂$(/l) (15の英雄眼魂を所持している状態でのみドロップ)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "sin_specter_ghost_eyecon",
+			"title": "シンスペクターゴースト眼魂",
+			"text": "登場作品:$(li)ゴースト RE:BIRTH 仮面ライダースペクター (2017年Vシネマ発売)$(br2)$(l:ghost/devices/ghost_driver#specter_driver)ゴーストドライバー(スペクター)$(/l)装備時に使用すると$(l:ghost/riders/specter#sin_specter)シンスペクター$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:sin_specter_ghost_eyecon",
+			"title": " ",
+			"text": "ドロップするアイテム:$(li)$(l:ghost/items/blank_ghost_eyecon)ブランクゴースト眼魂$(/l) (15の英雄眼魂と$(l:ghost/items/ghost_eyecons#boost_ghost_eyecon)闘魂ブーストゴースト眼魂$(/l)、$(l:ghost/devices/eyecon_driver_g)アイコンドライバーG$(/l)を所持している状態でのみドロップ)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "necrom_ghost_eyecon",
+			"title": "ネクロムゴースト眼魂",
+			"text": "登場作品:$(li)仮面ライダーゴースト (2015年TV放送)$(br2)$(l:ghost/devices/mega_ulorder)メガウルオウダー$(/l)の作成に使用されます。$(br2)$(l:ghost/devices/ghost_driver)ゴーストドライバー$(/l)装備時に使用すると$(l:ghost/riders/necrom#necrom)ネクロム魂$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:necrom_ghost_eyecon",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:ghost/mobs/necrom)仮面ライダーネクロム$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "yujou_burst_ghost_eyecon",
+			"title": "友情バーストゴースト眼魂",
+			"text": "登場作品:$(li)ゴースト RE:BIRTH 仮面ライダースペクター (2017年Vシネマ発売)$(br2)$(l:ghost/devices/mega_ulorder)メガウルオウダー$(/l)装備時に使用すると$(l:ghost/riders/necrom#yujou_burst)友情バースト魂$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:yujou_burst_ghost_eyecon",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:ghost/mobs/necrom)仮面ライダーネクロム$(/l) ($(l:ghost/items/ghost_eyecons#deep_specter_ghost_eyecon)ディープスペクターゴースト眼魂$(/l)を所持している状態でのみドロップ)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "dark_ghost_eyecon",
+			"title": "ダークゴースト眼魂",
+			"text": "登場作品:$(li)劇場版 仮面ライダーゴースト 100の眼魂とゴースト運命の瞬間 (2016年劇場公開)$(br2)$(l:ghost/devices/ghost_driver#dark_ghost_driver)ゴーストドライバー(ダークゴースト)$(/l)の作成に使用されます。$(br2)$(l:ghost/devices/ghost_driver)ゴーストドライバー$(/l)装備時に使用すると$(l:ghost/riders/dark_ghost#dark_ghost)ダーク魂$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:dark_ghost_eyecon",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:ghost/mobs/dark_ghost)仮面ライダーダークゴースト$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "zero_specter_ghost_eyecon",
+			"title": "ゼロスペクターゴースト眼魂",
+			"text": "登場作品:$(li)劇場版 仮面ライダーゴースト 100の眼魂とゴースト運命の瞬間 (2016年劇場公開)$(br2)$(l:ghost/devices/ghost_driver#zero_specter_driver)ゴーストドライバー(ゼロスペクター)$(/l)の作成に使用されます。$(br2)$(l:ghost/devices/ghost_driver)ゴーストドライバー$(/l)装備時に使用すると$(l:ghost/riders/zero_specter)ゼロスペクター魂$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:zero_specter_ghost_eyecon",
+			"title": " ",
+			"text": "ドロップするアイテム:$(li)$(l:ghost/items/blank_ghost_eyecon)ブランクゴースト眼魂$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "proto_ore_ghost_eyecon",
+			"title": "プロトタイプオレゴースト眼魂",
+			"text": "登場作品:$(li)小説 仮面ライダーゴースト ～未来への記憶～ (2017年小説刊行)$(br2)$(l:ghost/devices/ghost_driver#zero_ghost_driver)ゴーストドライバー(ゼロゴースト)$(/l)の作成に使用されます。$(br2)$(l:ghost/devices/ghost_driver)ゴーストドライバー$(/l)装備時に使用すると$(l:ghost/riders/zero_ghost)ゼロゴースト魂$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:proto_ore_ghost_eyecon",
+			"title": " ",
+			"text": "ドロップするアイテム:$(li)$(l:ghost/items/blank_ghost_eyecon)ブランクゴースト眼魂$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "kanon_specter_ghost_eyecon",
+			"title": "カノンスペクターゴースト眼魂",
+			"text": "登場作品:$(li)仮面ライダースペクター×ブレイズ (2021年配信開始)$(br2)$(l:ghost/devices/ghost_driver#kanon_specter_driver)ゴーストドライバー(カノンスペクター)$(/l)の作成に使用されます。$(br2)$(l:ghost/devices/ghost_driver)ゴーストドライバー$(/l)装備時に使用すると$(l:ghost/riders/kanon_specter)カノンスペクター魂$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:kanon_specter_ghost_eyecon",
+			"title": " ",
+			"text": "ドロップするアイテム:$(li)$(l:ghost/items/blank_ghost_eyecon)ブランクゴースト眼魂$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "dark_necrom_red_ghost_eyecon",
+			"title": "ダークネクロムRゴースト眼魂",
+			"text": "登場作品:$(li)劇場版 仮面ライダーゴースト 100の眼魂とゴースト運命の瞬間 (2016年劇場公開)$(br2)$(l:ghost/devices/proto_mega_ulorder#proto_mega_ulorder_red)プロトメガウルオウダー(ダークネクロムR)$(/l)の作成に使用されます。$(br2)$(l:ghost/devices/ghost_driver)ゴーストドライバー$(/l)装備時に使用すると$(l:ghost/riders/dark_necrom_red)ダークネクロムR魂$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:dark_necrom_red_ghost_eyecon",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:ghost/mobs/dark_necrom)仮面ライダーダークネクロム$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "dark_necrom_blue_ghost_eyecon",
+			"title": "ダークネクロムBゴースト眼魂",
+			"text": "登場作品:$(li)劇場版 仮面ライダーゴースト 100の眼魂とゴースト運命の瞬間 (2016年劇場公開)$(br2)$(l:ghost/devices/proto_mega_ulorder#proto_mega_ulorder_blue)プロトメガウルオウダー(ダークネクロムB)$(/l)の作成に使用されます。$(br2)$(l:ghost/devices/ghost_driver)ゴーストドライバー$(/l)装備時に使用すると$(l:ghost/riders/dark_necrom_blue)ダークネクロムB魂$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:dark_necrom_blue_ghost_eyecon",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:ghost/mobs/dark_necrom)仮面ライダーダークネクロム$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "dark_necrom_yellow_ghost_eyecon",
+			"title": "ダークネクロムYゴースト眼魂",
+			"text": "登場作品:$(li)劇場版 仮面ライダーゴースト 100の眼魂とゴースト運命の瞬間 (2016年劇場公開)$(br2)$(l:ghost/devices/proto_mega_ulorder#proto_mega_ulorder_yellow)プロトメガウルオウダー(ダークネクロムY)$(/l)の作成に使用されます。$(br2)$(l:ghost/devices/ghost_driver)ゴーストドライバー$(/l)装備時に使用すると$(l:ghost/riders/dark_necrom_yellow)ダークネクロムY魂$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:dark_necrom_yellow_ghost_eyecon",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:ghost/mobs/dark_necrom)仮面ライダーダークネクロム$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "dark_necrom_pink_ghost_eyecon",
+			"title": "ダークネクロムPゴースト眼魂",
+			"text": "登場作品:$(li)仮面ライダーゴースト (2015年TV放送)$(br2)$(l:ghost/devices/proto_mega_ulorder#proto_mega_ulorder_pink)プロトメガウルオウダー(ダークネクロムP)$(/l)の作成に使用されます。$(br2)$(l:ghost/devices/ghost_driver)ゴーストドライバー$(/l)装備時に使用すると$(l:ghost/riders/dark_necrom_pink)ダークネクロムP魂$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:dark_necrom_pink_ghost_eyecon",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:ghost/mobs/dark_ghost)仮面ライダーダークゴースト$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "new_ore_ghost_eyecon",
+			"title": "ニューオレゴースト眼魂",
+			"text": "登場作品:$(li)仮面ライダーゴースト ファイナルステージ＆番組キャストトークショー (2017年上演)$(br2)$(l:ghost/devices/ghost_driver#new_ghost_driver)ゴーストドライバー(ニューゴースト)$(/l)の作成に使用されます。$(br2)$(l:ghost/devices/ghost_driver)ゴーストドライバー$(/l)装備時に使用すると$(l:ghost/riders/new_ghost)ニューオレ魂$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:new_ore_ghost_eyecon",
+			"title": " ",
+			"text": "$(l:misc/stageshow)ステージショー$(/l)内部にて入手可能。$(br2)ドロップするアイテム:$(li)$(l:ghost/items/blank_ghost_eyecon)ブランクゴースト眼魂$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "musashi_ghost_eyecon",
+			"title": "ムサシゴースト眼魂",
+			"text": "登場作品:$(li)仮面ライダーゴースト (2013年TV放送)$(br2)$(l:ghost/devices/ghost_driver)ゴーストドライバー$(/l)装備時に使用すると$(l:ghost/riders/ghost#musashi)ムサシ魂$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:musashi_ghost_eyecon",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#monolith)モノリス$(/l)に$(l:ghost/items/blank_ghost_eyecon)ブランクゴースト眼魂$(/l)を使用することで入手可能。$(br2)ドロップするmob:$(li)$(l:ghost/mobs/gamma_commandos)眼魔コマンド$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "edison_ghost_eyecon",
+			"title": "エジソンゴースト眼魂",
+			"text": "登場作品:$(li)仮面ライダーゴースト (2013年TV放送)$(br2)$(l:ghost/devices/ghost_driver)ゴーストドライバー$(/l)装備時に使用すると$(l:ghost/riders/ghost#edison)エジソン魂$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:edison_ghost_eyecon",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#monolith)モノリス$(/l)に$(l:ghost/items/blank_ghost_eyecon)ブランクゴースト眼魂$(/l)を使用することで入手可能。$(br2)ドロップするmob:$(li)$(l:ghost/mobs/gamma_commandos)眼魔コマンド$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "robin_ghost_eyecon",
+			"title": "ロビンゴースト眼魂",
+			"text": "登場作品:$(li)仮面ライダーゴースト (2013年TV放送)$(br2)$(l:ghost/devices/ghost_driver)ゴーストドライバー$(/l)装備時に使用すると$(l:ghost/riders/ghost#robin)ロビン魂$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:robin_ghost_eyecon",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#monolith)モノリス$(/l)に$(l:ghost/items/blank_ghost_eyecon)ブランクゴースト眼魂$(/l)を使用することで入手可能。$(br2)ドロップするmob:$(li)$(l:ghost/mobs/gamma_commandos)眼魔コマンド$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "newton_ghost_eyecon",
+			"title": "ニュートンゴースト眼魂",
+			"text": "登場作品:$(li)仮面ライダーゴースト (2013年TV放送)$(br2)$(l:ghost/devices/ghost_driver)ゴーストドライバー$(/l)装備時に使用すると$(l:ghost/riders/ghost#newton)ニュートン魂$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:newton_ghost_eyecon",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#monolith)モノリス$(/l)に$(l:ghost/items/blank_ghost_eyecon)ブランクゴースト眼魂$(/l)を使用することで入手可能。$(br2)ドロップするmob:$(li)$(l:ghost/mobs/gamma_commandos)眼魔コマンド$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "billy_the_kid_ghost_eyecon",
+			"title": "ビリー・ザ・キッドゴースト眼魂",
+			"text": "登場作品:$(li)仮面ライダーゴースト (2013年TV放送)$(br2)$(l:ghost/devices/ghost_driver)ゴーストドライバー$(/l)装備時に使用すると$(l:ghost/riders/ghost#billy_the_kid)ビリー・ザ・キッド魂$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:billy_the_kid_ghost_eyecon",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#monolith)モノリス$(/l)に$(l:ghost/items/blank_ghost_eyecon)ブランクゴースト眼魂$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "beethoven_ghost_eyecon",
+			"title": "ベートーベンゴースト眼魂",
+			"text": "登場作品:$(li)仮面ライダーゴースト (2013年TV放送)$(br2)$(l:ghost/devices/ghost_driver)ゴーストドライバー$(/l)装備時に使用すると$(l:ghost/riders/ghost#beethoven)ベートーベン魂$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:beethoven_ghost_eyecon",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#monolith)モノリス$(/l)に$(l:ghost/items/blank_ghost_eyecon)ブランクゴースト眼魂$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "benkei_ghost_eyecon",
+			"title": "ベンケイゴースト眼魂",
+			"text": "登場作品:$(li)仮面ライダーゴースト (2013年TV放送)$(br2)$(l:ghost/devices/ghost_driver)ゴーストドライバー$(/l)装備時に使用すると$(l:ghost/riders/ghost#benkei)ベンケイ魂$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:benkei_ghost_eyecon",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#monolith)モノリス$(/l)に$(l:ghost/items/blank_ghost_eyecon)ブランクゴースト眼魂$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "goemon_ghost_eyecon",
+			"title": "ゴエモンゴースト眼魂",
+			"text": "登場作品:$(li)仮面ライダーゴースト (2013年TV放送)$(br2)$(l:ghost/devices/ghost_driver)ゴーストドライバー$(/l)装備時に使用すると$(l:ghost/riders/ghost#goemon)ゴエモン魂$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:goemon_ghost_eyecon",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#monolith)モノリス$(/l)に$(l:ghost/items/blank_ghost_eyecon)ブランクゴースト眼魂$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "ryoma_ghost_eyecon",
+			"title": "リョウマゴースト眼魂",
+			"text": "登場作品:$(li)仮面ライダーゴースト (2013年TV放送)$(br2)$(l:ghost/devices/ghost_driver)ゴーストドライバー$(/l)装備時に使用すると$(l:ghost/riders/ghost#ryoma)リョウマ魂$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:ryoma_ghost_eyecon",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#monolith)モノリス$(/l)に$(l:ghost/items/blank_ghost_eyecon)ブランクゴースト眼魂$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "himiko_ghost_eyecon",
+			"title": "ヒミコゴースト眼魂",
+			"text": "登場作品:$(li)仮面ライダーゴースト (2013年TV放送)$(br2)$(l:ghost/devices/ghost_driver)ゴーストドライバー$(/l)装備時に使用すると$(l:ghost/riders/ghost#himiko)ヒミコ魂$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:himiko_ghost_eyecon",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#monolith)モノリス$(/l)に$(l:ghost/items/blank_ghost_eyecon)ブランクゴースト眼魂$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "tutankhamun_ghost_eyecon",
+			"title": "ツタンカーメンゴースト眼魂",
+			"text": "登場作品:$(li)仮面ライダーゴースト (2013年TV放送)$(br2)$(l:ghost/devices/ghost_driver)ゴーストドライバー$(/l)装備時に使用すると$(l:ghost/riders/specter#tutankhamun)ツタンカーメン魂$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:tutankhamun_ghost_eyecon",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#monolith)モノリス$(/l)に$(l:ghost/items/blank_ghost_eyecon)ブランクゴースト眼魂$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "nobunaga_ghost_eyecon",
+			"title": "ノブナガゴースト眼魂",
+			"text": "登場作品:$(li)仮面ライダーゴースト (2013年TV放送)$(br2)$(l:ghost/devices/ghost_driver)ゴーストドライバー$(/l)装備時に使用すると$(l:ghost/riders/specter#nobunaga)ノブナガ魂$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:nobunaga_ghost_eyecon",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#monolith)モノリス$(/l)に$(l:ghost/items/blank_ghost_eyecon)ブランクゴースト眼魂$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "houdini_ghost_eyecon",
+			"title": "フーディーニゴースト眼魂",
+			"text": "登場作品:$(li)仮面ライダーゴースト (2013年TV放送)$(br2)$(l:ghost/devices/ghost_driver)ゴーストドライバー$(/l)装備時に使用すると$(l:ghost/riders/specter#houdini)フーディーニ魂$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:houdini_ghost_eyecon",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#monolith)モノリス$(/l)に$(l:ghost/items/blank_ghost_eyecon)ブランクゴースト眼魂$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "grimm_ghost_eyecon",
+			"title": "グリムゴースト眼魂",
+			"text": "登場作品:$(li)仮面ライダーゴースト (2013年TV放送)$(br2)$(l:ghost/devices/ghost_driver)ゴーストドライバー$(/l)装備時に使用すると$(l:ghost/riders/necrom#grimm)グリム魂$(/l)に変身できます。$(br2)$(l:ghost/devices/proto_mega_ulorder#proto_mega_ulorder_gamma_superior)プロトメガウルオウダー(眼魔スペリオル)$(/l)装備時に使用すると$(l:ghost/riders/gamma_superior#grimm)グリム$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:grimm_ghost_eyecon",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:ghost/mobs/necrom)仮面ライダーネクロム$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "sanzo_ghost_eyecon",
+			"title": "サンゾウゴースト眼魂",
+			"text": "登場作品:$(li)仮面ライダーゴースト (2013年TV放送)$(br2)$(l:ghost/devices/ghost_driver)ゴーストドライバー$(/l)装備時に使用すると$(l:ghost/riders/necrom#sanzo)サンゾウ魂$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:sanzo_ghost_eyecon",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:ghost/mobs/necrom)仮面ライダーネクロム$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "napoleon_ghost_eyecon",
+			"title": "ナポレオンゴースト眼魂",
+			"text": "登場作品:$(li)劇場版 仮面ライダーゴースト 100の眼魂とゴースト運命の瞬間 (2016年劇場公開)$(br2)$(l:ghost/devices/ghost_driver)ゴーストドライバー$(/l)装備時に使用すると$(l:ghost/riders/dark_ghost#napoleon)ナポレオン魂$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:napoleon_ghost_eyecon",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:ghost/mobs/dark_ghost)仮面ライダーダークゴースト$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "darwin_ghost_eyecon",
+			"title": "ダーウィンゴースト眼魂",
+			"text": "登場作品:$(li)劇場版 仮面ライダーゴースト 100の眼魂とゴースト運命の瞬間 (2016年劇場公開)$(br2)$(l:ghost/devices/ghost_driver)ゴーストドライバー$(/l)装備時に使用すると$(l:ghost/riders/ghost#darwin)ダーウィン魂$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:darwin_ghost_eyecon",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:ghost/mobs/dark_ghost)仮面ライダーダークゴースト$(/l) ($(l:ghost/riders/ghost)仮面ライダーゴースト$(/l)に変身した状態でのみドロップ)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "ikkyu_ghost_eyecon",
+			"title": "一休ゴースト眼魂",
+			"text": "登場作品:$(li)仮面ライダーゴースト 一休眼魂争奪！とんち勝負（バトル）！！ (2015年OV発売)$(br2)$(l:ghost/devices/ghost_driver)ゴーストドライバー$(/l)装備時に使用すると$(l:ghost/riders/ghost#ikkyu)一休魂$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:ikkyu_ghost_eyecon",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:ghost/mobs/dark_ghost)仮面ライダーダークゴースト$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "pythagoras_ghost_eyecon",
+			"title": "ピタゴラスゴースト眼魂",
+			"text": "登場作品:$(li)仮面ライダーゴースト 一休眼魂争奪！とんち勝負（バトル）！！ (2015年OV発売)$(br2)$(l:ghost/devices/ghost_driver)ゴーストドライバー$(/l)装備時に使用すると$(l:ghost/riders/specter#pythagoras)ピタゴラス魂$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:pythagoras_ghost_eyecon",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:ghost/mobs/dark_ghost)仮面ライダーダークゴースト$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "santa_ghost_eyecon",
+			"title": "サンタゴースト眼魂",
+			"text": "登場作品:$(li)仮面ライダーバトル ガンバライジング (2013年アーケード初登場)$(br2)$(l:ghost/devices/ghost_driver)ゴーストドライバー$(/l)装備時に使用すると$(l:ghost/riders/ghost#santa)サンタ魂$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:santa_ghost_eyecon",
+			"title": " ",
+			"text": "$(l:misc/items/gift)プレゼント$(/l)を開封することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "nightingale_ghost_eyecon",
+			"title": "ナインチンゲールゴースト眼魂",
+			"text": "登場作品:$(li)仮面ライダーバトル ガンバライジング (2013年アーケード初登場)$(br2)$(l:ghost/devices/ghost_driver)ゴーストドライバー$(/l)装備時に使用すると$(l:ghost/riders/ghost#nightingale)ナインチンゲール魂$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:nightingale_ghost_eyecon",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:ghost/mobs/necrom)仮面ライダーネクロム$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "special_ore_ghost_eyecon",
+			"title": "スペシャルオレゴースト眼魂",
+			"text": "登場作品:$(li)仮面ライダーバトル ガンバライジング (2013年アーケード初登場)$(br2)$(l:ghost/devices/ghost_driver)ゴーストドライバー$(/l)装備時に使用すると$(l:ghost/riders/ghost#special_ore)スペシャルオレ魂$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:special_ore_ghost_eyecon",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#monolith)モノリス$(/l)に$(l:ghost/items/blank_ghost_eyecon)ブランクゴースト眼魂$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "ore_specter_ghost_eyecon",
+			"title": "オレスペクターゴースト眼魂",
+			"text": "登場作品:$(li)DX オレスペクターゴースト眼魂 (2016年玩具収録)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:ore_specter_ghost_eyecon",
+			"title": " ",
+			"text": "サバイバルでの入手は現時点で不可能です。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "ishinomori_ghost_eyecon",
+			"title": "石ノ森ゴースト眼魂",
+			"text": "登場作品:$(li)DX 石ノ森ゴースト眼魂 (2016年玩具収録)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:ishinomori_ghost_eyecon",
+			"title": " ",
+			"text": "サバイバルでの入手は現時点で不可能です。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "columbus_ghost_eyecon",
+			"title": "コロンブスゴースト眼魂",
+			"text": "登場作品:$(li)仮面ライダーバトル ガンバライジング (2013年アーケード初登場)$(br2)$(l:ghost/devices/ghost_driver)ゴーストドライバー$(/l)装備時に使用すると$(l:ghost/riders/ghost#columbus)コロンブス魂$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:columbus_ghost_eyecon",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:ghost/mobs/dark_necrom)仮面ライダーダークネクロム$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "shakespeare_ghost_eyecon",
+			"title": "シェイクスピアゴースト眼魂",
+			"text": "登場作品:$(li)仮面ライダーバトル ガンバライジング (2013年アーケード初登場)$(br2)$(l:ghost/devices/ghost_driver)ゴーストドライバー$(/l)装備時に使用すると$(l:ghost/riders/ghost#shakespeare)シェイクスピア魂$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:shakespeare_ghost_eyecon",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:ghost/mobs/dark_necrom)仮面ライダーダークネクロム$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "kamehameha_ghost_eyecon",
+			"title": "カメハメハゴースト眼魂",
+			"text": "登場作品:$(li)仮面ライダーバトル ガンバライジング (2013年アーケード初登場)$(br2)$(l:ghost/devices/ghost_driver)ゴーストドライバー$(/l)装備時に使用すると$(l:ghost/riders/ghost#kamehameha)カメハメハ魂$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:kamehameha_ghost_eyecon",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:ghost/mobs/dark_necrom)仮面ライダーダークネクロム$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "galileo_ghost_eyecon",
+			"title": "ガリレオゴースト眼魂",
+			"text": "登場作品:$(li)仮面ライダーバトル ガンバライジング (2013年アーケード初登場)$(br2)$(l:ghost/devices/ghost_driver)ゴーストドライバー$(/l)装備時に使用すると$(l:ghost/riders/ghost#galileo)ガリレオ魂$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:galileo_ghost_eyecon",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:ghost/mobs/dark_necrom)仮面ライダーダークネクロム$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "da_vinci_ghost_eyecon",
+			"title": "ダヴィンチゴースト眼魂",
+			"text": "登場作品:$(li)仮面ライダーブットバソウル (2016年アーケード初登場)$(br2)$(l:ghost/devices/ghost_driver)ゴーストドライバー$(/l)装備時に使用すると$(l:ghost/riders/ghost#da_vinci)ダヴィンチ魂$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:da_vinci_ghost_eyecon",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:ghost/mobs/necrom)仮面ライダーネクロム$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "tenkatoitsu_ghost_eyecon",
+			"title": "テンカトウイツゴースト眼魂",
+			"text": "登場作品:$(li)仮面ライダー平成ジェネレーションズ Dr.パックマン対エグゼイド&ゴーストwithレジェンドライダー (2016年劇場公開)$(br2)$(l:ghost/devices/ghost_driver)ゴーストドライバー$(/l)装備時に使用すると$(l:ghost/riders/ghost#tenkatoitsu)テンカトウイツ魂$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:tenkatoitsu_ghost_eyecon",
+			"title": " ",
+			"text": "ドロップするアイテム:$(li)$(l:ghost/items/blank_ghost_eyecon)ブランクゴースト眼魂$(/l) (15の英雄眼魂と$(l:ghost/items/ghost_eyecons#boost_ghost_eyecon)闘魂ブーストゴースト眼魂$(/l)、$(l:ghost/devices/eyecon_driver_g)アイコンドライバーG$(/l)を所持している状態でのみドロップ)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "shinsengumi_ghost_eyecon",
+			"title": "シンセングミゴースト眼魂",
+			"text": "登場作品:$(li)仮面ライダーゴースト ファイナルステージ＆番組キャストトークショー (2017年上演)$(br2)$(l:ghost/devices/ghost_driver)ゴーストドライバー$(/l)装備時に使用すると$(l:ghost/riders/ghost#shinsengumi)シンセングミ魂$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:shinsengumi_ghost_eyecon",
+			"title": " ",
+			"text": "ドロップするアイテム:$(li)$(l:ghost/items/blank_ghost_eyecon)ブランクゴースト眼魂$(/l) (15の英雄眼魂と$(l:ghost/items/ghost_eyecons#boost_ghost_eyecon)闘魂ブーストゴースト眼魂$(/l)、$(l:ghost/devices/eyecon_driver_g)アイコンドライバーG$(/l)を所持している状態でのみドロップ)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "showa_ghost_eyecon",
+			"title": "昭和ライダー45ゴースト眼魂",
+			"text": "登場作品:$(li)昭和ライダー45ゴースト眼魂 (2016年玩具収録)$(br2)$(l:ghost/devices/ghost_driver)ゴーストドライバー$(/l)装備時に使用すると$(l:ghost/riders/ghost#showa)昭和魂$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:showa_ghost_eyecon",
+			"title": " ",
+			"text": "サバイバルでの入手は現時点で不可能です。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "kuuga_ghost_eyecon",
+			"title": "クウガゴースト眼魂",
+			"text": "登場作品:$(li)仮面ライダーゴースト 伝説！ライダーの魂！ (2016年公開)$(br2)$(l:ghost/devices/ghost_driver)ゴーストドライバー$(/l)装備時に使用すると$(l:ghost/riders/ghost#kuuga)クウガ魂$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:ghost/kuuga_ghost_eyecon"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "agito_ghost_eyecon",
+			"title": "アギトゴースト眼魂",
+			"text": "登場作品:$(li)仮面ライダーゴースト 伝説！ライダーの魂！ (2016年公開)$(br2)$(l:ghost/devices/ghost_driver)ゴーストドライバー$(/l)装備時に使用すると$(l:ghost/riders/ghost#agito)アギト魂$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:ghost/agito_ghost_eyecon"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "ryuki_ghost_eyecon",
+			"title": "龍騎ゴースト眼魂",
+			"text": "登場作品:$(li)仮面ライダーゴースト 伝説！ライダーの魂！ (2016年公開)$(br2)$(l:ghost/devices/ghost_driver)ゴーストドライバー$(/l)装備時に使用すると$(l:ghost/riders/ghost#ryuki)龍騎魂$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:ghost/ryuki_ghost_eyecon"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "faiz_ghost_eyecon",
+			"title": "ファイズゴースト眼魂",
+			"text": "登場作品:$(li)仮面ライダーゴースト 伝説！ライダーの魂！ (2016年公開)$(br2)$(l:ghost/devices/ghost_driver)ゴーストドライバー$(/l)装備時に使用すると$(l:ghost/riders/ghost#faiz)ファイズ魂$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:ghost/faiz_ghost_eyecon"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "blade_ghost_eyecon",
+			"title": "ブレイドゴースト眼魂",
+			"text": "登場作品:$(li)仮面ライダーゴースト 伝説！ライダーの魂！ (2016年公開)$(br2)$(l:ghost/devices/ghost_driver)ゴーストドライバー$(/l)装備時に使用すると$(l:ghost/riders/ghost#blade)ブレイド魂$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:ghost/blade_ghost_eyecon"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "hibiki_ghost_eyecon",
+			"title": "響鬼ゴースト眼魂",
+			"text": "登場作品:$(li)仮面ライダーゴースト 伝説！ライダーの魂！ (2016年公開)$(br2)$(l:ghost/devices/ghost_driver)ゴーストドライバー$(/l)装備時に使用すると$(l:ghost/riders/ghost#hibiki)響鬼魂$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:ghost/hibiki_ghost_eyecon"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "kabuto_ghost_eyecon",
+			"title": "カブトゴースト眼魂",
+			"text": "登場作品:$(li)仮面ライダーゴースト 伝説！ライダーの魂！ (2016年公開)$(br2)$(l:ghost/devices/ghost_driver)ゴーストドライバー$(/l)装備時に使用すると$(l:ghost/riders/ghost#kabuto)カブト魂$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:ghost/kabuto_ghost_eyecon"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "den_o_ghost_eyecon",
+			"title": "電王ゴースト眼魂",
+			"text": "登場作品:$(li)仮面ライダーゴースト 伝説！ライダーの魂！ (2016年公開)$(br2)$(l:ghost/devices/ghost_driver)ゴーストドライバー$(/l)装備時に使用すると$(l:ghost/riders/ghost#den_o)電王魂$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:ghost/den_o_ghost_eyecon"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "kiva_ghost_eyecon",
+			"title": "キバゴースト眼魂",
+			"text": "登場作品:$(li)仮面ライダーゴースト 伝説！ライダーの魂！ (2016年公開)$(br2)$(l:ghost/devices/ghost_driver)ゴーストドライバー$(/l)装備時に使用すると$(l:ghost/riders/ghost#kiva)キバ魂$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:ghost/kiva_ghost_eyecon"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "decade_ghost_eyecon",
+			"title": "ディケイドゴースト眼魂",
+			"text": "登場作品:$(li)仮面ライダーゴースト 伝説！ライダーの魂！ (2016年公開)$(br2)$(l:ghost/devices/ghost_driver)ゴーストドライバー$(/l)装備時に使用すると$(l:ghost/riders/ghost#decade)ディケイド魂$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:ghost/decade_ghost_eyecon"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "double_ghost_eyecon",
+			"title": "Wゴースト眼魂",
+			"text": "登場作品:$(li)仮面ライダーゴースト 伝説！ライダーの魂！ (2016年公開)$(br2)$(l:ghost/devices/ghost_driver)ゴーストドライバー$(/l)装備時に使用すると$(l:ghost/riders/specter#double)W魂$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:ghost/double_ghost_eyecon"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "ooo_ghost_eyecon",
+			"title": "オーズゴースト眼魂",
+			"text": "登場作品:$(li)仮面ライダーゴースト 伝説！ライダーの魂！ (2016年公開)$(br2)$(l:ghost/devices/ghost_driver)ゴーストドライバー$(/l)装備時に使用すると$(l:ghost/riders/specter#ooo)オーズ魂$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:ghost/ooo_ghost_eyecon"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "fourze_ghost_eyecon",
+			"title": "フォーゼゴースト眼魂",
+			"text": "登場作品:$(li)仮面ライダーゴースト 伝説！ライダーの魂！ (2016年公開)$(br2)$(l:ghost/devices/ghost_driver)ゴーストドライバー$(/l)装備時に使用すると$(l:ghost/riders/specter#fourze)フォーゼ魂$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:ghost/fourze_ghost_eyecon"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "wizard_ghost_eyecon",
+			"title": "ウィザードゴースト眼魂",
+			"text": "登場作品:$(li)仮面ライダーゴースト 伝説！ライダーの魂！ (2016年公開)$(br2)$(l:ghost/devices/ghost_driver)ゴーストドライバー$(/l)装備時に使用すると$(l:ghost/riders/ghost#wizard)ウィザード魂$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:ghost/wizard_ghost_eyecon"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "gaim_ghost_eyecon",
+			"title": "鎧武ゴースト眼魂",
+			"text": "登場作品:$(li)仮面ライダーゴースト 伝説！ライダーの魂！ (2016年公開)$(br2)$(l:ghost/devices/ghost_driver)ゴーストドライバー$(/l)装備時に使用すると$(l:ghost/riders/ghost#gaim)鎧武魂$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:ghost/gaim_ghost_eyecon"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "drive_ghost_eyecon",
+			"title": "ドライブゴースト眼魂",
+			"text": "登場作品:$(li)仮面ライダーゴースト 伝説！ライダーの魂！ (2016年公開)$(br2)$(l:ghost/devices/ghost_driver)ゴーストドライバー$(/l)装備時に使用すると$(l:ghost/riders/ghost#drive)ドライブ魂$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:ghost/drive_ghost_eyecon"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "ghost_ghost_eyecon",
+			"title": "ゴーストゴースト眼魂",
+			"text": "登場作品:$(li)DX ゴーストゴースト眼魂 (2016年玩具収録)$(br2)$(l:ghost/devices/ghost_driver)ゴーストドライバー$(/l)装備時に使用すると$(l:ghost/riders/ghost#ore)オレ魂$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:ghost/ghost_ghost_eyecon"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "ex_aid_ghost_eyecon",
+			"title": "エグゼイドゴースト眼魂",
+			"text": "登場作品:$(li)仮面ライダー平成ジェネレーションズ Dr.パックマン対エグゼイド&ゴーストwithレジェンドライダー (2016年劇場公開)$(br2)$(l:ghost/devices/ghost_driver)ゴーストドライバー$(/l)装備時に使用すると$(l:ghost/riders/ghost#ex_aid)エグゼイド魂$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:ghost/ex_aid_ghost_eyecon"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "unfinished_fourtyfive_heisei_ghost_eyecon",
+			"title": "未完成の仮面ライダー45ゴースト眼魂",
+			"text": "登場作品:$(li)仮面ライダーゴースト 伝説！ライダーの魂！ (2016年公開)"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:ghost/unfinished_fourtyfive_heisei_ghost_eyecon"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "fourtyfive_heisei_ghost_eyecon",
+			"title": "仮面ライダー45ゴースト眼魂 (平成)",
+			"text": "登場作品:$(li)仮面ライダーゴースト 伝説！ライダーの魂！ (2016年公開)$(br2)$(l:ghost/devices/ghost_driver#ghost_driver)ゴーストドライバー(ゴースト)$(/l)装備時に使用すると$(l:ghost/riders/ghost#heisei)平成魂$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:ghost/fourtyfive_heisei_ghost_eyecon"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "fourtyfive_showa_ghost_eyecon",
+			"title": "仮面ライダー45ゴースト眼魂 (1号)",
+			"text": "登場作品:$(li)仮面ライダーゴースト 伝説！ライダーの魂！ (2016年公開)$(br2)$(l:ghost/devices/ghost_driver#ghost_driver)ゴーストドライバー(ゴースト)$(/l)装備時に使用すると$(l:ghost/riders/ghost#ichigo)1号魂$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:fourtyfive_showa_ghost_eyecon",
+			"title": " ",
+			"text": "サバイバルでの入手は現時点で不可能です。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "tousan_ghost_eyecon",
+			"title": "トウサンゴースト眼魂",
+			"text": "登場作品:$(li)仮面ライダー×仮面ライダー ゴースト&ドライブ 超MOVIE大戦ジェネシス (2015年劇場公開)$(br2)$(l:ghost/devices/ghost_driver#ghost_driver)ゴーストドライバー(ゴースト)$(/l)装備時に使用すると$(l:ghost/riders/ghost#toucon_boost)闘魂ブースト魂$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:tousan_ghost_eyecon",
+			"title": " ",
+			"text": "ドロップするアイテム:$(li)$(l:ghost/items/blank_ghost_eyecon)ブランクゴースト眼魂$(/l) (15の英雄眼魂を所持している状態でのみドロップ)"
+		}
+	]
+}

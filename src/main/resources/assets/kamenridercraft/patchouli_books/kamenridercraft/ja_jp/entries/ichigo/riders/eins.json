@@ -1,0 +1,21 @@
+{
+	"name": "仮面ライダーアインズ",
+	"icon": "kamenridercraft:cyborg_super_energy_converter_core",
+	"category": "kamenridercraft:ichigo/riders",
+	"sortnum": 11,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:cyborg_super_energy_converter\",Count:1b},{id:\"kamenridercraft:ichigolegs\",Count:1b},{id:\"kamenridercraft:ichigotroso\",Count:1b},{id:\"kamenridercraft:ichigohead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": " ",
+			"text": ""
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーアインズ",
+			"text": "登場作品:$(li)仮面ライダーアインズ withガールズリミックス (2025年配信開始)$(br2)$(l:ichigo/devices/cyborg_super_energy_converter)ウィルベルウィンド$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 II$(li)跳躍力上昇 III$(li)攻撃力上昇"
+		}
+	]
+}

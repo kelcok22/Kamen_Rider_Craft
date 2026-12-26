@@ -1,0 +1,36 @@
+{
+	"name": "仮面ライダーリガド",
+	"icon": "kamenridercraft:zillion_driver",
+	"category": "kamenridercraft:geats/riders",
+	"sortnum": 38,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"anchor": "regad",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:zillion_driver\",components:{custom_data:{slot_tex1:\"kamenridercraft:sirius_card\"}},Count:1b},{id:\"kamenridercraft:geatslegs\",Count:1b},{id:\"kamenridercraft:geatstroso\",Count:1b},{id:\"kamenridercraft:geatshead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": " ",
+			"text": "$(l:geats/items/sirius_cards#sirius_card)シリウスカード$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーリガド",
+			"text": "登場作品:$(li)仮面ライダーギーツ (2022年TV放送)$(br2)$(l:geats/devices/zillion_driver#zillion_driver)ジリオンドライバー(リガド)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)レーダー IV$(li)移動速度上昇 III$(li)耐性 III$(li)暗視$(li)採掘速度上昇 IV$(li)攻撃力上昇 V"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "regad_omega",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:zillion_driver\",components:{custom_data:{slot_tex1:\"kamenridercraft:sirius_card_omega\"}},Count:1b},{id:\"kamenridercraft:geatslegs\",Count:1b},{id:\"kamenridercraft:geatstroso\",Count:1b},{id:\"kamenridercraft:geatshead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": " ",
+			"text": "$(l:geats/items/sirius_cards#sirius_card)シリウスカード$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーリガドΩ",
+			"text": "登場作品:$(li)仮面ライダーギーツ (2022年TV放送)$(br2)$(l:geats/devices/zillion_driver#zillion_driver)ジリオンドライバー(リガド)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 IV$(li)耐性 III$(li)暗視$(li)採掘速度上昇 IV$(li)跳躍力上昇 III$(li)攻撃力上昇 IV"
+		}
+	]
+}

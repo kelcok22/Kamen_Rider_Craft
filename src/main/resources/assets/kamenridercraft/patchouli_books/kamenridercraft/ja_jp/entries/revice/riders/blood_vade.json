@@ -1,0 +1,21 @@
+{
+	"name": "仮面ライダーブラッドベイド",
+	"icon": "kamenridercraft:vade_belt",
+	"category": "kamenridercraft:revice/riders",
+	"sortnum": 14,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:vade_belt\",Count:1b},{id:\"kamenridercraft:revice_legs\",Count:1b},{id:\"kamenridercraft:revice_troso\",Count:1b},{id:\"kamenridercraft:revice_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": " ",
+			"text": ""
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーブラッドベイド",
+			"text": "登場作品:$(li)仮面ライダーリバイス ファイナルステージ＆番組キャストトークショー (2022年上演)$(br2)$(l:revice/devices/vade_belt)ブラッドベイドベルト$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 V$(li)耐性 III$(li)跳躍力上昇 VI$(li)攻撃力上昇 IV"
+		}
+	]
+}

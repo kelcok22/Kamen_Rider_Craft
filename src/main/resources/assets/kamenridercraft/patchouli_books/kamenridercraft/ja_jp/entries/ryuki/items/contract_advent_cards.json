@@ -1,0 +1,214 @@
+{
+	"name": "アドベントカード(ミラーモンスター)",
+	"icon": "kamenridercraft:dragreder_advent",
+	"category": "kamenridercraft:ryuki/items",
+	"sortnum": 1,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"anchor": "dragreder_advent",
+			"text": "登場作品:$(li)仮面ライダー龍騎 (2002年TV放送)$(br2)$(l:ryuki/arsenal/advent_decks#advent_deck_ryuki)カードデッキ(龍騎)$(/l)の作成に使用されます。$(br2)$(l:ryuki/devices/v_buckle#v_buckle_ryuki)Vバックル(龍騎)$(/l)装備時に使用すると$(l:ryuki/riders/ryuki#ryuki)基本フォーム$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:dragreder_advent",
+			"text": "ドロップするmob$(li)$(l:ryuki/mobs/mirror_rider#ryuki)仮面ライダー龍騎$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "darkwing_advent",
+			"title": "アドベント(ナイト)",
+			"text": "登場作品:$(li)仮面ライダー龍騎 (2002年TV放送)$(br2)$(l:ryuki/arsenal/advent_decks#advent_deck_knight)カードデッキ(ナイト)$(/l)の作成に使用されます。$(br2)$(l:ryuki/devices/v_buckle#v_buckle_knight)Vバックル(ナイト)$(/l)装備時に使用すると$(l:ryuki/riders/knight#knight)基本フォーム$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:darkwing_advent",
+			"title": " ",
+			"text": "ドロップするmob$(li)$(l:ryuki/mobs/mirror_rider#knight)仮面ライダーナイト$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "volcancer_advent",
+			"title": "アドベント(シザース)",
+			"text": "登場作品:$(li)仮面ライダー龍騎 (2002年TV放送)$(br2)$(l:ryuki/arsenal/advent_decks#advent_deck_scissors)カードデッキ(シザース)$(/l)の作成に使用されます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:volcancer_advent",
+			"title": " ",
+			"text": "ドロップするmob$(li)$(l:ryuki/mobs/mirror_rider#scissors)仮面ライダーシザース$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "magnugiga_advent",
+			"title": "アドベント(ゾルダ)",
+			"text": "登場作品:$(li)仮面ライダー龍騎 (2002年TV放送)$(br2)$(l:ryuki/arsenal/advent_decks#advent_deck_zolda)カードデッキ(ゾルダ)$(/l)の作成に使用されます。$(br2)$(l:ryuki/devices/v_buckle#v_buckle_zolda)Vバックル(ゾルダ)$(/l)装備時に使用すると$(l:ryuki/riders/zolda#zolda)基本フォーム$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:magnugiga_advent",
+			"title": " ",
+			"text": "ドロップするmob$(li)$(l:ryuki/mobs/mirror_rider#zolda)仮面ライダーゾルダ$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "evildiver_advent",
+			"title": "アドベント(ライア)",
+			"text": "登場作品:$(li)仮面ライダー龍騎 (2002年TV放送)$(br2)$(l:ryuki/arsenal/advent_decks#advent_deck_raia)カードデッキ(ライア)$(/l)の作成に使用されます。$(br2)$(l:ryuki/devices/v_buckle#v_buckle_raia)Vバックル(ライア)$(/l)装備時に使用すると$(l:ryuki/riders/raia#raia)基本フォーム$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:evildiver_advent",
+			"title": " ",
+			"text": "ドロップするmob$(li)$(l:ryuki/mobs/mirror_rider#raia)仮面ライダーライア$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "metalgelas_advent",
+			"title": "アドベント(ガイ)",
+			"text": "登場作品:$(li)仮面ライダー龍騎 (2002年TV放送)$(br2)$(l:ryuki/arsenal/advent_decks#advent_deck_gai)カードデッキ(ガイ)$(/l)の作成に使用されます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:metalgelas_advent",
+			"title": " ",
+			"text": "ドロップするmob$(li)$(l:ryuki/mobs/mirror_rider#gai)仮面ライダーガイ$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "venosnaker_advent",
+			"title": "アドベント(王蛇)",
+			"text": "登場作品:$(li)仮面ライダー龍騎 (2002年TV放送)$(br2)$(l:ryuki/arsenal/advent_decks#advent_deck_ouja)カードデッキ(王蛇)$(/l)の作成に使用されます。$(br2)$(l:ryuki/devices/v_buckle#v_buckle_ouja)Vバックル(王蛇)$(/l)装備時に使用すると$(l:ryuki/riders/ouja#ouja)基本フォーム$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:venosnaker_advent",
+			"title": " ",
+			"text": "ドロップするmob$(li)$(l:ryuki/mobs/mirror_rider#ouja)仮面ライダー王蛇$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "goldphoenix_advent",
+			"title": "アドベント(オーディン)",
+			"text": "登場作品:$(li)仮面ライダー龍騎 (2002年TV放送)$(br2)$(l:ryuki/arsenal/advent_decks#advent_deck_odin)カードデッキ(オーディン)$(/l)の作成に使用されます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:goldphoenix_advent",
+			"title": " ",
+			"text": "ドロップするmob$(li)$(l:ryuki/mobs/odin)仮面ライダーオーディン$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "destwilder_advent",
+			"title": "アドベント(タイガ)",
+			"text": "登場作品:$(li)仮面ライダー龍騎 (2002年TV放送)$(br2)$(l:ryuki/arsenal/advent_decks#advent_deck_tiger)カードデッキ(タイガ)$(/l)の作成に使用されます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:destwilder_advent",
+			"title": " ",
+			"text": "ドロップするmob$(li)$(l:ryuki/mobs/mirror_rider#tiger)仮面ライダータイガ$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "gigazelle_advent",
+			"title": "アドベント(インペラー)",
+			"text": "登場作品:$(li)仮面ライダー龍騎 (2002年TV放送)$(br2)$(l:ryuki/arsenal/advent_decks#advent_deck_imperer)カードデッキ(インペラー)$(/l)の作成に使用されます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:gigazelle_advent",
+			"title": " ",
+			"text": "ドロップするmob$(li)$(l:ryuki/mobs/mirror_rider#imperer)仮面ライダーインペラー$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "blancwing_advent",
+			"title": "アドベント(ファム)",
+			"text": "登場作品:$(li)劇場版 仮面ライダー龍騎 EPISODE FINAL (2002年劇場公開)$(br2)$(l:ryuki/arsenal/advent_decks#advent_deck_femme)カードデッキ(ファム)$(/l)の作成に使用されます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:blancwing_advent",
+			"title": " ",
+			"text": "ドロップするmob$(li)$(l:ryuki/mobs/mirror_rider#femme)仮面ライダーファム$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "dragblacker_advent",
+			"title": "アドベント(リュウガ)",
+			"text": "登場作品:$(li)劇場版 仮面ライダー龍騎 EPISODE FINAL (2002年劇場公開)$(br2)$(l:ryuki/arsenal/advent_decks#advent_deck_ryuga)カードデッキ(リュウガ)$(/l)$(br2)$(l:ryuki/devices/v_buckle#v_buckle_ryuga)Vバックル(リュウガ)$(/l)装備時に使用すると$(l:ryuki/riders/ryuga#ryuga)基本フォーム$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:dragblacker_advent",
+			"title": " ",
+			"text": "ドロップするmob$(li)$(l:ryuki/mobs/mirror_rider#ryuga)仮面ライダーリュウガ$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "biogreeza_advent",
+			"title": "アドベント(ベルデ)",
+			"text": "登場作品:$(li)仮面ライダー龍騎スペシャル 13RIDERS (2002年TV放送)$(br2)$(l:ryuki/arsenal/advent_decks#advent_deck_verde)カードデッキ(ベルデ)$(/l)の作成に使用されます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:biogreeza_advent",
+			"title": " ",
+			"text": "ドロップするmob$(li)$(l:ryuki/mobs/mirror_rider#verde)仮面ライダーベルデ$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "abysslasher_advent",
+			"title": "アドベント(アビス)",
+			"text": "登場作品:$(li)仮面ライダーディケイド (2009年TV放送)$(br2)$(l:ryuki/arsenal/advent_decks#advent_deck_abyss)カードデッキ(アビス)$(/l)の作成に使用されます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:abysslasher_advent",
+			"title": " ",
+			"text": "ドロップするmob$(li)$(l:ryuki/mobs/mirror_rider#abyss)仮面ライダーアビス$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "psycorogue_advent",
+			"title": "アドベント(オルタナティブ)",
+			"text": "登場作品:$(li)仮面ライダー龍騎 (2002年TV放送)$(br2)$(l:ryuki/arsenal/advent_decks#advent_deck_alternative)カードデッキ(オルタナティブ)$(/l)の作成に使用されます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:psycorogue_advent",
+			"title": " ",
+			"text": "ドロップするmob$(li)$(l:ryuki/mobs/mirror_rider#alternative)オルタナティブ$(/l)$(li)$(l:ryuki/mobs/mirror_rider#alternative_zero)オルタナティブゼロ$(/l)"
+		},
+      {
+        "type": "patchouli:text",
+        "anchor": "guldthunder_advent",
+        "title": "アドベント(ブレイド)",
+        "text": "登場作品:$(li)ICON（イコン）篠原保画集 (2006年刊行)$(br2)$(l:ryuki/arsenal/advent_decks#advent_deck_blade)カードデッキ(ブレイド)$(/l)の作成に使用されます。"
+      },
+      {
+        "type": "patchouli:spotlight",
+        "link_recipe": true,
+        "item": "kamenridercraft:guldthunder_advent",
+        "title": " ",
+        "text": "ドロップするmob$(li)$(l:ryuki/mobs/mirror_rider#blade)仮面ライダーブレイド$(/l)"
+      }
+    ]
+}

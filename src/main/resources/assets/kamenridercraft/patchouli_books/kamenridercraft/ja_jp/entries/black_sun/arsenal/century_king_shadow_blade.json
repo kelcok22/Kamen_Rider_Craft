@@ -1,0 +1,16 @@
+{
+	"name": "世紀王シャドーブレード",
+	"icon": "kamenridercraft:century_king_shadow_blade",
+	"category": "kamenridercraft:black_sun/arsenal",
+	"sortnum": 1,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダーBLACK SUN (2022年配信開始)$(br2)$(l:black_sun/riders/shadowmoon)仮面ライダーSHADOWMOON$(/l)の使用する武器として登場しました。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:black_sun/century_king_shadow_blade"
+		}
+	]
+}

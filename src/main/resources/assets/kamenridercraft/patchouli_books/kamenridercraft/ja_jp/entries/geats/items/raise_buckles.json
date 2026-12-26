@@ -1,0 +1,879 @@
+{
+	"name": "レイズバックル",
+	"icon": "kamenridercraft:magnum_raise_buckle",
+	"category": "kamenridercraft:geats/items",
+	"sortnum": 5,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"anchor": "magnum_raise_buckle",
+			"text": "登場作品:$(li)仮面ライダーギーツ (2022年TV放送)$(br2)$(l:geats/devices/desire_driver)デザイアドライバー$(/l)装備時に使用すると$(l:geats/riders/geats#magnum)マグナムフォーム$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:magnum_raise_buckle",
+			"text": "$(l:geats/items/hatena_mission_box)ハテナミッションボックス002$(/l)を開封することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "boost_raise_buckle",
+			"title": "ブーストバックル",
+			"text": "登場作品:$(li)仮面ライダーギーツ (2022年TV放送)$(br2)$(l:geats/devices/desire_driver)デザイアドライバー$(/l)装備時に使用すると$(l:geats/riders/geats#magnumboost)ブーストフォーム$(/l)に変身できます。$(br2)ブロックに対して使用すると$(l:geats/arsenal/boostriker)ブーストライカー$(/l)を召喚できます。 (デザイアドライバーを装備している場合はスニークしながら使用することで召喚可能。)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:boost_raise_buckle",
+			"title": " ",
+			"text": "$(l:geats/items/hatena_mission_box)ハテナミッションボックス002$(/l)を開封することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "zombie_raise_buckle",
+			"title": "ゾンビバックル",
+			"text": "登場作品:$(li)仮面ライダーギーツ (2022年TV放送)$(br2)$(l:geats/devices/desire_driver)デザイアドライバー$(/l)装備時に使用すると$(l:geats/riders/buffa#zombie)ゾンビフォーム$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:zombie_raise_buckle",
+			"title": " ",
+			"text": "$(l:geats/items/hatena_mission_box)ハテナミッションボックス002$(/l)を開封することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "ninja_raise_buckle",
+			"title": "ニンジャバックル",
+			"text": "登場作品:$(li)仮面ライダーギーツ (2022年TV放送)$(br2)$(l:geats/devices/desire_driver)デザイアドライバー$(/l)装備時に使用すると$(l:geats/riders/tycoon#ninja)ニンジャフォーム$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:ninja_raise_buckle",
+			"title": " ",
+			"text": "$(l:geats/items/hatena_mission_box)ハテナミッションボックス002$(/l)を開封することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "monster_raise_buckle",
+			"title": "モンスターバックル",
+			"text": "登場作品:$(li)仮面ライダーギーツ (2022年TV放送)$(br2)$(l:geats/devices/desire_driver)デザイアドライバー$(/l)装備時に使用すると$(l:geats/riders/punkjack#monster)モンスターフォーム$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:monster_raise_buckle",
+			"title": " ",
+			"text": "$(l:geats/items/hatena_mission_box)ハテナミッションボックス002$(/l)を開封することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "beat_raise_buckle",
+			"title": "ビートバックル",
+			"text": "登場作品:$(li)仮面ライダーギーツ (2022年TV放送)$(br2)$(l:geats/devices/desire_driver)デザイアドライバー$(/l)装備時に使用すると$(l:geats/riders/na_go#beat)ビートフォーム$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:beat_raise_buckle",
+			"title": " ",
+			"text": "$(l:geats/items/hatena_mission_box)ハテナミッションボックス002$(/l)を開封することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "powered_builder_raise_buckle",
+			"title": "パワードビルダーバックル",
+			"text": "登場作品:$(li)仮面ライダーギーツ×リバイス MOVIEバトルロワイヤル (2022年劇場公開)$(br2)$(l:geats/devices/desire_driver)デザイアドライバー$(/l)装備時に使用すると$(l:geats/riders/seeker#powered_builder)パワードビルダーフォーム$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:powered_builder_raise_buckle",
+			"title": " ",
+			"text": "$(l:geats/items/gigant_mission_box)サポートミッションボックス タイプギーツ$(/l)を開封することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "fantasy_raise_buckle",
+			"title": "ファンタシーバックル",
+			"text": "登場作品:$(li)仮面ライダーギーツ (2022年TV放送)$(br2)$(l:geats/devices/desire_driver)デザイアドライバー$(/l)装備時に使用すると$(l:geats/riders/na_go#fantasy)ファンタシーフォーム$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:geats/fantasy_raise_buckle"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "shark_raise_buckle",
+			"title": "シャークバックル",
+			"text": "登場作品:$(li)テレビマガジン (2023年3月号掲載)$(br2)$(l:geats/devices/desire_driver)デザイアドライバー$(/l)装備時に使用すると$(l:geats/riders/geats#shark)シャークフォーム$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:shark_raise_buckle",
+			"title": " ",
+			"text": "$(l:misc/items/gashapon_capsules)ガシャポンカプセル$(/l)を開封することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "fever_slot_raise_buckle",
+			"title": "フィーバースロットバックル",
+			"text": "登場作品:$(li)仮面ライダーギーツ (2022年TV放送)$(br2)$(l:geats/devices/desire_driver)デザイアドライバー$(/l)装備時に使用すると$(l:geats/riders/geats#fever_magnum)フィーバーフォーム$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:fever_slot_raise_buckle",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:geats/mobs/jyamatorider)ジャマトライダー$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "command_twin_buckle_jet",
+			"title": "コマンドジェットバックル",
+			"text": "登場作品:$(li)仮面ライダーギーツ (2022年TV放送)$(br2)$(l:geats/devices/desire_driver#desire_driver_geats)デザイアドライバー(ギーツ)$(/l)装備時に使用すると$(l:geats/riders/geats#raising)レイジングフォーム$(/l)または$(l:geats/riders/geats#command_jet)コマンドフォーム$(/l)に変身できます。$(br2)$(l:geats/devices/desire_driver#desire_driver_tycoon)デザイアドライバー(タイクーン)$(/l)装備時に使用すると$(l:geats/riders/tycoon#raising)レイジングフォーム$(/l)または$(l:geats/riders/tycoon#command_jet)コマンドフォーム$(/l)に変身できます。$(br2)$(l:geats/devices/desire_driver#desire_driver_buffa)デザイアドライバー(バッファ)$(/l)装備時に使用すると$(l:geats/riders/buffa#raisingjyamato)レイジングフォーム$(/l)または$(l:geats/riders/buffa#command)コマンドフォーム$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:command_twin_buckle_jet",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:geats/mobs/gmrider)GMライダー$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "command_twin_buckle_cannon",
+			"title": "コマンドキャノンバックル",
+			"text": "登場作品:$(li)仮面ライダーギーツ (2022年TV放送)$(br2)$(l:geats/devices/desire_driver#desire_driver_geats)デザイアドライバー(ギーツ)$(/l)装備時に使用すると$(l:geats/riders/geats#raising)レイジングフォーム$(/l)または$(l:geats/riders/geats#command_cannon)コマンドフォーム$(/l)に変身できます。$(br2)$(l:geats/devices/desire_driver#desire_driver_tycoon)デザイアドライバー(タイクーン)$(/l)装備時に使用すると$(l:geats/riders/tycoon#raising)レイジングフォーム$(/l)または$(l:geats/riders/tycoon#command_cannon)コマンドフォーム$(/l)に変身できます。$(br2)$(l:geats/devices/desire_driver#desire_driver_buffa)デザイアドライバー(バッファ)$(/l)装備時に使用すると$(l:geats/riders/buffa#raisingjyamato)Raising$(/l)または$(l:geats/riders/buffa#command)コマンドフォーム$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:command_twin_buckle_cannon",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:geats/mobs/gmrider)GMライダー$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "boost_mkii_raise_buckle",
+			"title": "ブーストマークIIバックル",
+			"text": "登場作品:$(li)仮面ライダーギーツ (2022年TV放送)$(br2)$(l:geats/devices/desire_driver#desire_driver_geats)デザイアドライバー(ギーツ)$(/l)装備時に使用すると$(l:geats/riders/geats#boost_mkii)ブーストフォームマークII$(/l)に変身できます。$(br2)$(l:geats/devices/desire_driver#desire_driver_tycoon)デザイアドライバー(タイクーン)$(/l)装備時に使用すると$(l:geats/riders/tycoon#boost_mkii)ブーストフォームマークII$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:geats/boost_mkii_raise_buckle"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "boost_mkiii_raise_buckle",
+			"title": "ブーストマークIIIバックル",
+			"text": "登場作品:$(li)仮面ライダーギーツ (2022年TV放送)$(br2)$(l:geats/devices/desire_driver#desire_driver_geats)デザイアドライバー(ギーツ)$(/l)装備時に使用すると$(l:geats/riders/geats#boost_mkiii)ブーストフォームマークIII$(/l)または$(l:geats/riders/geats#geatsix)ギーツIX$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:geats/boost_mkiii_raise_buckle"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "oneness_raise_buckle",
+			"title": "ワンネスバックル",
+			"text": "登場作品:$(li)映画 仮面ライダーギーツ 4人のエースと黒狐 (2023年劇場公開)$(br2)$(l:geats/devices/desire_driver#desire_driver_geats)デザイアドライバー(ギーツ)$(/l)装備時に使用すると$(l:geats/riders/geats#oneness)ワンネス$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:geats/oneness_raise_buckle"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "x_geats_raise_buckle",
+			"title": "Xギーツバックル",
+			"text": "登場作品:$(li)映画 仮面ライダーギーツ 4人のエースと黒狐 (2023年劇場公開)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:x_geats_raise_buckle",
+			"title": " ",
+			"text": "サバイバルでの入手は現時点で不可能です。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "dooms_geats_raise_buckle",
+			"title": "ドゥームズギーツバックル",
+			"text": "登場作品:$(li)仮面ライダーギーツ ジャマト・アウェイキング (2024年Vシネマ発売)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:dooms_geats_raise_buckle",
+			"title": " ",
+			"text": "サバイバルでの入手は現時点で不可能です。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "bujin_sword_raise_buckle",
+			"title": "ブジンソードバックル",
+			"text": "登場作品:$(li)仮面ライダーギーツ (2022年TV放送)$(br2)$(l:geats/devices/desire_driver#desire_driver_tycoon)デザイアドライバー(タイクーン)$(/l)装備時に使用すると$(l:geats/riders/tycoon#bujin_sword)ブジンソード$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:geats/bujin_sword_raise_buckle"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "plosion_rage_raise_buckle",
+			"title": "プローションレイジバックル",
+			"text": "登場作品:$(li)仮面ライダーギーツ ジャマト・アウェイキング (2024年Vシネマ発売)$(br2)$(l:geats/devices/desire_driver#desire_driver_buffa)デザイアドライバー(バッファ)$(/l)装備時に使用すると$(l:geats/riders/buffa#plosion_rage)プローションレイジ$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:plosion_rage_raise_buckle",
+			"title": " ",
+			"text": "サバイバルでの入手は現時点で不可能です。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "jyamato_buckle",
+			"title": "ジャマトバックル",
+			"text": "登場作品:$(li)仮面ライダーギーツ (2022年TV放送)$(br2)$(l:geats/devices/desire_driver#desire_driver_jyamato)デザイアドライバー(ジャマトライダー)$(/l)装備時に使用すると$(l:geats/riders/jyamato_rider)ジャマトフォーム$(/l)に変身できます。$(br2)$(l:geats/devices/desire_driver#desire_driver_buffa)デザイアドライバー(バッファ)$(/l)装備時に使用すると$(l:geats/riders/buffa#jyamato)ジャマトフォーム$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:jyamato_buckle",
+			"title": " ",
+			"text": "$(l:geats/structures/jamar_garden)ジャマーガーデン$(/l)内部にて入手可能。$(br2)ドロップするmob:$(li)$(l:geats/mobs/jyamatorider)ジャマトライダー$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "arrow_raise_buckle",
+			"title": "アローバックル",
+			"text": "登場作品:$(li)仮面ライダーギーツ (2022年TV放送)$(br2)$(l:geats/devices/desire_driver)デザイアドライバー$(/l)装備時に使用すると$(l:geats/riders/geats#arrow)アームドアローフォーム$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:arrow_raise_buckle",
+			"title": " ",
+			"text": "$(l:geats/items/hatena_mission_box)ハテナミッションボックス002$(/l)を開封することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "water_raise_buckle",
+			"title": "ウォーターバックル",
+			"text": "登場作品:$(li)仮面ライダーギーツ (2022年TV放送)$(br2)$(l:geats/devices/desire_driver)デザイアドライバー$(/l)装備時に使用すると$(l:geats/riders/geats#water)アームドウォーターフォーム$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:water_raise_buckle",
+			"title": " ",
+			"text": "$(l:geats/items/hatena_mission_box)ハテナミッションボックス002$(/l)を開封することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "hammer_raise_buckle",
+			"title": "ハンマーバックル",
+			"text": "登場作品:$(li)仮面ライダーギーツ (2022年TV放送)$(br2)$(l:geats/devices/desire_driver)デザイアドライバー$(/l)装備時に使用すると$(l:geats/riders/geats#hammer)アームドハンマーフォーム$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:hammer_raise_buckle",
+			"title": " ",
+			"text": "$(l:geats/items/hatena_mission_box)ハテナミッションボックス002$(/l)を開封することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "shield_raise_buckle",
+			"title": "シールドバックル",
+			"text": "登場作品:$(li)仮面ライダーギーツ (2022年TV放送)$(br2)$(l:geats/devices/desire_driver)デザイアドライバー$(/l)装備時に使用すると$(l:geats/riders/geats#shield)アームドシールドフォーム$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:shield_raise_buckle",
+			"title": " ",
+			"text": "$(l:geats/items/hatena_mission_box)ハテナミッションボックス002$(/l)を開封することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "chain_array_raise_buckle",
+			"title": "チェーンアレイバックル",
+			"text": "登場作品:$(li)仮面ライダーギーツ (2022年TV放送)$(br2)$(l:geats/devices/desire_driver)デザイアドライバー$(/l)装備時に使用すると$(l:geats/riders/tycoon#chain_array)アームドチェーンアレイフォーム$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:chain_array_raise_buckle",
+			"title": " ",
+			"text": "$(l:geats/items/hatena_mission_box)ハテナミッションボックス002$(/l)を開封することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "claw_raise_buckle",
+			"title": "クローバックル",
+			"text": "登場作品:$(li)仮面ライダーギーツ (2022年TV放送)$(br2)$(l:geats/devices/desire_driver)デザイアドライバー$(/l)装備時に使用すると$(l:geats/riders/geats#claw)アームドクローフォーム$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:claw_raise_buckle",
+			"title": " ",
+			"text": "$(l:geats/items/hatena_mission_box)ハテナミッションボックス002$(/l)を開封することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "drill_raise_buckle",
+			"title": "ドリルバックル",
+			"text": "登場作品:$(li)仮面ライダーギーツ (2022年TV放送)$(br2)$(l:geats/devices/desire_driver)デザイアドライバー$(/l)装備時に使用すると$(l:geats/riders/geats#drill)アームドドリルフォーム$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:drill_raise_buckle",
+			"title": " ",
+			"text": "$(l:geats/items/hatena_mission_box)ハテナミッションボックス002$(/l)を開封することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "propeller_raise_buckle",
+			"title": "プロペラバックル",
+			"text": "登場作品:$(li)仮面ライダーギーツ (2022年TV放送)$(br2)$(l:geats/devices/desire_driver)デザイアドライバー$(/l)装備時に使用すると$(l:geats/riders/geats#propeller)アームドプロペラフォーム$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:propeller_raise_buckle",
+			"title": " ",
+			"text": "$(l:geats/items/hatena_mission_box)ハテナミッションボックス002$(/l)を開封することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "gigant_container_buckle",
+			"title": "ギガントコンテナバックル",
+			"text": "登場作品:$(li)仮面ライダーギーツ×リバイス MOVIEバトルロワイヤル (2022年劇場公開)$(br2)$(l:geats/devices/desire_driver)デザイアドライバー$(/l)装備時に使用すると$(l:geats/riders/seeker#powered_builder)パワードビルダーフォーム(ギガントコンテナ)$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:geats/gigant_container_buckle"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "gigant_sword_buckle",
+			"title": "ギガントソードバックル",
+			"text": "登場作品:$(li)仮面ライダーギーツ×リバイス MOVIEバトルロワイヤル (2022年劇場公開)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:gigant_sword_buckle",
+			"title": " ",
+			"text": "$(l:geats/items/gigant_mission_box)サポートミッションボックス タイプギーツ$(/l)を開封することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "gigant_hammer_buckle",
+			"title": "ギガントハンマーバックル",
+			"text": "登場作品:$(li)仮面ライダーギーツ×リバイス MOVIEバトルロワイヤル (2022年劇場公開)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:gigant_hammer_buckle",
+			"title": " ",
+			"text": "$(l:geats/items/gigant_mission_box)サポートミッションボックス タイプギーツ$(/l)を開封することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "gigant_blaster_buckle",
+			"title": "ギガントブラスターバックル",
+			"text": "登場作品:$(li)仮面ライダーギーツ×リバイス MOVIEバトルロワイヤル (2022年劇場公開)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:gigant_blaster_buckle",
+			"title": " ",
+			"text": "$(l:geats/items/gigant_mission_box)サポートミッションボックス タイプギーツ$(/l)を開封することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "magnum_shooter_40x_raise_buckle",
+			"title": "マグナムシューター40Xバックル",
+			"text": "登場作品:$(li)仮面ライダーギーツ (2022年TV放送)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:magnum_shooter_40x_raise_buckle",
+			"title": " ",
+			"text": "$(l:geats/items/gigant_mission_box)サポートミッションボックス タイプギーツ$(/l)を開封することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "ninja_dueler_raise_buckle",
+			"title": "ニンジャデュアラーバックル",
+			"text": "登場作品:$(li)サポートミッションボックス タイプギーツ＆DXウエポンレイズバックルセット (2022年玩具収録)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:ninja_dueler_raise_buckle",
+			"title": " ",
+			"text": "$(l:geats/items/gigant_mission_box)サポートミッションボックス タイプギーツ$(/l)を開封することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "zombie_breaker_raise_buckle",
+			"title": "ゾンビブレイカーバックル",
+			"text": "登場作品:$(li)サポートミッションボックス タイプギーツ＆DXウエポンレイズバックルセット (2022年玩具収録)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:zombie_breaker_raise_buckle",
+			"title": " ",
+			"text": "$(l:geats/items/gigant_mission_box)サポートミッションボックス タイプギーツ$(/l)を開封することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "beat_axe_raise_buckle",
+			"title": "ビートアックスバックル",
+			"text": "登場作品:$(li)SGレイズバックル 05 (2022年玩具収録)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:beat_axe_raise_buckle",
+			"title": " ",
+			"text": "$(l:geats/items/gigant_mission_box)サポートミッションボックス タイプギーツ$(/l)を開封することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "christmas_buckle",
+			"title": "クリスマスバックル",
+			"text": "登場作品:$(li)キャラデコクリスマス 仮面ライダーギーツ (2022年発売)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:christmas_buckle",
+			"title": " ",
+			"text": "$(l:misc/items/gift)プレゼント$(/l)を開封することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "silver_arrow_raise_buckle",
+			"title": "アローバックル(シルバーメッキver)",
+			"text": "登場作品:$(li)DXアローレイズバックル (シルバーメッキVer.) (2022年玩具収録)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:silver_arrow_raise_buckle",
+			"title": " ",
+			"text": "$(l:geats/items/hatena_mission_box)ハテナミッションボックス002$(/l)を開封することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "golden_hammer_raise_buckle",
+			"title": "ハンマーバックル(ゴールドメッキver)",
+			"text": "登場作品:$(li)DXハンマーレイズバックル (ゴールドメッキVer.) (2022年玩具収録)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:golden_hammer_raise_buckle",
+			"title": " ",
+			"text": "$(l:geats/items/hatena_mission_box)ハテナミッションボックス002$(/l)を開封することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "clear_arrow_raise_buckle",
+			"title": "アローバックル(クリアカラーver)",
+			"text": "登場作品:$(li)DXアローレイズバックル (クリアカラーver.) (2022年玩具収録)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:clear_arrow_raise_buckle",
+			"title": " ",
+			"text": "$(l:misc/items/gashapon_capsules#halloween_gashapon_capsule)ハロウィーンガシャポンカプセル$(/l)を開封することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "beat_raise_buckle_theme",
+			"title": "ビートバックル(主題歌ver)",
+			"text": "登場作品:$(li)DXビートレイズバックル (主題歌Ver.) (2022年玩具収録)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:beat_raise_buckle_theme",
+			"title": " ",
+			"text": "$(l:geats/items/hatena_mission_box)ハテナミッションボックス002$(/l)を開封することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "shinobi_raise_buckle",
+			"title": "シノビバックル",
+			"text": "登場作品:$(li)ギーツエクストラ 仮面ライダータイクーン meets 仮面ライダーシノビ (2023年配信開始)$(br2)$(l:geats/devices/desire_driver#desire_driver_tycoon)デザイアドライバー(タイクーン)$(/l)装備時に使用すると$(l:geats/riders/tycoon#shinobi)シノビフォーム$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:geats/shinobi_raise_buckle"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "revice_driver_raise_buckle",
+			"title": "リバイスドライバーバックル",
+			"text": "登場作品:$(li)仮面ライダーリバイス (2021年TV放送)$(br2)$(l:geats/devices/desire_driver)デザイアドライバー$(/l)装備時に使用すると$(l:geats/riders/geats#boostrevice)リバイスフォーム$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:geats/revice_driver_raise_buckle"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "two_si_driver_raise_buckle",
+			"title": "ツーサイドライバーバックル",
+			"text": "登場作品:$(li)仮面ライダーギーツ バックル・シミュレーター (2022年公開)$(br2)$(l:geats/devices/desire_driver)デザイアドライバー$(/l)装備時に使用すると$(l:geats/riders/geats#two_sidriver)ライブフォーム$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:geats/two_si_driver_raise_buckle"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "libera_driver_raise_buckle",
+			"title": "リベラドライバーバックル",
+			"text": "登場作品:$(li)仮面ライダーギーツ バックル・シミュレーター (2022年公開)$(br2)$(l:geats/devices/desire_driver)デザイアドライバー$(/l)装備時に使用すると$(l:geats/riders/geats#libera_driver)ジャンヌフォーム$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:geats/libera_driver_raise_buckle"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "demons_driver_raise_buckle",
+			"title": "デモンズドライバーバックル",
+			"text": "登場作品:$(li)GPレイズバックル 1 (2022年玩具収録)$(br2)$(l:geats/devices/desire_driver)デザイアドライバー$(/l)装備時に使用すると$(l:geats/riders/geats#demons_driver)デモンズフォーム$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:geats/demons_driver_raise_buckle"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "seiken_swordriver_raise_buckle",
+			"title": "聖剣ソードライバーバックル",
+			"text": "登場作品:$(li)仮面ライダーギーツ バックル・シミュレーター (2022年公開)$(br2)$(l:geats/devices/desire_driver)デザイアドライバー$(/l)装備時に使用すると$(l:geats/riders/geats#seiken_swordriver)セイバーフォーム$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:geats/seiken_swordriver_raise_buckle"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "zero_one_driver_raise_buckle",
+			"title": "ゼロワンドライバーバックル",
+			"text": "登場作品:$(li)仮面ライダーギーツ バックル・シミュレーター (2022年公開)$(br2)$(l:geats/devices/desire_driver)デザイアドライバー$(/l)装備時に使用すると$(l:geats/riders/geats#zero_one_driver)ゼロワンフォーム$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:geats/zero_one_driver_raise_buckle"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "zikuu_driver_raise_buckle",
+			"title": "ジクウドライバーバックル",
+			"text": "登場作品:$(li)GPレイズバックル 2 (2022年玩具収録)$(br2)$(l:geats/devices/desire_driver)デザイアドライバー$(/l)装備時に使用すると$(l:geats/riders/geats#ziku_driver)ジオウフォーム$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:geats/zikuu_driver_raise_buckle"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "build_driver_raise_buckle",
+			"title": "ビルドドライバーバックル",
+			"text": "登場作品:$(li)DXビルドドライバーレイズバックル (2023年玩具収録)$(br2)$(l:geats/devices/desire_driver)デザイアドライバー$(/l)装備時に使用すると$(l:geats/riders/geats#build_driver)ビルドフォーム$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:geats/build_driver_raise_buckle"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "gamer_driver_raise_buckle",
+			"title": "ゲーマドライバーバックル",
+			"text": "登場作品:$(li)仮面ライダーギーツ バックル・シミュレーター (2022年公開)$(br2)$(l:geats/devices/desire_driver)デザイアドライバー$(/l)装備時に使用すると$(l:geats/riders/geats#gamer_driver)エグゼイドフォーム$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:geats/gamer_driver_raise_buckle"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "ghost_driver_raise_buckle",
+			"title": "ゴーストドライバーバックル",
+			"text": "登場作品:$(li)仮面ライダーギーツ バックル・シミュレーター (2022年公開)$(br2)$(l:geats/devices/desire_driver)デザイアドライバー$(/l)装備時に使用すると$(l:geats/riders/geats#ghost_driver)ゴーストフォーム$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:geats/ghost_driver_raise_buckle"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "drive_driver_raise_buckle",
+			"title": "ドライブドライバーバックル",
+			"text": "登場作品:$(li)仮面ライダーギーツ バックル・シミュレーター (2022年公開)$(br2)$(l:geats/devices/desire_driver)デザイアドライバー$(/l)装備時に使用すると$(l:geats/riders/geats#drive_driver)ドライブフォーム$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:geats/drive_driver_raise_buckle"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "sengoku_driver_raise_buckle",
+			"title": "戦極ドライバーバックル",
+			"text": "登場作品:$(li)GPレイズバックル 3 (2022年玩具収録)$(br2)$(l:geats/devices/desire_driver)デザイアドライバー$(/l)装備時に使用すると$(l:geats/riders/geats#sengoku_driver)鎧武フォーム$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:geats/sengoku_driver_raise_buckle"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "wizardriver_raise_buckle",
+			"title": "ウィザードライバーバックル",
+			"text": "登場作品:$(li)仮面ライダーギーツ バックル・シミュレーター (2022年公開)$(br2)$(l:geats/devices/desire_driver)デザイアドライバー$(/l)装備時に使用すると$(l:geats/riders/geats#wizardriver)ウィザードフォーム$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:geats/wizardriver_raise_buckle"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "fourze_driver_raise_buckle",
+			"title": "フォーゼドライバーバックル",
+			"text": "登場作品:$(li)仮面ライダーギーツ バックル・シミュレーター (2022年公開)$(br2)$(l:geats/devices/desire_driver)デザイアドライバー$(/l)装備時に使用すると$(l:geats/riders/geats#fourze_driver)フォーゼフォーム$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:geats/fourze_driver_raise_buckle"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "ooo_driver_raise_buckle",
+			"title": "オーズドライバーバックル",
+			"text": "登場作品:$(li)仮面ライダーギーツ バックル・シミュレーター (2022年公開)$(br2)$(l:geats/devices/desire_driver)デザイアドライバー$(/l)装備時に使用すると$(l:geats/riders/geats#ooo_driver)オーズフォーム$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:geats/ooo_driver_raise_buckle"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "double_driver_raise_buckle",
+			"title": "ダブルドライバーバックル",
+			"text": "登場作品:$(li)仮面ライダーギーツ バックル・シミュレーター (2022年公開)$(br2)$(l:geats/devices/desire_driver)デザイアドライバー$(/l)装備時に使用すると$(l:geats/riders/geats#doubledriver)Wフォーム$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:geats/double_driver_raise_buckle"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "deca_driver_raise_buckle",
+			"title": "ディケイドライバーバックル",
+			"text": "登場作品:$(li)仮面ライダーギーツ バックル・シミュレーター (2022年公開)$(br2)$(l:geats/devices/desire_driver)デザイアドライバー$(/l)装備時に使用すると$(l:geats/riders/geats#decadriver)ディケイドフォーム$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:geats/deca_driver_raise_buckle"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "kivat_belt_raise_buckle",
+			"title": "キバットベルトバックル",
+			"text": "登場作品:$(li)仮面ライダーギーツ バックル・シミュレーター (2022年公開)$(br2)$(l:geats/devices/desire_driver)デザイアドライバー$(/l)装備時に使用すると$(l:geats/riders/geats#kivat_belt)キバフォーム$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:geats/kivat_belt_raise_buckle"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "den_o_belt_raise_buckle",
+			"title": "デンオウベルトバックル",
+			"text": "登場作品:$(li)DXデンオウベルトレイズバックル (2023年玩具収録)$(br2)$(l:geats/devices/desire_driver)デザイアドライバー$(/l)装備時に使用すると$(l:geats/riders/geats#den_o_belt)電王フォーム$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:geats/den_o_belt_raise_buckle"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "kabuto_zector_raise_buckle",
+			"title": "カブトゼクターバックル",
+			"text": "登場作品:$(li)仮面ライダーギーツ バックル・シミュレーター (2022年公開)$(br2)$(l:geats/devices/desire_driver)デザイアドライバー$(/l)装備時に使用すると$(l:geats/riders/geats#kabuto_zecter)カブトフォーム$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:geats/kabuto_zector_raise_buckle"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "ongekiko_kaentsuzumi_raise_buckle",
+			"title": "音撃鼓・火炎鼓バックル",
+			"text": "登場作品:$(li)仮面ライダーギーツ バックル・シミュレーター (2022年公開)$(br2)$(l:geats/devices/desire_driver)デザイアドライバー$(/l)装備時に使用すると$(l:geats/riders/geats#ongekiko_kaentsuzumi)響鬼フォーム$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:geats/ongekiko_kaentsuzumi_raise_buckle"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "blay_buckle_raise_buckle",
+			"title": "ブレイバックルバックル",
+			"text": "登場作品:$(li)仮面ライダーギーツ バックル・シミュレーター (2022年公開)$(br2)$(l:geats/devices/desire_driver)デザイアドライバー$(/l)装備時に使用すると$(l:geats/riders/geats#blay_buckle)ブレイドフォーム$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:geats/blay_buckle_raise_buckle"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "faiz_driver_raise_buckle",
+			"title": "ファイズドライバーバックル",
+			"text": "登場作品:$(li)仮面ライダーギーツ バックル・シミュレーター (2022年公開)$(br2)$(l:geats/devices/desire_driver)デザイアドライバー$(/l)装備時に使用すると$(l:geats/riders/geats#faiz_driver)ファイズフォーム$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:geats/faiz_driver_raise_buckle"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "v_buckle_raise_buckle",
+			"title": "Vバックルバックル",
+			"text": "登場作品:$(li)仮面ライダーギーツ どやさ!? 男だらけのデザイアグランプリ 王蛇はオレだー!! (2023年OV発売)$(br2)$(l:geats/devices/desire_driver)デザイアドライバー$(/l)装備時に使用すると$(l:geats/riders/geats#v_buckle)龍騎フォーム$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:geats/v_buckle_raise_buckle"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "alter_ring_raise_buckle",
+			"title": "オルタリングバックル",
+			"text": "登場作品:$(li)仮面ライダーギーツ バックル・シミュレーター (2022年公開)$(br2)$(l:geats/devices/desire_driver)デザイアドライバー$(/l)装備時に使用すると$(l:geats/riders/geats#altering)アギトフォーム$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:geats/alter_ring_raise_buckle"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "arcle_raise_buckle",
+			"title": "アークルバックル",
+			"text": "登場作品:$(li)仮面ライダーギーツ バックル・シミュレーター (2022年公開)$(br2)$(l:geats/devices/desire_driver)デザイアドライバー$(/l)装備時に使用すると$(l:geats/riders/geats#arcle)クウガフォーム$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:geats/arcle_raise_buckle"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "king_stone_raise_buckle",
+			"title": "キングストーンバックル",
+			"text": "登場作品:$(li)DXタイフーン＆ダブルタイフーン＆キングストーンレイズバックルセット (2022年玩具収録)$(br2)$(l:geats/devices/desire_driver)デザイアドライバー$(/l)装備時に使用すると$(l:geats/riders/geats#king_stone)ブラックフォーム$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:geats/king_stone_raise_buckle"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "double_typhoon_raise_buckle",
+			"title": "ダブルタイフーンバックル",
+			"text": "登場作品:$(li)DXタイフーン＆ダブルタイフーン＆キングストーンレイズバックルセット (2022年玩具収録)$(br2)$(l:geats/devices/desire_driver)デザイアドライバー$(/l)装備時に使用すると$(l:geats/riders/geats#double_typhoon)V3フォーム$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:geats/double_typhoon_raise_buckle"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "typhoon_raise_buckle",
+			"title": "タイフーンバックル",
+			"text": "登場作品:$(li)DXタイフーン＆ダブルタイフーン＆キングストーンレイズバックルセット (2022年玩具収録)$(br2)$(l:geats/devices/desire_driver)デザイアドライバー$(/l)装備時に使用すると$(l:geats/riders/geats#typhoon)1号フォーム$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:geats/typhoon_raise_buckle"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "ouja_v_buckle_raise_buckle",
+			"title": "Vバックルバックル(王蛇)",
+			"text": "登場作品:$(li)仮面ライダーギーツ どやさ!? 男だらけのデザイアグランプリ 王蛇はオレだー!! (2023年OV発売)$(br2)$(l:geats/devices/desire_driver)デザイアドライバー$(/l)装備時に使用すると$(l:geats/riders/buffa#v_buckle_ouja)王蛇フォーム$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:geats/ouja_v_buckle_raise_buckle"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "king_ohger_raise_buckle",
+			"title": "キングオージャーバックル",
+			"text": "登場作品:$(li)SGレイズバックル 05 (2022年玩具収録)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:king_ohger_raise_buckle",
+			"title": " ",
+			"text": "サバイバルでの入手は現時点で不可能です。"
+		}
+	]
+}

@@ -1,0 +1,17 @@
+{
+	"name": "ダイアウルフソルドマギア",
+	"icon": "kamenridercraft:zero_one_logo",
+	"category": "kamenridercraft:zero_one/mobs",
+	"sortnum": 16,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"entity": "kamenridercraft:dire_wolf_sold_magia",
+			"text": "登場作品:$(li)ゼロワン Others 仮面ライダー滅亡迅雷 (2021年Vシネマ発売)"
+		},
+		{
+			"type": "patchouli:text",
+			"text": "体力: 150$(br2)$(l:zero_one/mobs/battle_raider)通称バトルレイダー$(/l)を撃破した際に2％の確率で出現します。$(br2)ドロップ品$(li)3-5 $(l:zero_one/items/hiden_metal)Hiden Metal(飛電メタル)$(/l)$(li)1 $(l:zero_one/items/zetsumerisekeys#dire_wolf_zetsumerisekey)ダイアウルフゼツメライズキー$(/l)"
+		}
+	]
+}

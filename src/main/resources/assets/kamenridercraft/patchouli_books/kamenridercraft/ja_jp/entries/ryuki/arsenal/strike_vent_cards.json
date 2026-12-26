@@ -1,0 +1,97 @@
+{
+	"name": "ストライクベントカード",
+	"icon": "kamenridercraft:drag_claw_vent",
+	"category": "kamenridercraft:ryuki/arsenal",
+	"sortnum": 51,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"anchor": "drag_claw_vent",
+			"text": "登場作品:$(li)仮面ライダー龍騎 (2002年TV放送)$(br2)$(l:ryuki/riders/ryuki#ryuki)仮面ライダー龍騎$(/l)に変身し、$(l:ryuki/arsenal/drag_visor)ドラグバイザー$(/l)を所持した状態で使用することで$(l:ryuki/arsenal/drag_claw)ドラグクロー$(/l)を入手できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:drag_claw_vent",
+			"text": "ドロップするmob$(li)$(l:ryuki/mobs/mirror_rider#ryuki)仮面ライダー龍騎$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "scissors_pinch_vent",
+			"title": "ストライクベント(シザース)",
+			"text": "登場作品:$(li)仮面ライダー龍騎 (2002年TV放送)$(br2)$(l:ryuki/riders/scissors)仮面ライダーシザース$(/l)に変身し、$(l:ryuki/arsenal/scissors_visor)シザースバイザー$(/l)を所持した状態で使用することで$(l:ryuki/arsenal/scissors_pinch)シザースピンチ$(/l)を入手できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:scissors_pinch_vent",
+			"title": " ",
+			"text": "ドロップするmob$(li)$(l:ryuki/mobs/mirror_rider#scissors)仮面ライダーシザース$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "giga_horn_vent",
+			"title": "ストライクベント(ゾルダ)",
+			"text": "登場作品:$(li)仮面ライダー龍騎(PS1) (2002年発売)$(br2)$(l:ryuki/riders/zolda#zolda)仮面ライダーゾルダ$(/l)に変身し、$(l:ryuki/arsenal/magna_visor)マグナバイザー$(/l)を所持した状態で使用することで$(l:ryuki/arsenal/giga_horn)ギガホーン$(/l)を入手できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:giga_horn_vent",
+			"title": " ",
+			"text": "ドロップするmob$(li)$(l:ryuki/mobs/mirror_rider#zolda)仮面ライダーゾルダ$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "metal_horn_vent",
+			"title": "ストライクベント(ガイ)",
+			"text": "登場作品:$(li)仮面ライダー龍騎 (2002年TV放送)$(br2)$(l:ryuki/riders/gai)仮面ライダーガイ$(/l)に変身し、$(l:ryuki/arsenal/metal_visor)メタルバイザー$(/l) を所持した状態で使用することで$(l:ryuki/arsenal/metal_horn)メタルホーン$(/l)を入手できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:metal_horn_vent",
+			"title": " ",
+			"text": "ドロップするmob$(li)$(l:ryuki/mobs/mirror_rider#gai)仮面ライダーガイ$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "dest_claw_vent",
+			"title": "ストライクベント(タイガ)",
+			"text": "登場作品:$(li)仮面ライダー龍騎 (2002年TV放送)$(br2)$(l:ryuki/riders/tiger)仮面ライダータイガ$(/l)に変身し、$(l:ryuki/arsenal/dest_visor)デストバイザー$(/l)を所持した状態で使用することで$(l:ryuki/arsenal/dest_claw)デストクロー$(/l)を入手できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:dest_claw_vent",
+			"title": " ",
+			"text": "ドロップするmob$(li)$(l:ryuki/mobs/mirror_rider#tiger)仮面ライダータイガ$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "drag_claw_vent_ryuga",
+			"title": "ストライクベント(リュウガ)",
+			"text": "登場作品:$(li)劇場版 仮面ライダー龍騎 EPISODE FINAL (2002年劇場公開)$(br2)$(l:ryuki/riders/ryuga#ryuga)仮面ライダーリュウガ$(/l)に変身し、 $(l:ryuki/arsenal/black_drag_visor)ブラックドラグバイザー$(/l)を所持した状態で使用することで$(l:ryuki/arsenal/drag_claw_ryuga)ドラグクロー(リュウガ)$(/l)を入手できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:drag_claw_vent_ryuga",
+			"title": " ",
+			"text": "ドロップするmob$(li)$(l:ryuki/mobs/mirror_rider#ryuga)仮面ライダーリュウガ$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "abyss_claw_vent",
+			"title": "ストライクベント(アビス)",
+			"text": "登場作品:$(li)仮面ライダーディケイド (2009年TV放送)$(br2)$(l:ryuki/riders/abyss)仮面ライダーアビス$(/l)に変身し、$(l:ryuki/arsenal/abyss_visor)アビスバイザー$(/l)を所持した状態で使用することで$(l:ryuki/arsenal/abyss_claw)アビスクロー$(/l)を入手できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:abyss_claw_vent",
+			"title": " ",
+			"text": "ドロップするmob$(li)$(l:ryuki/mobs/mirror_rider#abyss)仮面ライダーアビス$(/l)"
+		}
+	]
+}

@@ -1,0 +1,16 @@
+{
+  "name": "アポロショット",
+	"icon": "kamenridercraft:apollo_shot",
+	"category": "kamenridercraft:x/arsenal",
+	"sortnum": 1,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダーX (1974年TV放送)$(br2)$(l:x/riders/apollogeist)アポロガイスト$(/l)の使用する武器として登場しました。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:x/apollo_shot"
+		}
+	]
+}

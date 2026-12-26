@@ -1,0 +1,941 @@
+{
+	"name": "コアメダル",
+	"icon": "kamenridercraft:taka_medal",
+	"category": "kamenridercraft:ooo/items",
+	"sortnum": 2,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"anchor": "taka_medal",
+			"text": "登場作品:$(li)仮面ライダーオーズ (2010年TV放送)$(br2)$(l:ooo/devices/ooo_driver#ooodriver)オーズドライバー(オーズ)$(/l)の作成に使用されます。$(br2)$(l:ooo/devices/ooo_driver#ooodriver)オーズドライバー(オーズ)$(/l)装備時に使用すると$(l:ooo/riders/ooo#tatoba)タカ$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:taka_medal",
+			"text": "ドロップするmob:$(li)$(l:ooo/mobs/yummy_mob)屑ヤミー$(/l)$(li)$(l:ooo/mobs/ankh_mob)アンク$(/l)$(li)$(l:ooo/mobs/ankh_complete_mob)アンク(完全体)$(/l)$(li)$(l:ooo/mobs/ankh_lost_mob)アンク(ロスト)$(/l)$(li)$(l:ooo/mobs/ancient_ooo)古代王仮面ライダーオーズ$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "kujaku_medal",
+			"title": "クジャクメダル",
+			"text": "登場作品:$(li)仮面ライダーオーズ (2010年TV放送)$(br2)$(l:ooo/devices/ooo_driver#ooodriver)オーズドライバー(オーズ)$(/l)装備時に使用すると$(l:ooo/riders/ooo#tajadol)クジャク$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:kujaku_medal",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:ooo/mobs/ankh_complete_mob)アンク(完全体)$(/l)$(li)$(l:ooo/mobs/ankh_lost_mob)アンク(ロスト)$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "condor_medal",
+			"title": "コンドルメダル",
+			"text": "登場作品:$(li)仮面ライダーオーズ (2010年TV放送)$(br2)$(l:ooo/devices/ooo_driver#ooodriver)オーズドライバー(オーズ)$(/l)装備時に使用すると$(l:ooo/riders/ooo#tajadol)コンドル$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:condor_medal",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:ooo/mobs/ankh_complete_mob)アンク(完全体)$(/l)$(li)$(l:ooo/mobs/ankh_lost_mob)アンク(ロスト)$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "taka_ankh_medal",
+			"title": "割れたタカメダル",
+			"text": "登場作品:$(li)仮面ライダーオーズ (2010年TV放送)$(br2)$(l:ooo/devices/ooo_driver#ooodriver)オーズドライバー(オーズ)$(/l)装備時に使用すると$(l:ooo/riders/ooo#tajadol_final)割れたタカ$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:taka_ankh_medal",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:ooo/mobs/ankh_complete_mob)アンク(完全体)$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "lion_medal",
+			"title": "ライオンメダル",
+			"text": "登場作品:$(li)仮面ライダーオーズ (2010年TV放送)$(br2)$(l:ooo/devices/ooo_driver#ooodriver)オーズドライバー(オーズ)$(/l)装備時に使用すると$(l:ooo/riders/ooo#latorartar)ライオン$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:lion_medal",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:ooo/mobs/kazari_mob)カザリ$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "tora_medal",
+			"title": "トラメダル",
+			"text": "登場作品:$(li)仮面ライダーオーズ (2010年TV放送)$(br2)$(l:ooo/devices/ooo_driver#ooodriver)オーズドライバー(オーズ)$(/l)の作成に使用されます。$(br2)$(l:ooo/devices/ooo_driver#ooodriver)オーズドライバー(オーズ)$(/l)装備時に使用すると$(l:ooo/riders/ooo#tatoba)トラ$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:tora_medal",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:ooo/mobs/yummy_mob)屑ヤミー$(/l)$(li)$(l:ooo/mobs/kazari_mob)カザリ$(/l)$(li)$(l:ooo/mobs/ancient_ooo)古代王仮面ライダーオーズ$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "cheetah_medal",
+			"title": "チーターメダル",
+			"text": "登場作品:$(li)仮面ライダーオーズ (2010年TV放送)$(br2)$(l:ooo/devices/ooo_driver#ooodriver)オーズドライバー(オーズ)$(/l)装備時に使用すると$(l:ooo/riders/ooo#latorartar)チーター$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:cheetah_medal",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:ooo/mobs/kazari_mob)カザリ$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "kuwagata_medal",
+			"title": "クワガタメダル",
+			"text": "登場作品:$(li)仮面ライダーオーズ (2010年TV放送)$(br2)$(l:ooo/devices/ooo_driver#ooodriver)オーズドライバー(オーズ)$(/l)装備時に使用すると$(l:ooo/riders/ooo#gatakiriba)クワガタ$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:kuwagata_medal",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:ooo/mobs/uva_mob)ウヴァ$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "kamakiri_medal",
+			"title": "カマキリメダル",
+			"text": "登場作品:$(li)仮面ライダーオーズ (2010年TV放送)$(br2)$(l:ooo/devices/ooo_driver#ooodriver)オーズドライバー(オーズ)$(/l)装備時に使用すると$(l:ooo/riders/ooo#gatakiriba)カマキリ$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:kamakiri_medal",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:ooo/mobs/uva_mob)ウヴァ$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "batta_medal",
+			"title": "バッタメダル",
+			"text": "登場作品:$(li)仮面ライダーオーズ (2010年TV放送)$(br2)$(l:ooo/devices/ooo_driver#ooodriver)オーズドライバー(オーズ)$(/l)の作成に使用されます。$(br2)$(l:ooo/devices/ooo_driver#ooodriver)オーズドライバー(オーズ)$(/l)装備時に使用すると$(l:ooo/riders/ooo#tatoba)バッタ$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:batta_medal",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:ooo/mobs/yummy_mob)屑ヤミー$(/l)$(li)$(l:ooo/mobs/uva_mob)ウヴァ$(/l)$(li)$(l:ooo/mobs/ancient_ooo)古代王仮面ライダーオーズ$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "sai_medal",
+			"title": "サイメダル",
+			"text": "登場作品:$(li)仮面ライダーオーズ (2010年TV放送)$(br2)$(l:ooo/devices/ooo_driver#ooodriver)オーズドライバー(オーズ)$(/l)装備時に使用すると$(l:ooo/riders/ooo#sagohzo)サイ$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:sai_medal",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:ooo/mobs/gamel_mob)ガメル$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "gorilla_medal",
+			"title": "ゴリラメダル",
+			"text": "登場作品:$(li)仮面ライダーオーズ (2010年TV放送)$(br2)$(l:ooo/devices/ooo_driver#ooodriver)オーズドライバー(オーズ)$(/l)装備時に使用すると$(l:ooo/riders/ooo#sagohzo)ゴリラ$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:gorilla_medal",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:ooo/mobs/gamel_mob)ガメル$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "zou_medal",
+			"title": "ゾウメダル",
+			"text": "登場作品:$(li)仮面ライダーオーズ (2010年TV放送)$(br2)$(l:ooo/devices/ooo_driver#ooodriver)オーズドライバー(オーズ)$(/l)装備時に使用すると$(l:ooo/riders/ooo#sagohzo)ゾウ$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:zou_medal",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:ooo/mobs/gamel_mob)ガメル$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "shachi_medal",
+			"title": "シャチメダル",
+			"text": "登場作品:$(li)仮面ライダーオーズ (2010年TV放送)$(br2)$(l:ooo/devices/ooo_driver#ooodriver)オーズドライバー(オーズ)$(/l)装備時に使用すると$(l:ooo/riders/ooo#shauta)シャチ$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:shachi_medal",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:ooo/mobs/mezool_mob)メズール$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "unagi_medal",
+			"title": "ウナギメダル",
+			"text": "登場作品:$(li)仮面ライダーオーズ (2010年TV放送)$(br2)$(l:ooo/devices/ooo_driver#ooodriver)オーズドライバー(オーズ)$(/l)装備時に使用すると$(l:ooo/riders/ooo#shauta)ウナギ$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:unagi_medal",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:ooo/mobs/mezool_mob)メズール$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "tako_medal",
+			"title": "タコメダル",
+			"text": "登場作品:$(li)仮面ライダーオーズ (2010年TV放送)$(br2)$(l:ooo/devices/ooo_driver#ooodriver)オーズドライバー(オーズ)$(/l)装備時に使用すると$(l:ooo/riders/ooo#shauta)タコ$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:tako_medal",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:ooo/mobs/mezool_mob)メズール$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "ptera_medal",
+			"title": "プテラメダル",
+			"text": "登場作品:$(li)仮面ライダーオーズ (2010年TV放送)$(br2)$(l:ooo/devices/ooo_driver#ooodriver)オーズドライバー(オーズ)$(/l)装備時に使用すると$(l:ooo/riders/ooo#putotyra)プテラ$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:ptera_medal",
+			"title": " ",
+			"text": "$(l:ooo/items/purple_medals_sealed)封印されたメダルコンテイナー$(/l)を開封することで入手可能。$(br2)ドロップするmob:$(li)$(l:ooo/mobs/kyoryu_greeed_mob)恐竜グリード$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "tricera_medal",
+			"title": "トリケラメダル",
+			"text": "登場作品:$(li)仮面ライダーオーズ (2010年TV放送)$(br2)$(l:ooo/devices/ooo_driver#ooodriver)オーズドライバー(オーズ)$(/l)装備時に使用すると$(l:ooo/riders/ooo#putotyra)トリケラ$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:tricera_medal",
+			"title": " ",
+			"text": "$(l:ooo/items/purple_medals_sealed)封印されたメダルコンテイナー$(/l)を開封することで入手可能。$(br2)ドロップするmob:$(li)$(l:ooo/mobs/kyoryu_greeed_mob)恐竜グリード$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "tyranno_medal",
+			"title": "ティラノメダル",
+			"text": "登場作品:$(li)仮面ライダーオーズ (2010年TV放送)$(br2)$(l:ooo/devices/ooo_driver#ooodriver)オーズドライバー(オーズ)$(/l)装備時に使用すると$(l:ooo/riders/ooo#putotyra)ティラノ$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:tyranno_medal",
+			"title": " ",
+			"text": "$(l:ooo/items/purple_medals_sealed)封印されたメダルコンテイナー$(/l)を開封することで入手可能。$(br2)ドロップするmob:$(li)$(l:ooo/mobs/kyoryu_greeed_mob)恐竜グリード$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "cobra_medal",
+			"title": "コブラメダル",
+			"text": "登場作品:$(li)劇場版 仮面ライダーオーズ WONDERFUL 将軍と21のコアメダル (2011年劇場公開)$(br2)$(l:ooo/devices/ooo_driver#ooodriver)オーズドライバー(オーズ)$(/l)装備時に使用すると$(l:ooo/riders/ooo#burakawani)コブラ$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:cobra_medal",
+			"title": " ",
+			"text": "$(l:ooo/structures/gara_edo_village)ガラの江戸村$(/l)内部にて入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "kame_medal",
+			"title": "カメメダル",
+			"text": "登場作品:$(li)劇場版 仮面ライダーオーズ WONDERFUL 将軍と21のコアメダル (2011年劇場公開)$(br2)$(l:ooo/devices/ooo_driver#ooodriver)オーズドライバー(オーズ)$(/l)装備時に使用すると$(l:ooo/riders/ooo#burakawani)カメ$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:kame_medal",
+			"title": " ",
+			"text": "$(l:ooo/structures/gara_edo_village)ガラの江戸村$(/l)内部にて入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "wani_medal",
+			"title": "ワニメダル",
+			"text": "登場作品:$(li)劇場版 仮面ライダーオーズ WONDERFUL 将軍と21のコアメダル (2011年劇場公開)$(br2)$(l:ooo/devices/ooo_driver#ooodriver)オーズドライバー(オーズ)$(/l)装備時に使用すると$(l:ooo/riders/ooo#burakawani)ワニ$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:wani_medal",
+			"title": " ",
+			"text": "$(l:ooo/structures/gara_edo_village)ガラの江戸村$(/l)内部にて入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "sasori_medal",
+			"title": "サソリメダル",
+			"text": "登場作品:$(li)仮面ライダー×仮面ライダー オーズ&ダブル feat.スカル MOVIE大戦CORE (2010年劇場公開)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:sasori_medal",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:ooo/mobs/core)仮面ライダーコア$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "kani_medal",
+			"title": "カニメダル",
+			"text": "登場作品:$(li)仮面ライダー×仮面ライダー オーズ&ダブル feat.スカル MOVIE大戦CORE (2010年劇場公開)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:kani_medal",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:ooo/mobs/core)仮面ライダーコア$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "ebi_medal",
+			"title": "エビメダル",
+			"text": "登場作品:$(li)仮面ライダー×仮面ライダー オーズ&ダブル feat.スカル MOVIE大戦CORE (2010年劇場公開)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:ebi_medal",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:ooo/mobs/core)仮面ライダーコア$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "mukade_medal",
+			"title": "ムカデメダル",
+			"text": "登場作品:$(li)KAMEN RIDER: memory of heroez (2020年発売)$(br2)$(l:ooo/devices/ooo_driver#ooodriver)オーズドライバー(オーズ)$(/l)装備時に使用すると$(l:ooo/riders/ooo#mukachiri)ムカデ$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:mukade_medal",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:ooo/mobs/muchiri_mob)ムチリ$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "hachi_medal",
+			"title": "ハチメダル",
+			"text": "登場作品:$(li)KAMEN RIDER: memory of heroez (2020年発売)$(br2)$(l:ooo/devices/ooo_driver#ooodriver)オーズドライバー(オーズ)$(/l)装備時に使用すると$(l:ooo/riders/ooo#mukachiri)ハチ$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:hachi_medal",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:ooo/mobs/muchiri_mob)ムチリ$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "ari_medal",
+			"title": "アリメダル",
+			"text": "登場作品:$(li)KAMEN RIDER: memory of heroez (2020年発売)$(br2)$(l:ooo/devices/ooo_driver#ooodriver)オーズドライバー(オーズ)$(/l)装備時に使用すると$(l:ooo/riders/ooo#mukachiri)アリ$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:ari_medal",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:ooo/mobs/muchiri_mob)ムチリ$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "ebi_new_medal",
+			"title": "エビメダル",
+			"text": "登場作品:$(li)仮面ライダー シティウォーズ (2017年配信開始)$(br2)$(l:ooo/devices/ooo_driver#ooodriver)オーズドライバー(オーズ)$(/l)装備時に使用すると$(l:ooo/riders/ooo#bikaso)エビ$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:ebi_new_medal",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:ooo/mobs/powered_up_core)仮面ライダーコア(強化形態)$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "kani_new_medal",
+			"title": "カニメダル",
+			"text": "登場作品:$(li)仮面ライダー シティウォーズ (2017年配信開始)$(br2)$(l:ooo/devices/ooo_driver#ooodriver)オーズドライバー(オーズ)$(/l)装備時に使用すると$(l:ooo/riders/ooo#bikaso)カニ$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:kani_new_medal",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:ooo/mobs/powered_up_core)仮面ライダーコア(強化形態)$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "sasori_new_medal",
+			"title": "サソリメダル",
+			"text": "登場作品:$(li)仮面ライダー シティウォーズ (2017年配信開始)$(br2)$(l:ooo/devices/ooo_driver#ooodriver)オーズドライバー(オーズ)$(/l)装備時に使用すると$(l:ooo/riders/ooo#bikaso)サソリ$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:sasori_new_medal",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:ooo/mobs/powered_up_core)仮面ライダーコア(強化形態)$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "same_medal",
+			"title": "サメメダル",
+			"text": "登場作品:$(li)CSMオーズドライバーコンプリートセット (2018年玩具収録)$(br2)$(l:ooo/devices/ooo_driver#ooodriver)オーズドライバー(オーズ)$(/l)装備時に使用すると$(l:ooo/riders/ooo#saramiuo)サメ$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:same_medal",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:ooo/mobs/poseidon)仮面ライダーポセイドン$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "kujira_medal",
+			"title": "クジラメダル",
+			"text": "登場作品:$(li)CSMオーズドライバーコンプリートセット (2018年玩具収録)$(br2)$(l:ooo/devices/ooo_driver#ooodriver)オーズドライバー(オーズ)$(/l)装備時に使用すると$(l:ooo/riders/ooo#saramiuo)クジラ$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:kujira_medal",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:ooo/mobs/poseidon)仮面ライダーポセイドン$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "ookamiuo_medal",
+			"title": "オオカミウオメダル",
+			"text": "登場作品:$(li)CSMオーズドライバーコンプリートセット (2018年玩具収録)$(br2)$(l:ooo/devices/ooo_driver#ooodriver)オーズドライバー(オーズ)$(/l)装備時に使用すると$(l:ooo/riders/ooo#saramiuo)オオカミウオ$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:ookamiuo_medal",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:ooo/mobs/poseidon)仮面ライダーポセイドン$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "shika_medal",
+			"title": "シカメダル",
+			"text": "登場作品:$(li)仮面ライダーバトル ガンバライジング (2013年アーケード初登場)$(br2)$(l:ooo/devices/ooo_driver#ooodriver)オーズドライバー(オーズ)$(/l)装備時に使用すると$(l:ooo/riders/ooo#shigazeshi)シカ$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:shika_medal",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:w/mobs/foundation_x_masquerade)マスカレイド・ドーパント(財団X)$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "gazelle_medal",
+			"title": "ガゼルメダル",
+			"text": "登場作品:$(li)仮面ライダーバトル ガンバライジング (2013年アーケード初登場)$(br2)$(l:ooo/devices/ooo_driver#ooodriver)オーズドライバー(オーズ)$(/l)装備時に使用すると$(l:ooo/riders/ooo#shigazeshi)ガゼル$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:gazelle_medal",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:w/mobs/foundation_x_masquerade)マスカレイド・ドーパント(財団X)$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "ushi_medal",
+			"title": "ウシメダル",
+			"text": "登場作品:$(li)仮面ライダーバトル ガンバライジング (2013年アーケード初登場)$(br2)$(l:ooo/devices/ooo_driver#ooodriver)オーズドライバー(オーズ)$(/l)装備時に使用すると$(l:ooo/riders/ooo#shigazeshi)ウシ$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:ushi_medal",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:w/mobs/foundation_x_masquerade)マスカレイド・ドーパント(財団X)$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "seiuchi_medal",
+			"title": "セイウチメダル",
+			"text": "登場作品:$(li)CSMオーズドライバーコンプリートセット (2018年玩具収録)$(br2)$(l:ooo/devices/ooo_driver#ooodriver)オーズドライバー(オーズ)$(/l)装備時に使用すると$(l:ooo/riders/ooo#seishirogin)セイウチ$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:seiuchi_medal",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#cell_medal_programer)セルメダルプログラマー$(/l)に氷塊を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "shirokuma_medal",
+			"title": "シロクマメダル",
+			"text": "登場作品:$(li)CSMオーズドライバーコンプリートセット (2018年玩具収録)$(br2)$(l:ooo/devices/ooo_driver#ooodriver)オーズドライバー(オーズ)$(/l)装備時に使用すると$(l:ooo/riders/ooo#seishirogin)シロクマ$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:shirokuma_medal",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#cell_medal_programer)セルメダルプログラマー$(/l)に氷塊を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "penguin_medal",
+			"title": "ペンギンメダル",
+			"text": "登場作品:$(li)CSMオーズドライバーコンプリートセット (2018年玩具収録)$(br2)$(l:ooo/devices/ooo_driver#ooodriver)オーズドライバー(オーズ)$(/l)装備時に使用すると$(l:ooo/riders/ooo#seishirogin)ペンギン$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:penguin_medal",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#cell_medal_programer)セルメダルプログラマー$(/l)に氷塊を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "panda_medal",
+			"title": "パンダメダル",
+			"text": "登場作品:$(li)仮面ライダーバトル ガンバライド (2008年アーケード初登場)$(br2)$(l:ooo/devices/ooo_driver#ooodriver)オーズドライバー(オーズ)$(/l)装備時に使用すると$(l:ooo/riders/ooo#takapanba)パンダ$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:panda_medal",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:ooo/mobs/knight_soldier_mob)ナイト兵$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "kangaroo_medal",
+			"title": "カンガルーメダル",
+			"text": "登場作品:$(li)仮面ライダーオーズ クイズとダンスとタカガルバ (2011年OV発売)$(br2)$(l:ooo/devices/ooo_driver#ooodriver)オーズドライバー(オーズ)$(/l)装備時に使用すると$(l:ooo/riders/ooo#takagaruba)カンガルー$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:kangaroo_medal",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:ooo/mobs/knight_soldier_mob)ナイト兵$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "yadokari_medal",
+			"title": "ヤドカリメダル",
+			"text": "登場作品:$(li)CSMオーズドライバーコンプリートセット (2018年玩具収録)$(br2)$(l:ooo/devices/ooo_driver#ooodriver)オーズドライバー(オーズ)$(/l)装備時に使用すると$(l:ooo/riders/ooo#takayadoba)ヤドカリ$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:yadokari_medal",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:ooo/mobs/knight_soldier_mob)ナイト兵$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "super_taka_medal",
+			"title": "スーパータカメダル",
+			"text": "登場作品:$(li)仮面ライダー×仮面ライダー フォーゼ&オーズ MOVIE大戦MEGA MAX (2011年劇場公開)$(br2)$(l:ooo/devices/ooo_driver#ooodriver)オーズドライバー(オーズ)$(/l)装備時に使用すると$(l:ooo/riders/ooo#super_tatoba)スーパータカ$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:ooo/super_taka"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "super_tora_medal",
+			"title": "スパートラメダル",
+			"text": "登場作品:$(li)仮面ライダー×仮面ライダー フォーゼ&オーズ MOVIE大戦MEGA MAX (2011年劇場公開)$(br2)$(l:ooo/devices/ooo_driver#ooodriver)オーズドライバー(オーズ)$(/l)装備時に使用すると$(l:ooo/riders/ooo#super_tatoba)スパートラ$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:ooo/super_tora"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "super_batta_medal",
+			"title": "スーパーバッタメダル",
+			"text": "登場作品:$(li)仮面ライダー×仮面ライダー フォーゼ&オーズ MOVIE大戦MEGA MAX (2011年劇場公開)$(br2)$(l:ooo/devices/ooo_driver#ooodriver)オーズドライバー(オーズ)$(/l)装備時に使用すると$(l:ooo/riders/ooo#super_tatoba)スーパーバッタ$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:ooo/super_batta"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "taka_eternity_medal",
+			"title": "タカエタニティメダル",
+			"text": "登場作品:$(li)仮面ライダーオーズ 10th 復活のコアメダル (2022年Vシネマ発売)$(br2)$(l:ooo/devices/ooo_driver#ooodriver)オーズドライバー(オーズ)$(/l)装備時に使用すると$(l:ooo/riders/ooo#tajadol_eternity)タカエタニティ$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:ooo/taka_eternity"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "kujaku_eternity_medal",
+			"title": "クジャクエタニティメダル",
+			"text": "登場作品:$(li)仮面ライダーオーズ 10th 復活のコアメダル (2022年Vシネマ発売)$(br2)$(l:ooo/devices/ooo_driver#ooodriver)オーズドライバー(オーズ)$(/l)装備時に使用すると$(l:ooo/riders/ooo#tajadol_eternity)クジャクエタニティ$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:ooo/kujaku_eternity"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "condor_eternity_medal",
+			"title": "コンドルエタニティメダル",
+			"text": "登場作品:$(li)仮面ライダーオーズ 10th 復活のコアメダル (2022年Vシネマ発売)$(br2)$(l:ooo/devices/ooo_driver#ooodriver)オーズドライバー(オーズ)$(/l)装備時に使用すると$(l:ooo/riders/ooo#tajadol_eternity)コンドルエタニティ$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:ooo/condor_eternity"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "ancient_taka_medal",
+			"title": "古代タカメダル",
+			"text": "登場作品:$(li)仮面ライダーオーズ (2010年TV放送)$(br2)$(l:ooo/devices/ooo_driver#ancient_ooodriver)オーズドライバー(古代オーズ)$(/l)の作成に使用されます。$(br2)$(l:ooo/devices/ooo_driver#ancient_ooodriver)オーズドライバー(古代オーズ)$(/l)装備時に使用すると$(l:ooo/riders/ancient_ooo#tatoba)タトバコンボ$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:ancient_taka_medal",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:ooo/mobs/ancient_ooo)古代王仮面ライダーオーズ$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "ancient_tora_medal",
+			"title": "古代トラメダル",
+			"text": "登場作品:$(li)仮面ライダーオーズ (2010年TV放送)$(br2)$(l:ooo/devices/ooo_driver#ancient_ooodriver)オーズドライバー(古代オーズ)$(/l)の作成に使用されます。$(br2)$(l:ooo/devices/ooo_driver#ancient_ooodriver)オーズドライバー(古代オーズ)$(/l)装備時に使用すると$(l:ooo/riders/ancient_ooo#tatoba)タトバコンボ$(/l)または$(l:ooo/riders/ancient_ooo#ancient_tatoba)古代タトバコンボ$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:ancient_tora_medal",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:ooo/mobs/ancient_ooo)古代王仮面ライダーオーズ$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "ancient_batta_medal",
+			"title": "古代バッタメダル",
+			"text": "登場作品:$(li)仮面ライダーオーズ (2010年TV放送)$(br2)$(l:ooo/devices/ooo_driver#ancient_ooodriver)オーズドライバー(古代オーズ)$(/l)の作成に使用されます。$(br2)$(l:ooo/devices/ooo_driver#ancient_ooodriver)オーズドライバー(古代オーズ)$(/l)装備時に使用すると$(l:ooo/riders/ancient_ooo#tatoba)タトバコンボ$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:ancient_batta_medal",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:ooo/mobs/ancient_ooo)古代王仮面ライダーオーズ$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "mukade_goda_medal",
+			"title": "ゴーダムカデメダル",
+			"text": "登場作品:$(li)仮面ライダーオーズ 10th 復活のコアメダル (2022年Vシネマ発売)$(br2)$(l:ooo/devices/ooo_driver#goda_ooodriver)オーズドライバー(ゴーダ)$(/l)の作成に使用されます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:mukade_goda_medal",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:ooo/mobs/goda)仮面ライダーゴーダ$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "hachi_goda_medal",
+			"title": "ゴーダハチメダル",
+			"text": "登場作品:$(li)仮面ライダーオーズ 10th 復活のコアメダル (2022年Vシネマ発売)$(br2)$(l:ooo/devices/ooo_driver#goda_ooodriver)オーズドライバー(ゴーダ)$(/l)の作成に使用されます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:hachi_goda_medal",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:ooo/mobs/goda)仮面ライダーゴーダ$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "ari_goda_medal",
+			"title": "ゴーダアリメダル",
+			"text": "登場作品:$(li)仮面ライダーオーズ 10th 復活のコアメダル (2022年Vシネマ発売)$(br2)$(l:ooo/devices/ooo_driver#goda_ooodriver)オーズドライバー(ゴーダ)$(/l)の作成に使用されます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:ari_goda_medal",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:ooo/mobs/goda)仮面ライダーゴーダ$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "love_core_medal",
+			"title": "ラブメダル(頭部)",
+			"text": "登場作品:$(li)仮面ライダーオーズ (2010年TV放送)$(br2)$(l:ooo/devices/ooo_driver#ooodriver)オーズドライバー(オーズ)$(/l)装備時に使用すると$(l:ooo/riders/ooo#renai)ラブ(頭部)$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:love_core_medal",
+			"title": " ",
+			"text": "$(l:misc/items/gashapon_capsules#valentine_gashapon_capsule)バレンタインガシャポンカプセル$(/l)を開封することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "love_core2_medal",
+			"title": "ラブメダル(胴体)",
+			"text": "登場作品:$(li)仮面ライダーオーズ (2010年TV放送)$(br2)$(l:ooo/devices/ooo_driver#ooodriver)オーズドライバー(オーズ)$(/l)装備時に使用すると$(l:ooo/riders/ooo#renai)ラブ(胴体)$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:love_core2_medal",
+			"title": " ",
+			"text": "$(l:misc/items/gashapon_capsules#valentine_gashapon_capsule)バレンタインガシャポンカプセル$(/l)を開封することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "love_core3_medal",
+			"title": "ラブメダル(脚部)",
+			"text": "登場作品:$(li)仮面ライダーオーズ (2010年TV放送)$(br2)$(l:ooo/devices/ooo_driver#ooodriver)オーズドライバー(オーズ)$(/l)装備時に使用すると$(l:ooo/riders/ooo#renai)ラブ(脚部)$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:love_core3_medal",
+			"title": " ",
+			"text": "$(l:misc/items/gashapon_capsules#valentine_gashapon_capsule)バレンタインガシャポンカプセル$(/l)を開封することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "x_medal",
+			"title": "Xメダル",
+			"text": "登場作品:$(li)仮面ライダー×仮面ライダー フォーゼ&オーズ MOVIE大戦MEGA MAX (2011年劇場公開)$(br2)$(l:ooo/riders/ooo)仮面ライダーオーズ$(/l)に変身し、$(l:ooo/arsenal/o_scanner)オースキャナー$(/l)を所持している状態で使用すると$(l:x/riders/x)仮面ライダーX$(/l)を召喚できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:ooo/x_medal"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "amazon_medal",
+			"title": "アマゾンメダル",
+			"text": "登場作品:$(li)仮面ライダー×仮面ライダー フォーゼ&オーズ MOVIE大戦MEGA MAX (2011年劇場公開)$(br2)$(l:ooo/riders/ooo)仮面ライダーオーズ$(/l)に変身し、$(l:ooo/arsenal/o_scanner)オースキャナー$(/l)を所持している状態で使用すると$(l:amazon/riders/amazon)仮面ライダーアマゾン$(/l)を召喚できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:ooo/amazon_medal"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "stronger_medal",
+			"title": "ストロンガーメダル",
+			"text": "登場作品:$(li)仮面ライダー×仮面ライダー フォーゼ&オーズ MOVIE大戦MEGA MAX (2011年劇場公開)$(br2)$(l:ooo/riders/ooo)仮面ライダーオーズ$(/l)に変身し、$(l:ooo/arsenal/o_scanner)オースキャナー$(/l)を所持している状態で使用すると$(l:stronger/riders/stronger)仮面ライダーストロンガー$(/l)を召喚できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:ooo/stronger_medal"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "habataki_medal",
+			"title": "羽撃鬼メダル",
+			"text": "登場作品:$(li)S.I.C. HERO SAGA MASKED RIDER DECADE EDITION -オーズの世界- (2015年小説刊行)$(br2)$(l:ooo/devices/ooo_driver#ooodriver)オーズドライバー(オーズ)$(/l)装備時に使用すると$(l:ooo/riders/ooo#legend_tatoba)羽撃鬼$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:ooo/habataki_medal"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "taiga_medal",
+			"title": "タイガーメダル",
+			"text": "登場作品:$(li)S.I.C. HERO SAGA MASKED RIDER DECADE EDITION -オーズの世界- (2015年小説刊行)$(br2)$(l:ooo/devices/ooo_driver#ooodriver)オーズドライバー(オーズ)$(/l)装備時に使用すると$(l:ooo/riders/ooo#legend_tatoba)タイガー$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:ooo/taiga_medal"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "ichigo_medal",
+			"title": "1号メダル",
+			"text": "登場作品:$(li)S.I.C. HERO SAGA MASKED RIDER DECADE EDITION -オーズの世界- (2015年小説刊行)$(br2)$(l:ooo/devices/ooo_driver#ooodriver)オーズドライバー(オーズ)$(/l)装備時に使用すると$(l:ooo/riders/ooo#legend_tatoba)1号$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:ooo/ichigo_medal"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "imagin_medal",
+			"title": "イマジンメダル",
+			"text": "登場作品:$(li)オーズ・電王・オールライダー レッツゴー仮面ライダー (2011年劇場公開)$(br2)$(l:ooo/devices/ooo_driver#ooodriver)オーズドライバー(オーズ)$(/l)装備時に使用すると$(l:ooo/riders/ooo#tamashiy)イマジン$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:ooo/imagin_medal"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "shocker_medal",
+			"title": "ショッカーメダル",
+			"text": "登場作品:$(li)オーズ・電王・オールライダー レッツゴー仮面ライダー (2011年劇場公開)$(br2)$(l:ooo/devices/ooo_driver#shocker_ooodriver)オーズドライバー(ショッカーオーズ)$(/l)および$(l:ooo/devices/ooo_driver#oooooodriver)六連オーズドライバー$(/l)の作成に使用されます。$(br2)$(l:ooo/devices/ooo_driver#ooodriver)オーズドライバー(オーズ)$(/l)装備時に使用すると$(l:ooo/riders/ooo#tamashiy)ショッカー$(/l)に変身できます。$(br2)スニークしながら使用すると脚部に使用できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:ooo/shocker_medal",
+            "text": "ドロップするmob:$(li)$(l:ooo/mobs/shocker_greeed_mob)ショッカーグリード$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "gel_shocker_medal",
+			"title": "ゲルショッカーメダル",
+			"text": "登場作品:$(li)S.I.C. HERO SAGA KAMEN RIDER OOO EDITION -OOZ- (2010年小説刊行)$(br2)$(l:ooo/devices/ooo_driver#shocker_ooodriver)オーズドライバー(ショッカーオーズ)$(/l)および$(l:ooo/devices/ooo_driver#oooooodriver)六連オーズドライバー$(/l)の作成に使用されます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:gel_shocker_medal",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:ooo/mobs/shocker_greeed_mob)ショッカーグリード$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "destron_medal",
+			"title": "デストロンメダル",
+			"text": "登場作品:$(li)S.I.C. HERO SAGA KAMEN RIDER OOO EDITION -OOZ- (2010年小説刊行)$(br2)$(l:ooo/devices/ooo_driver#shocker_ooodriver)オーズドライバー(ショッカーオーズ)$(/l)および$(l:ooo/devices/ooo_driver#oooooodriver)六連オーズドライバー$(/l)の作成に使用されます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:destron_medal",
+			"title": " ",
+            "text": "ドロップするmob:$(li)$(l:ooo/mobs/shocker_greeed_mob)ショッカーグリード$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "god_medal",
+			"title": "G.O.D.メダル",
+			"text": "登場作品:$(li)S.I.C. HERO SAGA KAMEN RIDER OOO EDITION -OOZ- (2010年小説刊行)$(br2)$(l:ooo/devices/ooo_driver#oooooodriver)六連オーズドライバー$(/l)の作成に使用されます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:god_medal",
+			"title": " ",
+            "text": "ドロップするmob:$(li)$(l:ooo/mobs/shocker_greeed_mob)ショッカーグリード$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "garanda_medal",
+			"title": "ガランダーメダル",
+			"text": "登場作品:$(li)S.I.C. HERO SAGA KAMEN RIDER OOO EDITION -OOZ- (2010年小説刊行)$(br2)$(l:ooo/devices/ooo_driver#oooooodriver)六連オーズドライバー$(/l)の作成に使用されます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:garanda_medal",
+			"title": " ",
+            "text": "ドロップするmob:$(li)$(l:ooo/mobs/shocker_greeed_mob)ショッカーグリード$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "delza_medal",
+			"title": "デルザメダル",
+			"text": "登場作品:$(li)S.I.C. HERO SAGA KAMEN RIDER OOO EDITION -OOZ- (2010年小説刊行)$(br2)$(l:ooo/devices/ooo_driver#oooooodriver)六連オーズドライバー$(/l)の作成に使用されます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:delza_medal",
+			"title": " ",
+            "text": "ドロップするmob:$(li)$(l:ooo/mobs/shocker_greeed_mob)ショッカーグリード$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "neo_shocker_medal",
+			"title": "ネオショッカーメダル",
+			"text": "登場作品:$(li)S.I.C. HERO SAGA MASKED RIDER DECADE EDITION -オーズの世界- (2015年小説刊行)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:neo_shocker_medal",
+			"title": " ",
+            "text": "ドロップするmob:$(li)$(l:ooo/mobs/shocker_greeed_mob)ショッカーグリード$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "jin_dogma_medal",
+			"title": "ジンドグマメダル",
+			"text": "登場作品:$(li)S.I.C. HERO SAGA MASKED RIDER DECADE EDITION -オーズの世界- (2015年小説刊行)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:jin_dogma_medal",
+			"title": " ",
+            "text": "ドロップするmob:$(li)$(l:ooo/mobs/shocker_greeed_mob)ショッカーグリード$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "badan_medal",
+			"title": "バダンメダル",
+			"text": "登場作品:$(li)S.I.C. HERO SAGA MASKED RIDER DECADE EDITION -オーズの世界- (2015年小説刊行)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:badan_medal",
+			"title": " ",
+            "text": "ドロップするmob:$(li)$(l:ooo/mobs/shocker_greeed_mob)ショッカーグリード$(/l)"
+		}
+	]
+}

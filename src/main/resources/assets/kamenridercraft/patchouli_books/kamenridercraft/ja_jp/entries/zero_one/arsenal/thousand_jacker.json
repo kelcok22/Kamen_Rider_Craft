@@ -1,0 +1,17 @@
+{
+	"name": "サウザンドジャッカー",
+	"icon": "kamenridercraft:thousand_jacker",
+	"category": "kamenridercraft:zero_one/arsenal",
+	"sortnum": 6,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダーゼロワン (2019年TV放送)$(br2)$(l:zero_one/riders/thouser)仮面ライダーサウザー$(/l)と$(l:zero_one/riders/eden)仮面ライダーエデン$(/l)と$(l:zero_one/riders/lucifer)仮面ライダールシファー$(/l)の使用する武器として登場しました。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:zero_one/thousand_jacker",
+          "text": "ドロップするmob:$(li)$(l:zero_one/mobs/ark_zero)仮面ライダーアークゼロ$(/l)"
+		}
+	]
+}

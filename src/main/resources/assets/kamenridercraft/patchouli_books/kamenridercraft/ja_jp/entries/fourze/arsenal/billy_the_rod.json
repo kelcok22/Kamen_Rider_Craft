@@ -1,0 +1,16 @@
+{
+	"name": "エレキモジュール ビリーザロッド",
+	"icon": "kamenridercraft:billy_the_rod",
+	"category": "kamenridercraft:fourze/arsenal",
+	"sortnum": 1,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダーフォーゼ (2011年TV放送)$(br2)$(l:fourze/riders/fourze#elekstates)エレキステイツ$(/l)の使用する武器として登場しました。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:fourze/billy_the_rod"
+		}
+	]
+}

@@ -1,0 +1,19 @@
+{
+	"name": "ガゼルスタッブ",
+	"icon": "kamenridercraft:gazelle_stab",
+	"category": "kamenridercraft:ryuki/arsenal",
+	"sortnum": 34,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダー龍騎 (2002年TV放送)$(br2)$(l:ryuki/riders/imperer)仮面ライダーインペラー$(/l)の使用する武器として登場しました。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:gazelle_stab",
+			"title": " ",
+			"text": "$(l:ryuki/arsenal/gazelle_stab_vent)スピンベント(インペラー)$(/l)を使用することで入手可能。"
+		}
+	]
+}

@@ -1,0 +1,21 @@
+{
+	"name": "仮面ライダーゲンム",
+	"icon": "kamenridercraft:ex_aid_logo",
+	"category": "kamenridercraft:ex_aid/mobs",
+	"sortnum": 2,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"entity": "kamenridercraft:genm_mob",
+			"text": "登場作品:$(li)仮面ライダーエグゼイド (2016年TV放送)$(br)体力: 45"
+		},
+		{
+			"type": "patchouli:text",
+			"text": "$(l:ex_aid/mobs/bugstervirus_mob)バグスターウイルス$(/l)を撃破した際に5％の確率で出現します。$(br2)特殊行動:$(li)$(l:ex_aid/items/rider_gashats#bakusou_bike_gashat)爆走バイクガシャット$(/l)をプレイヤーが所持している状態で体力が30を下回ると$(l:ex_aid/riders/genm#zombie_x)ゾンビゲーマーレベルX$(/l)に変身します。$(br2)ドロップ品$(li)2-4 $(l:ex_aid/items/blank_gashat)未完成のガシャット$(/l)$(li)1 $(l:ex_aid/items/rider_gashats#proto_bang_bang_shooting_gashat)プロトバンバンシューティングガシャット$(/l) (10%)$(li)1 $(l:ex_aid/items/rider_gashats#proto_mighty_action_x_gashat)プロトマイティアクションXガシャット$(/l) (10%)$(li)1 $(l:ex_aid/items/rider_gashats#proto_taddle_quest_gashat)プロトタドルクエストガシャット$(/l) (10%)$(li)1 $(l:ex_aid/items/rider_gashats#proto_gekitotsu_robots_gashat)プロトゲキトツロボッツガシャット$(/l) (10%)$(li)1 $(l:ex_aid/items/rider_gashats#proto_shakariki_sports_gashat)プロトシャカリキスポーツ$(/l) (10%)$(li)1 $(l:ex_aid/items/rider_gashats#proto_jet_combat_gashat)プロトジェットコンバットガシャット$(/l) (10%)"
+		},
+		{
+			"type": "patchouli:text",
+			"text": "$(li)1 $(l:ex_aid/items/rider_gashats#proto_doremifa_beat_gashat)プロトドレミファビートガシャット$(/l) (10%)$(li)1 $(l:ex_aid/items/rider_gashats#proto_bakusou_bike_gashat)プロト爆走バイクガシャット$(/l) (10%)$(li)1 $(l:ex_aid/items/rider_gashats#proto_giri_giri_chambara_gashat)プロトギリギリチャンバラガシャット$(/l) (10%)$(li)1 $(l:ex_aid/items/gashatrophies#shakariki_sports_gasha_trophy)ガシャットロフィー(シャカリキスポーツ)$(/l) (10%)$(li)1 $(l:ex_aid/items/rider_gashats#dangerous_zombie_gashat)デンジャラスゾンビガシャット$(/l) ($(l:ex_aid/items/rider_gashats#bakusou_bike_gashat)爆走バイクガシャット$(/l)を所持している状態でのみドロップ)$(li)1 $(l:geats/items/desire_cards#kuroto_dan_card)壇 黎斗デザイアカード$(/l) ($(l:ex_aid/items/rider_gashats#hyper_fumetsu_gashat)ハイパー不滅ガシャット$(/l)を所持している状態でのみドロップ)"
+		}
+	]
+}

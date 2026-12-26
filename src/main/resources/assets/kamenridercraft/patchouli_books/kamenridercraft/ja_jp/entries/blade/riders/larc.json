@@ -1,0 +1,21 @@
+{
+	"name": "仮面ライダーラルク",
+	"icon": "kamenridercraft:change_kerberos_larc",
+	"category": "kamenridercraft:blade/riders",
+	"sortnum": 6,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:larc_buckle\",Count:1b},{id:\"kamenridercraft:bladelegs\",Count:1b},{id:\"kamenridercraft:bladetroso\",Count:1b},{id:\"kamenridercraft:bladehead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": " ",
+			"text": ""
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーラルク",
+			"text": "登場作品:$(li)劇場版 仮面ライダー剣 MISSING ACE (2004年劇場公開)$(br2)$(l:blade/devices/larc_buckle)ラルクバックル$(/l)を使用することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇$(li)跳躍力上昇 II$(li)攻撃力上昇 II"
+		}
+	]
+}

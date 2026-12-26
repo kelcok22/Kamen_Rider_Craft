@@ -1,0 +1,19 @@
+{
+	"name": "ブラックドラグバイザーツバイ",
+	"icon": "kamenridercraft:black_drag_visor_zwei",
+	"category": "kamenridercraft:ryuki/arsenal",
+	"sortnum": 42,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)S.I.C. HERO SAGA MASKED RIDER RYUKI EDITION -IFの世界- (2005年小説刊行)$(br2)$(l:ryuki/riders/ryuga#survive)リュウガサバイブ$(/l)の使用する武器として登場しました。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:black_drag_visor_zwei",
+			"title": " ",
+			"text": "$(l:ryuki/arsenal/sowrd_vent_cards#black_drag_visor_zwei_vent)ソードベント(リュウガサバイブ)$(/l)を使用することで入手可能。"
+		}
+	]
+}

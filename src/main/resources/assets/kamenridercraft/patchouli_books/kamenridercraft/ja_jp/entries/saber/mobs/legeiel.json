@@ -1,0 +1,17 @@
+{
+	"name": "レジエル",
+	"icon": "kamenridercraft:saber_logo",
+	"category": "kamenridercraft:saber/mobs",
+	"sortnum": 7,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"entity": "kamenridercraft:legeiel",
+			"text": "登場作品:$(li)仮面ライダーセイバー (2020年TV放送)$(br)体力: 100"
+		},
+		{
+			"type": "patchouli:text",
+			"text": "$(l:saber/mobs/shimi)シミー$(/l)を撃破した際に2％の確率で出現します。$(br2)特殊行動:$(li)$(l:saber/items/wonder_ride_books#primitive_dragon_wonder_ride_book)プリミティブドラゴン$(/l)を所持している状態で撃破すると$(l:saber/mobs/legeiel_forbidden)レジエル・フォビドゥン$(/l)が出現します。$(br2)ドロップ品$(li)4-6 $(l:saber/items/blank_wonder_ride_book)ブランクワンダーライドブック$(/l)$(li)1 $(l:saber/items/blank_wonder_world_story_wonder_ride_book)ブランクワンダーワールド物語ワンダーライドブック$(/l)"
+		}
+	]
+}

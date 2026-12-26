@@ -1,0 +1,850 @@
+{
+	"name": "プログライズキー",
+	"icon": "kamenridercraft:rising_hopper_progrisekey",
+	"category": "kamenridercraft:zero_one/items",
+	"sortnum": 3,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"anchor": "rising_hopper_progrisekey",
+			"text": "登場作品:$(li)仮面ライダーゼロワン (2019年TV放送)$(br2)$(l:zero_one/devices/hiden_zero_one_driver#hiden_zero_one_driver)飛電ゼロワンドライバー(ゼロワン)$(/l)の作成に使用されます。$(br2)$(l:zero_one/devices/metsuboujinrai_forceriser#forceriser_001)滅亡迅雷フォースライザー(ゼロゼロワン)$(/l)の作成に使用されます。$(br2)$(l:zero_one/devices/hiden_zero_one_driver#hiden_zero_one_driver)飛電ゼロワンドライバー(ゼロワン)$(/l)装備時に使用すると$(l:zero_one/riders/zero_one#rising_hopper)ライジングホッパー$(/l)に変身できます。$(br2)$(l:zero_one/devices/aims_shotriser#shotriser_vulcan)エイムズショットライザー(バルカン)$(/l)装備時に使用すると$(l:zero_one/riders/vulcan#rising_hopper)ライジングホッパー$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:rising_hopper_progrisekey",
+			"text": "$(l:misc/blocks/machine_blocks#hiden_3d_printer)飛電3dプリンター$(/l)に$(l:zero_one/items/blank_progrisekey)ブランクプログライズキー$(/l)を使用することで入手可能。$(br2)ドロップするmob:$(li)$(l:zero_one/mobs/trilobite_magia)トリロバイトマギア$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "shining_hopper_progrisekey",
+			"title": "シャイニングホッパープログライズキー",
+			"text": "登場作品:$(li)仮面ライダーゼロワン (2019年TV放送)$(br2)$(l:zero_one/devices/hiden_zero_one_driver#hiden_zero_one_driver)飛電ゼロワンドライバー(ゼロワン)$(/l)装備時に使用すると$(l:zero_one/riders/zero_one#shining_hopper)シャイニングホッパー$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:shining_hopper_progrisekey",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#hiden_3d_printer)飛電3dプリンター$(/l)に$(l:zero_one/items/blank_progrisekey)ブランクプログライズキー$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "shining_assault_hopper_progrisekey",
+			"title": "シャイニングアサルトホッパープログライズキー",
+			"text": "登場作品:$(li)仮面ライダーゼロワン (2019年TV放送)$(br2)$(l:zero_one/devices/hiden_zero_one_driver#hiden_zero_one_driver)飛電ゼロワンドライバー(ゼロワン)$(/l)装備時に使用すると$(l:zero_one/riders/zero_one#shining_assault_hopper)シャイニングアサルトホッパー$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:zero_one/shining_assault_hopper_progrisekey"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "metalcluster_hopper_progrisekey",
+			"title": "メタルクラスタホッパープログライズキー",
+			"text": "登場作品:$(li)仮面ライダーゼロワン (2019年TV放送)$(br2)$(l:zero_one/devices/hiden_zero_one_driver#hiden_zero_one_driver)飛電ゼロワンドライバー(ゼロワン)$(/l)装備時に使用すると$(l:zero_one/riders/zero_one#metalcluster_hopper)メタルクラスタホッパー$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:zero_one/metalcluster_hopper_progrisekey"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "zero_two_progrisekey",
+			"title": "ゼロツープログライズキー",
+			"text": "登場作品:$(li)仮面ライダーゼロワン (2019年TV放送)$(br2)$(l:zero_one/devices/hiden_zero_two_driver)飛電ゼロツードライバー$(/l)の作成に使用されます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:zero_one/zero_two_progrisekey"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "red_rising_hopper_progrisekey",
+			"title": "レッドライジングホッパープログライズキー",
+			"text": "登場作品:$(li)DX飛電ゼロワンドライバー LIMITED RED (2020年玩具収録)$(br2)$(l:zero_one/devices/ragnarok_driver)ラグナロクドライバー$(/l)の作成に使用されます。$(br2)$(l:zero_one/devices/hiden_zero_one_driver#hiden_zero_one_driver)飛電ゼロワンドライバー(ゼロワン)$(/l)装備時に使用すると$(l:zero_one/riders/zero_one#red_rising_hopper)レッドライジングホッパー$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:red_rising_hopper_progrisekey",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#hiden_3d_printer)飛電3dプリンター$(/l)に$(l:zero_one/items/blank_progrisekey)ブランクプログライズキー$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "realize_rising_hopper_progrisekey",
+			"title": "ライジングホッパープログライズキー ゼロワンリアライズVer",
+			"text": "登場作品:$(li)仮面ライダーゼロワン (2019年TV放送)$(br2)$(l:zero_one/devices/hiden_zero_one_driver#hiden_zero_one_driver)飛電ゼロワンドライバー(ゼロワン)$(/l)装備時に使用すると$(l:zero_one/riders/zero_one#realizing_hopper)リアライジングホッパー$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:zero_one/realize_rising_hopper_progrisekey"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "hellrise_progrisekey",
+			"title": "ヘルライズプログライズキー",
+			"text": "登場作品:$(li)劇場版 仮面ライダーゼロワン REAL×TIME (2020年劇場公開)$(br2)$(l:zero_one/devices/hiden_zero_one_driver#hiden_zero_one_driver)飛電ゼロワンドライバー(ゼロワン)$(/l)装備時に使用すると$(l:zero_one/riders/zero_one#hellrising_hopper)ヘルライジングホッパー$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:hellrise_progrisekey",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:zero_one/mobs/eden)仮面ライダーエデン$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "zero_three_progrisekey",
+			"title": "ゼロスリープログライズキー",
+			"text": "登場作品:$(li)仮面ライダーアウトサイダーズ (2022年配信開始)$(br2)$(l:zero_one/devices/hiden_zero_three_driver)飛電ゼロスリードライバー$(/l)の作成に使用されます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:zero_one/zero_three_progrisekey"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "biting_shark_progrisekey",
+			"title": "バイティングシャークプログライズキー",
+			"text": "登場作品:$(li)仮面ライダーゼロワン (2019年TV放送)$(br2)$(l:zero_one/devices/hiden_zero_one_driver#hiden_zero_one_driver)飛電ゼロワンドライバー(ゼロワン)$(/l)装備時に使用すると$(l:zero_one/riders/zero_one#biting_shark)バイティングシャーク$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:biting_shark_progrisekey",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#hiden_3d_printer)飛電3dプリンター$(/l)に$(l:zero_one/items/blank_progrisekey)ブランクプログライズキー$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "flaming_tiger_progrisekey",
+			"title": "フレイミングタイガープログライズキー",
+			"text": "登場作品:$(li)仮面ライダーゼロワン (2019年TV放送)$(br2)$(l:zero_one/devices/hiden_zero_one_driver#hiden_zero_one_driver)飛電ゼロワンドライバー(ゼロワン)$(/l)装備時に使用すると$(l:zero_one/riders/zero_one#flaming_tiger)フレイミングタイガー$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:flaming_tiger_progrisekey",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#hiden_3d_printer)飛電3dプリンター$(/l)に$(l:zero_one/items/blank_progrisekey)ブランクプログライズキー$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "freezing_bear_progrisekey",
+			"title": "フリージングベアープログライズキー",
+			"text": "登場作品:$(li)仮面ライダーゼロワン (2019年TV放送)$(br2)$(l:zero_one/devices/hiden_zero_one_driver#hiden_zero_one_driver)飛電ゼロワンドライバー(ゼロワン)$(/l)装備時に使用すると$(l:zero_one/riders/zero_one#freezing_bear)フリージングベアー$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:freezing_bear_progrisekey",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#hiden_3d_printer)飛電3dプリンター$(/l)に$(l:zero_one/items/blank_progrisekey)ブランクプログライズキー$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "breaking_mammoth_progrisekey",
+			"title": "ブレイキングマンモスプログライズキー",
+			"text": "登場作品:$(li)仮面ライダーゼロワン (2019年TV放送)$(br2)$(l:zero_one/devices/hiden_zero_one_driver#hiden_zero_one_driver)飛電ゼロワンドライバー(ゼロワン)$(/l)装備時に使用すると$(l:zero_one/riders/zero_one#breaking_mammoth)ブレイキングマンモス$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:breaking_mammoth_progrisekey",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#hiden_3d_printer)飛電3dプリンター$(/l)に$(l:zero_one/items/blank_progrisekey)ブランクプログライズキー$(/l)を使用することで入手可能。$(br2)ドロップするmob:$(li)$(l:zero_one/mobs/giger)ギーガー$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "sparking_giraffe_progrisekey",
+			"title": "スパーキングジラフプログライズキー",
+			"text": "登場作品:$(li)仮面ライダーゼロワン (2019年TV放送)$(br2)$(l:zero_one/devices/hiden_zero_one_driver#hiden_zero_one_driver)飛電ゼロワンドライバー(ゼロワン)$(/l)装備時に使用すると$(l:zero_one/riders/zero_one#sparking_giraffe)スパーキングジラフ$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:sparking_giraffe_progrisekey",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#zaia_3d_printer)ザイア3dプリンター$(/l)に$(l:zero_one/items/blank_progrisekey)ブランクプログライズキー$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "amazing_hercules_progrisekey",
+			"title": "アメイジングヘラクレスプログライズキー",
+			"text": "登場作品:$(li)仮面ライダーゼロワン (2019年TV放送)$(br2)$(l:zero_one/devices/hiden_zero_one_driver#hiden_zero_one_driver)飛電ゼロワンドライバー(ゼロワン)$(/l)装備時に使用すると$(l:zero_one/riders/zero_one#amazing_hercules)アメイジングヘラクレス$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:amazing_hercules_progrisekey",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#zaia_3d_printer)ザイア3dプリンター$(/l)に$(l:zero_one/items/blank_progrisekey)ブランクプログライズキー$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "crushing_buffalo_progrisekey",
+			"title": "クラッシングバッファロープログライズキー",
+			"text": "登場作品:$(li)仮面ライダーゼロワン (2019年TV放送)$(br2)$(l:zero_one/devices/raidriser#raidriser_buffalo)レイドライザー(クラッシングバッファローレイダー)$(/l)の作成に使用されます。$(br2)$(l:zero_one/devices/hiden_zero_one_driver#hiden_zero_one_driver)飛電ゼロワンドライバー(ゼロワン)$(/l)装備時に使用すると$(l:zero_one/riders/zero_one#crushing_buffalo)クラッシングバッファロー$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:crushing_buffalo_progrisekey",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:zero_one/mobs/raider)レイダー$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "exciting_stag_progrisekey",
+			"title": "エキサイティングスタッグプログライズキー",
+			"text": "登場作品:$(li)仮面ライダーゼロワン (2019年TV放送)$(br2)$(l:zero_one/devices/hiden_zero_one_driver#hiden_zero_one_driver)飛電ゼロワンドライバー(ゼロワン)$(/l)装備時に使用すると$(l:zero_one/riders/zero_one#exciting_stag)エキサイティングスタッグ$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:exciting_stag_progrisekey",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#zaia_3d_printer)ザイア3dプリンター$(/l)に$(l:zero_one/items/blank_progrisekey)ブランクプログライズキー$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "gatling_hedgehog_progrisekey",
+			"title": "ガトリングヘッジホッグプログライズキー",
+			"text": "登場作品:$(li)仮面ライダーゼロワン (2019年TV放送)$(br2)$(l:zero_one/devices/hiden_zero_one_driver#hiden_zero_one_driver)飛電ゼロワンドライバー(ゼロワン)$(/l)装備時に使用すると$(l:zero_one/riders/zero_one#gatling_hedgehog)ガトリングヘッジホッグ$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:gatling_hedgehog_progrisekey",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#zaia_3d_printer)ザイア3dプリンター$(/l)に$(l:zero_one/items/blank_progrisekey)ブランクプログライズキー$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "trapping_spider_progrisekey",
+			"title": "トラッピングスパイダープログライズキー",
+			"text": "登場作品:$(li)仮面ライダーゼロワン (2019年TV放送)$(br2)$(l:zero_one/devices/hiden_zero_one_driver#hiden_zero_one_driver)飛電ゼロワンドライバー(ゼロワン)$(/l)装備時に使用すると$(l:zero_one/riders/zero_one#trapping_spider)トラッピングスパイダー$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:trapping_spider_progrisekey",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#zaia_3d_printer)ザイア3dプリンター$(/l)に$(l:zero_one/items/blank_progrisekey)ブランクプログライズキー$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "storming_penguin_progrisekey",
+			"title": "ストーミングペンギンプログライズキー",
+			"text": "登場作品:$(li)仮面ライダーゼロワン (2019年TV放送)$(br2)$(l:zero_one/devices/raidriser#raidriser_penguin)レイドライザー(ストーミングペンギンレイダー)$(/l)の作成に使用されます。$(br2)$(l:zero_one/devices/hiden_zero_one_driver#hiden_zero_one_driver)飛電ゼロワンドライバー(ゼロワン)$(/l)装備時に使用すると$(l:zero_one/riders/zero_one#storming_penguin)ストーミングペンギン$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:storming_penguin_progrisekey",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:zero_one/mobs/raider)レイダー$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "hopping_kangaroo_progrisekey",
+			"title": "ホッピングカンガループログライズキー",
+			"text": "登場作品:$(li)仮面ライダーゼロワン カンガルーからナニが飛び出す？ソンナの自分でカンガルー！ はい、或人じゃないと！！ (2019年OV発売)$(br2)$(l:zero_one/devices/hiden_zero_one_driver#hiden_zero_one_driver)飛電ゼロワンドライバー(ゼロワン)$(/l)装備時に使用すると$(l:zero_one/riders/zero_one#hopping_kangaroo)ホッピングカンガルー$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:hopping_kangaroo_progrisekey",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#hiden_3d_printer)飛電3dプリンター$(/l)に$(l:zero_one/items/blank_progrisekey)ブランクプログライズキー$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "splashing_whale_progrisekey",
+			"title": "スプラッシングホエールプログライズキー",
+			"text": "登場作品:$(li)仮面ライダーゼロワン (2019年TV放送)$(br2)$(l:zero_one/devices/raidriser#raidriser_whale)レイドライザー(スプラッシングホエールレイダー)$(/l)の作成に使用されます。$(br2)$(l:zero_one/devices/hiden_zero_one_driver#hiden_zero_one_driver)飛電ゼロワンドライバー(ゼロワン)$(/l)装備時に使用すると$(l:zero_one/riders/zero_one#splashing_whale)スプラッシングホエール$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:splashing_whale_progrisekey",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:zero_one/mobs/raider)レイダー$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "dynamaiting_lion_progrisekey",
+			"title": "ダイナマイティングライオン",
+			"text": "登場作品:$(li)仮面ライダーゼロワン (2019年TV放送)$(br2)$(l:zero_one/devices/raidriser#raidriser_lion)レイドライザー(ダイナマイティングライオンレイダー)$(/l)の作成に使用されます。$(br2)$(l:zero_one/devices/hiden_zero_one_driver#hiden_zero_one_driver)飛電ゼロワンドライバー(ゼロワン)$(/l)装備時に使用すると$(l:zero_one/riders/zero_one#dynamaiting_lion)ダイナマイティングライオン$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:dynamaiting_lion_progrisekey",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:zero_one/mobs/raider)レイダー$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "scouting_panda_progrisekey",
+			"title": "スカウティングパンダプログライズキー",
+			"text": "登場作品:$(li)仮面ライダーゼロワン (2019年TV放送)$(br2)$(l:zero_one/devices/raidriser#raidriser_panda)レイドライザー(スカウティングパンダレイダー)$(/l)の作成に使用されます。$(br2)$(l:zero_one/devices/hiden_zero_one_driver#hiden_zero_one_driver)飛電ゼロワンドライバー(ゼロワン)$(/l)装備時に使用すると$(l:zero_one/riders/zero_one#scouting_panda)スカウティングパンダ$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:scouting_panda_progrisekey",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:zero_one/mobs/raider)レイダー$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "invading_horseshoe_crab_progrisekey",
+			"title": "インベンディングホースシュークラブプログライズキー",
+			"text": "登場作品:$(li)仮面ライダーゼロワン (2019年TV放送)$(br2)$(l:zero_one/devices/raidriser#raidriser_battle)レイドライザー(バトルレイダー)$(/l)の作成に使用されます。$(br2)$(l:zero_one/devices/hiden_zero_one_driver#hiden_zero_one_driver)飛電ゼロワンドライバー(ゼロワン)$(/l)装備時に使用すると$(l:zero_one/riders/zero_one#invading_horseshoe_crab)インベンディングホースシュークラブ$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:invading_horseshoe_crab_progrisekey",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:zero_one/mobs/raider)レイダー$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "shooting_wolf_progrisekey",
+			"title": "シューティングウルフプログライズキー",
+			"text": "登場作品:$(li)仮面ライダーゼロワン (2019年TV放送)$(br2)$(l:zero_one/devices/aims_shotriser#shotriser_vulcan)エイムズショットライザー(バルカン)$(/l)の作成に使用されます。$(br2)$(l:zero_one/devices/aims_shotriser#shotriser_vulcan)エイムズショットライザー(バルカン)$(/l)装備時に使用すると$(l:zero_one/riders/vulcan#shooting_wolf)シューティングウルフ$(/l)に変身できます。$(br2)$(l:zero_one/devices/hiden_zero_one_driver#hiden_zero_one_driver)飛電ゼロワンドライバー(ゼロワン)$(/l)装備時に使用すると$(l:zero_one/riders/zero_one#shooting_wolf)シューティングウルフ$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:shooting_wolf_progrisekey",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:zero_one/mobs/trilobite_magia)トリロバイトマギア$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "assault_wolf_progrisekey",
+			"title": "アサルトウルフプログライズキー",
+			"text": "登場作品:$(li)仮面ライダーゼロワン (2019年TV放送)$(br2)$(l:zero_one/devices/aims_shotriser#shotriser_vulcan)エイムズショットライザー(バルカン)$(/l)装備時に使用すると$(l:zero_one/riders/vulcan#assault_wolf)アサルトウルフ$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:assault_wolf_progrisekey",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#zaia_3d_printer)ザイア3dプリンター$(/l)に$(l:zero_one/items/blank_progrisekey)ブランクプログライズキー$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "rampage_gatling_progrisekey",
+			"title": "ランペイジガトリングプログライズキー",
+			"text": "登場作品:$(li)仮面ライダーゼロワン (2019年TV放送)$(br2)$(l:zero_one/devices/aims_shotriser#shotriser_vulcan)エイムズショットライザー(バルカン)$(/l)装備時に使用すると$(l:zero_one/riders/vulcan#rampage_gatling)ランペイジバルカン$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:zero_one/rampage_gatling_progrisekey"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "punching_kong_progrisekey",
+			"title": "パンチングコングプログライズキー",
+			"text": "登場作品:$(li)仮面ライダーゼロワン (2019年TV放送)$(br2)$(l:zero_one/devices/aims_shotriser#shotriser_vulcan)エイムズショットライザー(バルカン)$(/l)装備時に使用すると$(l:zero_one/riders/vulcan#punching_kong)パンチングコング$(/l)に変身できます。$(br2)$(l:zero_one/devices/hiden_zero_one_driver#hiden_zero_one_driver)飛電ゼロワンドライバー(ゼロワン)$(/l)装備時に使用すると$(l:zero_one/riders/zero_one#punching_kong)パンチングコング$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:punching_kong_progrisekey",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#zaia_3d_printer)ザイア3dプリンター$(/l)に$(l:zero_one/items/blank_progrisekey)ブランクプログライズキー$(/l)を使用することで入手可能。$(br2)ドロップするmob:$(li)$(l:zero_one/mobs/dodo_magia_chick)ドードーマギア・ヒナ$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "rushing_cheetah_progrisekey",
+			"title": "ラッシングチータープログライズキー",
+			"text": "登場作品:$(li)仮面ライダーゼロワン (2019年TV放送)$(br2)$(l:zero_one/devices/aims_shotriser#shotriser_valkyrie)エイムズショットライザー(バルキリー)$(/l)の作成に使用されます。$(br2)$(l:zero_one/devices/aims_shotriser#shotriser_valkyrie)エイムズショットライザー(バルキリー)$(/l)装備時に使用すると$(l:zero_one/riders/valkyrie#rushing_cheetah)ラッシングチーター$(/l)に変身できます。$(br2)$(l:zero_one/devices/hiden_zero_one_driver#hiden_zero_one_driver)飛電ゼロワンドライバー(ゼロワン)$(/l)装備時に使用すると$(l:zero_one/riders/zero_one#rushing_cheetah)ラッシングチーター$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:rushing_cheetah_progrisekey",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:zero_one/mobs/trilobite_magia)トリロバイトマギア$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "lightning_hornet_progrisekey",
+			"title": "ライトニングホーネットプログライズキー",
+			"text": "登場作品:$(li)仮面ライダーゼロワン (2019年TV放送)$(br2)$(l:zero_one/devices/aims_shotriser#shotriser_valkyrie)エイムズショットライザー(バルキリー)$(/l)装備時に使用すると$(l:zero_one/riders/valkyrie#lightning_hornet)ライトニングホーネット$(/l)に変身できます。$(br2)$(l:zero_one/devices/hiden_zero_one_driver#hiden_zero_one_driver)飛電ゼロワンドライバー(ゼロワン)$(/l)装備時に使用すると$(l:zero_one/riders/zero_one#lightning_hornet)ライトニングホーネット$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:lightning_hornet_progrisekey",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#zaia_3d_printer)ザイア3dプリンター$(/l)に$(l:zero_one/items/blank_progrisekey)ブランクプログライズキー$(/l)を使用することで入手可能。$(br2)ドロップするmob:$(li)$(l:zero_one/mobs/dodo_magia_chick)ドードーマギア・ヒナ$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "fighting_jackal_progrisekey",
+			"title": "ファイティングジャッカルプログライズキー",
+			"text": "登場作品:$(li)仮面ライダーゼロワン (2019年TV放送)$(br2)$(l:zero_one/devices/raidriser#raidriser_jackal)レイドライザー(ファイティングジャッカルレイダー)$(/l)の作成に使用されます。$(br2)$(l:zero_one/devices/hiden_zero_one_driver#hiden_zero_one_driver)飛電ゼロワンドライバー(ゼロワン)$(/l)装備時に使用すると$(l:zero_one/riders/zero_one#fighting_jackal)ファイティングジャッカル$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:fighting_jackal_progrisekey",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:zero_one/mobs/raider)レイダー$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "sting_scorpion_progrisekey",
+			"title": "スティングスコーピオンプログライズキー",
+			"text": "登場作品:$(li)仮面ライダーゼロワン (2019年TV放送)$(br2)$(l:zero_one/devices/metsuboujinrai_forceriser#forceriser_horobi)滅亡迅雷フォースライザー(滅)$(/l)の作成に使用されます。$(br2)$(l:zero_one/devices/hiden_zero_one_driver#hiden_zero_one_driver)飛電ゼロワンドライバー(ゼロワン)$(/l)装備時に使用すると$(l:zero_one/riders/zero_one#sting_scorpion)スティングスコーピオン$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:sting_scorpion_progrisekey",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#zaia_3d_printer)ザイア3dプリンター$(/l)に$(l:zero_one/items/blank_progrisekey)ブランクプログライズキー$(/l)を使用することで入手可能。$(br2)ドロップするmob:$(li)$(l:zero_one/mobs/horobi)仮面ライダー滅$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "ark_scorpion_progrisekey",
+			"title": "アークスコーピオンプログライズキー",
+			"text": "登場作品:$(li)仮面ライダーゼロワン (2019年TV放送)$(br2)$(l:zero_one/devices/zetsumetsu_driver)絶滅ドライバー$(/l)の作成に使用されます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:ark_scorpion_progrisekey",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:zero_one/mobs/ark_zero)仮面ライダーアークゼロ$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "flying_falcon_progrisekey",
+			"title": "フライングファルコンプログライズキー",
+			"text": "登場作品:$(li)仮面ライダーゼロワン (2019年TV放送)$(br2)$(l:zero_one/devices/metsuboujinrai_forceriser#forceriser_jin)滅亡迅雷フォースライザー(迅)$(/l)の作成に使用されます。$(br2)$(l:zero_one/devices/hiden_zero_one_driver#hiden_zero_one_driver)飛電ゼロワンドライバー(ゼロワン)$(/l)装備時に使用すると$(l:zero_one/riders/zero_one#flying_falcon)フライングファルコン$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:flying_falcon_progrisekey",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#hiden_3d_printer)飛電3dプリンター$(/l)に$(l:zero_one/items/blank_progrisekey)ブランクプログライズキー$(/l)を使用することで入手可能。$(br2)ドロップするmob:$(li)$(l:zero_one/mobs/jin)仮面ライダー迅$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "burning_falcon_progrisekey",
+			"title": "バーニングファルコンプログライズキー",
+			"text": "登場作品:$(li)仮面ライダーゼロワン (2019年TV放送)$(br2)$(l:zero_one/devices/zaia_slashriser)ザイアスラッシュライザー(迅)$(/l)の作成に使用されます。$(br2)$(l:zero_one/devices/hiden_zero_one_driver#hiden_zero_one_driver)飛電ゼロワンドライバー(ゼロワン)$(/l)装備時に使用すると$(l:zero_one/riders/zero_one#burning_falcon)バーニングファルコン$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:burning_falcon_progrisekey",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:zero_one/mobs/jin)仮面ライダー迅$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "amazing_caucasus_progrisekey",
+			"title": "アメイジングコーカサスプログライズキー",
+			"text": "登場作品:$(li)仮面ライダーゼロワン (2019年TV放送)$(br2)$(l:zero_one/devices/zaia_thousandriver#zaia_thousandriver)ザイアサウザンドライバー(サウザー)$(/l)の作成に使用されます。$(br2)$(l:zero_one/devices/hiden_zero_one_driver#hiden_zero_one_driver)飛電ゼロワンドライバー(ゼロワン)$(/l)装備時に使用すると$(l:zero_one/riders/zero_one#amazing_caucasus)アメイジングコーカサス$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:amazing_caucasus_progrisekey",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#zaia_3d_printer)ザイア3dプリンター$(/l)に$(l:zero_one/items/blank_progrisekey)ブランクプログライズキー$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "thousand_ark_progrisekey",
+			"title": "サウザンドアークプログライズキー",
+			"text": "登場作品:$(li)仮面ライダーゲンムズ スマートブレインと1000％のクライシス (2022年配信開始)$(br2)$(l:zero_one/devices/ark_driver_zero#ark_driver_zero_thousand_ark)アークドライバーゼロ(サウザンドアーク)$(/l)の作成に使用されます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:zero_one/thousand_ark_progrisekey"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "ark_one_progrisekey",
+			"title": "アークワンプログライズキー",
+			"text": "登場作品:$(li)仮面ライダーゼロワン (2019年TV放送)$(br2)$(l:zero_one/devices/ark_driver_zero#ark_driver_zero)アークドライバーゼロ(アークゼロ)$(/l)装備時に使用すると$(l:zero_one/riders/ark_zero)仮面ライダーアークゼロ$(/l)及び$(l:zero_one/riders/ark_zero#ark_one)仮面ライダーアークワン$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:ark_one_progrisekey",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:zero_one/mobs/ark_zero)仮面ライダーアークゼロ$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "ark_zero_one_progrisekey",
+			"title": "アークゼロワンプログライズキー",
+			"text": "登場作品:$(li)仮面ライダーゼロワン ファイナルステージ&番組キャストトークショー (2020年上演)$(br2)$(l:zero_one/devices/hiden_zero_one_driver#hiden_zero_one_driver_azu)飛電ゼロワンドライバー(アークゼロワン)$(/l)の作成に使用されます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:ark_zero_one_progrisekey",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:zero_one/mobs/ark_zero)仮面ライダーアークゼロ$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "crowding_hopper_progrisekey",
+			"title": "クラウディングホッパープログライズキー",
+			"text": "登場作品:$(li)劇場版 仮面ライダーゼロワン REAL×TIME (2020年劇場公開)$(br2)$(l:zero_one/devices/slashabaddoriser#slash_abaddo_riser)スラッシュアバドライザー(アバドン)$(/l)の作成に使用されます。$(br)$(l:zero_one/devices/shotabaddoriser#shot_abaddo_riser)ショットアバドライザー(アバドン)$(/l)の作成に使用されます。$(br)$(l:zero_one/devices/slashabaddoriser#slash_abaddo_riser_r)スラッシュアバドライザー(アバドンベル)$(/l)の作成に使用されます。$(br)$(l:zero_one/devices/shotabaddoriser#shot_abaddo_riser_g)ショットアバドライザー(アバドンムーア)$(/l)の作成に使用されます。$(br)$(l:zero_one/devices/shotabaddoriser#shot_abaddo_riser_b)ショットアバドライザー(アバドンルーゴ)$(/l)の作成に使用されます。$(br)$(l:zero_one/devices/slashabaddoriser#slash_abaddo_riser_o)スラッシュアバドライザー(アバドンブガ)$(/l)の作成に使用されます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:crowding_hopper_progrisekey",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:zero_one/mobs/abaddon_commander)仮面ライダーアバドン(指揮官仕様)$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "zein_progrisekey",
+			"title": "ゼインプログライズキー",
+			"text": "登場作品:$(li)仮面ライダーアウトサイダーズ (2022年配信開始)$(br2)$(l:zero_one/devices/zein_driver)ゼインドライバー$(/l)の作成に使用されます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:zein_progrisekey",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:zero_one/mobs/zein)仮面ライダーゼイン$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "thousand_key",
+			"title": "サウザンドキー",
+			"text": "登場作品:$(li)仮面ライダーゼロワン (2022年アメコミ連載)$(br2)$(l:zero_one/devices/ragnarok_driver)ラグナロクドライバー$(/l)装備時に使用すると$(l:zero_one/riders/ragnarok#apocalypse_reboot)ラグナロク$(/l)または$(l:zero_one/riders/ragnarok#supreme)スプリーム$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:thousand_key",
+			"title": " ",
+			"text": "$(l:misc/villagers#humagear_villager)ヒューマギア(村人)$(/l)との取引で入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "is_progrisekey",
+			"title": "セレクタリー：イズ",
+			"text": "登場作品:$(li)仮面ライダーゼロワン (2019年TV放送)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:is_progrisekey",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#hiden_3d_printer)飛電3dプリンター$(/l)に$(l:zero_one/items/humagear_progrisekey)ブランクヒューマギアプログライズキー$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "uchuyaro_subaru_progrisekey",
+			"title": "アストロノート：ウチュウヤロウスバル",
+			"text": "登場作品:$(li)仮面ライダーゼロワン (2019年TV放送)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:uchuyaro_subaru_progrisekey",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#hiden_3d_printer)飛電3dプリンター$(/l)に$(l:zero_one/items/humagear_progrisekey)ブランクヒューマギアプログライズキー$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "saikyo_takumi_oyakata_progrisekey",
+			"title": "カーペンター：サイキョウタクミオヤカタ",
+			"text": "登場作品:$(li)仮面ライダーゼロワン (2019年TV放送)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:saikyo_takumi_oyakata_progrisekey",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#hiden_3d_printer)飛電3dプリンター$(/l)に$(l:zero_one/items/humagear_progrisekey)ブランクヒューマギアプログライズキー$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "dr_omigoto_progrisekey",
+			"title": "ドクター：ドクターオミゴト",
+			"text": "登場作品:$(li)仮面ライダーゼロワン (2019年TV放送)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:dr_omigoto_progrisekey",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#hiden_3d_printer)飛電3dプリンター$(/l)に$(l:zero_one/items/humagear_progrisekey)ブランクヒューマギアプログライズキー$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "sumida_smile_progrisekey",
+			"title": "リアルター：スミダスマイル",
+			"text": "登場作品:$(li)仮面ライダーゼロワン (2019年TV放送)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:sumida_smile_progrisekey",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#hiden_3d_printer)飛電3dプリンター$(/l)に$(l:zero_one/items/humagear_progrisekey)ブランクヒューマギアプログライズキー$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "mamoru_progrisekey",
+			"title": "セキュリティーガード：マモル",
+			"text": "登場作品:$(li)仮面ライダーゼロワン (2019年TV放送)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:mamoru_progrisekey",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#hiden_3d_printer)飛電3dプリンター$(/l)に$(l:zero_one/items/humagear_progrisekey)ブランクヒューマギアプログライズキー$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "bengoshi_bingo_progrisekey",
+			"title": "ロイヤー：ベンゴシビンゴ",
+			"text": "登場作品:$(li)仮面ライダーゼロワン (2019年TV放送)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:bengoshi_bingo_progrisekey",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#hiden_3d_printer)飛電3dプリンター$(/l)に$(l:zero_one/items/humagear_progrisekey)ブランクヒューマギアプログライズキー$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "ikkan_nigiro_progrisekey",
+			"title": "スシシェフ：イッカンニギロー",
+			"text": "登場作品:$(li)仮面ライダーゼロワン (2019年TV放送)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:ikkan_nigiro_progrisekey",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#hiden_3d_printer)飛電3dプリンター$(/l)に$(l:zero_one/items/humagear_progrisekey)ブランクヒューマギアプログライズキー$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "matsuda_enji_progrisekey",
+			"title": "アクター：マツダエンジ",
+			"text": "登場作品:$(li)仮面ライダーゼロワン (2019年TV放送)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:matsuda_enji_progrisekey",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#hiden_3d_printer)飛電3dプリンター$(/l)に$(l:zero_one/items/humagear_progrisekey)ブランクヒューマギアプログライズキー$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "morifude_g_pen_progrisekey",
+			"title": "カートゥーニスト：モリフデジーペン",
+			"text": "登場作品:$(li)仮面ライダーゼロワン (2019年TV放送)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:morifude_g_pen_progrisekey",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#hiden_3d_printer)飛電3dプリンター$(/l)に$(l:zero_one/items/humagear_progrisekey)ブランクヒューマギアプログライズキー$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "fukkinhoukai_taro_progrisekey",
+			"title": "コメディアン：フッキンホウカイタロウ",
+			"text": "登場作品:$(li)仮面ライダーゼロワン (2019年TV放送)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:fukkinhoukai_taro_progrisekey",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#hiden_3d_printer)飛電3dプリンター$(/l)に$(l:zero_one/items/humagear_progrisekey)ブランクヒューマギアプログライズキー$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "shesta_progrisekey",
+			"title": "セレクタリー：シェスタ",
+			"text": "登場作品:$(li)仮面ライダーゼロワン (2019年TV放送)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:shesta_progrisekey",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#hiden_3d_printer)飛電3dプリンター$(/l)に$(l:zero_one/items/humagear_progrisekey)ブランクヒューマギアプログライズキー$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "love_chan_progrisekey",
+			"title": "テニスコーチ：ラブチャン",
+			"text": "登場作品:$(li)仮面ライダーゼロワン (2019年TV放送)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:love_chan_progrisekey",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#hiden_3d_printer)飛電3dプリンター$(/l)に$(l:zero_one/items/humagear_progrisekey)ブランクヒューマギアプログライズキー$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "hakase_bot_progrisekey",
+			"title": "インベンター：ハカセボット",
+			"text": "登場作品:$(li)仮面ライダーゼロワン (2019年TV放送)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:hakase_bot_progrisekey",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#hiden_3d_printer)飛電3dプリンター$(/l)に$(l:zero_one/items/humagear_progrisekey)ブランクヒューマギアプログライズキー$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "okureru_progrisekey",
+			"title": "ポストマン：オクレル",
+			"text": "登場作品:$(li)仮面ライダーゼロワン (2019年TV放送)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:okureru_progrisekey",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#hiden_3d_printer)飛電3dプリンター$(/l)に$(l:zero_one/items/humagear_progrisekey)ブランクヒューマギアプログライズキー$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "delmo_progrisekey",
+			"title": "ファッションモデル：デルモ",
+			"text": "登場作品:$(li)仮面ライダーゼロワン (2019年TV放送)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:delmo_progrisekey",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#hiden_3d_printer)飛電3dプリンター$(/l)に$(l:zero_one/items/humagear_progrisekey)ブランクヒューマギアプログライズキー$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "matsurida_z_progrisekey",
+			"title": "フェスティバルエンターテイナー：マツリダゼット",
+			"text": "登場作品:$(li)仮面ライダーゼロワン (2019年TV放送)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:matsurida_z_progrisekey",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:zero_one/mobs/dodo_magia)ドードーマギア$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "horobi_progrisekey",
+			"title": "滅のプログライズキー",
+			"text": "登場作品:$(li)仮面ライダーゼロワン (2019年TV放送)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:horobi_progrisekey",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:zero_one/mobs/horobi)仮面ライダー滅$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "naki_progrisekey",
+			"title": "亡のプログライズキー",
+			"text": "登場作品:$(li)仮面ライダーゼロワン (2019年TV放送)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:naki_progrisekey",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:zero_one/mobs/naki)仮面ライダー亡$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "jin_progrisekey",
+			"title": "迅のプログライズキー",
+			"text": "登場作品:$(li)仮面ライダーゼロワン (2019年TV放送)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:jin_progrisekey",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:zero_one/mobs/jin)仮面ライダー迅$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "ikazuchi_progrisekey",
+			"title": "雷のプログライズキー",
+			"text": "登場作品:$(li)仮面ライダーゼロワン (2019年TV放送)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:ikazuchi_progrisekey",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:zero_one/mobs/ikazuchi)仮面ライダー雷$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "president_dan_kuroto_progrisekey",
+			"title": "プレジデント：壇 黎斗",
+			"text": "登場作品:$(li)仮面ライダーゲンムズ スマートブレインと1000％のクライシス (2022年配信開始)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:president_dan_kuroto_progrisekey",
+			"title": " ",
+			"text": "$(l:zero_one/riders/thouser)仮面ライダーサウザー$(/l)変身時に$(l:zero_one/items/progrisekeys#ark_one_progrisekey)アークワンプログライズキー$(/l)と$(l:zero_one/items/humagear_progrisekey)ブランクヒューマギアプログライズキー$(/l)を持った状態でバグスターウイルスに感染することで、所持している$(l:zero_one/items/humagear_progrisekey)ブランクヒューマギアプログライズキー$(/l)が変化し入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "merry_hopper_progrisekey",
+			"title": "クリスマスライジングホッパープログライズキー",
+			"text": "登場作品:$(li)キャラデコクリスマス 仮面ライダーゼロワン (2019年発売)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:merry_hopper_progrisekey",
+			"title": " ",
+			"text": "$(l:misc/items/gift)プレゼント$(/l)を開封することで入手可能。"
+		}
+	]
+}

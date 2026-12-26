@@ -1,0 +1,7 @@
+{
+	"parent": "kamenridercraft:w/main",
+    "name": "モブ",
+    "description": "仮面ライダーWに関連するすべてのモブの一覧です。",
+    "icon": "kamenridercraft:w_logo",
+    "sortnum": 4
+}

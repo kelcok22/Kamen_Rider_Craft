@@ -1,0 +1,19 @@
+{
+	"name": "タイフーン(アオライダー)",
+	"icon": "kamenridercraft:typhoon_aorider",
+	"category": "kamenridercraft:gorider/devices",
+	"sortnum": 2,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダー×スーパー戦隊 超スーパーヒーロー大戦 (2017年劇場公開)$(li)仮面戦隊ゴライダー (2017年配信開始)$(br2)$(l:gorider/devices/armor)ゴライダー装備一式$(/l)と共に装備すると$(l:gorider/riders/aorider)アオライダー$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:typhoon_aorider",
+			"title": " ",
+			"text": "サバイバルでの入手は現時点で不可能です。"
+		}
+	]
+}

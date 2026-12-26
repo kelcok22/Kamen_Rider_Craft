@@ -1,0 +1,21 @@
+{
+	"name": "仮面ライダーG",
+	"icon": "kamenridercraft:g_belt",
+	"category": "kamenridercraft:g/riders",
+	"sortnum": 0,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:g_belt\",Count:1b},{id:\"kamenridercraft:glegs\",Count:1b},{id:\"kamenridercraft:gtroso\",Count:1b},{id:\"kamenridercraft:ghead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": " ",
+			"text": ""
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーG",
+			"text": "登場作品:$(li)仮面ライダーG (2009年TV放送)$(br2)$(l:g/devices/g_belt)Gベルト$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)パンチ II$(li)採掘速度上昇$(li)跳躍力上昇 II$(li)攻撃力上昇 V (素手状態のみ)$(li)攻撃力上昇 II (武器装備時)"
+		}
+	]
+}

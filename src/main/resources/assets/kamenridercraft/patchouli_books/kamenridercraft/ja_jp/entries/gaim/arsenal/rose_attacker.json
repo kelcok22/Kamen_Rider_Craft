@@ -1,0 +1,19 @@
+{
+  "name": "ローズアタッカー(ロックシード)",
+  "icon": "kamenridercraft:rose_attacker",
+  "category": "kamenridercraft:gaim/arsenal",
+  "sortnum": 100,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "link_recipe": true,
+      "item": "kamenridercraft:rose_attacker",
+      "text": "登場作品:$(li)仮面ライダー鎧武 (2013年TV放送)$(br2)ブロックに対して使用するとローズアタッカーを召喚できます。$(br2)ドロップするブロック:$(li)$(l:misc/blocks/helheim_vine)ヘルヘイムのねじれツタ$(/l)"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "kamenridercraft:rose_attacker",
+      "text": "$(l:gaim/riders/gaim)アーマードライダー$(/l)の使用するマシンとして登場しました。"
+    }
+  ]
+}

@@ -1,0 +1,193 @@
+{
+	"name": "ライドモンスターカード",
+	"icon": "kamenridercraft:bakuen_no_senshi",
+	"category": "kamenridercraft:misc/items",
+	"sortnum": 9,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"anchor": "cyclonehopper",
+			"text": "登場作品:$(li)駈斗戦士 仮面ライダーズ (2009年漫画連載、玩具収録)$(br2)$(l:ichigo/devices/typhoon#typhoon_ichigo)タイフーン$(/l)装備時に使用すると$(l:ichigo/riders/ichigo#super_mode)スーパーモード$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:misc/cyclonehopper"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "flaresalamander",
+			"title": "フレアサラマンダーライドモンスターカード",
+			"text": "登場作品:$(li)駈斗戦士 仮面ライダーズ (2009年漫画連載、玩具収録)$(br2)$(l:v3/devices/double_typhoon#double_typhoon)ダブルタイフーン$(/l)装備時に使用すると$(l:v3/riders/v3#super_mode)スーパーモード$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:misc/flaresalamander"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "grandgouram",
+			"title": "グランゴウラムライドモンスターカード",
+			"text": "登場作品:$(li)駈斗戦士 仮面ライダーズ (2009年漫画連載、玩具収録)$(br2)$(l:kuuga/devices/arcle)アークル$(/l)装備時に使用すると$(l:kuuga/riders/kuuga#super_mode)スーパーモード$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:misc/grandgouram"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "stagtornador",
+			"title": "スタッグトルネイダー",
+			"text": "登場作品:$(li)駈斗戦士 仮面ライダーズ (2009年漫画連載、玩具収録)$(br2)$(l:agito/devices/altering#alter_ring)オルタリング$(/l)装備時に使用すると$(l:agito/riders/agito#super_mode)スーパーモード$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:misc/stagtornador"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "leatheraider",
+			"title": "レザーレイダーライドモンスターカード",
+			"text": "登場作品:$(li)駈斗戦士 仮面ライダーズ (2009年漫画連載、玩具収録)$(br2)$(l:agito/devices/meta_factor)メタファクター$(/l)装備時に使用すると$(l:agito/riders/gills#super_mode)スーパーモード$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:misc/leatheraider"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "dragreder",
+			"title": "ドラグレッダーライドモンスターカード",
+			"text": "登場作品:$(li)駈斗戦士 仮面ライダーズ (2009年漫画連載、玩具収録)$(br2)$(l:ryuki/devices/v_buckle#v_buckle_ryuki)Vバックル(龍騎)$(/l)装備時に使用すると$(l:ryuki/riders/ryuki#super_mode)スーパーモード$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:misc/dragreder"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "dragranzer",
+			"title": "ドラグランザーライドモンスターカード",
+			"text": "登場作品:$(li)駈斗戦士 仮面ライダーズ (2009年漫画連載、玩具収録)$(br2)$(l:ryuki/devices/v_buckle#v_buckle_ryuki)Vバックル(龍騎)$(/l)装備時に使用すると$(l:ryuki/riders/ryuki#super_mode_survive)スーパーモード (サバイブ)$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:misc/dragranzer"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "darkwing",
+			"title": "ダークウィングライドモンスターカード",
+			"text": "登場作品:$(li)駈斗戦士 仮面ライダーズ (2009年漫画連載、玩具収録)$(br2)$(l:ryuki/devices/v_buckle#v_buckle_knight)Vバックル(ナイト)$(/l)装備時に使用すると$(l:ryuki/riders/knight#super_mode)スーパーモード$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:misc/darkwing"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "greywolch",
+			"title": "グレイウォルクライドモンスターカード",
+			"text": "登場作品:$(li)駈斗戦士 仮面ライダーズ (2009年漫画連載、玩具収録)$(br2)$(l:faiz/devices/faiz_driver)ファイズドライバー$(/l)装備時に使用すると$(l:faiz/riders/faiz#super_mode)スーパーモード$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:misc/greywolch"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "chaosdile",
+			"title": "ケイオスダイルライドモンスターカード",
+			"text": "登場作品:$(li)駈斗戦士 仮面ライダーズ (2009年漫画連載、玩具収録)$(br2)$(l:faiz/devices/kaixa_driver#kaixa_driver)カイザドライバー$(/l)装備時に使用すると$(l:faiz/riders/kaixa#super_mode)スーパーモード$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:misc/chaosdile"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "herculespader",
+			"title": "ヘラクレスペーダーライドモンスターカード",
+			"text": "登場作品:$(li)駈斗戦士 仮面ライダーズ (2009年漫画連載、玩具収録)$(br2)$(l:blade/devices/blay_buckle)ブレイバックル$(/l)装備時に使用すると$(l:blade/riders/blade#super_mode)スーパーモード$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:misc/herculespader"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "shadowmantis",
+			"title": "シャドーマンティスライドモンスターカード",
+			"text": "登場作品:$(li)駈斗戦士 仮面ライダーズ (2009年漫画連載、玩具収録)$(br2)$(l:blade/devices/chalice_rouzer)カリスラウザー$(/l)装備時に使用すると$(l:blade/riders/chalice#super_mode)スーパーモード$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:misc/shadowmantis"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "akanetaka",
+			"title": "アカネタカライドモンスターカード",
+			"text": "登場作品:$(li)駈斗戦士 仮面ライダーズ (2009年漫画連載、玩具収録)$(br2)$(l:hibiki/devices/ongekiko#hibikidriver)音撃鼓・火炎鼓$(/l)装備時に使用すると$(l:hibiki/riders/hibiki#super_mode)スーパーモード$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:misc/akanetaka"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "exbeeter",
+			"title": "エクスビーターライドモンスターカード",
+			"text": "登場作品:$(li)駈斗戦士 仮面ライダーズ (2009年漫画連載、玩具収録)$(br2)$(l:kabuto/devices/rider_belt#kabuto_rider_belt)ライダーベルト(カブト)$(/l)装備時に使用すると$(l:kabuto/riders/kabuto#super_mode)スーパーモード$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:misc/exbeeter"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "scissorbeeter",
+			"title": "シザービーターライドモンスターカード",
+			"text": "登場作品:$(li)駈斗戦士 仮面ライダーズ (2009年漫画連載、玩具収録)$(br2)$(l:kabuto/devices/rider_belt#gatack_rider_belt)ライダーベルト(ガタック)$(/l)装備時に使用すると$(l:kabuto/riders/gatack#super_mode)スーパーモード$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:misc/scissorbeeter"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "bakuen_no_senshi",
+			"title": "爆炎のサバイブカード",
+			"text": "登場作品:$(li)駈斗戦士 仮面ライダーズ (2009年漫画連載、玩具収録)$(br)$(li)$(l:ryuki/devices/v_buckle#v_buckle_ryuga)Vバックル(リュウガ)$(/l)装備時に使用すると$(l:ryuki/riders/ryuga#bakuen_no_warrior)爆炎のウォリアー(リュウガ)$(/l)に変身できます。$(li)$(l:faiz/devices/faiz_driver)ファイズドライバー$(/l)装備時に使用すると$(l:faiz/riders/faiz#bakuen_no_warrior)爆炎のウォリアー(ファイズ)$(/l)に変身できます。$(li)$(l:hibiki/devices/ongekiko#hibikidriver)音撃鼓・火炎鼓$(/l)$(l:hibiki/riders/hibiki#bakuen_no_warrior)爆炎のウォリアー(響鬼)$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:misc/bakuen_no_senshi"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "jinrai_no_senshi",
+			"title": "迅雷のサバイブカード",
+			"text": "登場作品:$(li)駈斗戦士 仮面ライダーズ (2009年漫画連載、玩具収録)$(br)$(li)$(l:kuuga/devices/arcle)アークル$(/l)装備時に使用すると$(l:kuuga/riders/kuuga#jinrai_no_warrior)迅雷のウォリアー(クウガ)$(/l)に変身できます。$(li)$(l:blade/devices/blay_buckle)ブレイバックル$(/l)装備時に使用すると$(l:blade/riders/blade#jinrai_no_warrior)迅雷のウォリアー(ブレイド)$(/l)に変身できます。$(li)$(l:kabuto/devices/rider_belt#dark_kabuto_rider_belt)ライダーベルト(ダークカブト)$(/l)装備時に使用すると$(l:kabuto/riders/dark_kabuto#jinrai_no_warrior)迅雷のウォリアー(ダークカブト)$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:misc/jinrai_no_senshi"
+		}
+	]
+}

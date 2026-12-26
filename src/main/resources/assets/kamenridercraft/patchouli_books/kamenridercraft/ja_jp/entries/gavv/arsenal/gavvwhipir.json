@@ -1,0 +1,17 @@
+{
+	"name": "ガヴホイッピア",
+	"icon": "kamenridercraft:gavvwhipir",
+	"category": "kamenridercraft:gavv/arsenal",
+	"sortnum": 8,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダーガヴ (2024年TV放送)$(br2)$(l:gavv/riders/gavv#caking)ケーキングフォーム$(/l)と$(l:gavv/riders/gavv#blizzardsorbet)ブリザードソルベフォーム$(/l)の使用する武器として登場しました。$(br2)$(l:gavv/riders/gavv#caking)ケーキングフォーム$(/l)または$(l:gavv/riders/gavv#blizzardsorbet)ブリザードソルベフォーム$(/l)の状態で右クリックすると$(l:gavv/mobs/whipped_soldier)ホイップ兵$(/l)を2体まで召喚できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:gavv/gavvwhipir",
+			"text": "オフハンドに持った状態で$(l:gavv/items/heatpress)ヒトプレス$(/l)を使用すると村人を解放できます。"
+		}
+	]
+}

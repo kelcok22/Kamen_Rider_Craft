@@ -1,0 +1,7 @@
+{
+	"parent": "kamenridercraft:blade/main",
+    "name": "アイテム",
+    "description": "武器や装備以外の仮面ライダーブレイドに関連するアイテム一覧です。",
+    "icon": "kamenridercraft:change_beetle",
+    "sortnum": 2
+}

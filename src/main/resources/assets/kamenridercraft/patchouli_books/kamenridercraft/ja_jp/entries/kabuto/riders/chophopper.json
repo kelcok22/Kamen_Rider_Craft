@@ -1,0 +1,21 @@
+{
+	"name": "仮面ライダーチョップホッパー",
+	"icon": "kamenridercraft:chophopper_zecter",
+	"category": "kamenridercraft:kabuto/riders",
+	"sortnum": 12,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:chophopper_rider_belt\",Count:1b},{id:\"kamenridercraft:kabutolegs\",Count:1b},{id:\"kamenridercraft:kabutotroso\",Count:1b},{id:\"kamenridercraft:kabutohead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": " ",
+			"text": ""
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーチョップホッパー",
+			"text": "登場作品:$(li)仮面ライダーカブト スペシャルショー (2006年上演)$(br2)$(l:kabuto/devices/zect_buckle#chophopper_rider_belt)ZECTバックル(チョップホッパー)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)パンチ III$(li)攻撃力上昇 VI (素手状態のみ)$(li)耐性$(li)暗視"
+		}
+	]
+}

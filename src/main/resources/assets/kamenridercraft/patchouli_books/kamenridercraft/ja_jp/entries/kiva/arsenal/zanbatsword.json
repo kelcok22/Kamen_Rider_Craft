@@ -1,0 +1,16 @@
+{
+	"name": "ザンバットソード",
+	"icon": "kamenridercraft:zanbatsword",
+	"category": "kamenridercraft:kiva/arsenal",
+	"sortnum": 6,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダーキバ (2008年TV放送)$(br2)$(l:kiva/riders/kiva#emperor)エンペラーフォーム$(/l)の使用する武器として登場しました。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:kiva/zanbatsword"
+		}
+	]
+}

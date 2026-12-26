@@ -1,0 +1,19 @@
+{
+	"name": "割れたキングストーン",
+	"icon": "kamenridercraft:split_king_stone",
+	"category": "kamenridercraft:black_rx/items",
+	"sortnum": 1,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダーBLACK RX (1988年TV放送)$(br2)$(l:black_rx/devices/sun_riser)サンライザー$(/l)の作成に使用されます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:split_king_stone",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:black_rx/mobs/grey_chap)グレーチャップ$(/l)"
+		}
+	]
+}

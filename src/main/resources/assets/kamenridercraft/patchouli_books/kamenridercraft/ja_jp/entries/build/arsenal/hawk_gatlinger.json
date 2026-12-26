@@ -1,0 +1,16 @@
+{
+	"name": "ホークガトリンガー",
+	"icon": "kamenridercraft:hawk_gatlinger",
+	"category": "kamenridercraft:build/arsenal",
+	"sortnum": 1,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダービルド (2017年TV放送)$(br2)$(l:build/riders/build#hawkgatling)ホークガトリングフォーム$(/l)の使用する武器として登場しました。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:build/hawk_gatlinger"
+		}
+	]
+}

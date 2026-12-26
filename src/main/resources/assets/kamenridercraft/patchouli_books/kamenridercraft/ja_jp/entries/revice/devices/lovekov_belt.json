@@ -1,0 +1,16 @@
+{
+	"name": "ラブコフのベルト",
+	"icon": "kamenridercraft:lovekov_belt",
+	"category": "kamenridercraft:revice/devices",
+	"sortnum": 5,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダーリバイス (2021年TV放送)$(br2)$(l:revice/devices/armor)リバイス装備一式$(/l)と共に装備すると$(l:revice/riders/lovekov)ラブコフ$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:revice/lovekov_belt"
+		}
+	]
+}

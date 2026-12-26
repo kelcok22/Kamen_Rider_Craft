@@ -1,0 +1,149 @@
+{
+	"name": "バイラルコア",
+	"icon": "kamenridercraft:viral_core_cobara",
+	"category": "kamenridercraft:drive/items",
+	"sortnum": 6,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"anchor": "viral_core_cobara",
+			"text": "登場作品:$(li)仮面ライダードライブ (2014年TV放送)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:viral_core_cobara",
+			"text": "ドロップするmob:$(li)$(l:drive/mobs/roidmude)ロイミュード$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "viral_core_spider",
+			"title": "スパイダーバイラルコア",
+			"text": "登場作品:$(li)仮面ライダードライブ (2014年TV放送)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:viral_core_spider",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:drive/mobs/roidmude)ロイミュード$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "viral_core_bat",
+			"title": "バットバイラルコア",
+			"text": "登場作品:$(li)仮面ライダードライブ (2014年TV放送)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:viral_core_bat",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:drive/mobs/roidmude)ロイミュード$(/l)$(li)$(l:gaim/mobs/megahex)メガヘクス$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "viral_core_chaser_cobara",
+			"title": "チェイサーコブラバイラルコア",
+			"text": "登場作品:$(li)仮面ライダードライブ (2014年TV放送)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:viral_core_chaser_cobara",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:drive/mobs/mashin_chaser)魔進チェイサー$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "viral_core_chaser_spider",
+			"title": "チェイサースパイダーバイラルコア",
+			"text": "登場作品:$(li)仮面ライダードライブ (2014年TV放送)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:viral_core_chaser_spider",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:drive/mobs/mashin_chaser)魔進チェイサー$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "viral_core_chaser_bat",
+			"title": "チェイサーバットバイラルコア",
+			"text": "登場作品:$(li)仮面ライダードライブ (2014年TV放送)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:viral_core_chaser_bat",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:drive/mobs/mashin_chaser)魔進チェイサー$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "viral_core_neo_cobara",
+			"title": "ネオコブラバイラルコア",
+			"text": "登場作品:$(li)仮面ライダードライブ (2014年TV放送)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:viral_core_neo_cobara",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:drive/mobs/medic_roidmude)メディックロイミュード$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "viral_core_neo_spider",
+			"title": "ネオスパイダーバイラルコア",
+			"text": "登場作品:$(li)仮面ライダードライブ (2014年TV放送)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:viral_core_neo_spider",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:drive/mobs/heart_roidmude)ハートロイミュード$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "viral_core_neo_bat",
+			"title": "ネオバットバイラルコア",
+			"text": "登場作品:$(li)仮面ライダードライブ (2014年TV放送)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:viral_core_neo_bat",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:drive/mobs/brain_roidmude)ブレンロイミュード$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "rhino_super_viral_core",
+			"title": "ライノスーパーバイラルコア",
+			"text": "登場作品:$(li)ドライブサーガ 仮面ライダーチェイサー (2016年Vシネマ発売)$(br2)$(l:drive/devices/break_gunner_belt)ブレイクガンナー(ベルト)$(/l)装備時に使用すると$(l:drive/riders/mashin_chaser#super)スーパー魔進チェイサー$(/l)に変身できます。$(br2)$(l:drive/devices/mach_driver_honoh#mach_driver_honoh)マッハドライバー炎(マッハ)$(/l)装備時に使用すると$(l:drive/riders/mach#super_deadheat)超デッドヒートマッハ$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:rhino_super_viral_core",
+			"title": " ",
+			"text": "サバイバルでの入手は現時点で不可能です。"
+		},
+      {
+        "type": "patchouli:text",
+        "anchor": "megahex_viral_core",
+        "title": "メガヘクスバイラルコア",
+        "text": "登場作品:$(li)仮面ライダー×仮面ライダー ドライブ&鎧武 MOVIE大戦フルスロットル (2014年劇場公開)$(br2)$(l:gaim/devices/megahex)メガヘクス$(/l)装備時に使用すると$(l:gaim/riders/megahex#zzz)ZZZメガヘクス$(/l)に変身できます。"
+      },
+      {
+        "type": "patchouli:spotlight",
+        "link_recipe": true,
+        "item": "kamenridercraft:megahex_viral_core",
+        "title": " ",
+        "text": "ドロップするmob:$(li)$(l:gaim/mobs/megahex)メガヘクス$(/l)"
+      }
+	]
+}

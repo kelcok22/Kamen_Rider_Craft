@@ -1,0 +1,23 @@
+{
+	"name": "バクソウトロフィー",
+	"icon": "kamenridercraft:bakusou_trophy",
+	"category": "kamenridercraft:misc/blocks",
+	"sortnum": 32,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "採掘すると$(l:ex_aid/arsenal/energy_items#speed_energy_item)エナジーアイテム$(/l)をドロップします。$(br)$(l:ex_aid/mobs/cronus)仮面ライダークロノス$(/l)がスポーンした際同時に生成されます。$(br2)ドロップ品:$(li)$(l:ex_aid/arsenal/energy_items#bug_energy_item)バグエナジーアイテム$(/l) (8%)$(li)$(l:ex_aid/arsenal/energy_items#speed_energy_item)高速化スピードアイテム$(/l) (4%)$(li)$(l:ex_aid/arsenal/energy_items#iron_energy_item)鋼鉄化エナジーアイテム$(/l) (4%)$(li)$(l:ex_aid/arsenal/energy_items#instigate_energy_item)挑発エナジーアイテム$(/l) (4%)$(li)$(l:ex_aid/arsenal/energy_items#jump_energy_item)ジャンプ強化エナジーアイテム$(/l) (4%)$(li)$(l:ex_aid/arsenal/energy_items#muscle_energy_item)マッスル化エナジーアイテム$(/l) (4%)$(li)$(l:ex_aid/arsenal/energy_items#shrink_energy_item)縮小エナジーアイテム$(/l) (4%)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:bakusou_trophy",
+			"title": " ",
+			"text": "$(li)$(l:ex_aid/arsenal/energy_items#stretch_energy_item)伸縮エナジーアイテム$(/l) (4%)$(li)$(l:ex_aid/arsenal/energy_items#invisible_energy_item)透明化エナジーアイテム$(/l) (4%)$(li)$(l:ex_aid/arsenal/energy_items#confusion_energy_item)混乱エナジーアイテム$(/l) (4%)$(li)$(l:ex_aid/arsenal/energy_items#emission_energy_item)発光エナジーアイテム$(/l) (4%)$(li)$(l:ex_aid/arsenal/energy_items#reflect_energy_item)反射エナジーアイテム$(/l) (4%)$(li)$(l:ex_aid/arsenal/energy_items#save_energy_item)セーブエナジーアイテム$(/l) (4%)$(li)$(l:ex_aid/arsenal/energy_items#reverse_energy_item)逆転エナジーアイテム$(/l) (4%)$(li)$(l:ex_aid/arsenal/energy_items#giant_energy_item)巨大化エナジーアイテム$(/l) (4%)$(li)$(l:ex_aid/arsenal/energy_items#liquid_energy_item)液状化エナジーアイテム$(/l) (4%)$(li)$(l:ex_aid/arsenal/energy_items#dark_energy_item)暗黒エナジーアイテム$(/l) (4%)$(li)$(l:ex_aid/arsenal/energy_items#balloon_energy_item)風船化エナジーアイテム$(/l) (4%)"
+		},
+		{
+			"type": "patchouli:text",
+			"text": "$(li)$(l:ex_aid/arsenal/energy_items#end_energy_item)終末エナジーアイテム$(/l) (4%)$(li)$(l:ex_aid/arsenal/energy_items#halt_energy_item)停止エナジーアイテム$(/l) (4%)$(li)$(l:ex_aid/arsenal/energy_items#flatten_energy_item)平面化エナジーアイテム$(/l) (4%)$(li)$(l:ex_aid/arsenal/energy_items#lucky_energy_item)幸福エナジーアイテム$(/l) (4%)$(li)$(l:ex_aid/arsenal/energy_items#sleep_energy_item)睡眠エナジーアイテム$(/l) (4%)$(li)$(l:ex_aid/arsenal/energy_items#recover_energy_item)回復エナジーアイテム$(/l) (4%)"
+		}
+	]
+}

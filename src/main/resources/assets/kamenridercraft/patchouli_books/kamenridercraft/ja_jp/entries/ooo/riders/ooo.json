@@ -1,0 +1,330 @@
+{
+	"name": "仮面ライダーオーズ",
+	"icon": "kamenridercraft:ooodriver",
+	"category": "kamenridercraft:ooo/riders",
+	"sortnum": 0,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"anchor": "tatoba",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:ooodriver\",components:{custom_data:{slot_tex1:\"kamenridercraft:taka_medal\",slot_tex2:\"kamenridercraft:tora_medal\",slot_tex3:\"kamenridercraft:batta_medal\"}},Count:1b},{id:\"kamenridercraft:ooolegs\",Count:1b},{id:\"kamenridercraft:oootroso\",Count:1b},{id:\"kamenridercraft:ooohead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "タトバコンボ",
+			"text": "$(l:ooo/items/core_medals#taka_medal)タカメダル$(/l)、$(l:ooo/items/core_medals#tora_medal)トラメダル$(/l)、$(l:ooo/items/core_medals#batta_medal)バッタメダル$(/l)をそれぞれ使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーオーズ",
+			"text": "登場作品:$(li)仮面ライダーオーズ (2010年TV放送)$(br2)$(l:ooo/devices/ooo_driver#ooodriver)オーズドライバー$(/l)を装備することで変身可能。$(br2)タカメダルのステータス効果:$(li)暗視 II$(br2)トラメダルのステータス効果:$(li)採掘速度上昇 II$(br2)バッタメダルのステータス効果:$(li)跳躍力上昇 III"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "gatakiriba",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:ooodriver\",components:{custom_data:{slot_tex1:\"kamenridercraft:kuwagata_medal\",slot_tex2:\"kamenridercraft:kamakiri_medal\",slot_tex3:\"kamenridercraft:batta_medal\"}},Count:1b},{id:\"kamenridercraft:ooolegs\",Count:1b},{id:\"kamenridercraft:oootroso\",Count:1b},{id:\"kamenridercraft:ooohead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ガタキリバコンボ",
+			"text": "$(l:ooo/items/core_medals#kuwagata_medal)クワガタメダル$(/l)、$(l:ooo/items/core_medals#kamakiri_medal)カマキリメダル$(/l)、$(l:ooo/items/core_medals#batta_medal)バッタメダル$(/l)をそれぞれ使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーオーズ",
+			"text": "登場作品:$(li)仮面ライダーオーズ (2010年TV放送)$(br2)$(l:ooo/devices/ooo_driver#ooodriver)オーズドライバー$(/l)を装備することで変身可能。$(br2)クワガタメダルのステータス効果:$(li)移動速度上昇 II$(li)跳躍力上昇$(br2)カマキリメダルのステータス効果:$(li)採掘速度上昇 II$(br2)バッタメダルのステータス効果:$(li)跳躍力上昇 III$(br2)$(l:ooo/arsenal/o_scanner)オースキャナー$(/l)使用時に付与される効果:$(li)跳躍力上昇 VII"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "latorartar",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:ooodriver\",components:{custom_data:{slot_tex1:\"kamenridercraft:lion_medal\",slot_tex2:\"kamenridercraft:tora_medal\",slot_tex3:\"kamenridercraft:cheetah_medal\"}},Count:1b},{id:\"kamenridercraft:ooolegs\",Count:1b},{id:\"kamenridercraft:oootroso\",Count:1b},{id:\"kamenridercraft:ooohead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ラトラーターコンボ",
+			"text": "$(l:ooo/items/core_medals#lion_medal)ライオンメダル$(/l)、$(l:ooo/items/core_medals#tora_medal)トラメダル$(/l)、$(l:ooo/items/core_medals#cheetah_medal)チーターメダル$(/l)をそれぞれ使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーオーズ",
+			"text": "登場作品:$(li)仮面ライダーオーズ (2010年TV放送)$(br2)$(l:ooo/devices/ooo_driver#ooodriver)オーズドライバー$(/l)を装備することで変身可能。$(br2)ライオンメダルのステータス効果:$(li)移動速度上昇 II$(li)跳躍力上昇$(br2)トラメダルのステータス効果:$(li)採掘速度上昇 II$(br2)チーターメダルのステータス効果:$(li)移動速度上昇 II$(br2)$(l:ooo/arsenal/o_scanner)オースキャナー$(/l)使用時に付与される効果:$(li)移動速度上昇 VII"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "sagohzo",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:ooodriver\",components:{custom_data:{slot_tex1:\"kamenridercraft:sai_medal\",slot_tex2:\"kamenridercraft:gorilla_medal\",slot_tex3:\"kamenridercraft:zou_medal\"}},Count:1b},{id:\"kamenridercraft:ooolegs\",Count:1b},{id:\"kamenridercraft:oootroso\",Count:1b},{id:\"kamenridercraft:ooohead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "サゴーゾコンボ",
+			"text": "$(l:ooo/items/core_medals#sai_medal)サイメダル$(/l)、$(l:ooo/items/core_medals#gorilla_medal)ゴリラメダル$(/l)、$(l:ooo/items/core_medals#zou_medal)ゾウメダル$(/l)をそれぞれ使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーオーズ",
+			"text": "登場作品:$(li)仮面ライダーオーズ (2010年TV放送)$(br2)$(l:ooo/devices/ooo_driver#ooodriver)オーズドライバー$(/l)を装備することで変身可能。$(br2)サイメダルのステータス効果:$(li)移動速度低下 II$(br2)ゴリラメダルのステータス効果:$(li)攻撃力上昇$(li)移動速度低下 II$(br2)ゾウメダルのステータス効果:$(li)耐性$(li)移動速度低下 II$(br2)$(l:ooo/arsenal/o_scanner)オースキャナー$(/l)使用時に付与される効果:$(li)パンチ VI$(li)攻撃力上昇 IX (素手状態のみ)"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "shauta",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:ooodriver\",components:{custom_data:{slot_tex1:\"kamenridercraft:shachi_medal\",slot_tex2:\"kamenridercraft:unagi_medal\",slot_tex3:\"kamenridercraft:tako_medal\"}},Count:1b},{id:\"kamenridercraft:ooolegs\",Count:1b},{id:\"kamenridercraft:oootroso\",Count:1b},{id:\"kamenridercraft:ooohead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "シャウタコンボ",
+			"text": "$(l:ooo/items/core_medals#shachi_medal)シャチメダル$(/l)、$(l:ooo/items/core_medals#unagi_medal)ウナギメダル$(/l)、$(l:ooo/items/core_medals#tako_medal)タコメダル$(/l)をそれぞれ使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーオーズ",
+			"text": "登場作品:$(li)仮面ライダーオーズ (2010年TV放送)$(br2)$(l:ooo/devices/ooo_driver#ooodriver)オーズドライバー$(/l)を装備することで変身可能。$(br2)シャチメダルのステータス効果:$(li)暗視$(br2)ウナギメダルのステータス効果:$(li)水中呼吸$(br2)タコメダルのステータス効果:$(li)移動速度上昇 II$(br2)$(l:ooo/arsenal/o_scanner)オースキャナー$(/l)使用時に付与される効果:$(li)イルカの好意"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "tajadol",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:ooodriver\",components:{custom_data:{slot_tex1:\"kamenridercraft:taka_medal\",slot_tex2:\"kamenridercraft:kujaku_medal\",slot_tex3:\"kamenridercraft:condor_medal\"}},Count:1b},{id:\"kamenridercraft:ooolegs\",Count:1b},{id:\"kamenridercraft:oootroso\",Count:1b},{id:\"kamenridercraft:ooohead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "タジャドルコンボ",
+			"text": "$(l:ooo/items/core_medals#taka_medal)タカメダル$(/l)、$(l:ooo/items/core_medals#kujaku_medal)クジャクメダル$(/l)、$(l:ooo/items/core_medals#condor_medal)コンドルメダル$(/l)をそれぞれ使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーオーズ",
+			"text": "登場作品:$(li)仮面ライダーオーズ (2010年TV放送)$(br2)$(l:ooo/devices/ooo_driver#ooodriver)オーズドライバー$(/l)を装備することで変身可能。$(br2)タカメダルのステータス効果:$(li)暗視 II$(br2)クジャクメダルのステータス効果:$(li)火炎耐性$(br2)コンドルメダルのステータス効果:$(li)攻撃力上昇 II$(br2)$(l:ooo/arsenal/o_scanner)オースキャナー$(/l)使用時に付与される効果:$(li)飛行"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "putotyra",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:ooodriver\",components:{custom_data:{slot_tex1:\"kamenridercraft:ptera_medal\",slot_tex2:\"kamenridercraft:tricera_medal\",slot_tex3:\"kamenridercraft:tyranno_medal\"}},Count:1b},{id:\"kamenridercraft:ooolegs\",Count:1b},{id:\"kamenridercraft:oootroso\",Count:1b},{id:\"kamenridercraft:ooohead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "プトティラコンボ",
+			"text": "$(l:ooo/items/core_medals#ptera_medal)プテラメダル$(/l)、$(l:ooo/items/core_medals#tricera_medal)トリケラメダル$(/l)、$(l:ooo/items/core_medals#tyranno_medal)ティラノメダル$(/l)をそれぞれ使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーオーズ",
+			"text": "登場作品:$(li)仮面ライダーオーズ (2010年TV放送)$(br2)$(l:ooo/devices/ooo_driver#ooodriver)オーズドライバー$(/l)を装備することで変身可能。$(br2)プテラメダルのステータス効果:$(li)跳躍力上昇 III$(br2)トリケラメダルのステータス効果:$(li)耐性 IV$(br2)ティラノメダルのステータス効果:$(li)攻撃力上昇 III$(br2)$(l:ooo/arsenal/o_scanner)オースキャナー$(/l)使用時に付与される効果:$(li)飛行"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "burakawani",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:ooodriver\",components:{custom_data:{slot_tex1:\"kamenridercraft:cobra_medal\",slot_tex2:\"kamenridercraft:kame_medal\",slot_tex3:\"kamenridercraft:wani_medal\"}},Count:1b},{id:\"kamenridercraft:ooolegs\",Count:1b},{id:\"kamenridercraft:oootroso\",Count:1b},{id:\"kamenridercraft:ooohead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ブラカワニコンボ",
+			"text": "$(l:ooo/items/core_medals#cobra_medal)コブラメダル$(/l)、$(l:ooo/items/core_medals#kame_medal)カメメダル$(/l)、$(l:ooo/items/core_medals#wani_medal)ワニメダル$(/l)をそれぞれ使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーオーズ",
+			"text": "登場作品:$(li)劇場版 仮面ライダーオーズ WONDERFUL 将軍と21のコアメダル (2011年劇場公開)$(br2)$(l:ooo/devices/ooo_driver#ooodriver)オーズドライバー$(/l)を装備することで変身可能。$(br2)コブラメダルのステータス効果:$(li)再生能力$(br2)カメメダルのステータス効果:$(li)耐性 III$(br2)ワニメダルのステータス効果:$(li)攻撃力上昇"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "tajadol_final",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:ooodriver\",components:{custom_data:{slot_tex1:\"kamenridercraft:taka_ankh_medal\",slot_tex2:\"kamenridercraft:kujaku_medal\",slot_tex3:\"kamenridercraft:condor_medal\"}},Count:1b},{id:\"kamenridercraft:ooolegs\",Count:1b},{id:\"kamenridercraft:oootroso\",Count:1b},{id:\"kamenridercraft:ooohead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "タジャドルコンボ(最終回ver.)",
+			"text": "$(l:ooo/items/core_medals#taka_ankh_medal)割れたタカメダル$(/l)、$(l:ooo/items/core_medals#kujaku_medal)クジャクメダル$(/l)、$(l:ooo/items/core_medals#condor_medal)コンドルメダル$(/l)をそれぞれ使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーオーズ",
+			"text": "登場作品:$(li)仮面ライダーオーズ (2010年TV放送)$(br2)$(l:ooo/devices/ooo_driver#ooodriver)オーズドライバー$(/l)を装備することで変身可能。$(br2)割れたタカメダルのステータス効果:$(li)再生能力$(li)跳躍力上昇$(li)飛行$(br2)クジャクメダルのステータス効果:$(li)火炎耐性$(br2)コンドルメダルのステータス効果:$(li)攻撃力上昇 II"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "tamashiy",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:ooodriver\",components:{custom_data:{slot_tex1:\"kamenridercraft:taka_medal\",slot_tex2:\"kamenridercraft:imagin_medal\",slot_tex3:\"kamenridercraft:shocker_medal\"}},Count:1b},{id:\"kamenridercraft:ooolegs\",Count:1b},{id:\"kamenridercraft:oootroso\",Count:1b},{id:\"kamenridercraft:ooohead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "タマシーコンボ",
+			"text": "$(l:ooo/items/core_medals#taka_medal)タカメダル$(/l)、$(l:ooo/items/core_medals#imagin_medal)イマジンメダル$(/l)、$(l:ooo/items/core_medals#shocker_medal)ショッカーメダル$(/l)をそれぞれ使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーオーズ",
+			"text": "登場作品:$(li)オーズ・電王・オールライダー レッツゴー仮面ライダー (2011年劇場公開)$(br2)$(l:ooo/devices/ooo_driver#ooodriver)オーズドライバー$(/l)を装備することで変身可能。$(br2)タカメダルのステータス効果:$(li)暗視 II$(br2)イマジンメダルのステータス効果:$(li)攻撃力上昇 II$(li)火炎耐性$(br2)ショッカーメダルのステータス効果:$(li)移動速度上昇 II"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "mukachiri",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:ooodriver\",components:{custom_data:{slot_tex1:\"kamenridercraft:mukade_medal\",slot_tex2:\"kamenridercraft:hachi_medal\",slot_tex3:\"kamenridercraft:ari_medal\"}},Count:1b},{id:\"kamenridercraft:ooolegs\",Count:1b},{id:\"kamenridercraft:oootroso\",Count:1b},{id:\"kamenridercraft:ooohead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ムカチリコンボ",
+			"text": "$(l:ooo/items/core_medals#mukade_medal)ムカデメダル$(/l)、$(l:ooo/items/core_medals#hachi_medal)ハチメダル$(/l)、$(l:ooo/items/core_medals#ari_medal)アリメダル$(/l)をそれぞれ使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーオーズ",
+			"text": "登場作品:$(li)KAMEN RIDER: memory of heroez (2020年発売)$(br2)$(l:ooo/devices/ooo_driver#ooodriver)オーズドライバー$(/l)を装備することで変身可能。$(br2)ムカデメダルのステータス効果:$(li)耐性 II$(br2)ハチメダルのステータス効果:$(li)跳躍力上昇 III$(br2)アリメダルのステータス効果:$(li)採掘速度上昇 III"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "bikaso",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:ooodriver\",components:{custom_data:{slot_tex1:\"kamenridercraft:ebi_new_medal\",slot_tex2:\"kamenridercraft:kani_new_medal\",slot_tex3:\"kamenridercraft:sasori_new_medal\"}},Count:1b},{id:\"kamenridercraft:ooolegs\",Count:1b},{id:\"kamenridercraft:oootroso\",Count:1b},{id:\"kamenridercraft:ooohead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ビカソコンボ",
+			"text": "$(l:ooo/items/core_medals#ebi_new_medal)エビメダル$(/l)、$(l:ooo/items/core_medals#kani_new_medal)カニメダル$(/l)、$(l:ooo/items/core_medals#sasori_new_medal)サソリメダル$(/l)をそれぞれ使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーオーズ",
+			"text": "登場作品:$(li)仮面ライダー シティウォーズ (2017年配信開始)$(br2)$(l:ooo/devices/ooo_driver#ooodriver)オーズドライバー$(/l)を装備することで変身可能。$(br2)エビメダルのステータス効果:$(li)移動速度上昇 II$(br2)カニメダルのステータス効果:$(li)攻撃力上昇 II$(br2)サソリメダルのステータス効果:$(li)水中呼吸"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "saramiuo",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:ooodriver\",components:{custom_data:{slot_tex1:\"kamenridercraft:same_medal\",slot_tex2:\"kamenridercraft:kujira_medal\",slot_tex3:\"kamenridercraft:ookamiuo_medal\"}},Count:1b},{id:\"kamenridercraft:ooolegs\",Count:1b},{id:\"kamenridercraft:oootroso\",Count:1b},{id:\"kamenridercraft:ooohead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "サラミウオコンボ",
+			"text": "$(l:ooo/items/core_medals#same_medal)サメメダル$(/l)、$(l:ooo/items/core_medals#kujira_medal)クジラメダル$(/l)、$(l:ooo/items/core_medals#ookamiuo_medal)オオカミウオメダル$(/l)をそれぞれ使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーオーズ",
+			"text": "登場作品:$(li)CSMオーズドライバーコンプリートセット (2018年玩具収録)$(br2)$(l:ooo/devices/ooo_driver#ooodriver)オーズドライバー$(/l)を装備することで変身可能。$(br2)サメメダルのステータス効果:$(li)水中呼吸$(br2)クジラメダルのステータス効果:$(li)攻撃力上昇 II$(br2)オオカミウオメダルのステータス効果:$(li)移動速度上昇 III"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "shigazeshi",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:ooodriver\",components:{custom_data:{slot_tex1:\"kamenridercraft:shika_medal\",slot_tex2:\"kamenridercraft:gazelle_medal\",slot_tex3:\"kamenridercraft:ushi_medal\"}},Count:1b},{id:\"kamenridercraft:ooolegs\",Count:1b},{id:\"kamenridercraft:oootroso\",Count:1b},{id:\"kamenridercraft:ooohead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "シガゼシコンボ",
+			"text": "$(l:ooo/items/core_medals#shika_medal)シカメダル$(/l)、$(l:ooo/items/core_medals#gazelle_medal)ガゼルメダル$(/l)、$(l:ooo/items/core_medals#ushi_medal)ウシメダル$(/l)をそれぞれ使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーオーズ",
+			"text": "登場作品:$(li)仮面ライダーバトル ガンバライジング (2013年アーケード初登場)$(br2)$(l:ooo/devices/ooo_driver#ooodriver)オーズドライバー$(/l)を装備することで変身可能。$(br2)シカメダルのステータス効果:$(li)暗視$(br2)ガゼルメダルのステータス効果:$(li)採掘速度上昇 II$(br2)ウシメダルのステータス効果:$(li)耐性 II"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "seishirogin",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:ooodriver\",components:{custom_data:{slot_tex1:\"kamenridercraft:seiuchi_medal\",slot_tex2:\"kamenridercraft:shirokuma_medal\",slot_tex3:\"kamenridercraft:penguin_medal\"}},Count:1b},{id:\"kamenridercraft:ooolegs\",Count:1b},{id:\"kamenridercraft:oootroso\",Count:1b},{id:\"kamenridercraft:ooohead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "セイシロギンコンボ",
+			"text": "$(l:ooo/items/core_medals#seiuchi_medal)セイウチメダル$(/l)、$(l:ooo/items/core_medals#shirokuma_medal)シロクマメダル$(/l)、$(l:ooo/items/core_medals#penguin_medal)ペンギンメダル$(/l)をそれぞれ使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーオーズ",
+			"text": "登場作品:$(li)CSMオーズドライバーコンプリートセット (2018年玩具収録)$(br2)$(l:ooo/devices/ooo_driver#ooodriver)オーズドライバー$(/l)を装備することで変身可能。$(br2)セイウチメダルのステータス効果:$(li)満腹度回復 II$(br2)シロクマメダルのステータス効果:$(li)攻撃力上昇 II$(br2)ペンギンメダルのステータス効果:$(li)移動速度上昇 III"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "takapanba",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:ooodriver\",components:{custom_data:{slot_tex1:\"kamenridercraft:taka_medal\",slot_tex2:\"kamenridercraft:panda_medal\",slot_tex3:\"kamenridercraft:batta_medal\"}},Count:1b},{id:\"kamenridercraft:ooolegs\",Count:1b},{id:\"kamenridercraft:oootroso\",Count:1b},{id:\"kamenridercraft:ooohead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "タカパンバ",
+			"text": "$(l:ooo/items/core_medals#taka_medal)タカメダル$(/l)、$(l:ooo/items/core_medals#panda_medal)パンダメダル$(/l)、$(l:ooo/items/core_medals#batta_medal)バッタメダル$(/l)をそれぞれ使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーオーズ",
+			"text": "登場作品:$(li)仮面ライダーバトル ガンバライド (2008年アーケード初登場)$(br2)$(l:ooo/devices/ooo_driver#ooodriver)オーズドライバー$(/l)を装備することで変身可能。$(br2)タカメダルのステータス効果:$(li)暗視 II$(br2)パンダメダルのステータス効果:$(li)採掘速度上昇 II$(br2)バッタメダルのステータス効果:$(li)跳躍力上昇 III"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "takagaruba",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:ooodriver\",components:{custom_data:{slot_tex1:\"kamenridercraft:taka_medal\",slot_tex2:\"kamenridercraft:kangaroo_medal\",slot_tex3:\"kamenridercraft:batta_medal\"}},Count:1b},{id:\"kamenridercraft:ooolegs\",Count:1b},{id:\"kamenridercraft:oootroso\",Count:1b},{id:\"kamenridercraft:ooohead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "タカガルバ",
+			"text": "$(l:ooo/items/core_medals#taka_medal)タカメダル$(/l)、$(l:ooo/items/core_medals#kangaroo_medal)カンガルーメダル$(/l)、$(l:ooo/items/core_medals#batta_medal)バッタメダル$(/l)をそれぞれ使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーオーズ",
+			"text": "登場作品:$(li)仮面ライダーオーズ クイズとダンスとタカガルバ (2011年OV発売)$(br2)$(l:ooo/devices/ooo_driver#ooodriver)オーズドライバー$(/l)を装備することで変身可能。$(br2)タカメダルのステータス効果:$(li)暗視 II$(br2)カンガルーメダルのステータス効果:$(li)攻撃力上昇 II$(br2)バッタメダルのステータス効果:$(li)跳躍力上昇 III"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "takatoragaru",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:ooodriver\",components:{custom_data:{slot_tex1:\"kamenridercraft:taka_medal\",slot_tex2:\"kamenridercraft:tora_medal\",slot_tex3:\"kamenridercraft:kangaroo_medal_leg\"}},Count:1b},{id:\"kamenridercraft:ooolegs\",Count:1b},{id:\"kamenridercraft:oootroso\",Count:1b},{id:\"kamenridercraft:ooohead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "タカトラグル",
+			"text": "$(l:ooo/items/core_medals#taka_medal)タカメダル$(/l)、$(l:ooo/items/core_medals#tora_medal)トラメダル$(/l)、$(l:ooo/items/core_medals#kangaroo_medal)カンガルーメダル$(/l) (スニークしながら使用)をそれぞれ使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーオーズ",
+			"text": "登場作品:$(li)仮面ライダーオーズ クイズとダンスとタカガルバ (2011年OV発売)$(br2)$(l:ooo/devices/ooo_driver#ooodriver)オーズドライバー$(/l)を装備することで変身可能。$(br2)タカメダルのステータス効果:$(li)暗視 II$(br2)トラメダルのステータス効果:$(li)採掘速度上昇 II$(br2)カンガルーメダルのステータス効果:$(li)攻撃力上昇 II"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "takayadoba",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:ooodriver\",components:{custom_data:{slot_tex1:\"kamenridercraft:taka_medal\",slot_tex2:\"kamenridercraft:yadokari_medal\",slot_tex3:\"kamenridercraft:batta_medal\"}},Count:1b},{id:\"kamenridercraft:ooolegs\",Count:1b},{id:\"kamenridercraft:oootroso\",Count:1b},{id:\"kamenridercraft:ooohead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "タカヤドバ",
+			"text": "$(l:ooo/items/core_medals#taka_medal)タカメダル$(/l)、$(l:ooo/items/core_medals#yadokari_medal)ヤドカリメダルi$(/l)、$(l:ooo/items/core_medals#batta_medal)バッタメダル$(/l)をそれぞれ使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーオーズ",
+			"text": "登場作品:$(li)CSMオーズドライバーコンプリートセット (2018年玩具収録)$(br2)$(l:ooo/devices/ooo_driver#ooodriver)オーズドライバー$(/l)を装備することで変身可能。$(br2)タカメダルのステータス効果:$(li)暗視 II$(br2)ヤドカリメダルのステータス効果:$(li)攻撃力上昇 III$(br2)バッタメダルのステータス効果:$(li)跳躍力上昇 III"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "super_tatoba",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:ooodriver\",components:{custom_data:{slot_tex1:\"kamenridercraft:super_taka_medal\",slot_tex2:\"kamenridercraft:super_tora_medal\",slot_tex3:\"kamenridercraft:super_batta_medal\"}},Count:1b},{id:\"kamenridercraft:ooolegs\",Count:1b},{id:\"kamenridercraft:oootroso\",Count:1b},{id:\"kamenridercraft:ooohead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "スーパータトバコンボ",
+			"text": "$(l:ooo/items/core_medals#super_taka_medal)スーパータカ$(/l)、$(l:ooo/items/core_medals#super_tora_medal)スーパートラ$(/l)、$(l:ooo/items/core_medals#super_batta_medal)スーパーバッタメダル$(/l)をそれぞれ使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーオーズ",
+			"text": "登場作品:$(li)仮面ライダー×仮面ライダー フォーゼ&オーズ MOVIE大戦MEGA MAX (2011年劇場公開)$(br2)$(l:ooo/devices/ooo_driver#ooodriver)オーズドライバー$(/l)を装備することで変身可能。$(br2)スーパータカメダルのステータス効果:$(li)暗視$(li)火炎耐性$(li)再生能力 IV$(li)攻撃力上昇 V$(li)ブースト$(br2)スーパートラメダルのステータス効果:$(li)攻撃力上昇 VI$(li)採掘速度上昇 IV$(li)耐性 IV$(br2)スーパーバッタメダルのステータス効果:$(li)移動速度上昇 III$(li)跳躍力上昇 V$(li)攻撃力上昇 V"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "tajadol_eternity",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:ooodriver\",components:{custom_data:{slot_tex1:\"kamenridercraft:taka_eternity_medal\",slot_tex2:\"kamenridercraft:kujaku_eternity_medal\",slot_tex3:\"kamenridercraft:condor_eternity_medal\"}},Count:1b},{id:\"kamenridercraft:ooolegs\",Count:1b},{id:\"kamenridercraft:oootroso\",Count:1b},{id:\"kamenridercraft:ooohead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "タジャドルコンボエタニティ",
+			"text": "$(l:ooo/items/core_medals#taka_eternity_medal)タカエタニティメダル$(/l)、$(l:ooo/items/core_medals#kujaku_eternity_medal)クジャクエタニティメダル$(/l)、$(l:ooo/items/core_medals#condor_eternity_medal)コンドルエタニティメダル$(/l)をそれぞれ使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーオーズ",
+			"text": "登場作品:$(li)仮面ライダーオーズ 10th 復活のコアメダル (2022年Vシネマ発売)$(br2)$(l:ooo/devices/ooo_driver#ooodriver)オーズドライバー$(/l)を装備することで変身可能。$(br2)タカエタニティメダルのステータス効果:$(li)満腹度回復 II$(br2)クジャクエタニティメダルのステータス効果:$(li)攻撃力上昇 II$(br2)コンドルエタニティメダルのステータス効果:$(li)移動速度上昇 III"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "renai",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:ooodriver\",components:{custom_data:{slot_tex1:\"kamenridercraft:love_core_medal\",slot_tex2:\"kamenridercraft:love_core2_medal\",slot_tex3:\"kamenridercraft:love_core3_medal\"}},Count:1b},{id:\"kamenridercraft:ooolegs\",Count:1b},{id:\"kamenridercraft:oootroso\",Count:1b},{id:\"kamenridercraft:ooohead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "恋愛コンボ",
+			"text": "$(l:ooo/items/core_medals#love_core_medal)ラブメダル(頭部)$(/l)、$(l:ooo/items/core_medals#love_core2_medal)ラブメダル(胴体)$(/l)、$(l:ooo/items/core_medals#love_core3_medal)ラブメダル(脚部)$(/l)をそれぞれ使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーオーズ",
+			"text": "登場作品:$(li)仮面ライダーオーズ (2010年TV放送)$(br2)$(l:ooo/devices/ooo_driver#ooodriver)オーズドライバー$(/l)を装備することで変身可能。$(br2)ラブメダル(頭部)のステータス効果:$(li)再生能力 II$(br2)ラブメダル(胴体)のステータス効果:$(li)採掘速度上昇 II$(br2)ラブメダル(脚部)のステータス効果:$(li)満腹度回復 II"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "legend_tatoba",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:ooodriver\",components:{custom_data:{slot_tex1:\"kamenridercraft:habataki_medal\",slot_tex2:\"kamenridercraft:taiga_medal\",slot_tex3:\"kamenridercraft:ichigo_medal\"}},Count:1b},{id:\"kamenridercraft:ooolegs\",Count:1b},{id:\"kamenridercraft:oootroso\",Count:1b},{id:\"kamenridercraft:ooohead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "レジェンドタトバコンボ",
+			"text": "$(l:ooo/items/core_medals#habataki_medal)羽撃鬼メダル$(/l)、$(l:ooo/items/core_medals#taiga_medal)タイガメダル$(/l)、$(l:ooo/items/core_medals#ichigo_medal)1号メダル$(/l)をそれぞれ使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーオーズ",
+			"text": "登場作品:$(li)S.I.C. HERO SAGA MASKED RIDER DECADE EDITION -オーズの世界- (2015年小説刊行)$(br2)$(l:ooo/devices/ooo_driver#ooodriver)オーズドライバー$(/l)を装備することで変身可能。$(br2)羽撃鬼メダルのステータス効果:$(li)耐性 II$(br2)タイガメダルのステータス効果:$(li)攻撃力上昇 III$(br2)1号メダルのステータス効果:$(li)跳躍力上昇 III"
+		}
+	]
+}

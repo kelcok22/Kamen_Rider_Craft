@@ -1,0 +1,24 @@
+{
+	"name": "シン・仮面ライダー装備一式",
+	"icon": "kamenridercraft:shin_ichigohead",
+	"category": "kamenridercraft:shin_kamen_rider/devices",
+	"sortnum": 0,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "シン・仮面ライダー系ライダーのベルトと共に装備することで、該当するライダーや擬似ライダーに変身することができます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:shin_kamen_rider/shin_ichigohead"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:shin_kamen_rider/shin_ichigotroso"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:shin_kamen_rider/shin_ichigolegs"
+		}
+	]
+}

@@ -1,0 +1,26 @@
+{
+	"name": "ロシュオの廃都市",
+	"icon": "kamenridercraft:gaim_logo",
+	"category": "kamenridercraft:gaim/structures",
+	"sortnum": 1,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"title": "ロシュオの廃都市",
+			"text": "登場作品:$(li)仮面ライダー鎧武 (2013年TV放送)$(br2)ヘルヘイムの森全域に出現します。$(br2)内部に怪しげな砂利が生成されます。$(br2)内部に$(l:misc/blocks/boss_blocks#rosyuo_boss_block)ロシュオボスブロック$(/l)が生成されます。$(br2)内部に3つ$(l:gaim/mobs/elementary_inves_red)初級インベス$(/l)のスポナーが生成されます。"
+		},
+		{
+			"type": "patchouli:image",
+			"border": true,
+			"images": [
+				"kamenridercraft:patchouli_books/kamenridercraft/images/rosyuo_helheim_city.png"
+			],
+			"title": " ",
+          "text": "怪しげな砂利からのドロップ品は次のページに記載"
+        },
+      {
+        "type": "patchouli:text",
+        "text": "怪しげな砂利からのドロップ品:$(li)1 $(l:gaim/arsenal/gaim_horse_armor)鎧武馬鎧$(/l) (14.3%)$(li)1 $(l:gaim/items/lockseeds#kabi_orange_lockseed)黴オレンジロックシード$(/l) (14.3%)$(li)1 $(l:misc/items/foods#helheim_fruit)ヘルヘイムの果実$(/l) (28.6%)$(li)1 $(l:gaim/items/himawari_lockseed)ヒマワリロックシード$(/l) (28.6%)$(li)1 $(l:misc/items/music_discs#just_live_more_music_disc)『JUST LIVE MORE』レコード$(/l) (14.3%)"
+      }
+	]
+}

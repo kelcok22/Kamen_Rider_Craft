@@ -1,0 +1,16 @@
+{
+	"name": "浮世英寿のコイン",
+	"icon": "kamenridercraft:dgp_winners_coin",
+	"category": "kamenridercraft:geats/items",
+	"sortnum": 12,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダーギーツ (2022年TV放送)"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:geats/dgp_winners_coin"
+		}
+	]
+}

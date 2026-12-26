@@ -1,0 +1,64 @@
+{
+	"name": "仮面ライダーダークゴースト",
+	"icon": "kamenridercraft:dark_ghost_driver",
+	"category": "kamenridercraft:ghost/riders",
+	"sortnum": 3,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"anchor": "dark_ghost",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:dark_ghost_driver\",components:{custom_data:{slot_tex1:\"kamenridercraft:dark_ghost_eyecon\",slot_tex2:\"kamenridercraft:dark_damashii\"}},Count:1b},{id:\"kamenridercraft:ghost_legs\",Count:1b},{id:\"kamenridercraft:ghost_troso\",Count:1b},{id:\"kamenridercraft:ghost_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ダーク魂",
+			"text": "$(l:ghost/items/ghost_eyecons#dark_ghost_eyecon)ダークゴースト眼魂$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーダークゴースト",
+			"text": "登場作品:$(li)仮面ライダーゴースト (2015年TV放送)$(br2)$(l:ghost/devices/ghost_driver#dark_ghost_driver)ゴーストドライバー(ダークゴースト)$(/l)を装備することで変身可能。$(br2)このフォームは全てのゴーストドライバー、メガウルオウダー使用者が変身できます。$(br2)ステータス効果:$(li)移動速度上昇$(li)耐性 IV$(li)攻撃力上昇 V"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "napoleon",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:dark_ghost_driver\",components:{custom_data:{slot_tex1:\"kamenridercraft:dark_ghost_eyecon\",slot_tex2:\"kamenridercraft:napoleon_ghost_eyecon\"}},Count:1b},{id:\"kamenridercraft:ghost_legs\",Count:1b},{id:\"kamenridercraft:ghost_troso\",Count:1b},{id:\"kamenridercraft:ghost_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ナポレオン魂",
+			"text": "$(l:ghost/items/ghost_eyecons#napoleon_ghost_eyecon)ナポレオンゴースト眼魂$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーダークゴースト",
+			"text": "登場作品:$(li)劇場版 仮面ライダーゴースト 100の眼魂とゴースト運命の瞬間 (2016年劇場公開)$(br2)$(l:ghost/devices/ghost_driver#dark_ghost_driver)ゴーストドライバー(ダークゴースト)$(/l)を装備することで変身可能。$(br2)このフォームは全てのゴーストドライバー、メガウルオウダー使用者が変身できます。$(br2)ステータス効果:$(li)移動速度上昇$(li)水中呼吸 II$(li)耐性 IV$(li)攻撃力上昇 V"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "ikkyu",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:dark_ghost_driver\",components:{custom_data:{slot_tex1:\"kamenridercraft:dark_ghost_eyecon\",slot_tex2:\"kamenridercraft:ikkyu_ghost_eyecon\"}},Count:1b},{id:\"kamenridercraft:ghost_legs\",Count:1b},{id:\"kamenridercraft:ghost_troso\",Count:1b},{id:\"kamenridercraft:ghost_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "一休魂",
+			"text": "$(l:ghost/items/ghost_eyecons#ikkyu_ghost_eyecon)一休ゴースト眼魂$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーダークゴースト",
+			"text": "登場作品:$(li)劇場版 仮面ライダーゴースト 100の眼魂とゴースト運命の瞬間 (2016年劇場公開)$(br2)$(l:ghost/devices/ghost_driver#dark_ghost_driver)ゴーストドライバー(ダークゴースト)$(/l)を装備することで変身可能。$(br2)このフォームは全てのゴーストドライバー、メガウルオウダー使用者が変身できます。$(br2)ステータス効果:$(li)移動速度上昇$(li)採掘速度上昇 II$(li)耐性 IV$(li)攻撃力上昇 V$(li)跳躍力上昇 II"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "pythagoras",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:dark_ghost_driver\",components:{custom_data:{slot_tex1:\"kamenridercraft:dark_ghost_eyecon\",slot_tex2:\"kamenridercraft:pythagoras_ghost_eyecon\"}},Count:1b},{id:\"kamenridercraft:ghost_legs\",Count:1b},{id:\"kamenridercraft:ghost_troso\",Count:1b},{id:\"kamenridercraft:ghost_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ピタゴラス魂",
+			"text": "$(l:ghost/items/ghost_eyecons#pythagoras_ghost_eyecon)ピタゴラスゴースト眼魂$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーダークゴースト",
+			"text": "登場作品:$(li)劇場版 仮面ライダーゴースト 100の眼魂とゴースト運命の瞬間 (2016年劇場公開)$(br2)$(l:ghost/devices/ghost_driver#dark_ghost_driver)ゴーストドライバー(ダークゴースト)$(/l)を装備することで変身可能。$(br2)このフォームは全てのゴーストドライバー、メガウルオウダー使用者が変身できます。$(br2)ステータス効果:$(li)移動速度上昇$(li)再生能力 II$(li)耐性 IV$(li)攻撃力上昇 V"
+		}
+	]
+}

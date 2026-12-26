@@ -1,0 +1,17 @@
+{
+	"name": "仮面ライダーストリウス",
+	"icon": "kamenridercraft:saber_logo",
+	"category": "kamenridercraft:saber/mobs",
+	"sortnum": 6,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"entity": "kamenridercraft:storious_rider",
+			"text": "登場作品:$(li)仮面ライダーセイバー (2020年TV放送)$(br)体力: 200"
+		},
+		{
+			"type": "patchouli:text",
+			"text": "$(l:misc/blocks/boss_blocks#storious_boss_block)仮面ライダーストリウスボスブロック$(/l)を破壊することで召喚可能。$(br2)ドロップ品$(li)16-20 $(l:saber/items/blank_wonder_ride_book)ブランクワンダーライドブック$(/l)$(li)5 $(l:saber/items/blank_wonder_world_story_wonder_ride_book)ブランクワンダーワールド物語ワンダーライドブック$(/l)$(li)1 $(l:saber/items/wonder_ride_books#grimoire_wonder_ride_book)グリモワール$(/l)$(li)1 $(l:saber/items/wonder_ride_books#wonder_almighty_wonder_ride_book)ワンダーオールマイティ$(/l)$(li)1 $(l:saber/devices/dooms_driver_buckle#dooms_driver_buckle_storious)ドゥームズドライバーバックル(ストリウス)$(/l)$(li)1 $(l:saber/arsenal/bilgamed)ビルガメート$(/l)"
+		}
+	]
+}

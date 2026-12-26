@@ -1,0 +1,7 @@
+{
+    "parent": "kamenridercraft:main/other",
+    "name": "仮面ライダーG",
+    "description": "仮面ライダーGに関連するカテゴリー一覧です。",
+    "icon": "kamenridercraft:g_logo",
+    "sortnum": 5
+}

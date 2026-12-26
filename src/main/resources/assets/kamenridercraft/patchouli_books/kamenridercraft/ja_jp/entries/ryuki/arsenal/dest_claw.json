@@ -1,0 +1,19 @@
+{
+	"name": "デストクロー",
+	"icon": "kamenridercraft:dest_claw",
+	"category": "kamenridercraft:ryuki/arsenal",
+	"sortnum": 32,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダー龍騎 (2002年TV放送)$(br2)$(l:ryuki/riders/tiger)仮面ライダータイガ$(/l)の使用する武器として登場しました。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:dest_claw",
+			"title": " ",
+			"text": "$(l:ryuki/arsenal/strike_vent_cards#dest_claw_vent)ストライクベント(タイガ)$(/l)を使用することで入手可能。"
+		}
+	]
+}

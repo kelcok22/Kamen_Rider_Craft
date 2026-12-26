@@ -1,0 +1,7 @@
+{
+	"parent": "kamenridercraft:wizard/main",
+    "name": "武器と道具",
+    "description": "仮面ライダーウィザードに関連するすべての武器と道具の一覧です。また、このカテゴリ内のベルト、防具は$(l:wizard/items/magic_stones#wizardgem)オレンジの魔宝石$(/l)を使い金床で修理することが可能です。",
+    "icon": "kamenridercraft:wizarswordgun",
+    "sortnum": 3
+}

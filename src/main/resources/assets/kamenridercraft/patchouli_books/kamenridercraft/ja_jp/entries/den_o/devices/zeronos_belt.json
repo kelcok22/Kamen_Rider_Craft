@@ -1,0 +1,16 @@
+{
+	"name": "ゼロノスベルト",
+	"icon": "kamenridercraft:zeronos_belt",
+	"category": "kamenridercraft:den_o/devices",
+	"sortnum": 2,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダー電王 (2007年TV放送)$(br2)$(l:den_o/devices/armor)電王装備一式$(/l)と共に装備すると$(l:den_o/riders/zeronos)仮面ライダーゼロノス$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:den_o/zeronos_belt"
+		}
+	]
+}

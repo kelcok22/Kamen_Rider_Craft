@@ -1,0 +1,17 @@
+{
+  "name": "ガルル",
+  "icon": "kamenridercraft:kiva_logo",
+  "category": "kamenridercraft:kiva/mobs",
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "patchouli:entity",
+      "entity": "kamenridercraft:garulu",
+      "text": "登場作品:$(li)仮面ライダーキバ (2008年TV放送)$(br)体力: 40"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(l:kiva/arsenal/garulu_statue)ガルル彫像$(/l)を使用することで召喚可能。$(br2)プレイヤーについていき、戦闘をサポートしてくれます。"
+    }
+  ]
+}

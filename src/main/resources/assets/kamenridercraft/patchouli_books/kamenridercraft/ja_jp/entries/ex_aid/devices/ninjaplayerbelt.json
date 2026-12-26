@@ -1,0 +1,16 @@
+{
+	"name": "忍者プレイヤーバックル",
+	"icon": "kamenridercraft:ninjaplayerbelt",
+	"category": "kamenridercraft:ex_aid/devices",
+	"sortnum": 6,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)劇場版 仮面ライダーエグゼイド トゥルー・エンディング (2017年劇場公開)$(br2)$(l:ex_aid/devices/armor)エグゼイド装備一式$(/l)と共に装備すると$(l:ex_aid/riders/ninja_player)忍者プレイヤー$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:exaid/ninjaplayerbelt"
+		}
+	]
+}

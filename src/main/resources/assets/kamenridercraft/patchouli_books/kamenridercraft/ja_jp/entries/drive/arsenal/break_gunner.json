@@ -1,0 +1,17 @@
+{
+	"name": "ブレイクガンナー",
+	"icon": "kamenridercraft:break_gunner",
+	"category": "kamenridercraft:drive/arsenal",
+	"sortnum": 4,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダードライブ (2014年TV放送)$(br2)$(l:drive/riders/mashin_chaser)魔進チェイサー$(/l)の使用する武器として登場しました。$(br2)$(l:drive/devices/break_gunner_belt)ブレイクガンナー(ベルト)$(/l)の入手に使用されます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:drive/break_gunner",
+          "text": "ドロップするmob:$(li)$(l:drive/mobs/gord_drive)ゴルドドライブ$(/l)"
+		}
+	]
+}

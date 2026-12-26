@@ -1,0 +1,19 @@
+{
+	"name": "アクセルベント(オルタナティブ)",
+	"icon": "kamenridercraft:accele_vent",
+	"category": "kamenridercraft:ryuki/arsenal",
+	"sortnum": 62,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダー龍騎 (2002年TV放送)$(br2)$(l:ryuki/riders/alternative)オルタナティブ$(/l)と$(l:ryuki/riders/alternative_zero)オルタナティブ・ゼロ$(/l)に変身し、$(l:ryuki/arsenal/slash_visor)スラッシュバイザー$(/l)を所持した状態で使用することで自身に移動速度上昇 IVを10秒間付与します。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:accele_vent",
+			"title": " ",
+			"text": "ドロップするmob$(li)$(l:ryuki/mobs/mirror_rider#alternative)オルタナティブ$(li)$(l:ryuki/mobs/mirror_rider#alternative_zero)オルタナティブ・ゼロ$(/l)"
+		}
+	]
+}

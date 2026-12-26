@@ -1,0 +1,19 @@
+{
+	"name": "超電子ダイナモ",
+	"icon": "kamenridercraft:charge_up",
+	"category": "kamenridercraft:stronger/items",
+	"sortnum": 2,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダーストロンガー (1975年TV放送)$(br2)$(l:stronger/devices/electrer#electrer)エレクタラー$(/l)装備時に使用すると$(l:stronger/riders/stronger#charge_up)チャージアップ$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:charge_up",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:stronger/mobs/black_satan_soldier)ブラックサタン戦闘員$(/l)"
+		}
+	]
+}

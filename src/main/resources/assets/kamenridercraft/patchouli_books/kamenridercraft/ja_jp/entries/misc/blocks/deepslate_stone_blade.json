@@ -1,0 +1,23 @@
+{
+	"name": "深層ブレイド鉱石",
+	"icon": "kamenridercraft:deepslate_stone_blade",
+	"category": "kamenridercraft:misc/blocks",
+	"sortnum": 12,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "採掘することで$(l:blade/items/bladecard)ラウズカード$(/l)を入手できます。$(br2)鉄のツルハシかそれ以上のグレードのツルハシで採掘可能。$(br2)ドロップ品:$(li)$(l:blade/items/bladecard)コモンブランク$(/l) (16%)$(li)$(l:blade/items/rouze_cards#change_beetle)チェンジビートル$(/l) (9%)$(li)$(l:blade/items/rouze_cards#fusion_eagle)フュージョンイーグル$(/l) (5%)$(li)$(l:blade/items/rouze_cards#absorb_capricorn)アブソーブカプリコーン$(/l) (5%)$(li)$(l:blade/items/rouze_cards#evolution_caucasus)エボリューションコーカサス$(/l) (2%)$(li)$(l:blade/items/rouze_cards#change_stag)チェンジスタッグ$(/l) (9%)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:deepslate_stone_blade",
+			"title": " ",
+			"text": "$(li)$(l:blade/items/rouze_cards#fusion_peacock)フュージョンピーコック$(/l) (5%)$(li)$(l:blade/items/rouze_cards#absorb_serpent)アブソーブサーペント$(/l) (5%)$(li)$(l:blade/items/rouze_cards#evolution_giraffa)エボリューションギラファ$(/l) (2%)$(li)$(l:blade/items/rouze_cards#change_mantis)チェンジマンティス$(/l) (7%)$(li)$(l:blade/items/rouze_cards#evolution_paradoxa)エボリューションパラドキサ$(/l) (2%)$(li)$(l:blade/items/rouze_cards#change_spider)チェンジスパイダー$(/l) (7%)"
+		},
+		{
+			"type": "patchouli:text",
+			"text": "$(li)$(l:blade/items/rouze_cards#fusion_elephant)フュージョンエレファント$(/l) (5%)$(li)$(l:blade/items/rouze_cards#absorb_tiger)アブソーブタイガー$(/l) (2%)$(li)$(l:blade/items/rouze_cards#evolution_tarantula)エボリューションタランチュラ$(/l) (2%)$(li)$(l:blade/items/rouze_cards#change_kerberos_glaive)チェンジケルベロス(グレイブ)$(/l) (2%)$(li)$(l:blade/items/rouze_cards#change_kerberos_lance)チェンジケルベロス(ランス)$(/l) (7%)$(li)$(l:blade/items/rouze_cards#change_kerberos_larc)チェンジケルベロス(ラルク)$(/l) (7%)"
+		}
+	]
+}

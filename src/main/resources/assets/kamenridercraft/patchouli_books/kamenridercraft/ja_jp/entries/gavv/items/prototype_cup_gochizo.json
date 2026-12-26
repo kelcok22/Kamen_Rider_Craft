@@ -1,0 +1,17 @@
+{
+	"name": "人造ゴチゾウ",
+	"icon": "kamenridercraft:prototype_cup_gochizo",
+	"category": "kamenridercraft:gavv/items",
+	"sortnum": 1,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダーガヴ (2024年TV放送)$(br2)$(l:misc/items/foods#icepop)アイス$(/l)を食べることで$(l:gavv/items/gochizo#blizzardsorbei_gochizo)ブリザードソルベエ$(/l)を入手できます。$(br2)$(l:misc/items/foods#coffee)コーヒー$(/l)または$(l:misc/items/foods#chocolate_bar)チョコレート$(/l)を食べることで$(l:gavv/items/gochizo#frappeis_gochizo)フラッペいずゴチゾウ$(/l)を入手できます。$(br2)$(l:misc/items/foods#pudding)プリン$(/l)を食べることで$(l:gavv/items/gochizo#puddinte_gochizo)プリンテゴチゾウ$(/l)を入手できます。$(br2)ケーキを食べることで$(l:gavv/items/gochizo#uehouse_gochizo)ウエハウスゴチゾウ$(/l)を入手できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:gavv/prototype_cup_gochizo"
+		}
+	]
+}

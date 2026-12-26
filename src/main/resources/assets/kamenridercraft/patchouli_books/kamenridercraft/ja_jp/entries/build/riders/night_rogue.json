@@ -1,0 +1,21 @@
+{
+	"name": "ナイトローグ",
+	"icon": "kamenridercraft:transteam_gun_night_rogue",
+	"category": "kamenridercraft:build/riders",
+	"sortnum": 9,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:transteam_gun_night_rogue\",Count:1b},{id:\"kamenridercraft:buildlegs\",Count:1b},{id:\"kamenridercraft:buildtroso\",Count:1b},{id:\"kamenridercraft:buildhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": " ",
+			"text": ""
+		},
+		{
+			"type": "patchouli:text",
+			"title": "ナイトローグ",
+			"text": "登場作品:$(li)仮面ライダービルド (2017年TV放送)$(br2)$(l:build/arsenal/transteam_gun)トランスチームガン$(/l)と$(l:build/devices/transteam_gun#transteam_gun_night_rogue)トランスチームガン(ベルト)(ナイトローグ)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇$(li)耐性 II$(li)暗視$(li)跳躍力上昇 II$(li)攻撃力上昇 II$(li)飛行"
+		}
+	]
+}

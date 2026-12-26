@@ -1,0 +1,16 @@
+{
+	"name": "カオストーン",
+	"icon": "kamenridercraft:contract_chaostone",
+	"category": "kamenridercraft:ride_kamens/items",
+	"sortnum": 0,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)ライドカメンズ (2024年サービス開始)$(br2)ライドカメンズに関連するほとんどの武器と装備の作成に使われます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:ride_kamens/contract_chaostone"
+		}
+	]
+}

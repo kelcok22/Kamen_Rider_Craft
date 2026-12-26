@@ -1,0 +1,17 @@
+{
+	"name": "仮面ライダーファイズ",
+	"icon": "kamenridercraft:faiz_logo",
+	"category": "kamenridercraft:faiz/mobs",
+	"sortnum": 3,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"entity": "kamenridercraft:faiz",
+			"text": "登場作品:$(li)dビデオスペシャル 仮面ライダー4号 (2015年配信開始)"
+		},
+		{
+			"type": "patchouli:text",
+			"text": "体力: 40$(br2)$(l:misc/blocks/boss_blocks#faiz_boss_block)仮面ライダーファイズボスブロック$(/l)を破壊することで召喚可能。$(br2)ドロップ品$(li)4-6 $(l:misc/items/rider_circuit)ライダーサーキット$(/l)または$(l:faiz/items/blank_mission_memory)ブランクミッションメモリー$(/l)$(li)1 $(l:faiz/items/mission_memories#faiz_mission_memory)ファイズミッションメモリー$(/l)または$(l:ichigo/items/typhoon_cores#typhoon_core_yongo)タイフーンコア(4号)$(/l)$(li)1 $(l:drive/items/signal_bikes#signal_legend_faiz)シグナルファイズ$(/l)"
+		}
+	]
+}

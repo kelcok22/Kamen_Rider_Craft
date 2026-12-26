@@ -1,0 +1,7 @@
+{
+    "parent": "kamenridercraft:main/reiwa",
+    "name": "仮面ライダーガヴ",
+    "description": "仮面ライダーガヴに関連するカテゴリー一覧です。",
+    "icon": "kamenridercraft:gavv_logo",
+    "sortnum": 5
+}

@@ -1,0 +1,21 @@
+{
+  "name": "メガヘクス",
+  "icon": "kamenridercraft:gaim_logo",
+  "category": "kamenridercraft:gaim/mobs",
+  "sortnum": 10,
+  "pages": [
+    {
+      "type": "patchouli:entity",
+      "entity": "kamenridercraft:megahex",
+      "text": "登場作品:$(li)仮面ライダー×仮面ライダー ドライブ&鎧武 MOVIE大戦フルスロットル (2014年劇場公開)"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "体力: 100$(br2)$(l:misc/blocks/boss_blocks#megahex_boss_block)メガヘクスボスブロック$(/l)を破壊することで召喚可能。$(br2)特殊行動:$(li)体力が80を下回ると$(l:gaim/riders/megahex#kiwami)極ロックシード$(/l)を使用します。$(li)体力が30を下回ると$(l:gaim/riders/megahex#zzz)ZZZメガヘクス$(/l)に変身します。$(br2)ドロップ品は次のページに記載"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "ドロップ品$(li)1 $(l:gaim/items/megahex_kiwami)メガヘクスコア$(/l)$(li)1 $(l:drive/items/roidmude_cores#cyberoid_zzz_core)サイバロイドコアZZZ$(/l)$(li)4-6 $(l:drive/items/viral_cores#viral_core_bat)バットバイラルコア$(/l)$(li)4-6 $(l:gaim/items/himawari_lockseed)ヒマワリロックシード$(/l)$(li)1 $(l:drive/items/viral_cores#megahex_viral_core)メガヘクスバイラルコア$(/l) (25%)$(li)1 $(l:gaim/items/energy_lockseeds#dragon_fruits_energy_lockseed)ドラゴンフルーツエナジーロックシード$(/l) (25%)$(li)1 $(l:gaim/items/himawari_lockseed)ヒマワリロックシード$(/l) (25%)$(li)1 $(l:drive/items/viral_cores#viral_core_bat)バットバイラルコア$(/l) (25%)$(li)1 $(l:gaim/items/lockseeds#drive_lockseed)ドライブロックシード$(/l)、1 $(l:drive/items/shift_cars#fruitsshift)シフトフルーツ$(/l) ($(l:gaim/riders/gaim)アーマードライダー鎧武$(/l)または$(l:drive/riders/drive)仮面ライダードライブ$(/l)変身時のみドロップ)"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+	"name": "アマゾンズ装備一式",
+	"icon": "kamenridercraft:amazonshead",
+	"category": "kamenridercraft:amazons/devices",
+	"sortnum": 0,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "アマゾンズ系ライダーのベルトと共に装備することで、該当するライダーに変身することができます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:amazons/amazonshead"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:amazons/amazonstroso"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:amazons/amazonslegs"
+		}
+	]
+}

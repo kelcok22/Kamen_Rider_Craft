@@ -1,0 +1,19 @@
+{
+	"name": "再生アポロガイストコア",
+	"icon": "kamenridercraft:apollogeist_reborn_core",
+	"category": "kamenridercraft:x/items",
+	"sortnum": 2,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダーX (1974年TV放送)$(br2)$(l:x/devices/apollogeist_belt)アポロガイストベルト$(/l)装備時に使用すると$(l:x/riders/apollogeist#apollogeist_reborn)再生アポロガイスト$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:apollogeist_core",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:x/mobs/apollogeist)アポロガイスト$(/l)"
+		}
+	]
+}

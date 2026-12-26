@@ -1,0 +1,21 @@
+{
+	"name": "仮面ライダー第2+1号",
+	"icon": "kamenridercraft:shin_typhoon_2_1",
+	"category": "kamenridercraft:shin_kamen_rider/riders",
+	"sortnum": 2,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:shin_typhoon_2_1\",Count:1b},{id:\"kamenridercraft:shin_ichigolegs\",Count:1b},{id:\"kamenridercraft:shin_ichigotroso\",Count:1b},{id:\"kamenridercraft:shin_ichigohead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": " ",
+			"text": ""
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダー第2+1号",
+			"text": "登場作品:$(li)シン・仮面ライダー (2023年劇場公開)$(br2)$(l:shin_kamen_rider/devices/shin_typhoon#shin_typhoon_2_1)タイフーン(第2+1号)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 II$(li)跳躍力上昇 III$(li)攻撃力上昇 II"
+		}
+	]
+}

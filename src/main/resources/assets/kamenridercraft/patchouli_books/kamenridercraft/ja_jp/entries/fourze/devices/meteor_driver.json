@@ -1,0 +1,16 @@
+{
+	"name": "メテオドライバー",
+	"icon": "kamenridercraft:meteor_driver",
+	"category": "kamenridercraft:fourze/devices",
+	"sortnum": 2,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダーフォーゼ (2011年TV放送)$(br2)$(l:fourze/devices/armor)フォーゼ装備一式$(/l)と共に装備すると$(l:fourze/riders/meteor#meteor)仮面ライダーメテオ$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:fourze/meteor_driver"
+		}
+	]
+}

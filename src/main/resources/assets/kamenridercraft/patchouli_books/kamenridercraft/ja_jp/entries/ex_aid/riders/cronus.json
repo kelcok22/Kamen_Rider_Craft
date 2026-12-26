@@ -1,0 +1,50 @@
+{
+	"name": "仮面ライダークロノス",
+	"icon": "kamenridercraft:gashacon_bugvisor_ii_chronos",
+	"category": "kamenridercraft:ex_aid/riders",
+	"sortnum": 11,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"anchor": "chronicle",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:gashacon_bugvisor_ii_chronos\",components:{custom_data:{slot_tex1:\"kamenridercraft:kamen_rider_chronicle_gashat\"}},Count:1b},{id:\"kamenridercraft:ex_aidlegs\",Count:1b},{id:\"kamenridercraft:ex_aidtroso\",Count:1b},{id:\"kamenridercraft:ex_aidhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "クロニクルゲーマー",
+			"text": "$(l:ex_aid/items/rider_gashats#kamen_rider_chronicle_gashat)仮面ライダークロニクルガシャット$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダークロノス",
+			"text": "登場作品:$(li)仮面ライダーエグゼイド (2016年TV放送)$(br2)$(l:ex_aid/devices/gashacon_bugvisor_ii#gashacon_bugvisor_ii_chronos)ガシャコンバグヴァイザーII(クロノス)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 V$(li)耐性 IV$(li)採掘速度上昇 IV$(li)跳躍力上昇 IV$(li)攻撃力上昇 IV"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "gamedeus",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:gashacon_bugvisor_ii_chronos\",components:{custom_data:{slot_tex1:\"kamenridercraft:kamen_rider_chronicle_gashat_gamedeus\"}},Count:1b},{id:\"kamenridercraft:ex_aidlegs\",Count:1b},{id:\"kamenridercraft:ex_aidtroso\",Count:1b},{id:\"kamenridercraft:ex_aidhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ゲムデウスクロノス",
+			"text": "$(l:ex_aid/items/rider_gashats#kamen_rider_chronicle_gashat_gamedeus)仮面ライダークロニクルガシャット(ゲムデウスクロノス)$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダークロノス",
+			"text": "登場作品:$(li)仮面ライダーエグゼイド (2016年TV放送)$(br2)$(l:ex_aid/devices/gashacon_bugvisor_ii#gashacon_bugvisor_ii_chronos)ガシャコンバグヴァイザーII(クロノス)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 V$(li)耐性 IV$(li)採掘速度上昇 IV$(li)跳躍力上昇 IV$(li)攻撃力上昇 IV"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "chronicle_gamer_driver",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:gamer_driver_snipe\",components:{custom_data:{slot_tex1:\"kamenridercraft:kamen_rider_chronicle_gashat\",slot_tex2:\"kamenridercraft:blank_form\"}},Count:1b},{id:\"kamenridercraft:ex_aidlegs\",Count:1b},{id:\"kamenridercraft:ex_aidtroso\",Count:1b},{id:\"kamenridercraft:ex_aidhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "クロニクルゲーマー",
+			"text": "$(l:ex_aid/items/rider_gashats#kamen_rider_chronicle_gashat)仮面ライダークロニクルガシャット$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダークロノス",
+			"text": "登場作品:$(li)仮面ライダーエグゼイド (2016年TV放送)$(br2)$(l:ex_aid/devices/gamer_driver#gamer_driver_snipe)ゲーマドライバー(スナイプ)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 V$(li)耐性 IV$(li)採掘速度上昇 IV$(li)跳躍力上昇 IV$(li)攻撃力上昇 IV"
+		}
+	]
+}

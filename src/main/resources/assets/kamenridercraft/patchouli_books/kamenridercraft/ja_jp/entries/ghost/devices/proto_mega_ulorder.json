@@ -1,0 +1,66 @@
+{
+	"name": "プロトメガウルオウダー",
+	"icon": "kamenridercraft:proto_mega_ulorder_red",
+	"category": "kamenridercraft:ghost/devices",
+	"sortnum": 5,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"anchor": "proto_mega_ulorder_red",
+			"text": "登場作品:$(li)劇場版 仮面ライダーゴースト 100の眼魂とゴースト運命の瞬間 (2016年劇場公開)$(br2)$(l:ghost/devices/armor)ゴースト装備一式$(/l)と共に装備すると$(l:ghost/riders/dark_necrom_red)仮面ライダーダークネクロムR$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:ghost/proto_mega_ulorder_red",
+            "text": "ドロップするmob:$(li)$(l:ghost/mobs/dark_necrom)仮面ライダーダークネクロム$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "proto_mega_ulorder_blue",
+			"title": "プロトメガウルオウダー(ダークネクロムB)",
+			"text": "登場作品:$(li)劇場版 仮面ライダーゴースト 100の眼魂とゴースト運命の瞬間 (2016年劇場公開)$(br2)$(l:ghost/devices/armor)ゴースト装備一式$(/l)と共に装備すると$(l:ghost/riders/dark_necrom_blue)仮面ライダーダークネクロムB$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:ghost/proto_mega_ulorder_blue",
+            "text": "ドロップするmob:$(li)$(l:ghost/mobs/dark_necrom)仮面ライダーダークネクロム$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "proto_mega_ulorder_yellow",
+			"title": "プロトメガウルオウダー(ダークネクロムY)",
+			"text": "登場作品:$(li)劇場版 仮面ライダーゴースト 100の眼魂とゴースト運命の瞬間 (2016年劇場公開)$(br2)$(l:ghost/devices/armor)ゴースト装備一式$(/l)と共に装備すると$(l:ghost/riders/dark_necrom_yellow)仮面ライダーダークネクロムY$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:ghost/proto_mega_ulorder_yellow",
+            "text": "ドロップするmob:$(li)$(l:ghost/mobs/dark_necrom)仮面ライダーダークネクロム$(/l)"
+		},
+      {
+        "type": "patchouli:text",
+        "anchor": "proto_mega_ulorder_pink",
+        "title": "プロトメガウルオウダー(ダークネクロムP)",
+        "text": "登場作品:$(li)仮面ライダーゴースト (2015年TV放送)$(br2)$(l:ghost/devices/armor)ゴースト装備一式$(/l)と共に装備すると$(l:ghost/riders/dark_necrom_pink)仮面ライダーダークネクロムP$(/l)に変身できます。"
+      },
+      {
+        "type": "patchouli:crafting",
+        "title": " ",
+        "recipe": "kamenridercraft:ghost/proto_mega_ulorder_pink"
+      },
+      {
+        "type": "patchouli:text",
+        "anchor": "proto_mega_ulorder_gamma_superior",
+        "title": "プロトメガウルオウダー(眼魔スペリオル)",
+        "text": "登場作品:$(li)仮面ライダーゴースト (2015年TV放送)$(br2)$(l:ghost/devices/armor)ゴースト装備一式$(/l)と共に装備すると$(l:ghost/riders/gamma_superior)眼魔スペリオル$(/l)に変身できます。"
+      },
+      {
+        "type": "patchouli:crafting",
+        "title": " ",
+        "recipe": "kamenridercraft:ghost/proto_mega_ulorder_gamma_superior",
+        "text": "ドロップするmob:$(li)$(l:ghost/mobs/igor)イゴール$(/l)"
+      }
+	]
+}

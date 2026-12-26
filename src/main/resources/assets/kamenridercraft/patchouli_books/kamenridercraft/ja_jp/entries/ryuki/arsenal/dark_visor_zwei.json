@@ -1,0 +1,19 @@
+{
+	"name": "ダークバイザーツバイ",
+	"icon": "kamenridercraft:dark_visor_zwei",
+	"category": "kamenridercraft:ryuki/arsenal",
+	"sortnum": 11,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダー龍騎 (2002年TV放送)$(br2)$(l:ryuki/riders/knight#survive)ナイトサバイブ$(/l)の使用する武器として登場しました。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:dark_visor_zwei",
+			"title": " ",
+			"text": "$(l:ryuki/arsenal/guard_vent_cards#dark_visor_zwei_vent)ガードベント(ナイトサバイブ)$(/l)を使用することで入手可能。"
+		}
+	]
+}

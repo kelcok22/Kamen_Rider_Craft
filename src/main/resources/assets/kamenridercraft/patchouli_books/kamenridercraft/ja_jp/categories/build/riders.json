@@ -1,0 +1,7 @@
+{
+	"parent": "kamenridercraft:build/main",
+    "name": "ライダー",
+    "description": "仮面ライダービルドに関連するプレイヤーが変身可能なライダーと擬似ライダー一覧です。",
+    "icon": "kamenridercraft:buildhead",
+    "sortnum": 0
+}

@@ -1,0 +1,78 @@
+{
+	"name": "仮面ライダーカブト",
+	"icon": "kamenridercraft:kabuto_zecter",
+	"category": "kamenridercraft:kabuto/riders",
+	"sortnum": 0,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"anchor": "masked",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:kabuto_rider_belt\",components:{custom_data:{slot_tex1:\"kamenridercraft:kabuto_zecter_mask\"}},Count:1b},{id:\"kamenridercraft:kabutolegs\",Count:1b},{id:\"kamenridercraft:kabutotroso\",Count:1b},{id:\"kamenridercraft:kabutohead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "マスクドフォーム",
+			"text": "$(l:kabuto/items/zecters#kabuto_zecter)カブトゼクター$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーカブト",
+			"text": "登場作品:$(li)仮面ライダーカブト (2006年TV放送)$(br2)$(l:kabuto/devices/rider_belt#kabuto_rider_belt)ライダーベルト(カブト)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度低下$(li)耐性 II"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "rider",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:kabuto_rider_belt\",components:{custom_data:{slot_tex1:\"kamenridercraft:kabuto_zecter\"}},Count:1b},{id:\"kamenridercraft:kabutolegs\",Count:1b},{id:\"kamenridercraft:kabutotroso\",Count:1b},{id:\"kamenridercraft:kabutohead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ライダーフォーム",
+			"text": "$(l:kabuto/items/zecters#kabuto_zecter)カブトゼクター$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーカブト",
+			"text": "登場作品:$(li)仮面ライダーカブト (2006年TV放送)$(br2)$(l:kabuto/devices/rider_belt#kabuto_rider_belt)ライダーベルト(カブト)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 IV$(li)採掘速度上昇 IV"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "hyper",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:kabuto_rider_belt\",components:{custom_data:{slot_tex1:\"kamenridercraft:hyper_zecter\"}},Count:1b},{id:\"kamenridercraft:kabutolegs\",Count:1b},{id:\"kamenridercraft:kabutotroso\",Count:1b},{id:\"kamenridercraft:kabutohead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ハイパーフォーム",
+			"text": "$(l:kabuto/items/zecters#hyper_zecter)ハイパーゼクター$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーカブト",
+			"text": "登場作品:$(li)仮面ライダーカブト (2006年TV放送)$(br2)$(l:kabuto/devices/rider_belt#kabuto_rider_belt)ライダーベルト(カブト)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 VIII$(li)耐性 IV$(li)暗視$(li)採掘速度上昇 IV$(li)跳躍力上昇 V$(li)攻撃力上昇 V"
+		},
+      {
+        "type": "patchouli:entity",
+        "anchor": "hyper_clock_up",
+        "entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:kabuto_rider_belt\",components:{custom_data:{slot_tex1:\"kamenridercraft:hyper_zecter_clock_up\"}},Count:1b},{id:\"kamenridercraft:kabutolegs\",Count:1b},{id:\"kamenridercraft:kabutotroso\",Count:1b},{id:\"kamenridercraft:kabutohead\",Count:1b}]}",
+        "scale": -1,
+        "offset": 0.1,
+        "name": "ハイパークロックアップ発動状態",
+        "text": "$(l:kabuto/riders/kabuto#hyper)ハイパーフォーム$(/l)変身時に$(l:kabuto/arsenal/clock_up_pad)スラップスイッチ$(/l)を使用することで変身可能。"
+      },
+      {
+        "type": "patchouli:text",
+        "title": "仮面ライダーカブト",
+        "text": "登場作品:$(li)仮面ライダーカブト (2006年TV放送)$(br2)$(l:kabuto/devices/rider_belt#kabuto_rider_belt)ライダーベルト(カブト)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)フォームタイムアウト (制限時間20秒)$(li)移動速度上昇 XXX$(li)耐性 IV$(li)暗視$(li)採掘速度上昇 IV$(li)跳躍力上昇 V$(li)攻撃力上昇 V$(li)飛行"
+      },
+		{
+			"type": "patchouli:entity",
+			"anchor": "super_mode",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:kabuto_rider_belt\",components:{custom_data:{slot_tex1:\"kamenridercraft:exbeeter\"}},Count:1b},{id:\"kamenridercraft:kabutolegs\",Count:1b},{id:\"kamenridercraft:kabutotroso\",Count:1b},{id:\"kamenridercraft:kabutohead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "スーパーモード",
+			"text": "$(l:misc/items/ride_monster_cards#exbeeter)エクスビーターライドモンスターカード$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーカブト",
+			"text": "登場作品:$(li)駈斗戦士 仮面ライダーズ (2009年漫画連載、玩具収録)$(br2)$(l:kabuto/devices/rider_belt#kabuto_rider_belt)ライダーベルト(カブト)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 IV$(li)採掘速度上昇 IV"
+		}
+	]
+}

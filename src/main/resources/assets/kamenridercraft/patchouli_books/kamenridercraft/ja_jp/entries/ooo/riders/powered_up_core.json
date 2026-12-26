@@ -1,0 +1,21 @@
+{
+	"name": "仮面ライダコア(強化形態)",
+	"icon": "kamenridercraft:powered_up_core_driver",
+	"category": "kamenridercraft:ooo/riders",
+	"sortnum": 12,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:powered_up_core_driver\",Count:1b},{id:\"kamenridercraft:ooolegs\",Count:1b},{id:\"kamenridercraft:oootroso\",Count:1b},{id:\"kamenridercraft:ooohead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": " ",
+			"text": ""
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダコア(強化形態)",
+			"text": "登場作品:$(li)仮面ライダー クライマックススクランブル ジオウ (2018年発売)$(br2)$(l:ooo/devices/gaia_core_typhoon#powered_up_core_driver)強化ガイアコアタイフーン$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)暗視$(li)火炎耐性 III$(li)攻撃力上昇"
+		}
+	]
+}

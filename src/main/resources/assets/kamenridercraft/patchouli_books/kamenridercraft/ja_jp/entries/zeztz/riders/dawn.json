@@ -1,0 +1,21 @@
+{
+	"name": "仮面ライダードォーン",
+	"icon": "kamenridercraft:punish_capsem",
+	"category": "kamenridercraft:zeztz/riders",
+	"sortnum": 3,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:dawn_belt\",Count:1b},{id:\"kamenridercraft:zeztz_legs\",Count:1b},{id:\"kamenridercraft:zeztz_troso\",Count:1b},{id:\"kamenridercraft:zeztz_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": " ",
+			"text": ""
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダードォーン",
+			"text": "登場作品:$(li)仮面ライダーゼッツ (2025年TV放送)$(br2)$(l:zeztz/arsenal/breakam_dawn_taiken)ブレイカムドォーン〈大剣モード〉$(/l)と$(l:zeztz/devices/dawn_belt)パニッシュメンター$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)スラッシュ IV$(li)攻撃力上昇 IV (武器装備時)$(li)攻撃力上昇 III (素手状態のみ)$(li)耐性 II$(li)跳躍力上昇"
+		}
+	]
+}

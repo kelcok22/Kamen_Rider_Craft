@@ -1,0 +1,17 @@
+{
+  "name": "ネビュラバグスター",
+  "icon": "kamenridercraft:ex_aid_logo",
+  "category": "kamenridercraft:ex_aid/mobs",
+  "sortnum": 7,
+  "pages": [
+    {
+      "type": "patchouli:entity",
+      "entity": "kamenridercraft:nebula_bugstervirus_mob",
+      "text": "登場作品:$(li)仮面ライダー平成ジェネレーションズ FINAL ビルド&エグゼイドwithレジェンドライダー (2017年劇場公開)$(br)体力: 30"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "スポーン条件: バグスターウイルスとハザードレベルの効果を同時に受けるとプレイヤーの周りに出現します。$(br2)ドロップ品$(li)1-3 $(l:ex_aid/items/bugster_virus_dna)バグスターウイルスDNA$(/l)$(li)1-3 $(l:build/items/full_bottle)エンプティボトル$(/l)$(li)1 $(l:ex_aid/items/blank_gashat)未完成のガシャット$(/l) (50%)$(li)1 $(l:build/items/smash_bottle)スマッシュボトル$(/l) (50%)$(br2)撃破時に出現$(li)$(l:build/mobs/kaiser)カイザー$(/l) (cityディメンション以外の場所で倒すと10%の確率で出現)$(li)$(l:build/mobs/kaiser_reverse)カイザーリバース$(/l) (cityディメンション内で倒すと10%の確率で出現)"
+    }
+  ]
+}

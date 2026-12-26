@@ -1,0 +1,16 @@
+{
+	"name": "ブラックドラグバイザー",
+	"icon": "kamenridercraft:black_drag_visor",
+	"category": "kamenridercraft:ryuki/arsenal",
+	"sortnum": 38,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)劇場版 仮面ライダー龍騎 EPISODE FINAL (2002年劇場公開)$(br2)$(l:ryuki/riders/ryuga#ryuga)仮面ライダーリュウガ$(/l)の使用する武器として登場しました。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:ryuki/black_drag_visor"
+		}
+	]
+}

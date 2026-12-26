@@ -1,0 +1,7 @@
+{
+	"parent": "kamenridercraft:ryuki/main",
+    "name": "モブ",
+    "description": "仮面ライダー龍騎に関連するすべてのモブの一覧です。",
+    "icon": "kamenridercraft:ryuki_logo",
+    "sortnum": 4
+}

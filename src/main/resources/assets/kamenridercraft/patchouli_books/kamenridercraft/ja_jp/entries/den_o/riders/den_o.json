@@ -1,0 +1,176 @@
+{
+	"name": "仮面ライダー電王",
+	"icon": "kamenridercraft:rider_ticket",
+	"category": "kamenridercraft:den_o/riders",
+	"sortnum": 0,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"anchor": "plat",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:den_o_belt\",components:{custom_data:{slot_tex1:\"kamenridercraft:rider_ticket\"}},Count:1b},{id:\"kamenridercraft:den_olegs\",Count:1b},{id:\"kamenridercraft:den_otroso\",Count:1b},{id:\"kamenridercraft:den_ohead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "プラットフォーム",
+			"text": "$(l:den_o/items/rider_tickets#rider_ticket)ブランクチケット$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダー電王",
+			"text": "登場作品:$(li)仮面ライダー電王 (2007年TV放送)$(br2)$(l:den_o/devices/den_o_belt#den_o_belt)デンオウベルト$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)弱体化"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "sword",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:den_o_belt\",components:{custom_data:{slot_tex1:\"kamenridercraft:rider_ticket_sword\"}},Count:1b},{id:\"kamenridercraft:den_olegs\",Count:1b},{id:\"kamenridercraft:den_otroso\",Count:1b},{id:\"kamenridercraft:den_ohead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ソードフォーム",
+			"text": "$(l:den_o/items/rider_tickets#rider_ticket_sword)ライダーチケット モモタロス$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダー電王",
+			"text": "登場作品:$(li)仮面ライダー電王 (2007年TV放送)$(br2)$(l:den_o/devices/den_o_belt#den_o_belt)デンオウベルト$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)採掘速度上昇$(li)攻撃力上昇 II"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "rod",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:den_o_belt\",components:{custom_data:{slot_tex1:\"kamenridercraft:rider_ticket_rod\"}},Count:1b},{id:\"kamenridercraft:den_olegs\",Count:1b},{id:\"kamenridercraft:den_otroso\",Count:1b},{id:\"kamenridercraft:den_ohead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ロッドフォーム",
+			"text": "$(l:den_o/items/rider_tickets#rider_ticket_rod)ライダーチケット ウラタロス$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダー電王",
+			"text": "登場作品:$(li)仮面ライダー電王 (2007年TV放送)$(br2)$(l:den_o/devices/den_o_belt#den_o_belt)デンオウベルト$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)採掘速度上昇 III$(li)攻撃力上昇"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "ax",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:den_o_belt\",components:{custom_data:{slot_tex1:\"kamenridercraft:rider_ticket_ax\"}},Count:1b},{id:\"kamenridercraft:den_olegs\",Count:1b},{id:\"kamenridercraft:den_otroso\",Count:1b},{id:\"kamenridercraft:den_ohead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "アックスフォーム",
+			"text": "$(l:den_o/items/rider_tickets#rider_ticket_ax)ライダーチケット キンタロス$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダー電王",
+			"text": "登場作品:$(li)仮面ライダー電王 (2007年TV放送)$(br2)$(l:den_o/devices/den_o_belt#den_o_belt)デンオウベルト$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)耐性 III$(li)攻撃力上昇 II"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "gun",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:den_o_belt\",components:{custom_data:{slot_tex1:\"kamenridercraft:rider_ticket_gun\"}},Count:1b},{id:\"kamenridercraft:den_olegs\",Count:1b},{id:\"kamenridercraft:den_otroso\",Count:1b},{id:\"kamenridercraft:den_ohead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ガンフォーム",
+			"text": "$(l:den_o/items/rider_tickets#rider_ticket_gun)ライダーチケット リュウタロス$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダー電王",
+			"text": "登場作品:$(li)仮面ライダー電王 (2007年TV放送)$(br2)$(l:den_o/devices/den_o_belt#den_o_belt)デンオウベルト$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 II$(li)跳躍力上昇 II$(li)攻撃力上昇"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "wing",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:den_o_belt\",components:{custom_data:{slot_tex1:\"kamenridercraft:rider_ticket_wing\"}},Count:1b},{id:\"kamenridercraft:den_olegs\",Count:1b},{id:\"kamenridercraft:den_otroso\",Count:1b},{id:\"kamenridercraft:den_ohead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ウイングフォーム",
+			"text": "$(l:den_o/items/rider_tickets#rider_ticket_wing)ライダーチケット ジーク$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダー電王",
+			"text": "登場作品:$(li)仮面ライダー電王 (2007年TV放送)$(br2)$(l:den_o/devices/den_o_belt#den_o_belt)デンオウベルト$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)飛行 II$(li)移動速度上昇 III$(li)弱体化$(li)採掘速度上昇 II"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "climax",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:den_o_belt\",components:{custom_data:{slot_tex1:\"kamenridercraft:ktaros_climax\"}},Count:1b},{id:\"kamenridercraft:den_olegs\",Count:1b},{id:\"kamenridercraft:den_otroso\",Count:1b},{id:\"kamenridercraft:den_ohead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "クライマックスフォーム",
+			"text": "$(l:den_o/items/ktaros)ケータロス$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダー電王",
+			"text": "登場作品:$(li)仮面ライダー電王 (2007年TV放送)$(br2)$(l:den_o/devices/den_o_belt#den_o_belt)デンオウベルト$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 II$(li)耐性 II$(li)採掘速度上昇 III$(li)跳躍力上昇 II$(li)攻撃力上昇 IV"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "climax_punch",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:den_o_belt\",components:{custom_data:{slot_tex1:\"kamenridercraft:ktaros_punch\"}},Count:1b},{id:\"kamenridercraft:den_olegs\",Count:1b},{id:\"kamenridercraft:den_otroso\",Count:1b},{id:\"kamenridercraft:den_ohead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "クライマックスフォーム(パンチモード)",
+			"text": "$(l:den_o/items/ktaros)ケータロス$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダー電王",
+			"text": "登場作品:$(li)仮面ライダー電王 (2007年TV放送)$(br2)$(l:den_o/devices/den_o_belt#den_o_belt)デンオウベルト$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 II$(li)耐性 II$(li)採掘速度上昇 III$(li)跳躍力上昇 II$(li)攻撃力上昇 IV"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "climax_kick",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:den_o_belt\",components:{custom_data:{slot_tex1:\"kamenridercraft:ktaros\"}},Count:1b},{id:\"kamenridercraft:den_olegs\",Count:1b},{id:\"kamenridercraft:den_otroso\",Count:1b},{id:\"kamenridercraft:den_ohead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "クライマックスフォーム(キックモード)",
+			"text": "$(l:den_o/items/ktaros)ケータロス$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダー電王",
+			"text": "登場作品:$(li)仮面ライダー電王 (2007年TV放送)$(br2)$(l:den_o/devices/den_o_belt#den_o_belt)デンオウベルト$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 II$(li)耐性 II$(li)採掘速度上昇 III$(li)跳躍力上昇 II$(li)攻撃力上昇 IV"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "liner",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:den_o_belt\",components:{custom_data:{slot_tex1:\"kamenridercraft:den_o_liner_form\"}},Count:1b},{id:\"kamenridercraft:den_olegs\",Count:1b},{id:\"kamenridercraft:den_otroso\",Count:1b},{id:\"kamenridercraft:den_ohead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ライナーフォーム",
+			"text": "$(l:den_o/items/ktaros)ケータロス$(/l)を所持している状態で$(l:den_o/arsenal/denkamen_sword)デンカメンソード$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダー電王",
+			"text": "登場作品:$(li)仮面ライダー電王 (2007年TV放送)$(br2)$(l:den_o/devices/den_o_belt#den_o_belt)デンオウベルト$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 II$(li)弱体化$(li)耐性 II$(li)採掘速度上昇 III$(li)跳躍力上昇 II$(li)攻撃力上昇 IV"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "super_climax",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:den_o_belt\",components:{custom_data:{slot_tex1:\"kamenridercraft:super_ktaros\"}},Count:1b},{id:\"kamenridercraft:den_olegs\",Count:1b},{id:\"kamenridercraft:den_otroso\",Count:1b},{id:\"kamenridercraft:den_ohead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "超クライマックスフォーム",
+			"text": "$(l:den_o/items/ktaros)ケータロス$(/l)を所持している状態でスニークしながら$(l:den_o/items/rider_tickets#rider_ticket_wing)ライダーチケット ジーク$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダー電王",
+			"text": "登場作品:$(li)劇場版 超・仮面ライダー電王&ディケイド NEOジェネレーションズ 鬼ヶ島の戦艦 (2009年劇場公開)$(br2)$(l:den_o/devices/den_o_belt#den_o_belt)デンオウベルト$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 II$(li)弱体化$(li)耐性 II$(li)採掘速度上昇 III$(li)跳躍力上昇 II$(li)攻撃力上昇 IV"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "pudding",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:den_o_belt\",components:{custom_data:{slot_tex1:\"kamenridercraft:rider_ticket_pudding\"}},Count:1b},{id:\"kamenridercraft:den_olegs\",Count:1b},{id:\"kamenridercraft:den_otroso\",Count:1b},{id:\"kamenridercraft:den_ohead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "プリンフォーム",
+			"text": "$(l:den_o/items/rider_tickets#rider_ticket_pudding)ライダーチケット プリン$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダー電王",
+			"text": "登場作品:$(li)イマジンあにめ3 (2010年OVA発売)$(br2)$(l:den_o/devices/den_o_belt#den_o_belt)デンオウベルト$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)採掘速度上昇 III$(li)攻撃力上昇"
+		}
+	]
+}

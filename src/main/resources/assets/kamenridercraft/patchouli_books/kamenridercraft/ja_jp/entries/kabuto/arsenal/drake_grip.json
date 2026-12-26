@@ -1,0 +1,16 @@
+{
+	"name": "ドレイクグリップ",
+	"icon": "kamenridercraft:drake_grip",
+	"category": "kamenridercraft:kabuto/arsenal",
+	"sortnum": 5,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダーカブト (2006年TV放送)$(br2)$(l:kabuto/riders/drake)仮面ライダードレイク$(/l)の使用する武器として登場しました。$(br2)$(l:kabuto/devices/zect_buckle#drake_rider_belt)ZECTバックル(ドレイク)$(/l)の入手に使用されます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:kabuto/drake_grip"
+		}
+	]
+}

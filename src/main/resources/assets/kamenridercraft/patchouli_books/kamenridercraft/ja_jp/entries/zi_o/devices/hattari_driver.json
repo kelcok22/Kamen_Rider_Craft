@@ -1,0 +1,16 @@
+{
+	"name": "ハッタリドライバー",
+	"icon": "kamenridercraft:hattari_driver",
+	"category": "kamenridercraft:zi_o/devices",
+	"sortnum": 5,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダーシノビ $(m)(2022年TV放送)/$ (2019年配信開始)$(br2)$(l:zi_o/devices/armor)ジオウ装備一式$(/l)と共に装備すると$(l:zi_o/riders/hattari)仮面ライダーハッタリ$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:zi_o/hattari_driver"
+		}
+	]
+}

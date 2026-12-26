@@ -1,0 +1,16 @@
+{
+	"name": "ザンバットソード(過去)",
+	"icon": "kamenridercraft:zanbatsword_core",
+	"category": "kamenridercraft:kiva/arsenal",
+	"sortnum": 7,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダーキバ (2008年TV放送)$(br2)$(l:kiva/riders/dark_kiva)仮面ライダーダークキバ$(/l)の使用する武器として登場しました。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:kiva/zanvatsword_core"
+		}
+	]
+}

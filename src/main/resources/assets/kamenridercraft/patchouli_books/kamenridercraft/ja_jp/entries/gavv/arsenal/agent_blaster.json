@@ -1,0 +1,19 @@
+{
+	"name": "ストマック社ブラスター",
+	"icon": "kamenridercraft:agent_blaster",
+	"category": "kamenridercraft:gavv/arsenal",
+	"sortnum": 22,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダーガヴ (2024年TV放送)$(br2)$(l:gavv/mobs/agent)エージェント$(/l)の使用する武器として登場しました。$(br2)$(l:gavv/items/heatpress)ヒトプレス$(/l)を使い金床で修理することができます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:agent_blaster",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:gavv/mobs/agent)エージェント$(/l)"
+		}
+	]
+}

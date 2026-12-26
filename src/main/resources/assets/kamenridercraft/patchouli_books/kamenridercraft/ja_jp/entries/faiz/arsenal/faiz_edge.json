@@ -1,0 +1,16 @@
+{
+	"name": "ファイズエッジ",
+	"icon": "kamenridercraft:faiz_edge",
+	"category": "kamenridercraft:faiz/arsenal",
+	"sortnum": 0,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダー555 (2003年TV放送)$(br2)ファイズ$(l:faiz/riders/faiz#faiz)基本フォーム$(/l)と$(l:faiz/riders/faiz#axel)アクセルフォーム$(/l)の使用する武器として登場しました。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:faiz/faiz_edge"
+		}
+	]
+}

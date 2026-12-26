@@ -1,0 +1,7 @@
+{
+    "parent": "kamenridercraft:main/heisei",
+    "name": "仮面ライダードライブ",
+    "description": "仮面ライダードライブに関連するカテゴリー一覧です。",
+    "icon": "kamenridercraft:drive_logo",
+    "sortnum": 30
+}

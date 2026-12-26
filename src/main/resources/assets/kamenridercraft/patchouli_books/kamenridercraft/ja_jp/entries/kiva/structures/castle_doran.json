@@ -1,0 +1,25 @@
+{
+	"name": "キャッスルドラン",
+	"icon": "kamenridercraft:kiva_logo",
+	"category": "kamenridercraft:kiva/structures",
+	"sortnum": 1,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"title": "キャッスルドラン",
+			"text": "登場作品:$(li)仮面ライダーキバ (2008年TV放送)$(br2)出現場所: シラカバの森、暗い森、花の森、森林、林、シラカバの原生林、キノコ島$(br2)チェストからの入手アイテムは次のページに記載"
+		},
+		{
+			"type": "patchouli:image",
+			"border": true,
+			"images": [
+              "kamenridercraft:patchouli_books/kamenridercraft/images/castle_doran_2.png"
+			],
+			"title": " "
+		},
+      {
+        "type": "patchouli:text",
+        "text": "チェストからの入手アイテム:$(li)4-10 $(l:kiva/items/fuestle)フエッスル$(/l) (50% x2-3)$(li)4-6 骨 (25% x2-3)$(li)2-6 $(l:misc/blocks/fangire_glass)ファンガイアガラス$(/l) (25% x2-3)$(li)1-2 $(l:kiva/items/fuestles#wakeupfuestle)ウェイクアップフエッスル(キバ)$(/l)$(li)1-2 $(l:kiva/arsenal/garulu_statue)ガルル彫像$(/l)、$(l:kiva/arsenal/basshaa_statue)バッシャー彫像$(/l)、$(l:kiva/arsenal/dogga_statue)ドッガ彫像$(/l)$(li)1 $(l:misc/items/music_discs#break_the_chain_music_disc)『Break the Chain』レコード$(/l)、$(l:kiva/items/fuestles#doranfuestle)ドランフエッスル$(/l)、$(l:kiva/items/fuestles#buroonfuestle)ブロンフエッスル$(/l) (50%)"
+      }
+    ]
+}

@@ -1,0 +1,16 @@
+{
+	"name": "空の瓶",
+	"icon": "kamenridercraft:empty_vial",
+	"category": "kamenridercraft:misc/items",
+	"sortnum": 10,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "$(l:misc/blocks/machine_blocks#amazon_cell_extractor)アマゾン細胞抽出機$(/l)に対して使用すると$(l:amazons/items/amazon_cell_vial)アマゾン細胞瓶$(/l)を入手できます。$(br2)$(l:black/items/red_king_stone)キングストーン〈太陽の石〉$(/l)と共にクラフトすると$(l:black_sun/items/creation_king_extract_vial)創世王エキス瓶$(/l)を作成できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:amazons/empty_vial"
+		}
+	]
+}

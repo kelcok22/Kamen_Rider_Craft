@@ -1,0 +1,29 @@
+{
+	"name": "コンドラー",
+	"icon": "kamenridercraft:condorer",
+	"category": "kamenridercraft:amazon/devices",
+	"sortnum": 1,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"anchor": "condorer",
+			"text": "登場作品:$(li)仮面ライダーアマゾン (1974年TV放送)$(br2)$(l:amazon/devices/armor)アマゾン装備一式$(/l)と共に装備すると$(l:amazon/riders/amazon)仮面ライダーアマゾン$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:amazon/condorer"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "dark_condorer",
+			"title": "コンドラー(闇のアマゾン)",
+			"text": "登場作品:$(li)CRぱちんこ仮面ライダー フルスロットル (2015年導入)$(br2)$(l:amazon/devices/armor)アマゾン装備一式$(/l)と共に装備すると$(l:amazon/riders/dark_amazon)闇のアマゾン$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:amazon/dark_condorer"
+		}
+	]
+}

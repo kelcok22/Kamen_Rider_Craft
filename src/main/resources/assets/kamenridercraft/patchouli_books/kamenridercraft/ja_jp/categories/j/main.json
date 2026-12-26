@@ -1,0 +1,7 @@
+{
+    "parent": "kamenridercraft:main/showa",
+    "name": "仮面ライダーJ",
+    "description": "仮面ライダーJに関連するカテゴリー一覧です。",
+    "icon": "kamenridercraft:j_logo",
+    "sortnum": 14
+}

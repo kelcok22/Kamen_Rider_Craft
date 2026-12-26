@@ -1,0 +1,21 @@
+{
+	"name": "仮面ライダーダイモン",
+	"icon": "kamenridercraft:chimera_driver_daimon",
+	"category": "kamenridercraft:revice/riders",
+	"sortnum": 18,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:chimera_driver_daimon\",Count:1b},{id:\"kamenridercraft:revice_legs\",Count:1b},{id:\"kamenridercraft:revice_troso\",Count:1b},{id:\"kamenridercraft:revice_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": " ",
+			"text": ""
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーダイモン",
+			"text": "登場作品:$(li)劇場版 仮面ライダーリバイス バトルファミリア (2022年劇場公開)$(br2)$(l:revice/devices/chimera_driver#chimera_driver_daimon)キメラドライバー(ダイモン)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 VI$(li)耐性 IV$(li)暗視$(li)攻撃力上昇 V"
+		}
+	]
+}

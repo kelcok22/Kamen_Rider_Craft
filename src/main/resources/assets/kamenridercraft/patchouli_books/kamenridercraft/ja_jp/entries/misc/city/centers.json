@@ -1,0 +1,225 @@
+{
+	"name": "シティセンター",
+	"icon": "kamenridercraft:woz_time_majin_ridewatch",
+	"category": "kamenridercraft:misc/city",
+	"sortnum": 0,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "シティセンターは、その街に出現するライダーMobの種類を決定する大型の建造物です。また、街が都会エリアになるか郊外エリアになるかも決定します。"
+		},
+		{
+			"type": "patchouli:image",
+			"border": true,
+			"images": [
+				"kamenridercraft:patchouli_books/kamenridercraft/images/city_centers.png"
+			],
+			"title": " "
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "tokyo_tower",
+			"title": "東京タワー",
+			"text": "スポーンするmob:なし$(br2)エリアタイプ:都会エリア(高層)$(br2)入手アイテム:なし"
+		},
+		{
+			"type": "patchouli:image",
+			"border": true,
+			"images": [
+				"kamenridercraft:patchouli_books/kamenridercraft/images/tokyo_tower.png",
+				"kamenridercraft:patchouli_books/kamenridercraft/images/tokyo_tower_2.png",
+				"kamenridercraft:patchouli_books/kamenridercraft/images/tokyo_tower_3.png",
+				"kamenridercraft:patchouli_books/kamenridercraft/images/tokyo_tower_4.png",
+				"kamenridercraft:patchouli_books/kamenridercraft/images/tokyo_tower_5.png"
+			],
+			"title": " "
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "toei_studios",
+			"title": "東映撮影所",
+			"text": "スポーンするmob:なし$(br2)エリアタイプ:郊外エリア(低層)$(br2)入手アイテム:なし"
+		},
+		{
+			"type": "patchouli:image",
+			"border": true,
+			"images": [
+				"kamenridercraft:patchouli_books/kamenridercraft/images/toei_studios.png",
+				"kamenridercraft:patchouli_books/kamenridercraft/images/toei_studios_2.png",
+				"kamenridercraft:patchouli_books/kamenridercraft/images/toei_studios_3.png",
+				"kamenridercraft:patchouli_books/kamenridercraft/images/toei_studios_4.png",
+				"kamenridercraft:patchouli_books/kamenridercraft/images/toei_studios_5.png",
+				"kamenridercraft:patchouli_books/kamenridercraft/images/toei_studios_6.png"
+			],
+			"title": " "
+		},
+      {
+        "type": "patchouli:text",
+        "anchor": "shocker_base",
+        "title": "ショッカー秘密基地",
+        "text": "登場作品:$(li)仮面ライダー (1971年TV放送)$(br2)スポーンするmob: $(li)$(l:ichigo/mobs/shocker_combatman)ショッカー戦闘員$(/l)$(li)$(l:shin_kamen_rider/mobs/batta_augment)大量発生形相変異バッタオーグ$(/l)$(br2)エリアタイプ:郊外エリア(低層)$(br2)入手アイテムは次のページに記載"
+          },
+          {
+            "type": "patchouli:image",
+            "border": true,
+            "images": [
+              "kamenridercraft:patchouli_books/kamenridercraft/images/shocker_base.png",
+              "kamenridercraft:patchouli_books/kamenridercraft/images/shocker_base_2.png",
+              "kamenridercraft:patchouli_books/kamenridercraft/images/shocker_base_3.png",
+              "kamenridercraft:patchouli_books/kamenridercraft/images/shocker_base_4.png",
+              "kamenridercraft:patchouli_books/kamenridercraft/images/shocker_base_5.png",
+              "kamenridercraft:patchouli_books/kamenridercraft/images/shocker_base_6.png"
+            ],
+            "title": " "
+          },
+      {
+        "type": "patchouli:text",
+        "text": "樽からの入手アイテム(4号の格納庫内で見つかります): $(li)$(l:misc/items/rider_circuit)ライダーサーキット$(/l)$(li)$(l:drive/items/drive_system_car)ドライブシステムカー$(/l)$(li)$(l:ichigo/items/typhoon_cores#typhoon_core_yongo)タイフーンコア(4号)$(/l)$(li)$(l:ichigo/items/rider3_vs_the_demon_of_general_black)『3号ライダーたいブラックしょうぐんのまき』漫画$(/l)$(li)$(l:drive/items/signal_bikes#signal_legend_1)シグナル1号$(/l)$(li)$(l:drive/items/signal_bikes#signal_legend_w)シグナルW$(/l)$(li)$(l:drive/items/signal_bikes#signal_legend_ooo)シグナルオーズ$(/l)$(li)$(l:drive/items/signal_bikes#signal_legend_fourze)シグナルフォーゼ$(/l)$(li)$(l:drive/items/signal_bikes#signal_legend_wizard)シグナルウィザード$(/l)$(li)$(l:drive/items/signal_bikes#signal_legend_gaim)シグナル鎧武$(/l)"
+      },
+      {
+        "type": "patchouli:text",
+        "text": "内部に$(l:misc/blocks/boss_blocks#faiz_boss_block)仮面ライダーファイズボスブロック$(/l)または$(l:misc/blocks/boss_blocks#decade_violent_emotion_boss_block)仮面ライダーディケイド激情態ボスブロック$(/l)が生成されることがあります。"
+      },
+		{
+			"type": "patchouli:text",
+			"anchor": "fuuto_tower",
+			"title": "風都タワー",
+			"text": "登場作品:$(li)仮面ライダーW (2009年TV放送)$(br2)スポーンするmob:$(li)$(l:w/mobs/masquerade)マスカレイド・ドーパント$(/l)$(br2)エリアタイプ:都会エリア$(br2)入手アイテム:なし"
+		},
+		{
+			"type": "patchouli:image",
+			"border": true,
+			"images": [
+				"kamenridercraft:patchouli_books/kamenridercraft/images/fuuto_tower.png",
+				"kamenridercraft:patchouli_books/kamenridercraft/images/fuuto_tower_2.png",
+				"kamenridercraft:patchouli_books/kamenridercraft/images/fuuto_tower_3.png",
+				"kamenridercraft:patchouli_books/kamenridercraft/images/fuuto_tower_4.png"
+			],
+			"title": " "
+		},
+      {
+        "type": "patchouli:text",
+        "anchor": "sabbath",
+        "title": "サバトの跡地",
+        "text": "登場作品:$(li)仮面ライダーウィザード (2012年TV放送)$(br2)スポーンするmob:$(li)$(l:wizard/mobs/ghouls)グール$(/l)$(br2)エリアタイプ:都会エリア"
+      },
+      {
+        "type": "patchouli:image",
+        "border": true,
+        "images": [
+          "kamenridercraft:patchouli_books/kamenridercraft/images/sabbath.png"
+        ],
+        "title": " "
+      },
+		{
+			"type": "patchouli:text",
+			"anchor": "yggdrasil_tower",
+			"title": "ユグドラシルタワー",
+			"text": "登場作品:$(li)仮面ライダー鎧武 (2013年TV放送)$(br2)スポーンするmob:$(li)$(l:gaim/mobs/elementary_inves_red)初級インベス$(/l)$(li)$(l:gaim/mobs/kurokage_trooper)黒影トルーパー$(/l)$(br2)エリアタイプ:都会エリア$(br2)入手アイテムは次のページに記載"
+		},
+		{
+			"type": "patchouli:image",
+			"border": true,
+			"images": [
+				"kamenridercraft:patchouli_books/kamenridercraft/images/yggdrasil_tower.png",
+				"kamenridercraft:patchouli_books/kamenridercraft/images/yggdrasil_tower_2.png",
+				"kamenridercraft:patchouli_books/kamenridercraft/images/yggdrasil_tower_3.png",
+				"kamenridercraft:patchouli_books/kamenridercraft/images/yggdrasil_tower_4.png",
+				"kamenridercraft:patchouli_books/kamenridercraft/images/yggdrasil_tower_5.png",
+				"kamenridercraft:patchouli_books/kamenridercraft/images/yggdrasil_tower_6.png"
+			],
+			"title": " "
+		},
+		{
+			"type": "patchouli:text",
+			"text": "チェストからの入手アイテム:$(li)1 $(l:gaim/items/himawari_lockseed)ヒマワリロックシード$(/l)$(br)$(li)1 $(l:gaim/items/himawari_lockseed)ヒマワリロックシード$(/l) (37.5%)$(li)1 $(l:gaim/items/lockseeds#orange_lockseed)オレンジロックシード$(/l) (20%)$(li)1 $(l:gaim/items/lockseeds#banana_lockseed)バナナロックシード$(/l) (20%)$(li)1 $(l:gaim/items/lockseeds#budou_lockseed)ブドウロックシード$(/l) (20%)$(li)1 $(l:gaim/items/lockseeds#lemon_lockseed)レモンロックシード$(/l) (0.25%)$(br)$(li)1 $(l:gaim/items/himawari_lockseed)ヒマワリロックシード$(/l) (28.3%)$(li)1 $(l:gaim/items/lockseeds#proto_orange_lockseed)プロトオレンジロックシード$(/l) (15.1%)$(li)1 $(l:gaim/items/lockseeds#proto_banana_lockseed)プロトバナナロックシード$(/l) (15.1%)$(li)1 $(l:gaim/items/lockseeds#proto_budou_lockseed)プロトブドウロックシード$(/l) (15.1%)"
+		},
+		{
+			"type": "patchouli:text",
+			"text": "$(li)1 $(l:gaim/items/lockseeds#proto_donguri_lockseed)プロトドングリロックシード$(/l) (13.2%)$(li)1 $(l:gaim/items/lockseeds#proto_durian_lockseed)プロトドリアンロックシード$(/l) (13.2%)$(br2)その他入手アイテム:$(li)18 $(l:misc/items/foods#vienna_coffee)ウイーンコーヒー$(/l) (3階の樽並んでいる場所から入手)$(li)3 $(l:misc/items/foods#helheim_fruit)ヘルヘイムの果実$(/l) (6階の実験室の机の上から入手)$(li)1 $(l:gaim/items/energy_lockseeds#proto_dragon_fruits_energy_lockseed)ドラゴンフルーツエナジーロックシード(プロトタイプ)$(/l) (凌馬のオフィスの机の上から入手)"
+		},
+      {
+        "type": "patchouli:text",
+        "anchor": "kuruma_center",
+        "title": "久瑠間運転免許試験場",
+        "text": "登場作品:$(li)仮面ライダードライブ (2014年TV放送)$(br2)スポーンするmob:$(li)$(l:drive/mobs/roidmude)ロイミュード$(/l)$(br2)エリアタイプ:郊外エリア$(br2)入手アイテム:なし?"
+      },
+      {
+        "type": "patchouli:image",
+        "border": true,
+        "images": [
+          "kamenridercraft:patchouli_books/kamenridercraft/images/kuruma_center.png",
+          "kamenridercraft:patchouli_books/kamenridercraft/images/kuruma_center_2.png",
+          "kamenridercraft:patchouli_books/kamenridercraft/images/kuruma_center_3.png",
+          "kamenridercraft:patchouli_books/kamenridercraft/images/kuruma_center_4.png",
+          "kamenridercraft:patchouli_books/kamenridercraft/images/kuruma_center_5.png",
+          "kamenridercraft:patchouli_books/kamenridercraft/images/kuruma_center_6.png"
+        ],
+        "title": " "
+      },
+      {
+        "type": "patchouli:text",
+        "anchor": "seito_u_hospital",
+        "title": "聖都大学附属病院",
+        "text": "登場作品:$(li)仮面ライダーエグゼイド (2016年TV放送)$(br2)スポーンするmob:$(li)$(l:ex_aid/mobs/bugstervirus_mob)バグスター$(/l)$(br2)エリアタイプ:郊外エリア$(br2)入手アイテム: 1 $(l:misc/items/music_discs#excite_music_disc)『EXCITE』レコード$(/l), 1 $(l:ex_aid/items/wonderswan)ワンダースワン$(/l) (電脳救命センターの会議室内の樽の中から入手)"
+      },
+      {
+        "type": "patchouli:image",
+        "border": true,
+        "images": [
+          "kamenridercraft:patchouli_books/kamenridercraft/images/seito_u_hospital.png",
+          "kamenridercraft:patchouli_books/kamenridercraft/images/seito_u_hospital_2.png",
+          "kamenridercraft:patchouli_books/kamenridercraft/images/seito_u_hospital_3.png",
+          "kamenridercraft:patchouli_books/kamenridercraft/images/seito_u_hospital_4.png",
+          "kamenridercraft:patchouli_books/kamenridercraft/images/seito_u_hospital_5.png",
+          "kamenridercraft:patchouli_books/kamenridercraft/images/seito_u_hospital_6.png"
+        ],
+        "title": " "
+      },
+      {
+        "type": "patchouli:text",
+        "anchor": "pandora_tower",
+        "title": "パンドラタワー",
+        "text": "登場作品:$(li)仮面ライダービルド (2017年TV放送)$(br2)スポーンするmob:$(li)$(l:build/mobs/touto_guardian)ガーディアン(東都ver.)$(/l)$(li)$(l:build/mobs/hokuto_guardian)ガーディアン(北都ver.)$(/l)$(li)$(l:build/mobs/seito_guardian)ガーディアン(西都ver.)$(/l)$(br2)エリアタイプ:都会エリア$(br2)$(l:build/mobs/touto_guardian)ガーディアン(東都ver.)$(/l)、$(l:build/mobs/hokuto_guardian)ガーディアン(北都ver.)$(/l)、$(l:build/mobs/seito_guardian)ガーディアン(西都ver.)$(/l)、$(l:build/mobs/hard_guardian)ハードガーディアン$(/l)のスポーンする試練のスポナーが生成されます。"
+      },
+      {
+        "type": "patchouli:image",
+        "border": true,
+        "images": [
+          "kamenridercraft:patchouli_books/kamenridercraft/images/pandora_tower_city.png",
+          "kamenridercraft:patchouli_books/kamenridercraft/images/pandora_tower_city_2.png",
+          "kamenridercraft:patchouli_books/kamenridercraft/images/pandora_tower_city_3.png"
+        ],
+        "title": " ",
+        "text": "入手アイテムは次のページに記載"
+      },
+      {
+        "type": "patchouli:text",
+        "text": "試練のスポナーからの入手アイテム:$(li)67%で通常のアイテムがドロップします。$(li)33%でロストフルボトルがドロップします。$(br2)通常のドロップ品:$(li)1 $(l:build/items/fullbottles#buttobasoul_full_bottle)ブットバソウルフルボトル$(/l) (7.7%)$(li)1 $(l:build/items/fullbottles#ganbarizing_full_bottle)ガンバライジングフルボトル$(/l) (7.7%)$(li)2-4 $(l:build/items/smash_bottle)スマッシュボトル$(/l) (23.1%)$(li)1 $(l:build/items/evolbottles#great_dragon_evol_bottle)グレートドラゴンエボルボトル$(/l) (15.4%)$(li)1 $(l:build/items/evolbottles#dragon_evol_bottle)ドラゴンエボルボトル$(/l) (15.4%)$(li)1 $(l:build/items/evolbottles#rabbit_evol_bottle)ラビットエボルボトル$(/l) (15.4%)"
+      },
+      {
+        "type": "patchouli:text",
+        "text": "$(li)1 $(l:build/arsenal/nanba_walking_stick)難波の杖$(/l) (15.4%)$(br2)ロストフルボトルのドロップ品:$(li)1 $(l:build/items/fullbottles#black_lost_cd_full_bottle)CDロストフルボトル$(/l) (25%)$(li)1 $(l:build/items/fullbottles#black_lost_cobra_full_bottle)コブラロストフルボトル$(/l) (25%)$(li)1 $(l:build/items/fullbottles#black_lost_shimauma_full_bottle)シマウマロストフルボトル$(/l) (25%)$(li)1 $(l:build/items/fullbottles#black_lost_hasami_full_bottle)ハサミフルボトル$(/l) (25%)"
+      },
+      {
+        "type": "patchouli:text",
+        "anchor": "hiden_intelligence",
+        "title": "飛電インテリジェンス本社ビル",
+        "text": "登場作品:$(li)仮面ライダーゼロワン (2019年TV放送)$(br2)スポーンするmob:$(li)$(l:zero_one/mobs/trilobite_magia)トリロバイトマギア$(/l)$(br2)エリアタイプ:都会エリア$(br2)チェストからの入手アイテム:$(li)1 $(l:zero_one/items/progrisekeys#rising_hopper_progrisekey)ライジングホッパープログライズキー$(/l)$(br)$(li)3-7 $(l:zero_one/items/hiden_metal)Hiden Metal(飛電メタル)$(/l) (52.6% x2-3)$(li)4-6 $(l:zero_one/items/blank_progrisekey)ブランクプログライズキー$(/l) (15.8% x2-3)$(li)1 $(l:zero_one/items/humagear_progrisekey)ブランクヒューマギアプログライズキー$(/l) (31.6% x2-3)"
+      },
+      {
+        "type": "patchouli:image",
+        "border": true,
+        "images": [
+          "kamenridercraft:patchouli_books/kamenridercraft/images/hiden_intelligence.png",
+          "kamenridercraft:patchouli_books/kamenridercraft/images/hiden_intelligence_2.png",
+          "kamenridercraft:patchouli_books/kamenridercraft/images/hiden_intelligence_3.png",
+          "kamenridercraft:patchouli_books/kamenridercraft/images/hiden_intelligence_4.png",
+          "kamenridercraft:patchouli_books/kamenridercraft/images/hiden_intelligence_5.png",
+          "kamenridercraft:patchouli_books/kamenridercraft/images/hiden_intelligence_6.png"
+        ],
+        "title": " ",
+        "text": "その他入手アイテム: 1 $(l:zero_one/items/humagear_progrisekey)ブランクヒューマギアプログライズキー$(/l), 1 $(l:zero_one/items/progrisekeys#shesta_progrisekey)セレクタリー：シェスタ$(/l) (エントランスの展示から入手)"
+      }
+    ]
+}

@@ -1,0 +1,7 @@
+{
+	"parent": "kamenridercraft:w/main",
+    "name": "アイテム",
+    "description": "武器や装備、道具やマシン以外の仮面ライダーWに関連するアイテム一覧です。",
+    "icon": "kamenridercraft:joker_memory",
+    "sortnum": 2
+}

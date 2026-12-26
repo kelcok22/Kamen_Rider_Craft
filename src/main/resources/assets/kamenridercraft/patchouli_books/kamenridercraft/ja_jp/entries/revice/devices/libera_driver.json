@@ -1,0 +1,16 @@
+{
+	"name": "リベラドライバー",
+	"icon": "kamenridercraft:libera_driver",
+	"category": "kamenridercraft:revice/devices",
+	"sortnum": 4,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダーリバイス (2021年TV放送)$(br2)$(l:revice/devices/armor)リバイス装備一式$(/l)と共に装備すると$(l:revice/riders/jeanne)仮面ライダージャンヌ$(/l)に変身できます。$(br2)バイスタンプを2スタック分まで収納できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:revice/libera_driver"
+		}
+	]
+}

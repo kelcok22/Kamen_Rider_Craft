@@ -1,0 +1,17 @@
+{
+	"name": "スマッシュボトル",
+	"icon": "kamenridercraft:smash_bottle",
+	"category": "kamenridercraft:build/items",
+	"sortnum": 3,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダービルド (2017年TV放送)$(br2)$(l:misc/blocks/machine_blocks#fullbottle_purifier)フルボトル浄化機$(/l)に使用すると様々なフルボトルを入手できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:build/smash",
+			"text": "ドロップするmob:$(li)$(l:build/mobs/needle_smash)ニードルスマッシュ$(/l)$(li)$(l:build/mobs/stag_lost_smash)スタッグロストスマッシュ$(/l)$(li)$(l:build/mobs/owl_lost_smash)フクロウロストスマッシュ$(/l)$(li)$(l:build/mobs/castle_lost_smash)キャッスルロストスマッシュ$(/l)$(li)$(l:ex_aid/mobs/nebula_bugstervirus_mob)ネビュラバグスター$(/l)"
+		}
+	]
+}

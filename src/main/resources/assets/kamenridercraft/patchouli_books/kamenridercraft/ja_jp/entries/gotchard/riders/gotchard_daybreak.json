@@ -1,0 +1,50 @@
+{
+	"name": "仮面ライダーガッチャードデイブレイク",
+	"icon": "kamenridercraft:gotchardriver_daybreak",
+	"category": "kamenridercraft:gotchard/riders",
+	"sortnum": 1,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"anchor": "steamhopper",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:gotchardriver_daybreak\",components:{custom_data:{slot_tex1:\"kamenridercraft:daybreak_hopper1_ride_chemy_card\"}},Count:1b},{id:\"kamenridercraft:gotchard_legs\",Count:1b},{id:\"kamenridercraft:gotchard_torso\",Count:1b},{id:\"kamenridercraft:gotchard_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "スチームホッパー",
+			"text": "$(l:gotchard/items/ride_chemy_cards#daybreak_hopper1_ride_chemy_card)デイブレイクホッパー1$(/l)と$(l:gotchard/items/ride_chemy_cards#daybreak_steamliner_ride_chemy_card)デイブレイクスチームライナー$(/l)を所持した状態でどちらか片方を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーガッチャードデイブレイク",
+			"text": "登場作品:$(li)仮面ライダーガッチャード (2023年TV放送)$(br2)$(l:gotchard/devices/gotchardriver_daybreak)ガッチャードライバー(デイブレイクVer.)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 IV$(li)跳躍力上昇 II$(li)火炎耐性$(li)攻撃力上昇 III"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "fire",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:gotchardriver_daybreak\",components:{custom_data:{slot_tex1:\"kamenridercraft:gotchar_igniter_db\"}},Count:1b},{id:\"kamenridercraft:gotchard_legs\",Count:1b},{id:\"kamenridercraft:gotchard_torso\",Count:1b},{id:\"kamenridercraft:gotchard_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ファイヤーガッチャードデイブレイク",
+			"text": "$(l:gotchard/items/gotchar_igniter)ガッチャーイグナイター$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーガッチャードデイブレイク",
+			"text": "登場作品:$(li)仮面ライダーガッチャード (2023年TV放送)$(br2)$(l:gotchard/devices/gotchardriver_daybreak)ガッチャードライバー(デイブレイクVer.)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 V$(li)ファイアパンチ III$(li)跳躍力上昇 II$(li)ブースト V$(li)火炎耐性$(li)攻撃力上昇 III"
+		},
+      {
+        "type": "patchouli:entity",
+        "anchor": "shining",
+        "entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:gotchardriver_daybreak\",components:{custom_data:{slot_tex1:\"kamenridercraft:shining_hopper1_ride_chemy_card\"}},Count:1b},{id:\"kamenridercraft:gotchard_legs\",Count:1b},{id:\"kamenridercraft:gotchard_torso\",Count:1b},{id:\"kamenridercraft:gotchard_head\",Count:1b}]}",
+        "scale": -1,
+        "offset": 0.1,
+        "name": "シャイニングデイブレイク",
+        "text": "$(l:gotchard/items/ride_chemy_cards#shining_hopper1_ride_chemy_card)シャイニングホッパー1$(/l)と$(l:gotchard/items/ride_chemy_cards#shining_steamliner_ride_chemy_card)シャイニングスチームライナー$(/l)を所持した状態でどちらか片方を使用することで変身可能。"
+      },
+      {
+        "type": "patchouli:text",
+        "title": "仮面ライダーガッチャードデイブレイク",
+        "text": "登場作品:$(li)仮面ライダーガッチャード ザ・フューチャー・デイブレイク (2024年劇場公開)$(br2)$(l:gotchard/devices/gotchardriver_daybreak)ガッチャードライバー(デイブレイクVer.)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 V$(li)跳躍力上昇 IV$(li)ブースト VI$(li)火炎耐性$(li)攻撃力上昇 IV$(li)ファイアパンチ IV"
+      }
+    ]
+}

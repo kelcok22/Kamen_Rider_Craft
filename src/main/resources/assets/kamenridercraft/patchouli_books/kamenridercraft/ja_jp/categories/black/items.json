@@ -1,0 +1,7 @@
+{
+	"parent": "kamenridercraft:black/main",
+    "name": "アイテム",
+    "description": "武器や装備以外の仮面ライダーBLACKに関連するアイテム一覧です。",
+    "icon": "kamenridercraft:red_king_stone",
+    "sortnum": 2
+}

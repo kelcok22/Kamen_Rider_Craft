@@ -1,0 +1,17 @@
+{
+	"name": "フェニックス",
+	"icon": "kamenridercraft:wizard_logo",
+	"category": "kamenridercraft:wizard/mobs",
+	"sortnum": 2,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"entity": "kamenridercraft:phoenix_phantom",
+			"text": "登場作品:$(li)仮面ライダーウィザード (2012年TV放送)$(br)体力: 90"
+		},
+		{
+			"type": "patchouli:text",
+			"text": "$(l:wizard/mobs/ghouls)グール$(/l)を撃破した際に3.3％の確率で出現します。$(br2)特殊行動:$(li)飛行することができます。$(br2)ドロップ品$(li)4-5 $(l:wizard/items/magic_stones#wizardgem)オレンジの魔法石$(/l)$(li)1-2 $(l:wizard/items/magic_stones#wizardgem_red)赤い魔法石$(/l) (50%)$(li)1-2 $(l:wizard/items/magic_stones#wizardgem_blue)青い魔法石$(/l) (50%)$(li)1 $(l:wizard/items/wizard_rings#dance_ring)ダンスウィザードリング$(/l) (20%)"
+		}
+	]
+}

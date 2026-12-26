@@ -1,0 +1,64 @@
+{
+	"name": "仮面ライダーノクス",
+	"icon": "kamenridercraft:shadow_capsem",
+	"category": "kamenridercraft:zeztz/riders",
+	"sortnum": 2,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"anchor": "shadow",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:nox_driver\",components:{custom_data:{slot_tex1:\"kamenridercraft:shadow_capsem\"}},Count:1b},{id:\"kamenridercraft:zeztz_legs\",Count:1b},{id:\"kamenridercraft:zeztz_troso\",Count:1b},{id:\"kamenridercraft:zeztz_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ノーマルの状態",
+			"text": "$(l:zeztz/items/capsems#shadow_capsem)シャドウカプセム$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーノクス",
+			"text": "登場作品:$(li)仮面ライダーゼッツ (2025年TV放送)$(br2)$(l:zeztz/devices/nox_driver)ノクスドライバー$(/l)を装備することで変身可能。ステータス効果:$(li)攻撃力上昇 II$(li)移動速度上昇 II"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "gun",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:nox_driver\",components:{custom_data:{slot_tex1:\"kamenridercraft:gun_capsem\"}},Count:1b},{id:\"kamenridercraft:zeztz_legs\",Count:1b},{id:\"kamenridercraft:zeztz_troso\",Count:1b},{id:\"kamenridercraft:zeztz_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ガンシャドウ",
+			"text": "$(l:zeztz/items/capsems#gun_capsem)ガンカプセム$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーノクス",
+			"text": "登場作品:$(li)仮面ライダーゼッツ (2025年TV放送)$(br2)$(l:zeztz/devices/nox_driver)ノクスドライバー$(/l)を装備することで変身可能。ステータス効果:$(li)攻撃力上昇 II$(li)移動速度上昇 II$(li)ガトリング"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "wolf",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:nox_driver\",components:{custom_data:{slot_tex1:\"kamenridercraft:wolf_capsem\"}},Count:1b},{id:\"kamenridercraft:zeztz_legs\",Count:1b},{id:\"kamenridercraft:zeztz_troso\",Count:1b},{id:\"kamenridercraft:zeztz_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ウルフシャドウ",
+			"text": "$(l:zeztz/items/capsems#wolf_capsem)ウルフカプセム$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーノクス",
+			"text": "登場作品:$(li)仮面ライダーゼッツ (2025年TV放送)$(br2)$(l:zeztz/devices/nox_driver)ノクスドライバー$(/l)を装備することで変身可能。ステータス効果:$(li)移動速度上昇 II$(li)パンチ III$(li)攻撃力上昇 VI (素手状態のみ)$(li)攻撃力上昇 II (武器装備時)"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "midnight_shadow",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:nox_driver\",components:{custom_data:{slot_tex1:\"kamenridercraft:midnight_shadow_capsem\"}},Count:1b},{id:\"kamenridercraft:zeztz_legs\",Count:1b},{id:\"kamenridercraft:zeztz_troso\",Count:1b},{id:\"kamenridercraft:zeztz_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ミッドナイトシャドウ",
+			"text": "$(l:zeztz/items/capsems#midnight_shadow_capsem)ミッドナイトシャドウカプセム$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーノクス",
+			"text": "登場作品:$(li)仮面ライダーノクス (2025年TV放送)$(br2)$(l:zeztz/devices/nox_driver)ノクスドライバー$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 IV$(li)採掘速度上昇 II$(li)パンチ IV$(li)攻撃力上昇 VII (素手状態のみ)$(li)攻撃力上昇 III (武器装備時)"
+		}
+    ]
+}

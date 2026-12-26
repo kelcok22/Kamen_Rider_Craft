@@ -1,0 +1,7 @@
+{
+	"parent": "kamenridercraft:ghost/main",
+    "name": "アイテム",
+    "description": "武器や装備以外の仮面ライダーゴーストに関連するアイテム一覧です。",
+    "icon": "kamenridercraft:ore_ghost_eyecon",
+    "sortnum": 2
+}

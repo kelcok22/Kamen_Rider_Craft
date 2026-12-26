@@ -1,0 +1,19 @@
+{
+	"name": "封印されたメダルコンテイナー",
+	"icon": "kamenridercraft:purple_medals_sealed",
+	"category": "kamenridercraft:ooo/items",
+	"sortnum": 10,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダーオーズ (2010年TV放送)$(br2)これをクラフトすることで紫色のメダルを入手できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:purple_medals_sealed",
+			"title": " ",
+			"text": "ネザー要塞内のチェストから入手可能。(40%)"
+		}
+	]
+}

@@ -1,0 +1,16 @@
+{
+	"name": "イカロスドライバー",
+	"icon": "kamenridercraft:ikaros_driver",
+	"category": "kamenridercraft:fourze/devices",
+	"sortnum": 4,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)小説 仮面ライダーフォーゼ ～天・高・卒・業～ (2014年小説刊行)$(br2)$(l:fourze/devices/armor)フォーゼ装備一式$(/l)と共に装備すると$(l:fourze/riders/ikaros)仮面ライダーイカロス$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:fourze/ikaros_driver"
+		}
+	]
+}

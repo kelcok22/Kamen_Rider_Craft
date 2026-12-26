@@ -1,0 +1,21 @@
+{
+	"name": "ブロンズドライブ",
+	"icon": "kamenridercraft:banno_driver_bronze_drive",
+	"category": "kamenridercraft:drive/riders",
+	"sortnum": 9,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:banno_driver_bronze_drive\",Count:1b},{id:\"kamenridercraft:drive_legs\",Count:1b},{id:\"kamenridercraft:drive_troso\",Count:1b},{id:\"kamenridercraft:drive_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": " ",
+			"text": ""
+		},
+		{
+			"type": "patchouli:text",
+			"title": "ブロンズドライブ",
+			"text": "登場作品:$(li)仮面ライダーアウトサイダーズ (2022年公開)$(br2)$(l:drive/devices/banno_driver#banno_driver_bronze_drive)バンノドライバー(ブロンズドライブ)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 III$(li)耐性 III$(li)跳躍力上昇 II$(li)攻撃力上昇 IV"
+		}
+	]
+}

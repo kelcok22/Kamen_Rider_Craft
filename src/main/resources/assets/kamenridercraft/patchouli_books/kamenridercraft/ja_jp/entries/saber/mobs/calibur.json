@@ -1,0 +1,21 @@
+{
+	"name": "仮面ライダーカリバー",
+	"icon": "kamenridercraft:saber_logo",
+	"category": "kamenridercraft:saber/mobs",
+	"sortnum": 1,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"entity": "kamenridercraft:calibur",
+			"text": "登場作品:$(li)仮面ライダーセイバー (2020年TV放送)$(br)体力: 50"
+		},
+		{
+			"type": "patchouli:text",
+			"text": "$(l:saber/mobs/shimi)シミー$(/l)を撃破した際に2％の確率で出現します。$(br2)特殊行動:$(li)体力が30を下回ると$(l:saber/riders/calibur#jaou_dragon)ジャオウドラゴン$(/l)に変身します。$(br2)ドロップ品$(li)4-6 $(l:saber/items/blank_wonder_ride_book)ブランクワンダーライドブック$(/l)$(li)1 $(l:saber/items/blank_wonder_world_story_wonder_ride_book)ブランクワンダーワールド物語ワンダーライドブック$(/l)$(li)1 $(l:saber/items/wonder_ride_books#jaaku_dragon_wonder_ride_book)ジャアクドラゴン$(/l)$(li)1 $(l:saber/items/wonder_ride_books#jaou_dragon_wonder_ride_book)ジャオウドラゴン$(/l) (25%)"
+		},
+		{
+			"type": "patchouli:text",
+			"text": "$(li)1 $(l:saber/items/wonder_ride_books#dragonic_knight_wonder_ride_book)ドラゴニックナイト$(/l) ($(l:saber/items/wonder_ride_books#king_of_arthur_wonder_ride_book)キングオブアーサー$(/l)を所持している状態でのみドロップ)"
+		}
+	]
+}

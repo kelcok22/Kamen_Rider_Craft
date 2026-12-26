@@ -1,0 +1,17 @@
+{
+	"name": "影松",
+	"icon": "kamenridercraft:kagematsu",
+	"category": "kamenridercraft:gaim/arsenal",
+	"sortnum": 18,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダー鎧武 (2013年TV放送)$(br2)$(l:gaim/riders/kurokage)アーマードライダー黒影$(/l)の使用する武器として登場しました。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:gaim/kagematsu",
+          "text": "ドロップするmob:$(li)$(l:gaim/mobs/kurokage_trooper)黒影トルーパー$(/l)"
+		}
+	]
+}

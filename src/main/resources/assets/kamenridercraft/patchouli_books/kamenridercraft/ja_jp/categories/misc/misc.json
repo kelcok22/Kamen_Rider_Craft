@@ -1,0 +1,6 @@
+{
+    "name": "その他の情報",
+    "description": "KamenRiderCraftで追加されるブロックやエフェクト、村人の職業など、さまざまな要素に関する情報。",
+    "icon": "kamenridercraft:rider_circuit",
+    "sortnum": 100
+}

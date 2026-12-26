@@ -1,0 +1,16 @@
+{
+	"name": "未完成の装甲声剣",
+	"icon": "kamenridercraft:unfinished_armed_saber",
+	"category": "kamenridercraft:hibiki/items",
+	"sortnum": 3,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダー響鬼 (2005年TV放送)$(br2)$(l:hibiki/arsenal/armed_saber)音撃増幅剣・装甲声剣$(/l)の作成に使用されます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:hibiki/unfinished_armed_saber"
+		}
+	]
+}

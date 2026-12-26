@@ -1,0 +1,7 @@
+{
+	"parent": "kamenridercraft:zx/main",
+    "name": "武器",
+    "description": "仮面ライダーZXに関連するすべての武器の一覧です。また、このカテゴリ内の武器は$(l:misc/items/rider_circuit)ライダーサーキット$(/l)を使い金床で修理することが可能です。",
+    "icon": "kamenridercraft:cross_shuriken",
+    "sortnum": 3
+}

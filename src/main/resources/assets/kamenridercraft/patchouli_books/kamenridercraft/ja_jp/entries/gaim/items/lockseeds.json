@@ -1,0 +1,871 @@
+{
+	"name": "ロックシード",
+	"icon": "kamenridercraft:orange_lockseed",
+	"category": "kamenridercraft:gaim/items",
+	"sortnum": 1,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"anchor": "matsubokkuri_lockseed",
+			"text": "登場作品:$(li)仮面ライダー鎧武 (2013年TV放送)$(br2)$(l:gaim/devices/sengoku_driver#sengoku_driver_kurokage)戦極ドライバー(黒影)$(/l)の作成に使用されます。$(br2)$(l:gaim/devices/sengoku_driver)戦極ドライバー$(/l)装備時に使用すると$(l:gaim/riders/kurokage#matsubokkuri)マツボックリアームズ$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:matsubokkuri_lockseed",
+			"text": "ドロップするブロック:$(li)$(l:misc/blocks/helheim_vine)ヘルヘイムのねじれツタ$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "kurumi_lockseed",
+			"title": "クルミロックシード",
+			"text": "登場作品:$(li)仮面ライダー鎧武 (2013年TV放送)$(br2)$(l:gaim/devices/sengoku_driver#sengoku_driver_knuckle)戦極ドライバー(ナックル)$(/l)の作成に使用されます。$(br2)$(l:gaim/devices/sengoku_driver)戦極ドライバー$(/l)装備時に使用すると$(l:gaim/riders/knuckle#kurumi)クルミアームズ$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:kurumi_lockseed",
+			"title": " ",
+			"text": "ドロップするブロック:$(li)$(l:misc/blocks/helheim_vine)ヘルヘイムのねじれツタ$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "donguri_lockseed",
+			"title": "ドングリロックシード",
+			"text": "登場作品:$(li)仮面ライダー鎧武 (2013年TV放送)$(br2)$(l:gaim/devices/sengoku_driver#sengoku_driver_gridon)戦極ドライバー(グリドン)$(/l)の作成に使用されます。$(br2)$(l:gaim/devices/sengoku_driver)戦極ドライバー$(/l)装備時に使用すると$(l:gaim/riders/gridon#donguri)ドングリアームズ$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:donguri_lockseed",
+			"title": " ",
+			"text": "ドロップするブロック:$(li)$(l:misc/blocks/helheim_vine)ヘルヘイムのねじれツタ$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "melon_lockseed",
+			"title": "メロンロックシード",
+			"text": "登場作品:$(li)仮面ライダー鎧武 (2013年TV放送)$(br2)$(l:gaim/devices/sengoku_driver#sengoku_driver_zangetsu)戦極ドライバー(斬月)$(/l)の作成に使用されます。$(br2)$(l:gaim/devices/sengoku_driver)戦極ドライバー$(/l)装備時に使用すると$(l:gaim/riders/zangetsu#melon)メロンアームズ$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:melon_lockseed",
+			"title": " ",
+			"text": "ドロップするブロック:$(li)$(l:misc/blocks/helheim_vine)ヘルヘイムのねじれツタ$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "pine_lockseed",
+			"title": "パインロックシード",
+			"text": "登場作品:$(li)仮面ライダー鎧武 (2013年TV放送)$(br2)$(l:gaim/devices/sengoku_driver)戦極ドライバー$(/l)装備時に使用すると$(l:gaim/riders/gaim#pine)パインアームズ$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:pine_lockseed",
+			"title": " ",
+			"text": "ドロップするブロック、mob:$(li)$(l:misc/blocks/helheim_vine)ヘルヘイムのねじれツタ$(/l)$(li)$(l:gaim/mobs/elementary_inves_red)初級インベス$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "ichigo_lockseed",
+			"title": "イチゴロックシード",
+			"text": "登場作品:$(li)仮面ライダー鎧武 (2013年TV放送)$(br2)$(l:gaim/devices/sengoku_driver)戦極ドライバー$(/l)装備時に使用すると$(l:gaim/riders/gaim#ichigo)イチゴアームズ$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:ichigo_lockseed",
+			"title": " ",
+			"text": "ドロップするブロック、mob:$(li)$(l:misc/blocks/helheim_vine)ヘルヘイムのねじれツタ$(/l)$(li)$(l:gaim/mobs/elementary_inves_red)初級インベス$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "orange_lockseed",
+			"title": "オレンジロックシード",
+			"text": "登場作品:$(li)仮面ライダー鎧武 (2013年TV放送)$(br2)$(l:gaim/devices/sengoku_driver#sengoku_driver_gaim)戦極ドライバー(鎧武)$(/l)の作成に使用されます。$(br2)$(l:gaim/devices/sengoku_driver)戦極ドライバー$(/l)装備時に使用すると$(l:gaim/riders/gaim#orange)オレンジアームズ$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:orange_lockseed",
+			"title": " ",
+			"text": "$(l:misc/city/centers#yggdrasil_tower)ユグドラシルタワー$(/l)内部にて入手可能。$(br2)ドロップするブロック、mob:$(li)$(l:misc/blocks/helheim_vine)ヘルヘイムのねじれツタ$(/l)$(li)$(l:gaim/mobs/elementary_inves_red)初級インベス$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "banana_lockseed",
+			"title": "バナナロックシード",
+			"text": "登場作品:$(li)仮面ライダー鎧武 (2013年TV放送)$(br2)$(l:gaim/devices/sengoku_driver#sengoku_driver_baron)戦極ドライバー(バロン)$(/l)の作成に使用されます。$(br2)$(l:gaim/devices/sengoku_driver)戦極ドライバー$(/l)装備時に使用すると$(l:gaim/riders/baron#banana)バナナアームズ$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:banana_lockseed",
+			"title": " ",
+			"text": "$(l:misc/city/centers#yggdrasil_tower)ユグドラシルタワー$(/l)内部にて入手可能。$(br2)ドロップするブロック:$(li)$(l:misc/blocks/helheim_vine)ヘルヘイムのねじれツタ$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "budou_lockseed",
+			"title": "ブドウロックシード",
+			"text": "登場作品:$(li)仮面ライダー鎧武 (2013年TV放送)$(br2)$(l:gaim/devices/sengoku_driver#sengoku_driver_ryugen)戦極ドライバー(龍玄)$(/l)の作成に使用されます。$(br2)$(l:gaim/devices/sengoku_driver)戦極ドライバー$(/l)装備時に使用すると$(l:gaim/riders/ryugen#budou)ブドウアームズ$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:budou_lockseed",
+			"title": " ",
+			"text": "$(l:misc/city/centers#yggdrasil_tower)ユグドラシルタワー$(/l)内部にて入手可能。$(br2)ドロップするブロック:$(li)$(l:misc/blocks/helheim_vine)ヘルヘイムのねじれツタ$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "suika_lockseed",
+			"title": "スイカロックシード",
+			"text": "登場作品:$(li)仮面ライダー鎧武 (2013年TV放送)$(br2)$(l:gaim/devices/sengoku_driver)戦極ドライバー$(/l)装備時に使用すると$(l:gaim/riders/gaim#suika)スイカアームズ$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:suika_lockseed",
+			"title": " ",
+			"text": "ドロップするブロック:$(li)$(l:misc/blocks/helheim_vine)ヘルヘイムのねじれツタ$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "mango_lockseed",
+			"title": "マンゴーロックシード",
+			"text": "登場作品:$(li)仮面ライダー鎧武 (2013年TV放送)$(br2)$(l:gaim/devices/sengoku_driver)戦極ドライバー$(/l)装備時に使用すると$(l:gaim/riders/baron#mango)マンゴーアームズ$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:mango_lockseed",
+			"title": " ",
+			"text": "ドロップするブロック:$(li)$(l:misc/blocks/helheim_vine)ヘルヘイムのねじれツタ$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "durian_lockseed",
+			"title": "ドリアンロックシード",
+			"text": "登場作品:$(li)仮面ライダー鎧武 (2013年TV放送)$(br2)$(l:gaim/devices/sengoku_driver#sengoku_driver_bravo)戦極ドライバー(ブラーボ)$(/l)の作成に使用されます。$(br2)$(l:gaim/devices/sengoku_driver)戦極ドライバー$(/l)装備時に使用すると$(l:gaim/riders/bravo#durian)ドリアンアームズ$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:durian_lockseed",
+			"title": " ",
+			"text": "ドロップするブロック:$(li)$(l:misc/blocks/helheim_vine)ヘルヘイムのねじれツタ$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "kiwi_lockseed",
+			"title": "キウイロックシード",
+			"text": "登場作品:$(li)仮面ライダー鎧武 (2013年TV放送)$(br2)$(l:gaim/devices/sengoku_driver)戦極ドライバー$(/l)装備時に使用すると$(l:gaim/riders/ryugen#kiwi)キウイアームズ$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:kiwi_lockseed",
+			"title": " ",
+			"text": "ドロップするブロック:$(li)$(l:misc/blocks/helheim_vine)ヘルヘイムのねじれツタ$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "lemon_lockseed",
+			"title": "レモンロックシード",
+			"text": "登場作品:$(li)鎧武外伝 仮面ライダーデューク (2015年Vシネマ発売)$(br2)$(l:gaim/devices/sengoku_driver#sengoku_driver_duke)戦極ドライバー(デューク)$(/l)の作成に使用されます。$(br2)$(l:gaim/devices/sengoku_driver)戦極ドライバー$(/l)装備時に使用すると$(l:gaim/riders/duke#lemon)レモンアームズ$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:lemon_lockseed",
+			"title": " ",
+			"text": "$(l:misc/city/centers#yggdrasil_tower)ユグドラシルタワー$(/l)内部にて入手可能。$(br2)ドロップするmob:$(li)$(l:gaim/mobs/duke)アーマードライダーデューク$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "kachidoki_lockseed",
+			"title": "カチドキロックシード",
+			"text": "登場作品:$(li)仮面ライダー鎧武 (2013年TV放送)$(br2)$(l:gaim/devices/sengoku_driver#sengoku_driver_gaim)戦極ドライバー(鎧武)$(/l)装備時に使用すると$(l:gaim/riders/gaim#kachidoki)カチドキアームズ$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:gaim/kachidoki_lockseed"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "zangetsu_kachidoki_lockseed",
+			"title": "シン・カチドキロックシード",
+			"text": "登場作品:$(li)『仮面ライダー斬月』 -鎧武外伝- (2019年上演)$(br2)$(l:gaim/devices/sengoku_driver#sengoku_driver_zangetsu)戦極ドライバー(斬月)$(/l)装備時に使用すると$(l:gaim/riders/zangetsu#kachidoki)カチドキアームズ$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:gaim/zangetsu_kachidoki_lockseed"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "kiwami_lockseed",
+			"title": "極ロックシード",
+			"text": "登場作品:$(li)仮面ライダー鎧武 (2013年TV放送)$(br2)$(l:gaim/devices/sengoku_driver#sengoku_driver_gaim)戦極ドライバー(鎧武)$(/l)装備時に使用すると$(l:gaim/riders/gaim#kiwami)極アームズ$(/l)に変身できます。$(br2)$(l:gaim/devices/megahex)メガヘクス$(/l)装備時に使用すると$(l:gaim/riders/megahex#kiwami)メガヘクス（極）$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:kiwami_lockseed",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:gaim/mobs/rosyuo)ロシュオ$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "yomotsu_heguri_lockseed",
+			"title": "ヨモツヘグリロックシード",
+			"text": "登場作品:$(li)仮面ライダー鎧武 (2013年TV放送)$(br2)$(l:gaim/devices/sengoku_driver)戦極ドライバー$(/l)装備時に使用すると$(l:gaim/riders/ryugen#yomotsuheguri)ヨモツヘグリアームズ$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:yomotsu_heguri_lockseed",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:gaim/mobs/redyue)レデュエの$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "blood_orange_lockseed",
+			"title": "ブラッドオレンジロックシード",
+			"text": "登場作品:$(li)仮面ライダー×仮面ライダー 鎧武&ウィザード 天下分け目の戦国MOVIE大合戦 (2013年劇場公開)$(br2)$(l:gaim/devices/sengoku_driver#sengoku_driver_bujin_gaim)戦極ドライバー(武神鎧武)$(/l)の作成に使用されます。$(br2)$(l:gaim/devices/sengoku_driver)戦極ドライバー$(/l)装備時に使用すると$(l:gaim/riders/bujin_gaim#blood_orange)ブラッドオレンジアームズ$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:blood_orange_lockseed",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:gaim/mobs/demushu)デムシュ$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "blood_orange_lockseed_ochimusha",
+			"title": "落ち武者ロックシード",
+			"text": "登場作品:$(li)S.I.C. HERO SAGA (2018年玩具収録)$(br2)$(l:gaim/devices/sengoku_driver)戦極ドライバー$(/l)装備時に使用するとBujin Gaim's $(l:gaim/riders/bujin_gaim#ochimusha)落ち武者アームズ$(/l)に変身できます"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:blood_orange_lockseed_ochimusha",
+			"title": " ",
+			"text": "サバイバルでの入手は現時点で不可能です。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "fifteen_lockseed",
+			"title": "フィフティーンロックシード",
+			"text": "登場作品:$(li)平成ライダー対昭和ライダー 仮面ライダー大戦 feat.スーパー戦隊 (2014年劇場公開)$(br2)$(l:gaim/devices/sengoku_driver#sengoku_driver_fifteen)戦極ドライバー(フィフティーン)$(/l)の作成に使用されます。$(br2)$(l:gaim/devices/sengoku_driver)戦極ドライバー$(/l)装備時に使用すると$(l:gaim/riders/fifteen#fifteen)フィフティーンアームズ$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:fifteen_lockseed",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:gaim/mobs/lord_baron)ロードバロン$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "golden_ringo_lockseed",
+			"title": "金のリンゴロックシード",
+			"text": "登場作品:$(li)劇場版 仮面ライダー鎧武 サッカー大決戦!黄金の果実争奪杯! (2014年劇場公開)$(br2)$(l:gaim/devices/sengoku_driver#sengoku_driver_mars)戦極ドライバー(マルス)$(/l)の作成に使用されます。$(br2)$(l:gaim/devices/sengoku_driver)戦極ドライバー$(/l)装備時に使用すると$(l:gaim/riders/mars)ゴールデンアームズ$(/l)に変身できます"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:golden_ringo_lockseed",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:gaim/mobs/rosyuo)ロシュオ$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "black_ringo_lockseed",
+			"title": "黒のリンゴアームズ",
+			"text": "登場作品:$(li)仮面ライダー鎧武 (2013年TV放送)$(br2)$(l:gaim/devices/sengoku_driver#sengoku_driver_jam)戦極ドライバー(邪武)$(/l)の作成に使用されます。$(br2)$(l:gaim/devices/sengoku_driver)戦極ドライバー$(/l)装備時に使用すると$(l:gaim/riders/jam)ダークネスアームズ$(/l)に変身できます"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:black_ringo_lockseed",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:gaim/mobs/demushu)デムシュ$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "silver_ringo_lockseed",
+			"title": "銀のリンゴロックシード",
+			"text": "登場作品:$(li)劇場版 仮面ライダー鎧武 サッカー大決戦!黄金の果実争奪杯! (2014年劇場公開)$(br2)$(l:gaim/devices/sengoku_driver#sengoku_driver_kamuro)戦極ドライバー(冠)$(/l)の作成に使用されます。$(br2)$(l:gaim/devices/sengoku_driver)戦極ドライバー$(/l)装備時に使用すると$(l:gaim/riders/kamuro)シルバーアームズ$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:silver_ringo_lockseed",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:gaim/mobs/redyue)レデュエの$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "forbidden_ringo_lockseed",
+			"title": "禁断のリンゴロックシード",
+			"text": "登場作品:$(li)鎧武外伝 仮面ライダー斬月 (2015年Vシネマ発売)$(br2)$(l:gaim/devices/sengoku_driver#sengoku_driver_idunn)戦極ドライバー(イドゥン)$(/l)の作成に使用されます。$(br2)$(l:gaim/devices/sengoku_driver)戦極ドライバー$(/l)装備時に使用すると$(l:gaim/riders/idunn)リンゴアームズ$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:forbidden_ringo_lockseed",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:gaim/mobs/lord_baron)ロードバロン$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "watermelon_lockseed",
+			"title": "ウォーターメロンロックシード",
+			"text": "登場作品:$(li)鎧武外伝 仮面ライダー斬月 (2015年Vシネマ発売)$(br2)$(l:gaim/devices/sengoku_driver#sengoku_driver_zangetsu)戦極ドライバー(斬月)$(/l)装備時に使用すると$(l:gaim/riders/zangetsu#watermelon)ウォーターメロンアームズ$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:watermelon_lockseed",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:gaim/mobs/zangetsu_shin)アーマードライダー斬月・真$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "zakuro_lockseed",
+			"title": "ザクロロックシード",
+			"text": "登場作品:$(li)鎧武外伝 仮面ライダーデューク (2015年Vシネマ発売)$(br2)$(l:gaim/devices/sengoku_driver#sengoku_driver_saver)戦極ドライバー(セイヴァー)$(/l)の作成に使用されます。$(br2)$(l:gaim/devices/sengoku_driver)戦極ドライバー$(/l)装備時に使用すると$(l:gaim/riders/saver#blood_zakuro)ブラッドザクロアームズ$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:zakuro_lockseed",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:gaim/mobs/demushu)デムシュ$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "maja_lockseed",
+			"title": "魔邪ロックシード",
+			"text": "登場作品:$(li)仮面ライダー鎧武 ファイナルステージ＆番組キャストトークショー (2014年上演)$(br2)$(l:gaim/devices/sengoku_driver#sengoku_driver_maja)戦極ドライバー(魔邪)$(/l)の作成に使用されます。$(br2)$(l:gaim/devices/sengoku_driver)戦極ドライバー$(/l)装備時に使用すると$(l:gaim/riders/maja)魔邪アームズ$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:maja_lockseed",
+			"title": " ",
+			"text": "$(l:misc/stageshow)ステージショー$(/l)内部にて入手可能。$(br2)ドロップするmob:$(li)$(l:gaim/mobs/lord_baron)ロードバロン$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "kabi_orange_lockseed",
+			"title": "黴オレンジロックシード",
+			"text": "登場作品:$(li)仮面ライダー鎧武 ファイナルステージ＆番組キャストトークショー (2014年上演)$(br2)$(l:gaim/devices/sengoku_driver)戦極ドライバー$(/l)装備時に使用すると$(l:gaim/riders/gaim#kabi_orange)オレンジアームズ(記憶喪失)$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:gaim/kabi_orange_lockseed",
+			"text": "$(l:misc/stageshow)ステージショー$(/l)$(l:gaim/structures/rosyuo_helheim_city)ロシュオの廃都市$(/l)、$(l:gaim/structures/redyue_helheim_city)レデュエの遺跡$(/l)、$(l:gaim/structures/demushu_helheim_city)デェムシュの洞窟$(/l)内部にて入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "fresh_orange_lockseed",
+			"title": "フレッシュオレンジロックシード",
+			"text": "登場作品:$(li)仮面ライダー鎧武 フレッシュオレンジアームズ誕生！～君もつかめ！フレッシュの力～ (2014年OV発売)$(br2)$(l:gaim/devices/sengoku_driver)戦極ドライバー$(/l)装備時に使用すると$(l:gaim/riders/gaim#fresh_orange)フレッシュオレンジアームズ$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:gaim/fresh_orange_lockseed"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "fresh_pine_lockseed",
+			"title": "フレッシュパインロックシード",
+			"text": "登場作品:$(li)仮面ライダー鎧武 フレッシュオレンジアームズ誕生！～君もつかめ！フレッシュの力～ (2014年OV発売)"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:gaim/fresh_pine_lockseed"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "lychee_lockseed",
+			"title": "ライチロックシード",
+			"text": "登場作品:$(li)鎧武外伝 仮面ライダーグリドンVS仮面ライダーブラーボ (2020年公開)$(br2)$(l:gaim/devices/sengoku_driver#sengoku_driver_gridon)戦極ドライバー(グリドン)$(/l)装備時に使用すると$(l:gaim/riders/gridon#lychee)ライチアームズ$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:lychee_lockseed",
+			"title": " ",
+			"text": "サバイバルでの入手は現時点で不可能です。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "king_durian_lockseed",
+			"title": "キングドリアンロックシード",
+			"text": "登場作品:$(li)鎧武外伝 仮面ライダーグリドンVS仮面ライダーブラーボ (2020年公開)$(br2)$(l:gaim/devices/sengoku_driver#sengoku_driver_bravo)戦極ドライバー(ブラーボ)$(/l)装備時に使用すると$(l:gaim/riders/bravo#kingdurian)キングドリアンアームズ$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:king_durian_lockseed",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:gaim/mobs/rosyuo)ロシュオ$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "helheim_lockseed",
+			"title": "ヘルヘイムロックシード",
+			"text": "登場作品:$(li)鎧武外伝 仮面ライダーグリドンVS仮面ライダーブラーボ (2020年公開)$(br2)$(l:gaim/devices/sengoku_driver#sengoku_driver_sylphi)戦極ドライバー(シルフィー)$(/l)の作成に使用されます。$(br2)$(l:gaim/devices/sengoku_driver)戦極ドライバー$(/l)装備時に使用すると$(l:gaim/riders/sylphi)ヘルズアームズ$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:helheim_lockseed",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:gaim/mobs/redyue)レデュエの$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "natsumikan_lockseed",
+			"title": "ナツミカンロックシード",
+			"text": "登場作品:$(li)S.I.C. HERO SAGA MASKED RIDER DECADE EDITION -オーズの世界- (2015年小説刊行)$(br2)$(l:gaim/devices/sengoku_driver#sengoku_driver_gaim_natsumikan)戦極ドライバー(鎧武ナツミカン)$(/l)に変身できます。$(br2)$(l:gaim/devices/sengoku_driver)戦極ドライバー$(/l)装備時に使用すると$(l:gaim/riders/gaim_natsumikan)ナツミカンアームズ$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:gaim/natsumikan_lockseed"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "proto_donguri_lockseed",
+			"title": "プロトドングリロックシード",
+			"text": "登場作品:$(li)『仮面ライダー斬月』 -鎧武外伝- (2019年上演)$(br2)$(l:gaim/devices/sengoku_driver#sengoku_driver_proto_gridon)戦極ドライバー(プロトグリドン)$(/l)の作成に使用されます。$(br2)$(l:gaim/devices/sengoku_driver)戦極ドライバー$(/l)装備時に使用すると$(l:gaim/riders/proto_gridon)ドングリアームズ$(/l)の作成に使用されます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:proto_donguri_lockseed",
+			"title": " ",
+			"text": "$(l:misc/city/centers#yggdrasil_tower)ユグドラシルタワー$(/l)内部にて入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "proto_orange_lockseed",
+			"title": "プロトオレンジロックシード",
+			"text": "登場作品:$(li)『仮面ライダー斬月』 -鎧武外伝- (2019年上演)$(br2)$(l:gaim/devices/sengoku_driver#sengoku_driver_proto_gaim)戦極ドライバー(プロト鎧武)$(/l)の作成に使用されます。$(br2)$(l:gaim/devices/sengoku_driver)戦極ドライバー$(/l)装備時に使用すると$(l:gaim/riders/proto_gaim)オレンジアームズ$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:proto_orange_lockseed",
+			"title": " ",
+			"text": "$(l:misc/city/centers#yggdrasil_tower)ユグドラシルタワー$(/l)内部にて入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "proto_banana_lockseed",
+			"title": "プロトバナナロックシード",
+			"text": "登場作品:$(li)『仮面ライダー斬月』 -鎧武外伝- (2019年上演)$(br2)$(l:gaim/devices/sengoku_driver#sengoku_driver_proto_baron)戦極ドライバー(プロトバロン)$(/l)の作成に使用されます。$(br2)$(l:gaim/devices/sengoku_driver)戦極ドライバー$(/l)装備時に使用すると$(l:gaim/riders/proto_baron)バナナアームズ$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:proto_banana_lockseed",
+			"title": " ",
+			"text": "$(l:misc/city/centers#yggdrasil_tower)ユグドラシルタワー$(/l)内部にて入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "proto_budou_lockseed",
+			"title": "プロトブドウロックシード",
+			"text": "登場作品:$(li)『仮面ライダー斬月』 -鎧武外伝- (2019年上演)$(br2)$(l:gaim/devices/sengoku_driver#sengoku_driver_proto_ryugen)戦極ドライバー(プロト龍玄)$(/l)の作成に使用されます。$(br2)$(l:gaim/devices/sengoku_driver)戦極ドライバー$(/l)装備時に使用すると$(l:gaim/riders/proto_ryugen)ブドウアームズ$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:proto_budou_lockseed",
+			"title": " ",
+			"text": "$(l:misc/city/centers#yggdrasil_tower)ユグドラシルタワー$(/l)内部にて入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "proto_durian_lockseed",
+			"title": "プロトドリアンロックシード",
+			"text": "登場作品:$(li)『仮面ライダー斬月』 -鎧武外伝- (2019年上演)$(br2)$(l:gaim/devices/sengoku_driver#sengoku_driver_proto_bravo)戦極ドライバー(プロトブラーボ)$(/l)の作成に使用されます。$(br2)$(l:gaim/devices/sengoku_driver)戦極ドライバー$(/l)装備時に使用すると$(l:gaim/riders/proto_bravo)ドリアンアームズ$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:proto_durian_lockseed",
+			"title": " ",
+			"text": "$(l:misc/city/centers#yggdrasil_tower)ユグドラシルタワー$(/l)内部にて入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "dark_orange_lockseed",
+			"title": "ブラックオレンジロックシード",
+			"text": "登場作品:$(li)劇場版 仮面ライダー鎧武 サッカー大決戦!黄金の果実争奪杯! (2014年劇場公開)$(br2)$(l:gaim/devices/sengoku_driver)戦極ドライバー$(/l)装備時に使用すると$(l:gaim/riders/gaim#black_jimber)ブラックジンバーアームズ$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:gaim/dark_orange_lockseed"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "christmas_lockseed",
+			"title": "クリスマスロックシード",
+			"text": "登場作品:$(li)キャラデコクリスマス 仮面ライダー鎧武 (2013年発売)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:christmas_lockseed",
+			"title": " ",
+			"text": "$(l:misc/items/gift)プレゼント$(/l)を開封することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "roulette_lockseed",
+			"title": "ルーレットロックシード",
+			"text": "登場作品:$(li)仮面ライダー鎧武 ルーレットバトル (2013年発売)$(br2)右クリックするとランダムに1～6の数字が表示されます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:roulette_lockseed",
+			"title": " ",
+			"text": "サバイバルでの入手は現時点で不可能です。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "fake_donguri_lockseed",
+			"title": "ドングリロックシード",
+			"text": "登場作品:$(li)仮面ライダー鎧武 (2013年TV放送)$(br2)$(l:gaim/devices/sengoku_driver)戦極ドライバー$(/l)装備時に使用すると\"ドングリアームズ\"に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:fake_donguri_lockseed",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:gaim/mobs/kurokage_trooper)黒影トルーパー$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "siu_ron_bou_lockseed",
+			"title": "小籠包ロックシード",
+			"text": "登場作品:$(li)仮面ライダー鎧武 サウンドロックシードシリーズ (2013年玩具収録)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:xiaolongbao_lockseed",
+			"title": " ",
+			"text": "サバイバルでの入手は現時点で不可能です。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "hsiao_lung_pao_lockseed",
+			"title": "小籠包ロックシード",
+			"text": "登場作品:$(li)仮面ライダー鎧武 サウンドロックシードシリーズ (2013年玩具収録)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:hsiao_lung_pao_lockseed",
+			"title": " ",
+			"text": "サバイバルでの入手は現時点で不可能です。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "tom_yum_kung_lockseed",
+			"title": "トムヤムクンロックシード",
+			"text": "登場作品:$(li)仮面ライダー鎧武 サウンドロックシードシリーズ (2013年玩具収録)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:tom_yum_kung_lockseed",
+			"title": " ",
+			"text": "サバイバルでの入手は現時点で不可能です。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "yummy_lockseed",
+			"title": "ヤミーロックシード",
+			"text": "登場作品:$(li)仮面ライダー鎧武 サウンドロックシードシリーズ (2013年玩具収録)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:yummy_lockseed",
+			"title": " ",
+			"text": "サバイバルでの入手は現時点で不可能です。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "hero_lockseed",
+			"title": "HEROロックシード",
+			"text": "登場作品:$(li)仮面ライダー鎧武 サウンドロックシードシリーズ (2013年玩具収録)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:hero_lockseed",
+			"title": " ",
+			"text": "サバイバルでの入手は現時点で不可能です。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "drive_lockseed",
+			"title": "ドライブロックシード",
+			"text": "登場作品:$(li)仮面ライダー×仮面ライダー ドライブ&鎧武 MOVIE大戦フルスロットル (2014年劇場公開)$(br2)$(l:gaim/devices/sengoku_driver)戦極ドライバー$(/l)装備時に使用すると$(l:gaim/riders/gaim#drive)Drive Arms$(/l)に変身できます。"
+		},
+      {
+        "type": "patchouli:spotlight",
+        "link_recipe": true,
+        "item": "kamenridercraft:drive_lockseed",
+        "title": " ",
+        "text": "ドロップするmob:$(li)$(li)$(l:gaim/mobs/megahex)メガヘクス$(/l) ($(l:gaim/riders/gaim)アーマードライダー鎧武$(/l)または$(l:drive/riders/drive)仮面ライダードライブ$(/l)変身時のみドロップ)"
+      },
+		{
+			"type": "patchouli:text",
+			"anchor": "gaim_lockseed",
+			"title": "鎧武ロックシード",
+			"text": "登場作品:$(li)仮面ライダー鎧武 カプセルロックシード アーマードライダーセット (2015年玩具収録)$(br2)$(l:gaim/devices/sengoku_driver)戦極ドライバー$(/l)装備時に使用すると$(l:gaim/riders/fifteen#gaim)鎧武アームズ$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:gaim/gaim_lockseed"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "wizard_lockseed",
+			"title": "ウィザードロックシード",
+			"text": "登場作品:$(li)仮面ライダー×仮面ライダー 鎧武&ウィザード 天下分け目の戦国MOVIE大合戦 (2013年劇場公開)$(br2)$(l:gaim/devices/sengoku_driver)戦極ドライバー$(/l)装備時に使用すると$(l:gaim/riders/gaim#wizard)ウィザードアームズ$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:gaim/wizard_lockseed"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "fourze_lockseed",
+			"title": "フォーゼロックシード",
+			"text": "登場作品:$(li)仮面ライダー×仮面ライダー 鎧武&ウィザード 天下分け目の戦国MOVIE大合戦 (2013年劇場公開)$(br2)$(l:gaim/devices/sengoku_driver)戦極ドライバー$(/l)装備時に使用すると$(l:gaim/riders/zangetsu#fourze)フォーゼアームズ$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:gaim/fourze_lockseed"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "ooo_lockseed",
+			"title": "オーズロックシード",
+			"text": "登場作品:$(li)仮面ライダー×仮面ライダー 鎧武&ウィザード 天下分け目の戦国MOVIE大合戦 (2013年劇場公開)$(br2)$(l:gaim/devices/sengoku_driver)戦極ドライバー$(/l)装備時に使用すると$(l:gaim/riders/baron#ooo)オーズアームズ$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:gaim/ooo_lockseed"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "w_lockseed",
+			"title": "Wロックシード",
+			"text": "登場作品:$(li)仮面ライダー×仮面ライダー 鎧武&ウィザード 天下分け目の戦国MOVIE大合戦 (2013年劇場公開)$(br2)$(l:gaim/devices/sengoku_driver)戦極ドライバー$(/l)装備時に使用すると$(l:gaim/riders/ryugen#w)Wアームズ$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:gaim/w_lockseed"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "decade_lockseed",
+			"title": "ディケイドロックシード",
+			"text": "登場作品:$(li)平成ライダー対昭和ライダー 仮面ライダー大戦 feat.スーパー戦隊 (2014年劇場公開)$(br2)$(l:gaim/devices/sengoku_driver)戦極ドライバー$(/l)装備時に使用すると$(l:gaim/riders/fifteen#decade)ディケイドアームズ$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:gaim/decade_lockseed"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "kiva_lockseed",
+			"title": "キバロックシード",
+			"text": "登場作品:$(li)平成ライダー対昭和ライダー 仮面ライダー大戦 feat.スーパー戦隊 (2014年劇場公開)$(br2)$(l:gaim/devices/sengoku_driver)戦極ドライバー$(/l)装備時に使用すると$(l:gaim/riders/sigurd#kiva)キバアームズ$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:gaim/kiva_lockseed"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "den_o_lockseed",
+			"title": "電王ロックシード",
+			"text": "登場作品:$(li)平成ライダー対昭和ライダー 仮面ライダー大戦 feat.スーパー戦隊 (2014年劇場公開)$(br2)$(l:gaim/devices/sengoku_driver)戦極ドライバー$(/l)装備時に使用すると$(l:gaim/riders/gaim#den_o)電王アームズ$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:gaim/den_o_lockseed"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "kabuto_lockseed",
+			"title": "カブトロックシード",
+			"text": "登場作品:$(li)平成ライダー対昭和ライダー 仮面ライダー大戦 feat.スーパー戦隊 (2014年劇場公開)$(br2)$(l:gaim/devices/sengoku_driver)戦極ドライバー$(/l)装備時に使用すると$(l:gaim/riders/zangetsu#kabuto)カブトアームズ$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:gaim/kabuto_lockseed"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "hibiki_lockseed",
+			"title": "響鬼ロックシード",
+			"text": "登場作品:$(li)平成ライダー対昭和ライダー 仮面ライダー大戦 feat.スーパー戦隊 (2014年劇場公開)$(br2)$(l:gaim/devices/sengoku_driver)戦極ドライバー$(/l)装備時に使用すると$(l:gaim/riders/bravo#hibiki)響鬼アームズ$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:gaim/hibiki_lockseed"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "blade_lockseed",
+			"title": "ブレイドロックシード",
+			"text": "登場作品:$(li)平成ライダー対昭和ライダー 仮面ライダー大戦 feat.スーパー戦隊 (2014年劇場公開)$(br2)$(l:gaim/devices/sengoku_driver)戦極ドライバー$(/l)装備時に使用すると$(l:gaim/riders/kurokage#blade)ブレイドアームズ$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:gaim/blade_lockseed"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "faiz_lockseed",
+			"title": "ファイズロックシード",
+			"text": "登場作品:$(li)平成ライダー対昭和ライダー 仮面ライダー大戦 feat.スーパー戦隊 (2014年劇場公開)$(br2)$(l:gaim/devices/sengoku_driver)戦極ドライバー$(/l)装備時に使用すると$(l:gaim/riders/ryugen#faiz)ファイズアームズ$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:gaim/faiz_lockseed"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "ryuki_lockseed",
+			"title": "龍騎ロックシード",
+			"text": "登場作品:$(li)平成ライダー対昭和ライダー 仮面ライダー大戦 feat.スーパー戦隊 (2014年劇場公開)$(br2)$(l:gaim/devices/sengoku_driver)戦極ドライバー$(/l)装備時に使用すると$(l:gaim/riders/gaim#ryuki)龍騎アームズ$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:gaim/ryuki_lockseed"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "agito_lockseed",
+			"title": "アギトロックシード",
+			"text": "登場作品:$(li)平成ライダー対昭和ライダー 仮面ライダー大戦 feat.スーパー戦隊 (2014年劇場公開)$(br2)$(l:gaim/devices/sengoku_driver)戦極ドライバー$(/l)装備時に使用すると$(l:gaim/riders/zangetsu_shin#agito)アギトアームズ$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:gaim/agito_lockseed"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "kuuga_lockseed",
+			"title": "クウガロックシード",
+			"text": "登場作品:$(li)平成ライダー対昭和ライダー 仮面ライダー大戦 feat.スーパー戦隊 (2014年劇場公開)$(br2)$(l:gaim/devices/sengoku_driver)戦極ドライバー$(/l)装備時に使用すると$(l:gaim/riders/knuckle#kuuga)クウガアームズ$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:gaim/kuuga_lockseed"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "rider_ichigo_lockseed",
+			"title": "1号ロックシード",
+			"text": "登場作品:$(li)平成ライダー対昭和ライダー 仮面ライダー大戦 feat.スーパー戦隊 (2014年劇場公開)$(br2)$(l:gaim/devices/sengoku_driver)戦極ドライバー$(/l)装備時に使用すると$(l:gaim/riders/gaim#rider_ichigo)1号アームズ$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:gaim/rider_ichigo_lockseed"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "showa_rider_lockseed",
+			"title": "昭和十五ライダーロックシード",
+			"text": "登場作品:$(li)平成ライダー対昭和ライダー 仮面ライダー大戦 feat.スーパー戦隊 (2014年劇場公開)$(br2)$(l:gaim/devices/sengoku_driver)戦極ドライバー$(/l)装備時に使用すると$(l:gaim/riders/gaim#rider_ichigo)1号アームズ$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:showa_rider_lockseed",
+			"title": " ",
+			"text": "サバイバルでの入手は現時点で不可能です。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "heisei_rider_lockseed",
+			"title": "平成十五ライダーロックシード",
+			"text": "登場作品:$(li)平成ライダー対昭和ライダー 仮面ライダー大戦 feat.スーパー戦隊 (2014年劇場公開)$(br2)$(l:gaim/devices/sengoku_driver)戦極ドライバー$(/l)装備時に使用すると$(l:gaim/riders/fifteen#gaim_special)鎧武アームズ$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:heisei_rider_lockseed",
+			"title": " ",
+			"text": "サバイバルでの入手は現時点で不可能です。"
+		},
+      {
+        "type": "patchouli:text",
+        "anchor": "tulip_hopper",
+        "title": "チューリップホッパーロックシード",
+        "text": "登場作品:$(li)仮面ライダー鎧武 (2013年TV放送)"
+      },
+      {
+        "type": "patchouli:spotlight",
+        "link_recipe": true,
+        "item": "kamenridercraft:tulip_hopper",
+        "title": " ",
+        "text": "サバイバルでの入手は現時点で不可能です。"
+      },
+      {
+        "type": "patchouli:text",
+        "anchor": "dandeliner",
+        "title": "ダンデライナーロックシード",
+        "text": "登場作品:$(li)仮面ライダー鎧武 (2013年TV放送)"
+      },
+      {
+        "type": "patchouli:spotlight",
+        "link_recipe": true,
+        "item": "kamenridercraft:dandeliner",
+        "title": " ",
+        "text": "サバイバルでの入手は現時点で不可能です。"
+      }
+	]
+}

@@ -1,0 +1,7 @@
+{
+	"parent": "kamenridercraft:g/main",
+    "name": "ゴロのワインボトル",
+    "description": "",
+    "icon": "kamenridercraft:goro_wine_bottle",
+    "sortnum": 2
+}

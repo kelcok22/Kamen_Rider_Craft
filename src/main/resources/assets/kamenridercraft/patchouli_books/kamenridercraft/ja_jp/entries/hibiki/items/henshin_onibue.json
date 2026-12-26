@@ -1,0 +1,57 @@
+{
+	"name": "変身鬼笛",
+	"icon": "kamenridercraft:henshin_onibue_ibuki",
+	"category": "kamenridercraft:hibiki/items",
+	"sortnum": 5,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"anchor": "henshin_onibue_ibuki",
+			"text": "登場作品:$(li)仮面ライダー響鬼 (2005年TV放送)$(br2)$(l:hibiki/devices/ongekimei#ibukidriver)音撃鳴・鳴風$(/l)の作成に使用されます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:hibiki/henshin_onibue_ibuki"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "henshin_onibue_toki",
+			"title": "変身鬼笛(闘鬼)",
+			"text": "登場作品:$(li)仮面ライダー響鬼 (2005年TV放送)$(br2)$(l:hibiki/devices/ongekimei#tokidriver)音撃鳴(闘鬼)$(/l)の作成に使用されます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:hibiki/henshin_onibue_toki"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "henshin_onibue_shouki",
+			"title": "変身鬼笛(勝鬼)",
+			"text": "登場作品:$(li)仮面ライダー響鬼 (2005年TV放送)$(br2)$(l:hibiki/devices/ongekimei#shoukidriver)音撃鳴・風束$(/l)の作成に使用されます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:hibiki/henshin_onibue_shouki"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "henshin_onibue_amaki",
+			"title": "変身鬼笛(天鬼)",
+			"text": "登場作品:$(li)仮面ライダーディケイド (2009年TV放送)$(br2)$(l:hibiki/devices/ongekimei#amakidriver)音撃鳴(天鬼)$(/l)の作成に使用されます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:hibiki/henshin_onibue_amaki"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "henshin_onibue_fubuki",
+			"title": "変身鬼笛(吹雪鬼)",
+			"text": "登場作品:$(li)Super Imaginative Chogokin (2005年玩具収録)$(br2)$(l:hibiki/devices/ongekimei#fubukidriver)音撃鳴(吹雪鬼)$(/l)の作成に使用されます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:hibiki/henshin_onibue_fubuki"
+		}
+	]
+}

@@ -1,0 +1,7 @@
+{
+    "parent": "kamenridercraft:main/other",
+    "name": "仮面ライダーBLACK SUN",
+    "description": "仮面ライダーBLACK SUNに関連するカテゴリー一覧です。",
+    "icon": "kamenridercraft:blacksunhead",
+    "sortnum": 1
+}

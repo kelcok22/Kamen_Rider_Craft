@@ -1,0 +1,17 @@
+{
+	"name": "ン・ダグバ・ゼバ",
+	"icon": "kamenridercraft:kuuga_logo",
+	"category": "kamenridercraft:kuuga/mobs",
+	"sortnum": 1,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"entity": "kamenridercraft:n_daguva_zeba",
+			"text": "登場作品:$(li)仮面ライダークウガ (2000年TV放送)$(br)体力: 60"
+		},
+		{
+			"type": "patchouli:text",
+			"text": " $(l:misc/blocks/boss_blocks#n_daguva_zeba_boss_block)ン・ダグバ・ゼバボスブロック$(/l)を破壊することで召喚可能。$(br2)ドロップ品$(li)2-4 $(l:kuuga/items/kuuga_growing)クウガグローイングアマダム$(/l)$(li)1 $(l:kuuga/items/amadam_stones#n_daguva_zeba_ultimate)ン・ダグバ・ゼバのアマダム$(/l)$(li)1 $(l:kuuga/items/amadam_stones#kuuga_mighty)クウガライジングマイティーアマダム$(/l) (20%)$(li)1 $(l:kuuga/items/amadam_stones#kuuga_dragon)クウガライジングドラゴンアマダム$(/l) (20%)$(li)1 $(l:kuuga/items/amadam_stones#kuuga_pegasus)クウガライジングペガサスアマダム$(/l) (20%)$(li)1 $(l:kuuga/items/amadam_stones#kuuga_titan)クウガライジングタイタンアマダム$(/l) (20%)$(li)1 $(l:kuuga/items/amadam_stones#kuuga_black_rising_mighty)クウガブラックライジングマイティーアマダム$(/l) (20%)"
+		}
+	]
+}

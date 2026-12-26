@@ -1,0 +1,7 @@
+{
+	"parent": "kamenridercraft:zeztz/main",
+    "name": "アイテム",
+    "description": "武器や装備、道具以外の仮面ライダーゼッツに関連するアイテム一覧です。",
+    "icon": "kamenridercraft:impact_capsem",
+    "sortnum": 2
+}

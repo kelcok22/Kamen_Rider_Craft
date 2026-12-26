@@ -1,0 +1,370 @@
+{
+	"name": "アナザーウォッチ",
+	"icon": "kamenridercraft:another_build_watch",
+	"category": "kamenridercraft:zi_o/items",
+	"sortnum": 3,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"anchor": "another_kuuga_watch",
+			"text": "登場作品:$(li)平成仮面ライダー20作記念 仮面ライダー平成ジェネレーションズ FOREVER (2018年劇場公開)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:another_kuuga_watch",
+			"text": "サバイバルでの入手は現時点で不可能です。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "another_agito_watch",
+			"title": "アナザーアギトウォッチ",
+			"text": "登場作品:$(li)仮面ライダージオウ (2018年TV放送)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:another_agito_watch",
+			"title": " ",
+			"text": "サバイバルでの入手は現時点で不可能です。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "another_ryuki_watch",
+			"title": "アナザー龍騎ウォッチ",
+			"text": "登場作品:$(li)RIDER TIME 仮面ライダー龍騎 (2019年配信開始)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:another_ryuki_watch",
+			"title": " ",
+			"text": "サバイバルでの入手は現時点で不可能です。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "another_ryuga_watch",
+			"title": "アナザーリュウガウォッチ",
+			"text": "登場作品:$(li)仮面ライダージオウ (2018年TV放送)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:another_ryuga_watch",
+			"title": " ",
+			"text": "サバイバルでの入手は現時点で不可能です。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "another_faiz_watch",
+			"title": "アナザーファイズウォッチ",
+			"text": "登場作品:$(li)仮面ライダージオウ (2018年TV放送)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:another_faiz_watch",
+			"title": " ",
+			"text": "サバイバルでの入手は現時点で不可能です。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "another_blade_watch",
+			"title": "アナザーブレイドウォッチ",
+			"text": "登場作品:$(li)仮面ライダージオウ (2018年TV放送)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:another_blade_watch",
+			"title": " ",
+			"text": "サバイバルでの入手は現時点で不可能です。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "another_hibiki_watch",
+			"title": "アナザー響鬼ウォッチ",
+			"text": "登場作品:$(li)仮面ライダージオウ (2018年TV放送)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:another_hibiki_watch",
+			"title": " ",
+			"text": "サバイバルでの入手は現時点で不可能です。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "another_kabuto_watch",
+			"title": "アナザーカブトウォッチ",
+			"text": "登場作品:$(li)仮面ライダージオウ (2018年TV放送)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:another_kabuto_watch",
+			"title": " ",
+			"text": "サバイバルでの入手は現時点で不可能です。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "another_den_o_watch",
+			"title": "アナザー電王ウォッチ",
+			"text": "登場作品:$(li)仮面ライダージオウ (2018年TV放送)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:another_den_o_watch",
+			"title": " ",
+			"text": "サバイバルでの入手は現時点で不可能です。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "another_kiva_watch",
+			"title": "アナザーキバウォッチ",
+			"text": "登場作品:$(li)仮面ライダージオウ (2018年TV放送)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:another_kiva_watch",
+			"title": " ",
+			"text": "サバイバルでの入手は現時点で不可能です。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "another_decade_watch",
+			"title": "アナザーディケイドウォッチ",
+			"text": "登場作品:$(li)仮面ライダージオウ (2018年TV放送)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:another_decade_watch",
+			"title": " ",
+			"text": "サバイバルでの入手は現時点で不可能です。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "another_diend_watch",
+			"title": "アナザーディエンドウォッチ",
+			"text": "登場作品:$(li)仮面ライダージオウ NEXT TIME ゲイツ、マジェスティ (2020年Vシネマ発売)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:another_diend_watch",
+			"title": " ",
+			"text": "サバイバルでの入手は現時点で不可能です。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "another_w_watch",
+			"title": "アナザーWウォッチ",
+			"text": "登場作品:$(li)平成仮面ライダー20作記念 仮面ライダー平成ジェネレーションズ FOREVER (2018年劇場公開)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:another_w_watch",
+			"title": " ",
+			"text": "サバイバルでの入手は現時点で不可能です。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "another_ooo_watch",
+			"title": "アナザーオーズウォッチ",
+			"text": "登場作品:$(li)仮面ライダージオウ (2018年TV放送)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:another_ooo_watch",
+			"title": " ",
+			"text": "サバイバルでの入手は現時点で不可能です。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "another_fourze_watch",
+			"title": "アナザーフォーゼウォッチ",
+			"text": "登場作品:$(li)仮面ライダージオウ (2018年TV放送)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:another_fourze_watch",
+			"title": " ",
+			"text": "サバイバルでの入手は現時点で不可能です。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "another_wizard_watch",
+			"title": "アナザーウィザードウォッチ",
+			"text": "登場作品:$(li)仮面ライダージオウ (2018年TV放送)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:another_wizard_watch",
+			"title": " ",
+			"text": "サバイバルでの入手は現時点で不可能です。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "another_gaim_watch",
+			"title": "アナザー鎧武ウォッチ",
+			"text": "登場作品:$(li)仮面ライダージオウ (2018年TV放送)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:another_gaim_watch",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:zi_o/mobs/another_zi_o)アナザージオウ$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "another_drive_watch",
+			"title": "アナザードライブウォッチ",
+			"text": "登場作品:$(li)仮面ライダージオウ (2018年TV放送)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:another_drive_watch",
+			"title": " ",
+			"text": "サバイバルでの入手は現時点で不可能です。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "another_ghost_watch",
+			"title": "アナザーゴーストウォッチ",
+			"text": "登場作品:$(li)仮面ライダージオウ (2018年TV放送)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:another_ghost_watch",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:zi_o/mobs/another_zi_o)アナザージオウ$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "another_ex_aid_watch",
+			"title": "アナザーエグゼイドウォッチ",
+			"text": "登場作品:$(li)仮面ライダージオウ (2018年TV放送)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:another_ex_aid_watch",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:zi_o/mobs/another_zi_o)アナザージオウ$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "another_build_watch",
+			"title": "アナザービルドウォッチ",
+			"text": "登場作品:$(li)仮面ライダージオウ (2018年TV放送)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:another_build_watch",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:zi_o/mobs/another_zi_o)アナザージオウ$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "another_zi_o_watch",
+			"title": "アナザージオウウォッチ",
+			"text": "登場作品:$(li)仮面ライダージオウ (2018年TV放送)$(br2)$(l:zi_o/devices/another_ziku_driver_zi_o)アナザージオウドライバー$(/l)装備時に使用すると$(l:zi_o/riders/another_zi_o#zi_o)基本フォーム$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:another_zi_o_watch",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:zi_o/mobs/another_zi_o)アナザージオウ$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "another_zi_o_ii_watch",
+			"title": "アナザージオウIIウォッチ",
+			"text": "登場作品:$(li)仮面ライダージオウ (2018年TV放送)$(br2)$(l:zi_o/devices/another_ziku_driver_zi_o)アナザージオウドライバー$(/l)装備時に使用すると$(l:zi_o/riders/another_zi_o#zi_o_ii)アナザージオウII$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:another_zi_o_ii_watch",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:zi_o/mobs/another_zi_o)アナザージオウ$(/l) (if transformed into アナザージオウ II)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "another_zero_one_watch",
+			"title": "アナザーゼロワンウォッチ",
+			"text": "登場作品:$(li)仮面ライダー 令和 ザ・ファースト・ジェネレーション (2019年劇場公開)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:another_zero_one_watch",
+			"title": " ",
+			"text": "サバイバルでの入手は現時点で不可能です。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "another_ichigo_watch",
+			"title": "アナザー1号ウォッチ",
+			"text": "登場作品:$(li)仮面ライダー 令和 ザ・ファースト・ジェネレーション (2019年劇場公開)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:another_ichigo_watch",
+			"title": " ",
+			"text": "サバイバルでの入手は現時点で不可能です。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "another_shinobi_watch",
+			"title": "アナザーシノビウォッチ",
+			"text": "登場作品:$(li)仮面ライダージオウ (2018年TV放送)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:another_shinobi_watch",
+			"title": " ",
+			"text": "サバイバルでの入手は現時点で不可能です。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "another_quiz_watch",
+			"title": "アナザークイズウォッチ",
+			"text": "登場作品:$(li)仮面ライダージオウ (2018年TV放送)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:another_quiz_watch",
+			"title": " ",
+			"text": "サバイバルでの入手は現時点で不可能です。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "another_kikai_watch",
+			"title": "アナザーキカイウォッチ",
+			"text": "登場作品:$(li)仮面ライダージオウ (2018年TV放送)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:another_kikai_watch",
+			"title": " ",
+			"text": "サバイバルでの入手は現時点で不可能です。"
+		}
+	]
+}

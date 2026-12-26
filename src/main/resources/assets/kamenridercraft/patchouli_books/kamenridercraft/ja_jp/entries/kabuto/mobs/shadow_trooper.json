@@ -1,0 +1,17 @@
+{
+	"name": "ゼクトルーパー(シャドウ隊員)",
+	"icon": "kamenridercraft:kabuto_logo",
+	"category": "kamenridercraft:kabuto/mobs",
+	"sortnum": 1,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"entity": "kamenridercraft:shadow_trooper",
+			"text": "登場作品:$(li)仮面ライダーカブト (2006年TV放送)$(br)体力: 30"
+		},
+		{
+			"type": "patchouli:text",
+			"text": "出現場所: ソウルサンドの谷、$(l:kabuto/structures/god_speed_love)GOD SPEED LOVE$(/l)$(br2)ドロップ品$(li)2-4 $(l:kabuto/items/mini_zecter)マイザーボマー$(/l)$(li)1 $(l:kabuto/items/zecters#gatack_zecter)ガタックゼクター$(/l) (25%)$(li)1 $(l:kabuto/items/zecters#kickhopper_zecter)キックホッパーゼクター$(/l) (5%)$(li)1 $(l:kabuto/items/zecters#punchhopper_zecter)パンチホッパーゼクター$(/l) (5%)"
+		}
+	]
+}

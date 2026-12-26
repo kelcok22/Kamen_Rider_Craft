@@ -1,0 +1,19 @@
+{
+	"name": "カメンライド GACKT",
+	"icon": "kamenridercraft:gackt_card",
+	"category": "kamenridercraft:decade/items",
+	"sortnum": 10,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)Journey Through the Decade ミュージックビデオ (2009年発売)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:gackt_card",
+			"title": " ",
+			"text": "ドロップするアイテム:$(li)$(l:decade/items/blank_card)ブランク(カード)$(/l)"
+		}
+	]
+}

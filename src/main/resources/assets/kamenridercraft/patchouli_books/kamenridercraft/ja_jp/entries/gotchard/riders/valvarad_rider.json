@@ -1,0 +1,78 @@
+{
+	"name": "仮面ライダーヴァルバラド",
+	"icon": "kamenridercraft:valvaradriver",
+	"category": "kamenridercraft:gotchard/riders",
+	"sortnum": 4,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"anchor": "valvarad",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:valvaradriver\",components:{custom_data:{slot_tex1:\"kamenridercraft:machwheel_ride_chemy_card\"}},Count:1b},{id:\"kamenridercraft:gotchard_legs\",Count:1b},{id:\"kamenridercraft:gotchard_torso\",Count:1b},{id:\"kamenridercraft:gotchard_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": " ",
+			"text": "$(l:gotchard/items/ride_chemy_cards#machwheel_ride_chemy_card)マッハウィール$(/l)と$(l:gotchard/items/ride_chemy_cards#daiohni_ride_chemy_card)ダイオーニ$(/l)を所持した状態でどちらか片方を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーヴァルバラド",
+			"text": "登場作品:$(li)仮面ライダーガッチャード (2023年TV放送)$(br2)$(l:gotchard/devices/valvaradriver)ヴァルバラドライバー$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇$(li)跳躍力上昇$(li)攻撃力上昇"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "orochishovel",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:valvaradriver\",components:{custom_data:{slot_tex1:\"kamenridercraft:gutsshovel_ride_chemy_card_v\"}},Count:1b},{id:\"kamenridercraft:gotchard_legs\",Count:1b},{id:\"kamenridercraft:gotchard_torso\",Count:1b},{id:\"kamenridercraft:gotchard_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "オロチショベルカスタム",
+			"text": "$(l:gotchard/items/ride_chemy_cards#gutsshovel_ride_chemy_card)ガッツショベル$(/l)と$(l:gotchard/items/ride_chemy_cards#jyamatanoorochi_ride_chemy_card)ジャマタノオロチ$(/l)を所持した状態でどちらか片方を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーヴァルバラド",
+			"text": "登場作品:$(li)仮面ライダーガッチャード (2023年TV放送)$(br2)$(l:gotchard/devices/valvaradriver)ヴァルバラドライバー$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)パンチ$(li)攻撃力上昇 IV (素手状態のみ)$(li)攻撃力上昇 (武器装備時)"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "angecopter",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:valvaradriver\",components:{custom_data:{slot_tex1:\"kamenridercraft:gekiocopter_ride_chemy_card_v\"}},Count:1b},{id:\"kamenridercraft:gotchard_legs\",Count:1b},{id:\"kamenridercraft:gotchard_torso\",Count:1b},{id:\"kamenridercraft:gotchard_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "エンジェコプターカスタム",
+			"text": "$(l:gotchard/items/ride_chemy_cards#gekiocopter_ride_chemy_card)ゲキオコプター$(/l)と$(l:gotchard/items/ride_chemy_cards#angelead_ride_chemy_card)エンジェリード$(/l)を所持した状態でどちらか片方を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーヴァルバラド",
+			"text": "登場作品:$(li)仮面ライダーガッチャード (2023年TV放送)$(br2)$(l:gotchard/devices/valvaradriver)ヴァルバラドライバー$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)跳躍力上昇$(li)攻撃力上昇$(li)飛行 II"
+		},
+      {
+        "type": "patchouli:entity",
+        "anchor": "kurogane",
+        "entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:valvaradriver\",components:{custom_data:{slot_tex1:\"kamenridercraft:metal_machwheel_ride_chemy_card\"}},Count:1b},{id:\"kamenridercraft:gotchard_legs\",Count:1b},{id:\"kamenridercraft:gotchard_torso\",Count:1b},{id:\"kamenridercraft:gotchard_head\",Count:1b}]}",
+        "scale": -1,
+        "offset": 0.1,
+        "name": "ヴァルバラド黒鋼",
+        "text": "$(l:gotchard/items/ride_chemy_cards#metal_machwheel_ride_chemy_card)メタルマッハウィール$(/l)と$(l:gotchard/items/ride_chemy_cards#metal_machwheel_ride_chemy_card)メタルダイオーニ$(/l)を所持した状態でどちらか片方を使用することで変身可能。"
+      },
+      {
+        "type": "patchouli:text",
+        "title": "仮面ライダーヴァルバラド",
+        "text": "登場作品:$(li)仮面ライダーガッチャード (2023年TV放送)$(br2)$(l:gotchard/devices/valvaradriver)ヴァルバラドライバー$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 III$(li)攻撃力上昇 III$(li)跳躍力上昇$(li)暗視"
+      },
+      {
+        "type": "patchouli:entity",
+        "anchor": "gt",
+        "entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:valvaradriver\",components:{custom_data:{slot_tex1:\"kamenridercraft:daiohni_gt_ride_chemy_card\"}},Count:1b},{id:\"kamenridercraft:gotchard_legs\",Count:1b},{id:\"kamenridercraft:gotchard_torso\",Count:1b},{id:\"kamenridercraft:gotchard_head\",Count:1b}]}",
+        "scale": -1,
+        "offset": 0.1,
+        "name": "ヴァルバラドGT",
+        "text": "$(l:gotchard/items/ride_chemy_cards#daiohni_gt_ride_chemy_card)ダイオーニGT$(/l)と$(l:gotchard/items/ride_chemy_cards#gigantliner_gt_ride_chemy_card)ギガントライナーGT$(/l)を所持した状態でどちらか片方を使用することで変身可能。"
+      },
+      {
+        "type": "patchouli:text",
+        "title": "仮面ライダーヴァルバラド",
+        "text": "登場作品:$(li)仮面ライダーガッチャード GRADUATIONS (2025年Vシネマ発売)$(br2)$(l:gotchard/devices/valvaradriver)ヴァルバラドライバー$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)パンチ VII$(li)攻撃力上昇 X (素手状態のみ)$(li)攻撃力上昇 IV (武器装備時)$(li)移動速度上昇 VI$(li)耐性 IV$(li)暗視$(li)跳躍力上昇 VI$(li)火炎耐性"
+      }
+	]
+}

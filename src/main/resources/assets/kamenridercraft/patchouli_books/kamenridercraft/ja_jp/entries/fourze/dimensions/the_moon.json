@@ -1,0 +1,21 @@
+{
+	"name": "月",
+	"icon": "kamenridercraft:gate_switch",
+	"category": "kamenridercraft:fourze/dimensions",
+	"sortnum": 0,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"title": "月",
+			"text": "登場作品:$(li)仮面ライダーフォーゼ (2011年TV放送)$(br2)$(l:fourze/arsenal/gate_switch)ゲートスイッチ$(/l)を使用することで移動可能。$(br2)生成される構造物:$(li)$(l:fourze/structures/rabbit_hutch)ラビットハッチ$(/l)$(li)$(l:fourze/structures/m_bus)M-BUS$(/l)"
+		},
+		{
+			"type": "patchouli:image",
+			"border": true,
+			"images": [
+				"kamenridercraft:patchouli_books/kamenridercraft/images/the_moon.png"
+			],
+			"title": " "
+		}
+	]
+}

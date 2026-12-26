@@ -1,0 +1,17 @@
+{
+	"name": "ロード・バロン",
+	"icon": "kamenridercraft:gaim_logo",
+	"category": "kamenridercraft:gaim/mobs",
+	"sortnum": 9,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"entity": "kamenridercraft:lord_baron",
+			"text": "登場作品:$(li)仮面ライダー鎧武 (2013年TV放送)$(br)体力: 400"
+		},
+		{
+			"type": "patchouli:text",
+			"text": "$(l:misc/blocks/boss_blocks#lord_baron_boss_block)ロードバロンボスブロック$(/l)を破壊することで召喚可能。$(br2)ドロップ品$(li)1 $(l:gaim/items/lockseeds#forbidden_ringo_lockseed)禁断のリンゴロックシード$(/l)$(li)1 $(l:gaim/items/lockseeds#fifteen_lockseed)フィフティーンロックシード$(/l)$(li)1 $(l:gaim/arsenal/guronbaryamu)グロンバリャム$(/l)$(li)1 $(l:gaim/items/lockseeds#maja_lockseed)魔邪ロックシード$(/l) (20%)"
+		}
+	]
+}

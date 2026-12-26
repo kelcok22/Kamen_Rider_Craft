@@ -1,0 +1,20 @@
+{
+	"name": "白ウォズタイムマジーンライドウォッチ",
+	"icon": "kamenridercraft:woz_time_majin_ridewatch",
+	"category": "kamenridercraft:zi_o/arsenal",
+	"sortnum": 0,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダージオウ (2018年TV放送)$(br2)使用するとcityディメンションに移動できます。",
+			"future_text": "登場作品:$(li)仮面ライダージオウ (2018年TV放送)$(br2)使用すると$(l:misc/city)Cityディメンション$(/l)に移動できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:woz_time_majin_ridewatch",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:zi_o/mobs/woz)仮面ライダーウォズ(白ウォズ)$(/l)"
+		}
+	]
+}

@@ -1,0 +1,110 @@
+{
+	"name": "魔法石",
+	"icon": "kamenridercraft:wizardgem",
+	"category": "kamenridercraft:wizard/items",
+	"sortnum": 0,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"anchor": "wizardgem",
+			"text": "登場作品:$(li)仮面ライダーウィザード (2012年TV放送)$(br2)仮面ライダーウィザードに関連するほとんどの武器と装備の作成、修理に使われます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:wizardgem",
+			"text": "$(l:misc/stageshow)ステージショー$(/l)内部にて入手可能。$(br2)ドロップするブロック、mob:$(li)$(l:misc/blocks/wizardgemblock)魔法石鉱石$(/l)$(li)$(l:misc/blocks/deepslate_wizardgemblock)深層魔法石鉱石$(/l)$(li)$(l:wizard/mobs/ghouls)グール$(/l)$(li)$(l:wizard/mobs/medusa_phantom)メデューサ$(/l)$(li)$(l:wizard/mobs/phoenix_phantom)フェニックス$(/l)$(li)$(l:wizard/mobs/gremlin_phantom)グレムリン$(/l)$(li)$(l:wizard/mobs/mage_footsoldier)仮面ライダーメイジ(近衛兵)$(/l)$(li)$(l:wizard/mobs/mage_captain)仮面ライダーメイジ(近衛隊長)$(/l)$(li)$(l:wizard/mobs/sorcerer)仮面ライダーソーサラー$(/l)$(li)$(l:wizard/mobs/wiseman)仮面ライダーワイズマン$(/l)$(li)$(l:gotchard/mobs/malgam)マルガム$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "wizardgem_red",
+			"title": "赤い魔法石",
+			"text": "登場作品:$(li)仮面ライダーウィザード (2012年TV放送)$(br2)$(l:wizard/items/wizard_rings#flame_ring)フレイムウィザードリング$(/l)やその他のウィザードリングの作成に使用されます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:wizardgem_red",
+			"title": " ",
+			"text": "ドロップするブロック、mob:$(li)$(l:misc/blocks/wizardgemblock)魔法石鉱石$(/l)$(li)$(l:misc/blocks/deepslate_wizardgemblock)深層魔法石鉱石$(/l)$(li)$(l:wizard/mobs/ghouls)グール$(/l)$(li)$(l:wizard/mobs/phoenix_phantom)フェニックス$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "wizardgem_blue",
+			"title": "青い魔法石",
+			"text": "登場作品:$(li)仮面ライダーウィザード (2012年TV放送)$(br2)$(l:wizard/items/wizard_rings#water_ring)ウォーターウィザードリング$(/l)やその他のウィザードリングの作成に使用されます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:wizardgem_blue",
+			"title": " ",
+			"text": "ドロップするブロック、mob:$(li)$(l:misc/blocks/wizardgemblock)魔法石鉱石$(/l)$(li)$(l:misc/blocks/deepslate_wizardgemblock)深層魔法石鉱石$(/l)$(li)$(l:wizard/mobs/ghouls)グール$(/l)$(li)$(l:wizard/mobs/phoenix_phantom)フェニックス$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "wizardgem_green",
+			"title": "緑の魔法石",
+			"text": "登場作品:$(li)仮面ライダーウィザード (2012年TV放送)$(br2)$(l:wizard/items/wizard_rings#hurricane_ring)ハリケーンウィザードリング$(/l)やその他のウィザードリングの作成に使用されます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:wizardgem_green",
+			"title": " ",
+			"text": "ドロップするブロック、mob:$(li)$(l:misc/blocks/wizardgemblock)魔法石鉱石$(/l)$(li)$(l:misc/blocks/deepslate_wizardgemblock)深層魔法石鉱石$(/l)$(li)$(l:wizard/mobs/ghouls)グール$(/l)$(li)$(l:wizard/mobs/gremlin_phantom)グレムリン$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "wizardgem_yellow",
+			"title": "黄の魔法石",
+			"text": "登場作品:$(li)仮面ライダーウィザード (2012年TV放送)$(br2)$(l:wizard/items/wizard_rings#land_ring)ランドウィザードリング$(/l)やその他のウィザードリングの作成に使用されます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:wizardgem_yellow",
+			"title": " ",
+			"text": "ドロップするブロック、mob:$(li)$(l:misc/blocks/wizardgemblock)魔法石鉱石$(/l)$(li)$(l:misc/blocks/deepslate_wizardgemblock)深層魔法石鉱石$(/l)$(li)$(l:wizard/mobs/ghouls)グール$(/l)$(li)$(l:wizard/mobs/gremlin_phantom)グレムリン$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "wizardgem_violet",
+			"title": "紫の魔法石",
+			"text": "登場作品:$(li)仮面ライダーウィザード (2012年TV放送)$(br2)$(l:wizard/riders/wiseman)仮面ライダーワイズマン$(/l)の使用するウィザードリングの作成に使用されます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:wizardgem_violet",
+			"title": " ",
+			"text": "ドロップするブロック、mob:$(li)$(l:misc/blocks/wizardgemblock)魔法石鉱石$(/l)$(li)$(l:misc/blocks/deepslate_wizardgemblock)深層魔法石鉱石$(/l)$(li)$(l:wizard/mobs/medusa_phantom)メデューサ$(/l)$(li)$(l:wizard/mobs/wiseman)仮面ライダーワイズマン$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "wizardgem_black",
+			"title": "黒い魔法石",
+			"text": "登場作品:$(li)劇場版 仮面ライダーウィザード IN MAGIC LAND (2013年劇場公開)$(br2)$(l:wizard/items/wizard_rings#sorcerer_ring)仮面ライダーソーサラー$(/l)および$(l:wizard/items/wizard_rings#black_ring)仮面ライダーブラックウィザード$(/l)の使用するウィザードリングの作成に使用されます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:wizardgem_black",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:wizard/mobs/sorcerer)仮面ライダーソーサラー$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "wizardgem_cyan",
+			"title": "青緑の魔法石",
+			"text": "登場作品:$(li)仮面ライダーウィザード (2012年TV放送)$(br2)$(l:wizard/items/wizard_rings#infinity_ring)インフィニティウィザードリング$(/l)および$(l:wizard/items/wizard_rings#finish_strike_ring)フィニッシュストライクウィザードリング$(/l)の作成に使用されます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:wizardgem_cyan",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:wizard/mobs/mage_captain)仮面ライダーメイジ(近衛隊長)$(/l)$(li)$(l:wizard/mobs/sorcerer)仮面ライダーソーサラー$(/l)$(li)$(l:wizard/mobs/wiseman)仮面ライダーワイズマン$(/l)"
+		}
+	]
+}

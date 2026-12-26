@@ -1,0 +1,19 @@
+{
+	"name": "パラネグロ",
+	"icon": "kamenridercraft:paranegro",
+	"category": "kamenridercraft:revice/arsenal",
+	"sortnum": 15,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダーリバイス (2021年TV放送)$(br2)$(l:revice/mobs/daiouika_deadman)ダイオウイカ・デッドマン$(/l)の使用する武器として登場しました。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:paranegro",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:revice/mobs/daiouika_deadman)ダイオウイカ・デッドマン$(/l)$(li)$(l:revice/mobs/anomalocaris_deadman)アノマロカリス・デッドマン$(/l)"
+		}
+	]
+}

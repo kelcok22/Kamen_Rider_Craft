@@ -1,0 +1,21 @@
+{
+	"name": "仮面ライダーゼロゴースト",
+	"icon": "kamenridercraft:zero_ghost_driver",
+	"category": "kamenridercraft:ghost/riders",
+	"sortnum": 12,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:zero_ghost_driver\",components:{custom_data:{slot_tex1:\"kamenridercraft:proto_ore_ghost_eyecon\",slot_tex2:\"kamenridercraft:proto_ore_damashii\"}},Count:1b},{id:\"kamenridercraft:ghost_legs\",Count:1b},{id:\"kamenridercraft:ghost_troso\",Count:1b},{id:\"kamenridercraft:ghost_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "プロトオレ魂",
+			"text": "$(l:ghost/items/ghost_eyecons#proto_ore_ghost_eyecon)プロトタイプオレゴースト眼魂$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーゼロゴースト",
+			"text": "登場作品:$(li)小説 仮面ライダーゴースト ～未来への記憶～ (2017年小説刊行)$(br2)$(l:ghost/devices/ghost_driver#zero_ghost_driver)ゴーストドライバー(ゼロゴースト)$(/l)を装備することで変身可能。$(br2)このフォームは全てのゴーストドライバー、メガウルオウダー使用者が変身できます。$(br2)ステータス効果:$(li)移動速度上昇$(li)耐性 IV$(li)攻撃力上昇 V"
+		}
+	]
+}

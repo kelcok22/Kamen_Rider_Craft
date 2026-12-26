@@ -1,0 +1,19 @@
+{
+	"name": "エンプティスクラッシュゼリー",
+	"icon": "kamenridercraft:sclash_jelly",
+	"category": "kamenridercraft:build/items",
+	"sortnum": 2,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダービルド (2017年TV放送)$(br2)スクラッシュドライバーに関連するアイテムの作成に使用されます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:sclash_jelly",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#fullbottle_solidifier)フルボトル固化材機$(/l)に$(l:build/items/full_bottle)エンプティボトル$(/l)を使用することで入手可能。$(br2)ドロップするmob:$(li)$(l:build/mobs/grease)仮面ライダーグリス$(/l)"
+		}
+	]
+}

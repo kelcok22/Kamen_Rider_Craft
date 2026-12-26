@@ -1,0 +1,50 @@
+{
+	"name": "仮面ライダーイクサ",
+	"icon": "kamenridercraft:knucklefuestle",
+	"category": "kamenridercraft:kiva/riders",
+	"sortnum": 1,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"anchor": "save",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:ixa_belt\",components:{custom_data:{slot_tex1:\"kamenridercraft:knucklefuestle\"}},Count:1b},{id:\"kamenridercraft:kivalegs\",Count:1b},{id:\"kamenridercraft:kivatroso\",Count:1b},{id:\"kamenridercraft:kivahead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "セーブモード",
+			"text": "$(l:kiva/items/fuestles#knucklefuestle)ナックルフエッスル$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーイクサ",
+			"text": "登場作品:$(li)仮面ライダーキバ (2008年TV放送)$(br2)$(l:kiva/devices/ixa_belt#ixa_belt)イクサベルト$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)耐性$(li)採掘速度上昇$(li)攻撃力上昇"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "burst",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:ixa_belt\",components:{custom_data:{slot_tex1:\"kamenridercraft:knucklefuestle_burst\"}},Count:1b},{id:\"kamenridercraft:kivalegs\",Count:1b},{id:\"kamenridercraft:kivatroso\",Count:1b},{id:\"kamenridercraft:kivahead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "バーストモード",
+			"text": "$(l:kiva/items/fuestles#knucklefuestle)ナックルフエッスル$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーイクサ",
+			"text": "登場作品:$(li)仮面ライダーキバ (2008年TV放送)$(br2)$(l:kiva/devices/ixa_belt#ixa_belt)イクサベルト$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇$(li)採掘速度上昇 II$(li)火炎耐性$(li)攻撃力上昇 II"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "rising",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:ixa_belt\",components:{custom_data:{slot_tex1:\"kamenridercraft:risingfuestle\"}},Count:1b},{id:\"kamenridercraft:kivalegs\",Count:1b},{id:\"kamenridercraft:kivatroso\",Count:1b},{id:\"kamenridercraft:kivahead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ライジングイクサ",
+			"text": "$(l:kiva/items/fuestles#risingfuestle)ライザーフエッスル$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーイクサ",
+			"text": "登場作品:$(li)仮面ライダーキバ (2008年TV放送)$(br2)$(l:kiva/devices/ixa_belt#ixa_belt)イクサベルト$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 II$(li)耐性 II$(li)採掘速度上昇$(li)火炎耐性$(li)攻撃力上昇 III"
+		}
+	]
+}

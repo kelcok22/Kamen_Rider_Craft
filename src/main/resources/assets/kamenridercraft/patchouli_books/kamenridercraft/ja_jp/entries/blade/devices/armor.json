@@ -1,0 +1,24 @@
+{
+	"name": "ブレイド装備一式",
+	"icon": "kamenridercraft:bladehead",
+	"category": "kamenridercraft:blade/devices",
+	"sortnum": 0,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "ブレイド系ライダーのベルトと共に装備することで、該当するライダーや擬似ライダー、怪人に変身することができます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:blade/bladehead"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:blade/bladetroso"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:blade/bladelegs"
+		}
+	]
+}

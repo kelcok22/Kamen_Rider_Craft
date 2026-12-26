@@ -1,0 +1,17 @@
+{
+	"name": "仮面ライダーアバドン(指揮官仕様)",
+	"icon": "kamenridercraft:zero_one_logo",
+	"category": "kamenridercraft:zero_one/mobs",
+	"sortnum": 13,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"entity": "kamenridercraft:abaddon_commander",
+			"text": "登場作品:$(li)劇場版 仮面ライダーゼロワン REAL×TIME (2020年劇場公開)$(br)体力: 45"
+		},
+		{
+			"type": "patchouli:text",
+			"text": "$(l:zero_one/mobs/abaddon)仮面ライダーアバドン$(/l)を撃破した際に5％の確率で出現します。$(br2)ドロップ品$(li)3-5 $(l:zero_one/items/hiden_metal)Hiden Metal(飛電メタル)$(/l)$(li)1 $(l:zero_one/items/progrisekeys#crowding_hopper_progrisekey)クラウディングホッパープログライズキー$(/l)"
+		}
+	]
+}

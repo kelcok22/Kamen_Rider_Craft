@@ -1,0 +1,7 @@
+{
+	"parent": "kamenridercraft:gavv/main",
+    "name": "変身ベルト",
+    "description": "仮面ライダーガヴに関連するライダーと怪人の変身ベルト及び防具一覧です。また、このカテゴリ内のベルト、防具は$(l:gavv/items/blank_gochizo)ブランクゴチゾウ$(/l)を使い金床で修理することが可能です。",
+    "icon": "kamenridercraft:henshin_belt_gavv",
+    "sortnum": 1
+}

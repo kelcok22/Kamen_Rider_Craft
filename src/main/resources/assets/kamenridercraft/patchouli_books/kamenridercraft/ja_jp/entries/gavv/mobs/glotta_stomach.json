@@ -1,0 +1,17 @@
+{
+	"name": "グロッタ・ストマック",
+	"icon": "kamenridercraft:gavv_logo",
+	"category": "kamenridercraft:gavv/mobs",
+	"sortnum": 5,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"entity": "kamenridercraft:glotta_stomach",
+			"text": "登場作品:$(li)仮面ライダーガヴ (2024年TV放送)$(br)体力: 100"
+		},
+		{
+			"type": "patchouli:text",
+			"text": "ピンクの$(l:gavv/mobs/agent)エージェント$(/l)を撃破した際に5％の確率で出現します。$(br2)ドロップ品$(li)1 $(l:gavv/items/mimic_keys#glotta_mimic_key)グロッタのミミックキー$(/l)$(li)1-3 $(l:gavv/items/heatpress)ヒトプレス$(/l) (50%)$(li)1-2 $(l:gavv/items/granute_tooth)グラニュートの歯$(/l) (50%)"
+		}
+	]
+}

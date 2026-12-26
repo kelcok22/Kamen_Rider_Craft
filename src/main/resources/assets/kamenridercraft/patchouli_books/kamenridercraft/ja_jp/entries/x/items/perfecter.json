@@ -1,0 +1,19 @@
+{
+	"name": "パーフェクター",
+	"icon": "kamenridercraft:perfecter",
+	"category": "kamenridercraft:x/items",
+	"sortnum": 2,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダーX (1974年TV放送)$(br)$(li)$(l:v3/devices/rider_buckle#riderman_belt)ライダーバックル$(/l)装備時に使用すると$(l:v3/riders/riderman#perfecter)パーフェクター装着(ライダーマン)$(/l)に変身できます。$(li)$(l:stronger/devices/tackle_belt)タックルベルト$(/l)装備時に使用すると$(l:stronger/riders/tackle#perfecter)パーフェクター装着(タックル)$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:perfecter",
+			"title": " ",
+			"text": "$(l:misc/villagers#shocker_villager)ショッカー(村人)$(/l)との交易で入手可能。"
+		}
+	]
+}

@@ -1,0 +1,36 @@
+{
+	"name": "仮面ライダーシーカー",
+	"icon": "kamenridercraft:desire_driver_seeker",
+	"category": "kamenridercraft:geats/riders",
+	"sortnum": 18,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"anchor": "entry",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:desire_driver_seeker\",components:{custom_data:{slot_tex1:\"kamenridercraft:seeker_rider_core_id\",slot_tex2:\"kamenridercraft:blank_form\",slot_tex3:\"kamenridercraft:blank_form\"}},Count:1b},{id:\"kamenridercraft:geatslegs\",Count:1b},{id:\"kamenridercraft:geatstroso\",Count:1b},{id:\"kamenridercraft:geatshead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "エントリーフォーム",
+			"text": "$(l:geats/items/rider_core_ids#seeker_rider_core_id)仮面ライダーシーカーコアID$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーシーカー",
+			"text": "登場作品:$(li)仮面ライダー図鑑 (2019年公開)$(br2)$(l:geats/devices/desire_driver#desire_driver_seeker)デザイアドライバー(シーカー)$(/l)を装備することで変身可能。$(br2)コアIDのステータス効果:$(li)耐性 II"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "powered_builder",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:desire_driver_seeker\",components:{custom_data:{slot_tex1:\"kamenridercraft:seeker_rider_core_id\",slot_tex2:\"kamenridercraft:powered_builder_raise_buckle\",slot_tex3:\"kamenridercraft:gigant_container_buckle\"}},Count:1b},{id:\"kamenridercraft:geatslegs\",Count:1b},{id:\"kamenridercraft:geatstroso\",Count:1b},{id:\"kamenridercraft:geatshead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "パワードビルダーフォーム",
+			"text": "$(l:geats/items/raise_buckles#powered_builder_raise_buckle)パワードビルダーバックル$(/l)をメインハンドに、$(l:geats/items/raise_buckles#gigant_container_buckle)ギガントコンテナバックル$(/l)をオフハンドに持って使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーシーカー",
+			"text": "登場作品:$(li)仮面ライダーギーツ×リバイス MOVIEバトルロワイヤル (2022年劇場公開)$(br2)$(l:geats/devices/desire_driver#desire_driver_seeker)デザイアドライバー(シーカー)$(/l)を装備することで変身可能。$(br2)このフォームは、$(l:geats/riders/xgeats)Xギーツ$(/l)及び$(l:geats/riders/dooms_geats)ドゥームズギーツ$(/l)を除く、すべてのデザイアドライバー使用ライダーが変身できます。$(br2)コアIDのステータス効果:$(li)耐性 II$(br2)パワードビルダーバックルのステータス効果:$(li)スラッシュ II$(li)攻撃力上昇 II (武器装備時)$(li)耐性 II$(li)爆ショット$(li)ファイアパンチ II$(br2)ギガントコンテナバックルのステータス効果:$(li)飛行"
+		}
+	]
+}

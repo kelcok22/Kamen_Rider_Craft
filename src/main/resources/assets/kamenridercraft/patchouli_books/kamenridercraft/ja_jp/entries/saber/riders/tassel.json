@@ -1,0 +1,21 @@
+{
+	"name": "仮面ライダータッセル",
+	"icon": "kamenridercraft:haken_bladriver_tassel",
+	"category": "kamenridercraft:saber/riders",
+	"sortnum": 13,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:haken_bladriver_tassel\",Count:1b},{id:\"kamenridercraft:saberlegs\",Count:1b},{id:\"kamenridercraft:sabertroso\",Count:1b},{id:\"kamenridercraft:saberhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": " ",
+			"text": ""
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダータッセル",
+			"text": "登場作品:$(li)仮面ライダーセイバー ファイナルステージ＆番組キャストトークショー (2021年上演)$(br2)$(l:saber/devices/haken_bladriver#haken_bladriver_tassel)覇剣ブレードライバー(タッセル)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)スラッシュ$(li)移動速度上昇 VII$(li)耐性 IV$(li)採掘速度上昇 IV$(li)跳躍力上昇 VIII$(li)攻撃力上昇 VII"
+		}
+	]
+}

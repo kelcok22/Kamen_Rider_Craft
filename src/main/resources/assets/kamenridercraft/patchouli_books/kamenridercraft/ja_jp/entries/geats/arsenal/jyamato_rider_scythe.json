@@ -1,0 +1,19 @@
+{
+	"name": "ジャマトライダーサイス",
+	"icon": "kamenridercraft:jyamato_rider_scythe",
+	"category": "kamenridercraft:geats/arsenal",
+	"sortnum": 27,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダーギーツ (2022年TV放送)$(br2)$(l:geats/mobs/jyamatorider)ジャマトライダー$(/l)の使用する武器として登場しました。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:jyamato_rider_scythe",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:geats/mobs/jyamatorider)ジャマトライダー$(/l)"
+		}
+	]
+}

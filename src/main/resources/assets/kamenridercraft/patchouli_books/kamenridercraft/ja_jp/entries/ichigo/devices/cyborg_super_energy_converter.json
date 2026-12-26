@@ -1,0 +1,16 @@
+{
+	"name": "ウィルベルウィンド",
+	"icon": "kamenridercraft:cyborg_super_energy_converter",
+	"category": "kamenridercraft:ichigo/devices",
+	"sortnum": 5,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダーアインズ withガールズリミックス (2025年配信開始)$(br2)$(l:ichigo/devices/armor)1号装備一式$(/l)と共に装備すると$(l:ichigo/riders/eins)仮面ライダーアインズ$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:ichigo/cyborg_super_energy_converter"
+		}
+	]
+}

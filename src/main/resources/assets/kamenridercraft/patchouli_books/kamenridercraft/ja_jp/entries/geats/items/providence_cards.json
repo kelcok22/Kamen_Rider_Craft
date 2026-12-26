@@ -1,0 +1,45 @@
+{
+	"name": "プロビデンスカード",
+	"icon": "kamenridercraft:providence_card_glare",
+	"category": "kamenridercraft:geats/items",
+	"sortnum": 8,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"anchor": "providence_card_glare",
+			"text": "登場作品:$(li)仮面ライダーギーツ (2022年TV放送)$(br2)$(l:geats/devices/vision_driver#vision_driver_glare)ヴィジョンドライバー(グレア)$(/l)の作成に使用されます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:providence_card_glare",
+			"text": "ドロップするmob:$(li)$(l:geats/mobs/glare)仮面ライダーグレア$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "providence_card_gazer",
+			"title": "プロビデンスカード(ゲイザー)",
+			"text": "登場作品:$(li)仮面ライダーギーツ (2022年TV放送)$(br2)$(l:geats/devices/vision_driver#vision_driver_gazer)ヴィジョンドライバー(ゲイザー)$(/l)の作成に使用されます。$(br2)$(l:geats/devices/vision_driver#vision_driver_gazer_suel)ヴィジョンドライバー(スエルゲイザー)$(/l)の作成に使用されます。$(br2)$(l:geats/devices/vision_driver#vision_driver_jyamato_glare)ヴィジョンドライバー(ジャマトゲイザー)$(/l)の作成に使用されます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:providence_card_gazer",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:geats/mobs/gazer)仮面ライダーゲイザー$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "providence_card_glare2",
+			"title": "プロビデンスカード(Glare2)",
+			"text": "登場作品:$(li)仮面ライダーギーツ (2022年TV放送)$(br2)$(l:geats/devices/vision_driver#vision_driver_glare2)ヴィジョンドライバー(グレア2)$(/l)の作成に使用されます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:providence_card_glare2",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:geats/mobs/glare2)仮面ライダーグレア2$(/l)"
+		}
+	]
+}

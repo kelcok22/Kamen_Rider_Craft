@@ -1,0 +1,7 @@
+{
+	"parent": "kamenridercraft:agito/main",
+    "name": "ライダー",
+    "description": "仮面ライダーアギトに関連するプレイヤーが変身可能なライダーと擬似ライダー一覧です。",
+    "icon": "kamenridercraft:agitohead",
+    "sortnum": 0
+}

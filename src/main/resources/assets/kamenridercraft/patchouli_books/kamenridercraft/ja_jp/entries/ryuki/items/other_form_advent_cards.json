@@ -1,0 +1,71 @@
+{
+	"name": "装備変化アドベントカード",
+	"icon": "kamenridercraft:drag_shield_vent_form",
+	"category": "kamenridercraft:ryuki/items",
+	"sortnum": 3,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"anchor": "drag_shield_vent_form",
+			"text": "登場作品:$(li)仮面ライダー龍騎 (2002年TV放送)$(br2)$(l:ryuki/devices/v_buckle#v_buckle_ryuki)Vバックル(龍騎)$(/l)装備時に使用すると$(l:ryuki/riders/ryuki#dragshield)ガードベント状態$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:drag_shield_vent_form",
+			"text": "ドロップするmob:$(li)$(l:ryuki/mobs/mirror_rider#ryuki)仮面ライダー龍騎$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "wing_wall_vent",
+			"title": "ガードベント(ナイト)",
+			"text": "登場作品:$(li)仮面ライダー龍騎 (2002年TV放送)$(br2)$(l:ryuki/devices/v_buckle#v_buckle_knight)Vバックル(ナイト)$(/l)装備時に使用すると$(l:ryuki/riders/knight#wingwall)ガードベント状態$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:wing_wall_vent",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:ryuki/mobs/mirror_rider#knight)仮面ライダーナイト$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "giga_cannon_vent",
+			"title": "シュートベント(ゾルダキャノン)",
+			"text": "登場作品:$(li)仮面ライダー龍騎 (2002年TV放送)$(br2)$(l:ryuki/devices/v_buckle#v_buckle_zolda)Vバックル(ゾルダ)$(/l)装備時に使用すると$(l:ryuki/riders/zolda#gigacannon)シュートベント状態$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:giga_cannon_vent",
+			"title": " ",
+			"text": "ドロップするmob$(li)$(l:ryuki/mobs/mirror_rider#zolda)仮面ライダーゾルダ$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "giga_tector_vent",
+			"title": "ガードベント(ゾルダギガテクター)",
+			"text": "登場作品:$(li)仮面ライダー龍騎 (2002年TV放送)$(br2)$(br2)$(l:ryuki/devices/v_buckle#v_buckle_zolda)Vバックル(ゾルダ)$(/l)装備時に使用すると$(l:ryuki/riders/zolda#gigatector)ガードベント状態$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:giga_tector_vent",
+			"title": " ",
+			"text": "ドロップするmob$(li)$(l:ryuki/mobs/mirror_rider#zolda)仮面ライダーゾルダ$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "drag_shield_vent_form_ryuga",
+			"title": "ガードベント(リュウガ)",
+			"text": "登場作品:$(li)劇場版 仮面ライダー龍騎 EPISODE FINAL (2002年劇場公開)$(br2)$(l:ryuki/devices/v_buckle#v_buckle_ryuga)Vバックル(リュウガ)$(/l)装備時に使用すると$(l:ryuki/riders/ryuga#dragshield)ガードベント状態$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:drag_shield_vent_form_ryuga",
+			"title": " ",
+			"text": "ドロップするmob$(li)$(l:ryuki/mobs/mirror_rider#ryuga)仮面ライダーリュウガ$(/l)"
+		}
+	]
+}

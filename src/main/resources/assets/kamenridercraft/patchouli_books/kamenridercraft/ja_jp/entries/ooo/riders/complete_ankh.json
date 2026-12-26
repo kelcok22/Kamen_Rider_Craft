@@ -1,0 +1,21 @@
+{
+	"name": "アンク(完全体)",
+	"icon": "kamenridercraft:greeed_blet_ankh",
+	"category": "kamenridercraft:ooo/riders",
+	"sortnum": 14,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:greeed_blet_ankh\",Count:1b},{id:\"kamenridercraft:ooolegs\",Count:1b},{id:\"kamenridercraft:oootroso\",Count:1b},{id:\"kamenridercraft:ooohead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": " ",
+			"text": ""
+		},
+		{
+			"type": "patchouli:text",
+			"title": "アンク(完全体)",
+			"text": "登場作品:$(li)仮面ライダーオーズ (2010年TV放送)$(br2)$(l:ooo/devices/greeed_belt#greeed_blet_ankh)グリードベルト(アンク完全体)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)飛行$(li)再生能力$(li)跳躍力上昇$(li)火炎耐性$(li)攻撃力上昇 II"
+		}
+	]
+}

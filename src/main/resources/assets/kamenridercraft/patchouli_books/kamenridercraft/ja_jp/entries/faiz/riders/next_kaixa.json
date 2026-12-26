@@ -1,0 +1,36 @@
+{
+	"name": "仮面ライダーネクストカイザ",
+	"icon": "kamenridercraft:next_kaixa_mission_memory",
+	"category": "kamenridercraft:faiz/riders",
+	"sortnum": 8,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"anchor": "next_kaixa",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:next_kaixa_driver\",components:{custom_data:{slot_tex1:\"kamenridercraft:next_kaixa_mission_memory\"}},Count:1b},{id:\"kamenridercraft:faizlegs\",Count:1b},{id:\"kamenridercraft:faiztroso\",Count:1b},{id:\"kamenridercraft:faizhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": " ",
+			"text": "$(l:faiz/items/mission_memories#next_kaixa_mission_memory)ネクストカイザミッションメモリー$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーネクストカイザ",
+			"text": "登場作品:$(li)仮面ライダー555 20th パラダイス・リゲインド (2024年劇場公開)$(br2)$(l:faiz/devices/kaixa_driver#next_kaixa_driver)カイザドライバー(NEXT)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)耐性 III$(li)暗視$(li)攻撃力上昇 IV"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "axel",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:next_kaixa_driver\",components:{custom_data:{slot_tex1:\"kamenridercraft:next_kaixa_axel_mission_memory\"}},Count:1b},{id:\"kamenridercraft:faizlegs\",Count:1b},{id:\"kamenridercraft:faiztroso\",Count:1b},{id:\"kamenridercraft:faizhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "アクセルフォーム",
+			"text": "$(l:faiz/arsenal/faiz_axel)ファイズアクセル$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーネクストカイザ",
+			"text": "登場作品:$(li)仮面ライダー555殺人事件 (2024年配信開始)$(br2)$(l:faiz/devices/kaixa_driver#next_kaixa_driver)カイザドライバー(NEXT)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)フォームタイムアウト (10秒間)$(li)移動速度上昇 VIII$(li)耐性 III$(li)暗視$(li)採掘速度上昇 VII$(li)攻撃力上昇 IV"
+		}
+	]
+}

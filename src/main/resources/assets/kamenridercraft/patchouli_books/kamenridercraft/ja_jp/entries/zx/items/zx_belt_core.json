@@ -1,0 +1,19 @@
+{
+	"name": "ZXベルトコア",
+	"icon": "kamenridercraft:zx_belt_core",
+	"category": "kamenridercraft:zx/items",
+	"sortnum": 1,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)10号誕生!仮面ライダー全員集合!! (1984年TV放送)$(br2)$(l:zx/devices/zx_belt)ZXベルト$(/l)の作成に使用されます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:zx_belt_core",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:zx/mobs/combat_roid)コンバットロイド$(/l)"
+		}
+	]
+}

@@ -1,0 +1,24 @@
+{
+	"name": "G装備一式",
+	"icon": "kamenridercraft:ghead",
+	"category": "kamenridercraft:g/devices",
+	"sortnum": 0,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "$(l:g/devices/g_belt)Gベルト$(/l)と共に装備すると$(l:g/riders/g)仮面ライダーG$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:g/ghead"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:g/gtroso"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:g/glegs"
+		}
+	]
+}

@@ -1,0 +1,16 @@
+{
+	"name": "ZOコア",
+	"icon": "kamenridercraft:zo_core",
+	"category": "kamenridercraft:zo/devices",
+	"sortnum": 1,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダーZO (1993年劇場公開)$(br2)$(l:zo/devices/armor)ZO装備一式$(/l)と共に装備すると$(l:zo/riders/zo)仮面ライダーZO$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:zo/zo_core"
+		}
+	]
+}

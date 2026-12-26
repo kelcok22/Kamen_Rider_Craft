@@ -1,0 +1,24 @@
+{
+	"name": "ドライブ装備一式",
+	"icon": "kamenridercraft:drive_head",
+	"category": "kamenridercraft:drive/devices",
+	"sortnum": 0,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "ドライブ系ライダーのベルトと共に装備することで、該当するライダーや擬似ライダー、怪人に変身することができます。$(br2)ドロップするmob:$(li)$(l:drive/mobs/mashin_chaser)魔進チェイサー$(/l)$(li)$(l:drive/mobs/gord_drive)ゴルドドライブ$(/l)$(li)$(l:drive/mobs/dark_drive)仮面ライダーダークドライブ$(/l)"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:drive/drive_head"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:drive/drive_troso"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:drive/drive_legs"
+		}
+	]
+}

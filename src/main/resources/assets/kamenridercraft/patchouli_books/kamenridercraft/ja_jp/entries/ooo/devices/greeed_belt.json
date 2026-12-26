@@ -1,0 +1,123 @@
+{
+	"name": "グリードベルト",
+	"icon": "kamenridercraft:greeed_blet_ankh_lost",
+	"category": "kamenridercraft:ooo/devices",
+	"sortnum": 7,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"anchor": "greeed_blet_ankh_lost",
+			"text": "登場作品:$(li)仮面ライダーオーズ (2010年TV放送)$(br2)$(l:ooo/devices/armor)オーズ装備一式$(/l)と共に装備すると$(l:ooo/riders/lost_ankh)アンク(ロスト)$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:greeed_blet_ankh_lost",
+			"text": "ドロップするmob:$(li)$(l:ooo/mobs/ankh_lost_mob)アンク(ロスト)$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "greeed_blet_ankh",
+			"title": "グリードベルト(アンク完全体)",
+			"text": "登場作品:$(li)仮面ライダーオーズ (2010年TV放送)$(br2)$(l:ooo/devices/armor)オーズ装備一式$(/l)と共に装備すると$(l:ooo/riders/complete_ankh)アンク(完全体)$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:greeed_blet_ankh",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:ooo/mobs/ankh_complete_mob)アンク(完全体)$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "greeed_blet_uva",
+			"title": "グリードベルト(ウヴァ)",
+			"text": "登場作品:$(li)仮面ライダーオーズ (2010年TV放送)$(br2)$(l:ooo/devices/armor)オーズ装備一式$(/l)と共に装備すると$(l:ooo/riders/uva)ウヴァ$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:greeed_blet_uva",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:ooo/mobs/uva_mob)ウヴァ$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "greeed_blet_kazari",
+			"title": "グリードベルト(カザリ)",
+			"text": "登場作品:$(li)仮面ライダーオーズ (2010年TV放送)$(br2)$(l:ooo/devices/armor)オーズ装備一式$(/l)と共に装備すると$(l:ooo/riders/kazari)カザリ$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:greeed_blet_kazari",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:ooo/mobs/kazari_mob)カザリ$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "greeed_blet_mezool",
+			"title": "グリードベルト(メズール)",
+			"text": "登場作品:$(li)仮面ライダーオーズ (2010年TV放送)$(br2)$(l:ooo/devices/armor)オーズ装備一式$(/l)と共に装備すると$(l:ooo/riders/mezool)メズール$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:greeed_blet_mezool",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:ooo/mobs/mezool_mob)メズール$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "greeed_blet_gamel",
+			"title": "グリードベルト(ガメル)",
+			"text": "登場作品:$(li)仮面ライダーオーズ (2010年TV放送)$(br2)$(l:ooo/devices/armor)オーズ装備一式$(/l)と共に装備すると$(l:ooo/riders/gamel)ガメル$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:greeed_blet_gamel",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:ooo/mobs/gamel_mob)ガメル$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "greeed_blet_muchiri",
+			"title": "グリードベルト(ムチリ)",
+			"text": "登場作品:$(li)KAMEN RIDER: memory of heroez (2020年発売)$(br2)$(l:ooo/devices/armor)オーズ装備一式$(/l)と共に装備すると$(l:ooo/riders/muchiri)ムチリ$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:greeed_blet_muchiri",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:ooo/mobs/muchiri_mob)ムチリ$(/l)"
+		},
+      {
+        "type": "patchouli:text",
+        "anchor": "greeed_blet_kyoryu",
+        "title": "グリードベルト(恐竜グリード)",
+        "text": "登場作品:$(li)仮面ライダーオーズ (2010年TV放送)$(br2)$(l:ooo/devices/armor)オーズ装備一式$(/l)と共に装備すると$(l:ooo/riders/kyoryu_greeed)恐竜グリード$(/l)に変身できます。"
+      },
+      {
+        "type": "patchouli:spotlight",
+        "link_recipe": true,
+        "item": "kamenridercraft:greeed_blet_kyoryu",
+        "title": " ",
+        "text": "ドロップするmob:$(li)$(l:ooo/mobs/kyoryu_greeed_mob)恐竜グリード$(/l)"
+      },
+      {
+        "type": "patchouli:text",
+        "anchor": "greeed_blet_shocker",
+        "title": "ショッカーグリードベルト",
+        "text": "登場作品:$(li)オーズ・電王・オールライダー レッツゴー仮面ライダー (2011年劇場公開)$(br2)$(l:ooo/devices/armor)オーズ装備一式$(/l)と共に装備すると$(l:ooo/riders/shocker_greeed)ショッカーグリード$(/l)に変身できます。"
+      },
+      {
+        "type": "patchouli:spotlight",
+        "link_recipe": true,
+        "item": "kamenridercraft:greeed_blet_shocker",
+        "title": " ",
+        "text": "ドロップするmob:$(li)$(l:ooo/mobs/shocker_greeed_mob)ショッカーグリード$(/l)"
+      }
+	]
+}

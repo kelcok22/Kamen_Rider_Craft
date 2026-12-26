@@ -1,0 +1,50 @@
+{
+	"name": "仮面ライダーバイス",
+	"icon": "kamenridercraft:desire_driver_vice",
+	"category": "kamenridercraft:geats/riders",
+	"sortnum": 21,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"anchor": "entry",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:desire_driver_vice\",components:{custom_data:{slot_tex1:\"kamenridercraft:vice_rider_core_id\",slot_tex2:\"kamenridercraft:blank_form\",slot_tex3:\"kamenridercraft:blank_form\"}},Count:1b},{id:\"kamenridercraft:geatslegs\",Count:1b},{id:\"kamenridercraft:geatstroso\",Count:1b},{id:\"kamenridercraft:geatshead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "エントリーフォーム",
+			"text": "$(l:geats/items/rider_core_ids#vice_rider_core_id)仮面ライダーバイスコアID$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーバイス",
+			"text": "登場作品:$(li)仮面ライダーギーツ×リバイス MOVIEバトルロワイヤル (2022年劇場公開)$(br2)$(l:geats/devices/desire_driver#desire_driver_vice)デザイアドライバー(バイス)$(/l)を装備することで変身可能。$(br2)コアIDのステータス効果:$(li)跳躍力上昇"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "monster",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:desire_driver_vice\",components:{custom_data:{slot_tex1:\"kamenridercraft:vice_rider_core_id\",slot_tex2:\"kamenridercraft:monster_raise_buckle\",slot_tex3:\"kamenridercraft:blank_form\"}},Count:1b},{id:\"kamenridercraft:geatslegs\",Count:1b},{id:\"kamenridercraft:geatstroso\",Count:1b},{id:\"kamenridercraft:geatshead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "モンスターフォーム",
+			"text": "$(l:geats/items/raise_buckles#monster_raise_buckle)モンスターバックル$(/l)を使用することで変身可能。 (メインハンドで使用すると右スロットに、オフハンドで使用すると左スロットに装填します)"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーバイス",
+			"text": "登場作品:$(li)仮面ライダーギーツ×リバイス MOVIEバトルロワイヤル (2022年劇場公開)$(br2)$(l:geats/devices/desire_driver#desire_driver_vice)デザイアドライバー(バイス)$(/l)を装備することで変身可能。$(br2)このフォームは、$(l:geats/riders/xgeats)Xギーツ$(/l)及び$(l:geats/riders/dooms_geats)ドゥームズギーツ$(/l)を除く、すべてのデザイアドライバー使用ライダーが変身できます。$(br2)コアIDのステータス効果:$(li)跳躍力上昇$(br2)モンスターバックルのステータス効果:$(li)パンチ V$(li)攻撃力上昇 VIII (素手状態のみ)$(li)耐性 II"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "rex",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:desire_driver_vice\",components:{custom_data:{slot_tex1:\"kamenridercraft:vice_rider_core_id\",slot_tex2:\"kamenridercraft:revice_driver_raise_buckle_vice\",slot_tex3:\"kamenridercraft:blank_form\"}},Count:1b},{id:\"kamenridercraft:geatslegs\",Count:1b},{id:\"kamenridercraft:geatstroso\",Count:1b},{id:\"kamenridercraft:geatshead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "レックスゲノム",
+			"text": "$(l:geats/items/raise_buckles#revice_driver_raise_buckle)リバイスドライバーバックル$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーバイス",
+			"text": "登場作品:$(li)仮面ライダーギーツ×リバイス MOVIEバトルロワイヤル (2022年劇場公開)$(br2)$(l:geats/devices/desire_driver#desire_driver_vice)デザイアドライバー(バイス)$(/l)を装備することで変身可能。$(br2)コアIDのステータス効果:$(li)跳躍力上昇$(br2)リバイスドライバーバックルのステータス効果:$(li)移動速度上昇$(li)跳躍力上昇"
+		}
+	]
+}

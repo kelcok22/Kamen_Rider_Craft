@@ -1,0 +1,16 @@
+{
+	"name": "ソニックアロー",
+	"icon": "kamenridercraft:sonic_arrow",
+	"category": "kamenridercraft:gaim/arsenal",
+	"sortnum": 29,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダー鎧武 (2013年TV放送)$(br2)新世代アーマードライダーの使用する武器として登場しました。$(br2)ドロップするmob:$(li)$(l:gaim/mobs/zangetsu_shin)アーマードライダー斬月・真$(/l)$(li)$(l:gaim/mobs/marika)アーマードライダーマリカ$(/l)$(li)$(l:gaim/mobs/duke)アーマードライダーデューク$(/l)$(li)$(l:gaim/mobs/sigurd)アーマードライダーシグルド$(/l)"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:gaim/sonic_arrow"
+		}
+	]
+}

@@ -1,0 +1,17 @@
+{
+	"name": "ナイトローグ",
+	"icon": "kamenridercraft:build_logo",
+	"category": "kamenridercraft:build/mobs",
+	"sortnum": 5,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"entity": "kamenridercraft:night_rogue",
+			"text": "登場作品:$(li)仮面ライダービルド (2017年TV放送)$(br)体力: 100"
+		},
+		{
+			"type": "patchouli:text",
+			"text": "$(l:misc/blocks/boss_blocks#night_rogue_boss_block)ナイトローグボスブロック$(/l)を破壊することで召喚可能。$(br2)ドロップ品$(li)2-4 $(l:build/items/full_bottle)エンプティボトル$(/l)$(li)1 $(l:build/items/fullbottles#lost_bat_full_bottle)バットフルボトル(ロスト)$(/l)$(li)1 $(l:misc/blocks/machine_blocks#pandora_box)パンドラボックス$(/l)"
+		}
+	]
+}

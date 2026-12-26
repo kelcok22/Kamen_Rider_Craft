@@ -1,0 +1,19 @@
+{
+	"name": "ホールドベント(ベルデ)",
+	"icon": "kamenridercraft:bio_winder_vent",
+	"category": "kamenridercraft:ryuki/arsenal",
+	"sortnum": 61,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダー龍騎スペシャル 13RIDERS (2002年TV放送)$(br2)$(l:ryuki/riders/verde)仮面ライダーベルデ$(/l)に変身し、$(l:ryuki/arsenal/bio_visor)バイオバイザー$(/l)を所持した状態で使用することで$(l:ryuki/arsenal/bio_winder)バイオワインダー$(/l)を入手できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:bio_winder_vent",
+			"title": " ",
+			"text": "ドロップするmob$(li)$(l:ryuki/mobs/mirror_rider#verde)仮面ライダーベルデ$(/l)"
+		}
+	]
+}

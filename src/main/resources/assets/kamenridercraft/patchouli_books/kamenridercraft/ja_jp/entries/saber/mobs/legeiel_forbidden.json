@@ -1,0 +1,17 @@
+{
+	"name": "レジエル・フォビドゥン",
+	"icon": "kamenridercraft:saber_logo",
+	"category": "kamenridercraft:saber/mobs",
+	"sortnum": 8,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"entity": "kamenridercraft:legeiel_forbidden",
+			"text": "登場作品:$(li)仮面ライダーセイバー (2020年TV放送)$(br)体力: 200"
+		},
+		{
+			"type": "patchouli:text",
+			"text": "特定の条件を満たした上で$(l:saber/mobs/legeiel)レジエル$(/l)を撃破すると出現します。$(br2)ドロップ品$(li)4-6 $(l:saber/items/blank_wonder_ride_book)ブランクワンダーライドブック$(/l)$(li)1 $(l:saber/items/blank_wonder_world_story_wonder_ride_book)ブランクワンダーワールド物語ワンダーライドブック$(/l)$(li)1 $(l:saber/items/alter_ride_books#legeiel_alter_ride_book)レジエル(EX)$(/l)$(li)1 $(l:saber/items/wonder_ride_books#elemental_dragon_wonder_ride_book)エレメンタルドラゴン$(/l) ($(l:saber/items/wonder_ride_books#primitive_dragon_wonder_ride_book)プリミティブドラゴン$(/l)を所持している状態でのみドロップ)"
+		}
+	]
+}

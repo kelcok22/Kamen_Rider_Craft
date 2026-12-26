@@ -1,0 +1,17 @@
+{
+	"name": "デストロン戦闘員",
+	"icon": "kamenridercraft:v3_logo",
+	"category": "kamenridercraft:v3/mobs",
+	"sortnum": 0,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"entity": "kamenridercraft:destron_combatman",
+			"text": "登場作品:$(li)仮面ライダーV3 (1973年TV放送)$(br)体力: 30"
+		},
+		{
+			"type": "patchouli:text",
+			"text": "出現場所:砂漠、吹きさらしの丘、森林、沼地、マングローブの沼地、凍った海、凍った深海、凍った川、シラカバの森、雪のタイガ、マツの原生林、吹きさらしの森、荒野、侵食された荒野、森のある荒野$(br2)ドロップ品$(li)2-4 $(l:misc/items/rider_circuit)ライダーサーキット$(/l)$(li)1 $(l:misc/items/rider_circuit)ライダーサーキット$(/l) (33%)$(li)1 $(l:v3/items/double_typhoon_cores#double_typhoon_core)ダブルタイフーンコア$(/l) (33%)$(li)1 $(l:v3/items/riderman_belt_core)ライダーバックルコア$(/l) (26%)$(li)1 $(l:v3/items/double_typhoon_cores#blue_double_typhoon_core)ブルーダブルタイフーンコア$(/l) (6.7%)"
+		}
+	]
+}

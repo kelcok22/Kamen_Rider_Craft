@@ -1,0 +1,7 @@
+{
+	"parent": "kamenridercraft:agito/main",
+    "name": "アイテム",
+    "description": "武器や装備、マシン以外の仮面ライダーアギトに関連するアイテム一覧です。",
+    "icon": "kamenridercraft:agito_ground",
+    "sortnum": 2
+}

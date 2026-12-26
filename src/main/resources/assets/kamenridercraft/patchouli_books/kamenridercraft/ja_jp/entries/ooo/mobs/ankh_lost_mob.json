@@ -1,0 +1,17 @@
+{
+	"name": "アンク(ロスト)",
+	"icon": "kamenridercraft:ooo_logo",
+	"category": "kamenridercraft:ooo/mobs",
+	"sortnum": 4,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"entity": "kamenridercraft:ankh_lost_mob",
+			"text": "登場作品:$(li)仮面ライダーオーズ (2010年TV放送)$(br)体力: 60"
+		},
+		{
+			"type": "patchouli:text",
+			"text": "$(l:ooo/mobs/yummy_mob)屑ヤミー$(/l)を撃破した際に2％の確率で出現します。$(br2)特殊行動:$(li)飛行することができます。$(br2)ドロップ品$(li)3-5 $(l:ooo/items/cellmedal)セルメダル$(/l)$(li)1 $(l:ooo/items/cellmedal)セルメダル$(/l) (90%)$(li)1 $(l:ooo/devices/greeed_belt#greeed_blet_ankh_lost)グリードベルト(ロストアンク)$(/l) (10%)$(li)1 $(l:ooo/items/core_medals#taka_medal)タカメダル$(/l) (20%)$(li)1 $(l:ooo/items/core_medals#kujaku_medal)クジャクメダル$(/l) (40%)$(li)1 $(l:ooo/items/core_medals#condor_medal)コンドルメダル$(/l) (40%)"
+		}
+	]
+}

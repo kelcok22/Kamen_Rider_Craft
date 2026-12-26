@@ -1,0 +1,287 @@
+{
+	"name": "シグナルバイク",
+	"icon": "kamenridercraft:signal_mach",
+	"category": "kamenridercraft:drive/items",
+	"sortnum": 5,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"anchor": "signal_mach",
+			"text": "登場作品:$(li)仮面ライダードライブ (2014年TV放送)$(br2)$(l:drive/devices/mach_driver_honoh#mach_driver_honoh)マッハドライバー炎(マッハ)$(/l)の作成に使用されます。$(br2)$(l:drive/devices/mach_driver_honoh#mach_driver_honoh)マッハドライバー炎(マッハ)$(/l)装備時に使用すると$(l:drive/riders/mach#mach)基本フォーム$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:signal_mach",
+			"text": "$(l:misc/blocks/machine_blocks#shift_chassis_assembler)シフトシャシー組立機$(/l)に$(l:drive/items/next_system_bike)NEXTシステムバイク$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "signal_magarl",
+			"title": "シグナルマガーレ",
+			"text": "登場作品:$(li)仮面ライダードライブ (2014年TV放送)$(br2)$(l:drive/devices/mach_driver_honoh#mach_driver_honoh)マッハドライバー炎(マッハ)$(/l)装備時に使用すると$(l:drive/riders/mach#magarl)マガーレ$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:signal_magarl",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#shift_chassis_assembler)シフトシャシー組立機$(/l)に$(l:drive/items/next_system_bike)NEXTシステムバイク$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "signal_kaksarn",
+			"title": "シグナルカクサーン",
+			"text": "登場作品:$(li)仮面ライダードライブ (2014年TV放送)$(br2)$(l:drive/devices/mach_driver_honoh#mach_driver_honoh)マッハドライバー炎(マッハ)$(/l)装備時に使用すると$(l:drive/riders/mach#kaksarn)カクサーン$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:signal_kaksarn",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#shift_chassis_assembler)シフトシャシー組立機$(/l)に$(l:drive/items/next_system_bike)NEXTシステムバイク$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "signal_tomarle",
+			"title": "シグナルトマーレ",
+			"text": "登場作品:$(li)仮面ライダードライブ (2014年TV放送)$(br2)$(l:drive/devices/mach_driver_honoh#mach_driver_honoh)マッハドライバー炎(マッハ)$(/l)装備時に使用すると$(l:drive/riders/mach#tomarle)トマーレ$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:signal_tomarle",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#shift_chassis_assembler)シフトシャシー組立機$(/l)に$(l:drive/items/next_system_bike)NEXTシステムバイク$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "signal_kikern",
+			"title": "シグナルキケーン",
+			"text": "登場作品:$(li)仮面ライダードライブ (2014年TV放送)$(br2)$(l:drive/devices/mach_driver_honoh#mach_driver_honoh)マッハドライバー炎(マッハ)$(/l)装備時に使用すると$(l:drive/riders/mach#kikern)キケーン$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:signal_kikern",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#shift_chassis_assembler)シフトシャシー組立機$(/l)に$(l:drive/items/next_system_bike)NEXTシステムバイク$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "signal_chaser",
+			"title": "シグナルチェイサー",
+			"text": "登場作品:$(li)仮面ライダードライブ (2014年TV放送)$(br2)$(l:drive/devices/mach_driver_honoh#mach_driver_honoh_chaser)マッハドライバー炎(チェイサー)$(/l)の作成に使用されます。$(br2)$(l:drive/devices/mach_driver_honoh#mach_driver_honoh_chaser)マッハドライバー炎(チェイサー)$(/l)装備時に使用すると$(l:drive/riders/chaser#chaser)基本フォーム$(/l)に変身できます。$(br2)$(l:drive/devices/mach_driver_honoh#mach_driver_honoh)マッハドライバー炎(マッハ)$(/l)装備時に使用すると$(l:drive/riders/mach#chaser_mach)チェイサーマッハ$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:signal_chaser",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#shift_chassis_assembler)シフトシャシー組立機$(/l)に$(l:drive/items/next_system_bike)NEXTシステムバイク$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "deadheat_bike",
+			"title": "シフトデッドヒートバイク",
+			"text": "登場作品:$(li)仮面ライダードライブ (2014年TV放送)$(br2)$(l:drive/items/shift_cars#deadheatshift)シフトデッドヒート$(/l)の作成に使用されます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:deadheat_bike",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#shift_chassis_assembler)シフトシャシー組立機$(/l)に$(l:drive/items/next_system_bike)NEXTシステムバイク$(/l)を使用することで入手可能。"
+		},
+      {
+        "type": "patchouli:text",
+        "anchor": "signal_legend_1",
+        "title": "シグナルレジェンド1号",
+        "text": "登場作品:$(li)シグナルレジェンドバイクセット コンプリートBOX (2015年玩具収録)"
+      },
+      {
+        "type": "patchouli:spotlight",
+        "link_recipe": true,
+        "item": "kamenridercraft:signal_legend_1",
+        "text": "$(l:misc/city/centers#shocker_base)ショッカー秘密基地$(/l)内部にて入手可能。"
+      },
+      {
+        "type": "patchouli:text",
+        "anchor": "signal_legend_kuuga",
+        "title": "シグナルレジェンドクウガ",
+        "text": "登場作品:$(li)シグナルレジェンドバイクセット コンプリートBOX (2015年玩具収録)"
+      },
+      {
+        "type": "patchouli:spotlight",
+        "link_recipe": true,
+        "item": "kamenridercraft:signal_legend_kuuga",
+        "text": "サバイバルでの入手は現時点で不可能です。"
+      },     {
+        "type": "patchouli:text",
+        "anchor": "signal_legend_agito",
+        "title": "シグナルレジェンドアギト",
+        "text": "登場作品:$(li)シグナルレジェンドバイクセット コンプリートBOX (2015年玩具収録)"
+      },
+      {
+        "type": "patchouli:spotlight",
+        "link_recipe": true,
+        "item": "kamenridercraft:signal_legend_agito",
+        "text": "サバイバルでの入手は現時点で不可能です。"
+      },     {
+        "type": "patchouli:text",
+        "anchor": "signal_legend_ryuki",
+        "title": "シグナルレジェンド龍騎",
+        "text": "登場作品:$(li)シグナルレジェンドバイクセット コンプリートBOX (2015年玩具収録)"
+      },
+      {
+        "type": "patchouli:spotlight",
+        "link_recipe": true,
+        "item": "kamenridercraft:signal_legend_ryuki",
+        "text": "サバイバルでの入手は現時点で不可能です。"
+      },
+      {
+        "type": "patchouli:text",
+        "anchor": "signal_legend_faiz",
+        "title": "シグナルレジェンドファイズ",
+        "text": "登場作品:$(li)dビデオスペシャル 仮面ライダー4号 (2015年公開)$(br2)$(l:faiz/devices/faiz_driver)ファイズドライバー$(/l)の作成に使用されます。"
+      },
+      {
+        "type": "patchouli:spotlight",
+        "link_recipe": true,
+        "item": "kamenridercraft:signal_legend_faiz",
+        "text": "ドロップするmob:$(li)$(l:faiz/mobs/faiz)仮面ライダーファイズ$(/l)"
+      },
+      {
+        "type": "patchouli:text",
+        "anchor": "signal_legend_blade",
+        "title": "シグナルレジェンドブレイド",
+        "text": "登場作品:$(li)シグナルレジェンドバイクセット コンプリートBOX (2015年玩具収録)"
+      },
+      {
+        "type": "patchouli:spotlight",
+        "link_recipe": true,
+        "item": "kamenridercraft:signal_legend_blade",
+        "text": "サバイバルでの入手は現時点で不可能です。"
+      },
+      {
+        "type": "patchouli:text",
+        "anchor": "signal_legend_hibiki",
+        "title": "シグナルレジェンド響鬼",
+        "text": "登場作品:$(li)シグナルレジェンドバイクセット コンプリートBOX (2015年玩具収録)"
+      },
+      {
+        "type": "patchouli:spotlight",
+        "link_recipe": true,
+        "item": "kamenridercraft:signal_legend_hibiki",
+        "text": "サバイバルでの入手は現時点で不可能です。"
+      },
+      {
+        "type": "patchouli:text",
+        "anchor": "signal_legend_kabuto",
+        "title": "シグナルレジェンドカブト",
+        "text": "登場作品:$(li)シグナルレジェンドバイクセット コンプリートBOX (2015年玩具収録)"
+      },
+      {
+        "type": "patchouli:spotlight",
+        "link_recipe": true,
+        "item": "kamenridercraft:signal_legend_kabuto",
+        "text": "サバイバルでの入手は現時点で不可能です。"
+      },
+      {
+        "type": "patchouli:text",
+        "anchor": "signal_legend_den_o",
+        "title": "シグナルレジェンド電王",
+        "text": "登場作品:$(li)シグナルレジェンドバイクセット コンプリートBOX (2015年玩具収録)"
+      },
+      {
+        "type": "patchouli:spotlight",
+        "link_recipe": true,
+        "item": "kamenridercraft:signal_legend_den_o",
+        "text": "サバイバルでの入手は現時点で不可能です。"
+      },
+      {
+        "type": "patchouli:text",
+        "anchor": "signal_legend_kiva",
+        "title": "シグナルレジェンドキバ",
+        "text": "登場作品:$(li)シグナルレジェンドバイクセット コンプリートBOX (2015年玩具収録)"
+      },
+      {
+        "type": "patchouli:spotlight",
+        "link_recipe": true,
+        "item": "kamenridercraft:signal_legend_kiva",
+        "text": "サバイバルでの入手は現時点で不可能です。"
+      },
+      {
+        "type": "patchouli:text",
+        "anchor": "signal_legend_decade",
+        "title": "シグナルレジェンドディケイド",
+        "text": "登場作品:$(li)シグナルレジェンドバイクセット コンプリートBOX (2015年玩具収録)"
+      },
+      {
+        "type": "patchouli:spotlight",
+        "link_recipe": true,
+        "item": "kamenridercraft:signal_legend_decade",
+        "text": "サバイバルでの入手は現時点で不可能です。"
+      },
+      {
+        "type": "patchouli:text",
+        "anchor": "signal_legend_w",
+        "title": "シグナルレジェンドW",
+        "text": "登場作品:$(li)シグナルレジェンドバイクセット コンプリートBOX (2015年玩具収録)"
+      },
+      {
+        "type": "patchouli:spotlight",
+        "link_recipe": true,
+        "item": "kamenridercraft:signal_legend_w",
+        "text": "$(l:misc/city/centers#shocker_base)ショッカー秘密基地$(/l)内部にて入手可能。"
+      },
+      {
+        "type": "patchouli:text",
+        "anchor": "signal_legend_ooo",
+        "title": "シグナルレジェンドオーズ",
+        "text": "登場作品:$(li)シグナルレジェンドバイクセット コンプリートBOX (2015年玩具収録)"
+      },
+      {
+        "type": "patchouli:spotlight",
+        "link_recipe": true,
+        "item": "kamenridercraft:signal_legend_ooo",
+        "text": "$(l:misc/city/centers#shocker_base)ショッカー秘密基地$(/l)内部にて入手可能。"
+      },
+      {
+        "type": "patchouli:text",
+        "anchor": "signal_legend_fourze",
+        "title": "シグナルレジェンドフォーゼ",
+        "text": "登場作品:$(li)シグナルレジェンドバイクセット コンプリートBOX (2015年玩具収録)"
+      },
+      {
+        "type": "patchouli:spotlight",
+        "link_recipe": true,
+        "item": "kamenridercraft:signal_legend_fourze",
+        "text": "$(l:misc/city/centers#shocker_base)ショッカー秘密基地$(/l)内部にて入手可能。"
+      },
+      {
+        "type": "patchouli:text",
+        "anchor": "signal_legend_wizard",
+        "title": "シグナルレジェンドウィザード",
+        "text": "登場作品:$(li)シグナルレジェンドバイクセット コンプリートBOX (2015年玩具収録)"
+      },
+      {
+        "type": "patchouli:spotlight",
+        "link_recipe": true,
+        "item": "kamenridercraft:signal_legend_wizard",
+        "text": "$(l:misc/city/centers#shocker_base)ショッカー秘密基地$(/l)内部にて入手可能。"
+      },
+      {
+        "type": "patchouli:text",
+        "anchor": "signal_legend_gaim",
+        "title": "シグナルレジェンド鎧武",
+        "text": "登場作品:$(li)シグナルレジェンドバイクセット コンプリートBOX (2015年玩具収録)"
+      },
+      {
+        "type": "patchouli:spotlight",
+        "link_recipe": true,
+        "item": "kamenridercraft:signal_legend_gaim",
+        "text": "$(l:misc/city/centers#shocker_base)ショッカー秘密基地$(/l)内部にて入手可能。"
+      }
+    ]
+}

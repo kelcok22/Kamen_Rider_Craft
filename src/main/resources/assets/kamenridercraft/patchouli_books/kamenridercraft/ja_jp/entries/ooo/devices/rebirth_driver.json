@@ -1,0 +1,16 @@
+{
+	"name": "リバースドライバー",
+	"icon": "kamenridercraft:rebirth_driver",
+	"category": "kamenridercraft:ooo/devices",
+	"sortnum": 3,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)S.I.C. HERO SAGA KAMEN RIDER WIZARD EDITION -魔法使いの弟子- (2014年小説刊行)$(br2)$(l:ooo/devices/armor)オーズ装備一式$(/l)と共に装備すると$(l:ooo/riders/rebirth)仮面ライダーリバース$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:ooo/rebirth_driver"
+		}
+	]
+}

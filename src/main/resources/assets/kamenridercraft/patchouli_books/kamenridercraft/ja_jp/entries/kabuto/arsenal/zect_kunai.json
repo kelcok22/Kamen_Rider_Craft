@@ -1,0 +1,16 @@
+{
+	"name": "ZECTクナイガン ガンモード",
+	"icon": "kamenridercraft:zect_kunai",
+	"category": "kamenridercraft:kabuto/arsenal",
+	"sortnum": 10,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)劇場版 仮面ライダーカブト GOD SPEED LOVE (2006年劇場公開)$(br2)$(l:kabuto/riders/dark_kabuto)仮面ライダーダークカブト$(/l)と$(l:kabuto/riders/hercus)仮面ライダーヘラクス$(/l)、$(l:kabuto/riders/ketaros)仮面ライダーケタロス$(/l)の使用する武器として登場しました。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:kabuto/zect_kunai"
+		}
+	]
+}

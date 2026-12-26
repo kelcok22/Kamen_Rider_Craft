@@ -1,0 +1,40 @@
+{
+	"name": "ネオアマゾンズドライバー",
+	"icon": "kamenridercraft:neo_amazons_driver_neo",
+	"category": "kamenridercraft:amazons/devices",
+	"sortnum": 2,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"anchor": "neo_amazons_driver_neo",
+			"text": "登場作品:$(li)仮面ライダーアマゾンズ シーズン2 (2017年配信開始)$(br2)$(l:amazons/devices/armor)アマゾンズ装備一式$(/l)と共に装備すると$(l:amazons/riders/amazon_neo)仮面ライダーアマゾンネオ$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:amazons/neo_amazons_driver_neo"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "neo_amazons_driver_omega",
+			"title": "アマゾンズドライバー(ニューオメガ)",
+			"text": "登場作品:$(li)仮面ライダーアマゾンズ シーズン2 (2017年配信開始)$(br2)$(l:amazons/devices/armor)アマゾンズ装備一式$(/l)と共に装備すると$(l:amazons/riders/amazon_new_omega)仮面ライダーアマゾンニューオメガ$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:amazons/neo_amazons_driver_new_omega"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "neo_amazons_driver_neo_alpha",
+			"title": "アマゾンズドライバー(ネオアルファ)",
+			"text": "登場作品:$(li)仮面ライダーアマゾンズ THE MOVIE 最後ノ審判 (2018年劇場公開)$(br2)$(l:amazons/devices/armor)アマゾンズ装備一式$(/l)と共に装備すると$(l:amazons/riders/amazon_neo_alpha)仮面ライダーアマゾンネオアルファ$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:amazons/neo_amazons_driver_neo_alpha"
+		}
+	]
+}

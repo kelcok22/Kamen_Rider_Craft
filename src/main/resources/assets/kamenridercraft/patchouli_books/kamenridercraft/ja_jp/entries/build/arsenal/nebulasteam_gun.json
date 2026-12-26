@@ -1,0 +1,19 @@
+{
+	"name": "ネビュラスチームガン",
+	"icon": "kamenridercraft:nebulasteam_gun",
+	"category": "kamenridercraft:build/arsenal",
+	"sortnum": 12,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダービルド (2017年TV放送)$(br2)$(l:build/riders/kaiser)カイザー$(/l)と$(l:build/riders/bros)ブロス$(/l)と$(l:build/riders/rogue)仮面ライダーローグ$(/l)の使用する武器として登場しました。$(br2)$(l:build/devices/nebulasteam_gun#nebula_steam_gun_kaiser)ネビュラスチームガン(カイザー)$(/l)の入手に使用されます。$(br2)$(l:build/items/gears#gear_engine)ギアエンジン(白)$(/l)または$(l:build/items/gears#gear_remocon)ギアリモコン(緑)$(/l)をオフハンドに持った状態で使用すると$(l:build/devices/nebulasteam_gun#nebula_steam_gun_hell_bros)ネビュラスチームガン(ブロス)$(/l)を入手できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:nebulasteam_gun",
+			"title": " ",
+          "text": "ドロップするmob:$(li)$(l:build/mobs/engine_bros)エンジンブロス$(/l)$(li)$(l:build/mobs/kaiser)カイザー$(/l)$(li)$(l:build/mobs/kaiser_reverse)カイザーリバース$(/l)$(li)$(l:build/mobs/bikaiser)バイカイザー$(/l)"
+		}
+	]
+}

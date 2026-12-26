@@ -1,0 +1,19 @@
+{
+	"name": "賢者の石の断片",
+	"icon": "kamenridercraft:philosophers_stone_fragment",
+	"category": "kamenridercraft:gotchard/items",
+	"sortnum": 9,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダーガッチャード (2023年TV放送)"
+		},
+      {
+        "type": "patchouli:spotlight",
+        "link_recipe": true,
+        "item": "kamenridercraft:philosophers_stone_fragment",
+        "title": " ",
+        "text": "ドロップするmob:$(li)$(l:gotchard/mobs/gigist)冥黒王ギギストス$(/l)$(li)$(l:gotchard/mobs/germain)冥黒王ジェルマン$(/l)$(li)$(l:gotchard/mobs/gaelijah)冥黒王ガエリヤス$(/l)"
+      }
+    ]
+}

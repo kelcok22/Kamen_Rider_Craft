@@ -1,0 +1,17 @@
+{
+	"name": "バイス",
+	"icon": "kamenridercraft:revice_logo",
+	"category": "kamenridercraft:revice/mobs",
+	"sortnum": 0,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"entity": "kamenridercraft:vice",
+			"text": "登場作品:$(li)仮面ライダーリバイス (2021年TV放送)$(br)体力: 20"
+		},
+		{
+			"type": "patchouli:text",
+			"text": "$(l:revice/riders/revi)仮面ライダーリバイ$(/l)変身時に召喚されます。$(br2)$(l:revice/riders/revi#ptera)プテラゲノム$(/l)、$(l:revice/riders/revi#quetzalcoatlus)ケツァルコアトルスゲノム$(/l)、$(l:revice/riders/revi#jack_revice)ジャックリバイス$(/l)、$(l:revice/riders/revi#thunder_gale)サンダーゲイル$(/l)、$(l:revice/riders/revi#fifty_gale)フィフティーゲイル$(/l)に変身すると消滅します。$(br2)プレイヤーについていき、戦闘をサポートしてくれます。"
+		}
+	]
+}

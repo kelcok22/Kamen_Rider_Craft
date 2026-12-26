@@ -1,0 +1,17 @@
+{
+	"name": "未完成のガシャット",
+	"icon": "kamenridercraft:blank_gashat",
+	"category": "kamenridercraft:ex_aid/items",
+	"sortnum": 1,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダーエグゼイド (2016年TV放送)$(br2)仮面ライダーエグゼイドに関連するほとんどの武器と装備の作成、修理に使われます。$(br2)$(l:misc/blocks/machine_blocks#gamecreator)ゲームクリエイター$(/l)に使用すると様々なライダーガシャットを入手できます。$(br2)$(l:misc/blocks/machine_blocks#ganbarizing_machine)ガンバライジングゲーム機$(/l)に使用すると様々なレジェンドライダーガシャットを入手できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:exaid/blank_gashat",
+			"text": "ドロップするmob:$(li)$(l:ex_aid/mobs/genm_mob)仮面ライダーゲンム$(/l)$(li)$(l:ex_aid/mobs/graphite_bugster_mob)グラファイトバグスター$(/l)$(li)$(l:ex_aid/mobs/rideplayer)ライドプレイヤー$(/l)$(li)$(l:ex_aid/mobs/poppy_red_mob)仮面ライダーポッピー$(/l)$(li)$(l:ex_aid/mobs/para-dx)仮面ライダーパラドクス$(/l)$(li)$(l:ex_aid/mobs/cronus)仮面ライダークロノス$(/l)$(li)$(l:ex_aid/mobs/nebula_bugstervirus_mob)ネビュラバグスター$(/l)"
+		}
+	]
+}

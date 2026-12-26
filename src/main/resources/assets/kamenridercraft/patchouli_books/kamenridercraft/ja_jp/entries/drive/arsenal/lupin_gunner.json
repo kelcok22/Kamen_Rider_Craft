@@ -1,0 +1,16 @@
+{
+	"name": "ルパンガンナー",
+	"icon": "kamenridercraft:lupin_gunner",
+	"category": "kamenridercraft:drive/arsenal",
+	"sortnum": 6,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダー×仮面ライダー ドライブ&鎧武 MOVIE大戦フルスロットル (2014年劇場公開)$(br2)$(l:drive/riders/lupin)仮面ライダールパン$(/l)の使用する武器として登場しました。$(br2)$(l:drive/devices/lupin_belt)ルパンベルト$(/l)の入手に使用されます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:drive/lupin_gunner"
+		}
+	]
+}

@@ -1,0 +1,24 @@
+{
+	"name": "BLACK SUN装備一式",
+	"icon": "kamenridercraft:blacksunhead",
+	"category": "kamenridercraft:black_sun/devices",
+	"sortnum": 0,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "BLACK SUN系ライダーのベルトと共に装備することで、該当するライダーや擬似ライダーに変身することができます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:black_sun/black_sun_head"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:black_sun/black_sun_troso"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:black_sun/black_sun_legs"
+		}
+	]
+}

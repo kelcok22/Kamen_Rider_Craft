@@ -1,0 +1,24 @@
+{
+	"name": "響鬼装備一式",
+	"icon": "kamenridercraft:hibikihead",
+	"category": "kamenridercraft:hibiki/devices",
+	"sortnum": 0,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "響鬼系ライダーのベルトと共に装備することで、該当するライダーや擬似ライダーに変身することができます。$(br2)ドロップするmob:$(li)$(l:hibiki/mobs/kabuki)仮面ライダー歌舞鬼$(/l)"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:hibiki/hibikihead"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:hibiki/hibikitroso"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:hibiki/hibikilegs"
+		}
+	]
+}

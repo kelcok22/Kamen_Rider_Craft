@@ -1,0 +1,7 @@
+{
+	"parent": "kamenridercraft:ryuki/main",
+    "name": "変身ベルト",
+    "description": "仮面ライダー龍騎に関連するライダーと擬似ライダーの変身ベルト及び防具一覧です。また、このカテゴリ内のベルト、防具は$(l:ryuki/items/advent_card)コントラクトカード$(/l)を使い金床で修理することが可能です。",
+    "icon": "kamenridercraft:v_buckle_ryuki",
+    "sortnum": 1
+}

@@ -1,0 +1,7 @@
+{
+	"parent": "kamenridercraft:gorider/main",
+    "name": "ゴライダーカード",
+    "description": "",
+    "icon": "kamenridercraft:akarider_card",
+    "sortnum": 2
+}

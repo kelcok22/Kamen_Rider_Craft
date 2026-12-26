@@ -1,0 +1,50 @@
+{
+	"name": "メガヘクス",
+	"icon": "kamenridercraft:megahex",
+	"category": "kamenridercraft:gaim/riders",
+	"sortnum": 31,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+          "anchor": "megahex",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:megahex\",components:{custom_data:{slot_tex1:\"kamenridercraft:megahex_core\"}},Count:1b},{id:\"kamenridercraft:gaimlegs\",Count:1b},{id:\"kamenridercraft:gaimtroso\",Count:1b},{id:\"kamenridercraft:gaimhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": " ",
+			"text": "$(l:gaim/items/megahex_kiwami)メガヘクスコア$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "メガヘクス",
+			"text": "登場作品:$(li)仮面ライダー×仮面ライダー ドライブ&鎧武 MOVIE大戦フルスロットル (2014年劇場公開)$(br2)$(l:gaim/devices/megahex)メガヘクス$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 II$(li)耐性 III$(li)水中呼吸$(li)採掘速度上昇 II$(li)攻撃力上昇 III"
+		},
+      {
+        "type": "patchouli:entity",
+        "anchor": "kiwami",
+        "entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:megahex\",components:{custom_data:{slot_tex1:\"kamenridercraft:megahex_kiwami\"}},Count:1b},{id:\"kamenridercraft:gaimlegs\",Count:1b},{id:\"kamenridercraft:gaimtroso\",Count:1b},{id:\"kamenridercraft:gaimhead\",Count:1b}]}",
+        "scale": -1,
+        "offset": 0.1,
+        "name": "メガヘクス(極)",
+        "text": "$(l:gaim/items/lockseeds#kiwami_lockseed)極ロックシード$(/l)を所持している状態で$(l:gaim/items/megahex_kiwami)メガヘクスコア$(/l)を使用することで変身可能。"
+      },
+      {
+        "type": "patchouli:text",
+        "title": "メガヘクス",
+        "text": "登場作品:$(li)仮面ライダー×仮面ライダー ドライブ&鎧武 MOVIE大戦フルスロットル (2014年劇場公開)$(br2)$(l:gaim/devices/megahex)メガヘクス$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 IV$(li)耐性 IV$(li)水中呼吸$(li)暗視$(li)再生能力 III$(li)採掘速度上昇 IV$(li)火炎耐性$(li)攻撃力上昇 III"
+      },
+      {
+        "type": "patchouli:entity",
+        "anchor": "zzz",
+        "entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:megahex\",components:{custom_data:{slot_tex1:\"kamenridercraft:megahex_viral_core\"}},Count:1b},{id:\"kamenridercraft:gaimlegs\",Count:1b},{id:\"kamenridercraft:gaimtroso\",Count:1b},{id:\"kamenridercraft:gaimhead\",Count:1b}]}",
+        "scale": -1,
+        "offset": 0.1,
+        "name": "ZZZメガヘクス",
+        "text": "$(l:drive/items/viral_cores#megahex_viral_core)メガヘクスバイラルコア$(/l)を使用することで変身可能。"
+      },
+      {
+        "type": "patchouli:text",
+        "title": "メガヘクス",
+        "text": "登場作品:$(li)仮面ライダー×仮面ライダー ドライブ&鎧武 MOVIE大戦フルスロットル (2014年劇場公開)$(br2)$(l:gaim/devices/megahex)メガヘクス$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 V$(li)耐性 IV$(li)水中呼吸$(li)暗視$(li)再生能力 III$(li)採掘速度上昇 IV$(li)火炎耐性$(li)攻撃力上昇 III$(li)飛行"
+      }
+	]
+}

@@ -1,0 +1,292 @@
+{
+	"name": "ファイナルカメンライドカード",
+	"icon": "kamenridercraft:kuuga_ultimate_card",
+	"category": "kamenridercraft:decade/items",
+	"sortnum": 4,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"anchor": "kuuga_ultimate_card",
+			"text": "登場作品:$(li)仮面ライダーディケイド (2009年TV放送)$(br2)$(l:decade/items/k_touch)ファイナルカメン端末 ケータッチ$(/l)の作成に使用されます。$(br2)$(l:decade/riders/decade#complete)仮面ライダーディケイド コンプリートフォーム$(/l)変身時に使用することで$(l:kuuga/riders/kuuga#ultimate)仮面ライダークウガ アルティメットフォーム$(/l)を召喚できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:decade/kuuga_ultimate_card"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "agito_shining_card",
+			"title": "カメンライド アギト シャイニングフォーム",
+			"text": "登場作品:$(li)仮面ライダーディケイド (2009年TV放送)$(br2)$(l:decade/items/k_touch)ファイナルカメン端末 ケータッチ$(/l)の作成に使用されます。$(br2)$(l:decade/riders/decade#complete)仮面ライダーディケイド コンプリートフォーム$(/l)変身時に使用することで$(l:agito/riders/agito#shining)仮面ライダーアギト シャイニングフォーム$(/l)を召喚できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:decade/agito_shining_card"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "ryuki_survive_card",
+			"title": "カメンライド 龍騎サバイブ",
+			"text": "登場作品:$(li)仮面ライダーディケイド (2009年TV放送)$(br2)$(l:decade/items/k_touch)ファイナルカメン端末 ケータッチ$(/l)の作成に使用されます。$(br2)$(l:decade/riders/decade#complete)仮面ライダーディケイド コンプリートフォーム$(/l)変身時に使用することで$(l:ryuki/riders/ryuki#survive)仮面ライダー龍騎サバイブ$(/l)を召喚できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:decade/ryuki_survive_card"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "faiz_blaster_card",
+			"title": "カメンライド ファイズ ブラスターフォーム",
+			"text": "登場作品:$(li)仮面ライダーディケイド (2009年TV放送)$(br2)$(l:decade/items/k_touch)ファイナルカメン端末 ケータッチ$(/l)の作成に使用されます。$(br2)$(l:decade/riders/decade#complete)仮面ライダーディケイド コンプリートフォーム$(/l)変身時に使用することで$(l:faiz/riders/faiz#blaster)仮面ライダーファイズ ブラスターフォーム$(/l)を召喚できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:decade/faiz_blaster_card"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "blade_king_card",
+			"title": "カメンライド ブレイド キングフォーム",
+			"text": "登場作品:$(li)仮面ライダーディケイド (2009年TV放送)$(br2)$(l:decade/items/k_touch)ファイナルカメン端末 ケータッチ$(/l)の作成に使用されます。$(br2)$(l:decade/riders/decade#complete)仮面ライダーディケイド コンプリートフォーム$(/l)変身時に使用することで$(l:blade/riders/blade#king)仮面ライダーブレイド キングフォーム$(/l)を召喚できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:decade/blade_king_card"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "armed_hibiki_card",
+			"title": "カメンライド 装甲響鬼",
+			"text": "登場作品:$(li)仮面ライダーディケイド (2009年TV放送)$(br2)$(l:decade/items/k_touch)ファイナルカメン端末 ケータッチ$(/l)の作成に使用されます。$(br2)$(l:decade/riders/decade#complete)仮面ライダーディケイド コンプリートフォーム$(/l)変身時に使用することで$(l:hibiki/riders/hibiki#armed)装甲響鬼$(/l)を召喚できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:decade/armed_hibiki_card"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "kabuto_hyper_card",
+			"title": "カメンライド カブト ハイパーフォーム",
+			"text": "登場作品:$(li)仮面ライダーディケイド (2009年TV放送)$(br2)$(l:decade/items/k_touch)ファイナルカメン端末 ケータッチ$(/l)の作成に使用されます。$(br2)$(l:decade/riders/decade#complete)仮面ライダーディケイド コンプリートフォーム$(/l)変身時に使用することで$(l:kabuto/riders/kabuto#hyper)仮面ライダーカブト ハイパーフォーム$(/l)を召喚できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:decade/kabuto_hyper_card"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "den_o_liner_card",
+			"title": "カメンライド 電王 ライナーフォーム",
+			"text": "登場作品:$(li)仮面ライダーディケイド (2009年TV放送)$(br2)$(l:decade/items/k_touch)ファイナルカメン端末 ケータッチ$(/l)の作成に使用されます。$(br2)$(l:decade/riders/decade#complete)仮面ライダーディケイド コンプリートフォーム$(/l)変身時に使用することで$(l:den_o/riders/den_o#liner)仮面ライダー電王 ライナーフォーム$(/l)を召喚できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:decade/den_o_liner_card"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "kiva_emperor_card",
+			"title": "カメンライド キバ エンペラーフォーム",
+			"text": "登場作品:$(li)仮面ライダーディケイド (2009年TV放送)$(br2)$(l:decade/items/k_touch)ファイナルカメン端末 ケータッチ$(/l)の作成に使用されます。$(br2)$(l:decade/riders/decade#complete)仮面ライダーディケイド コンプリートフォーム$(/l)変身時に使用することで$(l:kiva/riders/kiva#emperor)仮面ライダーキバ エンペラーフォーム$(/l)を召喚できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:decade/kiva_emperor_card"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "w_xtreme_card",
+			"title": "カメンライド W サイクロンジョーカーエクストリーム",
+			"text": "登場作品:$(li)DXネオディエンドライバー (2019年玩具収録)$(br2)$(l:decade/riders/decade#complete_21)仮面ライダーディケイド コンプリートフォーム21$(/l)変身時に使用することで$(l:w/riders/double#xtreme)仮面ライダーW サイクロンジョーカーエクストリーム$(/l)を召喚できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:decade/w_xtreme_card"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "ooo_putotyra_card",
+			"title": "カメンライド オーズ プトティラコンボ",
+			"text": "登場作品:$(li)仮面ライダーアウトサイダーズ (2022年公開)$(br2)$(l:decade/riders/decade#complete_21)仮面ライダーディケイド コンプリートフォーム21$(/l)変身時に使用することで$(l:ooo/riders/ooo#putotyra)仮面ライダーオーズ プトティラコンボ$(/l)を召喚できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:decade/ooo_putotyra_card"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "fourze_cosmic_card",
+			"title": "カメンライド フォーゼ コズミックステイツ",
+			"text": "登場作品:$(li)仮面ライダーアウトサイダーズ (2022年公開)$(br2)$(l:decade/riders/decade#complete_21)仮面ライダーディケイド コンプリートフォーム21$(/l)変身時に使用することで$(l:fourze/riders/fourze#cosmicstates)仮面ライダーフォーゼ コズミックステイツ$(/l)を召喚できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:decade/fourze_cosmic_card"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "wizard_infinity_card",
+			"title": "カメンライド ウィザード インフィニティスタイル",
+			"text": "登場作品:$(li)仮面ライダーアウトサイダーズ (2022年公開)$(br2)$(l:decade/riders/decade#complete_21)仮面ライダーディケイド コンプリートフォーム21$(/l)変身時に使用することで$(l:wizard/riders/wizard#infinity)仮面ライダーウィザード インフィニティスタイル$(/l)を召喚できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:decade/wizard_infinity_card"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "gaim_kiwami_card",
+			"title": "カメンライド 鎧武 極アームズ",
+			"text": "登場作品:$(li)DXネオディエンドライバー (2019年玩具収録)$(br2)$(l:decade/riders/decade#complete_21)仮面ライダーディケイド コンプリートフォーム21$(/l)変身時に使用することで$(l:gaim/riders/gaim#kiwami)仮面ライダー鎧武 極アームズ$(/l)を召喚できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:decade/gaim_kiwami_card"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "drive_tridoron_card",
+			"title": "カメンライド ドライブ タイプトライドロン",
+			"text": "登場作品:$(li)DXネオディエンドライバー (2019年玩具収録)$(br2)$(l:decade/riders/decade#complete_21)仮面ライダーディケイド コンプリートフォーム21$(/l)変身時に使用することで$(l:drive/riders/drive#tridoron)仮面ライダードライブ タイプトライドロン$(/l)を召喚できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:decade/drive_tridoron_card"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "ghost_mugen_card",
+			"title": "カメンライド ゴースト ムゲン魂",
+			"text": "登場作品:$(li)DXネオディエンドライバー (2019年玩具収録)$(br2)$(l:decade/riders/decade#complete_21)仮面ライダーディケイド コンプリートフォーム21$(/l)変身時に使用することで$(l:ghost/riders/ghost#mugen)仮面ライダーゴースト ムゲン魂$(/l)を召喚できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:decade/ghost_mugen_card"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "ex_aid_muteki_card",
+			"title": "カメンライド エグゼイド ムテキゲーマー",
+			"text": "登場作品:$(li)仮面ライダーアウトサイダーズ (2022年公開)$(br2)$(l:decade/riders/decade#complete_21)仮面ライダーディケイド コンプリートフォーム21$(/l)変身時に使用することで$(l:ex_aid/riders/ex_aid#muteki)仮面ライダーエグゼイド ムテキゲーマー$(/l)を召喚できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:decade/ex_aid_muteki_card"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "build_genius_card",
+			"title": "カメンライド ビルド ジーニアスフォーム",
+			"text": "登場作品:$(li)DXネオディエンドライバー (2019年玩具収録)$(br2)$(l:decade/riders/decade#complete_21)仮面ライダーディケイド コンプリートフォーム21$(/l)変身時に使用することで$(l:build/riders/build#genius)仮面ライダービルド ジーニアスフォーム$(/l)を召喚できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:decade/build_genius_card"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "grand_zi_o_card",
+			"title": "カメンライド グランドジオウ",
+			"text": "登場作品:$(li)仮面ライダーアウトサイダーズ (2022年公開)$(br2)$(l:decade/riders/decade#complete_21)仮面ライダーディケイド コンプリートフォーム21$(/l)変身時に使用することで$(l:zi_o/riders/zi_o#grandzi_o)仮面ライダーグランドジオウ$(/l)を召喚できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:decade/grand_zi_o_card"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "zero_two_card",
+			"title": "カメンライド ゼロツー",
+			"text": "登場作品:$(li)仮面ライダーアウトサイダーズ (2022年公開)$(br2)$(l:decade/riders/decade#complete_21)仮面ライダーディケイド コンプリートフォーム21$(/l)変身時に使用することで$(l:zero_one/riders/zero_two)仮面ライダーゼロツー$(/l)を召喚できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:decade/zero_two_card"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "xross_saber_card",
+			"title": "カメンライド クロスセイバー",
+			"text": "登場作品:$(li)仮面ライダーアウトサイダーズ (2022年公開)"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:decade/xross_saber_card"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "ultimate_revi_card",
+			"title": "カメンライド アルティメットリバイ",
+			"text": "登場作品:$(li)仮面ライダーアウトサイダーズ (2022年公開)"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:decade/ultimate_revi_card"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "ultimate_vice_card",
+			"title": "カメンライド アルティメットバイス",
+			"text": "登場作品:$(li)仮面ライダーアウトサイダーズ (2022年公開)"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:decade/ultimate_vice_card"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "geats_ix_card",
+			"title": "カメンライド ギーツIX",
+			"text": "登場作品:$(li)仮面ライダーアウトサイダーズ (2022年公開)"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:decade/geats_ix_card"
+		},
+      {
+        "type": "patchouli:text",
+        "anchor": "kuuga_rising_ultimate_card",
+        "title": "カメンライド クウガ ライジングアルティメットフォーム",
+        "text": "登場作品:$(li)仮面ライダー×仮面ライダー W&ディケイド MOVIE大戦2010 (2009年劇場公開)$(br2)$(l:decade/riders/decade#complete)仮面ライダーディケイド コンプリートフォーム$(/l)変身時に使用することで$(l:kuuga/riders/kuuga#rising_ultimate)仮面ライダークウガ ライジングアルティメットフォーム$(/l)を召喚できます。"
+      },
+      {
+        "type": "patchouli:crafting",
+        "title": " ",
+        "recipe": "kamenridercraft:decade/kuuga_rising_ultimate_card"
+      },
+      {
+        "type": "patchouli:text",
+        "anchor": "den_o_chou_climax_card",
+        "title": "カメンライド 電王 超クライマックスフォーム",
+        "text": "登場作品:$(li)仮面ライダー×仮面ライダー W&ディケイド MOVIE大戦2010 (2009年劇場公開)$(br2)$(l:decade/riders/decade#complete)仮面ライダーディケイド コンプリートフォーム$(/l)変身時に使用することで$(l:den_o/riders/den_o#super_climax)仮面ライダー電王 超クライマックスフォーム$(/l)を召喚できます。"
+      },
+      {
+        "type": "patchouli:crafting",
+        "title": " ",
+        "recipe": "kamenridercraft:decade/den_o_chou_climax_card"
+      }
+	]
+}

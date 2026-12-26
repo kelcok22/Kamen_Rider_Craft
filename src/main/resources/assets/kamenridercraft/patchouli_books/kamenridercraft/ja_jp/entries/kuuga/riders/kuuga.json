@@ -1,0 +1,316 @@
+{
+	"name": "仮面ライダークウガ",
+	"icon": "kamenridercraft:kuuga_mighty",
+	"category": "kamenridercraft:kuuga/riders",
+	"sortnum": 0,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"anchor": "growing",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:arcle\",components:{custom_data:{slot_tex1:\"kamenridercraft:kuuga_growing\"}},Count:1b},{id:\"kamenridercraft:kuugalegs\",Count:1b},{id:\"kamenridercraft:kuugatroso\",Count:1b},{id:\"kamenridercraft:kuugahead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "グローイングフォーム",
+			"text": "$(l:kuuga/items/kuuga_growing)クウガグローイングアマダム$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダークウガ",
+			"text": "登場作品:$(li)仮面ライダークウガ (2000年TV放送)$(br2)$(l:kuuga/devices/arcle)アークル$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)弱体化 III"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "mighty",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:arcle\",components:{custom_data:{slot_tex1:\"kamenridercraft:kuuga_mighty\"}},Count:1b},{id:\"kamenridercraft:kuugalegs\",Count:1b},{id:\"kamenridercraft:kuugatroso\",Count:1b},{id:\"kamenridercraft:kuugahead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "マイティーフォーム",
+			"text": "$(l:kuuga/items/amadam_stones#kuuga_mighty)クウガマイティーアマダム$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダークウガ",
+			"text": "登場作品:$(li)仮面ライダークウガ (2000年TV放送)$(br2)$(l:kuuga/devices/arcle)アークル$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)パンチ III$(li)攻撃力上昇 VI (素手状態のみ)"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "dragon",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:arcle\",components:{custom_data:{slot_tex1:\"kamenridercraft:kuuga_dragon\"}},Count:1b},{id:\"kamenridercraft:kuugalegs\",Count:1b},{id:\"kamenridercraft:kuugatroso\",Count:1b},{id:\"kamenridercraft:kuugahead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ドラゴンフォーム",
+			"text": "$(l:kuuga/items/amadam_stones#kuuga_dragon)クウガドラゴンアマダム$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダークウガ",
+			"text": "登場作品:$(li)仮面ライダークウガ (2000年TV放送)$(br2)$(l:kuuga/devices/arcle)アークル$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇$(li)跳躍力上昇 III$(li)採掘速度上昇"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "pegasus",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:arcle\",components:{custom_data:{slot_tex1:\"kamenridercraft:kuuga_pegasus\"}},Count:1b},{id:\"kamenridercraft:kuugalegs\",Count:1b},{id:\"kamenridercraft:kuugatroso\",Count:1b},{id:\"kamenridercraft:kuugahead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ペガサスフォーム",
+			"text": "$(l:kuuga/items/amadam_stones#kuuga_pegasus)クウガペガサスアマダム$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダークウガ",
+			"text": "登場作品:$(li)仮面ライダークウガ (2000年TV放送)$(br2)$(l:kuuga/devices/arcle)アークル$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)暗視$(li)レーダー"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "titan",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:arcle\",components:{custom_data:{slot_tex1:\"kamenridercraft:kuuga_titan\"}},Count:1b},{id:\"kamenridercraft:kuugalegs\",Count:1b},{id:\"kamenridercraft:kuugatroso\",Count:1b},{id:\"kamenridercraft:kuugahead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "タイタンフォーム",
+			"text": "$(l:kuuga/items/amadam_stones#kuuga_titan)クウガタイタンアマダム$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダークウガ",
+			"text": "登場作品:$(li)仮面ライダークウガ (2000年TV放送)$(br2)$(l:kuuga/devices/arcle)アークル$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度低下$(li)耐性$(li)攻撃力上昇"
+		},	
+		{		
+                        "type": "patchouli:entity",
+			"anchor": "rising_mighty",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:arcle\",components:{custom_data:{slot_tex1:\"kamenridercraft:kuuga_rising_mighty\"}},Count:1b},{id:\"kamenridercraft:kuugalegs\",Count:1b},{id:\"kamenridercraft:kuugatroso\",Count:1b},{id:\"kamenridercraft:kuugahead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ライジングマイティーフォーム",
+			"text": "$(l:kuuga/items/amadam_stones#kuuga_rising_mighty)クウガライジングマイティーアマダム$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダークウガ",
+			"text": "登場作品:$(li)仮面ライダークウガ (2000年TV放送)$(br2)$(l:kuuga/devices/arcle)アークル$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)パンチ IV$(li)移動速度上昇$(li)耐性$(li)攻撃力上昇 VII (素手状態のみ)"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "rising_dragon",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:arcle\",components:{custom_data:{slot_tex1:\"kamenridercraft:kuuga_rising_dragon\"}},Count:1b},{id:\"kamenridercraft:kuugalegs\",Count:1b},{id:\"kamenridercraft:kuugatroso\",Count:1b},{id:\"kamenridercraft:kuugahead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ライジングドラゴンフォーム",
+			"text": "$(l:kuuga/items/amadam_stones#kuuga_rising_dragon)クウガライジングドラゴンアマダム$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダークウガ",
+			"text": "登場作品:$(li)仮面ライダークウガ (2000年TV放送)$(br2)$(l:kuuga/devices/arcle)アークル$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 II$(li)跳躍力上昇 V$(li)採掘速度上昇 III$(li)攻撃力上昇"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "rising_pegasus",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:arcle\",components:{custom_data:{slot_tex1:\"kamenridercraft:kuuga_rising_pegasus\"}},Count:1b},{id:\"kamenridercraft:kuugalegs\",Count:1b},{id:\"kamenridercraft:kuugatroso\",Count:1b},{id:\"kamenridercraft:kuugahead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ライジングペガサスフォーム",
+			"text":"$(l:kuuga/items/amadam_stones#kuuga_rising_pegasus)クウガライジングペガサスアマダム$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダークウガ",
+			"text": "登場作品:$(li)仮面ライダークウガ (2000年TV放送)$(br2)$(l:kuuga/devices/arcle)アークル$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 II$(li)暗視$(li)レーダー$(li)攻撃力上昇"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "rising_titan",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:arcle\",components:{custom_data:{slot_tex1:\"kamenridercraft:kuuga_rising_titan\"}},Count:1b},{id:\"kamenridercraft:kuugalegs\",Count:1b},{id:\"kamenridercraft:kuugatroso\",Count:1b},{id:\"kamenridercraft:kuugahead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ライジングタイタンフォーム",
+			"text": "$(l:kuuga/items/amadam_stones#kuuga_rising_titan)クウガライジングタイタンアマダム$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダークウガ",
+			"text": "登場作品:$(li)仮面ライダークウガ (2000年TV放送)$(br2)$(l:kuuga/devices/arcle)アークル$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度低下$(li)耐性 III$(li)攻撃力上昇 III"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "amazing_mighty",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:arcle\",components:{custom_data:{slot_tex1:\"kamenridercraft:kuuga_amazing_mighty\"}},Count:1b},{id:\"kamenridercraft:kuugalegs\",Count:1b},{id:\"kamenridercraft:kuugatroso\",Count:1b},{id:\"kamenridercraft:kuugahead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "アメイジングマイティーフォーム",
+			"text": "$(l:kuuga/items/amadam_stones#kuuga_amazing_mighty)クウガアメイジングマイティーアマダム$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダークウガ",
+			"text": "登場作品:$(li)仮面ライダークウガ (2000年TV放送)$(br2)$(l:kuuga/devices/arcle)アークル$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)パンチ V$(li)移動速度上昇 III$(li)耐性 III$(li)跳躍力上昇 II$(li)攻撃力上昇 VIII (素手状態のみ)$(li)攻撃力上昇 III (武器装備時)"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "ultimate",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:arcle\",components:{custom_data:{slot_tex1:\"kamenridercraft:kuuga_ultimate\"}},Count:1b},{id:\"kamenridercraft:kuugalegs\",Count:1b},{id:\"kamenridercraft:kuugatroso\",Count:1b},{id:\"kamenridercraft:kuugahead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "アルティメットフォーム",
+			"text": "$(l:kuuga/items/amadam_stones#kuuga_ultimate)クウガアルティメットアマダム$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダークウガ",
+			"text": "登場作品:$(li)仮面ライダークウガ (2000年TV放送)$(br2)$(l:kuuga/devices/arcle)アークル$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)パンチ VI$(li)移動速度上昇 IV$(li)耐性 IV$(li)跳躍力上昇 IV$(li)攻撃力上昇 IX (素手状態のみ)$(li)攻撃力上昇 V (武器装備時)$(li)ファイアボディー VI"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "ultimate_dark_eye",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:arcle\",components:{custom_data:{slot_tex1:\"kamenridercraft:kuuga_ultimate_black_eyes\"}},Count:1b},{id:\"kamenridercraft:kuugalegs\",Count:1b},{id:\"kamenridercraft:kuugatroso\",Count:1b},{id:\"kamenridercraft:kuugahead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "アルティメットフォーム (ダークアイズVer.)",
+			"text": "$(l:kuuga/items/amadam_stones#kuuga_ultimate_black_eyes)クウガアルティメットアマダム(ダークアイズVer.)$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダークウガ",
+			"text": "登場作品:$(li)仮面ライダークウガ (2000TV年TV放送)$(br2)$(l:kuuga/devices/arcle)アークル$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)パンチ VI$(li)移動速度上昇 IV$(li)耐性 IV$(li)跳躍力上昇 IV$(li)攻撃力上昇 IX (素手状態のみ)$(li)攻撃力上昇 V (武器装備時)$(li)ファイアボディー VI"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "rising_ultimate",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:arcle\",components:{custom_data:{slot_tex1:\"kamenridercraft:kuuga_rising_ultimate\"}},Count:1b},{id:\"kamenridercraft:kuugalegs\",Count:1b},{id:\"kamenridercraft:kuugatroso\",Count:1b},{id:\"kamenridercraft:kuugahead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ライジングアルティメットフォーム",
+			"text": "$(l:kuuga/items/amadam_stones#kuuga_rising_ultimate)クウガライジングアルティメットアマダム$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダークウガ",
+			"text": "登場作品:$(li)劇場版仮面ライダーディケイド オールライダー対大ショッカー (2009年劇場公開)$(li)仮面ライダーウィザード (2012年TV放送)$(br2)$(l:kuuga/devices/arcle)アークル$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)パンチ VI$(li)移動速度上昇 V$(li)耐性 IV$(li)暗視$(li)跳躍力上昇 V$(li)攻撃力上昇 IX (素手状態のみ)$(li)攻撃力上昇 VI (武器装備時)$(li)ファイアボディー VI"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "rising_ultimate_dark_eye",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:arcle\",components:{custom_data:{slot_tex1:\"kamenridercraft:kuuga_rising_ultimate_black_eyes\"}},Count:1b},{id:\"kamenridercraft:kuugalegs\",Count:1b},{id:\"kamenridercraft:kuugatroso\",Count:1b},{id:\"kamenridercraft:kuugahead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ライジングアルティメットフォーム(ダークアイズVer.)",
+			"text": "$(l:kuuga/items/amadam_stones#kuuga_rising_ultimate_black_eyes)クウガライジングアルティメットアマダム(ダークアイズVer.)$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダークウガ",
+			"text": "登場作品:$(li)仮面ライダーディケイド (2009年TV放送)$(br2)$(l:kuuga/devices/arcle)アークル$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)パンチ VI$(li)移動速度上昇 V$(li)耐性 IV$(li)暗視$(li)跳躍力上昇 V$(li)攻撃力上昇 IX (素手状態のみ)$(li)攻撃力上昇 VI (武器装備時)$(li)ファイアボディー VI"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "super_rising_ultimate",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:arcle\",components:{custom_data:{slot_tex1:\"kamenridercraft:kuuga_super_rising_ultimate\"}},Count:1b},{id:\"kamenridercraft:kuugalegs\",Count:1b},{id:\"kamenridercraft:kuugatroso\",Count:1b},{id:\"kamenridercraft:kuugahead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "スーパーライジングアルティメットフォーム",
+			"text": "$(l:kuuga/items/amadam_stones#kuuga_super_rising_ultimate)クウガスーパーライジングアルティメットアマダム$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダークウガ",
+			"text": "登場作品:$(li)MASKED RIDER DECADE EDITION -オーズの世界- (2015年小説刊行)$(br2)$(l:kuuga/devices/arcle)アークル$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)パンチ VII$(li)移動速度上昇 VI$(li)耐性 IV$(li)暗視$(li)跳躍力上昇 VII$(li)攻撃力上昇 X (素手状態のみ)$(li)攻撃力上昇 VIII (武器装備時)$(li)ファイアボディー VI"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "growing_onodera",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:arcle\",components:{custom_data:{slot_tex1:\"kamenridercraft:kuuga_growing_ar\"}},Count:1b},{id:\"kamenridercraft:kuugalegs\",Count:1b},{id:\"kamenridercraft:kuugatroso\",Count:1b},{id:\"kamenridercraft:kuugahead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "グローイングフォーム (小野寺)",
+			"text": "$(l:decade/items/formride_cards#kuuga_growing_card)フォームライド クウガ グローイングフォーム$(/l) カードを使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダークウガ",
+			"text": "登場作品:$(li)仮面ライダーディケイド (2009年TV放送)$(br2)$(l:kuuga/devices/arcle)アークル$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)弱体化 III"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "jinrai_no_warrior",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:arcle\",components:{custom_data:{slot_tex1:\"kamenridercraft:jinrai_no_senshi\"}},Count:1b},{id:\"kamenridercraft:kuugalegs\",Count:1b},{id:\"kamenridercraft:kuugatroso\",Count:1b},{id:\"kamenridercraft:kuugahead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "迅雷のウォリアー",
+			"text": "$(l:misc/items/ride_monster_cards#jinrai_no_senshi)迅雷のサバイブカード$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダークウガ",
+			"text": "登場作品:$(li)駈斗戦士 仮面ライダーズ (2009年漫画連載、玩具収録)$(br2)$(l:kuuga/devices/arcle)アークル$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)飛行$(li)パンチ IV$(li)移動速度上昇 IV$(li)耐性$(li)採掘速度上昇 IV$(li)攻撃力上昇 VII (素手状態のみ)$(li)攻撃力上昇 III (武器装備時)"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "amazing_mighty_artist_color",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:arcle\",components:{custom_data:{slot_tex1:\"kamenridercraft:kuuga_amazing_mighty_artist\"}},Count:1b},{id:\"kamenridercraft:kuugalegs\",Count:1b},{id:\"kamenridercraft:kuugatroso\",Count:1b},{id:\"kamenridercraft:kuugahead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "アメイジングマイティーフォーム (S.I.Cアーティストシリーズ)",
+			"text": "$(l:kuuga/riders/kuuga#amazing_mighty)クウガアメイジングマイティーアマダム$(/l)を使用し変身後に$(l:misc/items/kuuga_amazing_mighty_artist)S.I.C.ヒーローサーガ$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダークウガ",
+			"text": "登場作品:$(li)S.I.C.シリーズ 匠魂VOL.5 (2005年玩具収録)$(br2)$(l:kuuga/devices/arcle)アークル$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)パンチ V$(li)移動速度上昇 III$(li)耐性 III$(li)跳躍力上昇 II$(li)攻撃力上昇 VIII (素手状態のみ)$(li)攻撃力上昇 III (武器装備時)"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "super_mode",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:arcle\",components:{custom_data:{slot_tex1:\"kamenridercraft:grandgouram\"}},Count:1b},{id:\"kamenridercraft:kuugalegs\",Count:1b},{id:\"kamenridercraft:kuugatroso\",Count:1b},{id:\"kamenridercraft:kuugahead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "スーパーモード",
+			"text": "$(l:misc/items/ride_monster_cards#grandgouram)グランゴウラムライドモンスターカード$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダークウガ",
+			"text": "登場作品:$(li)駈斗戦士 仮面ライダーズ (2009年漫画連載、玩具収録)$(br2)$(l:kuuga/devices/arcle)アークル$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)パンチ IX$(li)移動速度上昇 III$(li)耐性 III$(li)跳躍力上昇 II$(li)攻撃力上昇 XII (素手状態のみ)$(li)攻撃力上昇 III (武器装備時)"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "kuuga_ball",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:arcle\",components:{custom_data:{slot_tex1:\"kamenridercraft:kuuga_ball\"}},Count:1b},{id:\"kamenridercraft:kuugalegs\",Count:1b},{id:\"kamenridercraft:kuugatroso\",Count:1b},{id:\"kamenridercraft:kuugahead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "クウガボール",
+			"text": "$(l:decade/items/final_formride_cards#kuuga_ball)ファイナルフォームライド クウガボール$(/l)カードを使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダークウガ",
+			"text": "登場作品:$(li)仮面ライダーバトル ガンバライド (2008年アーケード初登場)$(br2)$(l:kuuga/devices/arcle)アークル$(/l)を使用することで変身可能。$(br2)ステータス効果:$(li)パンチ III$(li)攻撃力上昇 VI (素手状態のみ)"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "black_rising_mighty",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:arcle\",components:{custom_data:{slot_tex1:\"kamenridercraft:kuuga_black_rising_mighty\"}},Count:1b},{id:\"kamenridercraft:kuugalegs\",Count:1b},{id:\"kamenridercraft:kuugatroso\",Count:1b},{id:\"kamenridercraft:kuugahead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ライジングマイティーフォームブラックバージョン",
+			"text": "$(l:kuuga/items/amadam_stones#kuuga_black_rising_mighty)クウガブラックライジングマイティーブラックバージョンアマダム$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダークウガ",
+			"text": "登場作品:$(li)てれびくん (2001年1月号掲載)$(br2)$(l:kuuga/devices/arcle)アークル$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)パンチ IV$(li)移動速度上昇$(li)耐性$(li)攻撃力上昇 VII (素手状態のみ)"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "touma",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:arcle\",components:{custom_data:{slot_tex1:\"kamenridercraft:kuuga_touma\"}},Count:1b},{id:\"kamenridercraft:kuugalegs\",Count:1b},{id:\"kamenridercraft:kuugatroso\",Count:1b},{id:\"kamenridercraft:kuugahead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "マイティーフォーム (-TOUMA- Ver.)",
+			"text": "$(l:kuuga/items/amadam_stones#kuuga_touma)クウガマイティーアマダム(-TOUMA-)$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダークウガ",
+			"text": "登場作品:$(li)HEROES VINYL ART 仮面ライダークウガ-TOUMA- (2025年玩具収録)$(br2)$(l:kuuga/devices/arcle)アークル$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)パンチ III$(li)攻撃力上昇 VI (素手状態のみ)"
+		}
+	]
+}

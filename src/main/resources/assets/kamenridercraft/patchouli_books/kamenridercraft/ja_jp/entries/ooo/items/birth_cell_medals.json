@@ -1,0 +1,97 @@
+{
+	"name": "バースセルメダル",
+	"icon": "kamenridercraft:birth_core_eyes",
+	"category": "kamenridercraft:ooo/items",
+	"sortnum": 7,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"anchor": "birth_core_eyes",
+			"text": "登場作品:$(li)仮面ライダーオーズ (2010年TV放送)$(br2)$(l:ooo/devices/birth_driver#birth_driver)バースドライバー$(/l)装備時に使用すると$(l:ooo/riders/birth#powered)パワード$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:birth_core_eyes",
+			"text": "$(l:misc/blocks/machine_blocks#cell_medal_programer)セルメダルプログラマー$(/l)に$(l:ooo/items/cellmedal)セルメダル$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "birth_core_breast_cannon",
+			"title": "セルメダル(ブレストキャノン)",
+			"text": "登場作品:$(li)仮面ライダーオーズ (2010年TV放送)$(br2)$(l:ooo/devices/birth_driver#birth_driver)バースドライバー$(/l)装備時に使用すると$(l:ooo/riders/birth#breast_cannon)ブレストキャノン$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:birth_core_breast_cannon",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#cell_medal_programer)セルメダルプログラマー$(/l)に$(l:ooo/items/cellmedal)セルメダル$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "birth_core_crane_arm",
+			"title": "セルメダル(クレーンアーム)",
+			"text": "登場作品:$(li)仮面ライダーオーズ (2010年TV放送)$(br2)$(l:ooo/devices/birth_driver#birth_driver)バースドライバー$(/l)装備時に使用すると$(l:ooo/riders/birth#crane_arm)クレーンアーム$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:birth_core_crane_arm",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#cell_medal_programer)セルメダルプログラマー$(/l)に$(l:ooo/items/cellmedal)セルメダル$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "birth_core_shovel_arm",
+			"title": "セルメダル(ショベルアーム)",
+			"text": "登場作品:$(li)仮面ライダーオーズ (2010年TV放送)$(br2)$(l:ooo/devices/birth_driver#birth_driver)バースドライバー$(/l)装備時に使用すると$(l:ooo/riders/birth#shovel_arm)ショベルアーム$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:birth_core_shovel_arm",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#cell_medal_programer)セルメダルプログラマー$(/l)に$(l:ooo/items/cellmedal)セルメダル$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "birth_core_catepillar_leg",
+			"title": "セルメダル(キャタピラレッグ)",
+			"text": "登場作品:$(li)仮面ライダーオーズ (2010年TV放送)$(br2)$(l:ooo/devices/birth_driver#birth_driver)バースドライバー$(/l)装備時に使用すると$(l:ooo/riders/birth#caterpillar_leg)キャタピラレッグ$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:birth_core_catepillar_leg",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#cell_medal_programer)セルメダルプログラマー$(/l)に$(l:ooo/items/cellmedal)セルメダル$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "birth_core_drill_arm",
+			"title": "セルメダル(ドリルアーム)",
+			"text": "登場作品:$(li)仮面ライダーオーズ (2010年TV放送)$(br2)$(l:ooo/devices/birth_driver#birth_driver)バースドライバー$(/l)装備時に使用すると$(l:ooo/riders/birth#drill_arm)ドリルアーム$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:birth_core_drill_arm",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#cell_medal_programer)セルメダルプログラマー$(/l)に$(l:ooo/items/cellmedal)セルメダル$(/l)を使用することで入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "birth_core_cutter_wing",
+			"title": "セルメダル(カッターウィング)",
+			"text": "登場作品:$(li)仮面ライダーオーズ (2010年TV放送)$(br2)$(l:ooo/devices/birth_driver#birth_driver)バースドライバー$(/l)装備時に使用すると$(l:ooo/riders/birth#cutter_wing)カッターウィング$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:birth_core_cutter_wing",
+			"title": " ",
+			"text": "$(l:misc/blocks/machine_blocks#cell_medal_programer)セルメダルプログラマー$(/l)に$(l:ooo/items/cellmedal)セルメダル$(/l)を使用することで入手可能。"
+		}
+	]
+}

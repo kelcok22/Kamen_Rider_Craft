@@ -1,0 +1,7 @@
+{
+	"parent": "kamenridercraft:hibiki/main",
+    "name": "ライダー",
+    "description": "仮面ライダー響鬼に関連するプレイヤーが変身可能なライダーと擬似ライダー一覧です。",
+    "icon": "kamenridercraft:hibikihead",
+    "sortnum": 0
+}

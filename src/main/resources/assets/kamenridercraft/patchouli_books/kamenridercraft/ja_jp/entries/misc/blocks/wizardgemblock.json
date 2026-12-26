@@ -1,0 +1,19 @@
+{
+	"name": "魔宝石鉱石",
+	"icon": "kamenridercraft:wizardgemblock",
+	"category": "kamenridercraft:misc/blocks",
+	"sortnum": 20,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "採掘することで$(l:wizard/items/magic_stones#wizardgem)魔宝石$(/l)を入手できます。$(br2)鉄のツルハシかそれ以上のグレードのツルハシで採掘可能。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:wizardgemblock",
+			"title": " ",
+			"text": "ドロップ品:$(li)$(l:wizard/items/magic_stones#wizardgem)オレンジの魔宝石$(/l) (50%)$(li)$(l:wizard/items/magic_stones#wizardgem_red)赤い魔宝石$(/l) (11.9%)$(li)$(l:wizard/items/magic_stones#wizardgem_blue)青い魔宝石$(/l) (11.9%)$(li)$(l:wizard/items/magic_stones#wizardgem_green)緑の魔宝石$(/l) (11.9%)$(li)$(l:wizard/items/magic_stones#wizardgem_yellow)黄の魔宝石$(/l) (11.9%)$(li)$(l:wizard/items/magic_stones#wizardgem_violet)紫の魔宝石$(/l) (2.4%)"
+		}
+	]
+}

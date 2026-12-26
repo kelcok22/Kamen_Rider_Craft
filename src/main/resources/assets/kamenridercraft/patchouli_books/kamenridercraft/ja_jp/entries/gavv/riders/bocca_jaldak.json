@@ -1,0 +1,21 @@
+{
+	"name": "ボッカ・ジャルダック",
+	"icon": "kamenridercraft:bocca_mimic_key",
+	"category": "kamenridercraft:gavv/riders",
+	"sortnum": 7,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:bocca_mimicdeviser\",Count:1b},{id:\"kamenridercraft:gavv_legs\",Count:1b},{id:\"kamenridercraft:gavv_troso\",Count:1b},{id:\"kamenridercraft:gavv_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": " ",
+			"text": ""
+		},
+		{
+			"type": "patchouli:text",
+			"title": "ボッカ・ジャルダック",
+			"text": "登場作品:$(li)仮面ライダーガヴ (2024年TV放送)$(br2)$(l:gavv/devices/mimicdeviser#bocca_mimicdeviser)ミミックデバイザー(ボッカ)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)パンチ II$(li)移動速度上昇 II$(li)耐性 III(li)攻撃力上昇 III"
+		}
+	]
+}

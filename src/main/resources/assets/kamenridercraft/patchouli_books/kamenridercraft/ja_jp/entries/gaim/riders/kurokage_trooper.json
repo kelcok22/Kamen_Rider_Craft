@@ -1,0 +1,21 @@
+{
+	"name": "黒影トルーパー",
+	"icon": "kamenridercraft:sengoku_driver_kurokage_troopers",
+	"category": "kamenridercraft:gaim/riders",
+	"sortnum": 13,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:sengoku_driver_kurokage_troopers\",components:{custom_data:{slot_tex1:\"kamenridercraft:matsubokkuri_lockseed\",slot_tex2:\"kamenridercraft:basic_kurokage_troopers_core\"}},Count:1b},{id:\"kamenridercraft:gaimlegs\",Count:1b},{id:\"kamenridercraft:gaimtroso\",Count:1b},{id:\"kamenridercraft:gaimhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "マツボックリアームズ",
+			"text": "$(l:gaim/items/lockseeds#matsubokkuri_lockseed)マツボックリロックシード$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "黒影トルーパー",
+			"text": "登場作品:$(li)仮面ライダー鎧武 (2013年TV放送)$(br2)$(l:gaim/devices/sengoku_driver#sengoku_driver_kurokage_troopers)戦極ドライバー(黒影トルーパー)$(/l)を装備することで変身可能。$(br2)このフォームはすべての戦極ドライバー使用者が変身できます。$(br2)ステータス効果:$(li)採掘速度上昇$(li)満腹度回復"
+		}
+	]
+}

@@ -1,0 +1,36 @@
+{
+	"name": "スカイライダー",
+	"icon": "kamenridercraft:tornado_core",
+	"category": "kamenridercraft:skyrider/riders",
+	"sortnum": 0,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"anchor": "power_up",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:tornado\",components:{custom_data:{slot_tex1:\"kamenridercraft:tornado_core\"}},Count:1b},{id:\"kamenridercraft:skyriderlegs\",Count:1b},{id:\"kamenridercraft:skyridertroso\",Count:1b},{id:\"kamenridercraft:skyriderhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "強化(スカイライダー)",
+			"text": "$(l:skyrider/items/tornado_cores#tornado_core)トルネードコア$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "スカイライダー",
+			"text": "登場作品:$(li)仮面ライダー(新) (1979年TV放送)$(br2)$(l:skyrider/devices/tornado#tornado)トルネード$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)飛行 V$(li)移動速度上昇 II$(li)跳躍力上昇 VI$(li)攻撃力上昇 II"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "original",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:tornado\",components:{custom_data:{slot_tex1:\"kamenridercraft:original_tornado_core\"}},Count:1b},{id:\"kamenridercraft:skyriderlegs\",Count:1b},{id:\"kamenridercraft:skyridertroso\",Count:1b},{id:\"kamenridercraft:skyriderhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "初期(スカイライダー)",
+			"text": "$(l:skyrider/items/tornado_cores#original_tornado_core)トルネードコア(初期)$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "スカイライダー",
+			"text": "登場作品:$(li)仮面ライダー(新) (1979年TV放送)$(br2)$(l:skyrider/devices/tornado#tornado)トルネード$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)飛行 V$(li)移動速度上昇 II$(li)跳躍力上昇 VI$(li)攻撃力上昇 II"
+		}
+	]
+}

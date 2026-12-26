@@ -1,0 +1,383 @@
+{
+	"name": "マシンブロック",
+	"icon": "kamenridercraft:amazon_cell_extractor",
+	"category": "kamenridercraft:misc/blocks",
+	"sortnum": 0,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "マシンブロックに対応する素材を右クリックで使用すると、様々なライダーアイテムを入手できます。これらのブロックは、変身アイテムやフォームの作成に必要な一部のアイテムを入手するうえで重要な役割を果たします。"
+		},
+      {
+        "type": "patchouli:image",
+        "border": true,
+        "images": [
+          "kamenridercraft:patchouli_books/kamenridercraft/images/machine_blocks.png"
+        ],
+        "title": " "
+      },
+      {
+        "type": "patchouli:text",
+        "anchor": "gashapon_machine",
+        "title": "ガシャポンマシン",
+        "text": "エメラルドを使用すると$(l:misc/items/gashapon_capsules)ガシャポンカプセル$(/l)を入手できます。"
+      },
+      {
+        "type": "patchouli:crafting",
+        "title": " ",
+        "recipe": "kamenridercraft:misc/blocks/gashapon_machine",
+        "text": "Cityの$(l:misc/city/suburban_area)郊外エリア$(/l)や$(l:misc/city/urban_area)都会エリア$(/l)の様々な場所で入手可能。$(br2)$(l:misc/villagers#wandering_trader)行商人$(/l)との取引で入手可能。"
+      },
+		{
+			"type": "patchouli:text",
+			"anchor": "amazon_cell_extractor",
+			"title": "アマゾン細胞抽出機",
+			"text": "$(l:misc/items/empty_vial)空の瓶$(/l)を使用すると$(l:amazons/items/amazon_cell_vial)アマゾン細胞瓶$(/l)を入手できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:amazons/amazon_cell_extractor"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "amazon_cell_mutator",
+			"title": "アマゾン細胞変異機",
+			"text": "$(l:amazons/items/amazon_cell_vial)アマゾン細胞瓶$(/l)を使用すると様々な種類のアマゾン細胞瓶を入手できます。$(br2)ドロップ品:$(li)$(l:amazons/items/amazon_cell_vials#omega_amazon_cell_vial)アマゾン細胞瓶(オメガ)$(/l) (38.5%)$(li)$(l:amazons/items/amazon_cell_vials#alpha_amazon_cell_vial)アマゾン細胞瓶(アルファ)$(/l) (38.5%)$(li)$(l:amazons/items/amazon_cell_vials#sigma_amazon_cell_vial)アマゾン細胞瓶(シグマ)$(/l) (15.4%)$(li)$(l:amazons/items/amazon_cell_vials#neo_amazon_cell_vial)アマゾン細胞瓶(ネオ)$(/l) (7.7%)"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:amazons/amazon_cell_mutator"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "kaijin_stone_generator",
+			"title": "怪人ストーン生成器",
+			"text": "$(l:black_sun/items/creation_king_extract_vial)創世王エキス瓶$(/l)を使用すると様々なカイジンストーンを入手できます。$(br2)ドロップ品:$(li)$(l:black_sun/items/kaijin_stone)カイジンストーン$(/l) (54.1%)$(li)$(l:black_sun/items/kingstones#king_stone_sun)サンキングストーン$(/l) (27%)$(li)$(l:black_sun/items/kingstones#glowing_king_stone_sun)明るいサンキングストーン$(/l) (2.7%)$(li)$(l:black_sun/items/kingstones#king_stone_moon)ムーンキングストーン$(/l) (13.5%)$(li)$(l:black_sun/items/kingstones#glowing_king_stone_moon)明るいムーンキングストーン$(/l) (2.7%)"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:black_sun/kaijin_stone_generator"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "g_chip_programer",
+			"title": "Gチッププログラマー",
+			"text": "$(l:agito/items/g3core)ブランクGシステムチップ$(/l)を使用すると様々なG-チップを入手できます。$(br2)ドロップ品:$(li)$(l:agito/items/g_system_chips#g3)G3チップ$(/l) (50%)$(li)$(l:agito/items/g_system_chips#g3x)G3-Xチップ$(/l) (15%)$(li)$(l:agito/items/g_system_chips#g3mild)G3マイルドチップ$(/l) (10%)$(li)$(l:agito/items/g_system_chips#g4)G4チップ$(/l) (5%)$(li)$(l:agito/items/g_system_chips#g1)G1チップ$(/l) (5%)$(li)$(l:agito/items/g_system_chips#v1)V1チップ$(/l) (10%)$(li)$(l:agito/items/g_system_chips#g6)G6チップ$(/l) (5%)"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:agito/g_chip_programer"
+		},
+      {
+        "type": "patchouli:text",
+        "anchor": "ixa_machine_block",
+        "title": "フエッスルレプリケーター",
+        "text": "$(l:kiva/items/fuestle)フエッスル$(/l)を$(l:kiva/items/fuestlefake)フェイクフエッスル$(/l)に、そしてイクサの使用する様々な$(l:kiva/items/fuestles#fakegarulufuestle)フェイクフエッスル$(/l)に変化させます。"
+      },
+      {
+        "type": "patchouli:crafting",
+        "title": " ",
+        "recipe": "kamenridercraft:kiva/ixa_machine_block"
+      },
+		{
+			"type": "patchouli:text",
+			"anchor": "gaia_memory_refiner",
+			"title": "ガイアメモリ精製器",
+			"text": "$(l:w/items/unrefined_memory_s)未精製メモリ(銀)$(/l)や$(l:w/items/unrefined_memory_g)未精製メモリ(金)$(/l)などを使用することで様々なガイアメモリを入手できます。$(br2)$(l:w/items/unrefined_memory_s)未精製メモリ(銀)$(/l)を使用した際のドロップ品:$(li)$(l:w/items/gaia_memories#cyclone_memory)サイクロンメモリ$(/l) (31.7%)$(li)$(l:w/items/gaia_memories#heat_memory)ヒートメモリ$(/l) (15.9%)$(li)$(l:w/items/gaia_memories#luna_memory)ルナメモリ$(/l) (15.9%)$(li)$(l:w/items/gaia_memories#skull_memory)スカルメモリ$(/l) (7.9%)$(li)$(l:w/items/gaia_memories#eternal_memory)エターナルメモリ$(/l) (7.9%)$(li)$(l:w/items/gaia_memories#prism_memory)プリズムメモリ$(/l) (7.9%)$(li)$(l:w/items/gaia_memories#engine_memory)エンジンメモリ$(/l) (7.9%)$(li)$(l:w/items/gaia_memories#bomb_memory)ボムメモリ$(/l) (1.6%)$(li)$(l:w/items/gaia_memories#fang_memory_un)未完成のファングメモリ$(/l) (7.9%)$(li)$(l:w/items/gaia_memories#xtreme_memory_s)エクストリームメモリ(銀)$(/l) (1.6%)"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:w/gaia_memory_refiner",
+			"text": "$(l:w/items/unrefined_memory_g)未精製メモリ(金)$(/l)を使用した際のドロップ品:$(li)$(l:w/items/gaia_memories#joker_memory)ジョーカーメモリ$(/l) (41.7%)$(li)$(l:w/items/gaia_memories#metal_memory)メタルメモリ$(/l) (20.8%)$(li)$(l:w/items/gaia_memories#trigger_memory)トリガーメモリ$(/l) (20.8%)$(li)$(l:w/items/gaia_memories#accel_memory)アクセルメモリ$(/l) (10.4%)$(li)$(l:w/items/gaia_memories#trial_memory_un)未完成のトライアルメモリ$(/l) (4.2%)$(li)$(l:w/items/gaia_memories#xtreme_memory_g)エクストリームメモリ(金)$(/l) (2.1%)"
+		},
+		{
+			"type": "patchouli:text",
+			"text": "$(l:w/items/unrefined_memory_t2)未精製メモリ(T2)$(/l)を使用した際のドロップ品:$(li)$(l:w/items/gaia_memories#accel_t2_memory)アクセルT2メモリ$(/l) (2.9%)$(li)$(l:w/items/gaia_memories#bird_t2_memory)バードT2メモリ$(/l) (2.9%)$(li)$(l:w/items/gaia_memories#cyclone_t2_memory)サイクロンT2メモリ$(/l) (2.9%)$(li)$(l:w/items/gaia_memories#dummy_t2_memory)ダミーT2メモリ$(/l) (2.9%)$(li)$(l:w/items/gaia_memories#eternal_t2_memory)エターナルT2メモリ$(/l) (14.7%)$(li)$(l:w/items/gaia_memories#fang_t2_memory)ファングT2メモリ$(/l) (2.9%)$(li)$(l:w/items/gaia_memories#gene_t2_memory)ジーンT2メモリ$(/l) (2.9%)$(li)$(l:w/items/gaia_memories#heat_t2_memory)ヒートT2メモリ$(/l) (2.9%)$(li)$(l:w/items/gaia_memories#iceage_t2_memory)アイスエイジT2メモリ$(/l) (2.9%)$(li)$(l:w/items/gaia_memories#joker_t2_memory)ジョーカーT2メモリ$(/l) (14.7%)$(li)$(l:w/items/gaia_memories#key_t2_memory)キーT2メモリ$(/l) (2.9%)$(li)$(l:w/items/gaia_memories#luna_t2_memory)ルナT2メモリ$(/l) (2.9%)$(li)$(l:w/items/gaia_memories#metal_t2_memory)メタルT2メモリ$(/l) (2.9%)"
+		},
+		{
+			"type": "patchouli:text",
+			"text": "$(li)$(l:w/items/gaia_memories#nasca_t2_memory)ナスカT2メモリ$(/l) (2.9%)$(li)$(l:w/items/gaia_memories#ocean_t2_memory)オーシャンT2メモリ$(/l) (2.9%)$(li)$(l:w/items/gaia_memories#puppeteer_t2_memory)パペティアーT2メモリ$(/l) (2.9%)$(li)$(l:w/items/gaia_memories#queen_t2_memory)クイーンT2メモリ$(/l) (2.9%)$(li)$(l:w/items/gaia_memories#rocket_t2_memory)Rocket T2メモリ$(/l) (2.9%)$(li)$(l:w/items/gaia_memories#skull_t2_memory)スカルT2メモリ$(/l) (2.9%)$(li)$(l:w/items/gaia_memories#trigger_t2_memory)トリガーT2メモリ$(/l) (2.9%)$(li)$(l:w/items/gaia_memories#unicorn_t2_memory)ユニコーンT2メモリ$(/l) (2.9%)$(li)$(l:w/items/gaia_memories#violence_t2_memory)バイオレンスT2メモリ$(/l) (2.9%)$(li)$(l:w/items/gaia_memories#weather_t2_memory)ウェザーT2メモリ$(/l) (2.9%)$(li)$(l:w/items/gaia_memories#xtreme_t2_memory)エクストリームT2メモリ$(/l) (2.9%)$(li)$(l:w/items/gaia_memories#yesterday_t2_memory)イェスタディT2メモリ$(/l) (2.9%)$(li)$(l:w/items/gaia_memories#zone_t2_memory)ゾーンT2メモリ$(/l) (2.9%)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "cell_medal_programer",
+			"title": "セルメダルプログラマー",
+			"text": "$(l:ooo/items/cellmedal)セルメダル$(/l)を使用することで様々なセルメダルを入手できます。$(br2)$(l:ooo/items/cellmedal)セルメダル$(/l)を使用した際のドロップ品:$(li)$(l:ooo/items/birth_cell_medals#birth_core_eyes)バースコア(パワード)$(/l) (14.3%)$(li)$(l:ooo/items/birth_cell_medals#birth_core_breast_cannon)セルメダル(ブレストキャノン)$(/l) (14.3%)$(li)$(l:ooo/items/birth_cell_medals#birth_core_crane_arm)セルメダル(クレーンアーム)$(/l) (14.3%)$(li)$(l:ooo/items/birth_cell_medals#birth_core_drill_arm)セルメダル(ドリルアーム)$(/l) (14.3%)$(li)$(l:ooo/items/birth_cell_medals#birth_core_shovel_arm)セルメダル(ショベルアーム)$(/l) (14.3%)$(li)$(l:ooo/items/birth_cell_medals#birth_core_catepillar_leg)セルメダル(キャタピラレッグ)$(/l) (14.3%)"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:ooo/cell_medal_programer",
+			"text": "$(li)$(l:ooo/items/birth_cell_medals#birth_core_cutter_wing)セルメダル(カッターウィング)$(/l) (14.3%)$(br2)氷塊を使用した際のドロップ品:$(li)$(l:ooo/items/core_medals#seiuchi_medal)セイウチメダル$(/l) (33.3%)$(li)$(l:ooo/items/core_medals#shirokuma_medal)シロクマメダル$(/l) (33.3%)$(li)$(l:ooo/items/core_medals#penguin_medal)ペンギンメダル$(/l) (33.3%)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "astroswitch_programmer",
+			"title": "アストロスイッチプログラマー",
+			"text": "$(l:fourze/structures/rabbit_hutch)ラビットハッチ$(/l)または$(l:fourze/structures/m_bus)M-BUS$(/l)内部で入手可能。$(br2)$(l:fourze/items/astroswitch)ブランクスイッチ$(/l)を使用することで様々なアストロスイッチを入手できます。$(br2)ドロップ品:$(li)$(l:fourze/items/astroswitches#rocket_switch)No.1 ロケットスイッチ$(/l) (5.8%)$(li)$(l:fourze/items/astroswitches#launcher_switch)No.2 ランチャースイッチ$(/l) (5.8%)$(li)$(l:fourze/items/astroswitches#drill_switch)No.3 ドリルスイッチ$(/l) (5.8%)$(li)$(l:fourze/items/astroswitches#radar_switch)No.4 レーダースイッチ$(/l) (5.8%)$(li)$(l:fourze/items/astroswitches#magic_hand_switch)No.5 マジックハンドスイッチ$(/l) (4.4%)$(li)$(l:fourze/items/astroswitches#camera_switch)No.6 カメラスイッチ$(/l) (4.4%)$(li)$(l:fourze/items/astroswitches#parachute_switch)No.7 パラシュートスイッチ$(/l) (4.4%)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:astroswitch_programmer",
+			"title": " ",
+			"text": "$(li)$(l:fourze/items/astroswitches#elek_switch)No.10 エレキスイッチ$(/l) (4.4%)$(li)$(l:fourze/items/astroswitches#scissors_switch)No.11 シザーススイッチ$(/l) (2.9%)$(li)$(l:fourze/items/astroswitches#beat_switch)No.12 ビートスイッチ$(/l) (2.9%)$(li)$(l:fourze/items/astroswitches#chain_array_switch)No.13 チェーンアレイスイッチ$(/l) (2.9%)$(li)$(l:fourze/items/astroswitches#smoke_switch)No.14 スモークスイッチ$(/l) (2.9%)$(li)$(l:fourze/items/astroswitches#spike_switch)No.15 スパイクスイッチ$(/l) (2.9%)$(li)$(l:fourze/items/astroswitches#winch_switch)No.16 ウインチスイッチ$(/l) (2.9%)$(li)$(l:fourze/items/astroswitches#flash_switch)No.17 フラッシュスイッチ$(/l) (2.9%)$(li)$(l:fourze/items/astroswitches#shield_switch)No.18 シールドスイッチ$(/l) (2.9%)$(li)$(l:fourze/items/astroswitches#gatling_switch)No.19 ガトリングスイッチ$(/l) (2.9%)$(li)$(l:fourze/items/astroswitches#fire_switch)No.20 ファイヤースイッチ$(/l) (2.9%)"
+		},
+		{
+			"type": "patchouli:text",
+			"text": "$(li)$(l:fourze/items/astroswitches#chainsaw_switch)No.8 チェーンソースイッチ$(/l) (4.4%)$(li)$(l:fourze/items/astroswitches#hopping_switch)No.9 ホッピングスイッチ$(/l) (4.4%)$(li)$(l:fourze/items/astroswitches#stealth_switch)No.21 ステルススイッチ$(/l) (1.5%)$(li)$(l:fourze/items/astroswitches#hammer_switch)No.22 ハンマースイッチ$(/l) (1.5%)$(li)$(l:fourze/items/astroswitches#water_switch)No.23 ウォータースイッチ$(/l) (1.5%)$(li)$(l:fourze/items/astroswitches#medical_switch)No.24 メディカルスイッチ$(/l) (1.5%)$(li)$(l:fourze/items/astroswitches#pen_switch)No.25 ペンスイッチ$(/l) (1.5%)$(li)$(l:fourze/items/astroswitches#wheel_switch)No.26 ホイールスイッチ$(/l) (1.5%)$(li)$(l:fourze/items/astroswitches#screw_switch)No.27 スクリュースイッチ$(/l) (1.5%)$(li)$(l:fourze/items/astroswitches#hand_switch)No.28 ハンドスイッチ$(/l) (1.5%)$(li)$(l:fourze/items/astroswitches#scoop_switch)No.29 スコップスイッチ$(/l) (1.5%)$(li)$(l:fourze/items/astroswitches#magnet_switch_n)No.30 Nマグネットスイッチ$(/l) (1.5%)$(li)$(l:fourze/items/astroswitches#magnet_switch_s)No.31 Sマグネットスイッチ$(/l) (1.5%)$(li)$(l:fourze/items/astroswitches#freeze_switch)No.32 フリーズスイッチ$(/l) (0.6%)$(li)$(l:fourze/items/astroswitches#claw_switch)No.33 クロースイッチ$(/l) (0.6%)$(li)$(l:fourze/items/astroswitches#board_switch)No.34 ボードスイッチ$(/l) (0.6%)"
+		},
+		{
+			"type": "patchouli:text",
+			"text": "$(li)$(l:fourze/items/astroswitches#giantfoot_switch)No.35 ジャイアントフットスイッチ$(/l) (0.6%)$(li)$(l:fourze/items/astroswitches#aero_switch)No.36 エアロスイッチ$(/l) (0.6%)$(li)$(l:fourze/items/astroswitches#gyro_switch)No.37 ジャイロスイッチ$(/l) (0.6%)$(li)$(l:fourze/items/astroswitches#net_switch)No.38 ネットスイッチ$(/l) (0.6%)$(li)$(l:fourze/items/astroswitches#stamper_switch)No.39 スタンパースイッチ$(/l) (0.6%)$(li)$(l:fourze/items/astroswitches#cosmic_switch)No.40  コズミックスイッチ$(/l) (0.3%)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "shift_chassis_assembler",
+			"title": "シフトシャシー組み立て機",
+			"text": "$(l:drive/items/drive_system_car)ドライブシステムカー$(/l)や$(l:drive/items/next_system_bike)NEXTシステムバイク$(/l)を使用することで様々なシフトカーやシグナルバイクを入手できます。$(br2)$(l:drive/items/drive_system_car)ドライブシステムカー$(/l)を使用した際のドロップ品:$(li)$(l:drive/items/shift_cars#speedshift)シフトスピード$(/l) (11.6%)$(li)$(l:drive/items/shift_cars#wildshift)シフトワイルド$(/l) (4.7%)$(li)$(l:drive/items/shift_cars#technicshift)シフトテクニック$(/l) (3.9%)$(li)$(l:drive/items/shift_cars#deadheat_car)未完成状態のシフトデッドヒート$(/l) (2.3%)$(li)$(l:drive/items/shift_cars#tridoronshift_core)未完成のシフトトライドロン$(/l) (3.9%)$(li)$(l:drive/items/shift_cars#maxflare)マックスフレア$(/l) (5.4%)$(li)$(l:drive/items/shift_cars#funkyspike)ファンキースパイク$(/l) (5.4%)$(li)$(l:drive/items/shift_cars#midnightshadow)ミッドナイトシャドウ$(/l) (5.4%)"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:drive/shift_chassis_assembler",
+			"text": "$(li)$(l:drive/items/shift_cars#justice_hunter)ジャスティスハンター$(/l) (4.7%)$(li)$(l:drive/items/shift_cars#dream_vegas)ドリームベガス$(/l) (4.7%)$(li)$(l:drive/items/shift_cars#dimension_cab)ディメンションキャブ$(/l) (4.7%)$(li)$(l:drive/items/shift_cars#massive_monster)マッシブモンスター$(/l) (4.7%)$(li)$(l:drive/items/shift_cars#spin_mixer)スピンミキサー$(/l) (4.7%)$(li)$(l:drive/items/shift_cars#rumble_dump)ランブルダンプ$(/l) (3.9%)$(li)$(l:drive/items/shift_cars#mad_doctor)マッドドクター$(/l) (3.9%)$(li)$(l:drive/items/shift_cars#hooking_wrecker)フッキングレッカー$(/l) (3.9%)"
+		},
+		{
+			"type": "patchouli:text",
+			"text": "$(li)$(l:drive/items/shift_cars#burning_solar)バーニングソーラー$(/l) (3.1%)$(li)$(l:drive/items/shift_cars#colorful_commercial)カラフルコマーシャル$(/l) (3.1%)$(li)$(l:drive/items/shift_cars#fire_braver)ファイヤーブレイバー$(/l) (3.1%)$(li)$(l:drive/items/shift_cars#rolling_gravity)ローリングラビティ$(/l) (3.1%)$(li)$(l:drive/items/shift_cars#deco_traveller)デコトラベラー$(/l) (3.1%)$(li)$(l:drive/items/shift_cars#road_winter)ロードウィンター$(/l) (2.3%)$(li)$(l:drive/items/shift_cars#amazing_circus)アメイジングサーカス$(/l) (2.3%)$(li)$(l:drive/items/shift_cars#mantarn_f01)マンターンF01$(/l) (0.8%)$(li)$(l:drive/items/shift_cars#jacky_f02)ジャッキーF02$(/l) (0.8%)$(li)$(l:drive/items/shift_cars#sparner_f03)スパーナF03$(/l) (0.8%)$(br2)$(l:drive/items/next_system_bike)NEXTシステムバイク$(/l)を使用した際のドロップ品:$(li)$(l:drive/items/signal_bikes#deadheat_bike)シフトデットヒートサイドカー$(/l) (5.7%)$(li)$(l:drive/items/signal_bikes#signal_mach)シグナルマッハ$(/l) (28.6%)$(li)$(l:drive/items/signal_bikes#signal_magarl)シグナルマガーレ$(/l) (14.3%)$(li)$(l:drive/items/signal_bikes#signal_kaksarn)シグナルカクサーン$(/l) (14.3%)"
+		},
+		{
+			"type": "patchouli:text",
+			"text": "$(li)$(l:drive/items/signal_bikes#signal_tomarle)シグナルトマーレ$(/l) (14.3%)$(li)$(l:drive/items/signal_bikes#signal_kikern)シグナルキケーン$(/l) (14.3%)$(li)$(l:drive/items/signal_bikes#signal_chaser)シグナルチェイサー$(/l) (8.6%)$(br2)$(l:drive/items/next_system_car)NEXTシステムカー$(/l)を使用した際のドロップ品:$(li)$(l:drive/items/shift_cars#nextshift)シフトネクスト$(/l) (20%)$(li)$(l:drive/items/shift_cars#specialshift)シフトネクストスペシャル$(/l) (20%)$(li)$(l:drive/items/shift_cars#next_hunter)シフトネクストハンター$(/l) (20%)$(li)$(l:drive/items/shift_cars#next_traveller)シフトネクストトラベラー$(/l) (20%)$(li)$(l:drive/items/shift_cars#next_builder)シフトネクストビルダー$(/l) (20%)"
+		},
+      {
+        "type": "patchouli:text",
+        "anchor": "monolith",
+        "title": "モノリス",
+        "text": "$(l:ghost/items/blank_ghost_eyecon)ブランクゴースト眼魂$(/l)を使用することで様々なゴースト眼魂を入手できます。$(br2)ドロップ品:$(li)$(l:ghost/items/ghost_eyecons#musashi_ghost_eyecon)ムサシゴースト眼魂$(/l) (13.5%)$(li)$(l:ghost/items/ghost_eyecons#edison_ghost_eyecon)エジソンゴースト眼魂$(/l) (13.5%)$(li)$(l:ghost/items/ghost_eyecons#robin_ghost_eyecon)ロビンゴースト眼魂$(/l) (10.8%)$(li)$(l:ghost/items/ghost_eyecons#newton_ghost_eyecon)ニュートンゴースト眼魂$(/l) (10.8%)$(li)$(l:ghost/items/ghost_eyecons#billy_the_kid_ghost_eyecon)ビリー・ザ・キッドゴースト眼魂$(/l) (8.1%)$(li)$(l:ghost/items/ghost_eyecons#beethoven_ghost_eyecon)ベートーヴェンゴースト眼魂$(/l) (8.1%)$(li)$(l:ghost/items/ghost_eyecons#benkei_ghost_eyecon)ベンケイゴースト眼魂$(/l) (8.1%)$(li)$(l:ghost/items/ghost_eyecons#goemon_ghost_eyecon)ゴエモンゴースト眼魂$(/l) (5.4%)"
+      },
+      {
+        "type": "patchouli:crafting",
+        "title": " ",
+        "recipe": "kamenridercraft:ghost/monolith",
+        "text": "$(li)$(l:ghost/items/ghost_eyecons#ryoma_ghost_eyecon)リョウマゴースト眼魂$(/l) (5.4%)$(li)$(l:ghost/items/ghost_eyecons#himiko_ghost_eyecon)ヒミコゴースト眼魂$(/l) (5.4%)$(li)$(l:ghost/items/ghost_eyecons#tutankhamun_ghost_eyecon)ツタンカーメンゴースト眼魂$(/l) (8.1%)$(li)$(l:ghost/items/ghost_eyecons#nobunaga_ghost_eyecon)ノブナガゴースト眼魂$(/l) (8.1%)$(li)$(l:ghost/items/ghost_eyecons#houdini_ghost_eyecon)フーディーニゴースト眼魂$(/l) (5.4%)$(li)$(l:ghost/items/ghost_eyecons#special_ore_ghost_eyecon)スペシャルオレゴースト眼魂$(/l) (2.7%)"
+      },
+		{
+			"type": "patchouli:text",
+			"anchor": "gamecreator",
+			"title": "ゲームクリエイター",
+			"text": "$(l:ex_aid/items/blank_gashat)未完成のガシャット$(/l)を使用することで様々なガシャットを入手できます。$(br2)$(l:ex_aid/items/blank_gashat)未完成のガシャット$(/l)を使用した際のドロップ品:$(li)$(l:ex_aid/items/rider_gashats#mighty_action_x_gashat)マイティアクションXガシャット$(/l) (13.6%)$(li)$(l:ex_aid/items/rider_gashats#taddle_quest_gashat)タドルクエストガシャット$(/l) (10.2%)$(li)$(l:ex_aid/items/rider_gashats#bang_bang_shooting_gashat)バンバンシューティングガシャット$(/l) (10.2%)$(li)$(l:ex_aid/items/rider_gashats#bakusou_bike_gashat)爆走バイクガシャット$(/l) (10.2%)$(li)$(l:ex_aid/items/rider_gashats#gekitotsu_robots_gashat)ゲキトツロボッツガシャット$(/l) (6.8%)$(li)$(l:ex_aid/items/rider_gashats#doremifa_beat_gashat)ドレミファビートガシャット$(/l) (6.8%)$(li)$(l:ex_aid/items/rider_gashats#jet_combat_gashat)ジェットコンバットガシャット$(/l) (6.8%)"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:exaid/gamecreator",
+			"text": "$(li)$(l:ex_aid/items/rider_gashats#giri_giri_chambara_gashat)ギリギリチャンバラガシャット$(/l) (6.8%)$(li)$(l:ex_aid/items/rider_gashats#shakariki_sports_gashat)シャカリキスポーツガシャット$(/l) (6.8%)$(li)$(l:ex_aid/items/rider_gashats#mighty_creator_vrx_gashat)マイティクリエイターVRXガシャット$(/l) (0.7%)$(li)$(l:ex_aid/items/rider_gashats#mighty_novel_x_gashat)マイティノベルXガシャット$(/l) (0.7%)"
+		},
+		{
+			"type": "patchouli:text",
+			"text": "$(li)$(l:ex_aid/items/rider_gashats#ju_ju_burger_gashat)ジュージューバーガーガシャット$(/l) (3.4%)$(li)$(l:ex_aid/items/rider_gashats#night_of_safari_gashat)ナイトオブサファリガシャット$(/l) (2%)$(li)$(l:ex_aid/items/rider_gashats#bang_bang_tank_gashat)バンバンタンクガシャット$(/l) (1.4%)$(li)$(l:ex_aid/items/rider_gashats#taddle_legacy_gashat)タドルレガシーガシャット$(/l) (1.4%)$(li)$(l:ex_aid/items/rider_gashats#hurricane_ninja_gashat)ハリケーンニンジャガシャット$(/l) (1.4%)$(li)$(l:ex_aid/items/rider_gashats#pac_adventure_gashat)パックアドベンチャーガシャット$(/l) (0.7%)$(li)$(l:ex_aid/items/rider_gashats#famitsa_gashat)ファミスタガシャット$(/l) (0.7%)$(li)$(l:ex_aid/items/rider_gashats#xevious_gashat)ゼビウスガシャット$(/l) (0.7%)$(li)$(l:ex_aid/items/rider_gashats#galaxian_gashat)ギャラクシアンガシャット$(/l) (0.7%)$(li)$(l:ex_aid/items/rider_gashats#ganbarizing_gashat)ガンバライジングガシャット$(/l) (1.4%)$(br2)$(l:zero_one/items/progrisekeys#president_dan_kuroto_progrisekey)プレジデント：壇 黎斗$(/l)を所持した状態で使用すると入手可能。:$(li)$(l:ex_aid/items/rider_gashats#proto_mighty_action_x_gashat_origin_remake)プロトマイティアクションXガシャットノワール$(/l) (12.2%)"
+		},
+		{
+			"type": "patchouli:text",
+			"text": "$(li)$(l:ex_aid/items/rider_gashats#toki_meki_bridal_gashat)ときめきブライタルガシャット$(/l) (12.2%)$(br2)$(l:ex_aid/items/rider_gashats#mighty_brothers_xx_unfinished_gashat)未完成のXXガシャット$(/l)を使用した際のドロップ品:$(li)$(l:ex_aid/items/rider_gashats#mighty_brothers_xx_gashat)マイティブラザーズXXガシャット$(/l) (23.5%)$(li)$(l:ex_aid/items/rider_gashats#doctor_mighty_xx_gashat)ドクターマイティXXガシャット$(/l) (5.9%)$(li)$(l:ex_aid/items/rider_gashats#knock_out_fighter_2_gashat)ノックアウトファイター2ガシャット$(/l) (5.9%)$(li)$(l:ex_aid/items/rider_gashats#taddle_fantasy_gashat)タドルファンタジーガシャット$(/l) (17.6%)$(li)$(l:ex_aid/items/rider_gashats#bang_bang_simulation_gashat)バンバンシミュレーションガシャット$(/l) (17.6%)"
+		},
+		{
+			"type": "patchouli:text",
+			"text": "$(li)$(l:ex_aid/items/rider_gashats#perfect_puzzle_gashat)パーフェクトパズルガシャット$(/l) (11.8%)$(li)$(l:ex_aid/items/rider_gashats#knock_out_fighter_gashat)ノックアウトファイターガシャット$(/l) (11.8%)$(li)$(l:ex_aid/items/rider_gashats#gashat_gear_dual_another)ガシャットギア ドゥアルアナザー$(/l) (5.9%)$(br2)$(l:ex_aid/items/rider_gashats#unfinished_maximum_mighty_x_gashat)未完成のマキシマムガシャット$(/l)を使用した際のドロップ品:$(li)$(l:ex_aid/items/rider_gashats#maximum_mighty_x_gashat)マキシマムマイティXガシャット$(/l) (80%)$(li)$(l:ex_aid/items/rider_gashats#god_maximum_mighty_x_gashat)ゴッドマキシマムマイティXガシャット$(/l) (20%)$(br)$(l:ex_aid/items/rider_gashats#proto_mighty_action_x_gashat_origin_remake)プロトマイティアクションXガシャットノワール$(/l)を所持した状態で使用すると入手可能。:$(li)$(l:ex_aid/items/rider_gashats#maximum_zombie_gashat)マキシマムゾンビガシャット$(/l) (100%)"
+		},
+		{
+			"type": "patchouli:text",
+			"text": "$(l:ex_aid/items/rider_gashats#unfinished_hyper_muteki_gashat)未完成のハイパーガシャット$(/l)ドロップ品:$(li)$(l:ex_aid/items/rider_gashats#hyper_muteki_gashat)ハイパームテキガシャット$(/l) (80%)$(li)$(l:ex_aid/items/rider_gashats#gamedeus_hyper_muteki_gashat)ゲムデウスハイパームテキガシャット$(/l) (20%)$(br)$(l:ex_aid/items/rider_gashats#proto_mighty_action_x_gashat_origin_remake)プロトマイティアクションXガシャットノワール$(/l)を所持した状態で使用すると入手可能。:$(li)$(l:ex_aid/items/rider_gashats#hyper_fumetsu_gashat)ハイパー不滅ガシャット$(/l) (100%)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "ganbarizing_machine",
+			"title": "ガンバライジングゲーム機",
+			"text": "$(l:ex_aid/items/blank_gashat)未完成のガシャット$(/l)を使用することで様々なレジェンドライダーガシャットを入手できます。$(br2)ドロップ品:$(li)$(l:ex_aid/items/rider_gashats#kamen_rider_build_gashat)仮面ライダービルドガシャット$(/l) (5.3%)$(li)$(l:ex_aid/items/rider_gashats#kaigan_ghost_gashat)カイガンゴーストガシャット$(/l) (5.3%)$(li)$(l:ex_aid/items/rider_gashats#full_throttle_drive_gashat)フルスロットルドライブガシャット$(/l) (5.3%)$(li)$(l:ex_aid/items/rider_gashats#toukenden_gaim_gashat)刀剣伝鎧武ガシャット$(/l) (5.3%)$(li)$(l:ex_aid/items/rider_gashats#magic_the_wizard_gashat)マジックザウィザードガシャット$(/l) (5.3%)$(li)$(l:ex_aid/items/rider_gashats#space_galaxy_fourze_gashat)スペースギャラクシーガシャット$(/l) (5.3%)$(li)$(l:ex_aid/items/rider_gashats#jungle_ooo_gashat)ジャングルオーズガシャット$(/l) (5.3%)"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:exaid/ganbarizing_machine",
+			"text": "$(li)$(l:ex_aid/items/rider_gashats#detective_double_gashat)名探偵ダブルガシャット$(/l) (5.3%)$(li)$(l:ex_aid/items/rider_gashats#barcode_warrior_decade_gashat)バーコードウォリアディケイドガシャット$(/l) (5.3%)$(li)$(l:ex_aid/items/rider_gashats#dokidoki_makai_castle_kiva_gashat)ドキドキ魔界城キバガシャット$(/l) (5.3%)$(li)$(l:ex_aid/items/rider_gashats#time_express_den_o_gashat)時空特急電王ガシャット$(/l) (5.3%)"
+		},
+		{
+			"type": "patchouli:text",
+			"text": "$(li)$(l:ex_aid/items/rider_gashats#insect_wars_kabuto_gashat)昆虫大戦争カブトガシャット$(/l) (5.3%)$(li)$(l:ex_aid/items/rider_gashats#taiko_master_hibiki_gashat)太鼓マスター響鬼ガシャット$(/l) (5.3%)$(li)$(l:ex_aid/items/rider_gashats#king_of_poker_blade_gashat)キングオブポーカーブレイドガシャット$(/l) (5.3%)$(li)$(l:ex_aid/items/rider_gashats#moshi_moshi_faiz_gashat)モシモシファイズガシャット$(/l) (5.3%)$(li)$(l:ex_aid/items/rider_gashats#mirror_labryinth_ryuki_gashat)ミラーラビリンス龍騎ガシャット$(/l) (5.3%)$(li)$(l:ex_aid/items/rider_gashats#agito_of_the_sun_gashat)太陽のアギトガシャット$(/l) (5.3%)$(li)$(l:ex_aid/items/rider_gashats#adventure_guy_kuuga_gashat)冒険野郎クウガガシャット$(/l) (5.3%)$(li)$(l:ex_aid/items/rider_gashats#lets_go_ichigou_gashat)レッツゴー1号ガシャット$(/l) (5.3%)"
+		},
+		{
+			"type": "patchouli:empty"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "pandora_box",
+			"title": "パンドラボックス",
+			"text": "$(l:build/items/full_bottle)エンプティボトル$(/l)を使用することで$(l:build/items/pandora_bottle)パンドラボトル$(/l)を入手できます。$(br2)$(l:build/items/hazard_trigger)ハザードトリガー$(/l)を使用することで$(l:build/arsenal/last_pandora_panel_white)パンドラパネル(白)$(/l)を入手できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:pandora_box",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:build/mobs/night_rogue)ナイトローグ$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "fullbottle_purifier",
+			"title": "フルボトル浄化機",
+			"text": "$(l:build/structures/rogue_base)ファウストの基地$(/l)内部にて入手可能。$(br2)$(l:build/items/smash_bottle)スマッシュボトル$(/l)を使用することで様々なフルボトルを入手できます。$(br2)ドロップ品:$(li)$(l:build/items/fullbottles#rabbit_full_bottle)ラビットフルボトル$(/l) (1.6%)$(li)$(l:build/items/fullbottles#tank_full_bottle)タンクフルボトル$(/l) (1.6%)$(li)$(l:build/items/fullbottles#gorilla_full_bottle)ゴリラフルボトル$(/l) (1.6%)$(li)$(l:build/items/fullbottles#diamond_full_bottle)ダイヤモンドフルボトル$(/l) (1.6%)$(li)$(l:build/items/fullbottles#taka_full_bottle)タカフルボトル$(/l) (1.6%)$(li)$(l:build/items/fullbottles#gatling_full_bottle)ガトリングフルボトル$(/l) (1.6%)$(li)$(l:build/items/fullbottles#harinezumi_full_bottle)ハリネズミフルボトル$(/l) (1.6%)$(li)$(l:build/items/fullbottles#shoubousha_full_bottle)消防車フルボトル$(/l) (1.6%)$(li)$(l:build/items/fullbottles#ninja_full_bottle)忍者フルボトル$(/l) (1.6%)"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:build/fullbottle_purifier",
+			"text": "$(li)$(l:build/items/fullbottles#comic_full_bottle)コミックフルボトル$(/l) (1.6%)$(li)$(l:build/items/fullbottles#panda_full_bottle)パンダフルボトル$(/l) (1.6%)$(li)$(l:build/items/fullbottles#rocket_full_bottle)ロケットフルボトル$(/l) (1.6%)$(li)$(l:build/items/fullbottles#lion_full_bottle)ライオンフルボトル$(/l) (1.6%)$(li)$(l:build/items/fullbottles#soujiki_full_bottle)掃除機フルボトル$(/l) (1.6%)$(li)$(l:build/items/fullbottles#dragon_full_bottle)ドラゴンフルボトル$(/l) (1.6%)$(li)$(l:build/items/fullbottles#lock_full_bottle)ロックフルボトル$(/l) (1.6%)$(li)$(l:build/items/fullbottles#kaizoku_full_bottle)海賊フルボトル$(/l) (1.6%)"
+		},
+		{
+			"type": "patchouli:text",
+			"text": "$(li)$(l:build/items/fullbottles#densha_full_bottle)電車フルボトル$(/l) (1.6%)$(li)$(l:build/items/fullbottles#octopus_full_bottle)オクトパスフルボトル$(/l) (1.6%)$(li)$(l:build/items/fullbottles#light_full_bottle)ライトフルボトル$(/l) (1.6%)$(li)$(l:build/items/fullbottles#phoenix_full_bottle)フェニックスフルボトル$(/l) (1.6%)$(li)$(l:build/items/fullbottles#robot_full_bottle)ロボットフルボトル$(/l) (1.6%)$(li)$(l:build/items/fullbottles#wolf_full_bottle)ウルフフルボトル$(/l) (1.6%)$(li)$(l:build/items/fullbottles#smapho_full_bottle)スマホフルボトル$(/l) (1.6%)$(li)$(l:build/items/fullbottles#unicorn_full_bottle)ユニコーンフルボトル$(/l) (1.6%)$(li)$(l:build/items/fullbottles#keshigomu_full_bottle)消しゴムフルボトル$(/l) (1.6%)$(li)$(l:build/items/fullbottles#rose_full_bottle)ローズフルボトル$(/l) (1.6%)$(li)$(l:build/items/fullbottles#helicopter_full_bottle)ヘリコプターフルボトル$(/l) (1.6%)$(li)$(l:build/items/fullbottles#turtle_full_bottle)タートルフルボトル$(/l) (1.6%)$(li)$(l:build/items/fullbottles#watch_full_bottle)ウォッチフルボトル$(/l) (1.6%)$(li)$(l:build/items/fullbottles#kuma_full_bottle)クマフルボトル$(/l) (1.6%)$(li)$(l:build/items/fullbottles#televi_full_bottle)テレビフルボトル$(/l) (1.6%)$(li)$(l:build/items/fullbottles#kabutomushi_full_bottle)カブトムシフルボトル$(/l) (1.6%)"
+		},
+		{
+			"type": "patchouli:text",
+			"text": "$(li)$(l:build/items/fullbottles#camera_full_bottle)カメラフルボトル$(/l) (1.6%)$(li)$(l:build/items/fullbottles#spider_full_bottle)スパイダーフルボトル$(/l) (1.6%)$(li)$(l:build/items/fullbottles#reizouko_full_bottle)冷蔵庫フルボトル$(/l) (1.6%)$(li)$(l:build/items/fullbottles#dog_full_bottle)ドッグフルボトル$(/l) (1.6%)$(li)$(l:build/items/fullbottles#mic_full_bottle)マイクフルボトル$(/l) (1.6%)$(li)$(l:build/items/fullbottles#santa_claus_full_bottle)サンタクロースフルボトル$(/l) (1.6%)$(li)$(l:build/items/fullbottles#cake_full_bottle)ケーキフルボトル$(/l) (1.6%)$(li)$(l:build/items/fullbottles#tora_full_bottle)トラフルボトル$(/l) (1.6%)$(li)$(l:build/items/fullbottles#ufo_full_bottle)UFOフルボトル$(/l) (1.6%)$(li)$(l:build/items/fullbottles#kujira_full_bottle)クジラフルボトル$(/l) (1.6%)$(li)$(l:build/items/fullbottles#jet_full_bottle)ジェットフルボトル$(/l) (1.6%)$(li)$(l:build/items/fullbottles#shika_full_bottle)シカフルボトル$(/l) (1.6%)$(li)$(l:build/items/fullbottles#pyramid_full_bottle)ピラミッドフルボトル$(/l) (1.6%)$(li)$(l:build/items/fullbottles#kirin_full_bottle)キリンフルボトル$(/l) (1.6%)$(li)$(l:build/items/fullbottles#senpuuki_full_bottle)扇風機フルボトル$(/l) (1.6%)$(li)$(l:build/items/fullbottles#penguin_full_bottle)ペンギンフルボトル$(/l) (1.6%)"
+		},
+		{
+			"type": "patchouli:text",
+			"text": "$(li)$(l:build/items/fullbottles#skebo_full_bottle)スケボーフルボトル$(/l) (1.6%)$(li)$(l:build/items/fullbottles#same_full_bottle)サメフルボトル$(/l) (1.6%)$(li)$(l:build/items/fullbottles#bike_full_bottle)バイクフルボトル$(/l) (1.6%)$(li)$(l:build/items/fullbottles#hachi_full_bottle)ハチフルボトル$(/l) (1.6%)$(li)$(l:build/items/fullbottles#sensuikan_full_bottle)潜水艦フルボトル$(/l) (1.6%)$(li)$(l:build/items/fullbottles#sai_full_bottle)サイフルボトル$(/l) (1.6%)$(li)$(l:build/items/fullbottles#dryer_full_bottle)ドライヤーフルボトル$(/l) (1.6%)$(li)$(l:build/items/fullbottles#bat_full_bottle)バットフルボトル$(/l) (1.6%)$(li)$(l:build/items/fullbottles#engine_full_bottle)エンジンフルボトル$(/l) (1.6%)$(li)$(l:build/items/fullbottles#obake_full_bottle)おばけフルボトル$(/l) (1.6%)$(li)$(l:build/items/fullbottles#magnet_full_bottle)マグネットフルボトル$(/l) (1.6%)$(li)$(l:build/items/fullbottles#scorpion_full_bottle)スコーピオンフルボトル$(/l) (1.6%)$(li)$(l:build/items/fullbottles#gold_full_bottle)ゴールドフルボトル$(/l) (1.6%)"
+		},
+		{
+			"type": "patchouli:empty"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "fullbottle_solidifier",
+			"title": "フルボトル固化剤機",
+			"text": "様々なフルボトルを使用することで様々なスクラッシュゼリーを入手できます。$(br2)ドロップ品:$(li)$(l:build/items/sclash_jelly)エンプティスクラッシュゼリー$(/l) ($(l:build/items/full_bottle)エンプティボトル$(/l)を使用することで入手可能)$(li)$(l:build/items/sclashjellies#dragon_sclash_jelly)ドラゴンスクラッシュゼリー$(/l) ($(l:build/items/fullbottles#dragon_full_bottle)ドラゴンフルボトル$(/l)を使用することで入手可能)$(li)$(l:build/items/sclashjellies#robot_sclash_jelly)ロボットスクラッシュゼリー$(/l) ($(l:build/items/fullbottles#robot_full_bottle)ロボットフルボトル$(/l)を使用することで入手可能)$(li)$(l:build/items/fullbottles#crocodile_crack_full_bottle)クロコダイルフルボトル$(/l) ($(l:build/items/fullbottles#lost_bat_full_bottle)バットフルボトル(ロスト)$(/l)を使用することで入手可能)"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:build/fullbottle_solidifier"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "hiden_3d_printer",
+			"title": "飛電3Dプリンター",
+			"text": "ブランクプログライズキーを使用することで様々な飛電インテリジェンスのプログライズキーを入手できます。$(br2)$(l:misc/villagers#humagear_villager)ヒューマギア(村人)が職業ブロックとして使用します。$(/l)$(br2)$(l:zero_one/items/blank_progrisekey)ブランクプログライズキー$(/l)を使用した際のドロップ品:$(li)$(l:zero_one/items/progrisekeys#rising_hopper_progrisekey)ライジングホッパープログライズキー$(/l) (26.3%)$(li)$(l:zero_one/items/progrisekeys#shining_hopper_progrisekey)シャイニングホッパープログライズキー$(/l) (5.3%)$(li)$(l:zero_one/items/progrisekeys#red_rising_hopper_progrisekey)レッドライジングホッパープログライズキー$(/l) (2.6%)"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:zero_one/hiden_3d_printer",
+			"text": "$(li)$(l:zero_one/items/progrisekeys#biting_shark_progrisekey)バイティングシャークプログライズキー$(/l) (13.2%)$(li)$(l:zero_one/items/progrisekeys#flaming_tiger_progrisekey)フレイミングタイガープログライズキー$(/l) (13.2%)$(li)$(l:zero_one/items/progrisekeys#breaking_mammoth_progrisekey)ブレイキングマンモスプログライズキー$(/l) (13.2%)$(li)$(l:zero_one/items/progrisekeys#hopping_kangaroo_progrisekey)ホッピングカンガループログライズキー$(/l) (13.2%)"
+		},
+		{
+			"type": "patchouli:text",
+			"text": "$(li)$(l:zero_one/items/progrisekeys#flying_falcon_progrisekey)フライングファルコンプログライズキー$(/l) (13.2%)$(br2)$(l:zero_one/items/humagear_progrisekey)ブランクヒューマギアプログライズキー$(/l)を使用した際のドロップ品:$(li)$(l:zero_one/items/progrisekeys#is_progrisekey)セレクタリー：イズ$(/l) (1.3%)$(li)$(l:zero_one/items/progrisekeys#uchuyaro_subaru_progrisekey)アストロノート：ウチュウヤロウスバル$(/l) (6.6%)$(li)$(l:zero_one/items/progrisekeys#saikyo_takumi_oyakata_progrisekey)カーペンター：サイキョウタクミオヤカタ$(/l) (6.6%)$(li)$(l:zero_one/items/progrisekeys#dr_omigoto_progrisekey)ドクター：ドクターオミゴト$(/l) (6.6%)$(li)$(l:zero_one/items/progrisekeys#sumida_smile_progrisekey)リアルター：スミダスマイル$(/l) (6.6%)$(li)$(l:zero_one/items/progrisekeys#mamoru_progrisekey)セキュリティーガード：マモル$(/l) (6.6%)"
+		},
+		{
+			"type": "patchouli:text",
+			"text": "$(li)$(l:zero_one/items/progrisekeys#bengoshi_bingo_progrisekey)ロイヤー：ベンゴシビンゴ$(/l) (6.6%)$(li)$(l:zero_one/items/progrisekeys#ikkan_nigiro_progrisekey)スシシェフ：イッカンニギロー$(/l) (6.6%)$(li)$(l:zero_one/items/progrisekeys#matsuda_enji_progrisekey)アクター：マツダエンジ$(/l) (6.6%)$(li)$(l:zero_one/items/progrisekeys#morifude_g_pen_progrisekey)カートゥーニスト：モリフデジーペン$(/l) (6.6%)$(li)$(l:zero_one/items/progrisekeys#fukkinhoukai_taro_progrisekey)コメディアン：フッキンホウカイタロウ$(/l) (6.6%)$(li)$(l:zero_one/items/progrisekeys#shesta_progrisekey)セレクタリー：シェスタ$(/l) (6.6%)$(li)$(l:zero_one/items/progrisekeys#love_chan_progrisekey)テニスコーチ：ラブチャン$(/l) (6.6%)$(li)$(l:zero_one/items/progrisekeys#hakase_bot_progrisekey)インベンター：ハカセボット$(/l) (6.6%)$(li)$(l:zero_one/items/progrisekeys#okureru_progrisekey)ポストマン：オクレル$(/l) (6.6%)$(li)$(l:zero_one/items/progrisekeys#delmo_progrisekey)ファッションモデル：デルモ$(/l) (6.6%)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "zaia_3d_printer",
+			"title": "ザイア3Dプリンター",
+			"text": "$(l:zero_one/structures/daybreak_town)デイブレイクタウン$(/l)内部で入手可能。$(br2)ブランクプログライズキーを使用することで様々なZAIAエンタープライズジャパンのプログライズキーを入手できます。$(br2)ドロップ品:$(li)$(l:zero_one/items/progrisekeys#freezing_bear_progrisekey)フリージングベアープログライズキー$(/l) (8.9%)$(li)$(l:zero_one/items/progrisekeys#sparking_giraffe_progrisekey)スパーキングジラフプログライズキー$(/l) (8.9%)$(li)$(l:zero_one/items/progrisekeys#amazing_hercules_progrisekey)アメイジングヘラクレスプログライズキー$(/l) (8.9%)$(li)$(l:zero_one/items/progrisekeys#exciting_stag_progrisekey)エキサイティングスタッグプログライズキー$(/l) (8.9%)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:zaia_3d_printer",
+			"title": " ",
+			"text": "$(li)$(l:zero_one/items/progrisekeys#gatling_hedgehog_progrisekey)ガトリングヘッジホックプログライズキー$(/l) (8.9%)$(li)$(l:zero_one/items/progrisekeys#trapping_spider_progrisekey)トラッピングスパイダープログライズキー$(/l) (8.9%)$(li)$(l:zero_one/items/progrisekeys#assault_wolf_progrisekey)アサルトウルフプログライズキー$(/l) (3.6%)$(li)$(l:zero_one/items/progrisekeys#punching_kong_progrisekey)パンチングコングプログライズキー$(/l) (8.9%)$(li)$(l:zero_one/items/progrisekeys#lightning_hornet_progrisekey)ライトニングホーネットプログライズキー$(/l) (8.9%)"
+		},
+		{
+			"type": "patchouli:text",
+			"text": "$(li)$(l:zero_one/items/progrisekeys#sting_scorpion_progrisekey)スティングスコーピオンプログライズキー$(/l) (17.9%)$(li)$(l:zero_one/items/progrisekeys#amazing_caucasus_progrisekey)アメイジングコーカサスプログライズキー$(/l) (3.6%)$(li)$(l:zero_one/items/zetsumerisekeys#awaking_arsino_zetsumerisekey)アウェイキングアルシノゼツメライズキー$(/l) (3.6%)"
+		},
+		{
+			"type": "patchouli:empty"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "sword_of_logos_book_analyzer",
+			"title": "ソードオブロゴスブック分析器",
+			"text": "$(l:saber/structures/northern_base)ノーザンベース$(/l)内部にて入手可能。$(br2)ブランクワンダーライドブックを使用することで様々なワンダーライドブックを入手できます。$(br2)$(l:saber/items/blank_wonder_ride_book)ブランクワンダーライドブック$(/l)を使用した際のドロップ品:$(li)$(l:saber/items/wonder_ride_books#brave_dragon_wonder_ride_book)ブレイブドラゴン$(/l) (11%)$(li)$(l:saber/items/wonder_ride_books#storm_eagle_wonder_ride_book)ストームイーグル$(/l) (5.5%)$(li)$(l:saber/items/wonder_ride_books#saiyuu_journey_wonder_ride_book)西遊ジャーニー$(/l) (1.8%)$(li)$(l:saber/items/wonder_ride_books#tenkuu_no_pegasus_wonder_ride_book)天空のペガサス$(/l) (1.8%)"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:saber/sword_of_logos_book_analyzer",
+			"text": "$(li)$(l:saber/items/wonder_ride_books#lion_senki_wonder_ride_book)ライオン大戦記$(/l) (9.2%)$(li)$(l:saber/items/wonder_ride_books#peter_fantasista_wonder_ride_book)ピーターファンタジスタ$(/l) (5.5%)$(li)$(l:saber/items/wonder_ride_books#tri_cerberus_wonder_ride_book)トライケルベロス$(/l) (1.8%)$(li)$(l:saber/items/wonder_ride_books#needle_hedgehog_wonder_ride_book)ニードルヘッジホッグ$(/l) (5.5%)"
+		},
+		{
+			"type": "patchouli:text",
+			"text": "$(li)$(l:saber/items/wonder_ride_books#lamp_do_alngina_wonder_ride_book)ランプドアランジーナ$(/l) (9.2%)$(li)$(l:saber/items/wonder_ride_books#genbu_shinwa_wonder_ride_book)玄武神話$(/l) (3.7%)$(li)$(l:saber/items/wonder_ride_books#jackun_to_domamenoki_wonder_ride_book)ジャッ君と土豆の木$(/l) (5.5%)$(li)$(l:saber/items/wonder_ride_books#sarutobi_ninjaden_wonder_ride_book)猿飛忍者伝$(/l) (3.7%)$(li)$(l:saber/items/wonder_ride_books#kobuta_3_kyoudai_wonder_ride_book)こぶた3兄弟$(/l) (5.5%)$(li)$(l:saber/items/wonder_ride_books#hanselnuts_to_gretel_wonder_ride_book)ヘンゼルナッツとグレーテル$(/l) (3.7%)$(li)$(l:saber/items/wonder_ride_books#bremen_no_rock_band_wonder_ride_book)ブレーメンのロックバンド$(/l) (5.5%)$(li)$(l:saber/items/wonder_ride_books#kin_no_buki_gin_no_buki_wonder_ride_book)金の武器 銀の武器$(/l) (1.1%)"
+		},
+		{
+			"type": "patchouli:text",
+			"text": "$(li)$(l:saber/items/wonder_ride_books#kirin_no_ongaeshi_wonder_ride_book)キリンの恩返し$(/l) (1.8%)$(li)$(l:saber/items/wonder_ride_books#sarukani_wars_wonder_ride_book)さるかにウォーズ$(/l) (1.8%)$(li)$(l:saber/items/wonder_ride_books#bakusou_usagi_to_kame_wonder_ride_book)爆走うさぎとかめ$(/l) (1.8%)$(li)$(l:saber/items/wonder_ride_books#houshin_kamen_engi_wonder_ride_book)封神仮面演技$(/l) (1.8%)$(li)$(l:saber/items/wonder_ride_books#tsuki_no_hime_kaguyan_wonder_ride_book)月の姫かぐやん$(/l) (1.8%)$(li)$(l:saber/items/wonder_ride_books#osha_jizou_san_wonder_ride_book)おしゃじぞうさん$(/l) (1.8%)$(li)$(l:saber/items/wonder_ride_books#issun_bushi_wonder_ride_book)一寸武士$(/l) (1.8%)$(li)$(l:saber/items/wonder_ride_books#daishougun_momoichirou_wonder_ride_book)大将軍桃一郎$(/l) (1.8%)"
+		},
+		{
+			"type": "patchouli:text",
+			"text": "$(li)$(l:saber/items/wonder_ride_books#daikengou_urashimajirou_wonder_ride_book)大剣豪浦島二郎$(/l) (1.8%)$(li)$(l:saber/items/wonder_ride_books#daiyokozuna_kinzaburou_wonder_ride_book)大横綱金三郎$(/l) (1.8%)$(li)$(l:saber/items/wonder_ride_books#king_of_arthur_wonder_ride_book)キングオブアーサー$(/l) (1.1%)$(li)$(l:saber/items/wonder_ride_books#televi_kun_wonder_ride_book)てれびくん$(/l) (0.4%)$(br2)$(l:saber/items/blank_wonder_world_story_wonder_ride_book)ブランクワンダーワールド物語ワンダーライドブック$(/l)を使用した際のドロップ品:$(li)$(l:saber/items/wonder_ride_books#wonder_world_story_of_kaenken_rekka_wonder_ride_book)ワンダーワールド物語 火炎剣烈火$(/l) (9.1%)"
+		},
+		{
+			"type": "patchouli:text",
+			"text": "$(li)$(l:saber/items/wonder_ride_books#wonder_world_story_of_suiseiken_nagare_wonder_ride_book)ワンダーワールド物語 水勢剣流水$(/l) (9.1%)$(li)$(l:saber/items/wonder_ride_books#wonder_world_story_of_raimeiken_ikazuchi_wonder_ride_book)ワンダーワールド物語 雷鳴剣黄雷$(/l) (9.1%)$(li)$(l:saber/items/wonder_ride_books#wonder_world_story_of_ankokuken_kurayami_wonder_ride_book)ワンダーワールド物語 暗黒剣月闇$(/l) (9.1%)$(li)$(l:saber/items/wonder_ride_books#wonder_world_story_of_dogouken_gekido_wonder_ride_book)ワンダーワールド物語 土豪剣激土$(/l) (9.1%)$(li)$(l:saber/items/wonder_ride_books#wonder_world_story_of_fuusouken_hayate_wonder_ride_book)ワンダーワールド物語 風双剣翠風$(/l) (9.1%)"
+		},
+		{
+			"type": "patchouli:text",
+			"text": "$(li)$(l:saber/items/wonder_ride_books#wonder_world_story_of_onjuuken_suzune_wonder_ride_book)ワンダーワールド物語 音銃剣鈴音$(/l) (9.1%)$(li)$(l:saber/items/wonder_ride_books#wonder_world_story_of_kougouken_saikou_wonder_ride_book)ワンダーワールド物語 光豪剣最光$(/l) (9.1%)$(li)$(l:saber/items/wonder_ride_books#wonder_world_story_of_mumeiken_kyomu_wonder_ride_book)ワンダーワールド物語 無銘剣虚無$(/l) (9.1%)$(li)$(l:saber/items/wonder_ride_books#wonder_world_story_of_eneiken_noroshi_wonder_ride_book)ワンダーワールド物語 煙叡剣狼煙$(/l) (9.1%)$(li)$(l:saber/items/wonder_ride_books#wonder_world_story_of_jikokuken_kaiji_wonder_ride_book)ワンダーワールド物語 時国剣介時$(/l) (9.1%)"
+		},
+		{
+			"type": "patchouli:empty"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "vistamp_bar",
+			"title": "バイスタンプバー",
+			"text": "ブランクバイスタンプを使用することで様々なバイスタンプを入手できます。$(br2)$(l:revice/items/proto_vistamp)ブランクバイスタンプ$(/l)を使用した際のドロップ品:$(li)$(l:revice/items/vistamps#rex_vistamp)レックスバイスタンプ$(/l) (8.2%)$(li)$(l:revice/items/vistamps#eagle_vistamp)イーグルバイスタンプ$(/l) (6.2%)$(li)$(l:revice/items/vistamps#mammoth_vistamp)マンモスバイスタンプ$(/l) (6.2%)$(li)$(l:revice/items/vistamps#megalodon_vistamp)メガロドンバイスタンプ$(/l) (6.2%)$(li)$(l:revice/items/vistamps#ptera_vistamp)プテラバイスタンプ$(/l) (3.4%)$(li)$(l:revice/items/vistamps#lion_vistamp)ライオンバイスタンプ$(/l) (5.5%)$(li)$(l:revice/items/vistamps#jackal_vistamp)ジャッカルバイスタンプ$(/l) (5.5%)$(li)$(l:revice/items/vistamps#kong_vistamp)コングバイスタンプ$(/l) (5.5%)$(li)$(l:revice/items/vistamps#kamakiri_vistamp)カマキリバイスタンプ$(/l) (5.5%)$(li)$(l:revice/items/vistamps#brachio_vistamp)ブラキオバイスタンプ$(/l) (5.5%)$(li)$(l:revice/items/vistamps#neo_batta_vistamp)ネオバッタバイスタンプ$(/l) (3.4%)"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:revice/vistamp_bar",
+            "text": "$(li)$(l:revice/items/vistamps#kangaroo_vistamp)カンガルーバイスタンプ$(/l) (2.7%)$(li)$(l:revice/items/vistamps#crow_vistamp)クロウバイスタンプ$(/l) (0.6%)$(li)$(l:revice/items/vistamps#spider_vistamp)スパイダーバイスタンプ$(/l) (4.1%)$(li)$(l:revice/items/vistamps#batta_vistamp)バッタバイスタンプ$(/l) (2.7%)$(li)$(l:revice/items/vistamps#mogura_vistamp)モグラバイスタンプ$(/l) (2.7%)$(li)$(l:revice/items/vistamps#scorpion_vistamp)スコーピオンバイスタンプ$(/l) (2.7%)$(li)$(l:revice/items/vistamps#anomalocaris_vistamp)アノマロカリスバイスタンプ$(/l) (2.1%)$(li)$(l:revice/items/vistamps#cobra_vistamp)コブラバイスタンプ$(/l) (3.4%)"
+		},
+		{
+			"type": "patchouli:text",
+			"text": "$(li)$(l:revice/items/vistamps#turtle_vistamp)タートルバイスタンプ$(/l) (2.1%)$(li)$(l:revice/items/vistamps#kujaku_vistamp)クジャクバイスタンプ$(/l) (2.1%)$(li)$(l:revice/items/vistamps#hashibiroko_vistamp)ハシビロコウバイスタンプ$(/l) (2.1%)$(li)$(l:revice/items/vistamps#tricera_vistamp)トリケラバイスタンプ$(/l) (2.1%)$(li)$(l:revice/items/vistamps#crocodile_vistamp)クロコダイルバイスタンプ$(/l) (0.6%)$(li)$(l:revice/items/vistamps#komodo_dragon_vistamp)コモドドラゴンバイスタンプ$(/l) (0.6%)$(li)$(l:revice/items/vistamps#condor_vistamp)コンドルバイスタンプ$(/l) (0.6%)$(li)$(l:revice/items/vistamps#white_leo_vistamp)ホワイトレオバイスタンプ$(/l) (0.6%)$(li)$(l:revice/items/vistamps#quetzalcoatlus_vistamp)ケツァルコアトルスバイスタンプ$(/l) (0.6%)$(li)$(l:revice/items/vistamps#kajiki_vistamp)カジキバイスタンプ$(/l) (0.6%)$(li)$(l:revice/items/vistamps#hedgehog_vistamp)ヘッジホッグバイスタンプ$(/l) (0.6%)$(li)$(l:revice/items/vistamps#king_crab_vistamp)キングクラブバイスタンプ$(/l) (0.6%)$(li)$(l:revice/items/vistamps#kurosai_vistamp)クロサイバイスタンプ$(/l) (0.6%)$(li)$(l:revice/items/vistamps#octopus_vistamp)オクトパスバイスタンプ$(/l) (0.6%)$(li)$(l:revice/items/vistamps#oomukade_vistamp)オオムカデバイスタンプ$(/l) (0.6%)"
+		},
+		{
+			"type": "patchouli:text",
+			"text": "$(li)$(l:revice/items/vistamps#mammoth_vistamp_china)マンモスバイスタンプ (中国限定)$(/l) (0.6%)$(br)$(l:revice/items/vistamps#barid_rex_vistamp)バリッドレックスバイスタンプ$(/l)を所持した状態で使用すると入手可能。:$(li)$(l:revice/items/vistamps#volcano_vistamp)ボルケーノバイスタンプ$(/l) (12.0%)$(br2)$(l:revice/items/vistamps#proto_queen_bee_vistamp)クイーンビープロトバイスタンプ$(/l)を使用した際のドロップ品:$(li)$(l:revice/items/vistamps#queen_bee_vistamp)クイーンビーバイスタンプ$(/l)$(br2)$(l:revice/items/vistamps#proto_planarian_vistamp)プラナリアプロトバイスタンプ$(/l)を使用した際のドロップ品:$(li)$(l:revice/items/vistamps#planarian_vistamp)プラナリアバイスタンプ$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"text": "$(l:revice/items/vistamps#proto_chameleon_vistamp)カメレオンプロトバイスタンプ$(/l)を使用した際のドロップ品:$(li)$(l:revice/items/vistamps#chameleon_vistamp)カメレオンバイスタンプ$(/l)$(br2)$(l:revice/items/vistamps#daiouika_vistamp)ダイオウイカプロトバイスタンプ$(/l)を使用した際のドロップ品:$(li)$(l:revice/items/vistamps#kraken_vistamp)クラーケンバイスタンプ$(/l)"
+		},
+      {
+        "type": "patchouli:empty"
+      },
+      {
+        "type": "patchouli:text",
+        "anchor": "capsem_dropper",
+        "title": "カプセムドロッパー",
+        "text": "$(l:zeztz/items/code_capsem)コードカプセム$(/l)を使用することで様々な$(l:zeztz/items/capsems)カプセム$(/l)を入手できます。$(br2)ドロップ品:$(li)$(l:zeztz/items/capsems#impact_capsem)インパクトカプセム$(/l) (16.1%)$(li)$(l:zeztz/items/capsems#transform_capsem)トランスフォームカプセム$(/l) (8.1%)$(li)$(l:zeztz/items/capsems#wing_capsem)ウイングカプセム$(/l) (8.1%)$(li)$(l:zeztz/items/capsems#stream_capsem)ストリームカプセム$(/l) (11.3%)$(li)$(l:zeztz/items/capsems#machinery_capsem)マシナリーカプセム$(/l) (8.1%)$(li)$(l:zeztz/items/capsems#projection_capsem)プロジェクションカプセム$(/l) (8.1%)$(li)$(l:zeztz/items/capsems#recovery_capsem)リカバリーカプセム$(/l) (11.3%)$(li)$(l:zeztz/items/capsems#barrier_capsem)バリアカプセム$(/l) (8.1%)$(li)$(l:zeztz/items/capsems#wonder_capsem)ワンダーカプセム$(/l) (11.3%)$(li)$(l:zeztz/items/capsems#gravity_capsem)グラビティカプセム$(/l) (8.1%)$(li)$(l:zeztz/items/capsems#song_capsem)ゼッツカプセム(シンギングVer.)$(/l) (1.6%)"
+      },
+      {
+        "type": "patchouli:crafting",
+        "title": " ",
+        "recipe": "kamenridercraft:zeztz/capsem_dropper"
+      }
+    ]
+}

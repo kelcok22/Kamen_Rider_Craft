@@ -1,0 +1,33 @@
+{
+	"name": "ネビュラスチームガン(ベルト)",
+	"icon": "kamenridercraft:nebula_steam_gun_kaiser",
+	"category": "kamenridercraft:build/devices",
+	"sortnum": 5,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"anchor": "nebula_steam_gun_kaiser",
+			"text": "登場作品:$(li)仮面ライダー平成ジェネレーションズ FINAL ビルド&エグゼイドwithレジェンドライダー (2017年劇場公開)$(br2)$(l:build/devices/armor)ビルド装備一式$(/l)と共に装備すると$(l:build/riders/kaiser)カイザー$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:nebula_steam_gun_kaiser",
+			"title": " ",
+			"text": "足に何も装備していない状態で$(l:build/arsenal/nebulasteam_gun)ネビュラスチームガン$(/l)を持って右クリックすることで入手可能。$(br2)ドロップするmob:$(li)$(l:build/mobs/kaiser)カイザー$(/l)$(li)$(l:build/mobs/kaiser_reverse)カイザーリバース$(/l)$(li)$(l:build/mobs/bikaiser)バイカイザー$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "nebula_steam_gun_hell_bros",
+			"title": "ネビュラスチームガン(ヘルブロス)",
+			"text": "登場作品:$(li)仮面ライダービルド (2017年TV放送)$(br2)$(l:build/devices/armor)ビルド装備一式$(/l)と共に装備すると$(l:build/riders/bros)ブロス$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:nebula_steam_gun_hell_bros",
+			"title": " ",
+			"text": "$(l:build/items/gears#gear_engine)ギアエンジン(白)$(/l)または$(l:build/items/gears#gear_remocon)ギアリモコン(緑)$(/l)をオフハンドに持ち足に何も装備していない状態で$(l:build/arsenal/nebulasteam_gun)ネビュラスチームガン$(/l)を持って右クリックすることで入手可能。$(br2)ドロップするmob:$(li)$(l:build/mobs/engine_bros)エンジンブロス$(/l)$(li)$(l:build/mobs/remocon_bros)リモコンブロス$(/l)"
+		}
+	]
+}

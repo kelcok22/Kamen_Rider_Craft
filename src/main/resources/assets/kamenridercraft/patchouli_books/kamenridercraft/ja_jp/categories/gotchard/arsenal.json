@@ -1,0 +1,7 @@
+{
+	"parent": "kamenridercraft:gotchard/main",
+    "name": "武器と道具",
+    "description": "仮面ライダーガッチャードに関連するすべての武器と道具の一覧です。また、このカテゴリ内の武器は$(l:gotchard/items/blank_ride_chemy_card)ブランクライドケミーカード$(/l)を使い金床で修理することが可能です。",
+    "icon": "kamenridercraft:gotcharge_gun",
+    "sortnum": 3
+}

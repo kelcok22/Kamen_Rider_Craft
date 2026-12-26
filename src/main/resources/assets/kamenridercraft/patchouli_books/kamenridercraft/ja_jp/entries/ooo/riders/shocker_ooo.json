@@ -1,0 +1,21 @@
+{
+	"name": "ショッカーオーズ",
+	"icon": "kamenridercraft:shocker_ooodriver",
+	"category": "kamenridercraft:ooo/riders",
+	"sortnum": 9,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:shocker_ooodriver\",Count:1b},{id:\"kamenridercraft:ooolegs\",Count:1b},{id:\"kamenridercraft:oootroso\",Count:1b},{id:\"kamenridercraft:ooohead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": " ",
+			"text": ""
+		},
+		{
+			"type": "patchouli:text",
+			"title": "ショッカーオーズ",
+			"text": "登場作品:$(li)S.I.C. HERO SAGA KAMEN RIDER OOO EDITION -OOZ- (2010年小説刊行)$(br2)$(l:ooo/devices/ooo_driver#shocker_ooodriver)オーズドライバー(ショッカーオーズ)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 II"
+		}
+	]
+}

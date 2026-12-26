@@ -1,0 +1,7 @@
+{
+	"parent": "kamenridercraft:kabuto/main",
+    "name": "ライダー",
+    "description": "仮面ライダーカブトに関連するプレイヤーが変身可能なライダーと擬似ライダー一覧です。",
+    "icon": "kamenridercraft:kabutohead",
+    "sortnum": 0
+}

@@ -1,0 +1,22 @@
+{
+	"name": "仮面ライダーゼッツエクスドリーム",
+	"icon": "kamenridercraft:exdreamrise_capsem",
+	"category": "kamenridercraft:zeztz/riders",
+	"sortnum": 1,
+	"pages": [
+      {
+        "type": "patchouli:entity",
+        "anchor": "exdream",
+        "entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:zeztz_exdream_driver\",components:{custom_data:{slot_tex1:\"kamenridercraft:exdreamrise_capsem\"}},Count:1b},{id:\"kamenridercraft:zeztz_legs\",Count:1b},{id:\"kamenridercraft:zeztz_troso\",Count:1b},{id:\"kamenridercraft:zeztz_head\",Count:1b}]}",
+        "scale": -1,
+        "offset": 0.1,
+        "name": " ",
+        "text": "$(l:zeztz/items/capsems#exdreamrise_capsem)エクスドリームライズカプセム$(/l)を使用することで変身可能。"
+      },
+      {
+        "type": "patchouli:text",
+        "title": "仮面ライダーゼッツエクスドリーム",
+        "text": "登場作品:$(li)仮面ライダーゼッツ (2025年TV放送)$(br2)$(l:zeztz/devices/zeztz_exdream_driver)ゼッツエクスドリームドライバー$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 V$(li)パンチ VI$(li)攻撃力上昇 IX (素手状態のみ)$(li)攻撃力上昇 IV (武器装備時)$(li)採掘速度上昇 III$(li)耐性 IV$(li)暗視$(li)ブースト III$(li)跳躍力上昇 IV"
+      }
+    ]
+}

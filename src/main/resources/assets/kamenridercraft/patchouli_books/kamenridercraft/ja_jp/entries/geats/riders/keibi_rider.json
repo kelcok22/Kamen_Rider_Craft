@@ -1,0 +1,21 @@
+{
+	"name": "警備ライダー",
+	"icon": "kamenridercraft:desire_driver_keibi_riders",
+	"category": "kamenridercraft:geats/riders",
+	"sortnum": 25,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:desire_driver_keibi_riders\",components:{custom_data:{slot_tex1:\"kamenridercraft:blank_rider_core_id\",slot_tex2:\"kamenridercraft:blank_form\",slot_tex3:\"kamenridercraft:blank_form\"}},Count:1b},{id:\"kamenridercraft:geatslegs\",Count:1b},{id:\"kamenridercraft:geatstroso\",Count:1b},{id:\"kamenridercraft:geatshead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "エントリーフォーム",
+			"text": "$(l:geats/items/blank_rider_core_id)ブランクライダーのコアID$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "警備ライダー",
+			"text": "登場作品:$(li)ギーツエクストラ 仮面ライダーパンクジャック (2023年配信開始)$(br2)$(l:geats/devices/desire_driver#desire_driver_keibi_riders)デザイアドライバー(警備)$(/l)を装備することで変身可能。$(br2)コアIDのステータス効果:$(li)移動速度上昇"
+		}
+	]
+}

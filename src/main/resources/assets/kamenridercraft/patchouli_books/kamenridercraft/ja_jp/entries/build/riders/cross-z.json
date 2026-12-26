@@ -1,0 +1,92 @@
+{
+	"name": "仮面ライダークローズ",
+	"icon": "kamenridercraft:build_driver_cross_z",
+	"category": "kamenridercraft:build/riders",
+	"sortnum": 1,
+	"pages": [
+        {
+            "type": "patchouli:entity",
+            "anchor": "dragon",
+            "entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:build_driver_cross_z\",components:{custom_data:{slot_tex1:\"kamenridercraft:dragon_full_bottle\"}},Count:1b},{id:\"kamenridercraft:buildlegs\",Count:1b},{id:\"kamenridercraft:buildtroso\",Count:1b},{id:\"kamenridercraft:buildhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+            "name": "クローズ",
+            "text": "$(l:build/items/fullbottles#dragon_full_bottle)ドラゴンフルボトル$(/l)を使用することで変身可能。"
+        },
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダークローズ",
+			"text": "登場作品:$(li)仮面ライダービルド (2017年TV放送)$(br2)$(l:build/devices/build_driver#build_driver_cross_z)ビルドドライバー(クローズ)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 IV$(li)採掘速度上昇 III$(li)攻撃力上昇 III"
+		},
+		{
+			"type": "patchouli:entity",
+            "anchor": "charge",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:sclash_driver\",components:{custom_data:{slot_tex1:\"kamenridercraft:dragon_sclash_jelly\"}},Count:1b},{id:\"kamenridercraft:buildlegs\",Count:1b},{id:\"kamenridercraft:buildtroso\",Count:1b},{id:\"kamenridercraft:buildhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "クローズチャージ",
+			"text": "$(l:build/items/sclashjellies#dragon_sclash_jelly)ドラゴンスクラッシュゼリー$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダークローズ",
+			"text": "登場作品:$(li)仮面ライダービルド (2017年TV放送)$(br2)$(l:build/devices/sclash_driver#sclash_driver)スクラッシュドライバー(クローズ)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 II$(li)耐性 III$(li)採掘速度上昇 II$(li)跳躍力上昇 II$(li)攻撃力上昇 IV"
+		},
+		{
+			"type": "patchouli:entity",
+            "anchor": "taka",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:sclash_driver\",components:{custom_data:{slot_tex1:\"kamenridercraft:taka_full_bottle_cross_z\"}},Count:1b},{id:\"kamenridercraft:buildlegs\",Count:1b},{id:\"kamenridercraft:buildtroso\",Count:1b},{id:\"kamenridercraft:buildhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "クローズチャージ ソレスタルウィング付き",
+			"text": "$(l:build/items/fullbottles#taka_full_bottle)タカフルボトル$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダークローズ",
+			"text": "登場作品:$(li)仮面ライダービルド (2017年TV放送)$(br2)$(l:build/devices/sclash_driver#sclash_driver)スクラッシュドライバー(クローズ)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 II$(li)耐性 III$(li)採掘速度上昇 II$(li)跳躍力上昇 II$(li)攻撃力上昇 IV$(li)飛行"
+		},
+        {
+            "type": "patchouli:entity",
+            "anchor": "magma",
+            "entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:build_driver_cross_z\",components:{custom_data:{slot_tex1:\"kamenridercraft:dragon_magma_full_bottle\"}},Count:1b},{id:\"kamenridercraft:buildlegs\",Count:1b},{id:\"kamenridercraft:buildtroso\",Count:1b},{id:\"kamenridercraft:buildhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+            "name": "クローズマグマ",
+            "text": "$(l:build/items/fullbottles#dragon_magma_full_bottle)ドラゴンマグマフルボトル$(/l)を使用することで変身可能。"
+        },
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダークローズ",
+			"text": "登場作品:$(li)仮面ライダービルド (2017年TV放送)$(br2)$(l:build/devices/build_driver#build_driver_cross_z)ビルドドライバー(クローズ)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 III$(li)耐性 II$(li)採掘速度上昇 III$(li)跳躍力上昇 IV$(li)火炎耐性$(li)攻撃力上昇 V"
+		},
+        {
+            "type": "patchouli:entity",
+            "anchor": "great",
+            "entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:build_driver_cross_z\",components:{custom_data:{slot_tex1:\"kamenridercraft:great_dragon_evol_bottle\"}},Count:1b},{id:\"kamenridercraft:buildlegs\",Count:1b},{id:\"kamenridercraft:buildtroso\",Count:1b},{id:\"kamenridercraft:buildhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+            "name": "グレートクローズ",
+            "text": "$(l:build/items/evolbottles#great_dragon_evol_bottle)グレートドラゴンエボルボトル$(/l)を使用することで変身可能。"
+        },
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダークローズ",
+			"text": "登場作品:$(li)仮面ライダービルド (2017年TV放送)$(br2)$(l:build/devices/build_driver#build_driver_cross_z)ビルドドライバー(クローズ)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 II$(li)耐性$(li)採掘速度上昇 II$(li)跳躍力上昇 II$(li)攻撃力上昇 III"
+		},
+        {
+            "type": "patchouli:entity",
+            "anchor": "cross_zevol",
+            "entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:build_driver_cross_z\",components:{custom_data:{slot_tex1:\"kamenridercraft:muscle_galaxy_full_bottle\"}},Count:1b},{id:\"kamenridercraft:buildlegs\",Count:1b},{id:\"kamenridercraft:buildtroso\",Count:1b},{id:\"kamenridercraft:buildhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+            "name": "クローズエボル",
+            "text": "$(l:build/items/fullbottles#muscle_galaxy_full_bottle)マッスルギャラクシーフルボトル$(/l)を使用することで変身可能。"
+        },
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダークローズ",
+			"text": "登場作品:$(li)ビルド NEW WORLD 仮面ライダークローズ (2019年Vシネマ発売)$(br2)$(l:build/devices/build_driver#build_driver_cross_z)ビルドドライバー(クローズ)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 IV$(li)耐性 III$(li)暗視$(li)採掘速度上昇 III$(li)跳躍力上昇 III$(li)攻撃力上昇 V$(li)飛行"
+		}
+	]
+}

@@ -1,0 +1,17 @@
+{
+	"name": "仮面ライダーギンガ",
+	"icon": "kamenridercraft:zi_o_logo",
+	"category": "kamenridercraft:zi_o/mobs",
+	"sortnum": 4,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"entity": "kamenridercraft:ginga",
+			"text": "$(l:misc/blocks/boss_blocks#ginga_boss_block)仮面ライダーギンガボスブロック$(/l)を破壊することで召喚可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダージオウ (2018年TV放送)$(br2)体力: 100$(br2)昼間のみダメージが通ります。$(br2)ドロップ品$(li)2-4 $(l:zi_o/items/blank_watch)ブランクライドウォッチ$(/l)$(li)1 $(l:zi_o/items/miridewatches#ginga_miridewatch)ギンガミライドウォッチ$(/l)$(li)1 $(l:zi_o/items/ginga_scope)ギンガスコープ$(/l)"
+		}
+	]
+}

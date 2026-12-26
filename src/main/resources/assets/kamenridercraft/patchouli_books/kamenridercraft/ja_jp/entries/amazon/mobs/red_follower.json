@@ -1,0 +1,17 @@
+{
+	"name": "赤ジューシャ",
+	"icon": "kamenridercraft:amazon_logo",
+	"category": "kamenridercraft:amazon/mobs",
+	"sortnum": 0,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"entity": "kamenridercraft:red_follower",
+			"text": "登場作品:$(li)仮面ライダーアマゾン (1974年TV放送)$(br)体力: 30"
+		},
+		{
+			"type": "patchouli:text",
+			"text": "出現場所: 砂漠、ジャングル、サバンナ、サバンナの高原、吹きさらしのサバンナ、海岸、荒野、侵食された荒野、森のある荒野$(br2)ドロップ品$(li)2-4 $(l:misc/items/rider_circuit)ライダーサーキット$(/l)$(li)1 $(l:misc/items/rider_circuit)ライダーサーキット$(/l) (50%)$(li)1 $(l:amazon/items/condorer_wheel)コンドラーホイール$(/l) (50%)$(li)1 $(l:fourze/items/astroswitches#clear_drill_switch)クリアドリルスイッチ$(/l) (4%)"
+		}
+	]
+}

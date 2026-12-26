@@ -1,0 +1,19 @@
+{
+	"name": "ゼクトルーパーベルト(シャドウ隊員)",
+	"icon": "kamenridercraft:shadow_trooper_belt",
+	"category": "kamenridercraft:kabuto/devices",
+	"sortnum": 4,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダーカブト (2006年TV放送)$(br2)$(l:kabuto/devices/armor)カブト装備一式$(/l)と共に装備すると$(l:kabuto/riders/shadow_trooper)ゼクトルーパー(シャドウ隊員)$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:shadow_trooper_belt",
+			"title": " ",
+          "text": "ドロップするmob:$(li)$(l:kabuto/mobs/shadow_trooper)ゼクトルーパー(シャドウ隊員)$(/l)"
+		}
+	]
+}

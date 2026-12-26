@@ -1,0 +1,19 @@
+{
+	"name": "深層ガイアメモリ鉱石",
+	"icon": "kamenridercraft:deepslate_gaiamemoryblock",
+	"category": "kamenridercraft:misc/blocks",
+	"sortnum": 20,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "採掘することで$(l:w/items/gaiamemory)ガイアメモリ破片$(/l)を入手できます。$(br2)鉄のツルハシかそれ以上のグレードのツルハシで採掘可能。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:deepslate_gaiamemoryblock",
+			"title": " ",
+			"text": "ドロップ品:$(li)1 $(l:w/items/gaiamemory)ガイアメモリ破片$(/l)"
+		}
+	]
+}

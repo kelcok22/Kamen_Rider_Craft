@@ -1,0 +1,19 @@
+{
+	"name": "パンドラパネル(西都)",
+	"icon": "kamenridercraft:pandora_panel_seito",
+	"category": "kamenridercraft:build/arsenal",
+	"sortnum": 17,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダービルド (2017年TV放送)$(br2)フルボトルを10スタックまで収納できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:pandora_panel_seito",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:build/mobs/build)仮面ライダービルド(葛城忍Ver.)$(/l)"
+		}
+	]
+}

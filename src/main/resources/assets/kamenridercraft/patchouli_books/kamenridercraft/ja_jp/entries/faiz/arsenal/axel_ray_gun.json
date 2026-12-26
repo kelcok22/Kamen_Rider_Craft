@@ -1,0 +1,19 @@
+{
+	"name": "アクセレイガン",
+	"icon": "kamenridercraft:axel_ray_gun",
+	"category": "kamenridercraft:faiz/arsenal",
+	"sortnum": 21,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダー555 (2003年TV放送)$(br2)$(l:faiz/mobs/riotrooper)ライオトルーパー$(/l)の使用する武器として登場しました。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:axel_ray_gun",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:faiz/mobs/riotrooper)ライオトルーパー$(/l)"
+		}
+	]
+}

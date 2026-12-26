@@ -1,0 +1,22 @@
+{
+	"name": "ガラの江戸村",
+	"icon": "kamenridercraft:ooo_logo",
+	"category": "kamenridercraft:ooo/structures",
+	"sortnum": 0,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"title": "ガラの江戸村",
+			"text": "登場作品:$(li)劇場版 仮面ライダーオーズ WONDERFUL 将軍と21のコアメダル (2011年劇場公開)$(br2)出現場所: 森林、平原$(br2)内部に4つ$(l:ooo/mobs/knight_soldier_mob)ナイト兵$(/l)のスポナーが生成されます。$(br2)チェストからのドロップ品:$(li)18 $(l:ooo/items/cellmedal)セルメダル$(/l)$(li)1 $(l:ooo/items/core_medals#cobra_medal)コブラメダル$(/l)$(li)1 $(l:ooo/items/core_medals#kame_medal)カメメダル$(/l)$(li)1 $(l:ooo/items/core_medals#wani_medal)ワニメダル$(/l)$(li)1 鉄の剣"
+		},
+		{
+			"type": "patchouli:image",
+			"border": true,
+			"images": [
+				"kamenridercraft:patchouli_books/kamenridercraft/images/gara_edo_village.png"
+			],
+			"title": " ",
+			"text": "$(li)4 石炭$(li)6 松明$(li)6 金インゴット"
+		}
+	]
+}

@@ -1,0 +1,19 @@
+{
+	"name": "ヘルヘイムの苗木",
+	"icon": "kamenridercraft:helheim_sapling",
+	"category": "kamenridercraft:misc/blocks",
+	"sortnum": 44,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "ヘルヘイムの木を育てることができます。(ヘルヘイムの森の外でも可)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:helheim_sapling",
+			"title": " ",
+			"text": "ドロップするブロック$(l:misc/blocks/helheim_leaves)ヘルヘイムの葉っぱ$(/l)"
+		}
+	]
+}

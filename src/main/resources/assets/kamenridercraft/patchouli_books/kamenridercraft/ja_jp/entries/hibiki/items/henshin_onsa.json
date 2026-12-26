@@ -1,0 +1,120 @@
+{
+	"name": "変身音叉",
+	"icon": "kamenridercraft:henshin_onsa",
+	"category": "kamenridercraft:hibiki/items",
+	"sortnum": 4,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"anchor": "henshin_onsa",
+			"text": "登場作品:$(li)仮面ライダー響鬼 (2005年TV放送)$(br2)$(l:hibiki/devices/ongekiko#hibikidriver)音撃鼓・火炎鼓$(/l)の作成に使用されます。$(br2)$(l:hibiki/devices/ongekiko#hibikidriver)音撃鼓・火炎鼓$(/l)装備時に使用すると$(l:hibiki/riders/hibiki#hibiki)基本フォーム$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:hibiki/henshin_onsa"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "henshin_onsa_kurenai",
+			"title": "変身音叉・音角(紅)",
+			"text": "登場作品:$(li)仮面ライダー響鬼 (2005年TV放送)$(br2)$(l:hibiki/devices/ongekiko#hibikidriver)音撃鼓・火炎鼓$(/l)装備時に使用すると$(l:hibiki/riders/hibiki#kurenai)響鬼紅$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:hibiki/henshin_onsa_kurenai"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "henshin_onsa_danki",
+			"title": "変身音叉(弾鬼)",
+			"text": "登場作品:$(li)仮面ライダー響鬼 (2005年TV放送)$(br2)$(l:hibiki/devices/ongekiko#dankidriver)音撃鼓・御影盤$(/l)の作成に使用されます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:hibiki/henshin_onsa_danki"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "henshin_onsa_eiki",
+			"title": "変身音叉(鋭鬼)",
+			"text": "登場作品:$(li)仮面ライダー響鬼 (2005年TV放送)$(br2)$(l:hibiki/devices/ongekiko#eikidriver)音撃鼓・白緑$(/l)の作成に使用されます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:hibiki/henshin_onsa_eiki"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "henshin_onsa_gouki",
+			"title": "変身音叉(剛鬼)",
+			"text": "登場作品:$(li)仮面ライダー響鬼 (2005年TV放送)$(br2)$(l:hibiki/devices/ongekiko#goukidriver)音撃鼓・金剛$(/l)の作成に使用されます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:hibiki/henshin_onsa_gouki"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "henshin_onsa_kyoki",
+			"title": "変身音叉(強鬼)",
+			"text": "登場作品:$(li)仮面ライダー響鬼 (2005年TV放送)$(br2)$(l:hibiki/devices/ongekiko#kyosukedriver)音撃鼓(強鬼)$(/l)の作成に使用されます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:hibiki/henshin_onsa_kyoki"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "henshin_onsa_kabuki",
+			"title": "変身音叉(歌舞鬼)",
+			"text": "登場作品:$(li)劇場版 仮面ライダー響鬼と7人の戦鬼 (2005年劇場公開)$(br2)$(l:hibiki/devices/ongekiko#kabukidriver)音撃鼓(歌舞鬼)$(/l)の作成に使用されます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:henshin_onsa_kabuki",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:hibiki/mobs/kabuki)仮面ライダー歌舞鬼$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "henshin_onsa_touki",
+			"title": "変身音叉(凍鬼)",
+			"text": "登場作品:$(li)劇場版 仮面ライダー響鬼と7人の戦鬼 (2005年劇場公開)$(br2)$(l:hibiki/devices/ongekiko#toukidriver)音撃鼓(凍鬼)$(/l)の作成に使用されます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:hibiki/henshin_onsa_touki"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "henshin_onsa_habataki",
+			"title": "変身音叉(羽撃鬼)",
+			"text": "登場作品:$(li)劇場版 仮面ライダー響鬼と7人の戦鬼 (2005年劇場公開)$(br2)$(l:hibiki/devices/ongekimei#habatakidriver)音撃鳴(羽撃鬼)$(/l)の作成に使用されます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:hibiki/henshin_onsa_habataki"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "henshin_onsa_kirameki",
+			"title": "変身音叉(煌鬼)",
+			"text": "登場作品:$(li)劇場版 仮面ライダー響鬼と7人の戦鬼 (2005年劇場公開)$(br2)$(l:hibiki/devices/ongekimei#kiramekidriver)音撃鳴(煌鬼)$(/l)の作成に使用されます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:hibiki/henshin_onsa_kirameki"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "henshin_onsa_nishiki",
+			"title": "変身音叉(西鬼)",
+			"text": "登場作品:$(li)劇場版 仮面ライダー響鬼と7人の戦鬼 (2005年劇場公開)$(br2)$(l:hibiki/devices/ongekiko#nishikidriver)音撃鼓(西鬼)$(/l)の作成に使用されます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:hibiki/henshin_onsa_nishiki"
+		}
+	]
+}

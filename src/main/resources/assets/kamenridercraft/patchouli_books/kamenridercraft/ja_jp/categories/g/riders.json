@@ -1,0 +1,7 @@
+{
+	"parent": "kamenridercraft:g/main",
+    "name": "仮面ライダーG",
+    "description": "",
+    "icon": "kamenridercraft:ghead",
+    "sortnum": 0
+}

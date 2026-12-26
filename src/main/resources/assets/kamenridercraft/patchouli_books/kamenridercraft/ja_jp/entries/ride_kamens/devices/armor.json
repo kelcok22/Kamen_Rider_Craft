@@ -1,0 +1,24 @@
+{
+	"name": "ライドカメンズ装備一式",
+	"icon": "kamenridercraft:ride_kamens_head",
+	"category": "kamenridercraft:ride_kamens/devices",
+	"sortnum": 0,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "ライドカメンズ系ライダーのベルトと共に装備することで、該当するライダーに変身することができます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:ride_kamens/ride_kamens_head"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:ride_kamens/ride_kamens_troso"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:ride_kamens/ride_kamens_legs"
+		}
+	]
+}

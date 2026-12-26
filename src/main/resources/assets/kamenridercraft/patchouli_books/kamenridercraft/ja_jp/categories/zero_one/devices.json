@@ -1,0 +1,7 @@
+{
+	"parent": "kamenridercraft:zero_one/main",
+    "name": "変身ベルト",
+    "description": "ゼロワンに関連するライダーと怪人の変身ベルト及び防具一覧です。また、このカテゴリ内の武器は$(l:zero_one/items/hiden_metal)Hiden Metal(飛電メタル)$(/l)を使い金床で修理することが可能です。",
+    "icon": "kamenridercraft:hiden_zero_one_driver",
+    "sortnum": 1
+}

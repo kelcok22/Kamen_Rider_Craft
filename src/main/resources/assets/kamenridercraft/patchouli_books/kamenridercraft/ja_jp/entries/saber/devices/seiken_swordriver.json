@@ -1,0 +1,51 @@
+{
+	"name": "聖剣ソードライバー",
+	"icon": "kamenridercraft:seiken_swordriver_saber",
+	"category": "kamenridercraft:saber/devices",
+	"sortnum": 1,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"anchor": "seiken_swordriver_saber",
+			"text": "登場作品:$(li)仮面ライダーセイバー (2020年TV放送)$(br2)$(l:saber/devices/armor)セイバー装備一式$(/l)と共に装備すると$(l:saber/riders/saber)仮面ライダーセイバー$(/l)に変身できます。$(br2)聖剣を1スタック、ワンダーライドブックを3スタック分まで収納できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:saber/seiken_swordriver_saber"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "seiken_swordriver_blades",
+			"title": "聖剣ソードライバー (ブレイズ)",
+			"text": "登場作品:$(li)仮面ライダーセイバー (2020年TV放送)$(br2)$(l:saber/devices/armor)セイバー装備一式$(/l)と共に装備すると$(l:saber/riders/blades)仮面ライダーブレイズ$(/l)に変身できます。$(br2)聖剣を1スタック、ワンダーライドブックを3スタック分まで収納できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:saber/seiken_swordriver_blades"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "seiken_swordriver_espada",
+			"title": "聖剣ソードライバー (エスパーダ)",
+			"text": "登場作品:$(li)仮面ライダーセイバー (2020年TV放送)$(br2)$(l:saber/devices/armor)セイバー装備一式$(/l)と共に装備すると$(l:saber/riders/espada)仮面ライダーエスパーダ$(/l)に変身できます。$(br2)聖剣を1スタック、ワンダーライドブックを3スタック分まで収納できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:saber/seiken_swordriver_espada"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "seiken_swordriver_desast",
+			"title": "聖剣ソードライバー (デザスト)",
+			"text": "登場作品:$(li)仮面ライダーアウトサイダーズ (2022年配信開始)$(br2)$(l:saber/devices/armor)セイバー装備一式$(/l)と共に装備すると$(l:saber/riders/desast)仮面ライダーデザスト$(/l)に変身できます。$(br2)聖剣を1スタック、ワンダーライドブックを3スタック分まで収納できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:saber/seiken_swordriver_desast"
+		}
+	]
+}

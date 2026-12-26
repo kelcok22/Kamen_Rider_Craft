@@ -1,0 +1,16 @@
+{
+	"name": "チョコダンガン",
+	"icon": "kamenridercraft:chocodangun",
+	"category": "kamenridercraft:gavv/arsenal",
+	"sortnum": 3,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダーガヴ (2024年TV放送)$(br2)$(l:gavv/riders/gavv#chocodan)チョコダンフォーム$(/l)の使用する武器として登場しました。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:gavv/chocodangun"
+		}
+	]
+}

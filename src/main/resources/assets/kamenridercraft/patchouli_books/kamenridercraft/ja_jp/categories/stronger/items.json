@@ -1,0 +1,7 @@
+{
+	"parent": "kamenridercraft:stronger/main",
+    "name": "アイテム",
+    "description": "装備以外の仮面ライダーストロンガーに関連するアイテムの一覧です。",
+    "icon": "kamenridercraft:electrer_core",
+    "sortnum": 2
+}

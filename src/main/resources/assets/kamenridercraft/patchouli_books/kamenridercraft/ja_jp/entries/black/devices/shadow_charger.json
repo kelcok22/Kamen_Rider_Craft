@@ -1,0 +1,17 @@
+{
+	"name": "シャドーチャージャー",
+	"icon": "kamenridercraft:shadow_charger",
+	"category": "kamenridercraft:black/devices",
+	"sortnum": 1,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダーBLACK (1987年TV放送)$(br2)$(l:black/devices/armor)BLACK装備一式$(/l)と共に装備すると$(l:black/riders/shadow_moon)シャドームーン$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:black/shadow_charger",
+          "text": "ドロップするmob:$(li)$(l:black/mobs/shadow_moon)シャドームーン$(/l)"
+		}
+	]
+}

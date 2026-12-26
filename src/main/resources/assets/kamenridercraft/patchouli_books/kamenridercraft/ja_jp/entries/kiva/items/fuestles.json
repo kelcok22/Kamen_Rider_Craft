@@ -1,0 +1,250 @@
+{
+	"name": "フエッスル",
+	"icon": "kamenridercraft:wakeupfuestle",
+	"category": "kamenridercraft:kiva/items",
+	"sortnum": 2,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"anchor": "wakeupfuestle",
+			"text": "登場作品:$(li)仮面ライダーキバ (2008年TV放送)$(br2)$(l:kiva/devices/kivadriver)キバットベルト$(/l)の作成に使用されます。$(br2)$(l:kiva/devices/kivadriver)キバットベルト$(/l)装備時に使用することで$(l:kiva/riders/kiva#kiva)キバフォーム$(/l)または$(l:kiva/riders/kiva#dogabaki)ドガバキフォーム$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:wakeupfuestle",
+			"text": "$(l:kiva/structures/shoodoran)シュードラン$(/l)または$(l:kiva/structures/castle_doran)キャッスルドラン$(/l)内部にて入手可能。$(br2)ドロップするブロック:$(li)$(l:misc/blocks/stone_kiva)フエッスル鉱石$(/l)$(li)$(l:misc/blocks/deepslate_stone_kiva)深層フエッスル鉱石$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "garulufuestle",
+			"title": "ガルルフエッスル",
+			"text": "登場作品:$(li)仮面ライダーキバ (2008年TV放送)$(br2)$(l:kiva/devices/kivadriver)キバットベルト$(/l)装備時に使用することで$(l:kiva/riders/kiva#garulu)ガルルフォーム$(/l)または$(l:kiva/riders/kiva#dogabaki)ドガバキフォーム$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:garulufuestle",
+			"title": " ",
+			"text": "ドロップするブロック:$(li)$(l:misc/blocks/stone_kiva)フエッスル鉱石$(/l)$(li)$(l:misc/blocks/deepslate_stone_kiva)深層フエッスル鉱石$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "basshaafuestle",
+			"title": "バッシャーフエッスル",
+			"text": "登場作品:$(li)仮面ライダーキバ (2008年TV放送)$(br2)$(l:kiva/devices/kivadriver)キバットベルト$(/l)装備時に使用することで$(l:kiva/riders/kiva#basshaa)バッシャーフォーム$(/l)または$(l:kiva/riders/kiva#dogabaki)ドガバキフォーム$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:basshaafuestle",
+			"title": " ",
+			"text": "ドロップするブロック:$(li)$(l:misc/blocks/stone_kiva)フエッスル鉱石$(/l)$(li)$(l:misc/blocks/deepslate_stone_kiva)深層フエッスル鉱石$(/l)"
+		},
+      {
+        "type": "patchouli:text",
+        "anchor": "doggafuestle",
+        "title": "ドッガフエッスル",
+        "text": "登場作品:$(li)仮面ライダーキバ (2008年TV放送)$(br2)$(l:kiva/devices/kivadriver)キバットベルト$(/l)装備時に使用することで$(l:kiva/riders/kiva#dogga)ドッガフォーム$(/l)または$(l:kiva/riders/kiva#dogabaki)ドガバキフォーム$(/l)に変身できます。"
+      },
+      {
+        "type": "patchouli:spotlight",
+        "link_recipe": true,
+        "item": "kamenridercraft:doggafuestle",
+        "title": " ",
+        "text": "ドロップするブロック:$(li)$(l:misc/blocks/stone_kiva)フエッスル鉱石$(/l)$(li)$(l:misc/blocks/deepslate_stone_kiva)深層フエッスル鉱石$(/l)"
+      },
+      {
+        "type": "patchouli:text",
+        "anchor": "doranfuestle",
+        "title": "ドランフエッスル",
+        "text": "登場作品:$(li)仮面ライダーキバ (2008年TV放送)"
+      },
+      {
+        "type": "patchouli:spotlight",
+        "link_recipe": true,
+        "item": "kamenridercraft:doranfuestle",
+        "title": " ",
+        "text": "$(l:kiva/structures/castle_doran)キャッスルドラン$(/l)内部にて入手可能。"
+      },
+      {
+        "type": "patchouli:text",
+        "anchor": "buroonfuestle",
+        "title": "ブロンフエッスル",
+        "text": "登場作品:$(li)仮面ライダーキバ (2008年TV放送)"
+      },
+      {
+        "type": "patchouli:spotlight",
+        "link_recipe": true,
+        "item": "kamenridercraft:buroonfuestle",
+        "title": " ",
+        "text": "$(l:kiva/structures/castle_doran)キャッスルドラン$(/l)内部にて入手可能。"
+      },
+		{
+			"type": "patchouli:text",
+			"anchor": "tatsulot",
+			"title": "タツロット",
+			"text": "登場作品:$(li)仮面ライダーキバ (2008年TV放送)$(br2)$(l:kiva/devices/kivadriver)キバットベルト$(/l)装備時に使用することで$(l:kiva/riders/kiva#emperor)エンペラーフォーム$(/l)または$(l:kiva/riders/kiva#dogabaki_emperor)ドガバキエンペラー$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:tatsulot",
+			"title": " ",
+			"text": "ドロップするブロック:$(li)$(l:misc/blocks/stone_kiva)フエッスル鉱石$(/l)$(li)$(l:misc/blocks/deepslate_stone_kiva)深層フエッスル鉱石$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "kiva_says_fuestle",
+			"title": "キバッテフエッスル",
+			"text": "登場作品:$(li)てれびくん (2008年8月号)$(br2)$(l:kiva/devices/kivadriver)キバットベルト$(/l)装備時に使用することで$(l:kiva/riders/kiva#red_emperor)エンペラーフォームレッドバージョン$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:kiva_says_fuestle",
+			"title": " ",
+			"text": "ドロップするブロック:$(li)$(l:misc/blocks/stone_kiva)フエッスル鉱石$(/l)$(li)$(l:misc/blocks/deepslate_stone_kiva)深層フエッスル鉱石$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "knucklefuestle",
+			"title": "ナックルフエッスル",
+			"text": "登場作品:$(li)仮面ライダーキバ (2008年TV放送)$(br2)$(l:kiva/devices/ixa_belt#ixa_belt)イクサベルト$(/l)の作成に使用されます。$(br2)$(l:kiva/devices/ixa_belt#ixa_belt)イクサベルト$(/l)装備時に使用することで$(l:kiva/riders/ixa#save)セーブモード$(/l)または$(l:kiva/riders/ixa#burst)バーストモード$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:knucklefuestle",
+			"title": " ",
+			"text": "ドロップするブロック:$(li)$(l:misc/blocks/deepslate_stone_kiva)深層フエッスル鉱石$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "caliburfuestle",
+			"title": "カリバーフエッスル",
+			"text": "登場作品:$(li)仮面ライダーキバ (2008年TV放送)$(br2)$(l:kiva/arsenal/ixa_caliber)イクサカリバー$(/l)の作成に使用されます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:caliburfuestle",
+			"title": " ",
+			"text": "ドロップするブロック:$(li)$(l:misc/blocks/deepslate_stone_kiva)深層フエッスル鉱石$(/l)"
+		},
+      {
+        "type": "patchouli:text",
+        "anchor": "fakegarulufuestle",
+        "title": "フェイクガルルフエッスル",
+        "text": "登場作品:$(li)仮面ライダーキバ (2008年TV放送)"
+      },
+      {
+        "type": "kamenridercraft:fuestle_replicator",
+        "base": "kamenridercraft:fuestlefake",
+        "modifier": "kamenridercraft:garulufuestle",
+        "result": "kamenridercraft:fakegarulufuestle"
+      },
+      {
+        "type": "patchouli:text",
+        "anchor": "fakebasshaafuestle",
+        "title": "フェイクバッシャーフエッスル",
+        "text": "登場作品:$(li)仮面ライダーキバ (2008年TV放送)"
+      },
+      {
+        "type": "kamenridercraft:fuestle_replicator",
+        "base": "kamenridercraft:fuestlefake",
+        "modifier": "kamenridercraft:basshaafuestle",
+        "result": "kamenridercraft:fakebasshaafuestle"
+      },
+      {
+        "type": "patchouli:text",
+        "anchor": "fakedoggafuestle",
+        "title": "フェイクドッガフエッスル",
+        "text": "登場作品:$(li)仮面ライダーキバ (2008年TV放送)"
+      },
+      {
+        "type": "kamenridercraft:fuestle_replicator",
+        "base": "kamenridercraft:fuestlefake",
+        "modifier": "kamenridercraft:doggafuestle",
+        "result": "kamenridercraft:fakedoggafuestle"
+      },
+		{
+			"type": "patchouli:text",
+			"anchor": "risingfuestle",
+			"title": "ライザーフエッスル",
+			"text": "登場作品:$(li)仮面ライダーキバ (2008年TV放送)$(br2)$(l:kiva/devices/ixa_belt#ixa_belt)イクサベルト$(/l)装備時に使用することで$(l:kiva/riders/ixa#rising)ライジングイクサ$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:risingfuestle",
+			"title": " ",
+			"text": "ドロップするブロック:$(li)$(l:misc/blocks/deepslate_stone_kiva)深層フエッスル鉱石$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "sagafuestle",
+			"title": "ウェイクアップフエッスル(サガ)",
+			"text": "登場作品:$(li)仮面ライダーキバ (2008年TV放送)$(br2)$(l:kiva/devices/sagarc_belt)サガークベルト$(/l)の作成に使用されます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:sagafuestle",
+			"title": " ",
+			"text": "$(l:kiva/structures/shoodoran)シュードラン$(/l)内部にて入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "darkwakeupfuestle",
+			"title": "ウェイクアップフエッスル(ダークキバ)",
+			"text": "登場作品:$(li)仮面ライダーキバ (2008年TV放送)$(br2)$(l:kiva/devices/darkkivadriver)ダークキバットベルト$(/l)の作成に使用されます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:darkwakeupfuestle",
+			"title": " ",
+			"text": "$(l:kiva/structures/shoodoran)シュードラン$(/l)内部にて入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "newwakeupfuestle",
+			"title": "ウェイクアップフエッスル(IV世)",
+			"text": "登場作品:$(li)仮面ライダーキバ (2008年TV放送)$(br2)$(l:kiva/devices/newkivadriver)キバットベルト(IV世)$(/l)の作成に使用されます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:newwakeupfuestle",
+			"title": " ",
+			"text": "$(l:kiva/structures/shoodoran)シュードラン$(/l)内部にて入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "keyfuestle",
+			"title": "ウェイクアップフエッスル(レイ/アーク)",
+			"text": "登場作品:$(li)劇場版 仮面ライダーキバ 魔界城の王 (2008年劇場公開)$(br2)$(l:kiva/devices/reydriver)レイキバットベルト$(/l)の作成に使用されます。$(br2)$(l:kiva/devices/arcdriver)アークキバットベルト$(/l)の作成に使用されます。$(br2)$(l:kiva/devices/kivadriver)キバットベルト$(/l)装備時に使用することで$(l:kiva/riders/kiva#flight_style)飛翔体$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:keyfuestle",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:kiva/mobs/arc)仮面ライダーアーク$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "kivalafuestle",
+			"title": "ウェイクアップフエッスル(キバーラ)",
+			"text": "登場作品:$(li)仮面ライダー×仮面ライダー W&ディケイド MOVIE大戦2010 (2009年劇場公開)$(br2)$(l:kiva/devices/kivaladriver)キバーラベルト$(/l)の作成に使用されます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:kivalafuestle",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:kiva/mobs/arc)仮面ライダーアーク$(/l) ($(l:decade/items/decade_camera)ブラックバードフライ$(/l)を所持している状態でのみドロップ)"
+		}
+	]
+}

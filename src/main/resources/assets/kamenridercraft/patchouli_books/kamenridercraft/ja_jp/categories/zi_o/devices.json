@@ -1,0 +1,7 @@
+{
+	"parent": "kamenridercraft:zi_o/main",
+    "name": "変身ベルト",
+    "description": "仮面ライダージオウに関連するライダーと怪人の変身ベルト及び防具一覧です。また、このカテゴリ内の武器は$(l:zi_o/items/blank_watch)ブランクライドウォッチ$(/l)を使い金床で修理することが可能です。",
+    "icon": "kamenridercraft:ziku_driver_zi_o",
+    "sortnum": 1
+}

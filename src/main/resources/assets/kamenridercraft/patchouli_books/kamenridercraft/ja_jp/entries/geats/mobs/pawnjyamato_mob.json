@@ -1,0 +1,17 @@
+{
+	"name": "ポーンジャマト",
+	"icon": "kamenridercraft:geats_logo",
+	"category": "kamenridercraft:geats/mobs",
+	"sortnum": 0,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"entity": "kamenridercraft:pawnjyamato_mob",
+			"text": "登場作品:$(li)仮面ライダーギーツ (2022年TV放送)$(br)体力: 30"
+		},
+		{
+			"type": "patchouli:text",
+			"text": "出現場所: ジャングル、竹林、暗い森、マングローブの沼地、シラカバの原生林、タイガの原生林$(br2)ドロップ品$(li)2-4 $(l:geats/items/blank_rider_core_id)ブランクライダーのコアID$(/l) (50%)$(li)1 $(l:geats/items/hatena_mission_box)ハテナミッションボックス002$(/l) (50%)$(br2)撃破時に出現$(li)$(l:geats/mobs/jyamatorider)ジャマトライダー$(/l) (10%)"
+		}
+	]
+}

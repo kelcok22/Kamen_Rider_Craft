@@ -1,0 +1,30 @@
+{
+	"name": "アンクポイント",
+	"icon": "kamenridercraft:ank_point",
+	"category": "kamenridercraft:agito/devices",
+	"sortnum": 2,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"anchor": "ank_point",
+			"text": "登場作品:$(li)仮面ライダーアギト (2001年TV放送)$(br2)$(l:agito/devices/armor)アギト装備一式$(/l)と共に装備すると$(l:agito/riders/another_agito)仮面ライダーアナザーアギト$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:agito/ank_point",
+          "text": "ドロップするmob:$(li)$(l:agito/mobs/another_agito)仮面ライダーアナザーアギト$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "ank_point_burning",
+			"title": "アンクポイント(真島浩二)",
+			"text": "登場作品:$(li)S.I.C. HERO SAGA MASKED RIDER AGITΩ EDITION -仮面ライダーになってしまった男- (2012年小説刊行)$(br2)$(l:agito/devices/armor)アギト装備一式$(/l)と共に装備すると$(l:agito/riders/another_agito_kouji_majima)仮面ライダーアナザーアギト (真島浩二)$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:agito/ank_point_burning"
+		}
+	]
+}

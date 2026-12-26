@@ -1,0 +1,19 @@
+{
+	"name": "うーたん",
+	"icon": "kamenridercraft:utan",
+	"category": "kamenridercraft:misc/blocks",
+	"sortnum": 50,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダービルド (2017年TV放送)$(br2)頭に装備出来ます。"
+		},
+      {
+        "type": "patchouli:spotlight",
+        "link_recipe": true,
+        "item": "kamenridercraft:utan",
+        "title": " ",
+        "text": "$(l:misc/city/urban_area#nascita)カフェ Nascita$(/l)内部にて入手可能。"
+      }
+    ]
+}

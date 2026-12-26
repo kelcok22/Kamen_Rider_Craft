@@ -1,0 +1,289 @@
+{
+	"name": "ボスブロック",
+	"icon": "kamenridercraft:gaoh_boss_block",
+	"category": "kamenridercraft:misc/blocks",
+	"sortnum": 0,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "これらのブロックを採掘するとボスmobが出現します。シルクタッチのエンチャントの付与されたツルハシで採掘するとブロックを失わずにボスを召喚できます。"
+		},
+      {
+        "type": "patchouli:crafting",
+		"anchor": "n_daguva_zeba_boss_block",
+        "recipe": "kamenridercraft:kuuga/n_daguva_zeba_boss_block",
+        "text": "採掘すると出現:$(l:kuuga/mobs/n_daguva_zeba)ン・ダグバ・ゼバ$(/l)"
+      },
+      {
+        "type": "patchouli:crafting",
+		"anchor": "odin_boss_block",
+        "recipe": "kamenridercraft:ryuki/odin_boss_block",
+        "text": "採掘すると出現:$(l:ryuki/mobs/odin)仮面ライダーオーディン$(/l)"
+      },
+      {
+        "type": "patchouli:spotlight",
+        "link_recipe": true,
+        "anchor": "faiz_boss_block",
+        "item": "kamenridercraft:faiz_boss_block",
+        "text": "$(l:misc/city/centers#shocker_base)ショッカー秘密基地$(/l)内部で入手可能。$(br2)採掘すると出現:$(l:faiz/mobs/faiz)仮面ライダーファイズ$(/l)"
+      },
+      {
+        "type": "patchouli:spotlight",
+        "link_recipe": true,
+        "anchor": "gaoh_boss_block",
+        "item": "kamenridercraft:gaoh_boss_block",
+        "text": "$(l:den_o/structures/gaohliner)ガオウライナー$(/l)内部で入手可能。$(br2)採掘すると出現:$(l:den_o/mobs/gaoh)仮面ライダーガオウ$(/l)"
+      },
+      {
+        "type": "patchouli:spotlight",
+        "link_recipe": true,
+        "anchor": "arc_boss_block",
+        "item": "kamenridercraft:arc_boss_block",
+        "text": "$(l:kiva/structures/kiva_crater)キバのクレーター$(/l)内部で入手可能。$(br2)採掘すると出現:$(l:kiva/mobs/arc)仮面ライダーアーク$(/l)"
+      },
+      {
+        "type": "patchouli:spotlight",
+        "link_recipe": true,
+        "anchor": "decade_violent_emotion_boss_block",
+        "item": "kamenridercraft:decade_violent_emotion_boss_block",
+        "text": "$(l:misc/city/centers#shocker_base)ショッカー秘密基地$(/l)内部で入手可能。$(br2)採掘すると出現:$(l:decade/mobs/decade_violent)仮面ライダーディケイド激情態$(/l)"
+      },
+      {
+        "type": "patchouli:spotlight",
+        "link_recipe": true,
+        "anchor": "taboo_boss_block",
+        "item": "kamenridercraft:taboo_boss_block",
+        "text": "ドロップするmob:$(li)$(l:w/mobs/masquerade)マスカレイド・ドーパント$(/l)$(br2)採掘すると出現:$(l:w/mobs/taboo_dopant)タブー・ドーパント$(/l)"
+      },
+      {
+        "type": "patchouli:spotlight",
+        "link_recipe": true,
+        "anchor": "terror_boss_block",
+        "item": "kamenridercraft:terror_boss_block",
+        "text": "サバイバルでの入手は現時点で不可能です。$(br2)採掘すると出現:$(l:w/mobs/terror_dopant)テラー・ドーパント$(/l)"
+      },
+		{
+			"type": "patchouli:crafting",
+			"anchor": "poseidon_boss_block",
+			"recipe": "kamenridercraft:ooo/poseidon_boss_block",
+			"text": "採掘すると出現:$(l:ooo/mobs/poseidon)仮面ライダーポセイドン$(/l)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"anchor": "core_boss_block",
+			"item": "kamenridercraft:core_boss_block",
+			"text": "$(l:w/structures/earths_core)地球の記憶の泉$(/l)内部で入手可能。$(br2)採掘すると出現:$(l:ooo/mobs/core)仮面ライダーコア$(/l)"
+		},
+		{
+			"type": "patchouli:crafting",
+			"anchor": "powered_up_core_boss_block",
+			"recipe": "kamenridercraft:ooo/powered_up_core_boss_block",
+			"text": "採掘すると出現:$(l:ooo/mobs/powered_up_core)仮面ライダーコア（強化形態）$(/l)"
+		},
+		{
+			"type": "patchouli:crafting",
+			"anchor": "ancient_ooo_boss_block",
+			"recipe": "kamenridercraft:ooo/ancient_ooo_boss_block",
+			"text": "採掘すると出現:$(l:ooo/mobs/ancient_ooo)古代王オーズ$(/l)"
+		},
+		{
+			"type": "patchouli:crafting",
+			"anchor": "goda_boss_block",
+			"recipe": "kamenridercraft:ooo/goda_boss_block",
+			"text": "採掘すると出現:$(l:ooo/mobs/goda)仮面ライダーゴーダ$(/l)"
+		},
+		{
+			"type": "patchouli:crafting",
+			"anchor": "super_gingaoh_boss_block",
+			"recipe": "kamenridercraft:fourze/super_gingaoh_boss_block",
+			"text": "採掘すると出現:$(l:fourze/mobs/super_gingaoh)超銀河王$(/l)"
+		},
+		{
+			"type": "patchouli:crafting",
+			"anchor": "wiseman_boss_block",
+			"recipe": "kamenridercraft:wizard/wiseman_boss_block",
+			"text": "採掘すると出現:$(l:wizard/mobs/wiseman)仮面ライダーワイズマン$(/l)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"anchor": "rosyuo_boss_block",
+			"item": "kamenridercraft:rosyuo_boss_block",
+			"text": "$(l:gaim/structures/rosyuo_helheim_city)ロシュオの廃都市$(/l)内部で入手可能。$(br2)採掘すると出現:$(l:gaim/mobs/rosyuo)ロシュオ$(/l)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"anchor": "redyue_boss_block",
+			"item": "kamenridercraft:redyue_boss_block",
+			"text": "$(l:gaim/structures/redyue_helheim_city)レデュエの遺跡$(/l)内部で入手可能。$(br2)採掘すると出現:$(l:gaim/mobs/redyue)レデュエ$(/l)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"anchor": "demushu_boss_block",
+			"item": "kamenridercraft:demushu_boss_block",
+			"text": "$(l:gaim/structures/demushu_helheim_city)デェムシュの洞窟$(/l)内部で入手可能。$(br2)採掘すると出現:$(l:gaim/mobs/demushu)デェムシュ$(/l)"
+		},
+		{
+			"type": "patchouli:crafting",
+			"anchor": "lord_baron_boss_block",
+			"recipe": "kamenridercraft:gaim/lord_baron_boss_block",
+			"text": "採掘すると出現:$(l:gaim/mobs/lord_baron)ロードバロン$(/l)"
+		},
+      {
+        "type": "patchouli:spotlight",
+        "link_recipe": true,
+        "anchor": "megahex_boss_block",
+        "item": "kamenridercraft:megahex_boss_block",
+        "text": "$(l:gaim/structures/megahex_planet)惑星メガヘクス$(/l)内部で入手可能。$(br2)採掘すると出現:$(l:gaim/mobs/megahex)メガヘクス$(/l)"
+      },
+		{
+			"type": "patchouli:crafting",
+			"anchor": "gord_drive_boss_block",
+			"recipe": "kamenridercraft:drive/gord_drive_boss_block",
+			"text": "採掘すると出現:$(l:drive/mobs/gord_drive)ゴルドドライブ$(/l)"
+		},
+		{
+			"type": "patchouli:crafting",
+			"anchor": "cronus_boss_block",
+			"recipe": "kamenridercraft:exaid/cronus_block",
+			"text": "採掘すると出現:$(l:ex_aid/mobs/cronus)仮面ライダークロノス$(/l)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"anchor": "night_rogue_boss_block",
+			"item": "kamenridercraft:night_rogue_boss_block",
+			"text": "$(l:build/structures/rogue_base)ファウストの基地$(/l)内部で入手可能。$(br2)採掘すると出現:$(l:build/mobs/night_rogue)ナイトローグ$(/l)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"anchor": "hokuto_trio_boss_block",
+			"item": "kamenridercraft:hokuto_trio_boss_block",
+			"text": "$(l:build/structures/pandora_tower)パンドラタワー$(/l)内部で入手可能。$(br2)採掘すると出現:$(l:build/mobs/stag_lost_smash)スタッグロストスマッシュ$(/l)、$(l:build/mobs/owl_lost_smash)オウルロストスマッシュ$(/l)、$(l:build/mobs/castle_lost_smash)キャッスルロストスマッシュ$(/l)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"anchor": "hell_bros_boss_block",
+			"item": "kamenridercraft:hell_bros_boss_block",
+			"text": "$(l:build/structures/pandora_tower)パンドラタワー$(/l)内部で入手可能。$(br2)採掘すると出現:$(l:build/mobs/engine_bros)エンジンブロス$(/l)、$(l:build/mobs/remocon_bros)リモコンブロス$(/l)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"anchor": "mad_rogue_boss_block",
+			"item": "kamenridercraft:mad_rogue_boss_block",
+			"text": "$(l:build/structures/pandora_tower)パンドラタワー$(/l)内部で入手可能。$(br2)採掘すると出現:$(l:build/mobs/mad_rogue)仮面ライダーマッドローグ$(/l)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"anchor": "evol_boss_block",
+			"item": "kamenridercraft:evol_boss_block",
+			"text": "$(l:build/structures/pandora_tower)パンドラタワー$(/l)内部で入手可能。$(br2)採掘すると出現:$(l:build/mobs/evol)仮面ライダーエボル$(/l)"
+		},
+        {
+          "type": "patchouli:crafting",
+          "anchor": "bikaiser_boss_block",
+          "recipe": "kamenridercraft:build/bikaiser_boss_block",
+          "text": "採掘すると出現:$(l:build/mobs/bikaiser)バイカイザー$(/l)"
+        },
+		{
+			"type": "patchouli:crafting",
+			"anchor": "woz_boss_block",
+			"recipe": "kamenridercraft:zi_o/woz_boss_block",
+			"text": "採掘すると出現:$(l:zi_o/mobs/woz)仮面ライダーウォズ（白ウォズ）$(/l)"
+		},
+      {
+        "type": "patchouli:spotlight",
+        "link_recipe": true,
+        "anchor": "yaminin_boss_block",
+        "item": "kamenridercraft:yaminin_boss_block",
+        "text": "$(l:misc/villagers#wandering_trader)行商人$(/l)との取引で入手可能。$(br2)採掘すると出現:$(l:zi_o/mobs/yaminin)闇忍$(/l)"
+      },
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"anchor": "ginga_boss_block",
+			"item": "kamenridercraft:ginga_boss_block",
+			"text": "$(l:zi_o/structures/ginga_meteor)ギンガの隕石$(/l)内部で入手可能。$(br2)採掘すると出現:$(l:zi_o/mobs/ginga)仮面ライダーギンガ$(/l)"
+		},{
+        "type": "patchouli:crafting",
+        "anchor": "quartzer_boss_block",
+        "recipe": "kamenridercraft:zi_o/quartzer_boss_block",
+        "text": "採掘すると出現:$(l:zi_o/mobs/barlckxs)仮面ライダーバールクス$(/l)、$(l:zi_o/mobs/zonjis)仮面ライダーゾンジス$(/l)、$(l:zi_o/mobs/zamonas)仮面ライダーザモナス$(/l)"
+      },
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"anchor": "horobi_boss_block",
+			"item": "kamenridercraft:horobi_boss_block",
+			"text": "$(l:zero_one/structures/daybreak_town)デイブレイクタウン$(/l)内部で入手可能。$(br2)採掘すると出現:$(l:zero_one/mobs/horobi)仮面ライダー亡$(/l)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"anchor": "ikazuchi_boss_block",
+			"item": "kamenridercraft:ikazuchi_boss_block",
+			"text": "ドロップするmob:$(li)$(l:zero_one/mobs/dodo_magia)ドードーマギア$(/l)$(br2)採掘すると出現:$(l:zero_one/mobs/ikazuchi)仮面ライダー雷$(/l)"
+		},
+		{
+			"type": "patchouli:crafting",
+			"anchor": "ark_one_boss_block",
+			"recipe": "kamenridercraft:zero_one/ark_one_boss_block",
+			"text": "採掘すると出現:$(l:zero_one/mobs/ark_zero)仮面ライダーアークゼロ$(/l)"
+		},
+      {
+        "type": "patchouli:crafting",
+        "anchor": "zein_boss_block",
+        "recipe": "kamenridercraft:zero_one/zein_boss_block",
+        "text": "採掘すると出現:$(l:zero_one/mobs/zein)仮面ライダーゼイン$(/l)"
+      },
+		{
+			"type": "patchouli:crafting",
+			"anchor": "sabela_boss_block",
+			"recipe": "kamenridercraft:saber/sabela_boss_block",
+			"text": "採掘すると出現:$(l:saber/mobs/sabela)仮面ライダーサーベラ$(/l)"
+		},
+		{
+			"type": "patchouli:crafting",
+			"anchor": "durendal_boss_block",
+			"recipe": "kamenridercraft:saber/durendal_boss_block",
+			"text": "採掘すると出現:$(l:saber/mobs/durendal)仮面ライダーデュランダル$(/l)"
+		},
+		{
+			"type": "patchouli:crafting",
+			"anchor": "solomon_boss_block",
+			"recipe": "kamenridercraft:saber/solomon_boss_block",
+			"text": "採掘すると出現:$(l:saber/mobs/solomon)仮面ライダーソロモン$(/l)"
+		},
+      {
+        "type": "patchouli:crafting",
+        "anchor": "storious_boss_block",
+        "recipe": "kamenridercraft:saber/storious_boss_block",
+        "text": "採掘すると出現:$(l:saber/mobs/storious_rider)仮面ライダーストリウス$(/l)"
+      },
+      {
+        "type": "patchouli:crafting",
+        "anchor": "eld_boss_block",
+        "recipe": "kamenridercraft:gotchard/eld_boss_block",
+        "text": "採掘すると出現:$(l:gotchard/mobs/eld)仮面ライダーエルド$(/l)"
+      },
+      {
+        "type": "patchouli:crafting",
+        "anchor": "bocca_boss_block",
+        "recipe": "kamenridercraft:gavv/bocca_boss_block",
+        "text": "採掘すると出現:$(l:gavv/mobs/bocca_jaldak)ボッカ・ジャルダック$(/l)"
+      },
+      {
+        "type": "patchouli:crafting",
+        "anchor": "caries_boss_block",
+        "recipe": "kamenridercraft:gavv/caries_boss_block",
+        "text": "採掘すると出現:$(l:gavv/mobs/caries)仮面ライダーカリエス$(/l)"
+      }
+	]
+}

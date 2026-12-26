@@ -1,0 +1,16 @@
+{
+	"name": "モモタケン",
+	"icon": "kamenridercraft:momotaken",
+	"category": "kamenridercraft:den_o/arsenal",
+	"sortnum": 11,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)オーズ・電王・オールライダー レッツゴー仮面ライダー (2011年劇場公開)$(br2)$(l:den_o/riders/new_den_o)仮面ライダーNEW電王$(/l)の使用する武器として登場しました。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:den_o/momotaken"
+		}
+	]
+}

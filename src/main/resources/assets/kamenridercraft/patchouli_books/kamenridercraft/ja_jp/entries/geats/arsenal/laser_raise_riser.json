@@ -1,0 +1,16 @@
+{
+	"name": "レザーレイズライザー",
+	"icon": "kamenridercraft:laser_raise_riser",
+	"category": "kamenridercraft:geats/arsenal",
+	"sortnum": 25,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダーギーツ (2022年TV放送)$(br2)$(l:geats/riders/ziin)仮面ライダージーン$(/l)、$(l:geats/riders/kekera)仮面ライダーケケラ$(/l)、$(l:geats/riders/kyuun)仮面ライダーキューン$(/l)、$(l:geats/riders/beroba)仮面ライダーベロバ$(/l)の使用する武器として登場しました。$(br2)何も持たずに使用すると$(l:geats/devices/raise_riser_belt#raise_riser_belt_ziin)レイズライザーベルト(ジーン)$(/l)を入手できます。$(br2)対応する$(l:geats/items/raise_riser_cards)レイズライザーカード$(/l)をオフハンドに持ちながら発射すると対応する$(l:geats/devices/raise_riser_belt)レイズライザーベルト$(/l)を入手できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:geats/laser_raise_riser"
+		}
+	]
+}

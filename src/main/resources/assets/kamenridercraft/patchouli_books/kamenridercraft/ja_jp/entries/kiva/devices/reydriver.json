@@ -1,0 +1,16 @@
+{
+	"name": "レイキバットベルト",
+	"icon": "kamenridercraft:reydriver",
+	"category": "kamenridercraft:kiva/devices",
+	"sortnum": 7,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)劇場版 仮面ライダーキバ 魔界城の王 (2008年劇場公開)$(br2)$(l:kiva/devices/armor)キバ装備一式$(/l)と共に装備すると$(l:kiva/riders/rey)仮面ライダーレイ$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:kiva/reydriver"
+		}
+	]
+}

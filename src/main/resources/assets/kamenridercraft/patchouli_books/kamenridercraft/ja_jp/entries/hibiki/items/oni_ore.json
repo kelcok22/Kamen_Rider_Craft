@@ -1,0 +1,19 @@
+{
+	"name": "赤色の鬼石",
+	"icon": "kamenridercraft:oni_ore",
+	"category": "kamenridercraft:hibiki/items",
+	"sortnum": 1,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダー響鬼 (2005年TV放送)$(br2)仮面ライダー響鬼に関連するほとんどの武器と装備の作成、修理に使われます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:oni_ore",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:hibiki/mobs/bakeneko)化け猫$(/l)$(li)$(l:hibiki/mobs/midaredouji)乱れ童子$(/l)"
+		}
+	]
+}

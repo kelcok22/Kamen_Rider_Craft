@@ -1,0 +1,21 @@
+{
+	"name": "シータ・ストマック",
+	"icon": "kamenridercraft:shiita_mimic_key",
+	"category": "kamenridercraft:gavv/riders",
+	"sortnum": 7,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:shiita_mimicdeviser\",Count:1b},{id:\"kamenridercraft:gavv_legs\",Count:1b},{id:\"kamenridercraft:gavv_troso\",Count:1b},{id:\"kamenridercraft:gavv_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": " ",
+			"text": ""
+		},
+		{
+			"type": "patchouli:text",
+			"title": "シータ・ストマック",
+			"text": "登場作品:$(li)仮面ライダーガヴ (2024年TV放送)$(br2)$(l:gavv/devices/mimicdeviser#shiita_mimicdeviser)ミミックデバイザー(シータ)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)ショットブースト$(li)移動速度上昇 II$(li)攻撃力上昇"
+		}
+	]
+}

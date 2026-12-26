@@ -1,0 +1,19 @@
+{
+	"name": "パンクジャック・オ・ランタン",
+	"icon": "kamenridercraft:punkjackolantern",
+	"category": "kamenridercraft:misc/blocks",
+	"sortnum": 51,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "頭に装備出来ます。"
+		},
+      {
+        "type": "patchouli:spotlight",
+        "link_recipe": true,
+        "item": "kamenridercraft:punkjackolantern",
+        "title": " ",
+        "text": "$(l:misc/items/gashapon_capsules#halloween_gashapon_capsule)ハロウィーンガシャポンカプセル$(/l)を開封することで入手可能。"
+      }
+    ]
+}

@@ -1,0 +1,16 @@
+{
+	"name": "シノビドライバー",
+	"icon": "kamenridercraft:shinobi_driver",
+	"category": "kamenridercraft:zi_o/devices",
+	"sortnum": 4,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダージオウ (2018年TV放送)$(br2)$(l:zi_o/devices/armor)ジオウ装備一式$(/l)と共に装備すると$(l:zi_o/riders/shinobi)仮面ライダーシノビ$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:zi_o/shinobi_driver"
+		}
+	]
+}

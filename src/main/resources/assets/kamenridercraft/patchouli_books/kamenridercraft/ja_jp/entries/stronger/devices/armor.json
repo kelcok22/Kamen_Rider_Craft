@@ -1,0 +1,24 @@
+{
+	"name": "ストロンガー装備一式",
+	"icon": "kamenridercraft:strongerhead",
+	"category": "kamenridercraft:stronger/devices",
+	"sortnum": 0,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "ストロンガー系ライダーのベルトと共に装備することで、該当するライダーや擬似ライダーに変身することができます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:stronger/strongerhead"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:stronger/strongertroso"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:stronger/strongerlegs"
+		}
+	]
+}

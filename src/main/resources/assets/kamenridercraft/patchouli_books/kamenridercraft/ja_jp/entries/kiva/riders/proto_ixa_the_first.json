@@ -1,0 +1,20 @@
+{
+	"name": "仮面ライダープロトイクサ(The First)",
+	"icon": "kamenridercraft:knucklefuestle",
+	"category": "kamenridercraft:kiva/riders",
+	"sortnum": 3,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:proto_ixa_belt_first\",Count:1b},{id:\"kamenridercraft:kivalegs\",Count:1b},{id:\"kamenridercraft:kivatroso\",Count:1b},{id:\"kamenridercraft:kivahead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": " "
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダープロトイクサ(The First)",
+			"text": "登場作品:$(li)S.I.C. HERO SAGA MASKED RIDER KIVA -KING OF VAMPIRE- (2010年小説刊行)$(br2)$(l:kiva/devices/proto_ixa_belt_first)イクサバックル$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)耐性$(li)採掘速度上昇$(li)攻撃力上昇"
+		}
+	]
+}

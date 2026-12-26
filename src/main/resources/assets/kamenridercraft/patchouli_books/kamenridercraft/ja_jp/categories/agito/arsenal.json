@@ -1,0 +1,7 @@
+{
+	"parent": "kamenridercraft:agito/main",
+    "name": "武器とマシン",
+    "description": "仮面ライダーアギトに関連するすべての武器とマシンの一覧です。また、このカテゴリ内の武器は$(l:agito/items/agito_of_seed)アギトの種子$(/l)を使い金床で修理することが可能です。",
+    "icon": "kamenridercraft:flame_saber",
+    "sortnum": 3
+}

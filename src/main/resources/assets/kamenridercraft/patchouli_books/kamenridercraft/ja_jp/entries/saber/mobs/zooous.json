@@ -1,0 +1,21 @@
+{
+	"name": "ズオス",
+	"icon": "kamenridercraft:saber_logo",
+	"category": "kamenridercraft:saber/mobs",
+	"sortnum": 9,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"entity": "kamenridercraft:zooous",
+			"text": "登場作品:$(li)仮面ライダーセイバー (2020年TV放送)$(br)体力: 100"
+		},
+		{
+			"type": "patchouli:text",
+			"text": "$(l:saber/mobs/shimi)シミー$(/l)を撃破した際に2％の確率で出現します。$(br2)特殊行動:$(li)$(l:saber/items/wonder_ride_books#tategami_hyoujuu_senki_wonder_ride_book)タテガミ氷獣戦記$(/l)を所持している状態で撃破すると$(l:saber/mobs/zooous_predator)ズオス・プレデター$(/l)が出現します。$(br2)ドロップ品$(li)4-6 $(l:saber/items/blank_wonder_ride_book)ブランクワンダーライドブック$(/l)$(li)1 $(l:saber/items/blank_wonder_world_story_wonder_ride_book)ブランクワンダーワールド物語ワンダーライドブック$(/l)$(li)1 $(l:saber/items/great_book_fragment)大いなる本の一部$(/l) (25%)"
+		},
+		{
+			"type": "patchouli:text",
+			"text": "$(li)1 $(l:saber/items/wonder_ride_books#king_lion_daisenki_wonder_ride_book)キングライオン大戦記$(/l) ($(l:saber/items/wonder_ride_books#tenkuu_no_pegasus_wonder_ride_book)天空のペガサス$(/l)と$(l:saber/items/wonder_ride_books#lion_senki_wonder_ride_book)ライオン戦記$(/l)と$(l:saber/items/wonder_ride_books#peter_fantasista_wonder_ride_book)ピーターファンタシスタ$(/l)を所持している状態でのみドロップ)"
+		}
+	]
+}

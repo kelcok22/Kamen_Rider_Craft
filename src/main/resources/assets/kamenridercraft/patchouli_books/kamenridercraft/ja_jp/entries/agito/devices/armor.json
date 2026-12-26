@@ -1,0 +1,24 @@
+{
+	"name": "アギト装備一式",
+	"icon": "kamenridercraft:agitohead",
+	"category": "kamenridercraft:agito/devices",
+	"sortnum": 0,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "アギト系ライダーのベルトと共に装備することで、該当するライダーや擬似ライダーに変身することができます。$(br2)ドロップするmob:$(li)$(l:agito/mobs/another_agito)仮面ライダーアナザーアギト$(/l)"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:agito/agitohead"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:agito/agitotroso"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:agito/agitolegs"
+		}
+	]
+}

@@ -1,0 +1,27 @@
+{
+	"name": "ノーザンベース",
+	"icon": "kamenridercraft:saber_logo",
+	"category": "kamenridercraft:saber/structures",
+	"sortnum": 0,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"title": "ノーザンベース",
+			"text": "登場作品:$(li)仮面ライダーセイバー (2020年TV放送)$(br2)$(l:saber/dimensions/northern_base)ノーザンベースディメンション$(/l)にて生成されます。$(br2)内部に$(l:misc/blocks/machine_blocks#sword_of_logos_book_analyzer)ソードオブロゴスブック分析器$(/l)が生成されます。$(br2)チェストからの入手アイテム:$(li)3-7 $(l:saber/items/blank_wonder_ride_book)ブランクワンダーライドブック$(/l) (25%)"
+		},
+		{
+			"type": "patchouli:image",
+			"border": true,
+			"images": [
+				"kamenridercraft:patchouli_books/kamenridercraft/images/northern_base_structure.png",
+				"kamenridercraft:patchouli_books/kamenridercraft/images/northern_base_structure_2.png"
+			],
+			"title": " ",
+			"text": "$(li)0.4 $(l:saber/items/blank_wonder_world_story_wonder_ride_book)ブランクワンダーワールド物語ワンダーライドブック$(/l) (25%)"
+		},
+		{
+			"type": "patchouli:text",
+			"text": "$(li)4-6 本 (12.5%)$(li)1 羽根 (7.5%)$(li)1 $(l:saber/items/wonder_ride_books#daishougun_momoichirou_wonder_ride_book)大将軍桃一郎$(/l) (7.5%)$(li)1 $(l:saber/items/wonder_ride_books#daikengou_urashimajirou_wonder_ride_book)大剣豪浦島二郎$(/l) (7.5%)$(li)1 $(l:saber/items/wonder_ride_books#daiyokozuna_kinzaburou_wonder_ride_book)大横綱金三郎$(/l) (7.5%)$(li)1 $(l:saber/arsenal/book_gate_wonder_ride_book)ブックゲート$(/l) (7.5%)"
+		}
+	]
+}

@@ -1,0 +1,17 @@
+{
+	"name": "ブランクカード",
+	"icon": "kamenridercraft:blank_ride_chemy_card",
+	"category": "kamenridercraft:gotchard/items",
+	"sortnum": 0,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダーガッチャード (2023年TV放送)$(br2)仮面ライダーガッチャードに関連するほとんどの武器と装備の作成、修理に使われます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:gotchard/blank_ride_chemy_card",
+          "text": "ドロップするmob:$(li)$(l:gotchard/mobs/malgam)マルガム$(/l)$(li)$(l:gotchard/mobs/dread)仮面ライダードレッド$(/l)"
+		}
+	]
+}

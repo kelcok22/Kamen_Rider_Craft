@@ -1,0 +1,19 @@
+{
+	"name": "ブレイクガンナー(ベルト)",
+	"icon": "kamenridercraft:break_gunner_belt",
+	"category": "kamenridercraft:drive/devices",
+	"sortnum": 3,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダードライブ (2014年TV放送)$(br2)$(l:drive/devices/armor)ドライブ装備一式$(/l)と共に装備すると$(l:drive/riders/mashin_chaser)魔進チェイサー$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:break_gunner_belt",
+			"title": " ",
+			"text": "足に何も装備していない状態で$(l:drive/arsenal/break_gunner)ブレイクガンナー$(/l)を持って右クリックすることで入手可能。$(br2)ドロップするmob:$(li)$(l:drive/mobs/mashin_chaser)魔進チェイサー$(/l)"
+		}
+	]
+}

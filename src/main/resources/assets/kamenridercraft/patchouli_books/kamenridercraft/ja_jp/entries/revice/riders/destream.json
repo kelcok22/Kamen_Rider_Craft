@@ -1,0 +1,64 @@
+{
+	"name": "仮面ライダーデストリーム",
+	"icon": "kamenridercraft:destream_driver",
+	"category": "kamenridercraft:revice/riders",
+	"sortnum": 12,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"anchor": "hercules",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:destream_driver\",components:{custom_data:{slot_tex1:\"kamenridercraft:hercules_vistamp\"}},Count:1b},{id:\"kamenridercraft:revice_legs\",Count:1b},{id:\"kamenridercraft:revice_troso\",Count:1b},{id:\"kamenridercraft:revice_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ヘラクレスゲノム",
+			"text": "$(l:revice/items/vistamps#hercules_vistamp)ヘラクレスバイスタンプ$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーデストリーム",
+			"text": "登場作品:$(li)仮面ライダーリバイス (2021年TV放送)$(br2)$(l:revice/devices/destream_driver)デストリームドライバー$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 VI$(li)耐性 IV$(li)暗視$(li)跳躍力上昇 VII$(li)火炎耐性$(li)攻撃力上昇 IV"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "komodo_dragon",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:destream_driver\",components:{custom_data:{slot_tex1:\"kamenridercraft:komodo_dragon_vistamp\"}},Count:1b},{id:\"kamenridercraft:revice_legs\",Count:1b},{id:\"kamenridercraft:revice_troso\",Count:1b},{id:\"kamenridercraft:revice_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "コモドドラゴンゲノミクス",
+			"text": "$(l:revice/items/vistamps#komodo_dragon_vistamp)コモドドラゴンバイスタンプ$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーデストリーム",
+			"text": "登場作品:$(li)仮面ライダーリバイス (2021年TV放送)$(br2)$(l:revice/devices/destream_driver)デストリームドライバー$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 VI$(li)耐性 IV$(li)暗視$(li)ファイアパンチ III$(li)跳躍力上昇 VII$(li)火炎耐性$(li)攻撃力上昇 IV"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "crocodile",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:destream_driver\",components:{custom_data:{slot_tex1:\"kamenridercraft:crocodile_vistamp\"}},Count:1b},{id:\"kamenridercraft:revice_legs\",Count:1b},{id:\"kamenridercraft:revice_troso\",Count:1b},{id:\"kamenridercraft:revice_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "クロコダイルゲノミクス",
+			"text": "$(l:revice/items/vistamps#crocodile_vistamp)クロコダイルバイスタンプ$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーデストリーム",
+			"text": "登場作品:$(li)仮面ライダーリバイス (2021年TV放送)$(br2)$(l:revice/devices/destream_driver)デストリームドライバー$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)パンチ VI$(li)攻撃力上昇 IX (素手状態のみ)$(li)攻撃力上昇 IV (武器装備時)$(li)移動速度上昇 VI$(li)耐性 IV$(li)暗視$(li)跳躍力上昇 VII$(li)火炎耐性"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "kong",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:destream_driver\",components:{custom_data:{slot_tex1:\"kamenridercraft:kong_vistamp_destream\"}},Count:1b},{id:\"kamenridercraft:revice_legs\",Count:1b},{id:\"kamenridercraft:revice_troso\",Count:1b},{id:\"kamenridercraft:revice_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "コングゲノミクス",
+			"text": "$(l:revice/items/vistamps#kong_vistamp)コングバイスタンプ$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーデストリーム",
+			"text": "登場作品:$(li)仮面ライダーリバイス (2021年TV放送)$(br2)$(l:revice/devices/destream_driver)デストリームドライバー$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)パンチ VI$(li)攻撃力上昇 IX (素手状態のみ)$(li)攻撃力上昇 V (武器装備時)$(li)移動速度上昇 VI$(li)耐性 IV$(li)暗視$(li)跳躍力上昇 VII$(li)火炎耐性"
+		}
+	]
+}

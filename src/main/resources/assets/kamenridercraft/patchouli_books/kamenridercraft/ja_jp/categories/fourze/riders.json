@@ -1,0 +1,7 @@
+{
+	"parent": "kamenridercraft:fourze/main",
+    "name": "ライダー",
+    "description": "仮面ライダーフォーゼに関連するプレイヤーが変身可能なライダーと擬似ライダー一覧です。",
+    "icon": "kamenridercraft:fourze_head",
+    "sortnum": 0
+}

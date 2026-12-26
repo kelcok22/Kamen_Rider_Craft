@@ -1,0 +1,16 @@
+{
+	"name": "タイタンソード",
+	"icon": "kamenridercraft:titan_sword",
+	"category": "kamenridercraft:kuuga/arsenal",
+	"sortnum": 2,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダークウガ (2000年TV放送)$(br2)$(l:kuuga/riders/kuuga#titan)クウガタイタンフォーム$(/l)の使用する武器として登場しました。$(l:kuuga/riders/kuuga#rising_titan)ライジングタイタンフォーム$(/l)時に持つと「ライジングタイタンソード」に変化します。また、$(l:kuuga/riders/kuuga#ultimate)アルティメットフォーム$(/l)時に持つと「アルティメットタイタンソード」に変化します。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:kuuga/titan_sword"
+		}
+	]
+}

@@ -1,0 +1,21 @@
+{
+	"name": "キバクレーター",
+	"icon": "kamenridercraft:kiva_logo",
+	"category": "kamenridercraft:kiva/structures",
+	"sortnum": 2,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"title": "キバクレーター",
+			"text": "登場作品:$(li)劇場版 仮面ライダーキバ 魔界城の王 (2008年劇場公開)$(br2)月ディメンションに生成されます。$(br2)内部に$(l:misc/blocks/boss_blocks#arc_boss_block)仮面ライダーアークボスブロック$(/l)が生成されます。"
+		},
+		{
+			"type": "patchouli:image",
+			"border": true,
+			"images": [
+              "kamenridercraft:patchouli_books/kamenridercraft/images/kiva_crater.png"
+			],
+			"title": " "
+		}
+	]
+}

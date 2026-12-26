@@ -1,0 +1,19 @@
+{
+	"name": "コモンブランク",
+	"icon": "kamenridercraft:bladecard",
+	"category": "kamenridercraft:blade/items",
+	"sortnum": 0,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダーブレイド (2004年TV放送)$(br2)仮面ライダーブレイドに関連するほとんどの武器と装備の作成、修理に使われます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:bladecard",
+			"title": " ",
+			"text": "ドロップするブロック:$(li)$(l:misc/blocks/stone_blade)ブレイド鉱石$(/l)$(li)$(l:misc/blocks/deepslate_stone_blade)深層ブレイド鉱石$(/l)"
+		}
+	]
+}

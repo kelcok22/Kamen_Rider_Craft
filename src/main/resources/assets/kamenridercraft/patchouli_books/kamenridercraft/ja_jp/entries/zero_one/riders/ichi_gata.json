@@ -1,0 +1,21 @@
+{
+	"name": "仮面ライダー1型",
+	"icon": "kamenridercraft:cycloneriser",
+	"category": "kamenridercraft:zero_one/riders",
+	"sortnum": 16,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:cycloneriser\",Count:1b},{id:\"kamenridercraft:zero_onelegs\",Count:1b},{id:\"kamenridercraft:zero_onetroso\",Count:1b},{id:\"kamenridercraft:zero_onehead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": " ",
+			"text": ""
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダー1型",
+			"text": "登場作品:$(li)仮面ライダー 令和 ザ・ファースト・ジェネレーション (2019年劇場公開)$(br2)$(l:zero_one/devices/cycloneriser)サイクロンライザー$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)跳躍力上昇 IV"
+		}
+	]
+}

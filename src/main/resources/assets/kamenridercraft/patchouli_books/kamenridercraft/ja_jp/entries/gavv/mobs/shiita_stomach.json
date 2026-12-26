@@ -1,0 +1,17 @@
+{
+	"name": "シータ・ストマック",
+	"icon": "kamenridercraft:gavv_logo",
+	"category": "kamenridercraft:gavv/mobs",
+	"sortnum": 3,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"entity": "kamenridercraft:shiita_stomach",
+			"text": "登場作品:$(li)仮面ライダーガヴ (2024年TV放送)$(br)体力: 60"
+		},
+		{
+			"type": "patchouli:text",
+			"text": "白い$(l:gavv/mobs/agent)エージェント$(/l)を撃破した際に5％の確率で出現します。$(br2)特殊行動:$(li)$(l:gavv/mobs/jeeb_stomach)ジープ・ストマック$(/l)の周囲にスポーンします。$(br2)ドロップ品$(li)1 $(l:gavv/items/mimic_keys#shiita_mimic_key)シータのミミックキー$(/l)$(li)1-3 $(l:gavv/items/heatpress)ヒトプレス$(/l) (50%)$(li)1-2 $(l:gavv/items/granute_tooth)グラニュートの歯$(/l) (50%)"
+		}
+	]
+}

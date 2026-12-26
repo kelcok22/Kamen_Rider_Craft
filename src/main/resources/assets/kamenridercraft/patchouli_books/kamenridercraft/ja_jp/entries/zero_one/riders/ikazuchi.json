@@ -1,0 +1,21 @@
+{
+	"name": "仮面ライダー雷",
+	"icon": "kamenridercraft:forceriser_ikazuchi",
+	"category": "kamenridercraft:zero_one/riders",
+	"sortnum": 10,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:forceriser_ikazuchi\",Count:1b},{id:\"kamenridercraft:zero_onelegs\",Count:1b},{id:\"kamenridercraft:zero_onetroso\",Count:1b},{id:\"kamenridercraft:zero_onehead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": " ",
+			"text": ""
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダー雷",
+			"text": "登場作品:$(li)仮面ライダーゼロワン (2019年TV放送)$(br2)$(l:zero_one/devices/metsuboujinrai_forceriser#forceriser_ikazuchi)滅亡迅雷フォースライザー(雷)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 II$(li)耐性 II$(li)跳躍力上昇 IV$(li)攻撃力上昇 III"
+		}
+	]
+}

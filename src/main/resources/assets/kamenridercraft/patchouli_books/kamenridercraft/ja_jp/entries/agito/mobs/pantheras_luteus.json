@@ -1,0 +1,17 @@
+{
+	"name": "パンテラス・ルテウス",
+	"icon": "kamenridercraft:agito_logo",
+	"category": "kamenridercraft:agito/mobs",
+	"sortnum": 0,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"entity": "kamenridercraft:pantheras_luteus",
+			"text": "登場作品:$(li)仮面ライダーアギト (2001年TV放送)$(br)体力: 45"
+		},
+		{
+			"type": "patchouli:text",
+			"text": "出現場所: 砂浜、荒野、侵食された荒野、森のある荒野、$(l:agito/structures/overlord_oopart)オーバーロードのオーパーツ$(/l)$(br2)ドロップ品$(li)1-3 $(l:agito/items/agito_of_seed)アギトの種子$(/l)$(li)1 $(l:agito/items/agito_of_seed)アギトの種子$(/l) (20%)$(li)1 $(l:agito/items/philosophers_stones#agito_ground)アギトグランド賢者の石$(/l) (40%)$(li)1 $(l:agito/items/philosophers_stones#agito_storm)アギトストーム賢者の石$(/l) (20%)$(li)1 $(l:agito/items/philosophers_stones#agito_flame)アギトフレイム賢者の石$(/l) (20%)$(br2)撃破時に出現$(li)$(l:agito/mobs/el_of_the_water)水のエル$(/l) (10%)"
+		}
+	]
+}

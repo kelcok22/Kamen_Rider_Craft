@@ -1,0 +1,21 @@
+{
+	"name": "仮面ライダーV3",
+	"icon": "kamenridercraft:the_double_typhoon_core",
+	"category": "kamenridercraft:the_series/riders",
+	"sortnum": 2,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:the_double_typhoon\",Count:1b},{id:\"kamenridercraft:the_ichigo_legs\",Count:1b},{id:\"kamenridercraft:the_ichigo_troso\",Count:1b},{id:\"kamenridercraft:the_ichigo_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": " ",
+			"text": ""
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーV3",
+			"text": "登場作品:$(li)仮面ライダー THE NEXT (2007年劇場公開)$(br2)$(l:the_series/devices/the_double_typhoon)ダブルタイフーン(THE NEXT)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 II$(li)耐性 II$(li)跳躍力上昇 III$(li)攻撃力上昇 II"
+		}
+	]
+}

@@ -1,0 +1,29 @@
+{
+	"name": "ビックリミッションボックス001",
+	"icon": "kamenridercraft:bikkuri_mission_box",
+	"category": "kamenridercraft:geats/items",
+	"sortnum": 0,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダーギーツ (2022年TV放送)$(br2)使用するとコアIDを入手できます。$(br2)ドロップするmob:$(li)$(l:geats/mobs/glare2)仮面ライダーグレア2$(/l)$(br2)ドロップ品:$(li)$(l:geats/items/rider_core_ids#geats_rider_core_id)仮面ライダーギーツコアID$(/l) (17.9%)$(li)$(l:geats/items/rider_core_ids#tycoon_rider_core_id)仮面ライダータイクーンコアID$(/l) (8.9%)"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:geats/bikkuri_mission_box",
+			"text": "$(li)$(l:geats/items/rider_core_ids#na_go_rider_core_id)仮面ライダーナーゴコアID$(/l) (8.9%)$(li)$(l:geats/items/rider_core_ids#buffa_rider_core_id)仮面ライダーバッファコアID$(/l) (8.9%)$(li)$(l:geats/items/rider_core_ids#punkjack_rider_core_id)仮面ライダーパンクジャックコアID$(/l) (1.7%)$(li)$(l:geats/items/rider_core_ids#nudge_sparrow_rider_core_id)仮面ライダーナッジスパロウコアID$(/l) (5.4%)"
+		},
+		{
+			"type": "patchouli:text",
+			"text": "$(li)$(l:geats/items/rider_core_ids#shirowe_rider_core_id)仮面ライダーシローコアID$(/l) (1.7%)$(li)$(l:geats/items/rider_core_ids#ginpen_rider_core_id)仮面ライダーギンペンコアID$(/l) (1.7%)$(li)$(l:geats/items/rider_core_ids#mary_rider_core_id)仮面ライダーメリーコアID$(/l) (5.4%)$(li)$(l:geats/items/rider_core_ids#da_paan_rider_core_id)仮面ライダーダパーンコアID$(/l) (1.7%)$(li)$(l:geats/items/rider_core_ids#keirou_rider_core_id)仮面ライダーケイロウコアID$(/l) (3.6%)$(li)$(l:geats/items/rider_core_ids#letter_rider_core_id)仮面ライダーレターコアID$(/l) (1.7%)$(li)$(l:geats/items/rider_core_ids#lopo_rider_core_id)仮面ライダーロポコアID$(/l) (5.4%)$(li)$(l:geats/items/rider_core_ids#groovy_rider_core_id)仮面ライダーグルービーコアID$(/l) (1.7%)"
+		},
+		{
+			"type": "patchouli:text",
+			"text": "$(li)$(l:geats/items/rider_core_ids#hakubi_rider_core_id)仮面ライダーハクビコアID$(/l) (1.7%)$(li)$(l:geats/items/rider_core_ids#turbon_rider_core_id)仮面ライダーターボンコアID$(/l) (1.7%)$(li)$(l:geats/items/rider_core_ids#brali_rider_core_id)仮面ライダーブラーリコアID$(/l) (1.7%)$(li)$(l:geats/items/rider_core_ids#gya_go_rider_core_id)仮面ライダーギャーゴコアID$(/l) (1.7%)$(li)$(l:geats/items/rider_core_ids#seeker_rider_core_id)仮面ライダーシーカーコアID$(/l) (5.4%)$(li)$(l:geats/items/rider_core_ids#butchi_rider_core_id)仮面ライダーブッチーコアID$(/l) (1.7%)$(li)$(l:geats/items/rider_core_ids#revi_rider_core_id)仮面ライダーリバイコアID$(/l) (1.7%)$(li)$(l:geats/items/rider_core_ids#vice_rider_core_id)仮面ライダーバイスコアID$(/l) (1.7%)"
+		},
+		{
+			"type": "patchouli:text",
+			"text": "$(li)$(l:geats/items/rider_core_ids#geats_rider_core_id_osaka)仮面ライダー大阪ギーツコアID$(/l) (1.7%)$(li)$(l:geats/items/rider_core_ids#geats_rider_core_id_fukuoka)仮面ライダー福岡ギーツコアID$(/l) (1.7%)$(li)$(l:geats/items/rider_core_ids#geats_rider_core_id_nagoya)仮面ライダー名古屋ギーツコアID$(/l) (1.7%)$(li)$(l:geats/items/rider_core_ids#geats_rider_core_id_tokyo)仮面ライダー東京ギーツコアID$(/l) (1.7%)"
+		}
+	]
+}

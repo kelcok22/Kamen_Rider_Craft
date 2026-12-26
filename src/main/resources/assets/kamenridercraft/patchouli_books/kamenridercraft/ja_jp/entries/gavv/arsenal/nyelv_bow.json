@@ -1,0 +1,17 @@
+{
+  "name": "ニェルブの弓",
+  "icon": "kamenridercraft:nyelv_bow",
+  "category": "kamenridercraft:gavv/arsenal",
+  "sortnum": 19,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "登場作品:$(li)仮面ライダーガヴ (2024年TV放送)$(br2)$(l:gavv/mobs/nyelv_stomach)ニェルブ・ストマック$(/l)の使用する武器として登場しました。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "kamenridercraft:gavv/nyelv_bow",
+      "text": "ドロップするmob:$(li)$(l:gavv/mobs/nyelv_stomach)ニェルブ・ストマック$(/l)"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+	"name": "サイクロトロンドライバーコア",
+	"icon": "kamenridercraft:cyclotron_driver_core",
+	"category": "kamenridercraft:revice/items",
+	"sortnum": 2,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダー ビヨンド・ジェネレーションズ (2021年劇場公開)$(br2)$(l:revice/devices/cyclotron_driver)サイクロトロンドライバー$(/l)の作成に使用されます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:cyclotron_driver_core",
+			"title": " ",
+			"text": "サバイバルでの入手は現時点で不可能です。"
+		}
+	]
+}

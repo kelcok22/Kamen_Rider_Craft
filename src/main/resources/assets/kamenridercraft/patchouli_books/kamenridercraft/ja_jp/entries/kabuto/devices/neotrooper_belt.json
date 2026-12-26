@@ -1,0 +1,19 @@
+{
+	"name": "ネオトルーパーベルト",
+	"icon": "kamenridercraft:neotrooper_belt",
+	"category": "kamenridercraft:kabuto/devices",
+	"sortnum": 6,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)劇場版 仮面ライダーカブト GOD SPEED LOVE (2006年劇場公開)$(br2)$(l:kabuto/devices/armor)カブト装備一式$(/l)と共に装備すると$(l:kabuto/riders/neotrooper)ネオトルーパー$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:neotrooper_belt",
+			"title": " ",
+          "text": "ドロップするmob:$(li)$(l:kabuto/mobs/neotrooper)ネオトルーパー$(/l)"
+		}
+	]
+}

@@ -1,0 +1,421 @@
+{
+	"name": "ステータス効果",
+	"icon": "minecraft:potion",
+	"category": "kamenridercraft:misc/misc",
+	"sortnum": 0,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "バニラで利用できるステータス効果に加え、Kamen Rider Craftには、ライダーの能力をさらに強化する独自のステータス効果も用意されています。$(br2)この項目では、追加されたすべてのステータス効果について解説するとともに、それぞれの効果を得る方法も紹介します。"
+		},
+		{
+			"type": "patchouli:image",
+			"border": true,
+			"images": [
+				"kamenridercraft:patchouli_books/kamenridercraft/images/effects.png"
+			],
+			"title": " "
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "boost",
+			"title": "ブースト",
+			"text": "この効果を得ると、スニーク時に煙を出しながら前進し、ジャンプすると勢いよく加速して通常より高く跳び上がります。また、ゆっくり落下するようになります。空中でも推進力が維持されるため、飛行できます。効果レベルが高いほど、ブースト速度が上昇します。$(br2)この効果を得る方法:$(li)$(l:fourze/items/astroswitches#rocket_switch)No.1ロケットスイッチ$(/l)を使用すると付与されます。$(li)$(l:ex_aid/items/rider_gashats#jet_combat_gashat)ジェットコンバットガシャット$(/l)を使用すると付与されます。$(li)$(l:geats/items/raise_buckles#boost_raise_buckle)ブーストバックル$(/l)を使用すると付与されます。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "swift_swim",
+			"title": "泳ぎ速度上昇",
+			"text": "この効果を得ると泳ぐ速度が上昇します。「イルカの好意」と同じ効果ですが、それよりもさらに速く泳げます。効果レベルが高いほど、泳ぐ速度がさらに上昇します。$(br2)この効果を得る方法:$(li)$(l:fourze/items/astroswitches#screw_switch)No.27スクリュースイッチ$(/l)を使用すると付与されます。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "アンチ毒",
+			"text": "この効果を得ると毒の効果を無効化できます。$(br2)この効果を得る方法:$(li)$(l:wizard/items/wizard_rings#dolphi_ring)ドルフィウィザードリング$(/l)を使用すると付与されます。$(li)$(l:revice/riders/jeanne)仮面ライダージャンヌ$(/l)に変身すると付与されます。$(li)$(l:geats/items/raise_buckles#zombie_raise_buckle)ゾンビバックル$(/l)を使用すると付与されます。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "slash",
+			"title": "スラッシュ",
+			"text": "この効果を得ると近接武器を装備している間、効果レベルと同じレベルの攻撃力上昇を付与します。$(br2)この効果を得る方法:$(li)$(l:decade/arsenal/attackride_cards#decade_slash_card)アタックライドスラッシュ$(/l)を使用すると付与されます。$(li)$(l:ghost/items/ghost_eyecons#musashi_ghost_eyecon)ムサシゴースト眼魂$(/l)を使用すると付与されます。$(li)$(l:gavv/items/gochizo#zakuzakuchips_gochizo)ザクザクチップスゴチゾウ$(/l)を使用すると付与されます。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "shot_boost",
+			"title": "ショットブースト",
+			"text": "この効果を得ると、遠距離攻撃の威力を高めます。$(br2)この効果を得る方法:$(li)$(l:decade/arsenal/attackride_cards#decade_blast_card)アタックライドブラスト$(/l)を使用すると付与されます。$(li)$(l:gavv/items/gochizo#chocodan_gochizo)チョコダンゴチゾウ$(/l)を使用すると付与されます。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "punch",
+			"title": "パンチ",
+			"text": "この効果を得ると、素手でいる間、この効果レベルより3高いレベルの攻撃力上昇を付与します。(パンチ IIは攻撃力上昇 V、パンチ IIIは攻撃力上昇 VI…など)$(br2)この効果を得る方法:$(li)クウガ$(l:kuuga/riders/kuuga#mighty)マイティーフォーム$(/l)や$(l:kuuga/riders/kuuga#ultimate)アルティメットフォーム$(/l)に変身すると付与されます。$(li)$(l:w/items/gaia_memories#joker_memory)ジョーカーメモリ$(/l)を使用すると付与されます。$(li)$(l:zero_one/items/progrisekeys#punching_kong_progrisekey)パンチングコングプログライズキー$(/l)を使用すると付与されます。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "flying",
+			"title": "飛行",
+			"text": "この効果を得るとクリエイティブモードと同じように飛ぶことができます。$(br2)この効果を得る方法:$(li)$(l:skyrider/riders/skyrider)スカイライダー$(/l)に変身すると付与されます。$(li)$(l:den_o/items/rider_tickets#rider_ticket_wing)ライダーチケット ジーク$(/l)を使用すると付与されます。$(li)$(l:revice/items/vistamps#ptera_vistamp)プテラバイスタンプ$(/l)を使用すると付与されます。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "pull",
+			"title": "プル",
+			"text": "この効果を得ると付近のアイテムを引き寄せます。効果レベルに応じて引き寄せる力も強くなります。$(br2)この効果を得る方法:$(li)$(l:fourze/items/astroswitches#magnet_switch_n)No.30 Nマグネットスイッチ$(/l)を使用すると付与されます。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "push",
+			"title": "プッシュ",
+			"text": "この効果を得ると、近くのMobを自分から押し出して遠ざけます。効果レベルが高くなるほど、押し出す力と効果範囲が広がります。$(br2)この効果を得る方法:$(li)$(l:fourze/items/astroswitches#magnet_switch_s)No.31 Sマグネットスイッチ$(/l)を使用すると付与されます。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "note",
+			"title": "ノート",
+			"text": "この効果を得ると、1ティックごとに音符を発生させます。$(br2)この効果を得る方法:$(li)$(l:fourze/items/astroswitches#beat_switch)No.12 ビートスイッチ$(/l)を使用すると付与されます。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "drill",
+			"title": "ドリル",
+			"text": "この効果を得ると、スニークすることで足元の石とネザーラックを破壊できます。$(br2)この効果を得る方法:$(li)$(l:ooo/items/birth_cell_medals#birth_core_drill_arm)セルメダル(ドリルアーム)$(/l)を使用すると付与されます。$(li)$(l:fourze/items/astroswitches#drill_switch)No.3 ドリルスイッチ$(/l)を使用すると付与されます。$(li)$(l:geats/items/raise_buckles#drill_raise_buckle)ドリルバックル$(/l)を使用すると付与されます。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "step",
+			"title": "ステップ",
+			"text": "この効果を得ると、効果レベルが1上がるごとに、0.5マス高い段差をスムーズに登れるようになります。$(br2)この効果を得る方法:$(li)$(l:fourze/items/astroswitches#giantfoot_switch)No.35 ジャイアントフットスイッチ$(/l)を使用すると付与されます。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "gravity",
+			"title": "重力",
+			"text": "この効果を得ると落下速度が上昇します。効果レベルに応じて落下速度も速くなります。$(br2)この効果を得る方法:$(li)$(l:misc/blocks/artificial_gravity_block)人工重力ブロック$(/l)にレッドストーン信号を入力すると付与されます。$(li)$(l:wizard/arsenal/wizard_rings#gravity_ring)グラビティウィザードリング$(/l)を使用すると付与されます。$(li)$(l:gavv/items/gochizo#gurucan_gochizo)グルキャンゴチゾウ$(/l)を使用すると付与されます。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "low_gravity",
+			"title": "低重力",
+			"text": "この効果を得ると、高くジャンプできるようになり、ゆっくり落下します。効果レベルが高いほど、ジャンプの高さと落下速度の変化が大きくなります。$(br2)この効果を得る方法:$(li)$(l:fourze/dimensions/the_moon)月$(/l)にいる間付与されます。$(li)$(l:fourze/items/astroswitches#parachute_switch)No.7 パラシュートスイッチ$(/l)を使用すると付与されます。$(li)$(l:ghost/items/ghost_eyecons#newton_ghost_eyecon)ニュートンゴースト眼魂$(/l)を使用すると付与されます。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "long_arm",
+			"title": "長腕",
+			"text": "この効果を得ると、効果レベルが1上がるごとにブロックの操作範囲が1マス伸びます。$(br2)この効果を得る方法:$(li)$(l:fourze/items/astroswitches#magic_hand_switch)No.5 マジックハンドスイッチ$(/l)を使用すると付与されます。$(li)$(l:wizard/arsenal/wizard_rings#extend_ring)エクステンドウィザードリング$(/l)を使用すると付与されます。$(li)$(l:drive/items/shift_cars#hooking_wrecker)フッキングレッカー$(/l)を使用すると付与されます。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "radar",
+			"title": "レーダー",
+			"text": "この効果を得ると、周囲のmobやプレイヤーに発光を付与します。$(br2)この効果を得る方法:$(li)$(l:fourze/items/astroswitches#radar_switch)No.4 レーダースイッチ$(/l)を使用すると付与されます。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "smoke",
+			"title": "スモーク",
+			"text": "この効果を得ると、煙のパーティクルを発生させます。$(br2)この効果を得る方法:$(li)$(l:fourze/items/astroswitches#smoke_switch)No.14 スモークスイッチ$(/l)を使用すると付与されます。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "shrink",
+			"title": "シュリンク",
+			"text": "この効果を得ると、体が小さくなります。効果レベルが高いほど、さらに小さくなります。$(br2)この効果を得る方法:$(li)$(l:wizard/arsenal/wizard_rings#small_ring)スモールウィザードリング$(/l)を使用すると付与されます。$(li)$(l:ex_aid/arsenal/energy_items#shrink_energy_item)縮小エナジーアイテム$(/l)を使用すると付与されます。$(li)$(l:revice/riders/vice#kangaroo)仮面ライダーバイス$(/l)に変身した状態で$(l:revice/items/vistamps#kangaroo_vistamp)カンガルーバイスタンプ$(/l)を使用すると付与されます。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "giant",
+			"title": "ジャイアント",
+			"text": "この効果を得ると、体が大きくなります。効果レベルが高いほど、さらに大きくなります。$(br2)この効果を得る方法:$(li)$(l:j/items/j_stone)Jの石$(/l)を使用すると付与されます。$(li)$(l:wizard/arsenal/wizard_rings#big_ring)ビッグウィザードリング$(/l)を使用すると付与されます。$(li)$(l:zero_one/items/progrisekeys#breaking_mammoth_progrisekey)ブレイキングマンモスプログライズキー$(/l)を使用すると付与されます。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "flatten",
+			"title": "フラット",
+			"text": "この効果を得ると、2Dキャラクターのように薄くなります。$(br2)この効果を得る方法:$(li)$(l:kuuga/riders/manga_kuuga)仮面ライダークウガ(漫画)$(/l)に変身すると付与されます。$(li)$(l:fourze/items/astroswitches#shin_chan_switch)しんちゃんスイッチ$(/l)を使用すると付与されます。$(li)$(l:ex_aid/arsenal/energy_items#flatten_energy_item)平面化エナジーアイテム$(/l)を使用すると付与されます。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "stretch",
+			"title": "ストレッチ",
+			"text": "この効果を得ると、体が縦に伸びて背が高くなります。$(br2)この効果を得る方法:$(li)$(l:ex_aid/arsenal/energy_items#stretch_energy_item)伸縮エナジーアイテム$(/l)を使用すると付与されます。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "wide",
+			"title": "ワイド",
+			"text": "この効果を得ると、体が横に伸びて太くなります。$(br2)この効果を得る方法:$(li)$(l:ex_aid/arsenal/energy_items#balloon_energy_item)風船化エナジーアイテム$(/l)を使用すると付与されます。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "explode",
+			"title": "爆破",
+			"text": "この効果を得ると、効果時間が切れると爆発します。効果レベルが高いほど爆発の威力も大きくなります。$(br2)この効果を得る方法:$(li)$(l:ex_aid/arsenal/energy_items#end_energy_item)終末エナジーアイテム$(/l)を使用すると付与されます。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "explosion",
+			"title": "爆発",
+			"text": "この効果を得ると、向いている方向に爆発を発生させます。$(br2)この効果を得る方法:$(li)$(l:wizard/arsenal/wizard_rings#explosion_ring)エクスプロージョンウィザードリング$(/l)を使用すると付与されます。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "bind",
+			"title": "バインド",
+			"text": "この効果を得ると、向いている方向にクモの巣を配置します。$(br2)この効果を得る方法:$(li)$(l:wizard/arsenal/wizard_rings#bind_ring)バインドウィザードリング$(/l)を使用すると付与されます。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "fall",
+			"title": "フォール",
+			"text": "この効果を得ると、足元のブロックを破壊しながら落下します。$(br2)この効果を得る方法:$(li)$(l:wizard/arsenal/wizard_rings#fall_ring)フォールウィザードリング$(/l)を使用すると付与されます。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "smell",
+			"title": "臭い",
+			"text": "この効果を得ると、周囲の敵対mobやプレイヤーに吐き気と移動速度低下 IIのステータス効果を付与します。$(br2)この効果を得る方法:$(li)$(l:wizard/arsenal/wizard_rings#smell_ring)スメルウィザードリング$(/l)を使用すると付与されます。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "christmas",
+			"title": "メリークリスマス",
+			"text": "この効果を得ると、4分20秒ごとに$(l:misc/items/gift)プレゼント$(/l)を入手できます。$(br2)この効果を得る方法:$(li)12月22日～12月28日の間に仮面ライダークラフトをプレイすると付与されます。$(li)$(l:wizard/arsenal/wizard_rings#merry_christmas_ring)メリークリスマスウィザードリング$(/l)を使用すると付与されます。$(li)$(l:ex_aid/arsenal/energy_items#christmas_energy_item)クリスマスエナジーアイテム$(/l)を使用すると付与されます。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "fire_punch",
+			"title": "ファイアパンチ",
+			"text": "この効果を得ると、素手で攻撃した相手を燃やします。効果レベルが高いほど、燃焼時間も長くなります。$(br2)この効果を得る方法:$(li)$(l:build/riders/kaiser#bikaiser)バイカイザー$(/l)に変身すると付与されます。$(li)$(l:revice/items/vistamps#komodo_dragon_vistamp)コモドドラゴンバイスタンプ$(/l)を使用すると付与されます。$(li)$(l:geats/items/raise_buckles#powered_builder_raise_buckle)パワードビルダーバックル$(/l)を使用すると付与されます。"
+		},
+      {
+        "type": "patchouli:text",
+        "anchor": "fire_slash",
+        "title": "ファイアスラッシュ",
+        "text": "この効果を得ると、近接武器で攻撃した相手を燃やします。効果レベルが高いほど、燃焼時間も長くなります。$(br2)この効果を得る方法:$(li)$(l:gavv/items/gochizo#hirihirichips_gochizo)ヒリヒリチップスゴチゾウ$(/l)を使用すると付与されます。"
+      },
+		{
+			"type": "patchouli:text",
+			"anchor": "explosion_punch",
+			"title": "爆パンチ",
+			"text": "この効果を得ると、素手で攻撃した相手を爆発させます。効果レベルが高いほど爆発の威力が大きくなります。$(br2)この効果を得る方法:$(li)今後のアップデートをお待ちください。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "explosion_slash",
+			"title": "爆スラッシュ",
+			"text": "この効果を得ると、近接武器で攻撃した相手を爆発させます。効果レベルが高いほど爆発の威力が大きくなります。$(br2)この効果を得る方法:$(li)今後のアップデートをお待ちください。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "flame_shot",
+			"title": "ファイアショット",
+			"text": "この効果を得ると、遠距離武器で攻撃した相手を燃やします。効果レベルが高いほど燃焼時間も長くなります。$(br2)この効果を得る方法:$(li)$(l:fourze/items/astroswitches#fire_switch)No.20 ファイヤースイッチ$(/l)を使用すると付与されます。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "explosion_shot",
+			"title": "爆ショット",
+			"text": "この効果を得ると、遠距離武器で攻撃した相手を爆発させます。効果レベルが高いほど、爆発の威力も大きくなります。$(br2)この効果を得る方法:$(li)$(l:geats/items/raise_buckles#powered_builder_raise_buckle)パワードビルダーバックル$(/l)を使用すると付与されます。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "flame_body",
+			"title": "ファイアボディー",
+			"text": "この効果を得ると、自分を攻撃した相手を燃やします。効果レベルが高いほど、燃焼時間も長くなります。$(br2)この効果を得る方法:$(li)$(l:wizard/items/drago_timer)ドラゴタイマー$(/l)を使用すると付与されます。$(li)$(l:gavv/items/gochizo#hirihirichips_gochizo)ヒリヒリチップスゴチゾウ$(/l)を使用すると付与されます。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "gatling",
+			"title": "ガトリング",
+			"text": "この効果を得ると、アビリティキー（初期設定ではVキーまたはCキー）を押すことで弾丸を連射できます。$(br2)この効果を得る方法:$(li)を$(l:fourze/items/astroswitches#gatling_switch)No.19 ガトリングスイッチ$(/l)使用すると付与されます。$(li)$(l:drive/items/shift_cars#midnightshadow)ミッドナイトシャドウ$(/l)を使用すると付与されます。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "cannon",
+			"title": "キャノン",
+			"text": "この効果を得ると、アビリティキー（初期設定ではVキーまたはCキー）を押すと6秒ごとにミサイルを発射できます。$(br2)この効果を得る方法:$(li)$(l:fourze/items/astroswitches#launcher_switch)No.2 ランチャースイッチ$(/l)を使用すると付与されます。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "warp",
+			"title": "ウォープ",
+			"text": "この効果を得ると、アビリティキー（初期設定ではVキーまたはCキー）を押すと6秒ごとにエンダーパールを発射できます。$(br2)この効果を得る方法:$(li)$(l:drive/items/shift_cars#dimension_cab)ディメンションキャブ$(/l)を使用すると付与されます。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "stealth",
+			"title": "ステルス",
+			"text": "この効果を得ると、アビリティキー（初期設定ではVキーまたはCキー）を押すと透明になります。$(br2)この効果を得る方法:$(li)を使用すると付与されます。$(l:fourze/items/astroswitches#stealth_switch)No.21 ステルススイッチ$(/l)$(li)$(l:build/items/fullbottles#ninja_full_bottle)ニンジャフルボトル$(/l)を使用すると付与されます。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "fish",
+			"title": "魚!",
+			"text": "この効果を得ると、アビリティキー（初期設定ではVキーまたはCキー）を押すと9秒ごとに生鮭を入手できます。効果レベルが高いほど入手できる生鮭の数が増加します。燃えている状態で発動すると、焼き鮭を入手できます。$(br2)この効果を得る方法:$(li)$(l:fourze/items/astroswitches#net_switch)No.38 ネットスイッチ$(/l)を使用すると付与されます。$(li)$(l:geats/items/raise_buckles#shark_raise_buckle)シャークバックル$(/l)を使用すると付与されます。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "mirror",
+			"title": "ミラー",
+			"text": "この効果を得ると、攻撃してきた相手に受けたダメージの数倍のダメージを与えます。効果レベルが高いほど、反射ダメージも大きくなります。$(br2)この効果を得る方法:$(li)$(l:fourze/items/astroswitches#spike_switch)No.15 スパイクスイッチ$(/l)を使用すると付与されます。$(li)$(l:ex_aid/arsenal/energy_items#reflect_energy_item)反射エナジーアイテム$(/l)を使用すると付与されます。$(li)$(l:geats/items/raise_buckles#fantasy_raise_buckle)ファンタシーバックル$(/l)を使用すると付与されます。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "return",
+			"title": "リターン",
+			"text": "この効果を得ると、最後に登録したスポーン地点にワープします。$(br2)この効果を得る方法:$(li)$(l:wizard/arsenal/wizard_rings#teleport_ring)テレポートウィザードリング$(/l)を使用すると付与されます。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "sleep",
+			"title": "スリープ",
+			"text": "この効果を得ると、リスポーン地点を固定せずに夜をスキップできます。$(br2)この効果を得る方法:$(li)$(l:wizard/arsenal/wizard_rings#sleep_ring)スリープエナジーアイテム$(/l)を使用すると付与されます。$(li)$(l:ex_aid/arsenal/energy_items#sleep_energy_item)睡眠エナジーアイテム$(/l)を使用すると付与されます。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "night",
+			"title": "夜",
+			"text": "この効果を得ると、スリープとは反対に昼をスキップして夜にします。$(br2)この効果を得る方法:$(li)$(l:wizard/arsenal/wizard_rings#eclipse_ring)エクリプスウィザードリング$(/l)を使用すると付与されます。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "time",
+			"title": "タイム",
+			"text": "この効果を得ると、効果レベル1につき時間を10ティック早めます。$(br2)この効果を得る方法:$(li)$(l:wizard/arsenal/wizard_rings#time_ring)タイムウィザードリング$(/l)を使用すると付与されます。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "blizzard",
+			"title": "ブリザード",
+			"text": "この効果を得ると、足元にある水を氷に変えます。$(br2)この効果を得る方法:$(li)$(l:fourze/items/astroswitches#freeze_switch)No.32 フリーズスイッチ$(/l)を使用すると付与されます。$(li)$(l:wizard/arsenal/wizard_rings#blizzard_ring)ブリザードウィザードリング$(/l)を使用すると付与されます。$(li)$(l:drive/items/shift_cars#road_winter)ロードウィンター$(/l)を使用すると付与されます。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "thunder",
+			"title": "サンダー",
+			"text": "この効果を得ると、向いている方向に雷を落とします。$(br2)この効果を得る方法:$(li)$(l:wizard/arsenal/wizard_rings#thunder_ring)サンダーウィザードリング$(/l)を使用すると付与されます。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "thunder_punch",
+			"title": "サンダーパンチ",
+			"text": "この効果を得ると、素手で攻撃した相手に雷を落とします。$(br2)この効果を得る方法:$(li)$(l:gotchard/items/ride_chemy_cards#x_assemble_ride_chemy_card)Xアッセンブル$(/l)を使用すると付与されます。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "thunder_slash",
+			"title": "サンダースラッシュ",
+			"text": "この効果を得ると、近接武器で攻撃した相手に雷を落とします。$(br2)この効果を得る方法:$(li)$(l:fourze/items/astroswitches#elek_switch)No.10 エレキスイッチ$(/l)を使用すると付与されます。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "thunder_shot",
+			"title": "サンダーショット",
+			"text": "この効果を得ると、遠距離武器で攻撃した相手に雷を落とします。$(br2)この効果を得る方法:$(li)今後のアップデートをお待ちください。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "form_timeout",
+			"title": "フォームタイムアウト",
+			"text": "この効果を得ると、効果時間が切れると基本フォームへ戻ります。$(br2)この効果を得る方法:$(li)$(l:faiz/riders/faiz#axel)アクセルフォーム$(/l)に変身すると付与されます。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "form_lock",
+			"title": "フォームロック",
+			"text": "この効果を得ると、フォームチェンジができなくなります。変身ベルトを付け替えて別のライダーに変身することはできますが、そのライダーでもフォームチェンジはできません。$(br2)この効果を得る方法:$(li)今後のアップデートをお待ちください。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "greeed",
+			"title": "グリード",
+			"text": "この効果を得ると、周囲に$(l:ooo/mobs/yummy_mob)屑ヤミー$(/l)がスポーンします。効果レベルが高いほどスポーン頻度が高くなります。$(br2)この効果を得る方法:$(li)$(l:ooo/items/cellmedal)セルメダル$(/l)を1スタック所持すると付与されます。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "cosmic_energy",
+			"title": "コズミックエナジー",
+			"text": "この効果を得ると、$(l:fourze/riders/fourze)仮面ライダーフォーゼ$(/l)のアストロスイッチの効果レベルを1上昇させます。$(br2)この効果を得る方法:$(li)$(l:fourze/items/astroswitches#cosmic_switch)No.40 コズミックスイッチ$(/l)を使用すると付与されます。"
+		},
+      {
+        "type": "patchouli:text",
+        "anchor": "happy_mode",
+        "title": "ハッピーモード",
+        "text": "この効果を得ると、このゲームが少しYouTube向けになります。モンスターを攻撃すると紙吹雪が舞い、十分楽しんだ後は眠りにつきます。$(br2)この効果を得る方法:$(li)$(l:den_o/riders/shin_o)仮面ライダーしん王$(/l)に変身すると付与されます。$(li)$(l:den_o/riders/dan_o)仮面ライダーダン王$(/l)に変身すると付与されます。$(li)$(l:fourze/items/astroswitches#shin_chan_switch)しんちゃんスイッチ$(/l)を使用すると付与されます。"
+      },
+		{
+			"type": "patchouli:text",
+			"anchor": "flower",
+			"title": "花",
+			"text": "この効果を得ると、ポピーをドロップします。$(br2)この効果を得る方法:$(li)$(l:wizard/arsenal/wizard_rings#flower_ring)フラワーウィザードリング$(/l)を使用すると付与されます。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "connect",
+			"title": "コネクト",
+			"text": "この効果を得ると、遠隔でエンダーチェストを使用できます。$(br2)この効果を得る方法:$(li)$(l:wizard/arsenal/wizard_rings#connect_ring)コネクトウィザードリング$(/l)を使用すると付与されます。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "ghost",
+			"title": "ゴースト",
+			"text": "この効果を得ると、スニークするとゆっくり上へ浮かび上がります。また、ゴーストは食事をしないので空腹にもなりません。$(br2)この効果を得る方法:$(li)$(l:ghost/riders/ghost)仮面ライダーゴースト$(/l)に変身すると付与されます。$(li)$(l:build/items/fullbottles#obake_full_bottle)おばけフルボトル$(/l)を使用すると付与されます。$(li)$(l:saber/items/wonder_ride_books#ghost_ijinroku_wonder_ride_book)ゴースト偉人録$(/l)を使用すると付与されます。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "bugster_virus",
+			"title": "バグスターウイルス",
+			"text": "この効果を得ると、周囲に$(l:ex_aid/mobs/bugstervirus_mob)バグスターウイルス$(/l)がスポーンし、拾った$(l:ex_aid/arsenal/energy_items)エナジーアイテム$(/l)を任意のタイミングで使用できるようになります。効果レベルが高いほどスポーン頻度が高くなります。同時にハザードレベルの効果を受けている場合は、代わりに$(l:ex_aid/mobs/nebula_bugstervirus_mob)ネビュラバグスターウイルス$(/l)がスポーンします。$(br2)この効果を得る方法:$(li)$(l:ex_aid/items/rider_gashats#proto_mighty_action_x_gashat)プロトガシャット$(/l)を使用すると付与されます。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "reset",
+			"title": "リセット",
+			"text": "この効果を得ると、基本フォームに戻ります。$(br2)この効果を得る方法:$(li)$(l:ex_aid/mobs/cronus)ゲムデウスクロノス$(/l)と戦うことで付与されます。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "save",
+			"title": "セイブ",
+			"text": "この効果を得ると、爆発やリセットなどのマイナス効果を無効化します。$(br2)この効果を得る方法:$(li)$(l:ex_aid/items/rider_gashats#hyper_muteki_gashat)ハイパームテキガシャット$(/l)を使用すると付与されます。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "pause",
+			"title": "ポーズ！",
+			"text": "この効果を得ると、移動できなくなり、その場から動けなくなります。$(br2)この効果を得る方法:$(li)$(l:ex_aid/mobs/cronus)仮面ライダークロノス$(/l)と戦うことで付与されます。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "portal_cooldown",
+			"title": "ゲートタイムアウト",
+			"text": "この効果を得るとポータルを使用できなくなります。$(br2)この効果を得る方法:$(li)$(l:misc/blocks/helheim_crack)ヘルヘイムクラック$(/l)を通過すると付与されます。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "rider_poison_hand",
+			"title": "ライダー毒手！",
+			"text": "この効果を得ると、素手で攻撃した相手に毒を付与します。$(br2)この効果を得る方法:$(li)$(l:drive/riders/brain)仮面ライダーブレン$(/l)に変身すると付与されます。"
+		},
+        {
+          "type": "patchouli:text",
+          "anchor": "hazard_level",
+          "title": "ハザードレベル",
+          "text": "この効果を得ると、バグスターウイルスの効果を受けている場合、通常の$(l:ex_aid/mobs/bugstervirus_mob)バグスターウイルス$(/l)の代わりに$(l:ex_aid/mobs/nebula_bugstervirus_mob)ネビュラバグスターウイルス$(/l)がスポーンします。$(br2)この効果を得る方法:$(li)$(l:build/items/nebula_gas_sample)ネビュラガス管$(/l)を吸引すると付与されます。"
+        },
+		{
+			"type": "patchouli:text",
+			"anchor": "mirror_noises",
+			"title": "鏡の音",
+			"text": "この効果を得ると、効果時間が切れると$(l:ryuki/mobs/mirror_rider)ミラーライダー$(/l)がスポーンします。$(br2)この効果を得る方法:$(li)$(l:ryuki/arsenal/advent_decks#advent_deck_blank)カードデッキ（ブランク）$(/l)を手に持った状態でガラスブロックを破壊すると付与されます。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "wonder",
+			"title": "ワンダー",
+			"text": "この効果を得ると、アビリティキー（初期設定ではVキーまたはCキー）を押すことで体の大きさを変えられます。立っているときは大きくなり、スニーク中は小さくなります。$(br2)この効果を得る方法:$(li)$(l:zeztz/riders/zeztz#wonder)仮面ライダーゼッツ パラダイムワンダー$(/l)に変身すると付与されます。"
+		}
+	]
+}

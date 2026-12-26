@@ -1,0 +1,17 @@
+{
+	"name": "ブラッドスターク",
+	"icon": "kamenridercraft:build_logo",
+	"category": "kamenridercraft:build/mobs",
+	"sortnum": 4,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"entity": "kamenridercraft:blood_stalk",
+			"text": "登場作品:$(li)仮面ライダービルド (2017年TV放送)$(br)体力: 100"
+		},
+		{
+			"type": "patchouli:text",
+			"text": "$(l:build/mobs/touto_guardian)ガーディアン(東都ver.)$(/l)を撃破した際に5％の確率で出現します。$(br2)ドロップ品$(li)2-4 $(l:build/items/full_bottle)エンプティボトル$(/l)$(li)1 $(l:build/items/fullbottles#lost_cobra_full_bottle)コブラロストフルボトル$(/l)$(li)1 $(l:build/items/nebula_gas_sample)ネビュラガス管$(/l) (57.1%)$(li)1 $(l:build/arsenal/pandora_panel_touto)パンドラパネル(東都)$(/l) (14.3%)$(li)1 $(l:build/items/golden_bangle)金色のバングル$(/l) (21.4%)$(li)1 $(l:build/items/hazard_trigger)ハザードトリガー$(/l) (7.1%)"
+		}
+	]
+}

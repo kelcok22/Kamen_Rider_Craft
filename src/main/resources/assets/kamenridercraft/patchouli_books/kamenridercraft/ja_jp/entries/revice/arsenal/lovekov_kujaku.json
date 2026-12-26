@@ -1,0 +1,16 @@
+{
+	"name": "ラブコフクジャクゲノム",
+	"icon": "kamenridercraft:lovekov_kujaku",
+	"category": "kamenridercraft:revice/arsenal",
+	"sortnum": 9,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダーリバイス (2021年TV放送)$(br2)$(l:revice/riders/jeanne)仮面ライダージャンヌ$(/l)の使用する武器として登場しました。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:revice/lovekov_kujaku"
+		}
+	]
+}

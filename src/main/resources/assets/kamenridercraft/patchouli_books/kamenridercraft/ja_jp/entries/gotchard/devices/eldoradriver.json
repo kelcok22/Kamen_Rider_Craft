@@ -1,0 +1,27 @@
+{
+  "name": "エルドラドライバー",
+  "icon": "kamenridercraft:eldoradriver",
+  "category": "kamenridercraft:gotchard/devices",
+  "sortnum": 8,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "anchor": "eldoradriver",
+      "text": "登場作品:$(li)仮面ライダーガッチャード ザ・フューチャー・デイブレイク (2024年劇場公開)$(br2)$(l:gotchard/devices/armor)ガッチャード装備一式$(/l)と共に装備すると$(l:gotchard/riders/dorado)仮面ライダードラド$(/l)に変身できます。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "kamenridercraft:gotchard/eldoradriver"
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "eldoradriver_eld",
+      "title": "エルドラドライバー(エルド)",
+      "text": "登場作品:$(li)仮面ライダーガッチャード (2023年TV放送)$(br2)$(l:gotchard/devices/armor)ガッチャード装備一式$(/l)と共に装備すると$(l:gotchard/riders/eld)仮面ライダーエルド$(/l)に変身できます。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "kamenridercraft:gotchard/eldoradriver_eld"
+    }
+  ]
+}

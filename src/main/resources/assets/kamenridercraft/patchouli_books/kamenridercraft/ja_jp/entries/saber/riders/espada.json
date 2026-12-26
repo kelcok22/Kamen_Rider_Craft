@@ -1,0 +1,176 @@
+{
+	"name": "仮面ライダーエスパーダ",
+	"icon": "kamenridercraft:seiken_swordriver_espada",
+	"category": "kamenridercraft:saber/riders",
+	"sortnum": 2,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"anchor": "lamp_do_alangina",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:seiken_swordriver_espada\",components:{custom_data:{slot_tex1:\"kamenridercraft:saber_blank_1\",slot_tex2:\"kamenridercraft:saber_blank_2\",slot_tex3:\"kamenridercraft:lamp_do_alngina_wonder_ride_book\"}},Count:1b},{id:\"kamenridercraft:saberlegs\",Count:1b},{id:\"kamenridercraft:sabertroso\",Count:1b},{id:\"kamenridercraft:saberhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ランプドアランジーナ",
+			"text": "$(l:saber/items/wonder_ride_books#lamp_do_alngina_wonder_ride_book)ランプドアランジーナ$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーエスパーダ",
+			"text": "登場作品:$(li)仮面ライダーセイバー (2020年TV放送)$(br2)$(l:saber/devices/seiken_swordriver#seiken_swordriver_espada)聖剣ソードライバー(エスパーダ)$(/l)を装備することで変身可能。$(br2)ランプドアランジーナのステータス効果:$(li)スラッシュ$(li)攻撃力上昇 (武器装備時)$(li)暗視$(li)採掘速度上昇 II"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "needle_hedgehog",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:seiken_swordriver_espada\",components:{custom_data:{slot_tex1:\"kamenridercraft:saber_blank_1\",slot_tex2:\"kamenridercraft:needle_hedgehog_wonder_ride_book\",slot_tex3:\"kamenridercraft:lamp_do_alngina_wonder_ride_book\"}},Count:1b},{id:\"kamenridercraft:saberlegs\",Count:1b},{id:\"kamenridercraft:sabertroso\",Count:1b},{id:\"kamenridercraft:saberhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ランプドヘッジホッグ",
+			"text": "$(l:saber/items/wonder_ride_books#needle_hedgehog_wonder_ride_book)ニードルヘッジホッグ$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーエスパーダ",
+			"text": "登場作品:$(li)仮面ライダーセイバー (2020年TV放送)$(br2)$(l:saber/devices/seiken_swordriver#seiken_swordriver_espada)聖剣ソードライバー(エスパーダ)$(/l)を装備することで変身可能。$(br2)ニードルヘッジホッグのステータス効果:$(li)移動速度上昇 II$(li)耐性$(br2)ランプドアランジーナのステータス効果:$(li)スラッシュ$(li)攻撃力上昇 (武器装備時)$(li)暗視$(li)採掘速度上昇 II"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "tri_cerberus",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:seiken_swordriver_espada\",components:{custom_data:{slot_tex1:\"kamenridercraft:tri_cerberus_wonder_ride_book\",slot_tex2:\"kamenridercraft:saber_blank_2\",slot_tex3:\"kamenridercraft:lamp_do_alngina_wonder_ride_book\"}},Count:1b},{id:\"kamenridercraft:saberlegs\",Count:1b},{id:\"kamenridercraft:sabertroso\",Count:1b},{id:\"kamenridercraft:saberhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ランプドケルベロス",
+			"text": "$(l:saber/items/wonder_ride_books#tri_cerberus_wonder_ride_book)トライケルベロス$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーエスパーダ",
+			"text": "登場作品:$(li)仮面ライダーバトル ガンバライジング (2013年アーケード初登場)$(br2)$(l:saber/devices/seiken_swordriver#seiken_swordriver_espada)聖剣ソードライバー(エスパーダ)$(/l)を装備することで変身可能。$(br2)トライケルベロスのステータス効果:$(li)採掘速度上昇 III$(li)攻撃力上昇$(br2)ランプドアランジーナのステータス効果:$(li)スラッシュ$(li)攻撃力上昇 (武器装備時)$(li)暗視$(li)採掘速度上昇 II"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "golden_alangina",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:seiken_swordriver_espada\",components:{custom_data:{slot_tex1:\"kamenridercraft:tri_cerberus_wonder_ride_book\",slot_tex2:\"kamenridercraft:needle_hedgehog_wonder_ride_book\",slot_tex3:\"kamenridercraft:lamp_do_alngina_wonder_ride_book\"}},Count:1b},{id:\"kamenridercraft:saberlegs\",Count:1b},{id:\"kamenridercraft:sabertroso\",Count:1b},{id:\"kamenridercraft:saberhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ゴールデンアランジーナ",
+			"text": "$(l:saber/items/wonder_ride_books#tri_cerberus_wonder_ride_book)トライケルベロス$(/l)と$(l:saber/items/wonder_ride_books#needle_hedgehog_wonder_ride_book)ニードルヘッジホッグ$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーエスパーダ",
+			"text": "登場作品:$(li)仮面ライダーセイバー (2020年TV放送)$(br2)$(l:saber/devices/seiken_swordriver#seiken_swordriver_espada)聖剣ソードライバー(エスパーダ)$(/l)を装備することで変身可能。$(br2)トライケルベロスのステータス効果:$(li)採掘速度上昇 III$(li)攻撃力上昇$(br2)ニードルヘッジホッグのステータス効果:$(li)移動速度上昇 II$(li)耐性$(br2)ランプドアランジーナのステータス効果:$(li)スラッシュ$(li)攻撃力上昇 (武器装備時)$(li)暗視$(li)採掘速度上昇 II"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "arabiana_night",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:seiken_swordriver_espada\",components:{custom_data:{slot_tex1:\"kamenridercraft:saber_blank_1\",slot_tex2:\"kamenridercraft:saber_blank_2\",slot_tex3:\"kamenridercraft:arabiana_night_wonder_ride_book\"}},Count:1b},{id:\"kamenridercraft:saberlegs\",Count:1b},{id:\"kamenridercraft:sabertroso\",Count:1b},{id:\"kamenridercraft:saberhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "アラビアーナナイト",
+			"text": "$(l:saber/items/wonder_ride_books#arabiana_night_wonder_ride_book)アラビアーナナイト$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーエスパーダ",
+			"text": "登場作品:$(li)仮面ライダーセイバー 深罪の三重奏 (2022年Vシネマ発売)$(br2)$(l:saber/devices/seiken_swordriver#seiken_swordriver_espada)聖剣ソードライバー(エスパーダ)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)スラッシュ$(li)移動速度上昇 VII$(li)耐性 IV$(li)採掘速度上昇 VI$(li)跳躍力上昇 VII$(li)火炎耐性$(li)攻撃力上昇 VII"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "brave_dragon",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:seiken_swordriver_espada\",components:{custom_data:{slot_tex1:\"kamenridercraft:brave_dragon_wonder_ride_book\",slot_tex2:\"kamenridercraft:saber_blank_2\",slot_tex3:\"kamenridercraft:lamp_do_alngina_wonder_ride_book\"}},Count:1b},{id:\"kamenridercraft:saberlegs\",Count:1b},{id:\"kamenridercraft:sabertroso\",Count:1b},{id:\"kamenridercraft:saberhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ドラゴンアランジーナ",
+			"text": "$(l:saber/items/wonder_ride_books#brave_dragon_wonder_ride_book)ブレイブドラゴン$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーエスパーダ",
+			"text": "登場作品:$(li)抜刀！聖剣ソードライバー大図鑑 (2020年公開)$(br2)$(l:saber/devices/seiken_swordriver#seiken_swordriver_espada)聖剣ソードライバー(エスパーダ)$(/l)を装備することで変身可能。$(br2)ブレイブドラゴンのステータス効果:$(li)スラッシュ$(li)攻撃力上昇 (武器装備時)$(li)採掘速度上昇$(li)火炎耐性$(br2)ランプドアランジーナのステータス効果:$(li)スラッシュ$(li)攻撃力上昇 (武器装備時)$(li)暗視$(li)採掘速度上昇 II"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "tenkuu_no_pegasus",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:seiken_swordriver_espada\",components:{custom_data:{slot_tex1:\"kamenridercraft:tenkuu_no_pegasus_wonder_ride_book\",slot_tex2:\"kamenridercraft:saber_blank_2\",slot_tex3:\"kamenridercraft:lamp_do_alngina_wonder_ride_book\"}},Count:1b},{id:\"kamenridercraft:saberlegs\",Count:1b},{id:\"kamenridercraft:sabertroso\",Count:1b},{id:\"kamenridercraft:saberhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ペガサスアランジーナ",
+			"text": "$(l:saber/items/wonder_ride_books#tenkuu_no_pegasus_wonder_ride_book)天空のペガサス$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーエスパーダ",
+			"text": "登場作品:$(li)抜刀！聖剣ソードライバー大図鑑 (2020年公開)$(br2)$(l:saber/devices/seiken_swordriver#seiken_swordriver_espada)聖剣ソードライバー(エスパーダ)$(/l)を装備することで変身可能。$(br2)天空のペガサスのステータス効果:$(li)採掘速度上昇 III$(li)跳躍力上昇 V$(br2)ランプドアランジーナのステータス効果:$(li)スラッシュ$(li)攻撃力上昇 (武器装備時)$(li)暗視$(li)採掘速度上昇 II"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "genbu_shinwa",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:seiken_swordriver_espada\",components:{custom_data:{slot_tex1:\"kamenridercraft:genbu_shinwa_wonder_ride_book\",slot_tex2:\"kamenridercraft:saber_blank_2\",slot_tex3:\"kamenridercraft:lamp_do_alngina_wonder_ride_book\"}},Count:1b},{id:\"kamenridercraft:saberlegs\",Count:1b},{id:\"kamenridercraft:sabertroso\",Count:1b},{id:\"kamenridercraft:saberhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "玄武アランジーナ",
+			"text": "$(l:saber/items/wonder_ride_books#genbu_shinwa_wonder_ride_book)玄武神話$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーエスパーダ",
+			"text": "登場作品:$(li)抜刀！聖剣ソードライバー大図鑑 (2020年公開)$(br2)$(l:saber/devices/seiken_swordriver#seiken_swordriver_espada)聖剣ソードライバー(エスパーダ)$(/l)を装備することで変身可能。$(br2)玄武神話のステータス効果:$(li)耐性 II$(li)攻撃力上昇$(br2)ランプドアランジーナのステータス効果:$(li)スラッシュ$(li)攻撃力上昇 (武器装備時)$(li)暗視$(li)採掘速度上昇 II"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "jaaku_dragon",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:seiken_swordriver_espada\",components:{custom_data:{slot_tex1:\"kamenridercraft:jaaku_dragon_wonder_ride_book\",slot_tex2:\"kamenridercraft:saber_blank_2\",slot_tex3:\"kamenridercraft:lamp_do_alngina_wonder_ride_book\"}},Count:1b},{id:\"kamenridercraft:saberlegs\",Count:1b},{id:\"kamenridercraft:sabertroso\",Count:1b},{id:\"kamenridercraft:saberhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ジャアクドラゴンアランジーナ",
+			"text": "$(l:saber/items/wonder_ride_books#jaaku_dragon_wonder_ride_book)ジャアクドラゴン$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーエスパーダ",
+			"text": "登場作品:$(li)抜刀！聖剣ソードライバー大図鑑 (2020年公開)$(br2)$(l:saber/devices/seiken_swordriver#seiken_swordriver_espada)聖剣ソードライバー(エスパーダ)$(/l)を装備することで変身可能。$(br2)ジャアクドラゴンのステータス効果:$(li)スラッシュ$(li)攻撃力上昇 (武器装備時)$(li)採掘速度上昇$(li)火炎耐性$(br2)ランプドアランジーナのステータス効果:$(li)スラッシュ$(li)攻撃力上昇 (武器装備時)$(li)暗視$(li)採掘速度上昇 II"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "eternal_phoenix",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:seiken_swordriver_espada\",components:{custom_data:{slot_tex1:\"kamenridercraft:eternal_phoenix_wonder_ride_book\",slot_tex2:\"kamenridercraft:saber_blank_2\",slot_tex3:\"kamenridercraft:lamp_do_alngina_wonder_ride_book\"}},Count:1b},{id:\"kamenridercraft:saberlegs\",Count:1b},{id:\"kamenridercraft:sabertroso\",Count:1b},{id:\"kamenridercraft:saberhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "フェニックスアランジーナ",
+			"text": "$(l:saber/items/wonder_ride_books#eternal_phoenix_wonder_ride_book)エターナルフェニックス$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーエスパーダ",
+			"text": "登場作品:$(li)抜刀！聖剣ソードライバー大図鑑 (2020年公開)$(br2)$(l:saber/devices/seiken_swordriver#seiken_swordriver_espada)聖剣ソードライバー(エスパーダ)$(/l)を装備することで変身可能。$(br2)エターナルフェニックスのステータス効果:$(li)スラッシュ$(li)攻撃力上昇 (武器装備時)$(li)再生能力$(li)採掘速度上昇$(li)飛行$(br2)ランプドアランジーナのステータス効果:$(li)スラッシュ$(li)攻撃力上昇 (武器装備時)$(li)暗視$(li)採掘速度上昇 II"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "storm_eagle",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:seiken_swordriver_espada\",components:{custom_data:{slot_tex1:\"kamenridercraft:saber_blank_1\",slot_tex2:\"kamenridercraft:storm_eagle_wonder_ride_book\",slot_tex3:\"kamenridercraft:lamp_do_alngina_wonder_ride_book\"}},Count:1b},{id:\"kamenridercraft:saberlegs\",Count:1b},{id:\"kamenridercraft:sabertroso\",Count:1b},{id:\"kamenridercraft:saberhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "イーグルアランジーナ",
+			"text": "$(l:saber/items/wonder_ride_books#storm_eagle_wonder_ride_book)ストームイーグル$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーエスパーダ",
+			"text": "登場作品:$(li)抜刀！聖剣ソードライバー大図鑑 (2020年公開)$(br2)$(l:saber/devices/seiken_swordriver#seiken_swordriver_espada)聖剣ソードライバー(エスパーダ)$(/l)を装備することで変身可能。$(br2)ストームイーグルのステータス効果:$(li)暗視$(li)飛行$(br2)ランプドアランジーナのステータス効果:$(li)スラッシュ$(li)攻撃力上昇 (武器装備時)$(li)暗視$(li)採掘速度上昇 II"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "lion_senki",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:seiken_swordriver_espada\",components:{custom_data:{slot_tex1:\"kamenridercraft:saber_blank_1\",slot_tex2:\"kamenridercraft:lion_senki_wonder_ride_book\",slot_tex3:\"kamenridercraft:lamp_do_alngina_wonder_ride_book\"}},Count:1b},{id:\"kamenridercraft:saberlegs\",Count:1b},{id:\"kamenridercraft:sabertroso\",Count:1b},{id:\"kamenridercraft:saberhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ライオンアランジーナ",
+			"text": "$(l:saber/items/wonder_ride_books#lion_senki_wonder_ride_book)ライオン戦記$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーエスパーダ",
+			"text": "登場作品:$(li)抜刀！聖剣ソードライバー大図鑑 (2020年公開)$(br2)$(l:saber/devices/seiken_swordriver#seiken_swordriver_espada)聖剣ソードライバー(エスパーダ)$(/l)を装備することで変身可能。$(br2)ライオン戦記のステータス効果:$(li)スラッシュ$(li)攻撃力上昇 (武器装備時)$(li)水中呼吸$(li)採掘速度上昇$(br2)ランプドアランジーナのステータス効果:$(li)スラッシュ$(li)攻撃力上昇 (武器装備時)$(li)暗視$(li)採掘速度上昇 II"
+		}
+	]
+}

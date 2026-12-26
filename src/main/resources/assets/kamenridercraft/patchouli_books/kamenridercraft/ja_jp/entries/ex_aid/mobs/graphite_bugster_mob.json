@@ -1,0 +1,17 @@
+{
+	"name": "グラファイトバグスター",
+	"icon": "kamenridercraft:ex_aid_logo",
+	"category": "kamenridercraft:ex_aid/mobs",
+	"sortnum": 3,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"entity": "kamenridercraft:graphite_bugster_mob",
+			"text": "登場作品:$(li)仮面ライダーエグゼイド (2016年TV放送)$(br)体力: 60"
+		},
+		{
+			"type": "patchouli:text",
+			"text": "$(l:ex_aid/mobs/bugstervirus_mob)バグスターウイルス$(/l)を撃破した際に5％の確率で出現します。$(br2)ドロップ品$(li)3-5 $(l:ex_aid/items/bugster_virus_dna)バグスターウイルスDNA$(/l)$(li)2-3 $(l:ex_aid/items/blank_gashat)未完成のガシャット$(/l) (20%)$(li)1 $(l:ex_aid/items/gashatrophies#gekitotsu_robots_gasha_trophy)ガシャットロフィー(ゲキトツロボッツ)$(/l) (20%)$(li)1 $(l:ex_aid/items/gashatrophies#jet_combat_gasha_trophy)ガシャットロフィー(ジェットコンバット)$(/l) (20%)$(li)1 $(l:ex_aid/items/gashatrophies#giri_giri_chambara_gasha_trophy)ガシャットロフィー(ギリギリチャンバラ)$(/l) (20%)$(li)1 $(l:ex_aid/items/gashatrophies#drago_knight_hunter_z_gasha_trophy)ガシャットロフィー(ドラゴナイトハンターZ)$(/l) (20%)$(li)1 $(l:ex_aid/items/rider_gashats#drago_knight_hunter_z_gashat)ドラゴナイトハンターZガシャット$(/l) (66.7%)$(li)1 $(l:ex_aid/items/rider_gashats#proto_drago_knight_hunter_z_gashat)プロトドラゴナイトハンターZガシャット$(/l) (33.3%)"
+		}
+	]
+}

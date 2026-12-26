@@ -1,0 +1,21 @@
+{
+	"name": "ブラッドスターク",
+	"icon": "kamenridercraft:transteam_gun_blood_stalk",
+	"category": "kamenridercraft:build/riders",
+	"sortnum": 10,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:transteam_gun_blood_stalk\",Count:1b},{id:\"kamenridercraft:buildlegs\",Count:1b},{id:\"kamenridercraft:buildtroso\",Count:1b},{id:\"kamenridercraft:buildhead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": " ",
+			"text": ""
+		},
+		{
+			"type": "patchouli:text",
+			"title": "ブラッドスターク",
+			"text": "登場作品:$(li)仮面ライダービルド (2017年TV放送)$(br2)$(l:build/arsenal/transteam_gun)トランスチームガン$(/l)と$(l:build/devices/transteam_gun#transteam_gun_blood_stalk)トランスチームガン(ベルト)(ブラッドスターク)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 II$(li)耐性$(li)採掘速度上昇 III$(li)攻撃力上昇"
+		}
+	]
+}

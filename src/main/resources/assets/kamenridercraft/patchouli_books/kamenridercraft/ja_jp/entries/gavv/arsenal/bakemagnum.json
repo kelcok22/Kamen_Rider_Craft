@@ -1,0 +1,17 @@
+{
+	"name": "ベイクマグナム",
+	"icon": "kamenridercraft:bakemagnum",
+	"category": "kamenridercraft:gavv/arsenal",
+	"sortnum": 15,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダーガヴ (2024年TV放送)$(br2)$(l:gavv/riders/bake)仮面ライダーベイク$(/l)の使用する武器として登場しました。$(br2)$(l:gavv/devices/bakebuckle)ベイクバックル$(/l)の入手に使用されます。$(br2)オフハンドに持った状態で$(l:gavv/items/heatpress)ヒトプレス$(/l)を使用すると村人を解放できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:gavv/bakemagnum",
+          "text": "ドロップするmob:$(li)$(l:gavv/mobs/bitter_gavv)仮面ライダービターガヴ$(/l)(ブレイクッキーフォームのみ)$(li)$(l:gavv/mobs/jeeb_stomach)ジープ・ストマック$(/l)(仮面ライダービターガヴバキバキスティックフォームのみ)"
+		}
+	]
+}

@@ -1,0 +1,19 @@
+{
+	"name": "ブラッディ・ローズ",
+	"icon": "kamenridercraft:bloody_rose",
+	"category": "kamenridercraft:kiva/items",
+	"sortnum": 3,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダーキバ (2008年TV放送)"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:bloody_rose",
+			"title": " ",
+			"text": "$(l:misc/items/gashapon_capsules)ガシャポンカプセル$(/l)を開封することで入手可能。"
+		}
+	]
+}

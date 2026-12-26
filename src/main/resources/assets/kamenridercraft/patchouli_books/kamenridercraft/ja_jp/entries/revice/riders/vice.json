@@ -1,0 +1,302 @@
+{
+	"name": "仮面ライダーバイス",
+	"icon": "kamenridercraft:vice_belt",
+	"category": "kamenridercraft:revice/riders",
+	"sortnum": 1,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"anchor": "rex",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:vice_belt\",components:{custom_data:{slot_tex1:\"kamenridercraft:rex_vistamp_vice\"}},Count:1b},{id:\"kamenridercraft:revice_legs\",Count:1b},{id:\"kamenridercraft:revice_troso\",Count:1b},{id:\"kamenridercraft:revice_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "レックスゲノム",
+			"text": "$(l:revice/items/vistamps#rex_vistamp)レックスバイスタンプ$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーバイス",
+			"text": "登場作品:$(li)仮面ライダーリバイス (2021年TV放送)$(br2)$(l:revice/devices/vice_belt)バディーバックル$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇$(li)跳躍力上昇"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "eagle",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:vice_belt\",components:{custom_data:{slot_tex1:\"kamenridercraft:eagle_vistamp_vice\"}},Count:1b},{id:\"kamenridercraft:revice_legs\",Count:1b},{id:\"kamenridercraft:revice_troso\",Count:1b},{id:\"kamenridercraft:revice_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "イーグルゲノム",
+			"text": "$(l:revice/items/vistamps#eagle_vistamp)イーグルバイスタンプ$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーバイス",
+			"text": "登場作品:$(li)仮面ライダーリバイス (2021年TV放送)$(br2)$(l:revice/devices/vice_belt)バディーバックル$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)暗視$(li)飛行"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "mammoth",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:vice_belt\",components:{custom_data:{slot_tex1:\"kamenridercraft:mammoth_vistamp_vice\"}},Count:1b},{id:\"kamenridercraft:revice_legs\",Count:1b},{id:\"kamenridercraft:revice_troso\",Count:1b},{id:\"kamenridercraft:revice_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "マンモスゲノム",
+			"text": "$(l:revice/items/vistamps#mammoth_vistamp)マンモスバイスタンプ$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーバイス",
+			"text": "登場作品:$(li)仮面ライダーリバイス (2021年TV放送)$(br2)$(l:revice/devices/vice_belt)バディーバックル$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)耐性 II$(li)攻撃力上昇"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "megalodon",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:vice_belt\",components:{custom_data:{slot_tex1:\"kamenridercraft:megalodon_vistamp_vice\"}},Count:1b},{id:\"kamenridercraft:revice_legs\",Count:1b},{id:\"kamenridercraft:revice_troso\",Count:1b},{id:\"kamenridercraft:revice_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "メガロドンゲノム",
+			"text": "$(l:revice/items/vistamps#megalodon_vistamp)メガロドンバイスタンプ$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーバイス",
+			"text": "登場作品:$(li)仮面ライダーリバイス (2021年TV放送)$(br2)$(l:revice/devices/vice_belt)バディーバックル$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)イルカの好意 II$(li)水中呼吸"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "lion",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:vice_belt\",components:{custom_data:{slot_tex1:\"kamenridercraft:lion_vistamp_vice\"}},Count:1b},{id:\"kamenridercraft:revice_legs\",Count:1b},{id:\"kamenridercraft:revice_troso\",Count:1b},{id:\"kamenridercraft:revice_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ライオンゲノム",
+			"text": "$(l:revice/items/vistamps#lion_vistamp)ライオンバイスタンプ$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーバイス",
+			"text": "登場作品:$(li)仮面ライダーリバイス (2021年TV放送)$(br2)$(l:revice/devices/vice_belt)バディーバックル$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)パンチ VII$(li)攻撃力上昇 X (素手状態のみ)$(li)暗視"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "jackal",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:vice_belt\",components:{custom_data:{slot_tex1:\"kamenridercraft:jackal_vistamp_vice\"}},Count:1b},{id:\"kamenridercraft:revice_legs\",Count:1b},{id:\"kamenridercraft:revice_troso\",Count:1b},{id:\"kamenridercraft:revice_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ジャッカルゲノム",
+			"text": "$(l:revice/items/vistamps#jackal_vistamp)ジャッカルバイスタンプ$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーバイス",
+			"text": "登場作品:$(li)仮面ライダーリバイス (2021年TV放送)$(br2)$(l:revice/devices/vice_belt)バディーバックル$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 III$(li)採掘速度上昇 II"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "kong",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:vice_belt\",components:{custom_data:{slot_tex1:\"kamenridercraft:kong_vistamp_vice\"}},Count:1b},{id:\"kamenridercraft:revice_legs\",Count:1b},{id:\"kamenridercraft:revice_troso\",Count:1b},{id:\"kamenridercraft:revice_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "コングゲノム",
+			"text": "$(l:revice/items/vistamps#kong_vistamp)コングバイスタンプ$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーバイス",
+			"text": "登場作品:$(li)仮面ライダーリバイス (2021年TV放送)$(br2)$(l:revice/devices/vice_belt)バディーバックル$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)パンチ VI$(li)攻撃力上昇 IX (素手状態のみ)$(li)攻撃力上昇 (武器装備時)"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "kamakiri",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:vice_belt\",components:{custom_data:{slot_tex1:\"kamenridercraft:kamakiri_vistamp_vice\"}},Count:1b},{id:\"kamenridercraft:revice_legs\",Count:1b},{id:\"kamenridercraft:revice_troso\",Count:1b},{id:\"kamenridercraft:revice_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "カマキリゲノム",
+			"text": "$(l:revice/items/vistamps#kamakiri_vistamp)カマキリバイスタンプ$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーバイス",
+			"text": "登場作品:$(li)仮面ライダーリバイス (2021年TV放送)$(br2)$(l:revice/devices/vice_belt)バディーバックル$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)耐性 II$(li)採掘速度上昇 II"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "brachio",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:vice_belt\",components:{custom_data:{slot_tex1:\"kamenridercraft:brachio_vistamp_vice\"}},Count:1b},{id:\"kamenridercraft:revice_legs\",Count:1b},{id:\"kamenridercraft:revice_troso\",Count:1b},{id:\"kamenridercraft:revice_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ブラキオゲノム",
+			"text": "$(l:revice/items/vistamps#brachio_vistamp)ブラキオバイスタンプ$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーバイス",
+			"text": "登場作品:$(li)仮面ライダーリバイス (2021年TV放送)$(br2)$(l:revice/devices/vice_belt)バディーバックル$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)耐性 II$(li)攻撃力上昇 II"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "barid_rex_incomplete",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:vice_belt\",components:{custom_data:{slot_tex1:\"kamenridercraft:barid_rex_vistamp_vice\"}},Count:1b},{id:\"kamenridercraft:revice_legs\",Count:1b},{id:\"kamenridercraft:revice_troso\",Count:1b},{id:\"kamenridercraft:revice_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "バリッドレックスゲノム(未完成)",
+			"text": "$(l:revice/items/vistamps#barid_rex_vistamp)バリッドレックスバイスタンプ$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーバイス",
+			"text": "登場作品:$(li)仮面ライダーリバイス (2021年TV放送)$(br2)$(l:revice/devices/vice_belt)バディーバックル$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 II$(li)耐性 II$(li)跳躍力上昇 VI$(li)攻撃力上昇 II"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "barid_rex",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:vice_belt\",components:{custom_data:{slot_tex1:\"kamenridercraft:volcano_vistamp_vice\"}},Count:1b},{id:\"kamenridercraft:revice_legs\",Count:1b},{id:\"kamenridercraft:revice_troso\",Count:1b},{id:\"kamenridercraft:revice_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "バリッドレックスゲノム",
+			"text": "$(l:revice/items/vistamps#volcano_vistamp)ボルケーノバイスタンプ$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーバイス",
+			"text": "登場作品:$(li)仮面ライダーリバイス (2021年TV放送)$(br2)$(l:revice/devices/vice_belt)バディーバックル$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 IV$(li)耐性 II$(li)暗視$(li)跳躍力上昇 VI$(li)火炎耐性$(li)攻撃力上昇 III"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "ultimate",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:vice_belt\",components:{custom_data:{slot_tex1:\"kamenridercraft:giffard_rex_vistamp_vice\"}},Count:1b},{id:\"kamenridercraft:revice_legs\",Count:1b},{id:\"kamenridercraft:revice_troso\",Count:1b},{id:\"kamenridercraft:revice_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "アルティメットバイス",
+			"text": "$(l:revice/items/vistamps#giffard_rex_vistamp)ギラファードレックスバイスタンプ$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーバイス",
+			"text": "登場作品:$(li)仮面ライダーリバイス (2021年TV放送)$(br2)$(l:revice/devices/vice_belt)バディーバックル$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)パンチ IX$(li)攻撃力上昇 XII (素手状態のみ)$(li)攻撃力上昇 V (武器装備時)$(li)移動速度上昇 VI$(li)耐性 IV$(li)暗視$(li)採掘速度上昇 IV$(li)跳躍力上昇 VII$(li)火炎耐性"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "gold_spino",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:vice_belt\",components:{custom_data:{slot_tex1:\"kamenridercraft:gold_spino_vice\"}},Count:1b},{id:\"kamenridercraft:revice_legs\",Count:1b},{id:\"kamenridercraft:revice_troso\",Count:1b},{id:\"kamenridercraft:revice_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ゴールドスピノゲノム",
+			"text": "$(l:revice/items/vistamps#gold_spino_vistamp)ゴールドスピノバイスタンプ$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーバイス",
+			"text": "登場作品:$(li)仮面ライダーリバイス 2号ライダーはじめました～♪ (2022年OV発売)$(br2)$(l:revice/devices/vice_belt)バディーバックル$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)火炎耐性 VII"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "neo_batta",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:vice_belt\",components:{custom_data:{slot_tex1:\"kamenridercraft:neo_batta_vistamp_vice\"}},Count:1b},{id:\"kamenridercraft:revice_legs\",Count:1b},{id:\"kamenridercraft:revice_troso\",Count:1b},{id:\"kamenridercraft:revice_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ネオバッタゲノム",
+			"text": "$(l:revice/items/vistamps#neo_batta_vistamp)ネオバッタバイスタンプ$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーバイス",
+			"text": "登場作品:$(li)仮面ライダー ビヨンド・ジェネレーションズ (2021年劇場公開)$(br2)$(l:revice/devices/vice_belt)バディーバックル$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)跳躍力上昇 VII"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "kangaroo",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:vice_belt\",components:{custom_data:{slot_tex1:\"kamenridercraft:kangaroo_vistamp_vice\"}},Count:1b},{id:\"kamenridercraft:revice_legs\",Count:1b},{id:\"kamenridercraft:revice_troso\",Count:1b},{id:\"kamenridercraft:revice_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "カンガルーゲノム",
+			"text": "$(l:revice/items/vistamps#kangaroo_vistamp)カンガルーバイスタンプ$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーバイス",
+			"text": "登場作品:$(li)仮面ライダーリバイス コアラVSカンガルー!! 結婚式のチュ～しんで愛をさけぶ!? (2021年OV発売)$(br2)$(l:revice/devices/vice_belt)バディーバックル$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)シュリンク VII$(li)跳躍力上昇 VII"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "kirin",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:vice_belt\",components:{custom_data:{slot_tex1:\"kamenridercraft:kirin_vistamp_vice\"}},Count:1b},{id:\"kamenridercraft:revice_legs\",Count:1b},{id:\"kamenridercraft:revice_troso\",Count:1b},{id:\"kamenridercraft:revice_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "キリンゲノム",
+			"text": "$(l:revice/items/vistamps#kirin_vistamp)キリンバイスタンプ$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーバイス",
+			"text": "登場作品:$(li)仮面ライダーリバイス コアラVSカンガルー!! 結婚式のチュ～しんで愛をさけぶ!? (2021年OV発売)$(br2)$(l:revice/devices/vice_belt)バディーバックル$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)採掘速度上昇$(li)攻撃力上昇 II"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "niwatori",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:vice_belt\",components:{custom_data:{slot_tex1:\"kamenridercraft:niwatori_vistamp_vice\"}},Count:1b},{id:\"kamenridercraft:revice_legs\",Count:1b},{id:\"kamenridercraft:revice_troso\",Count:1b},{id:\"kamenridercraft:revice_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ニワトリゲノム",
+			"text": "$(l:revice/items/vistamps#niwatori_vistamp)ニワトリバイスタンプ$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーバイス",
+			"text": "登場作品:$(li)仮面ライダーリバイス コアラVSカンガルー!! 結婚式のチュ～しんで愛をさけぶ!? (2021年OV発売)$(br2)$(l:revice/devices/vice_belt)バディーバックル$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)採掘速度上昇$(li)攻撃力上昇 II"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "funkorogashi",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:vice_belt\",components:{custom_data:{slot_tex1:\"kamenridercraft:funkorogashi_vistamp_vice\"}},Count:1b},{id:\"kamenridercraft:revice_legs\",Count:1b},{id:\"kamenridercraft:revice_troso\",Count:1b},{id:\"kamenridercraft:revice_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "フンコロガシゲノム",
+			"text": "$(l:revice/items/vistamps#funkorogashi_vistamp)フンコロガシバイスタンプ$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーバイス",
+			"text": "登場作品:$(li)仮面ライダーリバイス コアラVSカンガルー!! 結婚式のチュ～しんで愛をさけぶ!? (2021年OV発売)$(br2)$(l:revice/devices/vice_belt)バディーバックル$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)採掘速度上昇$(li)攻撃力上昇 II"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "condor",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:vice_belt\",components:{custom_data:{slot_tex1:\"kamenridercraft:condor_vistamp_vice\"}},Count:1b},{id:\"kamenridercraft:revice_legs\",Count:1b},{id:\"kamenridercraft:revice_troso\",Count:1b},{id:\"kamenridercraft:revice_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "コンドルゲノム",
+			"text": "$(l:revice/items/vistamps#condor_vistamp)コンドルバイスタンプ$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーバイス",
+			"text": "登場作品:$(li)DXコンドルバイスタンプ (2021年玩具収録)$(br2)$(l:revice/devices/vice_belt)バディーバックル$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)暗視$(li)跳躍力上昇 IV$(li)攻撃力上昇 III$(li)飛行"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "white_leo",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:vice_belt\",components:{custom_data:{slot_tex1:\"kamenridercraft:white_leo_vistamp_vice\"}},Count:1b},{id:\"kamenridercraft:revice_legs\",Count:1b},{id:\"kamenridercraft:revice_troso\",Count:1b},{id:\"kamenridercraft:revice_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ホワイトレオゲノム",
+			"text": "$(l:revice/items/vistamps#white_leo_vistamp)ホワイトレオバイスタンプ$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーバイス",
+			"text": "登場作品:$(li)DXホワイトレオ&ケツァルコアトルスバイスタンプセット (2021年玩具収録)$(br2)$(l:revice/devices/vice_belt)バディーバックル$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)パンチ VIII$(li)攻撃力上昇 XI (素手状態のみ)$(li)攻撃力上昇 III (武器装備時)$(li)暗視$(li)跳躍力上昇 IV"
+		},
+		{
+			"type": "patchouli:entity",
+			"anchor": "jackal_theoretical",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:vice_belt\",components:{custom_data:{slot_tex1:\"kamenridercraft:proto_jackal_vistamp\"}},Count:1b},{id:\"kamenridercraft:revice_legs\",Count:1b},{id:\"kamenridercraft:revice_troso\",Count:1b},{id:\"kamenridercraft:revice_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": "ジャッカルゲノム(コンセプト)",
+			"text": "$(l:revice/items/vistamps#proto_jackal_vistamp)ジャッカルプロトバイスタンプ$(/l)を使用することで変身可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーバイス",
+			"text": "登場作品:$(li)仮面ライダーリバイス (2021年TV放送)$(br2)$(l:revice/devices/vice_belt)バディーバックル$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 III$(li)採掘速度上昇 II"
+		}
+	]
+}

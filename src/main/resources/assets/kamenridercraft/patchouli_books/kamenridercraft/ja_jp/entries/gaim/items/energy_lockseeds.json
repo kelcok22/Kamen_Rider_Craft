@@ -1,0 +1,121 @@
+{
+	"name": "エナジーロックシード",
+	"icon": "kamenridercraft:lemon_energy_lockseed",
+	"category": "kamenridercraft:gaim/items",
+	"sortnum": 2,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"anchor": "lemon_energy_lockseed",
+			"text": "登場作品:$(li)仮面ライダー鎧武 (2013年TV放送)$(br2)$(l:gaim/devices/genesis_driver#genesis_driver_duke)ゲネシスドライバー(デューク)$(/l)の作成に使用されます。$(br2)$(l:gaim/devices/genesis_driver)ゲネシスドライバー$(/l)装備時に使用すると$(l:gaim/riders/duke#lemon_energy)レモンエナジーアームズ$(/l)に変身できます。$(br2)$(l:gaim/devices/sengoku_driver)戦極ドライバー$(/l)装備時に使用すると$(l:gaim/riders/gaim#jimber_lemon)ジンバーレモンアームズ$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:lemon_energy_lockseed",
+			"text": "ドロップするmob:$(li)$(l:gaim/mobs/duke)アーマードライダーデューク$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "cherry_energy_lockseed",
+			"title": "チェリーエナジーロックシード",
+			"text": "登場作品:$(li)仮面ライダー鎧武 (2013年TV放送)$(br2)$(l:gaim/devices/genesis_driver#genesis_driver_sigurd)ゲネシスドライバー(シグルド)$(/l)の作成に使用されます。$(br2)$(l:gaim/devices/genesis_driver)ゲネシスドライバー$(/l)装備時に使用すると$(l:gaim/riders/sigurd#cherry_energy)チェリーエナジーアームズ$(/l)に変身できます。$(br2)$(l:gaim/devices/sengoku_driver)戦極ドライバー$(/l)装備時に使用すると$(l:gaim/riders/gaim#jimber_cherry)ジンバーチェリーアームズ$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:cherry_energy_lockseed",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:gaim/mobs/sigurd)アーマードライダーシグルド$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "peach_energy_lockseed",
+			"title": "ピーチエナジーロックシード",
+			"text": "登場作品:$(li)仮面ライダー鎧武 (2013年TV放送)$(br2)$(l:gaim/devices/genesis_driver#genesis_driver_marika)ゲネシスドライバー(マリカ)$(/l)の作成に使用されます。$(br2)$(l:gaim/devices/genesis_driver)ゲネシスドライバー$(/l)装備時に使用すると$(l:gaim/riders/marika#peach_energy)ピーチエナジーアームズ$(/l)に変身できます。$(br2)$(l:gaim/devices/sengoku_driver)戦極ドライバー$(/l)装備時に使用すると$(l:gaim/riders/gaim#jimber_peach)ジンバーピーチアームズ$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:peach_energy_lockseed",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:gaim/mobs/marika)アーマードライダーマリカ$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "melon_energy_lockseed",
+			"title": "メロンエナジーロックシード",
+			"text": "登場作品:$(li)仮面ライダー鎧武 (2013年TV放送)$(br2)$(l:gaim/devices/genesis_driver#genesis_driver_zangetsu_shin)ゲネシスドライバー(斬月・真)$(/l)の作成に使用されます。$(br2)$(l:gaim/devices/genesis_driver)ゲネシスドライバー$(/l)装備時に使用すると$(l:gaim/riders/zangetsu_shin#melon_energy)メロンエナジーアームズ$(/l)に変身できます。$(br2)$(l:gaim/devices/sengoku_driver)戦極ドライバー$(/l)装備時に使用すると$(l:gaim/riders/gaim#jimber_melon)ジンバーメロンアームズ$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:melon_energy_lockseed",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:gaim/mobs/zangetsu_shin)アーマードライダー斬月・真$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "matsubokkuri_energy_lockseed",
+			"title": "マツボックリエナジーアームズ",
+			"text": "登場作品:$(li)劇場版 仮面ライダー鎧武 サッカー大決戦!黄金の果実争奪杯! (2014年劇場公開)$(br2)$(l:gaim/devices/genesis_driver#genesis_driver_kurokage_shin)ゲネシスドライバー(黒影・真)$(/l)の作成に使用されます。$(br2)$(l:gaim/devices/genesis_driver)ゲネシスドライバー$(/l)装備時に使用すると$(l:gaim/riders/kurokage_shin)マツボックリエナジーアームズ$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:matsubokkuri_energy_lockseed",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:gaim/mobs/kurokage_trooper)黒影トルーパー$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "dragon_fruits_energy_lockseed",
+			"title": "ドラゴンフルーツエナジーロックシード",
+			"text": "登場作品:$(li)仮面ライダー×仮面ライダー ドライブ&鎧武 MOVIE大戦フルスロットル (2014年劇場公開)$(br2)$(l:gaim/devices/genesis_driver)ゲネシスドライバー$(/l)装備時に使用すると$(l:gaim/riders/duke#dragon_energy)ドラゴンエナジーアームズ$(/l)$(br2)$(l:gaim/devices/sengoku_driver)戦極ドライバー$(/l)装備時に使用すると$(l:gaim/riders/ryugen#jimber_dragon_fruits)迅バードラゴンフルーツアームズ$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:dragon_fruits_energy_lockseed",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:gaim/mobs/duke)アーマードライダーデューク$(/l)$(li)$(l:gaim/mobs/megahex)メガヘクス$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "proto_dragon_fruits_energy_lockseed",
+			"title": "プロトドラゴンフルーツエナジーロックシード",
+			"text": "登場作品:$(li)仮面ライダー鎧武外伝 仮面ライダーバロン (2015年Vシネマ発売)$(br2)$(l:gaim/devices/genesis_driver#genesis_driver_tyrant)ゲネシスドライバー(タイラント)$(/l)の作成に使用されます。$(br2)$(l:gaim/devices/genesis_driver)ゲネシスドライバー$(/l)装備時に使用すると$(l:gaim/riders/tyrant)プロトドラゴンエナジーアームズ$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:proto_dragon_fruits_energy_lockseed",
+			"title": " ",
+			"text": "$(l:misc/city/centers#yggdrasil_tower)ユグドラシルタワー$(/l)内部にて入手可能。"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "marron_energy_lockseed",
+			"title": "マロンエナジーロックシード",
+			"text": "登場作品:$(li)鎧武外伝 仮面ライダーナックル (2015年Vシネマ発売)$(br2)$(l:gaim/devices/sengoku_driver)戦極ドライバー$(/l)装備時に使用すると$(l:gaim/riders/knuckle#jimber_marron)ジンバーマロンアームズ$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:marron_energy_lockseed",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:gaim/mobs/marika)アーマードライダーマリカ$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "dark_lemon_energy_lockseed",
+			"title": "ダークレモンエナジーロックシード",
+			"text": "登場作品:$(li)劇場版 仮面ライダー鎧武 サッカー大決戦!黄金の果実争奪杯! (2014年劇場公開)$(br2)$(l:gaim/devices/sengoku_driver)戦極ドライバー$(/l)装備時に使用すると$(l:gaim/riders/gaim#black_jimber)ブラックジンバーアームズ$(/l)に変身できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"title": " ",
+			"recipe": "kamenridercraft:gaim/dark_lemon_energy_lockseed"
+		}
+	]
+}

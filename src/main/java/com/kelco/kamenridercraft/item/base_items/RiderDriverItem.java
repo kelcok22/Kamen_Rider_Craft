@@ -64,9 +64,6 @@ public class RiderDriverItem extends RiderArmorItem {
     public int unlimitedBeltTextures = 0;
     public float abilityMultiplier = 7.5F;
 
-    public ResourceLocation cachedAbilityOne = null;
-    public ResourceLocation cachedAbilityTwo = null;
-
     public Boolean hasInventory = false;
 
     public Boolean hasBasicBeltInfo = true;
@@ -168,8 +165,6 @@ public class RiderDriverItem extends RiderArmorItem {
             CompoundTag tag = Objects.requireNonNull(stack.get(DataComponents.CUSTOM_DATA)).getUnsafe();
             if (tag.getBoolean("Update_form") && slotId == 36) {
                 onFormChange(stack, rider, tag);
-                this.cachedAbilityOne = null;
-                this.cachedAbilityTwo = null;
                 cancelAbility(rider, "", 0);
             }
             if (!isTransformed(rider) || slotId != 36) {
@@ -339,8 +334,6 @@ public class RiderDriverItem extends RiderArmorItem {
 
     public void onTransformation(ItemStack itemStack, LivingEntity rider) {
         if (isTransformed(rider) && !rider.level().isClientSide()) {
-            this.cachedAbilityOne = null;
-            this.cachedAbilityTwo = null;
             cancelAbility(rider, "", 0);
             for (int n = 0; n < numBaseFormItems; n++) {
                 RiderFormChangeItem form = getFormItem(itemStack, n + 1);
@@ -623,8 +616,8 @@ public class RiderDriverItem extends RiderArmorItem {
             };
             CustomData.update(DataComponents.CUSTOM_DATA, itemStack, data);
             driver.setExtraFormItem(itemStack, item, slot, itemStack.get(DataComponents.CUSTOM_DATA).copyTag());
-        }
-    }
+            setUpdateForm(itemStack);
+        }}
 
     public static void setFormItemNoExtra(ItemStack itemStack, Item item, int slot) {
         if (!itemStack.has(DataComponents.CUSTOM_DATA)) {

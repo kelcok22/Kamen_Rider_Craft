@@ -1,0 +1,17 @@
+{
+	"name": "ビターガヴガブレイド",
+	"icon": "kamenridercraft:bitter_gavvgablade",
+	"category": "kamenridercraft:gavv/arsenal",
+	"sortnum": 14,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダーガヴ (2024年TV放送)$(br2)$(l:gavv/riders/bitter_gavv)仮面ライダービターガヴ$(/l)の使用する武器として登場しました。$(br2)オフハンドに持った状態で$(l:gavv/items/heatpress)ヒトプレス$(/l)を使用すると村人を解放できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:gavv/bitter_gavvgablade",
+          "text": "ドロップするmob:$(li)$(l:gavv/mobs/bitter_gavv)仮面ライダービターガヴ$(/l)$(li)$(l:gavv/mobs/jeeb_stomach)ジープストマック$(/l)(仮面ライダービターガヴバキバキスティックフォーム)"
+		}
+	]
+}

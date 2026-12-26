@@ -1,0 +1,21 @@
+{
+	"name": "仮面ライダーアークゼロワン",
+	"icon": "kamenridercraft:hiden_zero_one_driver_azu",
+	"category": "kamenridercraft:zero_one/riders",
+	"sortnum": 15,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:hiden_zero_one_driver_azu\",Count:1b},{id:\"kamenridercraft:zero_onelegs\",Count:1b},{id:\"kamenridercraft:zero_onetroso\",Count:1b},{id:\"kamenridercraft:zero_onehead\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": " ",
+			"text": ""
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダーアークゼロワン",
+			"text": "登場作品:$(li)仮面ライダーゼロワン ファイナルステージ&番組キャストトークショー (2020年上演)$(br2)$(l:zero_one/devices/hiden_zero_one_driver#hiden_zero_one_driver_azu)飛電ゼロワンドライバー(アークゼロワン)$(/l)を装備することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇 V$(li)耐性 IV$(li)採掘速度上昇 IV$(li)跳躍力上昇 V$(li)攻撃力上昇 V"
+		}
+	]
+}

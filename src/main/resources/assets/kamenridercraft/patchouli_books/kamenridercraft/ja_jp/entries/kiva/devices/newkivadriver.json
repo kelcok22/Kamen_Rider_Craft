@@ -1,0 +1,16 @@
+{
+	"name": "キバットベルト(IV世)",
+	"icon": "kamenridercraft:newkivadriver",
+	"category": "kamenridercraft:kiva/devices",
+	"sortnum": 6,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダーキバ (2008年TV放送)$(br2)$(l:kiva/devices/armor)キバ装備一式$(/l)と共に装備すると$(l:kiva/riders/new_kiva)仮面ライダーキバ(IV世)$(/l)に変身できます。$(br2)フエッスルを6スタックまで収納できます。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:kiva/newkivadriver"
+		}
+	]
+}

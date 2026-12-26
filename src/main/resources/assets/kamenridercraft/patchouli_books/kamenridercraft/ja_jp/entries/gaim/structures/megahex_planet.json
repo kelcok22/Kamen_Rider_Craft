@@ -1,0 +1,24 @@
+{
+  "name": "惑星メガヘクス",
+  "icon": "kamenridercraft:gaim_logo",
+  "category": "kamenridercraft:gaim/structures",
+  "sortnum": 4,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "惑星メガヘクス",
+      "text": "登場作品:$(li)仮面ライダー×仮面ライダー ドライブ&鎧武 MOVIE大戦フルスロットル (2014年劇場公開)$(br2)ヘルヘイムの森全域に出現します。$(br2)内部に$(l:gaim/mobs/elementary_inves_red)初級インベス$(/l)のスポナーが生成されます。$(br)内部に$(l:gaim/mobs/kurokage_trooper)黒影トルーパー$(/l)のスポナーが生成されます。$(br)内部に$(l:drive/mobs/roidmude)ロイミュード$(/l)のスポナーが生成されます。$(br)内部に$(l:misc/blocks/boss_blocks#megahex_boss_block)メガヘクスボスブロック$(/l)が生成されます。"
+    },
+    {
+      "type": "patchouli:image",
+      "border": true,
+      "images": [
+        "kamenridercraft:patchouli_books/kamenridercraft/images/megahex_planet.png",
+        "kamenridercraft:patchouli_books/kamenridercraft/images/megahex_planet_2.png",
+        "kamenridercraft:patchouli_books/kamenridercraft/images/megahex_planet_3.png"
+      ],
+      "title": " ",
+      "text": " "
+    }
+  ]
+}

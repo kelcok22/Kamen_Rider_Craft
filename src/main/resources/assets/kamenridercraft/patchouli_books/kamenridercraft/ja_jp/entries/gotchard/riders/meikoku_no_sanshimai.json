@@ -1,0 +1,21 @@
+{
+	"name": "仮面ライダー冥黒の三姉妹",
+	"icon": "kamenridercraft:dreadriver_meikoku_no_sanshimai",
+	"category": "kamenridercraft:gotchard/riders",
+	"sortnum": 7,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"entity": "kamenridercraft:rider_summon{CustomName:\"Grumm\",ArmorItems:[{id:\"kamenridercraft:dreadriver_meikoku_no_sanshimai\",Count:1b},{id:\"kamenridercraft:gotchard_legs\",Count:1b},{id:\"kamenridercraft:gotchard_torso\",Count:1b},{id:\"kamenridercraft:gotchard_head\",Count:1b}]}",
+			"scale": -1,
+			"offset": 0.1,
+			"name": " ",
+			"text": ""
+		},
+		{
+			"type": "patchouli:text",
+			"title": "仮面ライダー冥黒の三姉妹",
+			"text": "登場作品:$(li)黒冥の三姉妹プレゼンツ 仮面ライダーガッチャード未完計画 (2024年配信開始 音声ドラマ)$(br2)$(l:gotchard/devices/dreadriver#dreadriver_meikoku_no_sanshimai)ドレッドライバー(冥黒の三姉妹)$(/l)を使用することで変身可能。$(br2)ステータス効果:$(li)移動速度上昇$(li)跳躍力上昇$(li)攻撃力上昇 II"
+		}
+	]
+}

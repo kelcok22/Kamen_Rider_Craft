@@ -1,0 +1,16 @@
+{
+	"name": "メダジャリバー",
+	"icon": "kamenridercraft:medajalibur",
+	"category": "kamenridercraft:ooo/arsenal",
+	"sortnum": 1,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "登場作品:$(li)仮面ライダーオーズ (2010年TV放送)$(br2)$(l:ooo/riders/ooo#tatoba)仮面ライダーオーズ$(/l)の使用する武器として登場しました。"
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "kamenridercraft:ooo/medajalibur"
+		}
+	]
+}

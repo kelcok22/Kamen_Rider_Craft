@@ -1,0 +1,175 @@
+{
+	"name": "ガシャットロフィー",
+	"icon": "kamenridercraft:mighty_action_x_gasha_trophy",
+	"category": "kamenridercraft:ex_aid/items",
+	"sortnum": 3,
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"anchor": "mighty_action_x_gasha_trophy",
+			"text": "登場作品:$(li)仮面ライダーエグゼイド (2016年TV放送)$(br2)$(l:ex_aid/items/chronus_clock)クロノスの時計$(/l)の作成に使用されます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:mighty_action_x_gasha_trophy",
+			"text": "ドロップするmob:$(li)$(l:ex_aid/mobs/rideplayer)ライドプレイヤー$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "taddle_quest_gasha_trophy",
+			"title": "ガシャットロフィー(タドルクエスト)",
+			"text": "登場作品:$(li)仮面ライダーエグゼイド (2016年TV放送)$(br2)$(l:ex_aid/items/chronus_clock)クロノスの時計$(/l)の作成に使用されます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:taddle_quest_gasha_trophy",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:ex_aid/mobs/rideplayer)ライドプレイヤー$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "bang_bang_shooting_gasha_trophy",
+			"title": "ガシャットロフィー(バンバンシューティング)",
+			"text": "登場作品:$(li)仮面ライダーエグゼイド (2016年TV放送)$(br2)$(l:ex_aid/items/chronus_clock)クロノスの時計$(/l)の作成に使用されます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:bang_bang_shooting_gasha_trophy",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:ex_aid/mobs/rideplayer)ライドプレイヤー$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "bakusou_bike_gasha_trophy",
+			"title": "ガシャットロフィー(爆走バイク)",
+			"text": "登場作品:$(li)仮面ライダーエグゼイド (2016年TV放送)$(br2)$(l:ex_aid/items/chronus_clock)クロノスの時計$(/l)の作成に使用されます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:bakusou_bike_gasha_trophy",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:ex_aid/mobs/rideplayer)ライドプレイヤー$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "gekitotsu_robots_gasha_trophy",
+			"title": "ガシャットロフィー(ゲキトツロボッツ)",
+			"text": "登場作品:$(li)仮面ライダーエグゼイド (2016年TV放送)$(br2)$(l:ex_aid/items/chronus_clock)クロノスの時計$(/l)の作成に使用されます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:gekitotsu_robots_gasha_trophy",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:ex_aid/mobs/graphite_bugster_mob)グラファイトバグスター$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "doremifa_beat_gasha_trophy",
+			"title": "ガシャットロフィー(ドレミファビート)",
+			"text": "登場作品:$(li)仮面ライダーエグゼイド (2016年TV放送)$(br2)$(l:ex_aid/items/chronus_clock)クロノスの時計$(/l)の作成に使用されます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:doremifa_beat_gasha_trophy",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:ex_aid/mobs/poppy_red_mob)仮面ライダーポッピー$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "jet_combat_gasha_trophy",
+			"title": "ガシャットロフィー(ジェットコンバット)",
+			"text": "登場作品:$(li)仮面ライダーエグゼイド (2016年TV放送)$(br2)$(l:ex_aid/items/chronus_clock)クロノスの時計$(/l)の作成に使用されます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:jet_combat_gasha_trophy",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:ex_aid/mobs/graphite_bugster_mob)グラファイトバグスター$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "giri_giri_chambara_gasha_trophy",
+			"title": "ガシャットロフィー(ギリギリチャンバラ)",
+			"text": "登場作品:$(li)仮面ライダーエグゼイド (2016年TV放送)$(br2)$(l:ex_aid/items/chronus_clock)クロノスの時計$(/l)の作成に使用されます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:giri_giri_chambara_gasha_trophy",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:ex_aid/mobs/graphite_bugster_mob)グラファイトバグスター$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "shakariki_sports_gasha_trophy",
+			"title": "ガシャットロフィー(シャカリキスポーツ)",
+			"text": "登場作品:$(li)仮面ライダーエグゼイド (2016年TV放送)$(br2)$(l:ex_aid/items/chronus_clock)クロノスの時計$(/l)の作成に使用されます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:shakariki_sports_gasha_trophy",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:ex_aid/mobs/genm_mob)仮面ライダーゲンム$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "drago_knight_hunter_z_gasha_trophy",
+			"title": "ガシャットロフィー(ドラゴナイトハンターZ)",
+			"text": "登場作品:$(li)仮面ライダーエグゼイド (2016年TV放送)$(br2)$(l:misc/blocks/boss_blocks#cronus_boss_block)仮面ライダークロノスボスブロック$(/l)の作成に使用されます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:drago_knight_hunter_z_gasha_trophy",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:ex_aid/mobs/graphite_bugster_mob)グラファイトバグスター$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "perfect_puzzle_gasha_trophy",
+			"title": "ガシャットロフィー(パーフェクトパズル)",
+			"text": "登場作品:$(li)仮面ライダーエグゼイド (2016年TV放送)$(br2)$(l:misc/blocks/boss_blocks#cronus_boss_block)仮面ライダークロノスボスブロック$(/l)の作成に使用されます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:perfect_puzzle_gasha_trophy",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:ex_aid/mobs/para-dx)仮面ライダーパラドクス$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "knockout_fighter_gasha_trophy",
+			"title": "ガシャットロフィー(ノックアウトファイター)",
+			"text": "登場作品:$(li)仮面ライダーエグゼイド (2016年TV放送)$(br2)$(l:misc/blocks/boss_blocks#cronus_boss_block)仮面ライダークロノスボスブロック$(/l)の作成に使用されます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:knockout_fighter_gasha_trophy",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:ex_aid/mobs/para-dx)仮面ライダーパラドクス$(/l)"
+		},
+		{
+			"type": "patchouli:text",
+			"anchor": "toki_meki_crisis_gasha_trophy",
+			"title": "ガシャットロフィー(ときめきクライシス)",
+			"text": "登場作品:$(li)仮面ライダーエグゼイド (2016年TV放送)$(br2)$(l:misc/blocks/boss_blocks#cronus_boss_block)仮面ライダークロノスボスブロック$(/l)の作成に使用されます。"
+		},
+		{
+			"type": "patchouli:spotlight",
+			"link_recipe": true,
+			"item": "kamenridercraft:toki_meki_crisis_gasha_trophy",
+			"title": " ",
+			"text": "ドロップするmob:$(li)$(l:ex_aid/mobs/poppy_red_mob)仮面ライダーポッピー$(/l)"
+		}
+	]
+}

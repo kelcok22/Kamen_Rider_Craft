@@ -1,0 +1,17 @@
+{
+	"name": "ファントムクラッシャー",
+	"icon": "kamenridercraft:build_logo",
+	"category": "kamenridercraft:build/mobs",
+	"sortnum": 12,
+	"pages": [
+		{
+			"type": "patchouli:entity",
+			"entity": "kamenridercraft:phantom_crusher",
+			"text": "登場作品:$(li)ビルド NEW WORLD 仮面ライダーグリス (2019年Vシネマ発売)$(br)体力: 30"
+		},
+		{
+			"type": "patchouli:text",
+			"text": "$(l:build/mobs/downfall_guardian)ガーディアン(ダウンフォールver.)$(/l)を撃破した際に5％の確率で出現します。$(br2)ドロップ品$(li)2-4 $(l:build/items/full_bottle)エンプティボトル$(/l)$(li)1 $(l:build/items/full_bottle)エンプティボトル$(/l) (50%)$(li)1 $(l:build/items/fullbottles#metal_full_bottle)メタルフルボトル$(/l) (40%)$(li)1 $(l:build/items/fullbottles#metal_tank_tank_full_bottle)メタルタンクタンクフルボトルe$(/l) (10%)"
+		}
+	]
+}
