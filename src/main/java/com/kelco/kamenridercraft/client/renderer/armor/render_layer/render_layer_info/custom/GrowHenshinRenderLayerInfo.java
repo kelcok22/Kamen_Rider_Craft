@@ -2,6 +2,7 @@ package com.kelco.kamenridercraft.client.renderer.armor.render_layer.render_laye
 
 import com.kelco.kamenridercraft.KamenRiderCraftCore;
 import com.kelco.kamenridercraft.client.renderer.armor.render_layer.render_layer_info.RenderLayerInfo;
+import com.kelco.kamenridercraft.item.base_items.RiderDriverItem;
 import com.kelco.kamenridercraft.world.attribute.KRCAttributes;
 import com.mojang.blaze3d.vertex.PoseStack;
 import net.minecraft.client.renderer.MultiBufferSource;
@@ -24,15 +25,16 @@ public class GrowHenshinRenderLayerInfo extends RenderLayerInfo {
     }
 
     public void ApplyRenderLayer(BakedGeoModel model, ItemStack stack, LivingEntity entity, float partialTick, MultiBufferSource pBufferSource, PoseStack poseStack, int packedLight) {
-        for (GeoBone head : model.topLevelBones()) {
-            if (head != null) {
-                float scale = (float) (1.1 - (entity.getAttribute(KRCAttributes.IS_TRANSFORMING).getBaseValue() - partialTick) / 25);
-                head.setScaleX(scale);
-                head.setScaleY(scale);
-                head.setScaleZ(scale);
-            }
-        }
-
+       if (stack.getItem() instanceof RiderDriverItem belt) {
+           for (GeoBone head : model.topLevelBones()) {
+               if (head != null) {
+                   float scale = (float) (1.1 - (belt.getHenshinTick(stack, entity) - partialTick) / 25);
+                   head.setScaleX(scale);
+                   head.setScaleY(scale);
+                   head.setScaleZ(scale);
+               }
+           }
+       }
     }
 
     public RenderType getRenderType(float partialTick, LivingEntity livingEntity) {
