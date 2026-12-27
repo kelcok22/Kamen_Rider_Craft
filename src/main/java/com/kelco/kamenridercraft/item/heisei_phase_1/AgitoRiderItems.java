@@ -334,7 +334,7 @@ public class AgitoRiderItems {
                             player.getX(), player.getY() + 1,
                             player.getZ(), 100, 0, 0, 0, 1);
                 }
-            }.isGlowing().useBasicModel().addToList(AGITO_TAB_ITEM));
+            }.setFormDelay(1).isGlowing().useBasicModel().addToList(AGITO_TAB_ITEM));
 
     public static final DeferredItem<Item> GILL_AGITO_TRINITY = ITEMS.register("gill_agito_trinity",
             () -> new RiderFormChangeItem(new Item.Properties().rarity(Rarity.UNCOMMON), "", "gill_agito_trinity", "gill_agito_trinity_belt",
@@ -354,7 +354,7 @@ public class AgitoRiderItems {
                             player.getX(), player.getY() + 1,
                             player.getZ(), 100, 0, 0, 0, 1);
                 }
-            }.isGlowing().useBasicModel().addToList(AGITO_TAB_ITEM));
+            }.setFormDelay(1).setSlotOneAbility("cannon", 1).isGlowing().useBasicModel().addToList(AGITO_TAB_ITEM));
 
     public static final DeferredItem<Item> GILL_AGITO_SHINING = ITEMS.register("gill_agito_shining",
             () -> new RiderFormChangeItem(new Item.Properties().rarity(Rarity.RARE), "", "gill_agito_shining", "gill_agito_shining_belt",
@@ -373,7 +373,7 @@ public class AgitoRiderItems {
                             player.getX(), player.getY() + 1,
                             player.getZ(), 100, 0, 0, 0, 1);
                 }
-            }.isGlowing().useBasicModel().addToList(AGITO_TAB_ITEM));
+            }.setFormDelay(1).isGlowing().useBasicModel().addToList(AGITO_TAB_ITEM));
 
 
     public static final DeferredItem<Item> BLANK_G_SYSTEM_CHIP = ITEMS.register("g3core",
@@ -599,13 +599,43 @@ public class AgitoRiderItems {
             () -> new RiderDriverItem(ArmorMaterials.DIAMOND, "another_agito_koji", ANOTHER_AGITO_KOJI, AGITOHELMET, AGITOCHESTPLATE, AGITOLEGGINGS, new Item.Properties()).addToList(AGITO_TAB_ITEM).changeRepairItem(SEED_OF_AGITO.get()));
 
     public static final DeferredItem<Item> GILL_AGITO_ALTERING = ITEMS.register("gill_agito_alter_ring",
-            () -> new RiderDriverItem(ArmorMaterials.DIAMOND, "gill_agito", GILL_AGITO, AGITOHELMET, AGITOCHESTPLATE, AGITOLEGGINGS, new Item.Properties()).hideBeltFormInfo().addToList(AGITO_TAB_ITEM).useBasicModel().changeRepairItem(SEED_OF_AGITO.get()));
+            () -> new RiderDriverItem(ArmorMaterials.DIAMOND, "gill_agito", GILL_AGITO, AGITOHELMET, AGITOCHESTPLATE, AGITOLEGGINGS, new Item.Properties()){
+                public void SetUnlimitedModels(List<RenderLayerInfo> layerInfo, ItemStack itemStack, LivingEntity rider, EquipmentSlot slot) {
+                    super.SetUnlimitedModels(layerInfo, itemStack, rider, slot);
+                    if (slot == EquipmentSlot.HEAD) {
+                        double henshin = rider.getAttribute(KRCAttributes.IS_TRANSFORMING).getValue();
+                        if (RiderDriverItem.isTransforming(rider) && henshin < 10) {
+                            layerInfo.add(new GlowHenshinRenderLayerInfo(getFormItem(itemStack, 1).getRiderName(riderName) + getFormItem(itemStack, 1).getFormName(false), getFormItem(itemStack, 1).getModel(this.riderName), 1));
+                        }
+                    }
+                }
+            }.hideBeltFormInfo().addToList(AGITO_TAB_ITEM).useBasicModel().changeRepairItem(SEED_OF_AGITO.get()));
 
     public static final DeferredItem<Item> GILL_AGITO_TRINITY_ALTERING = ITEMS.register("gill_agito_trinity_alter_ring",
-            () -> new RiderDriverItem(ArmorMaterials.DIAMOND, "gill_agito_trinity", GILL_AGITO_TRINITY, AGITOHELMET, AGITOCHESTPLATE, AGITOLEGGINGS, new Item.Properties()).hideBeltFormInfo().addToList(AGITO_TAB_ITEM).useBasicModel().changeRepairItem(SEED_OF_AGITO.get()));
+            () -> new RiderDriverItem(ArmorMaterials.DIAMOND, "gill_agito_trinity", GILL_AGITO_TRINITY, AGITOHELMET, AGITOCHESTPLATE, AGITOLEGGINGS, new Item.Properties()){
+                public void SetUnlimitedModels(List<RenderLayerInfo> layerInfo, ItemStack itemStack, LivingEntity rider, EquipmentSlot slot) {
+                    super.SetUnlimitedModels(layerInfo, itemStack, rider, slot);
+                    if (slot == EquipmentSlot.HEAD) {
+                        double henshin = rider.getAttribute(KRCAttributes.IS_TRANSFORMING).getValue();
+                        if (RiderDriverItem.isTransforming(rider) && henshin < 10) {
+                            layerInfo.add(new GlowHenshinRenderLayerInfo(getFormItem(itemStack, 1).getRiderName(riderName) + getFormItem(itemStack, 1).getFormName(false), getFormItem(itemStack, 1).getModel(this.riderName), 1));
+                        }
+                    }
+                }
+            }.hideBeltFormInfo().addToList(AGITO_TAB_ITEM).useBasicModel().changeRepairItem(SEED_OF_AGITO.get()));
 
     public static final DeferredItem<Item> GILL_AGITO_SHINING_ALTERING = ITEMS.register("gill_agito_shining_alter_ring",
-            () -> new RiderDriverItem(ArmorMaterials.DIAMOND, "gill_agito_shining", GILL_AGITO_SHINING, AGITOHELMET, AGITOCHESTPLATE, AGITOLEGGINGS, new Item.Properties()).hideBeltFormInfo().addToList(AGITO_TAB_ITEM).useBasicModel().changeRepairItem(SEED_OF_AGITO.get()));
+            () -> new RiderDriverItem(ArmorMaterials.DIAMOND, "gill_agito_shining", GILL_AGITO_SHINING, AGITOHELMET, AGITOCHESTPLATE, AGITOLEGGINGS, new Item.Properties()){
+                public void SetUnlimitedModels(List<RenderLayerInfo> layerInfo, ItemStack itemStack, LivingEntity rider, EquipmentSlot slot) {
+                    super.SetUnlimitedModels(layerInfo, itemStack, rider, slot);
+                    if (slot == EquipmentSlot.HEAD) {
+                        double henshin = rider.getAttribute(KRCAttributes.IS_TRANSFORMING).getValue();
+                        if (RiderDriverItem.isTransforming(rider) && henshin < 10) {
+                            layerInfo.add(new GlowHenshinRenderLayerInfo(getFormItem(itemStack, 1).getRiderName(riderName) + getFormItem(itemStack, 1).getFormName(false), getFormItem(itemStack, 1).getModel(this.riderName), 1));
+                        }
+                    }
+                }
+            }.hideBeltFormInfo().addToList(AGITO_TAB_ITEM).useBasicModel().changeRepairItem(SEED_OF_AGITO.get()));
 
 
     public static final DeferredItem<Item> FLAME_SABER = ITEMS.register("flame_saber",
