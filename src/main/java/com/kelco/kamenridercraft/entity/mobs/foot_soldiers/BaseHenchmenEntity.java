@@ -69,6 +69,7 @@ public abstract class BaseHenchmenEntity extends Monster implements RangedAttack
         super(type, level);
         goalSelector.addGoal(2, swordgunGoal);
         reassessWeaponGoal();
+        setCanPickUpLoot(false);
     }
 
     public void setMeleeOnSpawn(double chance) {
