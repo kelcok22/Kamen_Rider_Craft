@@ -71,6 +71,7 @@ public class RenderLayerInfo {
     }
 
     public RenderType getRenderType(float partialTick, LivingEntity RIDER) {
+
         return renderType;
     }
 
@@ -79,6 +80,7 @@ public class RenderLayerInfo {
     }
 
     public String getModel(float partialTick, LivingEntity RIDER) {
+
         return model != null ? model+".geo.json" : null;
     }
 

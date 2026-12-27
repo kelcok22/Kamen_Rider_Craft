@@ -116,8 +116,8 @@ public class RiderRenderLayer<T extends RiderArmorItem> extends GeoRenderLayer<T
 
                             renderType = renderLayerInfo.getRenderType(partialTick, RIDER);
                             String model = renderLayerInfo.getModel(partialTick, RIDER);
-                            poseStack.popPose();
                             poseStack.pushPose();
+                            poseStack.popPose();
                             BakedGeoModel bakedGeoModel = model != null ? getBakedModel(animatable, getGeoModel(model, renderer2.getCurrentSlot())) : bakedModel;
                             poseStack.scale(renderLayerInfo.getScaleX(), renderLayerInfo.getScaleY(), renderLayerInfo.getScaleZ());
                             poseStack.translate(renderLayerInfo.getX(), renderLayerInfo.getY(), renderLayerInfo.getZ());
@@ -141,6 +141,8 @@ public class RiderRenderLayer<T extends RiderArmorItem> extends GeoRenderLayer<T
                                         bufferSource.getBuffer(renderType), partialTick, LightTexture.FULL_SKY, packedOverlay,
                                         renderLayerInfo.getColor(partialTick,RIDER));
                             }
+
+
                         }
                     }
                 }

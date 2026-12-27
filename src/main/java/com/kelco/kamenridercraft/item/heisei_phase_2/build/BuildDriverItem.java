@@ -1,12 +1,18 @@
 package com.kelco.kamenridercraft.item.heisei_phase_2.build;
 
 import com.kelco.kamenridercraft.KamenRiderCraftCore;
+import com.kelco.kamenridercraft.client.renderer.armor.RiderArmorRenderer;
+import com.kelco.kamenridercraft.client.renderer.armor.render_layer.render_layer_info.RenderLayerInfo;
+import com.kelco.kamenridercraft.client.renderer.armor.render_layer.render_layer_info.custom.WHenshinRingRenderLayerInfo;
+import com.kelco.kamenridercraft.client.renderer.armor.render_layer.render_layer_info.custom.WXtremeHenshinRingRenderLayerInfo;
 import com.kelco.kamenridercraft.item.base_items.RiderArmorItem;
 import com.kelco.kamenridercraft.item.base_items.RiderDriverItem;
 import com.kelco.kamenridercraft.item.heisei_phase_2.BuildRiderItems;
+import com.kelco.kamenridercraft.item.heisei_phase_2.WRiderItems;
 import com.kelco.kamenridercraft.world.attribute.KRCAttributes;
 import com.kelco.kamenridercraft.world.inventory.FullBottleHolderGuiMenu;
 import io.netty.buffer.Unpooled;
+import net.minecraft.client.renderer.RenderType;
 import net.minecraft.core.Holder;
 import net.minecraft.core.component.DataComponents;
 import net.minecraft.network.FriendlyByteBuf;
@@ -25,8 +31,13 @@ import net.minecraft.world.item.Item;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.TooltipFlag;
 import net.minecraft.world.item.component.ItemContainerContents;
+import net.neoforged.fml.ModList;
 import net.neoforged.neoforge.registries.DeferredItem;
 import org.jetbrains.annotations.NotNull;
+import org.jetbrains.annotations.Nullable;
+import software.bernie.geckolib.cache.texture.AutoGlowingTexture;
+import software.bernie.geckolib.renderer.GeoRenderer;
+import software.bernie.geckolib.util.Color;
 
 import java.util.List;
 import java.util.Objects;
@@ -87,6 +98,28 @@ public class BuildDriverItem extends RiderDriverItem {
         return true;
     }
 
+    public void SetUnlimitedModels(List<RenderLayerInfo> layerInfo, ItemStack itemStack, LivingEntity rider, EquipmentSlot slot) {
+        super.SetUnlimitedModels(layerInfo,itemStack,rider,slot);
+/**
+        if(slot==EquipmentSlot.FEET){
+            String texture = "belts/build_driver_belt" + getFormItem(itemStack, 1).getFormName(false);
+            ResourceLocation location =ResourceLocation.fromNamespaceAndPath(KamenRiderCraftCore.MOD_ID, "textures/armor/"+texture+ ".png");
+            if (ModList.get().isLoaded("iris")){
+                layerInfo.add(new RenderLayerInfo(RenderType.entityTranslucent(location),null));
+                layerInfo.add(new RenderLayerInfo(AutoGlowingTexture.getRenderType(location),null));
+            }
+            else layerInfo.add(new RenderLayerInfo(texture,null,texture+ "_glowmask"));
+
+            String texture2 = "belts/build_driver_belt" + getFormItem(itemStack, 2).getFormName(false);
+            ResourceLocation location2 =ResourceLocation.fromNamespaceAndPath(KamenRiderCraftCore.MOD_ID, "textures/armor/"+texture2+ ".png");
+            if (ModList.get().isLoaded("iris")){
+                layerInfo.add(new RenderLayerInfo(RenderType.entityTranslucent(location),null));
+                layerInfo.add(new RenderLayerInfo(AutoGlowingTexture.getRenderType(location),null));
+            }
+            else layerInfo.add(new RenderLayerInfo(texture2,null,texture2+ "_glowmask"));
+        }
+ **/
+    }
 
     @Override
     public String getText(ItemStack itemstack, EquipmentSlot equipmentSlot, LivingEntity rider, String riderName) {
@@ -95,7 +128,7 @@ public class BuildDriverItem extends RiderDriverItem {
 
             return "belts/" + getFormItem(itemstack, 3).getBeltTex();
         } else if (isBestMatch(itemstack) & isLegend(itemstack))
-            return riderName + "_" + ((FullBottleItem) getFormItem(itemstack, legendSlot(itemstack))).getIsLegendName();
+            return ((FullBottleItem) getFormItem(itemstack, legendSlot(itemstack))).getIsLegendName();
         else if (equipmentSlot == EquipmentSlot.HEAD)
             return riderName + getFormItem(itemstack, 1).getFormName(fly) + getFormItem(itemstack, 3).getFormName(fly);
         else {
@@ -153,35 +186,25 @@ public class BuildDriverItem extends RiderDriverItem {
     }
 
     public ResourceLocation getModelResource(ItemStack itemstack, RiderArmorItem animatable, EquipmentSlot slot, LivingEntity rider) {
-
         int num = 1;
+        double transformingTick = getHenshinTick(itemstack, rider);
         if (slot == EquipmentSlot.LEGS) num = 2;
-
         if (isBestMatch(itemstack) & isLegend(itemstack))
-            return ResourceLocation.fromNamespaceAndPath(KamenRiderCraftCore.MOD_ID, "geo/armor/rider_plusbelt.geo.json");
-        else if (Objects.equals(getFormItem(itemstack, num).getModel(this.riderName), "default.geo.json")) {
-            return ResourceLocation.fromNamespaceAndPath(KamenRiderCraftCore.MOD_ID, "geo/armor/rider_plusbelt.geo.json");
+            return ResourceLocation.fromNamespaceAndPath(KamenRiderCraftCore.MOD_ID, "geo/armor/"+((FullBottleItem) getFormItem(itemstack, legendSlot(itemstack))).getIsLegendName()+".geo.json");
+        else if (Objects.equals(getFormItem(itemstack, num,transformingTick).getModel(this.riderName), "default.geo.json")) {
+            return ResourceLocation.fromNamespaceAndPath(KamenRiderCraftCore.MOD_ID, "geo/armor/build.geo.json");
         }
-        if (getFormItem(itemstack, num).hasWingsIfFlying() & rider.getAttribute(KRCAttributes.WINGS_OUT).getBaseValue() == 1) {
-            return ResourceLocation.fromNamespaceAndPath(KamenRiderCraftCore.MOD_ID, "geo/armor/" + getFormItem(itemstack, num).getFlyingModel(this.riderName));
-        } else
-            return ResourceLocation.fromNamespaceAndPath(KamenRiderCraftCore.MOD_ID, "geo/armor/" + getFormItem(itemstack, num).getModel(this.riderName));
+        return ResourceLocation.fromNamespaceAndPath(KamenRiderCraftCore.MOD_ID, "geo/armor/"+getFormItem(itemstack, num,transformingTick).getModel(this.riderName));
     }
+
+
+
 
     @Override
     public boolean getPartsForSlot(ItemStack itemstack, EquipmentSlot currentSlot, String part) {
         switch (currentSlot) {
-            case HEAD -> {
-                if (Objects.equals(part, "head")) return true;
-                if (Objects.equals(part, "body")) return true;
-                if (Objects.equals(part, "rightArm")) return true;
-                if (Objects.equals(part, "leftLeg")) return true;
-            }
-            case LEGS -> {
-                if (Objects.equals(part, "head")) return true;
-                if (Objects.equals(part, "body")) return true;
-                if (Objects.equals(part, "leftArm")) return true;
-                if (Objects.equals(part, "rightLeg")) return true;
+            case HEAD, LEGS -> {
+               return true;
             }
         }
         return false;

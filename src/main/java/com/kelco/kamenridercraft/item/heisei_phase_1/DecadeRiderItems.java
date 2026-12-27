@@ -417,7 +417,7 @@ public class DecadeRiderItems {
                             player.getX(), player.getY() + 1,
                             player.getZ(), 30, 0, 0, 0, 0.1);
                 }
-            }.setSummonBelt(3).addSummonWeapon(2).changeModel("ooo_tora.geo.json").isGlowing().IsBeltGlowing().changeRiderName("decade").addToList(DECADE_TAB_ITEM));
+            }.setSummonBelt(3).addSummonWeapon(2).isGlowing().IsBeltGlowing().changeRiderName("decade").addToList(DECADE_TAB_ITEM));
 
     public static final DeferredItem<Item> FOURZE_CARD = ITEMS.register("fourze_card",
             () -> new RiderCardItem(new Item.Properties(), "", "neo_decade", "neo_decadriver_belt",

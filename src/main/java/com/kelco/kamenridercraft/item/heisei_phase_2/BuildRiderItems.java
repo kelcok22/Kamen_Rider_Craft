@@ -4,6 +4,7 @@ import com.kelco.kamenridercraft.KamenRiderCraftCore;
 import com.kelco.kamenridercraft.block.RiderBlocks;
 import com.kelco.kamenridercraft.block.machine.FullbottlePurifier;
 import com.kelco.kamenridercraft.block.machine.PandoraBox;
+import com.kelco.kamenridercraft.client.renderer.armor.render_layer.render_layer_info.RenderLayerInfo;
 import com.kelco.kamenridercraft.effects.EffectCore;
 import com.kelco.kamenridercraft.entity.mobs.MobsCore;
 import com.kelco.kamenridercraft.item.base_items.*;
@@ -26,6 +27,7 @@ import net.minecraft.world.InteractionHand;
 import net.minecraft.world.MenuProvider;
 import net.minecraft.world.effect.MobEffectInstance;
 import net.minecraft.world.effect.MobEffects;
+import net.minecraft.world.entity.EquipmentSlot;
 import net.minecraft.world.entity.LivingEntity;
 import net.minecraft.world.entity.player.Inventory;
 import net.minecraft.world.entity.player.Player;
@@ -41,6 +43,8 @@ import java.util.ArrayList;
 import java.util.List;
 
 import static com.kelco.kamenridercraft.item.KRCCreativeTabs.BUILD_TAB_ITEM;
+import static com.kelco.kamenridercraft.item.heisei_phase_2.FourzeRiderItems.BILLY_THE_ROD;
+import static com.kelco.kamenridercraft.item.heisei_phase_2.FourzeRiderItems.HEE_HACKGUN;
 
 public class BuildRiderItems {
 
@@ -152,7 +156,7 @@ public class BuildRiderItems {
 							player.getX(), player.getY()+1,
 							player.getZ(), 50, 0, 0, 0, 1);
 				}
-			}.addAlternative(TAKA_FULL_BOTTLE_CROSS_Z.get()).changeModel("default_rider_plusbelt_and_wings.geo.json").addToList(BUILD_TAB_ITEM).addToList(FullbottlePurifier.FULLBOTTLE_PURIFIER));
+			}.addAlternative(TAKA_FULL_BOTTLE_CROSS_Z.get()).addToList(BUILD_TAB_ITEM).addToList(FullbottlePurifier.FULLBOTTLE_PURIFIER));
 
 	public static final DeferredItem<Item> GATLING_FULL_BOTTLE = ITEMS.register("gatling_full_bottle",
 			() -> new FullBottleItem(new Item.Properties(),"_gatling","build","build_driver_belt",
@@ -1028,7 +1032,7 @@ public class BuildRiderItems {
 							player.getX(), player.getY()+1,
 							player.getZ(), 50, 0, 0, 0, 1);
 				}
-			}.isLegend("w").bestMatch(TANTEI_FULL_BOTTLE.get()).changeSlot(2).addToList(BUILD_TAB_ITEM));
+			}.isLegend("decade_w").bestMatch(TANTEI_FULL_BOTTLE.get()).changeSlot(2).addToList(BUILD_TAB_ITEM));
 
 	public static final DeferredItem<Item> MEDAL_FULL_BOTTLE = ITEMS.register("medal_full_bottle",
 			() -> new FullBottleItem(new Item.Properties(),"_medal","build","build_driver_belt",
@@ -1041,12 +1045,26 @@ public class BuildRiderItems {
 							player.getX(), player.getY()+1,
 							player.getZ(), 50, 0, 0, 0, 1);
 				}
-			}.isLegend("ooo").bestMatch(TAKA_FULL_BOTTLE.get()).changeSlot(2).addToList(BUILD_TAB_ITEM));
+			}.isLegend("decade_ooo").bestMatch(TAKA_FULL_BOTTLE.get()).changeSlot(2).addToList(BUILD_TAB_ITEM));
 
 	public static final DeferredItem<Item> YUUJOU_FULL_BOTTLE = ITEMS.register("yuujou_full_bottle",
 			() -> new FullBottleItem(new Item.Properties(),"_yuujou","build","build_driver_belt",
 					new MobEffectInstance(MobEffects.MOVEMENT_SPEED, 40, 0,true,false),
 					new MobEffectInstance(MobEffects.JUMP, 40, 1,true,false)){
+                public void SetUnlimitedModels(List<RenderLayerInfo> layerInfo, ItemStack itemStack, LivingEntity rider, EquipmentSlot slot) {
+                    if (itemStack.getItem()instanceof BuildDriverItem belt &&belt.isBestMatch(itemStack)&& belt.isLegend(itemStack)){
+                        if (slot == EquipmentSlot.HEAD) {
+                            if (rider.getItemBySlot(EquipmentSlot.MAINHAND).getItem() == BILLY_THE_ROD.asItem()) {
+                                layerInfo.add(new RenderLayerInfo("module/fourze_elek_module", "module/fourze_elek_module"));
+                            } else if (rider.getItemBySlot(EquipmentSlot.MAINHAND).getItem() == HEE_HACKGUN.asItem()) {
+                                layerInfo.add(new RenderLayerInfo("module/fourze_fire_module", "default"));
+                            } else {
+                                layerInfo.add(new RenderLayerInfo("module/fourze_module_circle", "default"));
+                            }
+                            layerInfo.add(new RenderLayerInfo("module/fourze_module_square", "default"));
+                        }
+                    }
+                }
 				public void transformationEffect(ItemStack itemstack, LivingEntity player) {
 					super.transformationEffect(itemstack, player);
 					((ServerLevel) player.level()).sendParticles(ModParticles.RED_SPARK_PARTICLES.get(),
@@ -1077,7 +1095,7 @@ public class BuildRiderItems {
 							player.getX(), player.getY()+1,
 							player.getZ(), 50, 0, 0, 0, 1);
 				}
-			}.isLegend("gaim").bestMatch(LOCK_FULL_BOTTLE.get()).changeSlot(1).addToList(BUILD_TAB_ITEM));
+			}.isLegend("decade_gaim").bestMatch(LOCK_FULL_BOTTLE.get()).changeSlot(1).addToList(BUILD_TAB_ITEM));
 
 	public static final DeferredItem<Item> PARKA_FULL_BOTTLE = ITEMS.register("parka_full_bottle",
 			() -> new FullBottleItem(new Item.Properties(),"_parka","build","build_driver_belt",
@@ -1088,7 +1106,7 @@ public class BuildRiderItems {
 							player.getX(), player.getY()+1,
 							player.getZ(), 50, 0, 0, 0, 1);
 				}
-			}.isLegend("ghost").bestMatch(OBAKE_FULL_BOTTLE.get()).changeSlot(2).addToList(BUILD_TAB_ITEM));
+			}.isLegend("decade_ghost").bestMatch(OBAKE_FULL_BOTTLE.get()).changeSlot(2).addToList(BUILD_TAB_ITEM));
 
 	public static final DeferredItem<Item> DOCTOR_FULL_BOTTLE = ITEMS.register("doctor_full_bottle",
 			() -> new FullBottleItem(new Item.Properties(),"_doctor","build","build_driver_belt",
