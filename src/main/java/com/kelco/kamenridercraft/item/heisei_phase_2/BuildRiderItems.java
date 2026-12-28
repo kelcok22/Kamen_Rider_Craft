@@ -9,6 +9,7 @@ import com.kelco.kamenridercraft.effects.EffectCore;
 import com.kelco.kamenridercraft.entity.mobs.MobsCore;
 import com.kelco.kamenridercraft.item.base_items.*;
 import com.kelco.kamenridercraft.item.heisei_phase_1.DecadeRiderItems;
+import com.kelco.kamenridercraft.item.heisei_phase_1.KabutoRiderItems;
 import com.kelco.kamenridercraft.item.heisei_phase_2.build.*;
 import com.kelco.kamenridercraft.item.reboots.AmazonsRiderItems;
 import com.kelco.kamenridercraft.particle.ModParticles;
@@ -1157,6 +1158,9 @@ public class BuildRiderItems {
 					new MobEffectInstance(MobEffects.MOVEMENT_SPEED, 40, 1,true,false),
 					new MobEffectInstance(MobEffects.DAMAGE_RESISTANCE, 40, 2,true,false),
 					new MobEffectInstance(MobEffects.JUMP, 40, 1,true,false)){
+				public void SetUnlimitedModels(List<RenderLayerInfo> layerInfo, ItemStack itemStack, LivingEntity rider, EquipmentSlot slot) {
+					layerInfo.add(new RenderLayerInfo("cross_z_charge_jelly", null, "cross_z_charge_jelly_glowmask"));
+					}
 				public void transformationEffect(ItemStack itemstack, LivingEntity player) {
 					super.transformationEffect(itemstack, player);
 					((ServerLevel) player.level()).sendParticles(ModParticles.CYAN_SPARK_PARTICLES.get(),
