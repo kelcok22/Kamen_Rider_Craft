@@ -3,6 +3,8 @@ package com.kelco.kamenridercraft.item.heisei_phase_2.build;
 import com.kelco.kamenridercraft.KamenRiderCraftCore;
 import com.kelco.kamenridercraft.client.renderer.armor.RiderArmorRenderer;
 import com.kelco.kamenridercraft.client.renderer.armor.render_layer.render_layer_info.RenderLayerInfo;
+import com.kelco.kamenridercraft.client.renderer.armor.render_layer.render_layer_info.custom.BuildUpRenderLayerInfo;
+import com.kelco.kamenridercraft.client.renderer.armor.render_layer.render_layer_info.custom.RyukiRenderLayerInfo;
 import com.kelco.kamenridercraft.client.renderer.armor.render_layer.render_layer_info.custom.WHenshinRingRenderLayerInfo;
 import com.kelco.kamenridercraft.client.renderer.armor.render_layer.render_layer_info.custom.WXtremeHenshinRingRenderLayerInfo;
 import com.kelco.kamenridercraft.item.base_items.RiderArmorItem;
@@ -100,7 +102,7 @@ public class BuildDriverItem extends RiderDriverItem {
 
     public void SetUnlimitedModels(List<RenderLayerInfo> layerInfo, ItemStack itemStack, LivingEntity rider, EquipmentSlot slot) {
         super.SetUnlimitedModels(layerInfo,itemStack,rider,slot);
-/**
+
         if(slot==EquipmentSlot.FEET){
             String texture = "belts/build_driver_belt" + getFormItem(itemStack, 1).getFormName(false);
             ResourceLocation location =ResourceLocation.fromNamespaceAndPath(KamenRiderCraftCore.MOD_ID, "textures/armor/"+texture+ ".png");
@@ -118,7 +120,17 @@ public class BuildDriverItem extends RiderDriverItem {
             }
             else layerInfo.add(new RenderLayerInfo(texture2,null,texture2+ "_glowmask"));
         }
- **/
+
+
+            if (slot == EquipmentSlot.HEAD) {
+                double henshin =rider.getAttribute(KRCAttributes.IS_TRANSFORMING).getValue();
+
+                if ( RiderDriverItem.isTransforming(rider) && henshin < 10) {
+                    layerInfo.add(new BuildUpRenderLayerInfo(getFormItem(itemStack, 1).getRiderName(riderName) + getFormItem(itemStack, 1).getFormName(false),getFormItem(itemStack, 1).getModel(this.riderName),1));
+                    layerInfo.add(new BuildUpRenderLayerInfo(getFormItem(itemStack, 2).getRiderName(riderName) + getFormItem(itemStack, 2).getFormName(false),getFormItem(itemStack, 2).getModel(this.riderName),2));
+               }
+            }
+
     }
 
     @Override
