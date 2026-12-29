@@ -413,7 +413,7 @@ public class BuildRiderItems {
                                  player.getZ(), 50, 0, 0, 0, 1);
                      }
                  }
-			}.setFormDelay(1).changeModel("default_rider_plusbelt_and_wings.geo.json").addToList(BUILD_TAB_ITEM).addToList(FullbottlePurifier.FULLBOTTLE_PURIFIER));
+			}.setFormDelay(1).addToList(BUILD_TAB_ITEM).addToList(FullbottlePurifier.FULLBOTTLE_PURIFIER));
 
 	public static final DeferredItem<Item> ROBOT_FULL_BOTTLE = ITEMS.register("robot_full_bottle",
 			() -> new FullBottleItem(new Item.Properties(),"_robot","build","build_driver_belt",
