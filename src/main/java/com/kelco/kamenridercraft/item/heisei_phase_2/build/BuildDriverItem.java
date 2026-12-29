@@ -1,20 +1,14 @@
 package com.kelco.kamenridercraft.item.heisei_phase_2.build;
 
 import com.kelco.kamenridercraft.KamenRiderCraftCore;
-import com.kelco.kamenridercraft.client.renderer.armor.RiderArmorRenderer;
 import com.kelco.kamenridercraft.client.renderer.armor.render_layer.render_layer_info.RenderLayerInfo;
 import com.kelco.kamenridercraft.client.renderer.armor.render_layer.render_layer_info.custom.BuildUpRenderLayerInfo;
-import com.kelco.kamenridercraft.client.renderer.armor.render_layer.render_layer_info.custom.RyukiRenderLayerInfo;
-import com.kelco.kamenridercraft.client.renderer.armor.render_layer.render_layer_info.custom.WHenshinRingRenderLayerInfo;
-import com.kelco.kamenridercraft.client.renderer.armor.render_layer.render_layer_info.custom.WXtremeHenshinRingRenderLayerInfo;
 import com.kelco.kamenridercraft.item.base_items.RiderArmorItem;
 import com.kelco.kamenridercraft.item.base_items.RiderDriverItem;
 import com.kelco.kamenridercraft.item.heisei_phase_2.BuildRiderItems;
-import com.kelco.kamenridercraft.item.heisei_phase_2.WRiderItems;
 import com.kelco.kamenridercraft.world.attribute.KRCAttributes;
 import com.kelco.kamenridercraft.world.inventory.FullBottleHolderGuiMenu;
 import io.netty.buffer.Unpooled;
-import net.minecraft.client.renderer.RenderType;
 import net.minecraft.core.Holder;
 import net.minecraft.core.component.DataComponents;
 import net.minecraft.network.FriendlyByteBuf;
@@ -33,13 +27,8 @@ import net.minecraft.world.item.Item;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.TooltipFlag;
 import net.minecraft.world.item.component.ItemContainerContents;
-import net.neoforged.fml.ModList;
 import net.neoforged.neoforge.registries.DeferredItem;
 import org.jetbrains.annotations.NotNull;
-import org.jetbrains.annotations.Nullable;
-import software.bernie.geckolib.cache.texture.AutoGlowingTexture;
-import software.bernie.geckolib.renderer.GeoRenderer;
-import software.bernie.geckolib.util.Color;
 
 import java.util.List;
 import java.util.Objects;
@@ -80,7 +69,7 @@ public class BuildDriverItem extends RiderDriverItem {
 
         if (formItem3 != BuildRiderItems.HAZARD_TRIGGER.get() && formItem3 != BuildRiderItems.FULL_BOTTLE.get()) {
             tooltipComponents.add(Component.translatable(formItem3.toString() + ".form"));
-        } else if (isBestMatch(stack)) {
+        } else if (isBestMatch(stack,0)) {
             tooltipComponents.add(Component.literal(
                     (getFormItem(stack, 2) == BuildRiderItems.MEDAL_FULL_BOTTLE.get() || getFormItem(stack, 2) == BuildRiderItems.PARKA_FULL_BOTTLE.get() ? Component.translatable(formItem.toString() + ".form_legend").getString() : Component.translatable(formItem.toString() + ".form_match").getString())
                             + (getFormItem(stack, 3) == BuildRiderItems.HAZARD_TRIGGER.get() ? " " + Component.translatable("kamenridercraft.name.hazard").getString() : "")));
@@ -105,23 +94,10 @@ public class BuildDriverItem extends RiderDriverItem {
 
         if(slot==EquipmentSlot.FEET){
             String texture = "belts/build_driver_belt" + getFormItem(itemStack, 1).getFormName(false);
-            ResourceLocation location =ResourceLocation.fromNamespaceAndPath(KamenRiderCraftCore.MOD_ID, "textures/armor/"+texture+ ".png");
-            if (ModList.get().isLoaded("iris")){
-                layerInfo.add(new RenderLayerInfo(RenderType.entityTranslucent(location),null));
-                layerInfo.add(new RenderLayerInfo(AutoGlowingTexture.getRenderType(location),null));
-            }
-            else layerInfo.add(new RenderLayerInfo(texture,null,texture+ "_glowmask"));
-
+            layerInfo.add(new RenderLayerInfo(texture,null));
             String texture2 = "belts/build_driver_belt" + getFormItem(itemStack, 2).getFormName(false);
-            ResourceLocation location2 =ResourceLocation.fromNamespaceAndPath(KamenRiderCraftCore.MOD_ID, "textures/armor/"+texture2+ ".png");
-            if (ModList.get().isLoaded("iris")){
-                layerInfo.add(new RenderLayerInfo(RenderType.entityTranslucent(location),null));
-                layerInfo.add(new RenderLayerInfo(AutoGlowingTexture.getRenderType(location),null));
-            }
-            else layerInfo.add(new RenderLayerInfo(texture2,null,texture2+ "_glowmask"));
+           layerInfo.add(new RenderLayerInfo(texture2,null));
         }
-
-
             if (slot == EquipmentSlot.HEAD) {
                 double henshin =rider.getAttribute(KRCAttributes.IS_TRANSFORMING).getValue();
 
@@ -130,68 +106,59 @@ public class BuildDriverItem extends RiderDriverItem {
                     layerInfo.add(new BuildUpRenderLayerInfo(getFormItem(itemStack, 2).getRiderName(riderName) + getFormItem(itemStack, 2).getFormName(false),getFormItem(itemStack, 2).getModel(this.riderName),2));
                }
             }
-
     }
 
     @Override
     public String getText(ItemStack itemstack, EquipmentSlot equipmentSlot, LivingEntity rider, String riderName) {
+        double henshinTick = getHenshinTick(itemstack,rider);
         boolean fly = Objects.requireNonNull(rider.getAttribute(KRCAttributes.WINGS_OUT)).getBaseValue() == 1;
         if (equipmentSlot == EquipmentSlot.FEET) {
 
             return "belts/" + getFormItem(itemstack, 3).getBeltTex();
-        } else if (isBestMatch(itemstack) & isLegend(itemstack))
-            return ((FullBottleItem) getFormItem(itemstack, legendSlot(itemstack))).getIsLegendName();
+        } else if (isLegendMatch(itemstack,henshinTick)!=0) {
+            return ((FullBottleItem) getFormItem(itemstack, isLegendMatch(itemstack, henshinTick),henshinTick)).getIsLegendName();
+        }
         else if (equipmentSlot == EquipmentSlot.HEAD)
-            return riderName + getFormItem(itemstack, 1).getFormName(fly) + getFormItem(itemstack, 3).getFormName(fly);
+            return riderName + getFormItem(itemstack, 1,henshinTick).getFormName(fly) + getFormItem(itemstack, 3,henshinTick).getFormName(fly);
         else {
-            return riderName + getFormItem(itemstack, 2).getFormName(fly) + getFormItem(itemstack, 3).getFormName(fly);
+            return riderName + getFormItem(itemstack, 2,henshinTick).getFormName(fly) + getFormItem(itemstack, 3,henshinTick).getFormName(fly);
         }
     }
 
-    public int legendSlot(ItemStack itemstack) {
 
-        if (getFormItem(itemstack, 1) instanceof FullBottleItem form) {
-            if (form.getIsLegend()) return 1;
-        }
-        return 2;
-    }
-
-    public boolean isLegend(ItemStack itemstack) {
-
-        if (getFormItem(itemstack, 1) instanceof FullBottleItem form) {
+    public int isLegendMatch(ItemStack itemstack, double henshinTick) {
+        if (getFormItem(itemstack, 1,henshinTick) instanceof FullBottleItem form) {
             if (form.getIsLegend()) {
-                return true;
+                if (form.getBestMatch() == getFormItem(itemstack, 2,henshinTick))return 1;
             }
         }
-        if (getFormItem(itemstack, 2) instanceof FullBottleItem form) {
-            return form.getIsLegend();
+        if (getFormItem(itemstack, 2,henshinTick) instanceof FullBottleItem form) {
+            if (form.getIsLegend()) {
+                if (form.getBestMatch() == getFormItem(itemstack, 1,henshinTick))return 2;
+            }
+        }
+        return 0;
+    }
+
+    public static boolean isBestMatch(ItemStack itemstack,double henshinTick) {
+        if (getFormItem(itemstack, 1,henshinTick) instanceof FullBottleItem form) {
+            if (form.getIsLegend()) {
+                return form.getBestMatch() == getFormItem(itemstack, 2,henshinTick);
+            }
+        }
+        if (getFormItem(itemstack, 2,henshinTick) instanceof FullBottleItem form) {
+            return form.getBestMatch() == getFormItem(itemstack, 1,henshinTick);
         }
         return false;
     }
 
-    public static boolean isBestMatch(ItemStack itemstack) {
-
-        if (getFormItem(itemstack, 1) instanceof FullBottleItem form) {
-            if (form.getIsLegend()) {
-                return form.getBestMatch() == getFormItem(itemstack, 2);
-            }
-
-        }
-        if (getFormItem(itemstack, 2) instanceof FullBottleItem form) {
-            return form.getBestMatch() == getFormItem(itemstack, 1);
-        }
-        return false;
-    }
-
-    public static boolean CanHazard(ItemStack itemstack) {
+    public static boolean CanHazard(ItemStack itemstack,double henshinTick) {
         if (getFormItem(itemstack, 1) instanceof FullBottleItem form) {
             if (form.getIsLegend()) return false;
         }
-        if (isBestMatch(itemstack)) {
+        if (isBestMatch(itemstack,henshinTick)) {
             if (getFormItem(itemstack, 2) instanceof FullBottleItem form) {
-                if (!form.getIsLegend()) {
-                    return form.getCanHazard();
-                }
+                return !form.getIsLegend();
             }
         }
         return false;
@@ -199,14 +166,14 @@ public class BuildDriverItem extends RiderDriverItem {
 
     public ResourceLocation getModelResource(ItemStack itemstack, RiderArmorItem animatable, EquipmentSlot slot, LivingEntity rider) {
         int num = 1;
-        double transformingTick = getHenshinTick(itemstack, rider);
+        double henshinTick  = getHenshinTick(itemstack, rider);
         if (slot == EquipmentSlot.LEGS) num = 2;
-        if (isBestMatch(itemstack) & isLegend(itemstack))
-            return ResourceLocation.fromNamespaceAndPath(KamenRiderCraftCore.MOD_ID, "geo/armor/"+((FullBottleItem) getFormItem(itemstack, legendSlot(itemstack))).getIsLegendName()+".geo.json");
-        else if (Objects.equals(getFormItem(itemstack, num,transformingTick).getModel(this.riderName), "default.geo.json")) {
+        if (isLegendMatch(itemstack,henshinTick)!=0)
+           return ResourceLocation.fromNamespaceAndPath(KamenRiderCraftCore.MOD_ID, "geo/armor/"+((FullBottleItem) getFormItem(itemstack, isLegendMatch(itemstack,henshinTick), henshinTick)).getIsLegendName()+".geo.json");
+        else if (Objects.equals(getFormItem(itemstack, num,henshinTick).getModel(this.riderName), "default.geo.json")) {
             return ResourceLocation.fromNamespaceAndPath(KamenRiderCraftCore.MOD_ID, "geo/armor/build.geo.json");
         }
-        return ResourceLocation.fromNamespaceAndPath(KamenRiderCraftCore.MOD_ID, "geo/armor/"+getFormItem(itemstack, num,transformingTick).getModel(this.riderName));
+        return ResourceLocation.fromNamespaceAndPath(KamenRiderCraftCore.MOD_ID, "geo/armor/"+getFormItem(itemstack, num,henshinTick ).getModel(this.riderName));
     }
 
 

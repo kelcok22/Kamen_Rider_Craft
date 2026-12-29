@@ -9,7 +9,6 @@ import com.kelco.kamenridercraft.effects.EffectCore;
 import com.kelco.kamenridercraft.entity.mobs.MobsCore;
 import com.kelco.kamenridercraft.item.base_items.*;
 import com.kelco.kamenridercraft.item.heisei_phase_1.DecadeRiderItems;
-import com.kelco.kamenridercraft.item.heisei_phase_1.KabutoRiderItems;
 import com.kelco.kamenridercraft.item.heisei_phase_2.build.*;
 import com.kelco.kamenridercraft.item.reboots.AmazonsRiderItems;
 import com.kelco.kamenridercraft.particle.ModParticles;
@@ -115,7 +114,7 @@ public class BuildRiderItems {
 							player.getZ(), 50, 0, 0, 0, 1);
 				}
 			}
-}.canUseHazard().bestMatch(RABBIT_FULL_BOTTLE.get()).setFormDelay(1).changeSlot(2).addToList(BUILD_TAB_ITEM).addToList(FullbottlePurifier.FULLBOTTLE_PURIFIER));
+}.bestMatch(RABBIT_FULL_BOTTLE.get()).setFormDelay(1).changeSlot(2).addToList(BUILD_TAB_ITEM).addToList(FullbottlePurifier.FULLBOTTLE_PURIFIER));
 
 	public static final DeferredItem<Item> GORILLA_FULL_BOTTLE = ITEMS.register("gorilla_full_bottle",
 			() -> new FullBottleItem(new Item.Properties(),"_gorilla","build","build_driver_belt",
@@ -176,7 +175,7 @@ public class BuildRiderItems {
 							player.getX(), player.getY()+1,
 							player.getZ(), 50, 0, 0, 0, 1);
 				}
-			}.addAlternative(TAKA_FULL_BOTTLE_CROSS_Z.get()).addToList(BUILD_TAB_ITEM).addToList(FullbottlePurifier.FULLBOTTLE_PURIFIER));
+			}.setFormDelay(1).addAlternative(TAKA_FULL_BOTTLE_CROSS_Z.get()).addToList(BUILD_TAB_ITEM).addToList(FullbottlePurifier.FULLBOTTLE_PURIFIER));
 
 	public static final DeferredItem<Item> GATLING_FULL_BOTTLE = ITEMS.register("gatling_full_bottle",
 			() -> new FullBottleItem(new Item.Properties(),"_gatling","build","build_driver_belt",
@@ -187,7 +186,7 @@ public class BuildRiderItems {
 							player.getX(), player.getY()+1,
 							player.getZ(), 50, 0, 0, 0, 1);
 				}
-			}.canUseHazard().bestMatch(TAKA_FULL_BOTTLE.get()).changeSlot(2).addToList(BUILD_TAB_ITEM).addToList(FullbottlePurifier.FULLBOTTLE_PURIFIER));
+			}.bestMatch(TAKA_FULL_BOTTLE.get()).setFormDelay(1).changeSlot(2).addToList(BUILD_TAB_ITEM).addToList(FullbottlePurifier.FULLBOTTLE_PURIFIER));
 
 	public static final DeferredItem<Item> NINJA_FULL_BOTTLE = ITEMS.register("ninja_full_bottle",
 			() -> new FullBottleItem(new Item.Properties(),"_ninja","build","build_driver_belt",
@@ -199,7 +198,7 @@ public class BuildRiderItems {
 							player.getX(), player.getY()+1,
 							player.getZ(), 50, 0, 0, 0, 1);
 				}
-			}.addToList(BUILD_TAB_ITEM).addToList(FullbottlePurifier.FULLBOTTLE_PURIFIER));
+			}.setFormDelay(1).addToList(BUILD_TAB_ITEM).addToList(FullbottlePurifier.FULLBOTTLE_PURIFIER));
 
 	public static final DeferredItem<Item> COMIC_FULL_BOTTLE = ITEMS.register("comic_full_bottle",
 			() -> new FullBottleItem(new Item.Properties(),"_comic","build","build_driver_belt",
@@ -210,7 +209,7 @@ public class BuildRiderItems {
 							player.getX(), player.getY()+1,
 							player.getZ(), 50, 0, 0, 0, 1);
 				}
-			}.bestMatch(NINJA_FULL_BOTTLE.get()).changeSlot(2).addToList(BUILD_TAB_ITEM).addToList(FullbottlePurifier.FULLBOTTLE_PURIFIER));
+			}.bestMatch(NINJA_FULL_BOTTLE.get()).setFormDelay(1).changeSlot(2).addToList(BUILD_TAB_ITEM).addToList(FullbottlePurifier.FULLBOTTLE_PURIFIER));
 
 	public static final DeferredItem<Item> PANDA_FULL_BOTTLE = ITEMS.register("panda_full_bottle",
 			() -> new FullBottleItem(new Item.Properties(),"_panda","build","build_driver_belt",
@@ -222,7 +221,7 @@ public class BuildRiderItems {
 							player.getX(), player.getY()+1,
 							player.getZ(), 50, 0, 0, 0, 1);
 				}
-			}.addToList(BUILD_TAB_ITEM).addToList(FullbottlePurifier.FULLBOTTLE_PURIFIER));
+			}.setFormDelay(1).addToList(BUILD_TAB_ITEM).addToList(FullbottlePurifier.FULLBOTTLE_PURIFIER));
 
 	public static final DeferredItem<Item> ROCKET_FULL_BOTTLE = ITEMS.register("rocket_full_bottle",
 			() -> new FullBottleItem(new Item.Properties(),"_rocket","build","build_driver_belt",
@@ -233,7 +232,7 @@ public class BuildRiderItems {
 							player.getX(), player.getY()+1,
 							player.getZ(), 50, 0, 0, 0, 1);
 				}
-			}.bestMatch(PANDA_FULL_BOTTLE.get()).changeSlot(2).addToList(BUILD_TAB_ITEM).addToList(FullbottlePurifier.FULLBOTTLE_PURIFIER));
+			}.bestMatch(PANDA_FULL_BOTTLE.get()).setFormDelay(1).changeSlot(2).addToList(BUILD_TAB_ITEM).addToList(FullbottlePurifier.FULLBOTTLE_PURIFIER));
 
 	public static final DeferredItem<Item> HARINEZUMI_FULL_BOTTLE = ITEMS.register("harinezumi_full_bottle",
 			() -> new FullBottleItem(new Item.Properties(),"_harinezumi","build","build_driver_belt",
@@ -245,7 +244,7 @@ public class BuildRiderItems {
 							player.getX(), player.getY()+1,
 							player.getZ(), 50, 0, 0, 0, 1);
 				}
-			}.addToList(BUILD_TAB_ITEM).addToList(FullbottlePurifier.FULLBOTTLE_PURIFIER));
+			}.setFormDelay(1).addToList(BUILD_TAB_ITEM).addToList(FullbottlePurifier.FULLBOTTLE_PURIFIER));
 
 	public static final DeferredItem<Item> SHOUBOUSHA_FULL_BOTTLE = ITEMS.register("shoubousha_full_bottle",
 			() -> new FullBottleItem(new Item.Properties(),"_shoubousha","build","build_driver_belt",
@@ -256,7 +255,7 @@ public class BuildRiderItems {
 							player.getX(), player.getY()+1,
 							player.getZ(), 50, 0, 0, 0, 1);
 				}
-			}.bestMatch(HARINEZUMI_FULL_BOTTLE.get()).changeSlot(2).addToList(BUILD_TAB_ITEM).addToList(FullbottlePurifier.FULLBOTTLE_PURIFIER));
+			}.bestMatch(HARINEZUMI_FULL_BOTTLE.get()).setFormDelay(1).changeSlot(2).addToList(BUILD_TAB_ITEM).addToList(FullbottlePurifier.FULLBOTTLE_PURIFIER));
 
 	public static final DeferredItem<Item> LION_FULL_BOTTLE = ITEMS.register("lion_full_bottle",
 			() -> new FullBottleItem(new Item.Properties(),"_lion","build","build_driver_belt",
@@ -269,7 +268,7 @@ public class BuildRiderItems {
 							player.getX(), player.getY()+1,
 							player.getZ(), 50, 0, 0, 0, 1);
 				}
-			}.addToList(BUILD_TAB_ITEM).addToList(FullbottlePurifier.FULLBOTTLE_PURIFIER));
+			}.setFormDelay(1).addToList(BUILD_TAB_ITEM).addToList(FullbottlePurifier.FULLBOTTLE_PURIFIER));
 
 	public static final DeferredItem<Item> SOUJIKI_FULL_BOTTLE = ITEMS.register("soujiki_full_bottle",
 			() -> new FullBottleItem(new Item.Properties(),"_soujiki","build","build_driver_belt",
@@ -280,7 +279,7 @@ public class BuildRiderItems {
 							player.getX(), player.getY()+1,
 							player.getZ(), 50, 0, 0, 0, 1);
 				}
-			}.bestMatch(LION_FULL_BOTTLE.get()).changeSlot(2).addToList(BUILD_TAB_ITEM).addToList(FullbottlePurifier.FULLBOTTLE_PURIFIER));
+			}.bestMatch(LION_FULL_BOTTLE.get()).setFormDelay(1).changeSlot(2).addToList(BUILD_TAB_ITEM).addToList(FullbottlePurifier.FULLBOTTLE_PURIFIER));
 
 	public static final DeferredItem<Item> DRAGON_FULL_BOTTLE_BUILD = ITEMS.register("dragon_full_bottle_build",
 			() -> new FullBottleItem(new Item.Properties(),"_dragon","build","build_driver_belt",
@@ -294,7 +293,7 @@ public class BuildRiderItems {
 							player.getX(), player.getY()+1,
 							player.getZ(), 50, 0, 0, 0, 1);
 				}
-			}.setModelName("dragon_full_bottle").useBasicModel());
+			}.setFormDelay(1).setModelName("dragon_full_bottle").useBasicModel());
 
 	public static final DeferredItem<Item> DRAGON_FULL_BOTTLE = ITEMS.register("dragon_full_bottle",
 			() -> new RiderFormChangeItem(new Item.Properties(),"","cross_z","build_driver_belt_cross_z",
@@ -317,7 +316,7 @@ public class BuildRiderItems {
 							player.getX(), player.getY()+1,
 							player.getZ(), 50, 0, 0, 0, 1);
 				}
-			}.canUseHazard().bestMatch(DRAGON_FULL_BOTTLE_BUILD.get()).isGold().changeSlot(2).addToList(BUILD_TAB_ITEM).addToList(FullbottlePurifier.FULLBOTTLE_PURIFIER));
+			}.bestMatch(DRAGON_FULL_BOTTLE_BUILD.get()).isGold().setFormDelay(1).changeSlot(2).addToList(BUILD_TAB_ITEM).addToList(FullbottlePurifier.FULLBOTTLE_PURIFIER));
 
 	public static final DeferredItem<Item> KAIZOKU_FULL_BOTTLE = ITEMS.register("kaizoku_full_bottle",
 			() -> new FullBottleItem(new Item.Properties(),"_kaizoku","build","build_driver_belt",
@@ -330,7 +329,7 @@ public class BuildRiderItems {
 							player.getX(), player.getY()+1,
 							player.getZ(), 50, 0, 0, 0, 1);
 				}
-			}.addToList(BUILD_TAB_ITEM).addToList(FullbottlePurifier.FULLBOTTLE_PURIFIER));
+			}.setFormDelay(1).addToList(BUILD_TAB_ITEM).addToList(FullbottlePurifier.FULLBOTTLE_PURIFIER));
 
 	public static final DeferredItem<Item> DENSHA_FULL_BOTTLE = ITEMS.register("densha_full_bottle",
 			() -> new FullBottleItem(new Item.Properties(),"_densha","build","build_driver_belt",
@@ -341,7 +340,7 @@ public class BuildRiderItems {
 							player.getX(), player.getY()+1,
 							player.getZ(), 50, 0, 0, 0, 1);
 				}
-			}.canUseHazard().bestMatch(KAIZOKU_FULL_BOTTLE.get()).changeSlot(2).addToList(BUILD_TAB_ITEM).addToList(FullbottlePurifier.FULLBOTTLE_PURIFIER));
+			}.bestMatch(KAIZOKU_FULL_BOTTLE.get()).setFormDelay(1).changeSlot(2).addToList(BUILD_TAB_ITEM).addToList(FullbottlePurifier.FULLBOTTLE_PURIFIER));
 
 	public static final DeferredItem<Item> OCTOPUS_FULL_BOTTLE = ITEMS.register("octopus_full_bottle",
 			() -> new FullBottleItem(new Item.Properties(),"_octopus","build","build_driver_belt",
@@ -353,7 +352,7 @@ public class BuildRiderItems {
 							player.getX(), player.getY()+1,
 							player.getZ(), 50, 0, 0, 0, 1);
 				}
-			}.addToList(BUILD_TAB_ITEM).addToList(FullbottlePurifier.FULLBOTTLE_PURIFIER));
+			}.setFormDelay(1).addToList(BUILD_TAB_ITEM).addToList(FullbottlePurifier.FULLBOTTLE_PURIFIER));
 
 	public static final DeferredItem<Item> LIGHT_FULL_BOTTLE = ITEMS.register("light_full_bottle",
 			() -> new FullBottleItem(new Item.Properties(),"_light","build","build_driver_belt",
@@ -364,7 +363,7 @@ public class BuildRiderItems {
 							player.getX(), player.getY()+1,
 							player.getZ(), 50, 0, 0, 0, 1);
 				}
-			}.bestMatch(OCTOPUS_FULL_BOTTLE.get()).changeSlot(2).addToList(BUILD_TAB_ITEM).addToList(FullbottlePurifier.FULLBOTTLE_PURIFIER));
+			}.bestMatch(OCTOPUS_FULL_BOTTLE.get()).setFormDelay(1).changeSlot(2).addToList(BUILD_TAB_ITEM).addToList(FullbottlePurifier.FULLBOTTLE_PURIFIER));
 
 	public static final DeferredItem<Item> PHOENIX_FULL_BOTTLE = ITEMS.register("phoenix_full_bottle",
 			() -> new FullBottleItem(new Item.Properties(),"_phoenix","build","build_driver_belt",
@@ -377,7 +376,7 @@ public class BuildRiderItems {
 							player.getX(), player.getY()+1,
 							player.getZ(), 50, 0, 0, 0, 1);
 				}
-			}.changeModel("default_rider_plusbelt_and_wings.geo.json").addToList(BUILD_TAB_ITEM).addToList(FullbottlePurifier.FULLBOTTLE_PURIFIER));
+			}.setFormDelay(1).changeModel("default_rider_plusbelt_and_wings.geo.json").addToList(BUILD_TAB_ITEM).addToList(FullbottlePurifier.FULLBOTTLE_PURIFIER));
 
 	public static final DeferredItem<Item> ROBOT_FULL_BOTTLE = ITEMS.register("robot_full_bottle",
 			() -> new FullBottleItem(new Item.Properties(),"_robot","build","build_driver_belt",
@@ -388,7 +387,7 @@ public class BuildRiderItems {
 							player.getX(), player.getY()+1,
 							player.getZ(), 50, 0, 0, 0, 1);
 				}
-			}.bestMatch(PHOENIX_FULL_BOTTLE.get()).changeSlot(2).addToList(BUILD_TAB_ITEM).addToList(FullbottlePurifier.FULLBOTTLE_PURIFIER));
+			}.bestMatch(PHOENIX_FULL_BOTTLE.get()).setFormDelay(1).changeSlot(2).addToList(BUILD_TAB_ITEM).addToList(FullbottlePurifier.FULLBOTTLE_PURIFIER));
 
 	public static final DeferredItem<Item> WOLF_FULL_BOTTLE = ITEMS.register("wolf_full_bottle",
 			() -> new FullBottleItem(new Item.Properties(),"_wolf","build","build_driver_belt",
@@ -400,7 +399,7 @@ public class BuildRiderItems {
 							player.getX(), player.getY()+1,
 							player.getZ(), 50, 0, 0, 0, 1);
 				}
-			}.addToList(BUILD_TAB_ITEM).addToList(FullbottlePurifier.FULLBOTTLE_PURIFIER));
+			}.setFormDelay(1).addToList(BUILD_TAB_ITEM).addToList(FullbottlePurifier.FULLBOTTLE_PURIFIER));
 
 	public static final DeferredItem<Item> SMAPHO_FULL_BOTTLE = ITEMS.register("smapho_full_bottle",
 			() -> new FullBottleItem(new Item.Properties(),"_smapho","build","build_driver_belt",
@@ -411,7 +410,7 @@ public class BuildRiderItems {
 							player.getX(), player.getY()+1,
 							player.getZ(), 50, 0, 0, 0, 1);
 				}
-			}.canUseHazard().bestMatch(WOLF_FULL_BOTTLE.get()).changeSlot(2).addToList(BUILD_TAB_ITEM).addToList(FullbottlePurifier.FULLBOTTLE_PURIFIER));
+			}.bestMatch(WOLF_FULL_BOTTLE.get()).setFormDelay(1).changeSlot(2).addToList(BUILD_TAB_ITEM).addToList(FullbottlePurifier.FULLBOTTLE_PURIFIER));
 
 	public static final DeferredItem<Item> UNICORN_FULL_BOTTLE = ITEMS.register("unicorn_full_bottle",
 			() -> new FullBottleItem(new Item.Properties(),"_unicorn","build","build_driver_belt",
@@ -425,7 +424,7 @@ public class BuildRiderItems {
 							player.getX(), player.getY()+1,
 							player.getZ(), 50, 0, 0, 0, 1);
 				}
-			}.addToList(BUILD_TAB_ITEM).addToList(FullbottlePurifier.FULLBOTTLE_PURIFIER));
+			}.setFormDelay(1).addToList(BUILD_TAB_ITEM).addToList(FullbottlePurifier.FULLBOTTLE_PURIFIER));
 
 	public static final DeferredItem<Item> KESHIGOMU_FULL_BOTTLE = ITEMS.register("keshigomu_full_bottle",
 			() -> new FullBottleItem(new Item.Properties(),"_keshigomu","build","build_driver_belt",
@@ -436,7 +435,7 @@ public class BuildRiderItems {
 							player.getX(), player.getY()+1,
 							player.getZ(), 50, 0, 0, 0, 1);
 				}
-			}.bestMatch(UNICORN_FULL_BOTTLE.get()).changeSlot(2).addToList(BUILD_TAB_ITEM).addToList(FullbottlePurifier.FULLBOTTLE_PURIFIER));
+			}.bestMatch(UNICORN_FULL_BOTTLE.get()).setFormDelay(1).changeSlot(2).addToList(BUILD_TAB_ITEM).addToList(FullbottlePurifier.FULLBOTTLE_PURIFIER));
 
 	public static final DeferredItem<Item> ROSE_FULL_BOTTLE = ITEMS.register("rose_full_bottle",
 			() -> new FullBottleItem(new Item.Properties(),"_rose","build","build_driver_belt",
@@ -448,7 +447,7 @@ public class BuildRiderItems {
 							player.getX(), player.getY()+1,
 							player.getZ(), 50, 0, 0, 0, 1);
 				}
-			}.addToList(BUILD_TAB_ITEM).addToList(FullbottlePurifier.FULLBOTTLE_PURIFIER));
+			}.setFormDelay(1).addToList(BUILD_TAB_ITEM).addToList(FullbottlePurifier.FULLBOTTLE_PURIFIER));
 
 	public static final DeferredItem<Item> HELICOPTER_FULL_BOTTLE = ITEMS.register("helicopter_full_bottle",
 			() -> new FullBottleItem(new Item.Properties(),"_helicopter","build","build_driver_belt",
@@ -460,7 +459,7 @@ public class BuildRiderItems {
 							player.getX(), player.getY()+1,
 							player.getZ(), 50, 0, 0, 0, 1);
 				}
-			}.bestMatch(ROSE_FULL_BOTTLE.get()).changeModel("default_rider_plusbelt_and_wings.geo.json").changeSlot(2).addToList(BUILD_TAB_ITEM).addToList(FullbottlePurifier.FULLBOTTLE_PURIFIER));
+			}.bestMatch(ROSE_FULL_BOTTLE.get()).changeModel("default_rider_plusbelt_and_wings.geo.json").setFormDelay(1).changeSlot(2).addToList(BUILD_TAB_ITEM).addToList(FullbottlePurifier.FULLBOTTLE_PURIFIER));
 
 	public static final DeferredItem<Item> TURTLE_FULL_BOTTLE = ITEMS.register("turtle_full_bottle",
 			() -> new FullBottleItem(new Item.Properties(),"_turtle","build","build_driver_belt",
@@ -473,7 +472,7 @@ public class BuildRiderItems {
 							player.getX(), player.getY()+1,
 							player.getZ(), 50, 0, 0, 0, 1);
 				}
-			}.addToList(BUILD_TAB_ITEM).addToList(FullbottlePurifier.FULLBOTTLE_PURIFIER));
+			}.setFormDelay(1).addToList(BUILD_TAB_ITEM).addToList(FullbottlePurifier.FULLBOTTLE_PURIFIER));
 
 	public static final DeferredItem<Item> WATCH_FULL_BOTTLE = ITEMS.register("watch_full_bottle",
 			() -> new FullBottleItem(new Item.Properties(),"_watch","build","build_driver_belt",
@@ -484,7 +483,7 @@ public class BuildRiderItems {
 							player.getX(), player.getY()+1,
 							player.getZ(), 50, 0, 0, 0, 1);
 				}
-			}.bestMatch(TURTLE_FULL_BOTTLE.get()).changeSlot(2).addToList(BUILD_TAB_ITEM).addToList(FullbottlePurifier.FULLBOTTLE_PURIFIER));
+			}.bestMatch(TURTLE_FULL_BOTTLE.get()).setFormDelay(1).changeSlot(2).addToList(BUILD_TAB_ITEM).addToList(FullbottlePurifier.FULLBOTTLE_PURIFIER));
 
 	public static final DeferredItem<Item> KUMA_FULL_BOTTLE = ITEMS.register("kuma_full_bottle",
 			() -> new FullBottleItem(new Item.Properties(),"_kuma","build","build_driver_belt",
@@ -496,7 +495,7 @@ public class BuildRiderItems {
 							player.getX(), player.getY()+1,
 							player.getZ(), 50, 0, 0, 0, 1);
 				}
-			}.addToList(BUILD_TAB_ITEM).addToList(FullbottlePurifier.FULLBOTTLE_PURIFIER));
+			}.setFormDelay(1).addToList(BUILD_TAB_ITEM).addToList(FullbottlePurifier.FULLBOTTLE_PURIFIER));
 
 	public static final DeferredItem<Item> TELEVI_FULL_BOTTLE = ITEMS.register("televi_full_bottle",
 			() -> new FullBottleItem(new Item.Properties(),"_televi","build","build_driver_belt",
@@ -507,7 +506,7 @@ public class BuildRiderItems {
 							player.getX(), player.getY()+1,
 							player.getZ(), 50, 0, 0, 0, 1);
 				}
-			}.bestMatch(KUMA_FULL_BOTTLE.get()).changeSlot(2).addToList(BUILD_TAB_ITEM).addToList(FullbottlePurifier.FULLBOTTLE_PURIFIER));
+			}.bestMatch(KUMA_FULL_BOTTLE.get()).setFormDelay(1).changeSlot(2).addToList(BUILD_TAB_ITEM).addToList(FullbottlePurifier.FULLBOTTLE_PURIFIER));
 
 	public static final DeferredItem<Item> KABUTOMUSHI_FULL_BOTTLE = ITEMS.register("kabutomushi_full_bottle",
 			() -> new FullBottleItem(new Item.Properties(),"_kabutomushi","build","build_driver_belt",
@@ -519,7 +518,7 @@ public class BuildRiderItems {
 							player.getX(), player.getY()+1,
 							player.getZ(), 50, 0, 0, 0, 1);
 				}
-			}.addToList(BUILD_TAB_ITEM).addToList(FullbottlePurifier.FULLBOTTLE_PURIFIER));
+			}.setFormDelay(1).addToList(BUILD_TAB_ITEM).addToList(FullbottlePurifier.FULLBOTTLE_PURIFIER));
 
 	public static final DeferredItem<Item> CAMERA_FULL_BOTTLE = ITEMS.register("camera_full_bottle",
 			() -> new FullBottleItem(new Item.Properties(),"_camera","build","build_driver_belt",
@@ -530,7 +529,7 @@ public class BuildRiderItems {
 							player.getX(), player.getY()+1,
 							player.getZ(), 50, 0, 0, 0, 1);
 				}
-			}.bestMatch(KABUTOMUSHI_FULL_BOTTLE.get()).changeSlot(2).addToList(BUILD_TAB_ITEM).addToList(FullbottlePurifier.FULLBOTTLE_PURIFIER));
+			}.bestMatch(KABUTOMUSHI_FULL_BOTTLE.get()).setFormDelay(1).changeSlot(2).addToList(BUILD_TAB_ITEM).addToList(FullbottlePurifier.FULLBOTTLE_PURIFIER));
 
 	public static final DeferredItem<Item> SPIDER_FULL_BOTTLE = ITEMS.register("spider_full_bottle",
 			() -> new FullBottleItem(new Item.Properties(),"_spider","build","build_driver_belt",
@@ -542,7 +541,7 @@ public class BuildRiderItems {
 							player.getX(), player.getY()+1,
 							player.getZ(), 50, 0, 0, 0, 1);
 				}
-			}.addToList(BUILD_TAB_ITEM).addToList(FullbottlePurifier.FULLBOTTLE_PURIFIER));
+			}.setFormDelay(1).addToList(BUILD_TAB_ITEM).addToList(FullbottlePurifier.FULLBOTTLE_PURIFIER));
 
 	public static final DeferredItem<Item> REIZOUKO_FULL_BOTTLE = ITEMS.register("reizouko_full_bottle",
 			() -> new FullBottleItem(new Item.Properties(),"_reizouko","build","build_driver_belt",
@@ -553,7 +552,7 @@ public class BuildRiderItems {
 							player.getX(), player.getY()+1,
 							player.getZ(), 50, 0, 0, 0, 1);
 				}
-			}.bestMatch(SPIDER_FULL_BOTTLE.get()).changeSlot(2).addToList(BUILD_TAB_ITEM).addToList(FullbottlePurifier.FULLBOTTLE_PURIFIER));
+			}.bestMatch(SPIDER_FULL_BOTTLE.get()).setFormDelay(1).changeSlot(2).addToList(BUILD_TAB_ITEM).addToList(FullbottlePurifier.FULLBOTTLE_PURIFIER));
 
 	public static final DeferredItem<Item> DOG_FULL_BOTTLE = ITEMS.register("dog_full_bottle",
 			() -> new FullBottleItem(new Item.Properties(),"_dog","build","build_driver_belt",
@@ -566,7 +565,7 @@ public class BuildRiderItems {
 							player.getX(), player.getY()+1,
 							player.getZ(), 50, 0, 0, 0, 1);
 				}
-			}.addToList(BUILD_TAB_ITEM).addToList(FullbottlePurifier.FULLBOTTLE_PURIFIER));
+			}.setFormDelay(1).addToList(BUILD_TAB_ITEM).addToList(FullbottlePurifier.FULLBOTTLE_PURIFIER));
 
 	public static final DeferredItem<Item> MIC_FULL_BOTTLE = ITEMS.register("mic_full_bottle",
 			() -> new FullBottleItem(new Item.Properties(),"_mic","build","build_driver_belt",
@@ -577,7 +576,7 @@ public class BuildRiderItems {
 							player.getX(), player.getY()+1,
 							player.getZ(), 50, 0, 0, 0, 1);
 				}
-			}.bestMatch(DOG_FULL_BOTTLE.get()).changeSlot(2).addToList(BUILD_TAB_ITEM).addToList(FullbottlePurifier.FULLBOTTLE_PURIFIER));
+			}.bestMatch(DOG_FULL_BOTTLE.get()).setFormDelay(1).changeSlot(2).addToList(BUILD_TAB_ITEM).addToList(FullbottlePurifier.FULLBOTTLE_PURIFIER));
 
 	public static final DeferredItem<Item> SANTA_CLAUS_FULL_BOTTLE = ITEMS.register("santa_claus_full_bottle",
 			() -> new FullBottleItem(new Item.Properties(),"_santa_claus","build","build_driver_belt",
@@ -589,7 +588,7 @@ public class BuildRiderItems {
 							player.getX(), player.getY()+1,
 							player.getZ(), 50, 0, 0, 0, 1);
 				}
-			}.addToList(BUILD_TAB_ITEM).addToList(FullbottlePurifier.FULLBOTTLE_PURIFIER));
+			}.setFormDelay(1).addToList(BUILD_TAB_ITEM).addToList(FullbottlePurifier.FULLBOTTLE_PURIFIER));
 
 	public static final DeferredItem<Item> CAKE_FULL_BOTTLE = ITEMS.register("cake_full_bottle",
 			() -> new FullBottleItem(new Item.Properties(),"_cake","build","build_driver_belt",
@@ -600,7 +599,7 @@ public class BuildRiderItems {
 							player.getX(), player.getY()+1,
 							player.getZ(), 50, 0, 0, 0, 1);
 				}
-			}.bestMatch(SANTA_CLAUS_FULL_BOTTLE.get()).changeSlot(2).addToList(BUILD_TAB_ITEM).addToList(FullbottlePurifier.FULLBOTTLE_PURIFIER));
+			}.bestMatch(SANTA_CLAUS_FULL_BOTTLE.get()).setFormDelay(1).changeSlot(2).addToList(BUILD_TAB_ITEM).addToList(FullbottlePurifier.FULLBOTTLE_PURIFIER));
 
 	public static final DeferredItem<Item> TORA_FULL_BOTTLE = ITEMS.register("tora_full_bottle",
 			() -> new FullBottleItem(new Item.Properties(),"_tora","build","build_driver_belt",
@@ -612,7 +611,7 @@ public class BuildRiderItems {
 							player.getX(), player.getY()+1,
 							player.getZ(), 50, 0, 0, 0, 1);
 				}
-			}.addToList(BUILD_TAB_ITEM).addToList(FullbottlePurifier.FULLBOTTLE_PURIFIER));
+			}.setFormDelay(1).addToList(BUILD_TAB_ITEM).addToList(FullbottlePurifier.FULLBOTTLE_PURIFIER));
 
 	public static final DeferredItem<Item> UFO_FULL_BOTTLE = ITEMS.register("ufo_full_bottle",
 			() -> new FullBottleItem(new Item.Properties(),"_ufo","build","build_driver_belt",
@@ -623,7 +622,7 @@ public class BuildRiderItems {
 							player.getX(), player.getY()+1,
 							player.getZ(), 50, 0, 0, 0, 1);
 				}
-			}.bestMatch(TORA_FULL_BOTTLE.get()).changeSlot(2).addToList(BUILD_TAB_ITEM).addToList(FullbottlePurifier.FULLBOTTLE_PURIFIER));
+			}.bestMatch(TORA_FULL_BOTTLE.get()).setFormDelay(1).changeSlot(2).addToList(BUILD_TAB_ITEM).addToList(FullbottlePurifier.FULLBOTTLE_PURIFIER));
 
 	public static final DeferredItem<Item> KUJIRA_FULL_BOTTLE = ITEMS.register("kujira_full_bottle",
 			() -> new FullBottleItem(new Item.Properties(),"_kujira","build","build_driver_belt",
@@ -635,7 +634,7 @@ public class BuildRiderItems {
 							player.getX(), player.getY()+1,
 							player.getZ(), 50, 0, 0, 0, 1);
 				}
-			}.addToList(BUILD_TAB_ITEM).addToList(FullbottlePurifier.FULLBOTTLE_PURIFIER));
+			}.setFormDelay(1).addToList(BUILD_TAB_ITEM).addToList(FullbottlePurifier.FULLBOTTLE_PURIFIER));
 
 	public static final DeferredItem<Item> JET_FULL_BOTTLE = ITEMS.register("jet_full_bottle",
 			() -> new FullBottleItem(new Item.Properties(),"_jet","build","build_driver_belt",
@@ -646,7 +645,7 @@ public class BuildRiderItems {
 							player.getX(), player.getY()+1,
 							player.getZ(), 50, 0, 0, 0, 1);
 				}
-			}.bestMatch(KUJIRA_FULL_BOTTLE.get()).changeModel("default_rider_plusbelt_and_wings.geo.json").changeSlot(2).addToList(BUILD_TAB_ITEM).addToList(FullbottlePurifier.FULLBOTTLE_PURIFIER));
+			}.bestMatch(KUJIRA_FULL_BOTTLE.get()).changeModel("default_rider_plusbelt_and_wings.geo.json").setFormDelay(1).changeSlot(2).addToList(BUILD_TAB_ITEM).addToList(FullbottlePurifier.FULLBOTTLE_PURIFIER));
 
 	public static final DeferredItem<Item> SHIKA_FULL_BOTTLE = ITEMS.register("shika_full_bottle",
 			() -> new FullBottleItem(new Item.Properties(),"_shika","build","build_driver_belt",
@@ -658,7 +657,7 @@ public class BuildRiderItems {
 							player.getX(), player.getY()+1,
 							player.getZ(), 50, 0, 0, 0, 1);
 				}
-			}.addToList(BUILD_TAB_ITEM).addToList(FullbottlePurifier.FULLBOTTLE_PURIFIER));
+			}.setFormDelay(1).addToList(BUILD_TAB_ITEM).addToList(FullbottlePurifier.FULLBOTTLE_PURIFIER));
 
 	public static final DeferredItem<Item> PYRAMID_FULL_BOTTLE = ITEMS.register("pyramid_full_bottle",
 			() -> new FullBottleItem(new Item.Properties(),"_pyramid","build","build_driver_belt",
@@ -669,7 +668,7 @@ public class BuildRiderItems {
 							player.getX(), player.getY()+1,
 							player.getZ(), 50, 0, 0, 0, 1);
 				}
-			}.bestMatch(SHIKA_FULL_BOTTLE.get()).changeSlot(2).addToList(BUILD_TAB_ITEM).addToList(FullbottlePurifier.FULLBOTTLE_PURIFIER));
+			}.bestMatch(SHIKA_FULL_BOTTLE.get()).setFormDelay(1).changeSlot(2).addToList(BUILD_TAB_ITEM).addToList(FullbottlePurifier.FULLBOTTLE_PURIFIER));
 
 	public static final DeferredItem<Item> KIRIN_FULL_BOTTLE = ITEMS.register("kirin_full_bottle",
 			() -> new FullBottleItem(new Item.Properties(),"_kirin","build","build_driver_belt",
@@ -680,7 +679,7 @@ public class BuildRiderItems {
 							player.getX(), player.getY()+1,
 							player.getZ(), 50, 0, 0, 0, 1);
 				}
-			}.addToList(BUILD_TAB_ITEM).addToList(FullbottlePurifier.FULLBOTTLE_PURIFIER));
+			}.setFormDelay(1).addToList(BUILD_TAB_ITEM).addToList(FullbottlePurifier.FULLBOTTLE_PURIFIER));
 
 	public static final DeferredItem<Item> SENPUUKI_FULL_BOTTLE = ITEMS.register("senpuuki_full_bottle",
 			() -> new FullBottleItem(new Item.Properties(),"_senpuuki","build","build_driver_belt",
@@ -692,7 +691,7 @@ public class BuildRiderItems {
 							player.getX(), player.getY()+1,
 							player.getZ(), 50, 0, 0, 0, 1);
 				}
-			}.bestMatch(KIRIN_FULL_BOTTLE.get()).changeSlot(2).addToList(BUILD_TAB_ITEM).addToList(FullbottlePurifier.FULLBOTTLE_PURIFIER));
+			}.bestMatch(KIRIN_FULL_BOTTLE.get()).setFormDelay(1).changeSlot(2).addToList(BUILD_TAB_ITEM).addToList(FullbottlePurifier.FULLBOTTLE_PURIFIER));
 
 	public static final DeferredItem<Item> PENGUIN_FULL_BOTTLE = ITEMS.register("penguin_full_bottle",
 			() -> new FullBottleItem(new Item.Properties(),"_penguin","build","build_driver_belt",
@@ -704,7 +703,7 @@ public class BuildRiderItems {
 							player.getX(), player.getY()+1,
 							player.getZ(), 50, 0, 0, 0, 1);
 				}
-			}.canSnowWalk().addToList(BUILD_TAB_ITEM).addToList(FullbottlePurifier.FULLBOTTLE_PURIFIER));
+			}.setFormDelay(1).canSnowWalk().addToList(BUILD_TAB_ITEM).addToList(FullbottlePurifier.FULLBOTTLE_PURIFIER));
 
 	public static final DeferredItem<Item> SKEBO_FULL_BOTTLE = ITEMS.register("skebo_full_bottle",
 			() -> new FullBottleItem(new Item.Properties(),"_skebo","build","build_driver_belt",
@@ -715,7 +714,7 @@ public class BuildRiderItems {
 							player.getX(), player.getY()+1,
 							player.getZ(), 50, 0, 0, 0, 1);
 				}
-			}.bestMatch(PENGUIN_FULL_BOTTLE.get()).changeSlot(2).addToList(BUILD_TAB_ITEM).addToList(FullbottlePurifier.FULLBOTTLE_PURIFIER));
+			}.bestMatch(PENGUIN_FULL_BOTTLE.get()).setFormDelay(1).changeSlot(2).addToList(BUILD_TAB_ITEM).addToList(FullbottlePurifier.FULLBOTTLE_PURIFIER));
 
 	public static final DeferredItem<Item> SAME_FULL_BOTTLE = ITEMS.register("same_full_bottle",
 			() -> new FullBottleItem(new Item.Properties(),"_same","build","build_driver_belt",
@@ -727,7 +726,7 @@ public class BuildRiderItems {
 							player.getX(), player.getY()+1,
 							player.getZ(), 50, 0, 0, 0, 1);
 				}
-			}.addToList(BUILD_TAB_ITEM).addToList(FullbottlePurifier.FULLBOTTLE_PURIFIER));
+			}.setFormDelay(1).addToList(BUILD_TAB_ITEM).addToList(FullbottlePurifier.FULLBOTTLE_PURIFIER));
 
 	public static final DeferredItem<Item> BIKE_FULL_BOTTLE = ITEMS.register("bike_full_bottle",
 			() -> new FullBottleItem(new Item.Properties(),"_bike","build","build_driver_belt",
@@ -738,7 +737,7 @@ public class BuildRiderItems {
 							player.getX(), player.getY()+1,
 							player.getZ(), 50, 0, 0, 0, 1);
 				}
-			}.bestMatch(SAME_FULL_BOTTLE.get()).changeSlot(2).addToList(BUILD_TAB_ITEM).addToList(FullbottlePurifier.FULLBOTTLE_PURIFIER));
+			}.bestMatch(SAME_FULL_BOTTLE.get()).setFormDelay(1).changeSlot(2).addToList(BUILD_TAB_ITEM).addToList(FullbottlePurifier.FULLBOTTLE_PURIFIER));
 
 	public static final DeferredItem<Item> HACHI_FULL_BOTTLE = ITEMS.register("hachi_full_bottle",
 			() -> new FullBottleItem(new Item.Properties(),"_hachi","build","build_driver_belt",
@@ -750,7 +749,7 @@ public class BuildRiderItems {
 							player.getX(), player.getY()+1,
 							player.getZ(), 50, 0, 0, 0, 1);
 				}
-			}.addToList(BUILD_TAB_ITEM).addToList(FullbottlePurifier.FULLBOTTLE_PURIFIER));
+			}.setFormDelay(1).addToList(BUILD_TAB_ITEM).addToList(FullbottlePurifier.FULLBOTTLE_PURIFIER));
 
 	public static final DeferredItem<Item> SENSUIKAN_FULL_BOTTLE = ITEMS.register("sensuikan_full_bottle",
 			() -> new FullBottleItem(new Item.Properties(),"_sensuikan","build","build_driver_belt",
@@ -762,7 +761,7 @@ public class BuildRiderItems {
 							player.getX(), player.getY()+1,
 							player.getZ(), 50, 0, 0, 0, 1);
 				}
-			}.bestMatch(HACHI_FULL_BOTTLE.get()).changeSlot(2).addToList(BUILD_TAB_ITEM).addToList(FullbottlePurifier.FULLBOTTLE_PURIFIER));
+			}.bestMatch(HACHI_FULL_BOTTLE.get()).setFormDelay(1).changeSlot(2).addToList(BUILD_TAB_ITEM).addToList(FullbottlePurifier.FULLBOTTLE_PURIFIER));
 
 	public static final DeferredItem<Item> SAI_FULL_BOTTLE = ITEMS.register("sai_full_bottle",
 			() -> new FullBottleItem(new Item.Properties(),"_sai","build","build_driver_belt",
@@ -774,7 +773,7 @@ public class BuildRiderItems {
 							player.getX(), player.getY()+1,
 							player.getZ(), 50, 0, 0, 0, 1);
 				}
-			}.addToList(BUILD_TAB_ITEM).addToList(FullbottlePurifier.FULLBOTTLE_PURIFIER));
+			}.setFormDelay(1).addToList(BUILD_TAB_ITEM).addToList(FullbottlePurifier.FULLBOTTLE_PURIFIER));
 
 	public static final DeferredItem<Item> DRYER_FULL_BOTTLE = ITEMS.register("dryer_full_bottle",
 			() -> new FullBottleItem(new Item.Properties(),"_dryer","build","build_driver_belt",
@@ -785,7 +784,7 @@ public class BuildRiderItems {
 							player.getX(), player.getY()+1,
 							player.getZ(), 50, 0, 0, 0, 1);
 				}
-			}.bestMatch(SAI_FULL_BOTTLE.get()).changeSlot(2).addToList(BUILD_TAB_ITEM).addToList(FullbottlePurifier.FULLBOTTLE_PURIFIER));
+			}.bestMatch(SAI_FULL_BOTTLE.get()).setFormDelay(1).changeSlot(2).addToList(BUILD_TAB_ITEM).addToList(FullbottlePurifier.FULLBOTTLE_PURIFIER));
 
 	public static final DeferredItem<Item> BAT_FULL_BOTTLE = ITEMS.register("bat_full_bottle",
 			() -> new FullBottleItem(new Item.Properties(),"_bat","build","build_driver_belt",
@@ -797,7 +796,7 @@ public class BuildRiderItems {
 							player.getX(), player.getY()+1,
 							player.getZ(), 50, 0, 0, 0, 1);
 				}
-			}.addToList(BUILD_TAB_ITEM).addToList(FullbottlePurifier.FULLBOTTLE_PURIFIER));
+			}.setFormDelay(1).addToList(BUILD_TAB_ITEM).addToList(FullbottlePurifier.FULLBOTTLE_PURIFIER));
 
 	public static final DeferredItem<Item> ENGINE_FULL_BOTTLE = ITEMS.register("engine_full_bottle",
 			() -> new FullBottleItem(new Item.Properties(),"_engine","build","build_driver_belt",
@@ -808,7 +807,7 @@ public class BuildRiderItems {
 							player.getX(), player.getY()+1,
 							player.getZ(), 50, 0, 0, 0, 1);
 				}
-			}.bestMatch(BAT_FULL_BOTTLE.get()).changeSlot(2).addToList(BUILD_TAB_ITEM).addToList(FullbottlePurifier.FULLBOTTLE_PURIFIER));
+			}.bestMatch(BAT_FULL_BOTTLE.get()).setFormDelay(1).changeSlot(2).addToList(BUILD_TAB_ITEM).addToList(FullbottlePurifier.FULLBOTTLE_PURIFIER));
 
 	public static final DeferredItem<Item> OBAKE_FULL_BOTTLE = ITEMS.register("obake_full_bottle",
 			() -> new FullBottleItem(new Item.Properties(),"_obake","build","build_driver_belt",
@@ -820,7 +819,7 @@ public class BuildRiderItems {
 							player.getX(), player.getY()+1,
 							player.getZ(), 50, 0, 0, 0, 1);
 				}
-			}.addToList(BUILD_TAB_ITEM).addToList(FullbottlePurifier.FULLBOTTLE_PURIFIER));
+			}.setFormDelay(1).addToList(BUILD_TAB_ITEM).addToList(FullbottlePurifier.FULLBOTTLE_PURIFIER));
 
 	public static final DeferredItem<Item> MAGNET_FULL_BOTTLE = ITEMS.register("magnet_full_bottle",
 			() -> new FullBottleItem(new Item.Properties(),"_magnet","build","build_driver_belt",
@@ -831,7 +830,7 @@ public class BuildRiderItems {
 							player.getX(), player.getY()+1,
 							player.getZ(), 50, 0, 0, 0, 1);
 				}
-			}.bestMatch(OBAKE_FULL_BOTTLE.get()).changeSlot(2).addToList(BUILD_TAB_ITEM).addToList(FullbottlePurifier.FULLBOTTLE_PURIFIER));
+			}.bestMatch(OBAKE_FULL_BOTTLE.get()).setFormDelay(1).changeSlot(2).addToList(BUILD_TAB_ITEM).addToList(FullbottlePurifier.FULLBOTTLE_PURIFIER));
 
 	public static final DeferredItem<Item> SCORPION_FULL_BOTTLE = ITEMS.register("scorpion_full_bottle",
 			() -> new FullBottleItem(new Item.Properties(),"_scorpion","build","build_driver_belt",
@@ -843,7 +842,7 @@ public class BuildRiderItems {
 							player.getX(), player.getY()+1,
 							player.getZ(), 50, 0, 0, 0, 1);
 				}
-			}.addToList(BUILD_TAB_ITEM).addToList(FullbottlePurifier.FULLBOTTLE_PURIFIER));
+			}.setFormDelay(1).addToList(BUILD_TAB_ITEM).addToList(FullbottlePurifier.FULLBOTTLE_PURIFIER));
 
 	public static final DeferredItem<Item> GOLD_FULL_BOTTLE = ITEMS.register("gold_full_bottle",
 			() -> new FullBottleItem(new Item.Properties(),"_gold","build","build_driver_belt",
@@ -855,7 +854,7 @@ public class BuildRiderItems {
 							player.getX(), player.getY()+1,
 							player.getZ(), 50, 0, 0, 0, 1);
 				}
-			}.bestMatch(SCORPION_FULL_BOTTLE.get()).changeSlot(2).isGold().addToList(BUILD_TAB_ITEM).addToList(FullbottlePurifier.FULLBOTTLE_PURIFIER));
+			}.bestMatch(SCORPION_FULL_BOTTLE.get()).setFormDelay(1).changeSlot(2).isGold().addToList(BUILD_TAB_ITEM).addToList(FullbottlePurifier.FULLBOTTLE_PURIFIER));
 
 	public static final DeferredItem<Item> PANDORA_BOTTLE = ITEMS.register("pandora_bottle",
 			() -> new BaseItem(new Item.Properties()).addToList(BUILD_TAB_ITEM).addToList(PandoraBox.PANDORA_BOTTLE).useBasicModel());
@@ -893,8 +892,7 @@ public class BuildRiderItems {
 							player.getX(), player.getY()+1,
 							player.getZ(), 100, 0, 0, 0, 1);
 				}
-			}
-					.changeSlot(3).addToList(BUILD_TAB_ITEM));
+			}.changeSlot(3).addToList(BUILD_TAB_ITEM));
 
 	public static final DeferredItem<Item> LOW_RABBIT_FULL_BOTTLE = ITEMS.register("low_rabbit_full_bottle",
 			() -> new BaseItem(new Item.Properties().rarity(Rarity.UNCOMMON)).addToList(BUILD_TAB_ITEM).addToList(FullbottlePurifier.BANGLE_REFINED));
@@ -952,8 +950,7 @@ public class BuildRiderItems {
 							player.getX(), player.getY()+1,
 							player.getZ(), 150, 0, 0, 0, 1);
 				}
-			}
-					.alsoChange1stSlot(RABBIT_FULL_BOTTLE.get()).alsoChange2ndSlot(TANK_FULL_BOTTLE.get()).changeSlot(3).addToList(DecadeRiderItems.COMPLETE_21_FORMS).addToList(BUILD_TAB_ITEM));
+			}.alsoChange1stSlot(RABBIT_FULL_BOTTLE.get()).alsoChange2ndSlot(TANK_FULL_BOTTLE.get()).changeSlot(3).addToList(DecadeRiderItems.COMPLETE_21_FORMS).addToList(BUILD_TAB_ITEM));
 
 	public static final DeferredItem<Item> GOLD_RABBIT_FULL_BOTTLE = ITEMS.register("gold_rabbit_full_bottle",
 			() -> new FullBottleItem(new Item.Properties().rarity(Rarity.UNCOMMON),"_gold_rabbit","build","build_driver_belt",
@@ -964,8 +961,7 @@ public class BuildRiderItems {
 							player.getX(), player.getY()+1,
 							player.getZ(), 50, 0, 0, 0, 1);
 				}
-			}
-					.isGold().addToList(BUILD_TAB_ITEM));
+			}.setFormDelay(1).isGold().addToList(BUILD_TAB_ITEM));
 
 	public static final DeferredItem<Item> SILVER_DRAGON_FULL_BOTTLE = ITEMS.register("silver_dragon_full_bottle",
 			() -> new FullBottleItem(new Item.Properties().rarity(Rarity.UNCOMMON),"_silver_dragon","build","build_driver_belt",
@@ -977,7 +973,7 @@ public class BuildRiderItems {
 							player.getX(), player.getY()+1,
 							player.getZ(), 50, 0, 0, 0, 1);
 				}
-			}.bestMatch(GOLD_RABBIT_FULL_BOTTLE.get()).changeSlot(2).addToList(BUILD_TAB_ITEM));
+			}.bestMatch(GOLD_RABBIT_FULL_BOTTLE.get()).setFormDelay(1).changeSlot(2).addToList(BUILD_TAB_ITEM));
 
 	public static final DeferredItem<Item> CROSS_Z_BUILD_CAN = ITEMS.register("cross_z_build_can",
 			() -> new RiderFormChangeItem(new Item.Properties().rarity(Rarity.EPIC),"_cross_z","build","build_driver_belt",
@@ -1016,7 +1012,7 @@ public class BuildRiderItems {
 							player.getX(), player.getY()+1,
 							player.getZ(), 50, 0, 0, 0, 1);
 				}
-			}.isLegend("den_o").bestMatch(DENSHA_FULL_BOTTLE.get()).changeSlot(1).addToList(BUILD_TAB_ITEM));
+			}.isLegend("den_o").bestMatch(DENSHA_FULL_BOTTLE.get()).setFormDelay(1).addToList(BUILD_TAB_ITEM));
 
 	public static final DeferredItem<Item> RIDER_CARD_FULL_BOTTLE = ITEMS.register("rider_card_full_bottle",
 			() -> new FullBottleItem(new Item.Properties(),"_rider_card","build","build_driver_belt",
@@ -1028,7 +1024,7 @@ public class BuildRiderItems {
 							player.getX(), player.getY()+1,
 							player.getZ(), 50, 0, 0, 0, 1);
 				}
-			}.isLegend("decade").bestMatch(CAMERA_FULL_BOTTLE.get()).changeSlot(1).addToList(BUILD_TAB_ITEM));
+			}.isLegend("decade").bestMatch(CAMERA_FULL_BOTTLE.get()).setFormDelay(1).addToList(BUILD_TAB_ITEM));
 
 	public static final DeferredItem<Item> TANTEI_FULL_BOTTLE = ITEMS.register("tantei_full_bottle",
 			() -> new FullBottleItem(new Item.Properties(),"_tantei","build","build_driver_belt",
@@ -1040,7 +1036,7 @@ public class BuildRiderItems {
 							player.getX(), player.getY()+1,
 							player.getZ(), 50, 0, 0, 0, 1);
 				}
-			}.addToList(BUILD_TAB_ITEM));
+			}.setFormDelay(1).addToList(BUILD_TAB_ITEM));
 
 	public static final DeferredItem<Item> USB_MEMORY_FULL_BOTTLE = ITEMS.register("usb_memory_full_bottle",
 			() -> new FullBottleItem(new Item.Properties(),"_usb_memory","build","build_driver_belt",
@@ -1052,7 +1048,7 @@ public class BuildRiderItems {
 							player.getX(), player.getY()+1,
 							player.getZ(), 50, 0, 0, 0, 1);
 				}
-			}.isLegend("decade_w").bestMatch(TANTEI_FULL_BOTTLE.get()).changeSlot(2).addToList(BUILD_TAB_ITEM));
+			}.isLegend("decade_w").bestMatch(TANTEI_FULL_BOTTLE.get()).setFormDelay(1).changeSlot(2).addToList(BUILD_TAB_ITEM));
 
 	public static final DeferredItem<Item> MEDAL_FULL_BOTTLE = ITEMS.register("medal_full_bottle",
 			() -> new FullBottleItem(new Item.Properties(),"_medal","build","build_driver_belt",
@@ -1065,14 +1061,14 @@ public class BuildRiderItems {
 							player.getX(), player.getY()+1,
 							player.getZ(), 50, 0, 0, 0, 1);
 				}
-			}.isLegend("decade_ooo").bestMatch(TAKA_FULL_BOTTLE.get()).changeSlot(2).addToList(BUILD_TAB_ITEM));
+			}.isLegend("decade_ooo").bestMatch(TAKA_FULL_BOTTLE.get()).setFormDelay(1).changeSlot(2).addToList(BUILD_TAB_ITEM));
 
 	public static final DeferredItem<Item> YUUJOU_FULL_BOTTLE = ITEMS.register("yuujou_full_bottle",
 			() -> new FullBottleItem(new Item.Properties(),"_yuujou","build","build_driver_belt",
 					new MobEffectInstance(MobEffects.MOVEMENT_SPEED, 40, 0,true,false),
 					new MobEffectInstance(MobEffects.JUMP, 40, 1,true,false)){
                 public void SetUnlimitedModels(List<RenderLayerInfo> layerInfo, ItemStack itemStack, LivingEntity rider, EquipmentSlot slot) {
-                    if (itemStack.getItem()instanceof BuildDriverItem belt &&belt.isBestMatch(itemStack)&& belt.isLegend(itemStack)){
+                    if (itemStack.getItem()instanceof BuildDriverItem belt &&belt.isBestMatch(itemStack,belt.getHenshinTick(itemStack,rider))&& belt.isLegendMatch(itemStack,belt.getHenshinTick(itemStack,rider))!=0){
                         if (slot == EquipmentSlot.HEAD) {
                             if (rider.getItemBySlot(EquipmentSlot.MAINHAND).getItem() == BILLY_THE_ROD.asItem()) {
                                 layerInfo.add(new RenderLayerInfo("module/fourze_elek_module", "module/fourze_elek_module"));
@@ -1091,7 +1087,7 @@ public class BuildRiderItems {
 							player.getX(), player.getY()+1,
 							player.getZ(), 50, 0, 0, 0, 1);
 				}
-			}.isLegend("fourze").bestMatch(ROCKET_FULL_BOTTLE.get()).changeSlot(1).addToList(BUILD_TAB_ITEM));
+			}.isLegend("fourze").bestMatch(ROCKET_FULL_BOTTLE.get()).setFormDelay(1).addToList(BUILD_TAB_ITEM));
 
 	public static final DeferredItem<Item> MAHOUTSUKAI_FULL_BOTTLE = ITEMS.register("mahoutsukai_full_bottle",
 			() -> new FullBottleItem(new Item.Properties(),"_mahoutsukai","build","build_driver_belt",
@@ -1103,7 +1099,7 @@ public class BuildRiderItems {
 							player.getX(), player.getY()+1,
 							player.getZ(), 50, 0, 0, 0, 1);
 				}
-			}.isLegend("wizard").bestMatch(DIAMOND_FULL_BOTTLE.get()).changeSlot(1).addToList(BUILD_TAB_ITEM));
+			}.isLegend("wizard").bestMatch(DIAMOND_FULL_BOTTLE.get()).setFormDelay(1).addToList(BUILD_TAB_ITEM));
 
 	public static final DeferredItem<Item> ORANGE_FULL_BOTTLE = ITEMS.register("orange_full_bottle",
 			() -> new FullBottleItem(new Item.Properties(),"_orange","build","build_driver_belt",
@@ -1115,7 +1111,7 @@ public class BuildRiderItems {
 							player.getX(), player.getY()+1,
 							player.getZ(), 50, 0, 0, 0, 1);
 				}
-			}.isLegend("decade_gaim").bestMatch(LOCK_FULL_BOTTLE.get()).changeSlot(1).addToList(BUILD_TAB_ITEM));
+			}.isLegend("decade_gaim").bestMatch(LOCK_FULL_BOTTLE.get()).setFormDelay(1).addToList(BUILD_TAB_ITEM));
 
 	public static final DeferredItem<Item> PARKA_FULL_BOTTLE = ITEMS.register("parka_full_bottle",
 			() -> new FullBottleItem(new Item.Properties(),"_parka","build","build_driver_belt",
@@ -1126,7 +1122,7 @@ public class BuildRiderItems {
 							player.getX(), player.getY()+1,
 							player.getZ(), 50, 0, 0, 0, 1);
 				}
-			}.isLegend("decade_ghost").bestMatch(OBAKE_FULL_BOTTLE.get()).changeSlot(2).addToList(BUILD_TAB_ITEM));
+			}.isLegend("decade_ghost").bestMatch(OBAKE_FULL_BOTTLE.get()).setFormDelay(1).changeSlot(2).addToList(BUILD_TAB_ITEM));
 
 	public static final DeferredItem<Item> DOCTOR_FULL_BOTTLE = ITEMS.register("doctor_full_bottle",
 			() -> new FullBottleItem(new Item.Properties(),"_doctor","build","build_driver_belt",
@@ -1137,7 +1133,7 @@ public class BuildRiderItems {
 							player.getX(), player.getY()+1,
 							player.getZ(), 50, 0, 0, 0, 1);
 				}
-			}.addToList(BUILD_TAB_ITEM));
+			}.setFormDelay(1).addToList(BUILD_TAB_ITEM));
 
 	public static final DeferredItem<Item> GAME_FULL_BOTTLE = ITEMS.register("game_full_bottle",
 			() -> new FullBottleItem(new Item.Properties(),"_game","build","build_driver_belt",
@@ -1149,7 +1145,7 @@ public class BuildRiderItems {
 							player.getX(), player.getY()+1,
 							player.getZ(), 50, 0, 0, 0, 1);
 				}
-			}.isLegend("ex_aid").bestMatch(DOCTOR_FULL_BOTTLE.get()).changeSlot(2).addToList(BUILD_TAB_ITEM));
+			}.isLegend("ex_aid").bestMatch(DOCTOR_FULL_BOTTLE.get()).setFormDelay(1).changeSlot(2).addToList(BUILD_TAB_ITEM));
 
 	public static final DeferredItem<Item> DRAGON_SCLASH_JELLY = ITEMS.register("dragon_sclash_jelly",
 			() -> new RiderFormChangeItem(new Item.Properties().rarity(Rarity.UNCOMMON),"","cross_z_charge","sclash_driver_belt",

@@ -79,8 +79,34 @@ public class RiderArmorModel<T extends RiderArmorItem> extends GeoModel<T> {
         return ResourceLocation.fromNamespaceAndPath(KamenRiderCraftCore.MOD_ID, "animations/default_rider.animation.json");
     }
 
+
+
+
+    protected void resetBones(GeoBone bone ) {
+        bone.updatePosition( 0, 0, 0);
+        bone.updateRotation(bone.getInitialSnapshot().getRotX(), bone.getInitialSnapshot().getRotY(), bone.getInitialSnapshot().getRotZ());
+        bone.updateScale(bone.getInitialSnapshot().getScaleX(),bone.getInitialSnapshot().getScaleY(),bone.getInitialSnapshot().getScaleZ());
+        for (GeoBone bone2 : bone.getChildBones()) resetBones(bone2);
+    }
+
+    protected void resetbone(GeoBone bone) {
+        bone.updatePosition( 0, 0, 0);
+        bone.updateRotation(bone.getInitialSnapshot().getRotX(), bone.getInitialSnapshot().getRotY(), bone.getInitialSnapshot().getRotZ());
+        bone.updateScale(bone.getInitialSnapshot().getScaleX(),bone.getInitialSnapshot().getScaleY(),bone.getInitialSnapshot().getScaleZ());
+    }
+
+
     @Override
     public void setCustomAnimations(T an, long instanceId, AnimationState<T> state) {
+
+        String[] boneNames = new String[]{"armorHead", "armorBody", "armorRightArm", "armorLeftArm", "armorRightLeg", "armorLeftLeg"};
+        for (String boneName : boneNames) {
+            GeoBone bone = getAnimationProcessor().getBone(boneName);
+            if (bone != null) {
+                for (GeoBone bone2: bone.getChildBones()) resetBones(bone2);
+            }
+        }
+
         Entity entity = state.getData(DataTickets.ENTITY);
         if (entity instanceof LivingEntity RIDER) {
             double GetTransforming = RIDER.getAttribute(KRCAttributes.IS_TRANSFORMING).getBaseValue();
@@ -99,6 +125,7 @@ public class RiderArmorModel<T extends RiderArmorItem> extends GeoModel<T> {
 
             GeoBone body = getAnimationProcessor().getBone("body");
             if (body != null) {
+                resetbone(body);
                 if (RIDER.getItemBySlot(EquipmentSlot.FEET).getItem()instanceof SengokuDriverItem belt&&belt.isTransformed(RIDER)&&RiderDriverItem.getFormItem(RIDER.getItemBySlot(EquipmentSlot.FEET),2,belt.getHenshinTick(RIDER.getItemBySlot(EquipmentSlot.FEET),RIDER))== GaimRiderItems.SUIKA_CORE_OODAMA_MODE.asItem()) {
                     body.setRotY(wheel);
                     body.setRotZ(ball-1.5f);
@@ -137,7 +164,6 @@ public class RiderArmorModel<T extends RiderArmorItem> extends GeoModel<T> {
                 tail4.updateRotation(x, -head.getRotY(), head.getRotZ());
             }
 
-            String[] boneNames = new String[]{"armorHead", "armorBody", "armorRightArm", "armorLeftArm", "armorRightLeg", "armorLeftLeg"};
             for (String boneName : boneNames) {
                 GeoBone head2 = getAnimationProcessor().getBone(boneName+"2");
                 GeoBone head3 = getAnimationProcessor().getBone(boneName+"3");

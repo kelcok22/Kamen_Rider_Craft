@@ -16,7 +16,6 @@ import net.minecraft.world.level.Level;
 import org.jetbrains.annotations.NotNull;
 
 public class FullBottleItem extends RiderFormChangeItem {
-    private Boolean hazard = false;
     private Boolean legend = false;
     private String legendName;
     private Item bestMatch = BuildRiderItems.FULL_BOTTLE.get();
@@ -29,9 +28,6 @@ public class FullBottleItem extends RiderFormChangeItem {
         return (RiderFormChangeItem) bestMatch;
     }
 
-    public Boolean getCanHazard() {
-        return hazard;
-    }
 
     public Boolean getIsLegend() {
         return legend;
@@ -49,11 +45,6 @@ public class FullBottleItem extends RiderFormChangeItem {
     public FullBottleItem isLegend(String formName) {
         legendName = formName;
         legend = true;
-        return this;
-    }
-
-    public FullBottleItem canUseHazard() {
-        hazard = true;
         return this;
     }
 

@@ -28,7 +28,7 @@ public class HazardTriggerItem extends RiderFormChangeItem {
         if (!level.isClientSide()) {
             if (!player.hasEffect(EffectCore.FORM_LOCK) && BELT.getItem() instanceof BuildDriverItem belt && canChange(player, belt, BELT)) {
                 RiderDriverItem.setFormItem(player.getItemBySlot(EquipmentSlot.FEET), BuildRiderItems.FULL_BOTTLE.get(), 3);
-                if (BuildDriverItem.CanHazard(BELT)) {
+                if (BuildDriverItem.CanHazard(BELT, belt.getHenshinTick(BELT,player))) {
                     super.use(level, player, usedHand);
                 }
             }

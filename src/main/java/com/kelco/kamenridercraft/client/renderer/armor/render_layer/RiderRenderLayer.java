@@ -49,23 +49,13 @@ public class RiderRenderLayer<T extends RiderArmorItem> extends GeoRenderLayer<T
     }
 
 
-    protected void resetChildBones(GeoBone bone ) {
-            for (GeoBone bone2 : bone.getChildBones()) {
-                bone2.updatePosition( 0, 0, 0);
-                bone2.updateRotation(bone2.getInitialSnapshot().getRotX(), bone2.getInitialSnapshot().getRotY(), bone2.getInitialSnapshot().getRotZ());
-                bone2.updateScale(bone2.getInitialSnapshot().getScaleX(),bone2.getInitialSnapshot().getScaleY(),bone2.getInitialSnapshot().getScaleZ());
-                resetChildBones(bone2);
-            }
+    protected void resetBones(GeoBone bone ) {
+                bone.updatePosition( 0, 0, 0);
+                bone.updateRotation(bone.getInitialSnapshot().getRotX(), bone.getInitialSnapshot().getRotY(), bone.getInitialSnapshot().getRotZ());
+                bone.updateScale(bone.getInitialSnapshot().getScaleX(),bone.getInitialSnapshot().getScaleY(),bone.getInitialSnapshot().getScaleZ());
+        for (GeoBone bone2 : bone.getChildBones()) resetBones(bone2);
     }
 
-    protected void resetBones(BakedGeoModel bakedModel) {
-        for (GeoBone bone : bakedModel.topLevelBones()) {
-            if(bone.hasPositionChanged())bone.updatePosition( 0, 0, 0);
-            bone.updateRotation(bone.getInitialSnapshot().getRotX(), bone.getInitialSnapshot().getRotY(), bone.getInitialSnapshot().getRotZ());
-            bone.updateScale(bone.getInitialSnapshot().getScaleX(),bone.getInitialSnapshot().getScaleY(),bone.getInitialSnapshot().getScaleZ());
-            resetChildBones(bone);
-        }
-    }
 
 
     protected void applyCustomAnimations(RenderLayerInfo renderLayerInfo, BakedGeoModel bakedModel, ItemStack stack,
@@ -122,7 +112,7 @@ public class RiderRenderLayer<T extends RiderArmorItem> extends GeoRenderLayer<T
                             poseStack.scale(renderLayerInfo.getScaleX(), renderLayerInfo.getScaleY(), renderLayerInfo.getScaleZ());
                             poseStack.translate(renderLayerInfo.getX(), renderLayerInfo.getY(), renderLayerInfo.getZ());
                             if (model != null) {
-                                resetBones(bakedGeoModel);
+                                for (GeoBone bone: bakedGeoModel.topLevelBones()) resetBones(bone);
                                 applyBaseTransformations(bakedModel, bakedGeoModel);
                                 applyCustomAnimations(renderLayerInfo, bakedGeoModel, RIDER.getItemBySlot(EquipmentSlot.FEET),
                                         RIDER, partialTick, bufferSource, poseStack, packedLight);
