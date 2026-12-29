@@ -93,17 +93,25 @@ public class BuildDriverItem extends RiderDriverItem {
         super.SetUnlimitedModels(layerInfo,itemStack,rider,slot);
 
         if(slot==EquipmentSlot.FEET){
-            String texture = "belts/build_driver_belt" + getFormItem(itemStack, 1).getFormName(false);
+            String texture = "belts/parts/build_driver_belt" + getFormItem(itemStack, 1).getFormName(false);
             layerInfo.add(new RenderLayerInfo(texture,null));
-            String texture2 = "belts/build_driver_belt" + getFormItem(itemStack, 2).getFormName(false);
+            String texture2 = "belts/parts/build_driver_belt" + getFormItem(itemStack, 2).getFormName(false);
            layerInfo.add(new RenderLayerInfo(texture2,null));
         }
             if (slot == EquipmentSlot.HEAD) {
-                double henshin =rider.getAttribute(KRCAttributes.IS_TRANSFORMING).getValue();
+                double henshin =getHenshinTick(itemStack,rider);
 
                 if ( RiderDriverItem.isTransforming(rider) && henshin < 10) {
-                    layerInfo.add(new BuildUpRenderLayerInfo(getFormItem(itemStack, 1).getRiderName(riderName) + getFormItem(itemStack, 1).getFormName(false),getFormItem(itemStack, 1).getModel(this.riderName),1));
-                    layerInfo.add(new BuildUpRenderLayerInfo(getFormItem(itemStack, 2).getRiderName(riderName) + getFormItem(itemStack, 2).getFormName(false),getFormItem(itemStack, 2).getModel(this.riderName),2));
+                    String modelname = getFormItem(itemStack, 1).getModel(this.riderName);
+                    String modelname2 = getFormItem(itemStack, 2).getModel(this.riderName);
+                    if (Objects.equals(modelname, "default.geo.json")) {
+                        modelname="build.geo.json";
+                    }
+                    if (Objects.equals(modelname2, "default.geo.json")) {
+                        modelname2="build.geo.json";
+                    }
+                    layerInfo.add(new BuildUpRenderLayerInfo(getFormItem(itemStack, 1).getRiderName(riderName) + getFormItem(itemStack, 1).getFormName(false),modelname,1));
+                    layerInfo.add(new BuildUpRenderLayerInfo(getFormItem(itemStack, 2).getRiderName(riderName) + getFormItem(itemStack, 2).getFormName(false),modelname2,2));
                }
             }
     }
@@ -113,13 +121,14 @@ public class BuildDriverItem extends RiderDriverItem {
         double henshinTick = getHenshinTick(itemstack,rider);
         boolean fly = Objects.requireNonNull(rider.getAttribute(KRCAttributes.WINGS_OUT)).getBaseValue() == 1;
         if (equipmentSlot == EquipmentSlot.FEET) {
-
             return "belts/" + getFormItem(itemstack, 3).getBeltTex();
-        } else if (isLegendMatch(itemstack,henshinTick)!=0) {
+        } else if (isTransformingFromBlank(itemstack,rider))return "blank";
+            else if(isLegendMatch(itemstack,henshinTick)!=0) {
             return ((FullBottleItem) getFormItem(itemstack, isLegendMatch(itemstack, henshinTick),henshinTick)).getIsLegendName();
         }
-        else if (equipmentSlot == EquipmentSlot.HEAD)
+        else if (equipmentSlot == EquipmentSlot.HEAD){
             return riderName + getFormItem(itemstack, 1,henshinTick).getFormName(fly) + getFormItem(itemstack, 3,henshinTick).getFormName(fly);
+        }
         else {
             return riderName + getFormItem(itemstack, 2,henshinTick).getFormName(fly) + getFormItem(itemstack, 3,henshinTick).getFormName(fly);
         }
