@@ -3,6 +3,7 @@ package com.kelco.kamenridercraft.item.heisei_phase_2.build;
 import com.kelco.kamenridercraft.KamenRiderCraftCore;
 import com.kelco.kamenridercraft.client.renderer.armor.render_layer.render_layer_info.RenderLayerInfo;
 import com.kelco.kamenridercraft.client.renderer.armor.render_layer.render_layer_info.custom.BuildUpRenderLayerInfo;
+import com.kelco.kamenridercraft.item.ModdedItemCore;
 import com.kelco.kamenridercraft.item.base_items.RiderArmorItem;
 import com.kelco.kamenridercraft.item.base_items.RiderDriverItem;
 import com.kelco.kamenridercraft.item.heisei_phase_2.BuildRiderItems;
@@ -185,7 +186,10 @@ public class BuildDriverItem extends RiderDriverItem {
         return ResourceLocation.fromNamespaceAndPath(KamenRiderCraftCore.MOD_ID, "geo/armor/"+getFormItem(itemstack, num,henshinTick ).getModel(this.riderName));
     }
 
-
+    public double getBaseHenshinTick(ItemStack stack, LivingEntity rider) {
+        if (getFormItem(stack, 1, 60) == ModdedItemCore.BLANK_FORM.asItem()) return 60;
+        return 30;
+    }
 
 
     @Override

@@ -65,8 +65,19 @@ public class BuildRiderItems {
 					.setItemAnimation(UseAnim.DRINK).changeKeptItem(AmazonsRiderItems.EMPTY_VIAL.get()).addToList(BUILD_TAB_ITEM));
 
 	public static final DeferredItem<Item> FULL_BOTTLE= ITEMS.register("full_bottle",
-			() -> new RiderFormChangeItem(new Item.Properties(),"","","build_driver_belt")
-					.addToList(BUILD_TAB_ITEM));
+			() -> new RiderFormChangeItem(new Item.Properties(),"","","build_driver_belt"){
+                public void transformationEffect(ItemStack itemstack, LivingEntity player, Double tick) {
+                    if (tick == 60d) {
+                        AnimationUtil.playPose(player, "gaim.henshin");
+                    }
+                    super.transformationEffect(itemstack, player, tick);
+                    if (tick == 30D && !RiderDriverItem.isTransformingFromBlank(itemstack, player)) {
+                        AnimationUtil.playPose(player, "gaim.henshin_standard_or_switch");
+                        player.level().playSound(null, player.getX(), player.getY(), player.getZ(), SoundEvents.STONE_STEP, SoundSource.PLAYERS, 1.0F, 8F);
+
+                    }
+                }
+            }.setFormDelay(1).addToList(BUILD_TAB_ITEM));
 
 	public static final DeferredItem<Item> SCLASH_JELLY= ITEMS.register("sclash_jelly",
 			() -> new BaseItem(new Item.Properties()).addToList(BUILD_TAB_ITEM));
@@ -90,11 +101,7 @@ public class BuildRiderItems {
 					new MobEffectInstance(MobEffects.JUMP, 40, 0,true,false)){
                 public void transformationEffect(ItemStack itemstack, LivingEntity player, Double tick) {
                     super.transformationEffect(itemstack, player, tick);
-                    if (tick == 30d) {
-                        AnimationUtil.playPose(player, "build.henshin");
-                        player.level().playSound(null, player.getX(), player.getY(), player.getZ(), SoundEvents.STONE_STEP, SoundSource.PLAYERS, 1.0F, 8F);
-
-                    } else if (tick == 2d) {
+                  if (tick == 2d) {
 					((ServerLevel) player.level()).sendParticles(ModParticles.RED_SPARK_PARTICLES.get(),
 							player.getX(), player.getY()+1,
 							player.getZ(), 50, 0, 0, 0, 1);
@@ -122,11 +129,7 @@ public class BuildRiderItems {
 					new MobEffectInstance(EffectCore.PUNCH, 40, 5,true,false)){
                 public void transformationEffect(ItemStack itemstack, LivingEntity player, Double tick) {
                     super.transformationEffect(itemstack, player, tick);
-                    if (tick == 30d) {
-                        AnimationUtil.playPose(player, "build.henshin");
-                        player.level().playSound(null, player.getX(), player.getY(), player.getZ(), SoundEvents.STONE_STEP, SoundSource.PLAYERS, 1.0F, 8F);
-
-                    } else if (tick == 2d) {
+                  if (tick == 2d) {
 					((ServerLevel) player.level()).sendParticles(ModParticles.BROWN_SPARK_PARTICLES.get(),
 							player.getX(), player.getY()+1,
 							player.getZ(), 50, 0, 0, 0, 1);
