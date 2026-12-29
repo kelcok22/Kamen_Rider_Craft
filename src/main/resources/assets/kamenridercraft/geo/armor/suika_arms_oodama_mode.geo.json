@@ -13,12 +13,12 @@
 			"bones": [
 				{
 					"name": "poop_ball_vice",
-					"pivot": [-0.16667, 19.33333, 0]
+					"pivot": [0, 12, 0]
 				},
 				{
 					"name": "body",
 					"parent": "poop_ball_vice",
-					"pivot": [-0.16667, 19.33333, 0]
+					"pivot": [0, 12, 0]
 				},
 				{
 					"name": "bipedHead",
