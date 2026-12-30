@@ -92,15 +92,15 @@ public class BuildDriverItem extends RiderDriverItem {
 
     public void SetUnlimitedModels(List<RenderLayerInfo> layerInfo, ItemStack itemStack, LivingEntity rider, EquipmentSlot slot) {
         super.SetUnlimitedModels(layerInfo,itemStack,rider,slot);
-
+        double henshin =getHenshinTick(itemStack,rider);
         if(slot==EquipmentSlot.FEET){
-            String texture = "belts/parts/build_driver_belt" + getFormItem(itemStack, 1).getFormName(false);
-            layerInfo.add(new RenderLayerInfo(texture,null));
-            String texture2 = "belts/parts/build_driver_belt" + getFormItem(itemStack, 2).getFormName(false);
-            layerInfo.add(new RenderLayerInfo(texture2,null));
+            String texture = "belts/parts/build_driver_belt" + getFormItem(itemStack, 2).getFormName(false);
+            if (henshin<40)layerInfo.add(new RenderLayerInfo(texture,null));
+            String texture2 = "belts/parts/build_driver_belt" + getFormItem(itemStack, 1).getFormName(false);
+            if (henshin<47)layerInfo.add(new RenderLayerInfo(texture2,null));
         }
             if (slot == EquipmentSlot.HEAD) {
-                double henshin =getHenshinTick(itemStack,rider);
+
 
                 if ( RiderDriverItem.isTransforming(rider) && henshin < 10) {
                     String modelname = getFormItem(itemStack, 1).getModel(this.riderName);

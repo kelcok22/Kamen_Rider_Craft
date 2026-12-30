@@ -106,7 +106,7 @@ public class OOODriverItem extends RiderDriverItem {
     public void SetUnlimitedModels(List<RenderLayerInfo> layerInfo, ItemStack itemStack, LivingEntity rider, EquipmentSlot slot) {
         super.SetUnlimitedModels(layerInfo,itemStack,rider,slot);
         if (slot == EquipmentSlot.HEAD) {
-            double henshin =rider.getAttribute(KRCAttributes.IS_TRANSFORMING).getValue();
+            double henshin = getHenshinTick(itemStack,rider);
 
             if ( RiderDriverItem.isTransforming(rider) && henshin < 30) {
                 String combo = getCombo(getFormItem(itemStack, 1), getFormItem(itemStack, 2), getFormItem(itemStack, 3));
