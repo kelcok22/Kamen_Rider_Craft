@@ -2,13 +2,18 @@ package com.kelco.kamenridercraft.item.heisei_phase_1;
 
 
 import com.kelco.kamenridercraft.KamenRiderCraftCore;
+import com.kelco.kamenridercraft.client.renderer.armor.render_layer.render_layer_info.RenderLayerInfo;
+import com.kelco.kamenridercraft.client.renderer.armor.render_layer.render_layer_info.custom.GaimArmsRenderLayerInfo;
+import com.kelco.kamenridercraft.client.renderer.armor.render_layer.render_layer_info.custom.HenshinLineRenderLayerInfo;
 import com.kelco.kamenridercraft.effects.EffectCore;
 import com.kelco.kamenridercraft.entity.mobs.MobsCore;
 import com.kelco.kamenridercraft.item.base_items.*;
 import com.kelco.kamenridercraft.item.heisei_phase_1.kiva.ArmMonsterStatueItem;
 import com.kelco.kamenridercraft.item.heisei_phase_1.kiva.IxabeltItem;
+import com.kelco.kamenridercraft.item.heisei_phase_1.kiva.KivatBeltItem;
 import com.kelco.kamenridercraft.particle.ModParticles;
 import com.kelco.kamenridercraft.util.AnimationUtil;
+import com.kelco.kamenridercraft.world.attribute.KRCAttributes;
 import com.kelco.kamenridercraft.world.inventory.FueslotGuiMenu;
 import io.netty.buffer.Unpooled;
 import net.minecraft.core.component.DataComponents;
@@ -25,6 +30,7 @@ import net.minecraft.world.MenuProvider;
 import net.minecraft.world.effect.MobEffectInstance;
 import net.minecraft.world.effect.MobEffects;
 import net.minecraft.world.entity.Entity;
+import net.minecraft.world.entity.EquipmentSlot;
 import net.minecraft.world.entity.LivingEntity;
 import net.minecraft.world.entity.player.Inventory;
 import net.minecraft.world.entity.player.Player;
@@ -40,6 +46,7 @@ import java.util.ArrayList;
 import java.util.List;
 
 import static com.kelco.kamenridercraft.item.KRCCreativeTabs.KIVA_TAB_ITEM;
+import static com.kelco.kamenridercraft.item.base_items.RiderDriverItem.getFormItem;
 
 public class KivaRiderItems {
 	public static final DeferredRegister.Items ITEMS = DeferredRegister.createItems(KamenRiderCraftCore.MOD_ID);
@@ -65,22 +72,32 @@ public class KivaRiderItems {
 					new MobEffectInstance(MobEffects.JUMP, 40, 0,true,false),
 					new MobEffectInstance(MobEffects.MOVEMENT_SPEED, 40, 1,true,false),
 					new MobEffectInstance(MobEffects.HUNGER, 40, 0,true,false)){
-				public void transformationEffect(ItemStack itemstack, LivingEntity player) {
-					super.transformationEffect(itemstack, player);
-					((ServerLevel) player.level()).sendParticles(ModParticles.CHAIN_PARTICLES.get(),
-							player.getX(), player.getY()+1,
-							player.getZ(), 100, 0, 0, 0, 1);
-					((ServerLevel) player.level()).sendParticles(ModParticles.BLUE_SPARK_PARTICLES.get(),
-							player.getX(), player.getY()+1,
-							player.getZ(), 35, 0, 0, 0, 1);
-					((ServerLevel) player.level()).sendParticles(ModParticles.GREEN_SPARK_PARTICLES.get(),
-							player.getX(), player.getY()+1,
-							player.getZ(), 35, 0, 0, 0, 1);
-					((ServerLevel) player.level()).sendParticles(ModParticles.PURPLE_SPARK_PARTICLES.get(),
-							player.getX(), player.getY()+1,
-							player.getZ(), 35, 0, 0, 0, 1);
+				public void transformationEffect(ItemStack itemstack, LivingEntity player, Double tick) {
+					super.transformationEffect(itemstack, player, tick);
+					if (tick == 30d&!RiderDriverItem.isTransformingFromBlank(itemstack,player)) {
+						AnimationUtil.playPose(player, "gaim.henshin_standard_or_switch");
+					}
+					if (tick == 3d) {
+						((ServerLevel) player.level()).sendParticles(ModParticles.CHAIN_PARTICLES.get(),
+								player.getX(), player.getY()+1,
+								player.getZ(), 100, 0, 0, 0, 1);
+						((ServerLevel) player.level()).sendParticles(ModParticles.BLUE_SPARK_PARTICLES.get(),
+								player.getX(), player.getY()+1,
+								player.getZ(), 35, 0, 0, 0, 1);
+						((ServerLevel) player.level()).sendParticles(ModParticles.GREEN_SPARK_PARTICLES.get(),
+								player.getX(), player.getY()+1,
+								player.getZ(), 35, 0, 0, 0, 1);
+						((ServerLevel) player.level()).sendParticles(ModParticles.PURPLE_SPARK_PARTICLES.get(),
+								player.getX(), player.getY()+1,
+								player.getZ(), 35, 0, 0, 0, 1);
+					}
 				}
-			}.setSlotTwoAbility("kiva_kick", 1).IsBeltGlowing().isGlowing().addNeedItemList(NEED_ITEM_DOGABAKI));
+				public void SetTransformationUnlimitedModels(List<RenderLayerInfo> layerInfo, ItemStack itemStack, LivingEntity rider, EquipmentSlot slot, double henshin_tick) {
+					if (slot == EquipmentSlot.HEAD && !RiderDriverItem.isTransformingFromBlank(itemStack,rider) && henshin_tick < 23 && RiderDriverItem.wasSlotChanged(itemStack, 1)) {
+						layerInfo.add(new HenshinLineRenderLayerInfo("kiva_chains", "kiva_dogga"));
+					}
+				}
+			}.setFormDelay(3).setSlotTwoAbility("kiva_kick", 1).IsBeltGlowing().isGlowing().addNeedItemList(NEED_ITEM_DOGABAKI));
 
 	public static final DeferredItem<Item> WAKE_UP_FUESTLE = ITEMS.register("wakeupfuestle",
 			() -> new RiderFormChangeItem(new Item.Properties(),"","kiva","kivat_belt",
@@ -89,7 +106,7 @@ public class KivaRiderItems {
 					new MobEffectInstance(MobEffects.DAMAGE_RESISTANCE, 40, 0,true,false)){
 				public void transformationEffect(ItemStack itemstack, LivingEntity player, Double tick) {
 					super.transformationEffect(itemstack, player, tick);
-					if (tick == 30d) {
+					if (tick == 30d&RiderDriverItem.isTransformingFromBlank(itemstack,player)) {
 						AnimationUtil.playPose(player, "kiva.henshin");
 					}
 					if (tick == 3d) {
@@ -102,48 +119,78 @@ public class KivaRiderItems {
 					new MobEffectInstance(MobEffects.MOVEMENT_SPEED, 40, 1,true,false),
 					new MobEffectInstance(MobEffects.DAMAGE_BOOST, 40, 0,true,false),
 					new MobEffectInstance(MobEffects.JUMP, 40, 1,true,false)){
-				public void transformationEffect(ItemStack itemstack, LivingEntity player) {
-					super.transformationEffect(itemstack, player);
-					((ServerLevel) player.level()).sendParticles(ModParticles.CHAIN_PARTICLES.get(),
-							player.getX(), player.getY()+1,
-							player.getZ(), 100, 0, 0, 0, 1);
-					((ServerLevel) player.level()).sendParticles(ModParticles.BLUE_SPARK_PARTICLES.get(),
-							player.getX(), player.getY()+1,
-							player.getZ(), 100, 0, 0, 0, 1);
+				public void transformationEffect(ItemStack itemstack, LivingEntity player, Double tick) {
+					super.transformationEffect(itemstack, player, tick);
+					if (tick == 30d&!RiderDriverItem.isTransformingFromBlank(itemstack,player)) {
+						AnimationUtil.playPose(player, "gaim.henshin_standard_or_switch");
+					}
+					if (tick == 3d) {
+						((ServerLevel) player.level()).sendParticles(ModParticles.CHAIN_PARTICLES.get(),
+								player.getX(), player.getY() + 1,
+								player.getZ(), 100, 0, 0, 0, 1);
+						((ServerLevel) player.level()).sendParticles(ModParticles.BLUE_SPARK_PARTICLES.get(),
+								player.getX(), player.getY() + 1,
+								player.getZ(), 100, 0, 0, 0, 1);
+					}
 				}
-			}.addShiftForm(DOGABAKI.get()).IsBeltGlowing().isGlowing().addToList(NEED_ITEM_DOGABAKI).addToList(KIVA_TAB_ITEM));
+				public void SetTransformationUnlimitedModels(List<RenderLayerInfo> layerInfo, ItemStack itemStack, LivingEntity rider, EquipmentSlot slot, double henshin_tick) {
+					if (slot == EquipmentSlot.HEAD && !RiderDriverItem.isTransformingFromBlank(itemStack,rider) && henshin_tick < 23 && RiderDriverItem.wasSlotChanged(itemStack, 1)) {
+						layerInfo.add(new HenshinLineRenderLayerInfo("kiva_chains", "kiva_garulu"));
+					}
+				}
+			}.setFormDelay(3).addShiftForm(DOGABAKI.get()).IsBeltGlowing().isGlowing().addToList(NEED_ITEM_DOGABAKI).addToList(KIVA_TAB_ITEM));
 
 	public static final DeferredItem<Item> BASSHAA_FUESTLE = ITEMS.register("basshaafuestle",
 			() -> new RiderFormChangeItem(new Item.Properties(),"_basshaa","kiva","kivat_belt_b",
 					new MobEffectInstance(MobEffects.MOVEMENT_SPEED, 40, 0,true,false),
 					new MobEffectInstance(MobEffects.DAMAGE_RESISTANCE, 40, 0,true,false),
 					new MobEffectInstance(MobEffects.DIG_SPEED, 40, 2,true,false)){
-				public void transformationEffect(ItemStack itemstack, LivingEntity player) {
-					super.transformationEffect(itemstack, player);
-					((ServerLevel) player.level()).sendParticles(ModParticles.CHAIN_PARTICLES.get(),
-							player.getX(), player.getY()+1,
-							player.getZ(), 100, 0, 0, 0, 1);
-					((ServerLevel) player.level()).sendParticles(ModParticles.GREEN_SPARK_PARTICLES.get(),
-							player.getX(), player.getY()+1,
-							player.getZ(), 100, 0, 0, 0, 1);
+				public void transformationEffect(ItemStack itemstack, LivingEntity player, Double tick) {
+					super.transformationEffect(itemstack, player, tick);
+					if (tick == 30d&!RiderDriverItem.isTransformingFromBlank(itemstack,player)) {
+						AnimationUtil.playPose(player, "gaim.henshin_standard_or_switch");
+					}
+					if (tick == 3d) {
+						((ServerLevel) player.level()).sendParticles(ModParticles.CHAIN_PARTICLES.get(),
+								player.getX(), player.getY() + 1,
+								player.getZ(), 100, 0, 0, 0, 1);
+						((ServerLevel) player.level()).sendParticles(ModParticles.GREEN_SPARK_PARTICLES.get(),
+								player.getX(), player.getY() + 1,
+								player.getZ(), 100, 0, 0, 0, 1);
+					}
 				}
-			}.addShiftForm(DOGABAKI.get()).IsBeltGlowing().isGlowing().addToList(NEED_ITEM_DOGABAKI).addToList(KIVA_TAB_ITEM));
+				public void SetTransformationUnlimitedModels(List<RenderLayerInfo> layerInfo, ItemStack itemStack, LivingEntity rider, EquipmentSlot slot, double henshin_tick) {
+					if (slot == EquipmentSlot.HEAD && !RiderDriverItem.isTransformingFromBlank(itemStack,rider) && henshin_tick < 23 && RiderDriverItem.wasSlotChanged(itemStack, 1)) {
+						layerInfo.add(new HenshinLineRenderLayerInfo("kiva_chains", "kiva_basshaa"));
+					}
+				}
+			}.setFormDelay(3).addShiftForm(DOGABAKI.get()).IsBeltGlowing().isGlowing().addToList(NEED_ITEM_DOGABAKI).addToList(KIVA_TAB_ITEM));
 
 	public static final DeferredItem<Item> DOGGA_FUESTLE = ITEMS.register("doggafuestle",
 			() -> new RiderFormChangeItem(new Item.Properties(),"_dogga","kiva","kivat_belt_d",
 					new MobEffectInstance(MobEffects.DAMAGE_BOOST, 40, 1,true,false),
 					new MobEffectInstance(MobEffects.DAMAGE_RESISTANCE, 40, 1,true,false),
 					new MobEffectInstance(MobEffects.MOVEMENT_SLOWDOWN, 40, 0,true,false)){
-				public void transformationEffect(ItemStack itemstack, LivingEntity player) {
-					super.transformationEffect(itemstack, player);
-					((ServerLevel) player.level()).sendParticles(ModParticles.CHAIN_PARTICLES.get(),
-							player.getX(), player.getY()+1,
-							player.getZ(), 100, 0, 0, 0, 1);
-					((ServerLevel) player.level()).sendParticles(ModParticles.PURPLE_SPARK_PARTICLES.get(),
-							player.getX(), player.getY()+1,
-							player.getZ(), 100, 0, 0, 0, 1);
+				public void transformationEffect(ItemStack itemstack, LivingEntity player, Double tick) {
+					super.transformationEffect(itemstack, player, tick);
+					if (tick == 30d&!RiderDriverItem.isTransformingFromBlank(itemstack,player)) {
+						AnimationUtil.playPose(player, "gaim.henshin_standard_or_switch");
+					}
+					if (tick == 3d) {
+						((ServerLevel) player.level()).sendParticles(ModParticles.CHAIN_PARTICLES.get(),
+								player.getX(), player.getY() + 1,
+								player.getZ(), 100, 0, 0, 0, 1);
+						((ServerLevel) player.level()).sendParticles(ModParticles.PURPLE_SPARK_PARTICLES.get(),
+								player.getX(), player.getY() + 1,
+								player.getZ(), 100, 0, 0, 0, 1);
+					}
 				}
-			}.addShiftForm(DOGABAKI.get()).IsBeltGlowing().isGlowing().addToList(NEED_ITEM_DOGABAKI).addToList(KIVA_TAB_ITEM));
+				public void SetTransformationUnlimitedModels(List<RenderLayerInfo> layerInfo, ItemStack itemStack, LivingEntity rider, EquipmentSlot slot, double henshin_tick) {
+					if (slot == EquipmentSlot.HEAD && !RiderDriverItem.isTransformingFromBlank(itemStack,rider) && henshin_tick < 23 && RiderDriverItem.wasSlotChanged(itemStack, 1)) {
+						layerInfo.add(new HenshinLineRenderLayerInfo("kiva_chains", "kiva_dogga"));
+					}
+				}
+			}.setFormDelay(3).addShiftForm(DOGABAKI.get()).IsBeltGlowing().isGlowing().addToList(NEED_ITEM_DOGABAKI).addToList(KIVA_TAB_ITEM));
 
 	public static final DeferredItem<Item> DOGABAKI_EMPEROR = ITEMS.register("dogabaki_emperor",
 			() -> new RiderFormChangeItem(new Item.Properties(),"_dogabaki_emperor","kiva","kivat_belt_e",
@@ -439,7 +486,7 @@ public class KivaRiderItems {
 			() -> new RiderArmorItem(ArmorMaterials.DIAMOND, ArmorItem.Type.LEGGINGS, new Item.Properties()).addToList(KIVA_TAB_ITEM).changeRepairItem(FUESTLE.get()));
 
 	public static final DeferredItem<Item> KIVAT_BELT = ITEMS.register("kivadriver",
-			() -> new RiderDriverItem(ArmorMaterials.DIAMOND,"kiva", WAKE_UP_FUESTLE,KIVAHELMET, KIVACHESTPLATE, KIVALEGGINGS, new Item.Properties().component(DataComponents.CONTAINER, ItemContainerContents.EMPTY)){
+			() -> new KivatBeltItem(ArmorMaterials.DIAMOND,"kiva", WAKE_UP_FUESTLE,KIVAHELMET, KIVACHESTPLATE, KIVALEGGINGS, new Item.Properties().component(DataComponents.CONTAINER, ItemContainerContents.EMPTY)){
 				@Override
 				public void openInventory(ServerPlayer player, InteractionHand hand, ItemStack itemstack) {
 					player.openMenu(new MenuProvider() {
@@ -573,7 +620,7 @@ public class KivaRiderItems {
 					super.inventoryTick(stack,level,entity,slotId,isSelected);
 					if (entity instanceof Player player) {
 						ResourceKey<Level> MOON = ResourceKey.create(Registries.DIMENSION, ResourceLocation.parse("kamenridercraft:moon"));
-						if (RiderDriverItem.getFormItem(stack, 1)== WAKE_UP_FUESTLE_ARC.get()&level.dimension() == MOON) {
+						if (getFormItem(stack, 1)== WAKE_UP_FUESTLE_ARC.get()&level.dimension() == MOON) {
 							RiderFormChangeItem alternativeItem_form_change = (RiderFormChangeItem) WAKE_UP_FUESTLE_ARC_LEGEND.get();
 							alternativeItem_form_change.use(level, player, InteractionHand.MAIN_HAND);
 						}
