@@ -653,7 +653,7 @@ public class BuildRiderItems {
 							player.getX(), player.getY()+1,
 							player.getZ(), 50, 0, 0, 0, 1);
 				}
-			}.bestMatch(KUJIRA_FULL_BOTTLE.get()).changeModel("default_rider_plusbelt_and_wings.geo.json").changeSlot(2).addToList(BUILD_TAB_ITEM).addToList(FullbottlePurifier.FULLBOTTLE_PURIFIER));
+			}.bestMatch(KUJIRA_FULL_BOTTLE.get()).changeSlot(2).addToList(BUILD_TAB_ITEM).addToList(FullbottlePurifier.FULLBOTTLE_PURIFIER));
 
 	public static final DeferredItem<Item> SHIKA_FULL_BOTTLE = ITEMS.register("shika_full_bottle",
 			() -> new FullBottleItem(new Item.Properties(),"_shika","build","build_driver_belt",
