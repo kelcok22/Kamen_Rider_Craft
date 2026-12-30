@@ -1576,7 +1576,7 @@ public class BuildRiderItems {
                             player.getX(), player.getY() + 1,
                             player.getZ(), 50, 0, 0, 0, 1);
                 }
-            }.isGlowing().addShiftForm(EVOL_TRIGGER_KAIJIN.get()).addToList(BUILD_TAB_ITEM));
+            }.isGlowing().hasCape().addShiftForm(EVOL_TRIGGER_KAIJIN.get()).addToList(BUILD_TAB_ITEM));
 
     public static final DeferredItem<Item> EVOL_X_FULL_BOTTLE = ITEMS.register("evol_x_full_bottle",
             () -> new RiderFormChangeItem(new Item.Properties().rarity(Rarity.RARE), "_x", "evol", "evol_driver_belt_evol_x",
