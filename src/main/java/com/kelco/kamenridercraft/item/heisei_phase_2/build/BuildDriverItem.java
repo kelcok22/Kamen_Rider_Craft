@@ -97,7 +97,7 @@ public class BuildDriverItem extends RiderDriverItem {
             String texture = "belts/parts/build_driver_belt" + getFormItem(itemStack, 1).getFormName(false);
             layerInfo.add(new RenderLayerInfo(texture,null));
             String texture2 = "belts/parts/build_driver_belt" + getFormItem(itemStack, 2).getFormName(false);
-           layerInfo.add(new RenderLayerInfo(texture2,null));
+            layerInfo.add(new RenderLayerInfo(texture2,null));
         }
             if (slot == EquipmentSlot.HEAD) {
                 double henshin =getHenshinTick(itemStack,rider);
