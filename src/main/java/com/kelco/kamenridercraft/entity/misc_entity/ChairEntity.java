@@ -13,17 +13,14 @@ public class ChairEntity extends Entity {
 
     @Override
     protected void defineSynchedData(SynchedEntityData.Builder builder) {
-
     }
 
     @Override
     protected void readAdditionalSaveData(CompoundTag compoundTag) {
-
     }
 
     @Override
     protected void addAdditionalSaveData(CompoundTag compoundTag) {
-
     }
 
     @Override

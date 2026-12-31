@@ -5,6 +5,7 @@ import com.kelco.kamenridercraft.block.RiderBlocks;
 import com.kelco.kamenridercraft.block.machine.FullbottlePurifier;
 import com.kelco.kamenridercraft.block.machine.PandoraBox;
 import com.kelco.kamenridercraft.client.renderer.armor.render_layer.render_layer_info.RenderLayerInfo;
+import com.kelco.kamenridercraft.client.renderer.armor.render_layer.render_layer_info.custom.BuildRenderLayerInfo;
 import com.kelco.kamenridercraft.effects.EffectCore;
 import com.kelco.kamenridercraft.entity.mobs.MobsCore;
 import com.kelco.kamenridercraft.item.base_items.*;
@@ -70,6 +71,18 @@ public class BuildRiderItems {
 
     public static final DeferredItem<Item> FULL_BOTTLE = ITEMS.register("full_bottle",
             () -> new RiderFormChangeItem(new Item.Properties(), "", "", "build_driver_belt") {
+                public void SetTransformationUnlimitedModels(List<RenderLayerInfo> layerInfo, ItemStack itemStack, LivingEntity rider, EquipmentSlot slot, double henshin_tick) {
+                    if (slot == EquipmentSlot.HEAD && RiderDriverItem.isTransforming(rider) && henshin_tick > 40) {
+                        layerInfo.add(new BuildRenderLayerInfo("transforming/build_math", "build_math"));
+                    }
+                    if (slot == EquipmentSlot.HEAD && RiderDriverItem.isTransforming(rider) && henshin_tick < 35) {
+                        layerInfo.add(new BuildRenderLayerInfo("belts/parts/build_driver_belt"
+                                + RiderDriverItem.getFormItem(itemStack, 1).getFormName(false), "build_lines_biotic"));
+                        layerInfo.add(new BuildRenderLayerInfo("belts/parts/build_driver_belt"
+                                + RiderDriverItem.getFormItem(itemStack, 2).getFormName(false), "build_lines_abiotic"));
+                    }
+                }
+
                 public void transformationEffect(ItemStack itemstack, LivingEntity player, Double tick) {
                     if (tick == 60d) {
                         stopPosing(player);
@@ -79,12 +92,18 @@ public class BuildRiderItems {
                         AnimationUtil.playPose(player, "build.henshin_legs");
                         PacketDistributor.sendToAllPlayers(new AnimPayload("build.henshin", "attack", true, player.getStringUUID()));
                     }
-                    super.transformationEffect(itemstack, player, tick);
                     if (tick == 30D && !RiderDriverItem.isTransformingFromBlank(itemstack, player)) {
                         AnimationUtil.playPose(player, "build.henshin_legs");
                         PacketDistributor.sendToAllPlayers(new AnimPayload("build.henshin", "attack", true, player.getStringUUID()));
                         player.level().playSound(null, player.getX(), player.getY(), player.getZ(), SoundEvents.STONE_STEP, SoundSource.PLAYERS, 1.0F, 8F);
                     }
+                    if (tick == 1D) {
+                        AnimationUtil.playPose(player, "build.pose");
+                        ((ServerLevel) player.level()).sendParticles(ParticleTypes.WHITE_SMOKE,
+                                player.getX(), player.getY() + 1,
+                                player.getZ(), 500, 0, 0, 0, 0.05);
+                    }
+                    super.transformationEffect(itemstack, player, tick);
                 }
             }.setFormDelay(1).addToList(BUILD_TAB_ITEM));
 
@@ -718,6 +737,7 @@ public class BuildRiderItems {
                                 player.getZ(), 50, 0, 0, 0, 1);
                     }
                 }
+
                 public void SetUnlimitedModels(List<RenderLayerInfo> layerInfo, ItemStack itemStack, LivingEntity rider, EquipmentSlot slot) {
                     if (slot == EquipmentSlot.HEAD && !RiderDriverItem.isTransformingFromBlank(itemStack, rider) || slot == EquipmentSlot.HEAD && RiderDriverItem.isTransformingFromBlank(itemStack, rider) && rider.getAttribute(KRCAttributes.IS_TRANSFORMING).getBaseValue() < 10) {
                         layerInfo.add(new RenderLayerInfo("part/build_ufo", "build_ufo", "build_ufo"));
