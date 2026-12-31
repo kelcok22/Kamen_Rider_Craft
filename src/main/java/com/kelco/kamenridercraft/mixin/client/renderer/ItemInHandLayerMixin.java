@@ -58,6 +58,8 @@ public class ItemInHandLayerMixin {
                             tango = new ItemStack(BuildDriverItem.getFormItem(livingEntity.getItemBySlot(EquipmentSlot.FEET), 2));
                         } else if (arm == HumanoidArm.LEFT && livingEntity.getAttribute(KRCAttributes.IS_TRANSFORMING).getValue() > 47) {
                             tango = new ItemStack(BuildDriverItem.getFormItem(livingEntity.getItemBySlot(EquipmentSlot.FEET), 1 ));
+                        } else {
+                            tango = new ItemStack(Items.AIR);
                         }
                 } else if (RiderDriverItem.isTransformingFromBlank(livingEntity.getItemBySlot(EquipmentSlot.FEET), livingEntity) && riderDriverItem.riderName.equals("ryuki") && livingEntity.getAttribute(KRCAttributes.IS_TRANSFORMING).getValue() > 5) {
                     if (arm == HumanoidArm.LEFT) {
