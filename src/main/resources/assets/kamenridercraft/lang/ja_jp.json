@@ -3560,7 +3560,7 @@
 "kamenridercraft:rider_ticket_new_den_o.form": "フォーム: プラットフォーム",
 "kamenridercraft:rider_ticket_dan_o_plat.form": "フォーム: プラットフォーム",
 "kamenridercraft:rider_ticket_sword.form": "フォーム: ソードフォーム",
-"kamenridercraft:rider_ticket_pretty_den_o.form": "フォーム: プリティソードフォーム",
+"kamenridercraft:rider_ticket_pretty_den_o.form": "フォーム: ソードフォーム",
 "kamenridercraft:rider_ticket_dan_o.form": "フォーム: ソードフォーム",
 "kamenridercraft:rider_ticket_rod.form": "フォーム: ロッドフォーム",
 "kamenridercraft:rider_ticket_ax.form": "フォーム: アックスフォーム",
@@ -4219,7 +4219,7 @@
 
 "kamenridercraft:skull_memory.form": "フォーム: スカル",
 "kamenridercraft:skull_memory_crystal.form": "フォーム: スカルクリスタル",
-"kamenridercraft:eternal_memory.form": "フォーム: エターナルレッドフレア",
+"kamenridercraft:eternal_memory.form": "フォーム: レッドフレア",
 
 "kamenridercraft:accel_memory.form": "フォーム: アクセル",
 "kamenridercraft:accel_memory_bike.form": "フォーム: アクセル バイクフォーム",
@@ -4228,7 +4228,7 @@
 
 "kamenridercraft:cyclone_t2_memory.form": "フォーム: サイクロン",
 "kamenridercraft:joker_t2_memory.form": "フォーム: ジョーカー",
-"kamenridercraft:eternal_t2_memory.form": "フォーム: エターナルブルーフレア",
+"kamenridercraft:eternal_t2_memory.form": "フォーム: ブルーフレア",
 "kamenridercraft:zone_t2_memory.form": "フォーム: 強化武装",
 
 
@@ -5822,7 +5822,7 @@
 "kamenridercraft:knife_gamma_eyecon.form": "魂: ナイフ",
 "kamenridercraft:onpu_gamma_eyecon.form": "魂: 音符",
 
-"kamenridercraft:boost_damashii.form": "魂: 闘魂ブースト",
+"kamenridercraft:boost_damashii.form": "魂: ブースト",
 "kamenridercraft:mugen_damashii.form": "魂: ムゲン",
 "kamenridercraft:deep_specter_damashii.form": "魂: ディープスペクター",
 "kamenridercraft:deep_specter_damashii_gekikou.form": "魂: ディープスペクター（ゲキコウモード）",
@@ -6330,7 +6330,7 @@
 "item.kamenridercraft.sai_full_bottle": "サイフルボトル",
 "item.kamenridercraft.scorpion_full_bottle": "スコーピオンフルボトル",
 
-"item.kamenridercraft.rabbittank_sparkling_full_bottle": "ラビットタンクスパークリングフルボトル",
+"item.kamenridercraft.rabbittank_sparkling_full_bottle": "ラビットタンクスパークリング",
 "item.kamenridercraft.hazard_trigger": "ハザードトリガー",
 "item.kamenridercraft.fullfull_bottle_rabbit": "フルフルラビットタンクボトル（ラビット）",
 "item.kamenridercraft.fullfull_bottle_tank": "フルフルラビットタンクボトル（タンク）",
@@ -6929,11 +6929,15 @@
 "kamenridercraft:kuuga_ultimate_another.form": "フォーム: アルティメット",
 
 "item.kamenridercraft.shuriken_starter": "メンキョカイデンプレート（シノビ）",
+"item.kamenridercraft.tenka_musou_plate": "テンカムソウプレート",
 "item.kamenridercraft.shuriken_starter_hattari": "メンキョカイデンプレート（ハッタリ）",
 "item.kamenridercraft.shuriken_starter_yaminin": "メンキョカイデンプレート（闇忍）",
 "item.kamenridercraft.quiz_topper": "クイズトッパー",
 "item.kamenridercraft.spannerder_screwder": "スパナーダー＆スクリューダー",
 "item.kamenridercraft.ginga_scope": "ギンガスコープ",
+
+"kamenridercraft:shuriken_starter.form": "フォーム: 基本フォーム",
+"kamenridercraft:tenka_musou_plate.form": "フォーム: 聖シノビ",
 
 "item.kamenridercraft.ohma_advent_calendar": "『逢魔降臨暦』",
 
