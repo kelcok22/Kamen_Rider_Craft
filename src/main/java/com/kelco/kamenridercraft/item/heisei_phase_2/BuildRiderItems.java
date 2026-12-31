@@ -14,6 +14,7 @@ import com.kelco.kamenridercraft.item.reboots.AmazonsRiderItems;
 import com.kelco.kamenridercraft.network.payload.AnimPayload;
 import com.kelco.kamenridercraft.particle.ModParticles;
 import com.kelco.kamenridercraft.util.AnimationUtil;
+import com.kelco.kamenridercraft.world.attribute.KRCAttributes;
 import com.kelco.kamenridercraft.world.inventory.FullBottleHolderGuiMenu;
 import io.netty.buffer.Unpooled;
 import net.minecraft.core.component.DataComponents;
@@ -715,6 +716,11 @@ public class BuildRiderItems {
                         ((ServerLevel) player.level()).sendParticles(ModParticles.PINK_SPARK_PARTICLES.get(),
                                 player.getX(), player.getY() + 1,
                                 player.getZ(), 50, 0, 0, 0, 1);
+                    }
+                }
+                public void SetUnlimitedModels(List<RenderLayerInfo> layerInfo, ItemStack itemStack, LivingEntity rider, EquipmentSlot slot) {
+                    if (slot == EquipmentSlot.HEAD && !RiderDriverItem.isTransformingFromBlank(itemStack, rider) || slot == EquipmentSlot.HEAD && RiderDriverItem.isTransformingFromBlank(itemStack, rider) && rider.getAttribute(KRCAttributes.IS_TRANSFORMING).getBaseValue() < 10) {
+                        layerInfo.add(new RenderLayerInfo("part/build_ufo", "build_ufo", "build_ufo"));
                     }
                 }
             }.bestMatch(TORA_FULL_BOTTLE.get()).setFormDelay(1).changeSlot(2).addToList(BUILD_TAB_ITEM).addToList(FullbottlePurifier.FULLBOTTLE_PURIFIER));
