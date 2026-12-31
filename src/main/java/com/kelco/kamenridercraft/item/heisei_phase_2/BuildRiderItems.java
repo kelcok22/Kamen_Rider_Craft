@@ -98,7 +98,6 @@ public class BuildRiderItems {
                         player.level().playSound(null, player.getX(), player.getY(), player.getZ(), SoundEvents.STONE_STEP, SoundSource.PLAYERS, 1.0F, 8F);
                     }
                     if (tick == 1D) {
-                        AnimationUtil.playPose(player, "build.pose");
                         ((ServerLevel) player.level()).sendParticles(ParticleTypes.WHITE_SMOKE,
                                 player.getX(), player.getY() + 1,
                                 player.getZ(), 500, 0, 0, 0, 0.05);
