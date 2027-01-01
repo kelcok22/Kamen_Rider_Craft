@@ -1391,7 +1391,7 @@ public class BuildRiderItems {
                             player.getX(), player.getY() + 1,
                             player.getZ(), 50, 0, 0, 0, 1);
                 }
-            }.isGlowing().addToList(BUILD_TAB_ITEM));
+            }.isGlowing().changeModel("cross_z.geo.json").addToList(BUILD_TAB_ITEM));
 
     public static final DeferredItem<Item> MUSCLE_GALAXY_FULL_BOTTLE = ITEMS.register("muscle_galaxy_full_bottle",
             () -> new RiderFormChangeItem(new Item.Properties().rarity(Rarity.RARE), "_evol", "cross_z", "build_driver_belt_evol",
