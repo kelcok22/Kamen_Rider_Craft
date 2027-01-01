@@ -69,7 +69,13 @@
 				"id": "kamenridercraft:morifude_g_pen_progrisekey"
 			},
 			"weight": 15
-
+		},
+		{
+			"result": {
+				"count": 1,
+				"id": "kamenridercraft:okureru_progrisekey"
+			},
+			"weight": 15
 		}
 	]
 }
