@@ -17,42 +17,47 @@ import software.bernie.geckolib.util.Color;
 import java.util.Objects;
 
 public class RenderLayerInfo {
-    private final String model;
-    private final RenderType renderType;
-    private final String GlowTexture;
+    private final String MODEL;
+    private final RenderType RENDERTYPE;
+    private final String GLOW_TEXTURE;
 
     public RenderLayerInfo(String texture, String model) {
-        if (!texture.contains("blank"))
-            renderType = RenderType.entityTranslucent(ResourceLocation
+        if (!texture.contains("blank")) {
+            RENDERTYPE = RenderType.entityTranslucent(ResourceLocation
                     .fromNamespaceAndPath(KamenRiderCraftCore.MOD_ID, "textures/armor/" + texture + ".png"));
-        else renderType = null;
-        this.model = model;
-        GlowTexture = null;
+        } else {
+            RENDERTYPE = null;
+        }
+        this.MODEL = model;
+        GLOW_TEXTURE = null;
     }
 
     public RenderLayerInfo(String texture, String model, String glowTexture) {
-        if (!texture.contains("blank"))
-            renderType = RenderType.entityTranslucent(ResourceLocation
+        if (!texture.contains("blank")) {
+            RENDERTYPE = RenderType.entityTranslucent(ResourceLocation
                     .fromNamespaceAndPath(KamenRiderCraftCore.MOD_ID, "textures/armor/" + texture + ".png"));
-        else renderType = null;
-        this.model = model;
-        GlowTexture = glowTexture;
+        } else {
+            RENDERTYPE = null;
+        }
+        this.MODEL = model;
+        GLOW_TEXTURE = glowTexture;
     }
 
     public RenderLayerInfo(RenderType texture, String model) {
-        renderType = texture;
-        this.model = model;
-        GlowTexture = null;
+        RENDERTYPE = texture;
+        this.MODEL = model;
+        GLOW_TEXTURE = null;
     }
 
-    public void ApplyRenderLayer(BakedGeoModel model, ItemStack stack, LivingEntity entity, float partialTick, MultiBufferSource pBufferSource, PoseStack poseStack, int packedLight) {
+    public void ApplyRenderLayer(BakedGeoModel model, ItemStack stack, LivingEntity entity, float partialTick,
+                                 MultiBufferSource pBufferSource, PoseStack poseStack, int packedLight) {
         GeoBone wizard_circle5 = model.getBone("wizard_circle5").orElse(null);
-        double GetTransforming = Objects.requireNonNull(entity.getAttribute(KRCAttributes.IS_TRANSFORMING)).getBaseValue();
+        double is_transforming = Objects.requireNonNull(entity.getAttribute(KRCAttributes.IS_TRANSFORMING)).getBaseValue();
 
-        float Transforming = (float) Mth.lerp(1, GetTransforming, (GetTransforming - 1) - partialTick);
+        float transforming = (float) Mth.lerp(1, is_transforming, (is_transforming - 1) - partialTick);
 
         if (getModel(partialTick, entity).toLowerCase().contains("orichalcum")) {
-            Transforming = (float) Mth.lerp(1, GetTransforming + 15, ((GetTransforming + 15) - 1) - partialTick);
+            transforming = (float) Mth.lerp(1, is_transforming + 15, ((is_transforming + 15) - 1) - partialTick);
         }
 
         if (wizard_circle5 != null) {
@@ -61,7 +66,7 @@ public class RenderLayerInfo {
                 wizard_circle5.setScaleY(1.1f);
                 wizard_circle5.setScaleZ(1.1f);
                 wizard_circle5.setPosX(2.5f);
-                wizard_circle5.setPosZ(30 - Transforming);
+                wizard_circle5.setPosZ(30 - transforming);
                 wizard_circle5.setHidden(false);
             } else {
                 wizard_circle5.setHidden(true);
@@ -71,21 +76,19 @@ public class RenderLayerInfo {
     }
 
     public RenderType getRenderType(float partialTick, LivingEntity RIDER) {
-
-        return renderType;
+        return RENDERTYPE;
     }
 
     public String getGlowTexture() {
-        return GlowTexture;
+        return GLOW_TEXTURE;
     }
 
     public String getModel(float partialTick, LivingEntity RIDER) {
-
-        return model != null ? model+".geo.json" : null;
+        return MODEL != null ? MODEL + ".geo.json" : null;
     }
 
     public boolean isGlowing() {
-        return GlowTexture != null;
+        return GLOW_TEXTURE != null;
     }
 
     public float getX() {
@@ -104,7 +107,9 @@ public class RenderLayerInfo {
         return 1f;
     }
 
-    public float getScaleY() {return 1f;}
+    public float getScaleY() {
+        return 1f;
+    }
 
     public float getScaleZ() {
         return 1f;
@@ -113,5 +118,4 @@ public class RenderLayerInfo {
     public int getColor(float partialTick, LivingEntity RIDER) {
         return Color.WHITE.getColor();
     }
-
 }

@@ -28,7 +28,6 @@ import static software.bernie.geckolib.cache.texture.GeoAbstractTexture.appendTo
 
 
 public class RiderArmorRenderer extends GeoArmorRenderer<RiderArmorItem> {
-
     protected GeoBone cape = null;
 
     public RiderArmorRenderer(EquipmentSlot equipmentSlot) {
@@ -40,11 +39,14 @@ public class RiderArmorRenderer extends GeoArmorRenderer<RiderArmorItem> {
                     if (getRenderer() instanceof RiderArmorRenderer renderer2) {
                         LivingEntity RIDER = renderer2.GetEntity();
                         if (RIDER != null && RIDER.getItemBySlot(EquipmentSlot.FEET).getItem() instanceof RiderDriverItem belt) {
-                            if (renderer.getTextureLocation(animatable).getPath().equals((ResourceLocation.fromNamespaceAndPath(KamenRiderCraftCore.MOD_ID, "textures/armor/blank.png")).getPath())) {
+                            if (renderer.getTextureLocation(animatable).getPath()
+                                    .equals((ResourceLocation.fromNamespaceAndPath(KamenRiderCraftCore.MOD_ID,
+                                            "textures/armor/blank.png")).getPath())) {
                                 return null;
                             }
                             ResourceLocation path = appendToPath(model.getTextureResource(animatable, renderer2), "_glowmask");
-                            return belt.getGlowForSlot(RIDER.getItemBySlot(EquipmentSlot.FEET), renderer2.getCurrentSlot(), RIDER) ? RenderType.breezeEyes(path) : null;
+                            return belt.getGlowForSlot(RIDER.getItemBySlot(EquipmentSlot.FEET),
+                                    renderer2.getCurrentSlot(), RIDER) ? RenderType.breezeEyes(path) : null;
                         }
                     }
                     return null;
@@ -59,7 +61,8 @@ public class RiderArmorRenderer extends GeoArmorRenderer<RiderArmorItem> {
         addRenderLayer(new AutoGlowingGeoLayer<>(this) {
             @Nullable
             protected RenderType getRenderType(RiderArmorItem animatable, @Nullable MultiBufferSource bufferSource) {
-                if (getCurrentEntity() instanceof LivingEntity rider && rider.invulnerableTime > 0 && rider.getAttribute(KRCAttributes.MUTEKI).getValue() > 0) {
+                if (getCurrentEntity() instanceof LivingEntity rider && rider.invulnerableTime > 0
+                        && rider.getAttribute(KRCAttributes.MUTEKI).getValue() > 0) {
                     return mutekiGlint();
                 }
                 return null;
@@ -86,7 +89,8 @@ public class RiderArmorRenderer extends GeoArmorRenderer<RiderArmorItem> {
     }
 
     @Override
-    public RenderType getRenderType(RiderArmorItem animatable, ResourceLocation texture, @Nullable MultiBufferSource bufferSource, float partialTick) {
+    public RenderType getRenderType(RiderArmorItem animatable, ResourceLocation texture,
+                                    @Nullable MultiBufferSource bufferSource, float partialTick) {
         return RenderType.entityTranslucent(texture);
     }
 
@@ -109,16 +113,18 @@ public class RiderArmorRenderer extends GeoArmorRenderer<RiderArmorItem> {
                 leftArm.setScaleX(baseModel.leftArm.xScale);
                 leftArm.setScaleY(baseModel.leftArm.yScale);
                 leftArm.setScaleZ(baseModel.leftArm.zScale);
-            }   if (rightArm != null){
+            }
+            if (rightArm != null) {
                 rightArm.setScaleX(baseModel.rightArm.xScale);
                 rightArm.setScaleY(baseModel.rightArm.yScale);
                 rightArm.setScaleZ(baseModel.rightArm.zScale);
-            } if (leftLeg != null){
+            }
+            if (leftLeg != null) {
                 leftLeg.setScaleX(baseModel.leftLeg.xScale);
                 leftLeg.setScaleY(baseModel.leftLeg.yScale);
                 leftLeg.setScaleZ(baseModel.leftLeg.zScale);
             }
-            if (rightLeg != null){
+            if (rightLeg != null) {
                 rightLeg.setScaleX(baseModel.rightLeg.xScale);
                 rightLeg.setScaleY(baseModel.rightLeg.yScale);
                 rightLeg.setScaleZ(baseModel.rightLeg.zScale);
@@ -133,7 +139,8 @@ public class RiderArmorRenderer extends GeoArmorRenderer<RiderArmorItem> {
     protected void applyBoneVisibilityBySlot(EquipmentSlot currentSlot) {
         setAllVisible(false);
         if (GetEntity() != null) {
-            if (!GetEntity().isInvisible() && !(GetEntity().getVehicle() != null && GetEntity().getVehicle() instanceof RidoronEntity) || GetEntity() instanceof ArmorStand) {
+            if (!GetEntity().isInvisible() && !(GetEntity().getVehicle() != null
+                    && GetEntity().getVehicle() instanceof RidoronEntity) || GetEntity() instanceof ArmorStand) {
                 if (currentSlot == EquipmentSlot.FEET) {
                     setAllVisible(true);
                 } else if (GetEntity().getItemBySlot(EquipmentSlot.FEET).getItem() instanceof RiderDriverItem BELT) {

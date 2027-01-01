@@ -1,9 +1,8 @@
 package com.kelco.kamenridercraft.item.heisei_phase_2;
 
 import com.kelco.kamenridercraft.KamenRiderCraftCore;
-import com.kelco.kamenridercraft.block.machine.CellMedalProgramer;
 import com.kelco.kamenridercraft.client.renderer.armor.render_layer.render_layer_info.RenderLayerInfo;
-import com.kelco.kamenridercraft.client.renderer.armor.render_layer.render_layer_info.custom.*;
+import com.kelco.kamenridercraft.client.renderer.armor.render_layer.render_layer_info.custom.heisei_phase_2.ooo.*;
 import com.kelco.kamenridercraft.effects.EffectCore;
 import com.kelco.kamenridercraft.entity.mobs.MobsCore;
 import com.kelco.kamenridercraft.entity.vehicles.RidevendorVendingModeEntity;
@@ -128,13 +127,13 @@ public class OOORiderItems {
                     if ((tick != 0 && itemstack.getItem() != OOODRIVER.asItem())) {
                         player.level().playSound(null, player.getX(), player.getY(), player.getZ(), SoundEvents.CHAIN_BREAK,
                                 SoundSource.PLAYERS, 0.4F, (1F + (player.getRandom().nextFloat() / 4)
-                                        * player.getRandom().nextInt(1) > 1 ? 1:-1));
+                                        * player.getRandom().nextInt(1) > 1 ? 1 : -1));
                         player.level().playSound(null, player.getX(), player.getY(), player.getZ(),
                                 SoundEvents.CHAIN_HIT, SoundSource.PLAYERS, 0.4F, (1F + (player.getRandom().nextFloat() / 4)
-                                        * player.getRandom().nextInt(1) > 1 ? 1:-1));
+                                        * player.getRandom().nextInt(1) > 1 ? 1 : -1));
                         player.level().playSound(null, player.getX(), player.getY(), player.getZ(),
                                 SoundEvents.CHAIN_PLACE, SoundSource.PLAYERS, 0.4F, (1F + (player.getRandom().nextFloat() / 4)
-                                        * player.getRandom().nextInt(1) > 1 ? 1:-1));
+                                        * player.getRandom().nextInt(1) > 1 ? 1 : -1));
                     }
                     if (tick == 1d) {
                         ((ServerLevel) player.level()).sendParticles(ModParticles.RED_SPARK_PARTICLES.get(),
@@ -1584,11 +1583,11 @@ public class OOORiderItems {
                 public String getText(ItemStack itemstack, EquipmentSlot equipmentSlot, LivingEntity rider, String riderName) {
                     double henshin_tick = getHenshinTick(itemstack, rider);
                     if (equipmentSlot == EquipmentSlot.FEET) {
-                        if (isTransforming(rider)&&henshin_tick>15) {
+                        if (isTransforming(rider) && henshin_tick > 15) {
                             return "belts/birth_driver_x_belt_cl";
                         }
                     }
-                     return super.getText(itemstack,  equipmentSlot, rider,riderName);
+                    return super.getText(itemstack, equipmentSlot, rider, riderName);
                 }
 
                 public void SetUnlimitedModels(List<RenderLayerInfo> layerInfo, ItemStack itemStack, LivingEntity rider, EquipmentSlot slot) {
@@ -1620,14 +1619,14 @@ public class OOORiderItems {
                 public String getText(ItemStack itemstack, EquipmentSlot equipmentSlot, LivingEntity rider, String riderName) {
                     double henshin_tick = getHenshinTick(itemstack, rider);
                     if (equipmentSlot == EquipmentSlot.FEET) {
-                        if (isTransforming(rider)&&henshin_tick>15) {
+                        if (isTransforming(rider) && henshin_tick > 15) {
                             return "belts/rebirth_driver_belt_cl";
                         }
                     }
-                    return super.getText(itemstack,  equipmentSlot, rider,riderName);
+                    return super.getText(itemstack, equipmentSlot, rider, riderName);
                 }
 
-        public void SetUnlimitedModels(List<RenderLayerInfo> layerInfo, ItemStack itemStack, LivingEntity rider, EquipmentSlot slot) {
+                public void SetUnlimitedModels(List<RenderLayerInfo> layerInfo, ItemStack itemStack, LivingEntity rider, EquipmentSlot slot) {
                     super.SetUnlimitedModels(layerInfo, itemStack, rider, slot);
                     if (slot == EquipmentSlot.HEAD) {
                         double henshin_tick = getHenshinTick(itemStack, rider);
@@ -1817,7 +1816,7 @@ public class OOORiderItems {
             }.hideBeltFormInfo().addExtraBaseFormItems(KANI_MEDAL, SASORI_MEDAL, ModdedItemCore.BLANK_FORM).overrideBeltText("powered_up_gaia_core_typhoon_belt").changeRepairItem(CELL_MEDAL.get()).addToList(OOO_TAB_ITEM));
 
     public static final DeferredItem<Item> GREEED_BLET_ANKH_LOST = ITEMS.register("greeed_blet_ankh_lost",
-            () -> new RiderDriverItem(ArmorMaterials.DIAMOND, "ankh_lost", TAKA_MEDAL, OOOHELMET, OOOCHESTPLATE, OOOLEGGINGS, new Item.Properties().rarity(Rarity.RARE)){
+            () -> new RiderDriverItem(ArmorMaterials.DIAMOND, "ankh_lost", TAKA_MEDAL, OOOHELMET, OOOCHESTPLATE, OOOLEGGINGS, new Item.Properties().rarity(Rarity.RARE)) {
 
                 public String getText(ItemStack itemStack, EquipmentSlot equipmentSlot, LivingEntity rider, String riderName) {
                     if (equipmentSlot == EquipmentSlot.FEET & isTransforming(rider)) {
@@ -1826,9 +1825,11 @@ public class OOORiderItems {
                         return super.getText(itemStack, equipmentSlot, rider, riderName);
                     }
                 }
+
                 public double getRenderType(ItemStack stack, double num, LivingEntity rider) {
                     return 1;
                 }
+
                 public void SetUnlimitedModels(List<RenderLayerInfo> layerInfo, ItemStack itemStack, LivingEntity rider, EquipmentSlot slot) {
                     super.SetUnlimitedModels(layerInfo, itemStack, rider, slot);
                     if (slot == EquipmentSlot.HEAD) {
@@ -1840,7 +1841,7 @@ public class OOORiderItems {
             }.hideBeltFormInfo().addExtraBaseFormItems(KUJAKU_MEDAL, CONDOR_MEDAL).overrideBeltText("ankh_lost_belt").changeRepairItem(CELL_MEDAL.get()).addToList(OOO_TAB_ITEM));
 
     public static final DeferredItem<Item> GREEED_BLET_ANKH = ITEMS.register("greeed_blet_ankh",
-            () -> new RiderDriverItem(ArmorMaterials.DIAMOND, "ankh_complete", TAKA_ANKH_MEDAL, OOOHELMET, OOOCHESTPLATE, OOOLEGGINGS, new Item.Properties()){
+            () -> new RiderDriverItem(ArmorMaterials.DIAMOND, "ankh_complete", TAKA_ANKH_MEDAL, OOOHELMET, OOOCHESTPLATE, OOOLEGGINGS, new Item.Properties()) {
 
                 public String getText(ItemStack itemStack, EquipmentSlot equipmentSlot, LivingEntity rider, String riderName) {
                     if (equipmentSlot == EquipmentSlot.FEET & isTransforming(rider)) {
@@ -1849,9 +1850,11 @@ public class OOORiderItems {
                         return super.getText(itemStack, equipmentSlot, rider, riderName);
                     }
                 }
+
                 public double getRenderType(ItemStack stack, double num, LivingEntity rider) {
                     return 1;
                 }
+
                 public void SetUnlimitedModels(List<RenderLayerInfo> layerInfo, ItemStack itemStack, LivingEntity rider, EquipmentSlot slot) {
                     super.SetUnlimitedModels(layerInfo, itemStack, rider, slot);
                     if (slot == EquipmentSlot.HEAD) {
@@ -1863,7 +1866,7 @@ public class OOORiderItems {
             }.hideBeltFormInfo().addExtraBaseFormItems(KUJAKU_MEDAL, CONDOR_MEDAL).overrideBeltText("ankh_belt").changeRepairItem(CELL_MEDAL.get()).addToList(OOO_TAB_ITEM));
 
     public static final DeferredItem<Item> GREEED_BLET_UVA = ITEMS.register("greeed_blet_uva",
-            () -> new RiderDriverItem(ArmorMaterials.DIAMOND, "uva_complete", KUWAGATA_MEDAL, OOOHELMET, OOOCHESTPLATE, OOOLEGGINGS, new Item.Properties()){
+            () -> new RiderDriverItem(ArmorMaterials.DIAMOND, "uva_complete", KUWAGATA_MEDAL, OOOHELMET, OOOCHESTPLATE, OOOLEGGINGS, new Item.Properties()) {
 
                 public String getText(ItemStack itemStack, EquipmentSlot equipmentSlot, LivingEntity rider, String riderName) {
                     if (equipmentSlot == EquipmentSlot.FEET & isTransforming(rider)) {
@@ -1872,9 +1875,11 @@ public class OOORiderItems {
                         return super.getText(itemStack, equipmentSlot, rider, riderName);
                     }
                 }
+
                 public double getRenderType(ItemStack stack, double num, LivingEntity rider) {
                     return 1;
                 }
+
                 public void SetUnlimitedModels(List<RenderLayerInfo> layerInfo, ItemStack itemStack, LivingEntity rider, EquipmentSlot slot) {
                     super.SetUnlimitedModels(layerInfo, itemStack, rider, slot);
                     if (slot == EquipmentSlot.HEAD) {
@@ -1883,10 +1888,10 @@ public class OOORiderItems {
                         }
                     }
                 }
-            } .hideBeltFormInfo().addExtraBaseFormItems(KAMAKIRI_MEDAL, BATTA_MEDAL).overrideBeltText("ankh_belt").changeRepairItem(CELL_MEDAL.get()).addToList(OOO_TAB_ITEM));
+            }.hideBeltFormInfo().addExtraBaseFormItems(KAMAKIRI_MEDAL, BATTA_MEDAL).overrideBeltText("ankh_belt").changeRepairItem(CELL_MEDAL.get()).addToList(OOO_TAB_ITEM));
 
     public static final DeferredItem<Item> GREEED_BLET_KAZARI = ITEMS.register("greeed_blet_kazari",
-            () -> new RiderDriverItem(ArmorMaterials.DIAMOND, "kazari_complete", LION_MEDAL, OOOHELMET, OOOCHESTPLATE, OOOLEGGINGS, new Item.Properties()){
+            () -> new RiderDriverItem(ArmorMaterials.DIAMOND, "kazari_complete", LION_MEDAL, OOOHELMET, OOOCHESTPLATE, OOOLEGGINGS, new Item.Properties()) {
 
                 public String getText(ItemStack itemStack, EquipmentSlot equipmentSlot, LivingEntity rider, String riderName) {
                     if (equipmentSlot == EquipmentSlot.FEET & isTransforming(rider)) {
@@ -1895,9 +1900,11 @@ public class OOORiderItems {
                         return super.getText(itemStack, equipmentSlot, rider, riderName);
                     }
                 }
+
                 public double getRenderType(ItemStack stack, double num, LivingEntity rider) {
                     return 1;
                 }
+
                 public void SetUnlimitedModels(List<RenderLayerInfo> layerInfo, ItemStack itemStack, LivingEntity rider, EquipmentSlot slot) {
                     super.SetUnlimitedModels(layerInfo, itemStack, rider, slot);
                     if (slot == EquipmentSlot.HEAD) {
@@ -1909,7 +1916,7 @@ public class OOORiderItems {
             }.hideBeltFormInfo().addExtraBaseFormItems(TORA_MEDAL, CHEETAH_MEDAL).overrideBeltText("ankh_belt").changeRepairItem(CELL_MEDAL.get()).addToList(OOO_TAB_ITEM));
 
     public static final DeferredItem<Item> GREEED_BLET_MEZOOL = ITEMS.register("greeed_blet_mezool",
-            () -> new RiderDriverItem(ArmorMaterials.DIAMOND, "mezool_complete", SHACHI_MEDAL, OOOHELMET, OOOCHESTPLATE, OOOLEGGINGS, new Item.Properties()){
+            () -> new RiderDriverItem(ArmorMaterials.DIAMOND, "mezool_complete", SHACHI_MEDAL, OOOHELMET, OOOCHESTPLATE, OOOLEGGINGS, new Item.Properties()) {
 
                 public String getText(ItemStack itemStack, EquipmentSlot equipmentSlot, LivingEntity rider, String riderName) {
                     if (equipmentSlot == EquipmentSlot.FEET & isTransforming(rider)) {
@@ -1918,9 +1925,11 @@ public class OOORiderItems {
                         return super.getText(itemStack, equipmentSlot, rider, riderName);
                     }
                 }
+
                 public double getRenderType(ItemStack stack, double num, LivingEntity rider) {
                     return 1;
                 }
+
                 public void SetUnlimitedModels(List<RenderLayerInfo> layerInfo, ItemStack itemStack, LivingEntity rider, EquipmentSlot slot) {
                     super.SetUnlimitedModels(layerInfo, itemStack, rider, slot);
                     if (slot == EquipmentSlot.HEAD) {
@@ -1932,7 +1941,7 @@ public class OOORiderItems {
             }.hideBeltFormInfo().addExtraBaseFormItems(UNAGI_MEDAL, TAKO_MEDAL).overrideBeltText("ankh_belt").changeRepairItem(CELL_MEDAL.get()).addToList(OOO_TAB_ITEM));
 
     public static final DeferredItem<Item> GREEED_BLET_GAMEL = ITEMS.register("greeed_blet_gamel",
-            () -> new RiderDriverItem(ArmorMaterials.DIAMOND, "gamel_complete", SAI_MEDAL, OOOHELMET, OOOCHESTPLATE, OOOLEGGINGS, new Item.Properties()){
+            () -> new RiderDriverItem(ArmorMaterials.DIAMOND, "gamel_complete", SAI_MEDAL, OOOHELMET, OOOCHESTPLATE, OOOLEGGINGS, new Item.Properties()) {
 
                 public String getText(ItemStack itemStack, EquipmentSlot equipmentSlot, LivingEntity rider, String riderName) {
                     if (equipmentSlot == EquipmentSlot.FEET & isTransforming(rider)) {
@@ -1941,9 +1950,11 @@ public class OOORiderItems {
                         return super.getText(itemStack, equipmentSlot, rider, riderName);
                     }
                 }
+
                 public double getRenderType(ItemStack stack, double num, LivingEntity rider) {
                     return 1;
                 }
+
                 public void SetUnlimitedModels(List<RenderLayerInfo> layerInfo, ItemStack itemStack, LivingEntity rider, EquipmentSlot slot) {
                     super.SetUnlimitedModels(layerInfo, itemStack, rider, slot);
                     if (slot == EquipmentSlot.HEAD) {
@@ -1955,7 +1966,7 @@ public class OOORiderItems {
             }.hideBeltFormInfo().addExtraBaseFormItems(GORILLA_MEDAL, ZOU_MEDAL).overrideBeltText("ankh_belt").changeRepairItem(CELL_MEDAL.get()).addToList(OOO_TAB_ITEM));
 
     public static final DeferredItem<Item> GREEED_BLET_MUCHIRI = ITEMS.register("greeed_blet_muchiri",
-            () -> new RiderDriverItem(ArmorMaterials.DIAMOND, "muchiri_complete", MUKADE_MEDAL, OOOHELMET, OOOCHESTPLATE, OOOLEGGINGS, new Item.Properties()){
+            () -> new RiderDriverItem(ArmorMaterials.DIAMOND, "muchiri_complete", MUKADE_MEDAL, OOOHELMET, OOOCHESTPLATE, OOOLEGGINGS, new Item.Properties()) {
 
                 public String getText(ItemStack itemStack, EquipmentSlot equipmentSlot, LivingEntity rider, String riderName) {
                     if (equipmentSlot == EquipmentSlot.FEET & isTransforming(rider)) {
@@ -1964,9 +1975,11 @@ public class OOORiderItems {
                         return super.getText(itemStack, equipmentSlot, rider, riderName);
                     }
                 }
+
                 public double getRenderType(ItemStack stack, double num, LivingEntity rider) {
                     return 1;
                 }
+
                 public void SetUnlimitedModels(List<RenderLayerInfo> layerInfo, ItemStack itemStack, LivingEntity rider, EquipmentSlot slot) {
                     super.SetUnlimitedModels(layerInfo, itemStack, rider, slot);
                     if (slot == EquipmentSlot.HEAD) {
@@ -1978,7 +1991,7 @@ public class OOORiderItems {
             }.hideBeltFormInfo().addExtraBaseFormItems(HACHI_MEDAL, ARI_MEDAL).overrideBeltText("ankh_belt").changeRepairItem(CELL_MEDAL.get()).addToList(OOO_TAB_ITEM));
 
     public static final DeferredItem<Item> GREEED_BLET_KYORYU = ITEMS.register("greeed_blet_kyoryu",
-            () -> new RiderDriverItem(ArmorMaterials.DIAMOND, "kyoryu_complete", PTERA_MEDAL, OOOHELMET, OOOCHESTPLATE, OOOLEGGINGS, new Item.Properties()){
+            () -> new RiderDriverItem(ArmorMaterials.DIAMOND, "kyoryu_complete", PTERA_MEDAL, OOOHELMET, OOOCHESTPLATE, OOOLEGGINGS, new Item.Properties()) {
 
                 public String getText(ItemStack itemStack, EquipmentSlot equipmentSlot, LivingEntity rider, String riderName) {
                     if (equipmentSlot == EquipmentSlot.FEET & isTransforming(rider)) {
@@ -1987,9 +2000,11 @@ public class OOORiderItems {
                         return super.getText(itemStack, equipmentSlot, rider, riderName);
                     }
                 }
+
                 public double getRenderType(ItemStack stack, double num, LivingEntity rider) {
                     return 1;
                 }
+
                 public void SetUnlimitedModels(List<RenderLayerInfo> layerInfo, ItemStack itemStack, LivingEntity rider, EquipmentSlot slot) {
                     super.SetUnlimitedModels(layerInfo, itemStack, rider, slot);
                     if (slot == EquipmentSlot.HEAD) {
@@ -2001,7 +2016,7 @@ public class OOORiderItems {
             }.hideBeltFormInfo().addExtraBaseFormItems(TRICERA_MEDAL, TYRANNO_MEDAL).overrideBeltText("kyoryu_belt").changeRepairItem(CELL_MEDAL.get()).useBasicModel().addToList(OOO_TAB_ITEM));
 
     public static final DeferredItem<Item> GREEED_BLET_SHOCKER = ITEMS.register("greeed_blet_shocker",
-            () -> new RiderDriverItem(ArmorMaterials.DIAMOND, "shocker_complete", SHOCKER_MEDAL, OOOHELMET, OOOCHESTPLATE, OOOLEGGINGS, new Item.Properties()){
+            () -> new RiderDriverItem(ArmorMaterials.DIAMOND, "shocker_complete", SHOCKER_MEDAL, OOOHELMET, OOOCHESTPLATE, OOOLEGGINGS, new Item.Properties()) {
 
                 public String getText(ItemStack itemStack, EquipmentSlot equipmentSlot, LivingEntity rider, String riderName) {
                     if (equipmentSlot == EquipmentSlot.FEET & isTransforming(rider)) {
@@ -2010,9 +2025,11 @@ public class OOORiderItems {
                         return super.getText(itemStack, equipmentSlot, rider, riderName);
                     }
                 }
+
                 public double getRenderType(ItemStack stack, double num, LivingEntity rider) {
                     return 1;
                 }
+
                 public void SetUnlimitedModels(List<RenderLayerInfo> layerInfo, ItemStack itemStack, LivingEntity rider, EquipmentSlot slot) {
                     super.SetUnlimitedModels(layerInfo, itemStack, rider, slot);
                     if (slot == EquipmentSlot.HEAD) {

@@ -3,7 +3,8 @@ package com.kelco.kamenridercraft.item.heisei_phase_2;
 import com.kelco.kamenridercraft.KamenRiderCraftCore;
 import com.kelco.kamenridercraft.block.machine.GaiaMemoryRefinerBlock;
 import com.kelco.kamenridercraft.client.renderer.armor.render_layer.render_layer_info.RenderLayerInfo;
-import com.kelco.kamenridercraft.client.renderer.armor.render_layer.render_layer_info.custom.*;
+import com.kelco.kamenridercraft.client.renderer.armor.render_layer.render_layer_info.custom.general.IchigoHenshinRenderLayerInfo;
+import com.kelco.kamenridercraft.client.renderer.armor.render_layer.render_layer_info.custom.heisei_phase_2.w.AccelRenderLayerInfo;
 import com.kelco.kamenridercraft.effects.EffectCore;
 import com.kelco.kamenridercraft.item.ModdedItemCore;
 import com.kelco.kamenridercraft.item.base_items.*;
@@ -65,7 +66,9 @@ public class WRiderItems {
                     new MobEffectInstance(MobEffects.MOVEMENT_SPEED, 40, 0, true, false)) {
                 public void transformationEffect(ItemStack itemstack, LivingEntity player, Double tick) {
                     super.transformationEffect(itemstack, player, tick);
-                    if (tick == 42d) AnimationUtil.playPose(player, "w.henshin_pose");
+                    if (tick == 42d) {
+                        AnimationUtil.playPose(player, "w.henshin_pose");
+                    }
                     if (tick == 34d) {
                         player.level().playSound(null, player.getX(), player.getY(), player.getZ(), SoundEvents.IRON_TRAPDOOR_OPEN, SoundSource.PLAYERS, 1.0F, 1F);
                     }
@@ -87,7 +90,9 @@ public class WRiderItems {
                     new MobEffectInstance(EffectCore.FIRE_ARMOR, 40, 0, true, false)) {
                 public void transformationEffect(ItemStack itemstack, LivingEntity player, Double tick) {
                     super.transformationEffect(itemstack, player, tick);
-                    if (tick == 42d) AnimationUtil.playPose(player, "w.henshin_pose");
+                    if (tick == 42d) {
+                        AnimationUtil.playPose(player, "w.henshin_pose");
+                    }
                     if (tick == 34d) {
                         player.level().playSound(null, player.getX(), player.getY(), player.getZ(), SoundEvents.IRON_TRAPDOOR_OPEN, SoundSource.PLAYERS, 1.0F, 1F);
                     }
@@ -108,7 +113,9 @@ public class WRiderItems {
                     new MobEffectInstance(EffectCore.LONG_ARM, 40, 1, true, false)) {
                 public void transformationEffect(ItemStack itemstack, LivingEntity player, Double tick) {
                     super.transformationEffect(itemstack, player, tick);
-                    if (tick == 42d) AnimationUtil.playPose(player, "w.henshin_pose");
+                    if (tick == 42d) {
+                        AnimationUtil.playPose(player, "w.henshin_pose");
+                    }
                     if (tick == 34d) {
                         player.level().playSound(null, player.getX(), player.getY(), player.getZ(), SoundEvents.IRON_TRAPDOOR_OPEN, SoundSource.PLAYERS, 1.0F, 1F);
                     }
@@ -132,7 +139,9 @@ public class WRiderItems {
                     new MobEffectInstance(MobEffects.CONFUSION, 40, 0, true, false)) {
                 public void transformationEffect(ItemStack itemstack, LivingEntity player, Double tick) {
                     super.transformationEffect(itemstack, player, tick);
-                    if (tick == 42d) AnimationUtil.playPose(player, "w.henshin_pose");
+                    if (tick == 42d) {
+                        AnimationUtil.playPose(player, "w.henshin_pose");
+                    }
                     if (tick == 34d) {
                         player.level().playSound(null, player.getX(), player.getY(), player.getZ(), SoundEvents.IRON_TRAPDOOR_OPEN, SoundSource.PLAYERS, 1.0F, 1F);
                     }
@@ -153,7 +162,9 @@ public class WRiderItems {
                     new MobEffectInstance(EffectCore.KNOCKBACK_BOOST, 40, 1, true, false)) {
                 public void transformationEffect(ItemStack itemstack, LivingEntity player, Double tick) {
                     super.transformationEffect(itemstack, player, tick);
-                    if (tick == 42d) AnimationUtil.playPose(player, "w.henshin_pose");
+                    if (tick == 42d) {
+                        AnimationUtil.playPose(player, "w.henshin_pose");
+                    }
                     if (tick == 34d) {
                         player.level().playSound(null, player.getX(), player.getY(), player.getZ(), SoundEvents.IRON_TRAPDOOR_OPEN, SoundSource.PLAYERS, 1.0F, 1F);
                     }
@@ -176,13 +187,15 @@ public class WRiderItems {
                 public void transformationEffect(ItemStack itemstack, LivingEntity player, Double tick) {
                     super.transformationEffect(itemstack, player, tick);
                     if (tick == 5d) {
-                        if (RiderDriverItem.getFormItem(itemstack, 1)==WRiderItems.XTREME_ACCEL_MEMORY.asItem()){
+                        if (RiderDriverItem.getFormItem(itemstack, 1) == WRiderItems.XTREME_ACCEL_MEMORY.asItem()) {
                             ((ServerLevel) player.level()).sendParticles(ModParticles.RED_SPARK_PARTICLES.get(),
                                     player.getX(), player.getY() + 1,
                                     player.getZ(), 50, 0, 0, 0, 0.1);
-                        }else ((ServerLevel) player.level()).sendParticles(ModParticles.PURPLE_SPARK_PARTICLES.get(),
-                                player.getX(), player.getY() + 1,
-                                player.getZ(), 50, 0, 0, 0, 0.1);
+                        } else {
+                            ((ServerLevel) player.level()).sendParticles(ModParticles.PURPLE_SPARK_PARTICLES.get(),
+                                    player.getX(), player.getY() + 1,
+                                    player.getZ(), 50, 0, 0, 0, 0.1);
+                        }
                     }
                 }
             }.setFormDelay(11d).isGlowing().changeSlot(2).setSlotTwoAbility("joker_memory_kick", 1).addToList(W_TAB_ITEM).addToList(GaiaMemoryRefinerBlock.GAIA_MEMORY_G, 20));
@@ -241,11 +254,15 @@ public class WRiderItems {
 
                 public void transformationEffect(ItemStack itemstack, LivingEntity player, Double tick) {
                     super.transformationEffect(itemstack, player, tick);
-                    if (tick == 42d) AnimationUtil.playPose(player, "w.xtreme_henshin_pose");
+                    if (tick == 42d) {
+                        AnimationUtil.playPose(player, "w.xtreme_henshin_pose");
+                    }
 
-                    if (tick == 48d) ((ServerLevel) player.level()).sendParticles(ParticleTypes.ENCHANT,
-                            player.getX(), player.getY() + 1.6,
-                            player.getZ(), 1000, 0, 0, 0, 2);
+                    if (tick == 48d) {
+                        ((ServerLevel) player.level()).sendParticles(ParticleTypes.ENCHANT,
+                                player.getX(), player.getY() + 1.6,
+                                player.getZ(), 1000, 0, 0, 0, 2);
+                    }
                     if (tick == 34d) {
                         player.level().playSound(null, player.getX(), player.getY(), player.getZ(), SoundEvents.IRON_TRAPDOOR_OPEN, SoundSource.PLAYERS, 1.0F, 1F);
                     }
@@ -274,11 +291,15 @@ public class WRiderItems {
                     new MobEffectInstance(EffectCore.GLIDE, 40, 0, true, false)) {
                 public void transformationEffect(ItemStack itemstack, LivingEntity player, Double tick) {
                     super.transformationEffect(itemstack, player, tick);
-                    if (tick == 42d) AnimationUtil.playPose(player, "w.xtreme_henshin_pose");
+                    if (tick == 42d) {
+                        AnimationUtil.playPose(player, "w.xtreme_henshin_pose");
+                    }
 
-                    if (tick == 48d) ((ServerLevel) player.level()).sendParticles(ParticleTypes.ENCHANT,
-                            player.getX(), player.getY() + 1.6,
-                            player.getZ(), 1000, 0, 0, 0, 2);
+                    if (tick == 48d) {
+                        ((ServerLevel) player.level()).sendParticles(ParticleTypes.ENCHANT,
+                                player.getX(), player.getY() + 1.6,
+                                player.getZ(), 1000, 0, 0, 0, 2);
+                    }
                     if (tick == 34d) {
                         player.level().playSound(null, player.getX(), player.getY(), player.getZ(), SoundEvents.IRON_TRAPDOOR_OPEN, SoundSource.PLAYERS, 1.0F, 1F);
                     }
@@ -309,11 +330,15 @@ public class WRiderItems {
                     new MobEffectInstance(EffectCore.SLASH, 40, 4, true, false)) {
                 public void transformationEffect(ItemStack itemstack, LivingEntity player, Double tick) {
                     super.transformationEffect(itemstack, player, tick);
-                    if (tick == 42d) AnimationUtil.playPose(player, "w.xtreme_henshin_pose");
+                    if (tick == 42d) {
+                        AnimationUtil.playPose(player, "w.xtreme_henshin_pose");
+                    }
 
-                    if (tick == 48d) ((ServerLevel) player.level()).sendParticles(ParticleTypes.ENCHANT,
-                            player.getX(), player.getY() + 1.6,
-                            player.getZ(), 1000, 0, 0, 0, 2);
+                    if (tick == 48d) {
+                        ((ServerLevel) player.level()).sendParticles(ParticleTypes.ENCHANT,
+                                player.getX(), player.getY() + 1.6,
+                                player.getZ(), 1000, 0, 0, 0, 2);
+                    }
                     if (tick == 34d) {
                         player.level().playSound(null, player.getX(), player.getY(), player.getZ(), SoundEvents.IRON_TRAPDOOR_OPEN, SoundSource.PLAYERS, 1.0F, 1F);
                     }
@@ -374,8 +399,9 @@ public class WRiderItems {
                         if (player instanceof Player) {
                             PacketDistributor.sendToAllPlayers(new EndAnimationPayload(player.getStringUUID(), "attack", false));
                         }
-                        if (RiderDriverItem.getFormItem(itemstack, 0) == ACCEL_MEMORY_BIKE.asItem())
+                        if (RiderDriverItem.getFormItem(itemstack, 0) == ACCEL_MEMORY_BIKE.asItem()) {
                             RiderDriverItem.setOldFormItem(itemstack, ACCEL_MEMORY.get(), 1);
+                        }
                         AnimationUtil.playPose(player, "accel.henshin_pose");
                         player.level().playSound(null, player.getX(), player.getY(), player.getZ(), SoundEvents.BLAZE_BURN, SoundSource.PLAYERS, 1.0F, 1F);
                     }
@@ -482,7 +508,9 @@ public class WRiderItems {
                     new MobEffectInstance(MobEffects.DAMAGE_RESISTANCE, 40, 0, true, false)) {
                 public void transformationEffect(ItemStack itemstack, LivingEntity player, Double tick) {
                     super.transformationEffect(itemstack, player, tick);
-                    if (tick == 12d) AnimationUtil.playPose(player, "skull.henshin_pose");
+                    if (tick == 12d) {
+                        AnimationUtil.playPose(player, "skull.henshin_pose");
+                    }
                     if (tick == 1d) {
                         ((ServerLevel) player.level()).sendParticles(ModParticles.PURPLE_SPARK_PARTICLES.get(),
                                 player.getX(), player.getY() + 1,
@@ -498,7 +526,9 @@ public class WRiderItems {
                     new MobEffectInstance(MobEffects.DAMAGE_RESISTANCE, 40, 0, true, false)) {
                 public void transformationEffect(ItemStack itemstack, LivingEntity player, Double tick) {
                     super.transformationEffect(itemstack, player, tick);
-                    if (tick == 42d) AnimationUtil.playPose(player, "skull.henshin_pose");
+                    if (tick == 42d) {
+                        AnimationUtil.playPose(player, "skull.henshin_pose");
+                    }
                     if (tick == 34d) {
                         player.level().playSound(null, player.getX(), player.getY(), player.getZ(), SoundEvents.IRON_TRAPDOOR_OPEN, SoundSource.PLAYERS, 1.0F, 1F);
                     }
@@ -518,7 +548,9 @@ public class WRiderItems {
                     new MobEffectInstance(MobEffects.WEAKNESS, 40, 0, true, false)) {
                 public void transformationEffect(ItemStack itemstack, LivingEntity player, Double tick) {
                     super.transformationEffect(itemstack, player, tick);
-                    if (tick == 42d) AnimationUtil.playPose(player, "eterna.henshin_pose");
+                    if (tick == 42d) {
+                        AnimationUtil.playPose(player, "eterna.henshin_pose");
+                    }
                     if (tick == 34d) {
                         player.level().playSound(null, player.getX(), player.getY(), player.getZ(), SoundEvents.IRON_TRAPDOOR_OPEN, SoundSource.PLAYERS, 1.0F, 1F);
                     }
@@ -581,7 +613,9 @@ public class WRiderItems {
                     new MobEffectInstance(MobEffects.JUMP, 40, 1, true, false)) {
                 public void transformationEffect(ItemStack itemstack, LivingEntity player, Double tick) {
                     super.transformationEffect(itemstack, player, tick);
-                    if (tick == 42d) AnimationUtil.playPose(player, "cyclone.henshin_pose");
+                    if (tick == 42d) {
+                        AnimationUtil.playPose(player, "cyclone.henshin_pose");
+                    }
                     if (tick == 34d) {
                         player.level().playSound(null, player.getX(), player.getY(), player.getZ(), SoundEvents.IRON_TRAPDOOR_OPEN, SoundSource.PLAYERS, 1.0F, 1F);
                     }
@@ -604,7 +638,9 @@ public class WRiderItems {
                     new MobEffectInstance(MobEffects.DAMAGE_RESISTANCE, 40, 0, true, false)) {
                 public void transformationEffect(ItemStack itemstack, LivingEntity player, Double tick) {
                     super.transformationEffect(itemstack, player, tick);
-                    if (tick == 42d) AnimationUtil.playPose(player, "eternal.henshin_pose");
+                    if (tick == 42d) {
+                        AnimationUtil.playPose(player, "eternal.henshin_pose");
+                    }
                     if (tick == 34d) {
                         player.level().playSound(null, player.getX(), player.getY(), player.getZ(), SoundEvents.IRON_TRAPDOOR_OPEN, SoundSource.PLAYERS, 1.0F, 1F);
                     }
@@ -639,7 +675,9 @@ public class WRiderItems {
                     new MobEffectInstance(EffectCore.KNOCKBACK_BOOST, 40, 1, true, false)) {
                 public void transformationEffect(ItemStack itemstack, LivingEntity player, Double tick) {
                     super.transformationEffect(itemstack, player, tick);
-                    if (tick == 42d) AnimationUtil.playPose(player, "joker.henshin_pose");
+                    if (tick == 42d) {
+                        AnimationUtil.playPose(player, "joker.henshin_pose");
+                    }
                     if (tick == 34d) {
                         player.level().playSound(null, player.getX(), player.getY(), player.getZ(), SoundEvents.IRON_TRAPDOOR_OPEN, SoundSource.PLAYERS, 1.0F, 1F);
                     }
@@ -721,8 +759,12 @@ public class WRiderItems {
                     new MobEffectInstance(MobEffects.JUMP, 40, 5, true, false)) {
                 public void transformationEffect(ItemStack itemstack, LivingEntity player, Double tick) {
                     super.transformationEffect(itemstack, player, tick);
-                    if (tick == 50d) RiderDriverItem.setOldFormItem(itemstack, ETERNAL_T2_MEMORY.get(), 1);
-                    if (tick == 42d) AnimationUtil.playPose(player, "w.maximum_drive_start");
+                    if (tick == 50d) {
+                        RiderDriverItem.setOldFormItem(itemstack, ETERNAL_T2_MEMORY.get(), 1);
+                    }
+                    if (tick == 42d) {
+                        AnimationUtil.playPose(player, "w.maximum_drive_start");
+                    }
                     if (tick == 11d) {
                         ((ServerLevel) player.level()).sendParticles(ModParticles.YELLOW_SPARK_PARTICLES.get(),
                                 player.getX(), player.getY() + 1,
@@ -949,8 +991,9 @@ public class WRiderItems {
                 public String getText(ItemStack itemStack, EquipmentSlot equipmentSlot, LivingEntity rider, String riderName) {
                     // getFormItem(itemstack,2,rider.getAttribute(Attributes.IS_TRANSFORMING).getBaseValue())
                     if (equipmentSlot != EquipmentSlot.FEET && getFormItem(itemStack, 1) == TRIAL_MEMORY.asItem() && rider.getAttribute(KRCAttributes.IS_TRANSFORMING).getBaseValue() != 0) {
-                        if (rider.getAttribute(KRCAttributes.IS_TRANSFORMING).getBaseValue() < 15)
+                        if (rider.getAttribute(KRCAttributes.IS_TRANSFORMING).getBaseValue() < 15) {
                             return "accel_yellow";
+                        }
                     }
                     return super.getText(itemStack, equipmentSlot, rider, riderName);
                 }
@@ -959,67 +1002,75 @@ public class WRiderItems {
 
 
     public static final DeferredItem<Item> LOSTDRIVER_JOKER = ITEMS.register("lostdriver_joker",
-            () -> new RiderDriverItem(ArmorMaterials.DIAMOND, "joker", JOKER_T2_MEMORY, WHELMET, WCHESTPLATE, WLEGGINGS, new Item.Properties()){
-                public double getBaseHenshinTick(ItemStack stack, LivingEntity rider){
+            () -> new RiderDriverItem(ArmorMaterials.DIAMOND, "joker", JOKER_T2_MEMORY, WHELMET, WCHESTPLATE, WLEGGINGS, new Item.Properties()) {
+                public double getBaseHenshinTick(ItemStack stack, LivingEntity rider) {
                     return 50;
                 }
+
                 public void SetUnlimitedModels(List<RenderLayerInfo> layerInfo, ItemStack itemStack, LivingEntity rider, EquipmentSlot slot) {
-                    super.SetUnlimitedModels(layerInfo,itemStack,rider,slot);
-                    Item formItem = getFormItem(itemStack, 1);
+                    super.SetUnlimitedModels(layerInfo, itemStack, rider, slot);
+
                     if (slot == EquipmentSlot.HEAD) {
                         double henshin_tick = getHenshinTick(itemStack, rider);
                         if (RiderDriverItem.isTransformingFromBlank(itemStack, rider) && henshin_tick < 31 && henshin_tick > 11) {
                             layerInfo.add(new IchigoHenshinRenderLayerInfo("transforming/joker_henshin"));
                         }
-                    }}
+                    }
+                }
             }.hideBeltFormInfo().addToList(W_TAB_ITEM).changeRepairItem(GAIA_MEMORY.get()).changeRepairItem(GAIA_MEMORY.get()));
 
     public static final DeferredItem<Item> LOSTDRIVER_CYCLONE = ITEMS.register("lostdriver_cyclone",
-            () -> new RiderDriverItem(ArmorMaterials.DIAMOND, "cyclone", CYCLONE_T2_MEMORY, WHELMET, WCHESTPLATE, WLEGGINGS, new Item.Properties()){
-                public double getBaseHenshinTick(ItemStack stack, LivingEntity rider){
+            () -> new RiderDriverItem(ArmorMaterials.DIAMOND, "cyclone", CYCLONE_T2_MEMORY, WHELMET, WCHESTPLATE, WLEGGINGS, new Item.Properties()) {
+                public double getBaseHenshinTick(ItemStack stack, LivingEntity rider) {
                     return 50;
                 }
+
                 public void SetUnlimitedModels(List<RenderLayerInfo> layerInfo, ItemStack itemStack, LivingEntity rider, EquipmentSlot slot) {
-                    super.SetUnlimitedModels(layerInfo,itemStack,rider,slot);
-                    Item formItem = getFormItem(itemStack, 1);
+                    super.SetUnlimitedModels(layerInfo, itemStack, rider, slot);
+
                     if (slot == EquipmentSlot.HEAD) {
                         double henshin_tick = getHenshinTick(itemStack, rider);
                         if (RiderDriverItem.isTransformingFromBlank(itemStack, rider) && henshin_tick < 31 && henshin_tick > 11) {
                             layerInfo.add(new IchigoHenshinRenderLayerInfo("transforming/cyclone_henshin"));
                         }
-                    }}
+                    }
+                }
             }.hideBeltFormInfo().addToList(W_TAB_ITEM).changeRepairItem(GAIA_MEMORY.get()).changeRepairItem(GAIA_MEMORY.get()));
 
     public static final DeferredItem<Item> LOSTDRIVER_SKULL = ITEMS.register("lostdriver_skull",
-            () -> new RiderDriverItem(ArmorMaterials.DIAMOND, "skull", SKULL_MEMORY, WHELMET, WCHESTPLATE, WLEGGINGS, new Item.Properties()){
-                public double getBaseHenshinTick(ItemStack stack, LivingEntity rider){
+            () -> new RiderDriverItem(ArmorMaterials.DIAMOND, "skull", SKULL_MEMORY, WHELMET, WCHESTPLATE, WLEGGINGS, new Item.Properties()) {
+                public double getBaseHenshinTick(ItemStack stack, LivingEntity rider) {
                     return 50;
                 }
+
                 public void SetUnlimitedModels(List<RenderLayerInfo> layerInfo, ItemStack itemStack, LivingEntity rider, EquipmentSlot slot) {
-                    super.SetUnlimitedModels(layerInfo,itemStack,rider,slot);
-                    Item formItem = getFormItem(itemStack, 1);
+                    super.SetUnlimitedModels(layerInfo, itemStack, rider, slot);
+
                     if (slot == EquipmentSlot.HEAD) {
                         double henshin_tick = getHenshinTick(itemStack, rider);
                         if (RiderDriverItem.isTransformingFromBlank(itemStack, rider) && henshin_tick < 31 && henshin_tick > 11) {
                             layerInfo.add(new IchigoHenshinRenderLayerInfo("transforming/joker_henshin"));
                         }
-                    }}
+                    }
+                }
             }.addToList(W_TAB_ITEM).addToList(DecadeRiderItems.NEO_DIEND_SUMMON_BELTS).changeRepairItem(GAIA_MEMORY.get()).changeRepairItem(GAIA_MEMORY.get()));
 
     public static final DeferredItem<Item> LOSTDRIVER_ETERNAL = ITEMS.register("lostdriver_eternal",
-            () -> new RiderDriverItem(ArmorMaterials.DIAMOND, "eternal", ETERNAL_T2_MEMORY, WHELMET, WCHESTPLATE, WLEGGINGS, new Item.Properties()){
-                public double getBaseHenshinTick(ItemStack stack, LivingEntity rider){
+            () -> new RiderDriverItem(ArmorMaterials.DIAMOND, "eternal", ETERNAL_T2_MEMORY, WHELMET, WCHESTPLATE, WLEGGINGS, new Item.Properties()) {
+                public double getBaseHenshinTick(ItemStack stack, LivingEntity rider) {
                     return 50;
                 }
+
                 public void SetUnlimitedModels(List<RenderLayerInfo> layerInfo, ItemStack itemStack, LivingEntity rider, EquipmentSlot slot) {
-                    super.SetUnlimitedModels(layerInfo,itemStack,rider,slot);
-                    Item formItem = getFormItem(itemStack, 1);
+                    super.SetUnlimitedModels(layerInfo, itemStack, rider, slot);
+
                     if (slot == EquipmentSlot.HEAD) {
                         double henshin_tick = getHenshinTick(itemStack, rider);
                         if (RiderDriverItem.isTransformingFromBlank(itemStack, rider) && henshin_tick < 31 && henshin_tick > 11) {
                             layerInfo.add(new IchigoHenshinRenderLayerInfo("transforming/eternal_henshin"));
                         }
-                    }}
+                    }
+                }
             }.addToList(W_TAB_ITEM).changeRepairItem(GAIA_MEMORY.get()).changeRepairItem(GAIA_MEMORY.get()));
 
     public static final DeferredItem<Item> GAIA_DRIVER_TERROR = ITEMS.register("gaia_driver_terror",

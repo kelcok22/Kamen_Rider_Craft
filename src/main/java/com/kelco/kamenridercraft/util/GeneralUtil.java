@@ -30,7 +30,8 @@ public class GeneralUtil {
 
     public static void addParticle(LivingEntity livingEntity, String particle, int particleAmount, float particleXOffset, float particleYOffset,
                                    float particleZOffset, float particleSpeed) {
-        if (BuiltInRegistries.PARTICLE_TYPE.get(ResourceLocation.parse(particle)) != null && livingEntity.level() instanceof ServerLevel serverLevel) {
+        if (BuiltInRegistries.PARTICLE_TYPE.get(ResourceLocation.parse(particle)) != null
+                && livingEntity.level() instanceof ServerLevel serverLevel) {
             serverLevel.sendParticles(Objects.requireNonNull((SimpleParticleType) BuiltInRegistries.PARTICLE_TYPE
                             .get(ResourceLocation.parse(particle))),
                     livingEntity.getX(), livingEntity.getY(),
@@ -47,8 +48,10 @@ public class GeneralUtil {
     }
 
     public static void playSound(LivingEntity livingEntity, String sound, float volume, float pitch) {
-        if (livingEntity.level() instanceof ServerLevel serverLevel && BuiltInRegistries.SOUND_EVENT.get(ResourceLocation.parse(sound)) != null) {
+        if (livingEntity.level() instanceof ServerLevel serverLevel
+                && BuiltInRegistries.SOUND_EVENT.get(ResourceLocation.parse(sound)) != null) {
             SoundEvent soundEvent = BuiltInRegistries.SOUND_EVENT.get(ResourceLocation.parse(sound));
+            assert soundEvent != null;
             serverLevel.playSound(null, livingEntity.getX(), livingEntity.getY(), livingEntity.getZ(), soundEvent, SoundSource.PLAYERS, volume, pitch);
         }
     }
