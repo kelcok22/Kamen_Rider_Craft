@@ -5,7 +5,7 @@ import com.kelco.kamenridercraft.block.RiderBlocks;
 import com.kelco.kamenridercraft.block.machine.FullbottlePurifier;
 import com.kelco.kamenridercraft.block.machine.PandoraBox;
 import com.kelco.kamenridercraft.client.renderer.armor.render_layer.render_layer_info.RenderLayerInfo;
-import com.kelco.kamenridercraft.client.renderer.armor.render_layer.render_layer_info.custom.BuildRenderLayerInfo;
+import com.kelco.kamenridercraft.client.renderer.armor.render_layer.render_layer_info.custom.heisei_phase_2.build.BuildRenderLayerInfo;
 import com.kelco.kamenridercraft.effects.EffectCore;
 import com.kelco.kamenridercraft.entity.mobs.MobsCore;
 import com.kelco.kamenridercraft.item.base_items.*;
@@ -420,7 +420,7 @@ public class BuildRiderItems {
                                 player.getZ(), 50, 0, 0, 0, 1);
                     }
                 }
-            }.setFormDelay(1).addToList(BUILD_TAB_ITEM).addToList(FullbottlePurifier.FULLBOTTLE_PURIFIER));
+            }.hasCape().setFormDelay(1).addToList(BUILD_TAB_ITEM).addToList(FullbottlePurifier.FULLBOTTLE_PURIFIER));
 
     public static final DeferredItem<Item> LIGHT_FULL_BOTTLE = ITEMS.register("light_full_bottle",
             () -> new FullBottleItem(new Item.Properties(), "_light", "build", "build_driver_belt",
@@ -448,7 +448,7 @@ public class BuildRiderItems {
                                 player.getZ(), 50, 0, 0, 0, 1);
                     }
                 }
-            }.setFormDelay(1).addToList(BUILD_TAB_ITEM).addToList(FullbottlePurifier.FULLBOTTLE_PURIFIER));
+            }.hasCape().setFormDelay(1).addToList(BUILD_TAB_ITEM).addToList(FullbottlePurifier.FULLBOTTLE_PURIFIER));
 
     public static final DeferredItem<Item> ROBOT_FULL_BOTTLE = ITEMS.register("robot_full_bottle",
             () -> new FullBottleItem(new Item.Properties(), "_robot", "build", "build_driver_belt",

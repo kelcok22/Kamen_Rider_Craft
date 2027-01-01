@@ -105,7 +105,7 @@
 					]
 				},
 				{
-					"name": "reverse3",
+					"name": "reverse_3",
 					"parent": "spin",
 					"pivot": [11, 18, 6],
 					"cubes": [
@@ -124,7 +124,7 @@
 					]
 				},
 				{
-					"name": "reverse4",
+					"name": "reverse_4",
 					"parent": "spin",
 					"pivot": [0, 16, 13],
 					"cubes": [
@@ -143,7 +143,7 @@
 					]
 				},
 				{
-					"name": "reverse5",
+					"name": "reverse_5",
 					"parent": "spin",
 					"pivot": [-11, 18, 6],
 					"cubes": [
@@ -162,7 +162,7 @@
 					]
 				},
 				{
-					"name": "reverse6",
+					"name": "reverse_6",
 					"parent": "spin",
 					"pivot": [-11, 18, -6],
 					"cubes": [
@@ -181,7 +181,7 @@
 					]
 				},
 				{
-					"name": "reverse2",
+					"name": "reverse_2",
 					"parent": "spin",
 					"pivot": [11, 14, -6],
 					"cubes": [
@@ -200,7 +200,7 @@
 					]
 				},
 				{
-					"name": "reverse",
+					"name": "reverse_1",
 					"parent": "spin",
 					"pivot": [0, 18, -13],
 					"cubes": [

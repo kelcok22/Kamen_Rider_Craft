@@ -22,17 +22,21 @@ public class BasicArmorRenderer extends GeoArmorRenderer<BasicArmorItem> {
     public BasicArmorRenderer(LivingEntity livingEntity, EquipmentSlot equipmentSlot) {
         super(new BasicArmorModel());
         if (livingEntity.getItemBySlot(equipmentSlot).getItem() instanceof BasicArmorItem belt) {
-            if (belt.glowing) addRenderLayer(new AutoGlowingGeoLayer<>(this) {
-                protected @NotNull RenderType getRenderType(BasicArmorItem animatable, @Nullable MultiBufferSource bufferSource) {
-                    ResourceLocation path = appendToPath(getTextureLocation(animatable), "_glowmask");
-                    return RenderType.breezeEyes(path);
-                }
-            });
+            if (belt.glowing) {
+                addRenderLayer(new AutoGlowingGeoLayer<>(this) {
+                    protected @NotNull RenderType getRenderType(BasicArmorItem animatable,
+                                                                @Nullable MultiBufferSource bufferSource) {
+                        ResourceLocation path = appendToPath(getTextureLocation(animatable), "_glowmask");
+                        return RenderType.breezeEyes(path);
+                    }
+                });
+            }
         }
     }
 
     @Override
-    public RenderType getRenderType(BasicArmorItem animatable, ResourceLocation texture, @Nullable MultiBufferSource bufferSource, float partialTick) {
+    public RenderType getRenderType(BasicArmorItem animatable, ResourceLocation texture,
+                                    @Nullable MultiBufferSource bufferSource, float partialTick) {
         return RenderType.entityTranslucent(texture);
     }
 

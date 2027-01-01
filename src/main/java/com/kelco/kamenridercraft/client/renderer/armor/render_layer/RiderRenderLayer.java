@@ -40,23 +40,20 @@ public class RiderRenderLayer<T extends RiderArmorItem> extends GeoRenderLayer<T
         for (String boneName : boneNames) {
             GeoBone bakedHead = bakedModel.getBone(boneName).orElse(null);
             GeoBone head = newModel.getBone(boneName).orElse(null);
-            if (head != null & bakedHead != null) {
+            if (head != null && bakedHead != null) {
                 matchModelPartRot(bakedHead, head);
                 head.updatePosition(bakedHead.getPosX(), bakedHead.getPosY(), bakedHead.getPosZ());
-                head.updateScale(bakedHead.getScaleX(),bakedHead.getScaleY(),bakedHead.getScaleZ());
+                head.updateScale(bakedHead.getScaleX(), bakedHead.getScaleY(), bakedHead.getScaleZ());
             }
         }
     }
 
-
-    protected void resetBones(GeoBone bone ) {
-                bone.updatePosition( 0, 0, 0);
-                bone.updateRotation(bone.getInitialSnapshot().getRotX(), bone.getInitialSnapshot().getRotY(), bone.getInitialSnapshot().getRotZ());
-                bone.updateScale(bone.getInitialSnapshot().getScaleX(),bone.getInitialSnapshot().getScaleY(),bone.getInitialSnapshot().getScaleZ());
+    protected void resetBones(GeoBone bone) {
+        bone.updatePosition(0, 0, 0);
+        bone.updateRotation(bone.getInitialSnapshot().getRotX(), bone.getInitialSnapshot().getRotY(), bone.getInitialSnapshot().getRotZ());
+        bone.updateScale(bone.getInitialSnapshot().getScaleX(), bone.getInitialSnapshot().getScaleY(), bone.getInitialSnapshot().getScaleZ());
         for (GeoBone bone2 : bone.getChildBones()) resetBones(bone2);
     }
-
-
 
     protected void applyCustomAnimations(RenderLayerInfo renderLayerInfo, BakedGeoModel bakedModel, ItemStack stack,
                                          LivingEntity entity, float partialTick, MultiBufferSource bufferSource,
@@ -68,8 +65,9 @@ public class RiderRenderLayer<T extends RiderArmorItem> extends GeoRenderLayer<T
         return new RiderArmorLayerModel() {
             @Override
             public ResourceLocation getModelResource(RiderArmorItem animatable) {
-                if (slot == EquipmentSlot.FEET)
+                if (slot == EquipmentSlot.FEET) {
                     return ResourceLocation.fromNamespaceAndPath(KamenRiderCraftCore.MOD_ID, "geo/belts/" + name);
+                }
                 return ResourceLocation.fromNamespaceAndPath(KamenRiderCraftCore.MOD_ID, "geo/armor/" + name);
             }
         };
@@ -81,9 +79,12 @@ public class RiderRenderLayer<T extends RiderArmorItem> extends GeoRenderLayer<T
 
     @Nullable
     protected RenderType getRenderType(ResourceLocation text) {
-        if (text.getPath().equals((ResourceLocation.fromNamespaceAndPath(KamenRiderCraftCore.MOD_ID, "textures/armor/blank.png")).getPath()) ||
-                text.getPath().equals((ResourceLocation.fromNamespaceAndPath(KamenRiderCraftCore.MOD_ID, "textures/armor/tire/no_tire.png")).getPath()))
+        if (text.getPath().equals((ResourceLocation.fromNamespaceAndPath(KamenRiderCraftCore.MOD_ID,
+                "textures/armor/blank.png")).getPath()) || text.getPath()
+                .equals((ResourceLocation.fromNamespaceAndPath(KamenRiderCraftCore.MOD_ID,
+                        "textures/armor/tire/no_tire.png")).getPath())) {
             return null;
+        }
         return RenderType.entityTranslucent(text);
     }
 
@@ -108,36 +109,35 @@ public class RiderRenderLayer<T extends RiderArmorItem> extends GeoRenderLayer<T
                             String model = renderLayerInfo.getModel(partialTick, RIDER);
                             poseStack.pushPose();
                             poseStack.popPose();
-                            BakedGeoModel bakedGeoModel = model != null ? getBakedModel(animatable, getGeoModel(model, renderer2.getCurrentSlot())) : bakedModel;
+
+                            BakedGeoModel bakedGeoModel = model != null ? getBakedModel(animatable,
+                                    getGeoModel(model, renderer2.getCurrentSlot())) : bakedModel;
                             poseStack.scale(renderLayerInfo.getScaleX(), renderLayerInfo.getScaleY(), renderLayerInfo.getScaleZ());
                             poseStack.translate(renderLayerInfo.getX(), renderLayerInfo.getY(), renderLayerInfo.getZ());
+
                             if (model != null) {
-                                for (GeoBone bone: bakedGeoModel.topLevelBones()) resetBones(bone);
+                                for (GeoBone bone : bakedGeoModel.topLevelBones()) resetBones(bone);
                                 applyBaseTransformations(bakedModel, bakedGeoModel);
                                 applyCustomAnimations(renderLayerInfo, bakedGeoModel, RIDER.getItemBySlot(EquipmentSlot.FEET),
                                         RIDER, partialTick, bufferSource, poseStack, packedLight);
-
                             }
 
                             if (renderType != null) {
                                 getRenderer().reRender(bakedGeoModel, poseStack, bufferSource, animatable, renderType,
                                         bufferSource.getBuffer(renderType), partialTick, packedLight, packedOverlay,
-                                        renderLayerInfo.getColor(partialTick,RIDER));
+                                        renderLayerInfo.getColor(partialTick, RIDER));
                             }
                             if (renderLayerInfo.isGlowing()) {
                                 renderType = RenderType.breezeEyes(ResourceLocation.fromNamespaceAndPath(KamenRiderCraftCore.MOD_ID,
                                         "textures/armor/" + renderLayerInfo.getGlowTexture() + ".png"));
                                 getRenderer().reRender(bakedGeoModel, poseStack, bufferSource, animatable, renderType,
                                         bufferSource.getBuffer(renderType), partialTick, LightTexture.FULL_SKY, packedOverlay,
-                                        renderLayerInfo.getColor(partialTick,RIDER));
+                                        renderLayerInfo.getColor(partialTick, RIDER));
                             }
-
-
                         }
                     }
                 }
             }
         }
-
     }
 }

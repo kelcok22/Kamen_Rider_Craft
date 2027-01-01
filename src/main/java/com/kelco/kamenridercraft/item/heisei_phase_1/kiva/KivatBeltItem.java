@@ -1,9 +1,7 @@
 package com.kelco.kamenridercraft.item.heisei_phase_1.kiva;
 
 import com.kelco.kamenridercraft.client.renderer.armor.render_layer.render_layer_info.RenderLayerInfo;
-import com.kelco.kamenridercraft.client.renderer.armor.render_layer.render_layer_info.custom.GlowHenshinRenderLayerInfo;
-import com.kelco.kamenridercraft.client.renderer.armor.render_layer.render_layer_info.custom.GrowHenshinRenderLayerInfo;
-import com.kelco.kamenridercraft.client.renderer.armor.render_layer.render_layer_info.custom.RyukiRenderLayerInfo;
+import com.kelco.kamenridercraft.client.renderer.armor.render_layer.render_layer_info.custom.general.GlowHenshinRenderLayerInfo;
 import com.kelco.kamenridercraft.item.ModdedItemCore;
 import com.kelco.kamenridercraft.item.base_items.RiderDriverItem;
 import com.kelco.kamenridercraft.world.attribute.KRCAttributes;
@@ -25,7 +23,7 @@ public class KivatBeltItem extends RiderDriverItem {
     public void SetUnlimitedModels(List<RenderLayerInfo> layerInfo, ItemStack itemStack, LivingEntity rider, EquipmentSlot slot) {
         super.SetUnlimitedModels(layerInfo, itemStack, rider, slot);
         double henshin = rider.getAttribute(KRCAttributes.IS_TRANSFORMING).getValue();
-        if (RiderDriverItem.isTransformingFromBlank(itemStack,rider)||!isTransformed(rider)) {
+        if (RiderDriverItem.isTransformingFromBlank(itemStack, rider) || !isTransformed(rider)) {
             if (slot == EquipmentSlot.HEAD) {
                 if (RiderDriverItem.isTransforming(rider) && henshin < 10) {
                     layerInfo.add(new GlowHenshinRenderLayerInfo(getFormItem(itemStack, 1).getRiderName(riderName) + getFormItem(itemStack, 1).getFormName(false), getFormItem(itemStack, 1).getModel(this.riderName), 1));
@@ -34,16 +32,19 @@ public class KivatBeltItem extends RiderDriverItem {
         }
     }
 
-    public double getBaseHenshinTick(ItemStack stack, LivingEntity rider){
-        if (getFormItem(stack, 1, 60) == ModdedItemCore.BLANK_FORM.asItem())return 40;
-        else return super.getBaseHenshinTick(stack, rider);
+    public double getBaseHenshinTick(ItemStack stack, LivingEntity rider) {
+        if (getFormItem(stack, 1, 60) == ModdedItemCore.BLANK_FORM.asItem()) {
+            return 40;
+        } else {
+            return super.getBaseHenshinTick(stack, rider);
+        }
     }
 
     public boolean getGlowForSlot(ItemStack itemStack, EquipmentSlot currentSlot, LivingEntity rider) {
         if (currentSlot == EquipmentSlot.FEET) {
-            return getFormItem(itemStack, 1).getIsBeltGlowing()&&isTransformed(rider)&&!isTransforming(rider);
+            return getFormItem(itemStack, 1).getIsBeltGlowing() && isTransformed(rider) && !isTransforming(rider);
         }
-        return super.getGlowForSlot(itemStack,currentSlot,rider);
+        return super.getGlowForSlot(itemStack, currentSlot, rider);
     }
 
 
@@ -51,11 +52,11 @@ public class KivatBeltItem extends RiderDriverItem {
     public String getText(ItemStack itemstack, EquipmentSlot equipmentSlot, LivingEntity rider, String riderName) {
         double henshin_tick = getHenshinTick(itemstack, rider);
         if (equipmentSlot == EquipmentSlot.FEET) {
-            if (RiderDriverItem.isTransformingFromBlank(itemstack,rider) && henshin_tick > 15||!isTransformed(rider)) {
+            if (RiderDriverItem.isTransformingFromBlank(itemstack, rider) && henshin_tick > 15 || !isTransformed(rider)) {
                 return "belts/kivat_belt_blank";
             }
         }
-         return super.getText(itemstack,  equipmentSlot, rider,riderName);
+        return super.getText(itemstack, equipmentSlot, rider, riderName);
     }
 
 

@@ -2,7 +2,10 @@ package com.kelco.kamenridercraft.item.heisei_phase_2;
 
 import com.kelco.kamenridercraft.KamenRiderCraftCore;
 import com.kelco.kamenridercraft.client.renderer.armor.render_layer.render_layer_info.RenderLayerInfo;
-import com.kelco.kamenridercraft.client.renderer.armor.render_layer.render_layer_info.custom.*;
+import com.kelco.kamenridercraft.client.renderer.armor.render_layer.render_layer_info.custom.general.GrowHenshinRenderLayerInfo;
+import com.kelco.kamenridercraft.client.renderer.armor.render_layer.render_layer_info.custom.general.MiniRenderLayerInfo;
+import com.kelco.kamenridercraft.client.renderer.armor.render_layer.render_layer_info.custom.heisei_phase_2.fourze.RocketRenderLayerInfo;
+import com.kelco.kamenridercraft.client.renderer.armor.render_layer.render_layer_info.custom.heisei_phase_2.gaim.*;
 import com.kelco.kamenridercraft.effects.EffectCore;
 import com.kelco.kamenridercraft.entity.mobs.MobsCore;
 import com.kelco.kamenridercraft.item.base_items.*;
@@ -330,8 +333,11 @@ public class GaimRiderItems {
                         }
                     }
                 }
+
                 public void transformationEffect(ItemStack itemstack, LivingEntity player, Double tick) {
-                    if (RiderDriverItem.isTransformingFromBlank(itemstack, player))RiderDriverItem.setFormItemNoExtra(itemstack,SUIKA_CORE.get(),2);
+                    if (RiderDriverItem.isTransformingFromBlank(itemstack, player)) {
+                        RiderDriverItem.setFormItemNoExtra(itemstack, SUIKA_CORE.get(), 2);
+                    }
                 }
             }.setSlotOneAbility("suika_arms_yoroi_mode", 0).setSlotTwoAbility("suika_arms_gyro_mode", 0).changeSlot(2).isBike().addCompatibilityList(canUseBasicLockseed).setFormDelay(10).setModelName("gaim_logo").useBasicModel());
 
@@ -343,7 +349,7 @@ public class GaimRiderItems {
                     if (slot == EquipmentSlot.FEET) {
                         layerInfo.add(new RenderLayerInfo("belts/sengoku_driver_belt_" + ((RiderDriverItem) itemStack.getItem()).riderName, null));
                     }
-                        if (!RiderDriverItem.isTransformingFromBlank(itemStack, rider) || RiderDriverItem.isTransformingFromBlank(itemStack, rider) && rider.getAttribute(KRCAttributes.IS_TRANSFORMING).getBaseValue() < 10) {
+                    if (!RiderDriverItem.isTransformingFromBlank(itemStack, rider) || RiderDriverItem.isTransformingFromBlank(itemStack, rider) && rider.getAttribute(KRCAttributes.IS_TRANSFORMING).getBaseValue() < 10) {
                         if (slot == EquipmentSlot.HEAD) {
                             layerInfo.add(new RenderLayerInfo("suika_arms_gyro_mode", "suika_arms_gyro_mode") {
                                 public float getY() {
@@ -370,8 +376,11 @@ public class GaimRiderItems {
                         }
                     }
                 }
+
                 public void transformationEffect(ItemStack itemstack, LivingEntity player, Double tick) {
-                    if (RiderDriverItem.isTransformingFromBlank(itemstack, player))RiderDriverItem.setFormItemNoExtra(itemstack,SUIKA_CORE.get(),2);
+                    if (RiderDriverItem.isTransformingFromBlank(itemstack, player)) {
+                        RiderDriverItem.setFormItemNoExtra(itemstack, SUIKA_CORE.get(), 2);
+                    }
                 }
             }.setSlotOneAbility("suika_arms_yoroi_mode", 0).setSlotTwoAbility("suika_arms_oodama_mode", 0).changeSlot(2).setModifiedPosition("big_shoes.modifier").setModifiedPositionLayer("position_1").addCompatibilityList(canUseBasicLockseed).setFormDelay(10).setModelName("gaim_logo").useBasicModel());
 
@@ -384,10 +393,10 @@ public class GaimRiderItems {
                     if (!RiderDriverItem.isTransformingFromBlank(itemStack, rider) || RiderDriverItem.isTransformingFromBlank(itemStack, rider) && rider.getAttribute(KRCAttributes.IS_TRANSFORMING).getBaseValue() < 10) {
                         if (slot == EquipmentSlot.HEAD) {
                             layerInfo.add(new RenderLayerInfo("suika_arms_yoroi_mode", "suika_arms_yoroi_mode"));
-                            layerInfo.add(new miniRenderLayerInfo(((RiderDriverItem) itemStack.getItem()).riderName, ((RiderDriverItem) itemStack.getItem()).riderName));
+                            layerInfo.add(new MiniRenderLayerInfo(((RiderDriverItem) itemStack.getItem()).riderName, ((RiderDriverItem) itemStack.getItem()).riderName));
                         } else if (slot == EquipmentSlot.FEET) {
-                            layerInfo.add(new miniRenderLayerInfo("belts/sengoku_driver_belt_" + ((RiderDriverItem) itemStack.getItem()).riderName, null));
-                            layerInfo.add(new miniRenderLayerInfo("belts/parts/sengoku_driver_suika_arms", null));
+                            layerInfo.add(new MiniRenderLayerInfo("belts/sengoku_driver_belt_" + ((RiderDriverItem) itemStack.getItem()).riderName, null));
+                            layerInfo.add(new MiniRenderLayerInfo("belts/parts/sengoku_driver_suika_arms", null));
                         }
                     }
                 }
@@ -760,7 +769,7 @@ public class GaimRiderItems {
                     new MobEffectInstance(MobEffects.DIG_SPEED, 40, 1, true, false)) {
                 public void SetTransformationUnlimitedModels(List<RenderLayerInfo> layerInfo, ItemStack itemStack, LivingEntity rider, EquipmentSlot slot, double henshin_tick) {
                     if (slot == EquipmentSlot.HEAD && RiderDriverItem.isTransforming(rider) && henshin_tick < 23 && RiderDriverItem.wasSlotChanged(itemStack, 1)) {
-                        layerInfo.add(new GaimArmsRenderLayerInfo("jimbar_lemon_arms_fruit", "jimbar_arms_fruit"));
+                        layerInfo.add(new JimberArmsRenderLayerInfo("jimbar_lemon_arms_fruit"));
                     }
                 }
 
@@ -811,7 +820,7 @@ public class GaimRiderItems {
                     new MobEffectInstance(MobEffects.DIG_SPEED, 40, 1, true, false)) {
                 public void SetTransformationUnlimitedModels(List<RenderLayerInfo> layerInfo, ItemStack itemStack, LivingEntity rider, EquipmentSlot slot, double henshin_tick) {
                     if (slot == EquipmentSlot.HEAD && RiderDriverItem.isTransforming(rider) && henshin_tick < 23 && RiderDriverItem.wasSlotChanged(itemStack, 1)) {
-                        layerInfo.add(new GaimArmsRenderLayerInfo("jimbar_cherry_arms_fruit", "jimbar_arms_fruit"));
+                        layerInfo.add(new JimberArmsRenderLayerInfo("jimbar_cherry_arms_fruit"));
                     }
                 }
 
@@ -864,7 +873,7 @@ public class GaimRiderItems {
                     new MobEffectInstance(MobEffects.DIG_SPEED, 40, 1, true, false)) {
                 public void SetTransformationUnlimitedModels(List<RenderLayerInfo> layerInfo, ItemStack itemStack, LivingEntity rider, EquipmentSlot slot, double henshin_tick) {
                     if (slot == EquipmentSlot.HEAD && RiderDriverItem.isTransforming(rider) && henshin_tick < 23 && RiderDriverItem.wasSlotChanged(itemStack, 1)) {
-                        layerInfo.add(new GaimArmsRenderLayerInfo("jimbar_peach_arms_fruit", "jimbar_arms_fruit"));
+                        layerInfo.add(new JimberArmsRenderLayerInfo("jimbar_peach_arms_fruit"));
                     }
                 }
 
@@ -918,7 +927,7 @@ public class GaimRiderItems {
                     new MobEffectInstance(MobEffects.DIG_SPEED, 40, 1, true, false)) {
                 public void SetTransformationUnlimitedModels(List<RenderLayerInfo> layerInfo, ItemStack itemStack, LivingEntity rider, EquipmentSlot slot, double henshin_tick) {
                     if (slot == EquipmentSlot.HEAD && RiderDriverItem.isTransforming(rider) && henshin_tick < 23 && RiderDriverItem.wasSlotChanged(itemStack, 1)) {
-                        layerInfo.add(new GaimArmsRenderLayerInfo("jimbar_melon_arms_fruit", "jimbar_arms_fruit"));
+                        layerInfo.add(new JimberArmsRenderLayerInfo("jimbar_melon_arms_fruit"));
                     }
                 }
 
@@ -997,7 +1006,7 @@ public class GaimRiderItems {
                     new MobEffectInstance(MobEffects.DIG_SPEED, 40, 1, true, false)) {
                 public void SetTransformationUnlimitedModels(List<RenderLayerInfo> layerInfo, ItemStack itemStack, LivingEntity rider, EquipmentSlot slot, double henshin_tick) {
                     if (slot == EquipmentSlot.HEAD && RiderDriverItem.isTransforming(rider) && henshin_tick < 23 && RiderDriverItem.wasSlotChanged(itemStack, 1)) {
-                        layerInfo.add(new GaimArmsRenderLayerInfo("jimbar_dragon_arms_fruit", "jimbar_arms_fruit"));
+                        layerInfo.add(new JimberArmsRenderLayerInfo("jimbar_dragon_arms_fruit"));
                     }
                 }
 
@@ -1075,7 +1084,7 @@ public class GaimRiderItems {
                     new MobEffectInstance(MobEffects.DIG_SPEED, 40, 1, true, false)) {
                 public void SetTransformationUnlimitedModels(List<RenderLayerInfo> layerInfo, ItemStack itemStack, LivingEntity rider, EquipmentSlot slot, double henshin_tick) {
                     if (slot == EquipmentSlot.HEAD && RiderDriverItem.isTransforming(rider) && henshin_tick < 23 && RiderDriverItem.wasSlotChanged(itemStack, 1)) {
-                        layerInfo.add(new GaimArmsRenderLayerInfo("jimbar_marron_arms_fruit", "jimbar_arms_fruit"));
+                        layerInfo.add(new JimberArmsRenderLayerInfo("jimbar_marron_arms_fruit"));
                     }
                 }
 
@@ -1101,7 +1110,7 @@ public class GaimRiderItems {
                 public void SetTransformationUnlimitedModels(List<RenderLayerInfo> layerInfo, ItemStack itemStack, LivingEntity rider, EquipmentSlot slot, double henshin_tick) {
                     super.SetUnlimitedModels(layerInfo, itemStack, rider, slot);
                     if (slot == EquipmentSlot.HEAD && RiderDriverItem.isTransforming(rider) && henshin_tick < 23 && RiderDriverItem.wasSlotChanged(itemStack, 1)) {
-                        layerInfo.add(new GaimArmsRenderLayerInfo("kachidoki_arms_fruit", "kachidoki_arms_fruit"));
+                        layerInfo.add(new KachidokiArmsRenderLayerInfo("kachidoki_arms_fruit"));
                     }
                 }
 
@@ -1141,7 +1150,18 @@ public class GaimRiderItems {
                 public void SetTransformationUnlimitedModels(List<RenderLayerInfo> layerInfo, ItemStack itemStack, LivingEntity rider, EquipmentSlot slot, double henshin_tick) {
                     super.SetUnlimitedModels(layerInfo, itemStack, rider, slot);
                     if (slot == EquipmentSlot.HEAD && RiderDriverItem.isTransforming(rider) && henshin_tick < 23 && RiderDriverItem.wasSlotChanged(itemStack, 1)) {
-                        layerInfo.add(new GaimArmsRenderLayerInfo("zangetsu_kachidoki_arms_fruit", "kachidoki_arms_fruit"));
+                        layerInfo.add(new KachidokiArmsRenderLayerInfo("zangetsu_kachidoki_arms_fruit"));
+                    }
+                }
+
+                public void SetUnlimitedModels(List<RenderLayerInfo> layerInfo, ItemStack itemStack, LivingEntity rider, EquipmentSlot slot) {
+                    if (slot == EquipmentSlot.HEAD && !RiderDriverItem.isTransforming(rider)) {
+                        if (rider.getItemBySlot(EquipmentSlot.MAINHAND).getItem() != KACHIDOKI_BATA.asItem()) {
+                            layerInfo.add(new RenderLayerInfo("part/kachidoki_bata", "part/kachidoki_bata_l"));
+                        }
+                        if (rider.getItemBySlot(EquipmentSlot.OFFHAND).getItem() != KACHIDOKI_BATA.asItem()) {
+                            layerInfo.add(new RenderLayerInfo("part/kachidoki_bata", "part/kachidoki_bata_r"));
+                        }
                     }
                 }
 
@@ -1696,6 +1716,7 @@ public class GaimRiderItems {
                                 float f = (float) livingEntity.tickCount + partialTick;
                                 return RenderType.breezeWind(ResourceLocation.fromNamespaceAndPath(KamenRiderCraftCore.MOD_ID, "textures/armor/transforming/helheim_vines.png"), f / 160, f / 160);
                             }
+
                             public int getColor(float partialTick, LivingEntity RIDER) {
                                 return Color.MAGENTA.getColor();
                             }
@@ -1706,6 +1727,7 @@ public class GaimRiderItems {
                                 float f = (float) livingEntity.tickCount + partialTick;
                                 return RenderType.breezeWind(ResourceLocation.fromNamespaceAndPath(KamenRiderCraftCore.MOD_ID, "textures/armor/transforming/helheim_vines.png"), f / 160, f / 160);
                             }
+
                             public int getColor(float partialTick, LivingEntity RIDER) {
                                 return Color.MAGENTA.getColor();
                             }
