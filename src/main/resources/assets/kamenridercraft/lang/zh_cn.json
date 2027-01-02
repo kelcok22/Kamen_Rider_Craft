@@ -11743,7 +11743,7 @@
     "death.attack.rider_kick.player": "%1$s 被 %2$ 用骑士踢踹死了",
     "death.attack.medal": "%1$s 更改保留",
     "death.attack.medal.player": "%2$  好心借给 %1$s 一些银子",
-    "item.krc.guide_book.name": "Kamen Rider Craft",
-    "item.krc.guide_book.subtitle": "Mod Documentation",
-    "item.krc.guide_book.landing": "Everything you need to know about the Kamen Rider Craft mod is in this guide."
+    "item.krc.guide_book.name": "假面骑士工艺",
+    "item.krc.guide_book.subtitle": "模组文档",
+    "item.krc.guide_book.landing": "本指南包含了你需要了解的关于假面骑士工艺模组的一切信息"
 }
