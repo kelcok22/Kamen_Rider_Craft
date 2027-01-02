@@ -1,7 +1,0 @@
-{
-	"parent": "kamenridercraft:ooo/main",
-    "name": "相关物品",
-    "description": "所有与OOO系列相关、非武器和腰带的道具.",
-    "icon": "kamenridercraft:taka_medal",
-    "sortnum": 2
-}
